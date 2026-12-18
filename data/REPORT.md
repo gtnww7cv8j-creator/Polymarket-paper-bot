@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 15:14:13 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 15:15:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $188.17 | **$88.17** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $188.19 | **$88.19** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.72 | xtxpleasecallme |
+| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.73 | xtxpleasecallme |
 | Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $18.64 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.76 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $17.24 | xtxpleasecallme |
