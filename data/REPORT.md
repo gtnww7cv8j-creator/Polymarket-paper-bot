@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 15:48:11 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 15:49:13 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $186.90 | **$86.90** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $187.03 | **$87.03** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Fri, 18 Dec 2026 15:48:11 GMT · paper money only_
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $16.95 | xtxpleasecallme |
 | Magic vs. Nets: O/U 215.5 | Over | $16.44 | $14.61 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $13.78 | xtxpleasecallme |
-| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.86 | xtxpleasecallme |
+| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.48 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $5.38 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.10 | xtxpleasecallme |
