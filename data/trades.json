@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x92d388707e64d9d3c5287f0ede24fa8ab7046f3094d7602b9d09b64998dd6ad7:64543324917663691115371696991757865454247742038284927684622083232310008554946:BUY",
-    "time": 1797623749738,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?",
-    "slug": "will-spider-man-brand-new-day-have-the-best-domestic-opening-weekend-in-2026",
-    "outcome": "Yes",
-    "asset": "64543324917663691115371696991757865454247742038284927684622083232310008554946",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x92d388707e64d9d3c5287f0ede24fa8ab7046f3094d7602b9d09b64998dd6ad7",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0xdad2527878e79b4ee539a9a7eefb2b2d861ac147738ef8ba4f17bd295b65ad63:64830296275830415752410859296668100331918801059870039430620174434148646915612:BUY",
     "time": 1797623785849,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xe10d7354feeb5a4bd77591ed1347cf70f7776b5036495c623b2ba8777ff434a7",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x5e8de10b2f6c611f7531216db0a0e96b24a53fdad62cb6319b2aedc955766e88:48801110923868015127586794435440947385652450067903857653277747005779611300791:BUY",
+    "time": 1797630304392,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) be released on December 21, 2026?",
+    "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-21-2026",
+    "outcome": "No",
+    "asset": "48801110923868015127586794435440947385652450067903857653277747005779611300791",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5e8de10b2f6c611f7531216db0a0e96b24a53fdad62cb6319b2aedc955766e88",
+    "reason": "not enough cash ($0.97) for $5.59"
   }
 ]
