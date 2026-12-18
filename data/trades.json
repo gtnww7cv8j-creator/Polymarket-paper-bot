@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xe52b9b8d510e0325940407ecf845c867b6c5e50769030ef5f899e0a35bd2dd81:488423325959410399381939354407927263188779228384636403404436302669604192257:SELL",
-    "time": 1797629169212,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x61d77b3ccfae96843d8463501267a6d038955e00",
-    "traderName": "0x7328630eCf36cD83fFdC48Da3ffEdB89168cc581-1779887395743",
-    "title": "Bitcoin Up or Down - December 18, 3:45PM-3:50PM ET",
-    "slug": "btc-updown-5m-1797626700",
-    "outcome": "Down",
-    "asset": "488423325959410399381939354407927263188779228384636403404436302669604192257",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe52b9b8d510e0325940407ecf845c867b6c5e50769030ef5f899e0a35bd2dd81",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x09a8f382d6895799eb3b6adf458c88459579d83d9340c7b6128e98fd26473a7c:488423325959410399381939354407927263188779228384636403404436302669604192257:SELL",
     "time": 1797629169214,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x697a44dab8671be1bbadf11b48e5ee8b6656886787943654dabca8c353a3e5e4",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x9276373d28106954afc62148aa696223f7600e50c8e27786c8903487ad7280bd:1086925153758494995401848256839464398198290164382717013454272517417505652736:BUY",
+    "time": 1797633257204,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marine Le Pen win the second round of the 2027 French presidential election by at least 20%?",
+    "slug": "will-marine-le-pen-win-the-second-round-of-the-2027-french-presidential-election-at-least-20",
+    "outcome": "Yes",
+    "asset": "1086925153758494995401848256839464398198290164382717013454272517417505652736",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9276373d28106954afc62148aa696223f7600e50c8e27786c8903487ad7280bd",
+    "reason": "settles 2027-05-03, more than 14 days out"
   }
 ]
