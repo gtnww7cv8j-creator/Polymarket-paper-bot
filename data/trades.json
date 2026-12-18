@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x6db4c586e8dfac3868810847eb799d17b995a8b338903c20627210a8b8af76db:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
-    "time": 1797618263520,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Frosinone Calcio win on 2026-12-18?",
-    "slug": "sea-fro-laz-2026-12-18-fro",
-    "outcome": "Yes",
-    "asset": "961933737731975647955948430574224928470622656795811941797251443444533952512",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6db4c586e8dfac3868810847eb799d17b995a8b338903c20627210a8b8af76db",
-    "reason": "not enough cash ($0.97) for $1.02"
-  },
-  {
     "id": "0x3eebc9bd07f5055682f4276a9b04b6cd8bc7889e2eba05c1d9f9b59915d64563:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
     "time": 1797618263524,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xa6feab1f1723d9e6911cc1629995333ccae04dda36768255025e5faddf4befab",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x35000bd4a3e1c2bc5387050812e8a807aa12c31ff13a64c861616dd27d11e4cf:1099161286091602369858174702337683985692044061089042465835975925598775153152:BUY",
+    "time": 1797619946994,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Borja Sanjuán be the next Secretary-General of the PSOE?",
+    "slug": "will-borja-sanjuan-be-the-next-secretary-general-of-the-psoe",
+    "outcome": "Yes",
+    "asset": "1099161286091602369858174702337683985692044061089042465835975925598775153152",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x35000bd4a3e1c2bc5387050812e8a807aa12c31ff13a64c861616dd27d11e4cf",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
