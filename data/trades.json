@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xe275244da613ce72ddd410060cd05595a735968e8ad9c27575a215e8b51c95d5:1115192445649145265023716891223197131877828880438730169566191480456368620800:BUY",
-    "time": 1797629166573,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will John King be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-john-king-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368620800",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe275244da613ce72ddd410060cd05595a735968e8ad9c27575a215e8b51c95d5",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0x840a87d64b6e489482c25f7470029bc79ab9529e11d4e0b12d396d8627037c3c:1115192445649145265023716891223197131877828880438730169566191480456368621056:BUY",
     "time": 1797629166593,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x0668beb78e46fa71f4a8625727e36c7a757ca7c452a44b1eda6b27a9c653a040",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x70c5a939f9b1b38447f2c43260e42c1f679b0969f1583068bbedf6483774236f:949590629441100681179341589072960027269908331770332678138872015064735417600:BUY",
+    "time": 1797632351227,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mark Walker be the 2028 Republican nominee for Governor of North Carolina?",
+    "slug": "will-mark-walker-be-the-2028-republican-nominee-for-governor-of-north-carolina",
+    "outcome": "Yes",
+    "asset": "949590629441100681179341589072960027269908331770332678138872015064735417600",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x70c5a939f9b1b38447f2c43260e42c1f679b0969f1583068bbedf6483774236f",
+    "reason": "settles 2028-03-08, more than 14 days out"
   }
 ]
