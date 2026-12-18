@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xb6909755b10ccac33a74b97c7b9ac6fa30bfd91488d6ea41b3ba24a19c8ee867:24267163544996140442239946221196996886272499087453231954021872658376535782532:BUY",
-    "time": 1797631137448,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Julianne Moore win Best Actress at the 99th Academy Awards?",
-    "slug": "will-julianne-moore-win-best-actress-at-the-99th-academy-awards-20260727174350986",
-    "outcome": "Yes",
-    "asset": "24267163544996140442239946221196996886272499087453231954021872658376535782532",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb6909755b10ccac33a74b97c7b9ac6fa30bfd91488d6ea41b3ba24a19c8ee867",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0x08be85cb5029f05442f0451a5bd64b41157b9badd2370f8fc484cb49aacd1d33:723449767392902179460438300983265649617887006919235004530636275270767607808:BUY",
     "time": 1797631174823,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xb2bd39ed87f2baf6a019eafb35720241820ce2c854fa784fc79a2abcfd324c92",
     "reason": "not enough cash ($0.97) for $6.88"
+  },
+  {
+    "id": "0xdbe0ce12b8af8e27d3e12351964d7fcfdbd3027a15a86a40524cd51f909fa79a:933376307593460826852824091743942139822146921371435614701828087396987568129:BUY",
+    "time": 1797634324881,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Will CE Sabadell FC win on 2026-12-19?",
+    "slug": "es2-sab-lpm-2026-12-19-sab",
+    "outcome": "No",
+    "asset": "933376307593460826852824091743942139822146921371435614701828087396987568129",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbe0ce12b8af8e27d3e12351964d7fcfdbd3027a15a86a40524cd51f909fa79a",
+    "reason": "not enough cash ($0.97) for $1.78"
   }
 ]
