@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xea438bc25e8dafd759caa90ac776b9cc3a7f98fec0cbb0b69ac48b8b26165b93:73974782970494875282191001810422688059127937053345526731158431616463580222181:BUY",
-    "time": 1797606466931,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 45 and 55 on December 18?",
-    "slug": "will-the-fear-greed-index-be-45-55-on-december-18-2026",
-    "outcome": "No",
-    "asset": "73974782970494875282191001810422688059127937053345526731158431616463580222181",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xea438bc25e8dafd759caa90ac776b9cc3a7f98fec0cbb0b69ac48b8b26165b93",
-    "reason": "not enough cash ($0.97) for $2.39"
-  },
-  {
     "id": "0x64a9f6abbaf7f6caf999614974ea4f0b7d359d705033508b0dbe8f19ea73b34c:16693576880267933712050388318561397344007811001763329960902802186048073148639:BUY",
     "time": 1797606466946,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xe8a8329b0342b6a2727cf198013b5ff46bda56463f895ced744888ea14ae53f9",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x303980fabe144766a994816f301bca58535f0fe2043e717275d451685427b4a3:1184733349224889169991494087315620454281284521276450887747228290967123526144:BUY",
+    "time": 1797612011722,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Elon Musk post 65-89 tweets from December 17 to December 19, 2026?",
+    "slug": "elon-musk-of-tweets-december-17-december-19-2026-65-89",
+    "outcome": "Yes",
+    "asset": "1184733349224889169991494087315620454281284521276450887747228290967123526144",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x303980fabe144766a994816f301bca58535f0fe2043e717275d451685427b4a3",
+    "reason": "not enough cash ($0.97) for $5.04"
   }
 ]
