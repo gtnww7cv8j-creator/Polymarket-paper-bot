@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xa190d5580a662839c8e8ae1729a34bf3f979e99ac53db76329d34b4510ce29f7:1445297160186570484876110546530862644656536158107182418835517190506775838721:BUY",
-    "time": 1797604356283,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A AND Clippers vs. Heat AND Knicks vs. Wizards",
-    "slug": "",
-    "outcome": "No",
-    "asset": "1445297160186570484876110546530862644656536158107182418835517190506775838721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa190d5580a662839c8e8ae1729a34bf3f979e99ac53db76329d34b4510ce29f7",
-    "reason": "no settle date"
-  },
-  {
     "id": "0xc01ba94712fb58be84098e35a042f10b45fc3bee486d081a2d8b91e97b4a1366:1565666261677960974239717578405106734723350986534209977591984217899587862529:BUY",
     "time": 1797604356385,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x5fd019b1e0052683671c46559ff7d5402f6d5bdd734cbc655d782a098d137727",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0xbc9b66e0f2077270ba109d27520860b38b18adeaa49f6e8dc379bd9182c0b482:91347242536105459969213788769929618447748782724898414007495579710952664644740:BUY",
+    "time": 1797610221793,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US strike on Cuba by December 31?",
+    "slug": "us-strike-on-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbc9b66e0f2077270ba109d27520860b38b18adeaa49f6e8dc379bd9182c0b482",
+    "reason": "not enough cash ($0.97) for $1.29"
   }
 ]
