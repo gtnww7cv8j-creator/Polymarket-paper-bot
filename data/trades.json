@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x41224ccdc19537691138f0e1be42cd497d344b75ddea361618e6437b0def0b45:47461719282816464332110097442758069419725075212775008158013565004376995443882:BUY",
-    "time": 1797600579835,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Sonnet model (5.6+) be released between December 14 and December 20, 2026?",
-    "slug": "will-the-next-claude-sonnet-model-5pt6-be-released-between-december-14-and-december-20-2026",
-    "outcome": "Yes",
-    "asset": "47461719282816464332110097442758069419725075212775008158013565004376995443882",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x41224ccdc19537691138f0e1be42cd497d344b75ddea361618e6437b0def0b45",
-    "reason": "not enough cash ($0.97) for $1"
-  },
-  {
     "id": "0x6d89d897d6227be2444c0b19d6327a428376cf4bf36ef51ce434a91b52aac210:6991261290382769111733079462092282665787540572081318556604857015498053666166:BUY",
     "time": 1797600617266,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x18c1993a57328cff582e0ad1c63b093306d69fad740493665eae4136bf381382",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2230afdd7c6f946d44030b2b891f057e4f4e4ded9c602b15b4473573640d27ee:1408877092959765420549499481620262911231231588436337396422209712295002505217:BUY",
+    "time": 1797606220960,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SS Lazio win on 2026-12-18? AND Will Stade de Reims vs. FC Rouen end in a draw? AND Will Kasımpaşa SK vs. Fenerbahçe SK end in a draw? AND Will Nîmes Olympique vs. AS Cannes end in a draw? AND Will NK Istra 1961 vs. NK Osijek end in a draw?",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1408877092959765420549499481620262911231231588436337396422209712295002505217",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2230afdd7c6f946d44030b2b891f057e4f4e4ded9c602b15b4473573640d27ee",
+    "reason": "no settle date"
   }
 ]
