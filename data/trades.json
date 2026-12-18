@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xd06e30e61efe30c6b29217fe42e9bc50d3e1ee12889f7c179f7c5767c26bdc35:79218280155274379124830791798945331315645345153156373796165902075823331423999:BUY",
-    "time": 1797607305005,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "David Lisnard French presidential odds leader on December 31?",
-    "slug": "david-lisnard-french-presidential-odds-leader-on-december-31",
-    "outcome": "Yes",
-    "asset": "79218280155274379124830791798945331315645345153156373796165902075823331423999",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd06e30e61efe30c6b29217fe42e9bc50d3e1ee12889f7c179f7c5767c26bdc35",
-    "reason": "not enough cash ($0.97) for $5"
-  },
-  {
     "id": "0x376cd4f597333c130e2f09299269fab9ac5320ff552bced6ebdee280e5153c22:79218280155274379124830791798945331315645345153156373796165902075823331423999:BUY",
     "time": 1797607305009,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x15708143532ae2b01ba5ec1ae61e29f20e33fbfea8af9c89677005b8c075094e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x76720d5354547deb66001959425baf194e627e390fd7762a1d811a4a92b7ee95:1301915765321435203400988625384351998008847182802136857399613544444788212736:SELL",
+    "time": 1797613314688,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xeaab5847277e54bac3b3c63d4306f08208fdb786",
+    "traderName": "0xEaab5847277E54bAC3b3c63d4306F08208Fdb786-1795660926723",
+    "title": "Will the lowest temperature in Tokyo be 6°C on December 18?",
+    "slug": "lowest-temperature-in-tokyo-on-december-18-2026-6c",
+    "outcome": "Yes",
+    "asset": "1301915765321435203400988625384351998008847182802136857399613544444788212736",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x76720d5354547deb66001959425baf194e627e390fd7762a1d811a4a92b7ee95",
+    "reason": "trade too old to copy"
   }
 ]
