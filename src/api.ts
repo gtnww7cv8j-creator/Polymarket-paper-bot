@@ -9,7 +9,7 @@ export type Trade = {
 };
 
 async function getJson(url: string): Promise<any> {
-  const res = await fetch(url, { headers: { accept: "application/json", "user-agent": "polymarket-paper-bot/0.1" } });
+  const res = await fetch(url, { signal: AbortSignal.timeout(15_000), headers: { accept: "application/json", "user-agent": "polymarket-paper-bot/0.1" } });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
   return res.json();
 }

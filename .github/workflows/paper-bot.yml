@@ -5,7 +5,7 @@ name: paper-bot
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # start a new ~6-hour shift every 6 hours (GitHub may start it a little late)
+    - cron: "15 * * * *"    # hourly; if a shift is already running this waits in line, so the next one starts as soon as it ends
   workflow_dispatch: {}      # "Run workflow" button for starting it by hand
 
 permissions:
@@ -34,10 +34,10 @@ jobs:
           timeout --signal=TERM 345m node src/bot.ts > bot.log 2>&1 &
           BOT=$!
           save() {
-            node src/report.ts >/dev/null 2>&1 || echo "report failed"
+            timeout 50 node src/report.ts >/dev/null 2>&1 || echo "report failed"
             git add data
             git commit -qm "paper bot: $(date -u +%Y-%m-%dT%H:%MZ)" || true
-            git pull -q --rebase --autostash && git push -q || echo "push failed, will retry"
+            timeout 40 git pull -q --rebase --autostash && timeout 40 git push -q || echo "push failed, will retry"
           }
           while kill -0 $BOT 2>/dev/null; do
             sleep 60

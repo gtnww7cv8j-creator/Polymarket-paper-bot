@@ -41,7 +41,7 @@ async function categoryFor(asset: string, title: string): Promise<string> {
   if (asset) {
     for (const q of ["", "&closed=true"]) {
       try {
-        const r = await fetch(`${config.gammaApi}/markets?clob_token_ids=${asset}${q}`);
+        const r = await fetch(`${config.gammaApi}/markets?clob_token_ids=${asset}${q}`, { signal: AbortSignal.timeout(10_000) });
         const m = r.ok ? (await r.json())[0] : null;
         if (m) { const e = (m.events ?? [])[0] ?? {}; series = String(e.seriesSlug ?? e.slug ?? m.slug ?? "").toLowerCase(); break; }
       } catch {}
