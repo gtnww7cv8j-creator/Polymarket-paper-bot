@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x4b67c4466692a9104c00f5a09ca2065645b3beba90b3a85870d1ef3e414d8a89:66854396897140561336472315289076196902257939570146815968197391270112193544408:BUY",
-    "time": 1797601065946,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
-    "slug": "will-lana-nusseibeh-be-the-next-secretary-general-of-the-united-nations-563",
-    "outcome": "Yes",
-    "asset": "66854396897140561336472315289076196902257939570146815968197391270112193544408",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4b67c4466692a9104c00f5a09ca2065645b3beba90b3a85870d1ef3e414d8a89",
-    "reason": "not enough cash ($0.97) for $5"
-  },
-  {
     "id": "0x5a6eb514f3ac892a3fedc6d013dca2c349942fd3f24c77acf539a5ea9a534f2f:598957113513612794752750954163425145068929810864274019441653991402981294080:BUY",
     "time": 1797601103334,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x3d5fd9220c8c4617f2dd2ae9c43277857f3e284d3a11b0a4a75fd05eeae41cb4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd294be3d31b33f10c5bf2e69c5d81656264809e2e8abbd788aa3eeac0fc61540:106211812343654421206302213008885542790922407129014830661366097050497608623840:BUY",
+    "time": 1797606607380,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Cuba military clash in 2026?",
+    "slug": "us-x-cuba-military-clash-in-2026",
+    "outcome": "Yes",
+    "asset": "106211812343654421206302213008885542790922407129014830661366097050497608623840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd294be3d31b33f10c5bf2e69c5d81656264809e2e8abbd788aa3eeac0fc61540",
+    "reason": "not enough cash ($0.97) for $3.6"
   }
 ]
