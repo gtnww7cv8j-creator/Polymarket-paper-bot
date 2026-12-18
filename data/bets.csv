@@ -1,8 +1,8 @@
 "Date (UTC)","Bet","Pick","Category","Copied from","Bought for ($)","Payout if wins ($)","Current cash out ($)","P&L ($)","Status"
 "2026-12-17 20:39","Spread: 49ers (-10.5)","Chargers","NFL","BreakTheBank",11.18,20.51,19.77,8.60,"Won"
 "2026-12-17 20:39","Spread: 49ers (-9.5)","49ers","NFL","sinasinner",16.44,32.55,32.55,16.11,"Won"
-"2026-12-17 20:39","Will ""Zero A.D."" gross at least $4M on its 2nd weekend?","No","Entertainment","xtxpleasecallme",5.62,16.29,8.72,3.10,"Open"
-"2026-12-17 20:39","Will Shang-Chi die in Avengers: Doomsday?","Yes","Entertainment","xtxpleasecallme",4.25,72.89,12.14,7.89,"Open"
+"2026-12-17 20:39","Will ""Zero A.D."" gross at least $4M on its 2nd weekend?","No","Entertainment","xtxpleasecallme",5.62,16.29,8.47,2.85,"Open"
+"2026-12-17 20:39","Will Shang-Chi die in Avengers: Doomsday?","Yes","Entertainment","xtxpleasecallme",4.25,72.89,12.17,7.92,"Open"
 "2026-12-17 20:39","Will the Fear & Greed Index be between 25 and 34 on December 24?","Yes","Economy/Markets","xtxpleasecallme",1.00,2.08,0.74,-0.26,"Open"
 "2026-12-17 20:39","Will ""Dune: Part Three"" score at least 80 on the Rotten Tomatoes Popcornmeter?","No","Entertainment","xtxpleasecallme",2.13,10.98,0.04,-2.09,"Open"
 "2026-12-17 20:39","Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month?","No","Entertainment","xtxpleasecallme",1.00,8.70,0.70,-0.30,"Open"
@@ -18,7 +18,7 @@
 "2026-12-17 20:39","Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%?","Yes","Politics","xtxpleasecallme",1.08,10.29,1.34,0.26,"Open"
 "2026-12-17 20:39","Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%?","Yes","Politics","xtxpleasecallme",2.47,14.11,2.47,0.00,"Open"
 "2026-12-17 20:39","Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%?","Yes","Politics","xtxpleasecallme",1.09,9.48,1.08,-0.01,"Open"
-"2026-12-17 20:39","Knicks vs. Wizards: O/U 219.5","Under","NBA","xtxpleasecallme",5.00,10.31,4.85,-0.15,"Open"
+"2026-12-17 20:39","Knicks vs. Wizards: O/U 219.5","Under","NBA","xtxpleasecallme",5.00,10.31,4.79,-0.21,"Open"
 "2026-12-17 21:20","Will the Memphis Grizzlies make the 2027 NBA Playoffs?","No","NBA","xtxpleasecallme",4.27,,4.22,-0.05,"Sold"
 "2026-12-17 21:20","Other long-dated bets closed at cost (4)","","Other","xtxpleasecallme",9.56,,9.56,0.00,"Sold"
 "2026-12-17 21:20","Will Bitcoin's cryptography be broken by December 31, 2027?","Yes","Crypto","xtxpleasecallme",9.98,,9.48,-0.50,"Sold"
@@ -39,7 +39,7 @@
 "2026-12-18 05:11","Will the total domestic gross for ""The Hunger Games: Sunrise on the Reaping"" be between $320M and $340M by December 31?","No","Entertainment","xtxpleasecallme",1.00,1.24,1.10,0.10,"Open"
 "2026-12-18 05:11","Will SpaceX Starship Flight Test 16 launch by December 20, 2026?","Yes","Tech","xtxpleasecallme",1.00,2.08,1.07,0.07,"Open"
 
-"TOTAL (all bets)",,,,,299.11,,401.81,102.70,
+"TOTAL (all bets)",,,,,299.11,,401.55,102.44,
 "Cash on hand",,,,,,,0.97,,
-"Account value",,,,,100.00,,202.70,102.70,"P&L vs $100 start"
-"Updated 2026-12-18 23:46 UTC · paper money only"
+"Account value",,,,,100.00,,202.44,102.44,"P&L vs $100 start"
+"Updated 2026-12-18 23:47 UTC · paper money only"
