@@ -9,7 +9,7 @@ const open = Object.values(s.positions);
 const openValue = open.reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
 const equity = s.cash + openValue;
 const settled = trades.filter((t) => t.pnl !== null && t.pnl !== undefined);
-const wins = settled.filter((t) => (t.pnl ?? 0) > 0).length, losses = settled.filter((t) => (t.pnl ?? 0) < 0).length;
+const wins = settled.filter((t) => (t.pnl ?? 0) >= 0.01).length, losses = settled.filter((t) => (t.pnl ?? 0) <= -0.01).length; // ignore crumbs
 const esc = (x: string) => String(x ?? "").replace(/\|/g, "\\|");
 
 const lines = [
