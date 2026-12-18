@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 15:04:54 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 15:05:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $188.04 | **$88.04** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $188.03 | **$88.03** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -27,7 +27,7 @@ _Updated Fri, 18 Dec 2026 15:04:54 GMT · paper money only_
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.09 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $1.09 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $1.08 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.18 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $1.17 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.70 | xtxpleasecallme |
