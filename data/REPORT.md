@@ -1,41 +1,43 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 04:47:29 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 04:57:32 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $186.08 | **$86.08** | $0.04 | $57.31 | 21 | 3 / 6 |
+| $183.96 | **$83.96** | $32.83 | $82.01 | 20 | 5 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.22 | xtxpleasecallme |
-| Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $16.87 | xtxpleasecallme |
+| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.15 | xtxpleasecallme |
+| Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $18.64 | xtxpleasecallme |
+| Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $17.24 | xtxpleasecallme |
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $16.31 | xtxpleasecallme |
-| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.27 | xtxpleasecallme |
-| Spread: 49ers (-9.5) | 49ers | $16.44 | $32.54 | sinasinner |
+| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.44 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.66 | xtxpleasecallme |
-| Spread: 49ers (-10.5) | Chargers | $10.29 | $18.87 | BreakTheBank |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $3.69 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $5.29 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.15 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $3.97 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $1.90 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.81 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.98 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.46 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.94 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.93 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $1.08 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.08 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.74 | xtxpleasecallme |
-| Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.06 | xtxpleasecallme |
+| Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.02 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-18 04:53 | BUY | Suns vs. Bucks: O/U 228.5 | Under | $18.64 |  | trader bet $50 vs usual $6 (8.0x) |
+| 12-18 04:51 | SETTLED | Spread: 49ers (-10.5) | Chargers | $18.88 | $8.59 | market resolved: won |
+| 12-18 04:51 | SETTLED | Spread: 49ers (-9.5) | 49ers | $32.55 | $16.11 | market resolved: won |
 | 12-18 01:23 | BUY | Will US gas hit $3.20 (Low) in December? | No | $1.00 |  | trader bet $0 vs usual $7 (0.0x) |
 | 12-18 01:14 | SELL | Spread: 49ers (-10.5) | Chargers | $0.02 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 01:13 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
@@ -73,6 +75,3 @@ _Updated Fri, 18 Dec 2026 04:47:29 GMT · paper money only_
 | 12-17 21:20 | SELL | Will the Swiss National Bank increase the SNB policy rate by 25 bps at the June meeting? | Yes | $1.61 | -$0.06 | closed: settles 2027, past 14 days |
 | 12-17 21:20 | SELL | Will no Politburo member be purged by June 30, 2027? | Yes | $10.27 | $0.14 | closed: settles 2027, past 14 days |
 | 12-17 21:20 | SELL | Will "Anthony Ippolito" be nominated for Best Actor at the 99th Academy Awards? | Yes | $10.37 | -$0.26 | closed: settles 2027, past 14 days |
-| 12-17 21:20 | SELL | Will the US birth rate in 2026 be 52.5 or higher? | Yes | $1.58 | -$0.83 | closed: settles 2027, past 14 days |
-| 12-17 21:20 | SELL | Will Bitcoin's cryptography be broken by December 31, 2027? | Yes | $9.48 | -$0.50 | closed: settles 2028, past 14 days |
-| 12-17 21:20 | SELL | Will the Memphis Grizzlies make the 2027 NBA Playoffs? | No | $4.22 | -$0.05 | closed: settles 2027, past 14 days |
