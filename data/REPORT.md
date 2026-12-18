@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 18:32:00 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 18:33:01 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $202.35 | **$102.35** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $201.57 | **$101.57** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -18,10 +18,10 @@ _Updated Fri, 18 Dec 2026 18:32:00 GMT · paper money only_
 | Magic vs. Nets: O/U 215.5 | Over | $16.44 | $14.78 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.13 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.04 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $2.36 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.05 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $2.44 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.21 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $18.37 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $17.49 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $2.98 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.11 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
