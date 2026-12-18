@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x4e0b130c1981cc77f2c7864f9a1f076d6539849349c1e701325fbe15d072c18f:1265352125355646623165693203031099704612559702834369943200908352064264864001:BUY",
-    "time": 1797612960251,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Partido Socialista Obrero Español (PSOE) win the Valencian Community regional election?",
-    "slug": "will-partido-socialista-obrero-espanol-psoe-win-the-valencian-community-regional-election",
-    "outcome": "No",
-    "asset": "1265352125355646623165693203031099704612559702834369943200908352064264864001",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e0b130c1981cc77f2c7864f9a1f076d6539849349c1e701325fbe15d072c18f",
-    "reason": "settles 2027-05-24, more than 14 days out"
-  },
-  {
     "id": "0x032adc63401c33e54cc0a842e6fd927c116eca564dfb67c5cbe7a987081256d7:15005653350202922348701786607519856020257461135905285631675545513297078700601:BUY",
     "time": 1797612995306,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xbc547f892289c4180d3a485184e9f1f52d98ce0805f5fa5e51fd083ad0fcae9f",
     "reason": "not enough cash ($0.97) for $20.32"
+  },
+  {
+    "id": "0xc8d4b73bb1586f708808d950b760a6079022f7705e451abfc20eb930f61d9d82:663994805122402330921053642670491961495197119063561383835664699018402856961:BUY",
+    "time": 1797616648715,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Rockets vs. Grizzlies: O/U 222.5",
+    "slug": "nba-hou-mem-2026-12-18-total-222pt5",
+    "outcome": "Under",
+    "asset": "663994805122402330921053642670491961495197119063561383835664699018402856961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc8d4b73bb1586f708808d950b760a6079022f7705e451abfc20eb930f61d9d82",
+    "reason": "not enough cash ($0.97) for $19.67"
   }
 ]
