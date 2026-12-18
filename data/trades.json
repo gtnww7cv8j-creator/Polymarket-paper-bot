@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xc66efae632f2c261a00f7e20d2e46b43844c44b797dd5d2af6b35b7c49db5a0e:825481290555279580326065419259829673659972513454510040871161022766060142593:BUY",
-    "time": 1797599713410,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Trump admin releases or unredacts new Epstein files by January 31, 2027?",
-    "slug": "will-trump-admin-release-any-more-epstein-related-files-by-january-31-2027",
-    "outcome": "No",
-    "asset": "825481290555279580326065419259829673659972513454510040871161022766060142593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc66efae632f2c261a00f7e20d2e46b43844c44b797dd5d2af6b35b7c49db5a0e",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0x9f70f542ec925430d7d54a40a55235c46260ba17baf61bed3fe302bd11b8d543:1184733349224889169991494087315620454281284521276450887747228290967123526656:BUY",
     "time": 1797599713474,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xac345a03874bb2a2e901adb666ff5507df836c641216ebd005a904006626eac3",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0x5a130bc3e6cfe6df809908b3218deb693ce919bfd03eddedd514c51bbc78c146:114719007292520761824177801617907720968743979774188858718085695785868497654820:BUY",
+    "time": 1797605094690,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Marco Rubio out as Secretary of State by June 30, 2027?",
+    "slug": "marco-rubio-out-as-secretary-of-state-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "114719007292520761824177801617907720968743979774188858718085695785868497654820",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5a130bc3e6cfe6df809908b3218deb693ce919bfd03eddedd514c51bbc78c146",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
