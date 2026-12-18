@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xfacfd6d596f8dccad8c06e055d5310a59e01b5bc8fa9fcc474abec2a1766b8d6:1086925153758494995401848256839464398198290164382717013454272517417505653760:BUY",
-    "time": 1797614961167,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marine Le Pen win the second round of the 2027 French presidential election by less than 5%?",
-    "slug": "will-marine-le-pen-win-the-second-round-of-the-2027-french-presidential-election-less-than-5",
-    "outcome": "Yes",
-    "asset": "1086925153758494995401848256839464398198290164382717013454272517417505653760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfacfd6d596f8dccad8c06e055d5310a59e01b5bc8fa9fcc474abec2a1766b8d6",
-    "reason": "settles 2027-05-03, more than 14 days out"
-  },
-  {
     "id": "0x8cef0f1dd88addbbfc0c89c68c5c95322a404da0bf9f66643b0839044f2bcde1:1086925153758494995401848256839464398198290164382717013454272517417505652992:BUY",
     "time": 1797614961186,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xca23a26178c91a535810c986fc2cfcd675b17e058bc1245c20b8faa43617c25e",
     "reason": "not enough cash ($0.97) for $20.19"
+  },
+  {
+    "id": "0x6924d77bd0b8ce305bdd53ee8074d7538c756fb4aec78650eadfbc04c2cef957:2860693076653695599965928629982020461494274336384140162402005901946739318711:BUY",
+    "time": 1797617945828,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Mark Ruffalo as Hulk?",
+    "slug": "mark-ruffalo-as-hulk",
+    "outcome": "Yes",
+    "asset": "2860693076653695599965928629982020461494274336384140162402005901946739318711",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6924d77bd0b8ce305bdd53ee8074d7538c756fb4aec78650eadfbc04c2cef957",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
