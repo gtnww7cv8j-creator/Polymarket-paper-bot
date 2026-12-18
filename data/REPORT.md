@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 15:56:25 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 15:57:27 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $187.34 | **$87.34** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $187.66 | **$87.66** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Fri, 18 Dec 2026 15:56:25 GMT · paper money only_
 | Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $19.00 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.76 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $17.24 | xtxpleasecallme |
-| Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $16.95 | xtxpleasecallme |
+| Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $17.26 | xtxpleasecallme |
 | Magic vs. Nets: O/U 215.5 | Over | $16.44 | $14.61 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $13.78 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
