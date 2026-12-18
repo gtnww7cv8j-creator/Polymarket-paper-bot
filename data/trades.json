@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x01c9d62b4d629e8b5f324c33c602bcd3700410fa3828066481da2d14991b6ec2:1350181286190391627027045518385124410596711503560655588791103658547195412992:BUY",
-    "time": 1797600389242,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-35-40",
-    "outcome": "Yes",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195412992",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x01c9d62b4d629e8b5f324c33c602bcd3700410fa3828066481da2d14991b6ec2",
-    "reason": "not enough cash ($0.97) for $3.34"
-  },
-  {
     "id": "0xb7380c3c9b078da0bdac905138b463455cf173d974d16973d43d946f83d11852:1350181286190391627027045518385124410596711503560655588791103658547195412992:BUY",
     "time": 1797600389266,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x69d81cc4af48c8b690ad2fd3d87ad0a79af150a9a661ff844b1f6777b6e12c9e",
     "reason": "not enough cash ($0.97) for $7.32"
+  },
+  {
+    "id": "0xa883359eb7fd519a6dd655304c1bb3e8d91fb3fbb2921cdca4c77b0985d15ea4:1158291552155080187683328026419664487004999008513137653364430749644821103104:BUY",
+    "time": 1797605833102,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Konjiam Resort open between December 14 and December 16, 2026?",
+    "slug": "will-konjiam-resort-open-between-december-14-and-december-16-2026-20261207120000153",
+    "outcome": "Yes",
+    "asset": "1158291552155080187683328026419664487004999008513137653364430749644821103104",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa883359eb7fd519a6dd655304c1bb3e8d91fb3fbb2921cdca4c77b0985d15ea4",
+    "reason": "not enough cash ($0.97) for $4.07"
   }
 ]
