@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x2e5b09eb02bcfa72c5bc123cdb27aadade4d8f300947cc967de3e53e673b6c70:1039667300387118452748718826890150804646047056086333600730349996466340105216:BUY",
-    "time": 1797613454656,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Doron Almog be the next President of Israel?",
-    "slug": "will-doron-almog-be-the-next-president-of-israel",
-    "outcome": "Yes",
-    "asset": "1039667300387118452748718826890150804646047056086333600730349996466340105216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2e5b09eb02bcfa72c5bc123cdb27aadade4d8f300947cc967de3e53e673b6c70",
-    "reason": "settles 2029-01-01, more than 14 days out"
-  },
-  {
     "id": "0x3a1d45fbb78ba0d64ea9269e1fcd7367c0f9abdd03ff145ac64c3af269af7735:1039667300387118452748718826890150804646047056086333600730349996466340105216:BUY",
     "time": 1797613454660,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x72fade17c0b7fd3dafd70b6d104964771928ae6d01a776f8043ef888db9d267b",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0xf3d7a73fa39a7a97e5f427225dbe35ee864478a886cfe6a3c27d76fa1346059e:763912257293830590184204880591336846118751987199210671428789012707158261760:BUY",
+    "time": 1797616824527,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "New Mexico Lobos vs. UC Irvine Anteaters: O/U 149.5",
+    "slug": "cbb-nmx-ucirv-2026-12-18-total-149pt5",
+    "outcome": "Over",
+    "asset": "763912257293830590184204880591336846118751987199210671428789012707158261760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3d7a73fa39a7a97e5f427225dbe35ee864478a886cfe6a3c27d76fa1346059e",
+    "reason": "not enough cash ($0.97) for $1.53"
   }
 ]
