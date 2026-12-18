@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 04:37:27 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 04:47:29 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $186.48 | **$86.48** | $0.04 | $57.31 | 21 | 3 / 6 |
+| $186.08 | **$86.08** | $0.04 | $57.31 | 21 | 3 / 6 |
 
 ## Open bets
 
@@ -13,23 +13,23 @@ _Updated Fri, 18 Dec 2026 04:37:27 GMT · paper money only_
 | Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.22 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $16.87 | xtxpleasecallme |
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $16.31 | xtxpleasecallme |
-| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.77 | xtxpleasecallme |
+| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.27 | xtxpleasecallme |
 | Spread: 49ers (-9.5) | 49ers | $16.44 | $32.54 | sinasinner |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.66 | xtxpleasecallme |
 | Spread: 49ers (-10.5) | Chargers | $10.29 | $18.87 | BreakTheBank |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $3.69 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $5.29 | xtxpleasecallme |
-| Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.10 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $4.19 | xtxpleasecallme |
+| Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.15 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $3.97 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.81 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.98 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.94 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $1.09 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.13 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $1.03 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $1.08 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.08 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.74 | xtxpleasecallme |
-| Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
+| Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.06 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.02 | xtxpleasecallme |
 
 ## Latest trades
