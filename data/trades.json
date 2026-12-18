@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x3222eea5d2eca96655d5ad82c647d9dd52429b5640eb638ee960908f89a9277c:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
-    "time": 1797618299305,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Frosinone Calcio win on 2026-12-18?",
-    "slug": "sea-fro-laz-2026-12-18-fro",
-    "outcome": "Yes",
-    "asset": "961933737731975647955948430574224928470622656795811941797251443444533952512",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3222eea5d2eca96655d5ad82c647d9dd52429b5640eb638ee960908f89a9277c",
-    "reason": "not enough cash ($0.97) for $20.32"
-  },
-  {
     "id": "0x8db5a9965bc959f1e8d797e0d5398ea7d2ae74b67c0d3ca5a00acc70a6ec3ab5:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
     "time": 1797618299349,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x44784c05e706ab7f175398eb8af23298ab3d3a4efebe94801d79e943d3696cc3",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xbb9e81d12ff1a31b20492954694191d122270605c014bb075ca73e5f6a259460:2860693076653695599965928629982020461494274336384140162402005901946739318711:BUY",
+    "time": 1797620298473,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Mark Ruffalo as Hulk?",
+    "slug": "mark-ruffalo-as-hulk",
+    "outcome": "Yes",
+    "asset": "2860693076653695599965928629982020461494274336384140162402005901946739318711",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb9e81d12ff1a31b20492954694191d122270605c014bb075ca73e5f6a259460",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
