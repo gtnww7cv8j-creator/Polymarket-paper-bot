@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 19:38:55 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 19:39:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $211.43 | **$111.43** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $209.90 | **$109.90** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -21,8 +21,8 @@ _Updated Fri, 18 Dec 2026 19:38:55 GMT · paper money only_
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.49 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $9.29 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.21 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $20.30 | xtxpleasecallme |
-| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.36 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $18.84 | xtxpleasecallme |
+| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.29 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.06 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
