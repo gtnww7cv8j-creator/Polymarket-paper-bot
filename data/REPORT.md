@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 23:32:51 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 23:33:53 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $199.22 | **$99.22** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $199.27 | **$99.27** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -18,10 +18,10 @@ _Updated Fri, 18 Dec 2026 23:32:51 GMT · paper money only_
 | Magic vs. Nets: O/U 215.5 | Over | $16.44 | $15.11 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.57 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $14.11 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.02 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $7.57 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.96 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $7.74 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.00 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $8.67 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $8.60 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.06 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
@@ -35,7 +35,7 @@ _Updated Fri, 18 Dec 2026 23:32:51 GMT · paper money only_
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.01 | xtxpleasecallme |
 | Will Russia target Kyiv on December 18, 2026? | No | $1.00 | $0.87 | xtxpleasecallme |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.10 | xtxpleasecallme |
-| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $1.07 | xtxpleasecallme |
+| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $1.08 | xtxpleasecallme |
 
 ## Latest trades
 
