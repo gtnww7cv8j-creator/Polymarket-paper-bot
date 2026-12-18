@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x6d89d897d6227be2444c0b19d6327a428376cf4bf36ef51ce434a91b52aac210:6991261290382769111733079462092282665787540572081318556604857015498053666166:BUY",
-    "time": 1797600617266,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Half-Life 3 be announced before 2027?",
-    "slug": "will-half-life-3-be-announced-before-2027",
-    "outcome": "No",
-    "asset": "6991261290382769111733079462092282665787540572081318556604857015498053666166",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d89d897d6227be2444c0b19d6327a428376cf4bf36ef51ce434a91b52aac210",
-    "reason": "not enough cash ($0.97) for $18.81"
-  },
-  {
     "id": "0xa3163364ef565943657abeaf8c38212b46e4b750b96eee8d34391db68974be3c:69613087364717562000319028535329811251433683066792278082439962710141377909504:BUY",
     "time": 1797600617503,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x2230afdd7c6f946d44030b2b891f057e4f4e4ded9c602b15b4473573640d27ee",
     "reason": "no settle date"
+  },
+  {
+    "id": "0xb197188ebc648fb1f6fbca89c1b965b5fb319bacd3bf7cf53719e21f261d6769:97989456360143315613017810249671538756732952235824288313536367180177997641865:BUY",
+    "time": 1797606255625,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Yura Borisov be nominated for Best Actor at the 99th Academy Awards?",
+    "slug": "will-yura-borisov-be-nominated-for-best-actor-at-the-99th-academy-awards",
+    "outcome": "Yes",
+    "asset": "97989456360143315613017810249671538756732952235824288313536367180177997641865",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb197188ebc648fb1f6fbca89c1b965b5fb319bacd3bf7cf53719e21f261d6769",
+    "reason": "settles 2027-03-15, more than 14 days out"
   }
 ]
