@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xe5715f1fed06166f9e0a6acf0db127902da0dbd26d64c535400f7d4c933f985e:752689212655158604102431905835747055608319171893776951293172809277615636480:BUY",
-    "time": 1797623856794,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "US Lecce vs. FC Internazionale Milano: O/U 2.5",
-    "slug": "sea-lec-int-2026-12-18-total-2pt5",
-    "outcome": "Over",
-    "asset": "752689212655158604102431905835747055608319171893776951293172809277615636480",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe5715f1fed06166f9e0a6acf0db127902da0dbd26d64c535400f7d4c933f985e",
-    "reason": "not enough cash ($0.97) for $1"
-  },
-  {
     "id": "0xdcba57247c0bb6e90ed7b7f35386d81e2dc18df37f43e7ac85a4f8c5171cdd58:752689212655158604102431905835747055608319171893776951293172809277615636480:BUY",
     "time": 1797623856798,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x4e18f462d64dbfea460245631e84cd5cf67c85b4d4e36e2b63746e1ac4bb4eb0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb703f7c0171ebe5b76b19782de11fef7d67523d7a2d0b10f8960552a146bc34c:723449767392902179460438300983265649617887006919235004530636275270767607808:BUY",
+    "time": 1797630531972,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Missouri Tigers vs. Indiana Hoosiers: O/U 148.5",
+    "slug": "cbb-missr-ind-2026-12-18-total-148pt5",
+    "outcome": "Over",
+    "asset": "723449767392902179460438300983265649617887006919235004530636275270767607808",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb703f7c0171ebe5b76b19782de11fef7d67523d7a2d0b10f8960552a146bc34c",
+    "reason": "not enough cash ($0.97) for $2.82"
   }
 ]
