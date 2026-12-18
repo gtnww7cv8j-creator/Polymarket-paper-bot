@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x526f3aa948c3373be2f260f257e1b11d8d943284e8f09e5a424ba59ae442cfb4:1115192445649145265023716891223197131877828880438730169566191480456368620800:BUY",
-    "time": 1797629163774,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will John King be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-john-king-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368620800",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x526f3aa948c3373be2f260f257e1b11d8d943284e8f09e5a424ba59ae442cfb4",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0x76b9524d4519a269ac8452a0330a69c04da90d27bc5fcb4f51b7f487d8be3f61:1115192445649145265023716891223197131877828880438730169566191480456368622080:BUY",
     "time": 1797629163926,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x01d0884a7c681bcd905ce59f9bf248b97fe283d0d1ff5b35d348846f51345713",
     "reason": "settles 2028-02-25, more than 14 days out"
+  },
+  {
+    "id": "0x2fd16f92f5a626a12080ef7de65fa857481de536b7a92c0bdf6f6307675d3d54:99061003978971013000079942884922293053843966690826069938307995582100883345547:BUY",
+    "time": 1797631708357,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $320M and $340M by December 31?",
+    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-320m-and-340m-by-december-31",
+    "outcome": "Yes",
+    "asset": "99061003978971013000079942884922293053843966690826069938307995582100883345547",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2fd16f92f5a626a12080ef7de65fa857481de536b7a92c0bdf6f6307675d3d54",
+    "reason": "not enough cash ($0.97) for $1"
   }
 ]
