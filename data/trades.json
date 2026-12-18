@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xf6e55d65a18d1be69077df7fe2721070977a693518c604b1736b70789fca2910:947133539351580420996174845730322548646223846683143667776355981664834289664:BUY",
-    "time": 1797607200382,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI be the first company to reach 80% on the Vals Index?",
-    "slug": "will-openai-be-the-first-company-to-reach-80-on-the-vals-index",
-    "outcome": "Yes",
-    "asset": "947133539351580420996174845730322548646223846683143667776355981664834289664",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf6e55d65a18d1be69077df7fe2721070977a693518c604b1736b70789fca2910",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0xfe86d1095f8c07e64895b323e1e25f603cd94222ded0e94c4b1ec5b5d796ba00:947133539351580420996174845730322548646223846683143667776355981664834292736:BUY",
     "time": 1797607200386,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x27213bfc2d15a45f9048cfa9fab7023ca1ece28472ea5cdc907d14d5ded5f40d",
     "reason": "not enough cash ($0.97) for $2.09"
+  },
+  {
+    "id": "0x4e0b130c1981cc77f2c7864f9a1f076d6539849349c1e701325fbe15d072c18f:1265352125355646623165693203031099704612559702834369943200908352064264864001:BUY",
+    "time": 1797612960251,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Partido Socialista Obrero Español (PSOE) win the Valencian Community regional election?",
+    "slug": "will-partido-socialista-obrero-espanol-psoe-win-the-valencian-community-regional-election",
+    "outcome": "No",
+    "asset": "1265352125355646623165693203031099704612559702834369943200908352064264864001",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4e0b130c1981cc77f2c7864f9a1f076d6539849349c1e701325fbe15d072c18f",
+    "reason": "settles 2027-05-24, more than 14 days out"
   }
 ]
