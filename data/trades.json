@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x1a754071aee92e4739c456d7cc6d192d790f962db5d6121982e02ccad4a92be3:1165464690583780769148915039868746986100671117651362090423186780814506459137:BUY",
-    "time": 1797629163203,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will FC Bayern München win on 2026-12-18?",
-    "slug": "bun-bay-wer-2026-12-18-bay",
-    "outcome": "No",
-    "asset": "1165464690583780769148915039868746986100671117651362090423186780814506459137",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1a754071aee92e4739c456d7cc6d192d790f962db5d6121982e02ccad4a92be3",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x9de21a85c3ccf9f55790b1b1e24e2f6d1e848c1a409f268a32bb84fe8245b184:1165464690583780769148915039868746986100671117651362090423186780814506459137:BUY",
     "time": 1797629163206,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x80932939c6f15c18b18c152d19c6037a74c5a55bf776017cbb37169b310f07b2",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0x173ebfdbcdf8100cc9927ebbd52edbbafbf5ce0c017dcaf9440d5695a87cd072:723449767392902179460438300983265649617887006919235004530636275270767607808:BUY",
+    "time": 1797631061320,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Missouri Tigers vs. Indiana Hoosiers: O/U 148.5",
+    "slug": "cbb-missr-ind-2026-12-18-total-148pt5",
+    "outcome": "Over",
+    "asset": "723449767392902179460438300983265649617887006919235004530636275270767607808",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x173ebfdbcdf8100cc9927ebbd52edbbafbf5ce0c017dcaf9440d5695a87cd072",
+    "reason": "not enough cash ($0.97) for $2.34"
   }
 ]
