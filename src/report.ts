@@ -38,3 +38,8 @@ const lines = [
 ];
 writeFileSync(join(DATA_DIR, "REPORT.md"), lines.join("\n"));
 console.log(`Report: equity ${usd(equity)}, P&L ${usd(equity - s.startingCash)}`);
+
+// Also refresh the spreadsheet-friendly bets file.
+import { writeBetsCsv } from "./bets.ts";
+const b = await writeBetsCsv();
+console.log(`bets.csv: ${b.rows} bets, P&L $${b.pnl.toFixed(2)}`);
