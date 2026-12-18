@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xfd4d15e472a2968717864de22ac817e626c8ba9cb6dbbe9895a37e093197fec8:764576189095608634091443593132957443148518448125690170105618307912657010688:SELL",
-    "time": 1797598924853,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
-    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
-    "title": "Bitcoin Up or Down - December 18, 8:00AM-8:05AM ET",
-    "slug": "btc-updown-5m-1797598800",
-    "outcome": "Up",
-    "asset": "764576189095608634091443593132957443148518448125690170105618307912657010688",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfd4d15e472a2968717864de22ac817e626c8ba9cb6dbbe9895a37e093197fec8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x75d69e01cff7a1e595846ac16762f78fc575dca5e3b0a594abe4e8f1a8693cfc:764576189095608634091443593132957443148518448125690170105618307912657010688:SELL",
     "time": 1797598924875,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xd38e744a91e654a8ec906b04504502d9cf40be878e6fbbb98d068820e75f0379",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x1834b9d0d8bb4093fdfe3401554d77053b5c346a3317d8090f4683d91e98e663:1035000128076140573463199953896051627427798250339495139050052406269249062144:BUY",
+    "time": 1797604180276,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 55m and 60m?",
+    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-55m-and-60m",
+    "outcome": "Yes",
+    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062144",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1834b9d0d8bb4093fdfe3401554d77053b5c346a3317d8090f4683d91e98e663",
+    "reason": "not enough cash ($0.97) for $1.69"
   }
 ]
