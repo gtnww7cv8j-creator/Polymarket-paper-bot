@@ -67,6 +67,7 @@ async function copySell(s: State, t: Trade, who?: Leader) {
   const remaining = await getTraderPositionSize(t.wallet, t.conditionId, t.asset);
   const fraction = remaining === null ? 1 : Math.min(1, t.size / (t.size + remaining));
   const shares = r4(pos.shares * fraction);
+  if (shares < 0.01) return appendTrade(entry(t, who, { reason: "trader sold a tiny slice; nothing to mirror" }));
   const price = (await getMidpoint(t.asset)) ?? t.price;
   const proceeds = r4(shares * price);
   const costOut = r4(pos.cost * (shares / pos.shares));
