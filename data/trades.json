@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xd00bfde7e9c81f51cc7cc597328780986c7b145ae68e6c9f07cbf94146f856d8:640311557319146575959473726081824725662510317604159711224598105843889602560:BUY",
-    "time": 1797619808347,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Colorado State Rams vs. Nevada Wolf Pack: O/U 148.5",
-    "slug": "cbb-colst-nevada-2026-12-18-total-148pt5",
-    "outcome": "Over",
-    "asset": "640311557319146575959473726081824725662510317604159711224598105843889602560",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd00bfde7e9c81f51cc7cc597328780986c7b145ae68e6c9f07cbf94146f856d8",
-    "reason": "not enough cash ($0.97) for $4.55"
-  },
-  {
     "id": "0xda107ed9af0cbf3087cb8098839a75acb96ae7d665d65a8e1c03508ea2b3dc34:856710902197452250974534385197400499249103795484122298699116694676730544129:SELL",
     "time": 1797619843738,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x93a1d252307af151d92311795e2fe606de136dabfe7527066649cab1e1bf3f7b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4f19d5a7384ba7355872364e09b5959336f75461306b9788169af9b0020e77c3:73100497143884453533320576239571852073382862619763954282998171011935359897635:BUY",
+    "time": 1797623256451,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will a Senate committee vote to subpoena Todd Blanche before 2028?",
+    "slug": "will-a-senate-committee-vote-to-subpoena-todd-blanche-before-2028",
+    "outcome": "Yes",
+    "asset": "73100497143884453533320576239571852073382862619763954282998171011935359897635",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4f19d5a7384ba7355872364e09b5959336f75461306b9788169af9b0020e77c3",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
