@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xf2001ed108f4e09a6ef37ab5cbb04a24aafad54c35e1408b44a59abfae77120f:622801799813220664015732017501392600437283836520815190515023503337589833729:BUY",
-    "time": 1797619561933,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Georgia State Panthers vs. Pittsburgh Panthers: O/U 149.5",
-    "slug": "cbb-gast-pitt-2026-12-18-total-149pt5",
-    "outcome": "Under",
-    "asset": "622801799813220664015732017501392600437283836520815190515023503337589833729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf2001ed108f4e09a6ef37ab5cbb04a24aafad54c35e1408b44a59abfae77120f",
-    "reason": "not enough cash ($0.97) for $4.34"
-  },
-  {
     "id": "0xf553ab50b0a0fef28da0d86f1738f0eab4617a818d827f052496f44b43e20c29:6726082937275861335472501232709305889918905646370766978498345561232945853032:BUY",
     "time": 1797619561937,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x1b38d46ce0ee96d21d930fe1f73bc486b95171730ede43de1b0159888fe176c6",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5f812d26001e5a2d9c2e232b235a1b9c9a26a46254ccdcd177478fdd882f7c66:1269842768690412046454872124618394387007840735453490096377221392509819683584:BUY",
+    "time": 1797622901613,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of England increase the Bank Rate by 25 bps at the April meeting?",
+    "slug": "will-the-bank-of-england-increase-the-bank-rate-by-25-bps-at-the-april-2027-meeting",
+    "outcome": "Yes",
+    "asset": "1269842768690412046454872124618394387007840735453490096377221392509819683584",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f812d26001e5a2d9c2e232b235a1b9c9a26a46254ccdcd177478fdd882f7c66",
+    "reason": "settles 2027-04-29, more than 14 days out"
   }
 ]
