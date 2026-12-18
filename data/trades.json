@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xee735d99f1b666356437320fe689a6728ca713d2c9403875844380b5cd48e433:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797620654455,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xee735d99f1b666356437320fe689a6728ca713d2c9403875844380b5cd48e433",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x313c9d0c9e836d5bca95112e8c6c466142b929ceff540a881e4e2ca3bf0b5b0f:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797620654459,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x3823781a46c2a53c0e83f6ee4f0e3e1ec2e9c503448e7bf69040629e75c40369",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0x9fa0cb31f9c6099424f43346e8aa84ad1d7b9a834d9d1cbd7fb8891db5c1e6bb:550240555675287453618044124734291473230232282944125720929969985798539313153:BUY",
+    "time": 1797623960355,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Philadelphia Flyers (-1.5)",
+    "slug": "nhl-det-phi-2026-12-18-spread-home-1pt5",
+    "outcome": "Detroit Red Wings",
+    "asset": "550240555675287453618044124734291473230232282944125720929969985798539313153",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9fa0cb31f9c6099424f43346e8aa84ad1d7b9a834d9d1cbd7fb8891db5c1e6bb",
+    "reason": "not enough cash ($0.97) for $19.22"
   }
 ]
