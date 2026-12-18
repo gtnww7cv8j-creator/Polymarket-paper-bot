@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x182bd11ffa5732ed4597cdba4de4046f5f9159de9032f3f3063bb6daf214c5ce:807160326235532529125186764950167087595185730904572078241495546223174615041:SELL",
-    "time": 1797619738398,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 18, 1:45PM-1:50PM ET",
-    "slug": "btc-updown-5m-1797619500",
-    "outcome": "Down",
-    "asset": "807160326235532529125186764950167087595185730904572078241495546223174615041",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x182bd11ffa5732ed4597cdba4de4046f5f9159de9032f3f3063bb6daf214c5ce",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x3e5bf58e621b573becd2bd1cae0bbbfe00f51aa230bab9ebb397d50cd3352cbf:494327259671640918763934442163290068247157475413298071791859335332584488961:BUY",
     "time": 1797619773042,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x93e68624ee3c686d15d193b6b00db6f216dc3bd2295562bc61b14fbb2d86e0a0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd8dce80f8a3c5aec86c3080a67623908be4d74c47dedd64f072e9c98151c240f:92257849184086958640258752047513730331726639499470928228218028686012477169827:BUY",
+    "time": 1797623079556,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Maurice Vunobolki win the 2027 Adamawa State gubernatorial election?",
+    "slug": "will-maurice-vunobolki-win-the-2027-adamawa-state-gubernatorial-election",
+    "outcome": "No",
+    "asset": "92257849184086958640258752047513730331726639499470928228218028686012477169827",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd8dce80f8a3c5aec86c3080a67623908be4d74c47dedd64f072e9c98151c240f",
+    "reason": "settles 2027-02-07, more than 14 days out"
   }
 ]
