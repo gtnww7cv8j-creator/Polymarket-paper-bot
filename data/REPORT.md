@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 23:08:07 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 23:09:09 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $200.89 | **$100.89** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $204.32 | **$104.32** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Fri, 18 Dec 2026 23:08:07 GMT · paper money only_
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.48 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $14.11 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.06 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $7.49 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $10.91 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.21 | xtxpleasecallme |
 | Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $10.50 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
@@ -34,7 +34,7 @@ _Updated Fri, 18 Dec 2026 23:08:07 GMT · paper money only_
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.01 | xtxpleasecallme |
 | Will Russia target Kyiv on December 18, 2026? | No | $1.00 | $0.87 | xtxpleasecallme |
-| Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.10 | xtxpleasecallme |
+| Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.11 | xtxpleasecallme |
 | Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.99 | xtxpleasecallme |
 
 ## Latest trades
