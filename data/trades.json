@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xaf3f001c9e2624f8019ff7cdcb02443fa4147b7b74c5eec52e9719fe33c29508:832346508250371189156919199780570125272944477722776372053849884380096364544:BUY",
-    "time": 1797614503274,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "UD Logrones vs. Real Union de Irun: O/U 2.5",
-    "slug": "es3-udl-udi-2026-12-18-total-2pt5",
-    "outcome": "Over",
-    "asset": "832346508250371189156919199780570125272944477722776372053849884380096364544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf3f001c9e2624f8019ff7cdcb02443fa4147b7b74c5eec52e9719fe33c29508",
-    "reason": "not enough cash ($0.97) for $1"
-  },
-  {
     "id": "0x1017390f12ba9dc61fd6faa28a2fac00783967c9ae5f14cf7d90d3fc014ac48e:763912257293830590184204880591336846118751987199210671428789012707158261760:BUY",
     "time": 1797614503281,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xeb8eb01c9fa2e5daa58c39bad08c1f2cb52dd939ac2880d9192baf11589d85ca",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x2be2dc528b256f73f1cf2be6b055be1b91157a545798c639c1829cd2971276cb:832346508250371189156919199780570125272944477722776372053849884380096364544:BUY",
+    "time": 1797617385983,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "UD Logrones vs. Real Union de Irun: O/U 2.5",
+    "slug": "es3-udl-udi-2026-12-18-total-2pt5",
+    "outcome": "Over",
+    "asset": "832346508250371189156919199780570125272944477722776372053849884380096364544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2be2dc528b256f73f1cf2be6b055be1b91157a545798c639c1829cd2971276cb",
+    "reason": "not enough cash ($0.97) for $1"
   }
 ]
