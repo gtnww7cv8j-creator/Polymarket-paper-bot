@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Fri, 18 Dec 2026 15:54:21 GMT · paper money only_
+_Updated Fri, 18 Dec 2026 15:55:23 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $187.10 | **$87.10** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $187.24 | **$87.24** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.92 | xtxpleasecallme |
+| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $36.94 | xtxpleasecallme |
 | Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $19.00 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.76 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $17.24 | xtxpleasecallme |
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $16.95 | xtxpleasecallme |
 | Magic vs. Nets: O/U 215.5 | Over | $16.44 | $14.61 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $13.78 | xtxpleasecallme |
-| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.86 | xtxpleasecallme |
+| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.48 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $5.38 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $5.10 | xtxpleasecallme |
