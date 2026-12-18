@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xacdf5e922bfc1debce219c751092806e745ff76eb9bf359888a751091d43e4f1:735123989312165151774841054113536356850711846624545551592395506753512407040:SELL",
-    "time": 1797599113997,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 8:05AM-8:10AM ET",
-    "slug": "btc-updown-5m-1797599100",
-    "outcome": "Up",
-    "asset": "735123989312165151774841054113536356850711846624545551592395506753512407040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xacdf5e922bfc1debce219c751092806e745ff76eb9bf359888a751091d43e4f1",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb4ae1862195c5042dfee612b4c48ac6668b67db8d1f1872c7403d7472123e172:735123989312165151774841054113536356850711846624545551592395506753512407040:SELL",
     "time": 1797599114070,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xc71f2a12a1c6c18bdefe68fda09c02d12c7ec712a16dc103fc74a63587d1cc91",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xeafb9d69c535779d1ebeb44da6861292e219cc8e15dc4e4ee27d0da8c4fab879:45709838075687090363466705736022426023159925004431727544013813424794430710875:BUY",
+    "time": 1797604426673,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "45709838075687090363466705736022426023159925004431727544013813424794430710875",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeafb9d69c535779d1ebeb44da6861292e219cc8e15dc4e4ee27d0da8c4fab879",
+    "reason": "not enough cash ($0.97) for $12.01"
   }
 ]
