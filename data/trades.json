@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x313c9d0c9e836d5bca95112e8c6c466142b929ceff540a881e4e2ca3bf0b5b0f:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797620654459,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x313c9d0c9e836d5bca95112e8c6c466142b929ceff540a881e4e2ca3bf0b5b0f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9129acbfada117a6a835672ed691164317802e0af59a68d8a700c190199a49ae:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797620654462,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x9fa0cb31f9c6099424f43346e8aa84ad1d7b9a834d9d1cbd7fb8891db5c1e6bb",
     "reason": "not enough cash ($0.97) for $19.22"
+  },
+  {
+    "id": "0xcaed0dfeae80008136d76b94aecb416da7f6d3910d29f54f826b74335e6c9791:597683358234748208648156489378510763218777628652439096731444850381146816512:BUY",
+    "time": 1797624030814,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine major prisoner exchange by December 23, 2026?",
+    "slug": "russia-x-ukraine-major-prisoner-exchange-by-december-23-2026-20261216",
+    "outcome": "Yes",
+    "asset": "597683358234748208648156489378510763218777628652439096731444850381146816512",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcaed0dfeae80008136d76b94aecb416da7f6d3910d29f54f826b74335e6c9791",
+    "reason": "not enough cash ($0.97) for $1"
   }
 ]
