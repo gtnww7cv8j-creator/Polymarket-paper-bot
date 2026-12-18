@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x71e929208c5ecc42de8201ebaf1fea466ca6382cf451dfcb3dfe113a21025267:48082688440343630843191030124691162594328722259873123294438311881467666262063:BUY",
-    "time": 1797605447192,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Shang-Chi die in Avengers: Doomsday?",
-    "slug": "will-shang-chi-die-in-avengers-doomsday-20260701214259196",
-    "outcome": "No",
-    "asset": "48082688440343630843191030124691162594328722259873123294438311881467666262063",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x71e929208c5ecc42de8201ebaf1fea466ca6382cf451dfcb3dfe113a21025267",
-    "reason": "not enough cash ($0.97) for $7.64"
-  },
-  {
     "id": "0x7bef353087e21f7c6f7c07b3e794b7ffda20d13a7f5a459b0c58af32d70de5f4:115610658704481412786383741671334209798428389232976536294064363000897999901605:BUY",
     "time": 1797605481534,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x0b9f57f8bcd12d021a7602d4d953d8d09623c0835d1a4f769a32382b4471cd4f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xbe346221c69c2a9d4a3fc9f2348a534d652137073da2b663e4e09aeaf6b939e8:1321390016152865091959168854083788617895505008417231987741742558463362336257:BUY",
+    "time": 1797611625829,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Little Nightmares VR: Altered Echoes\" win VR Game of the Year at the 2026 Steam Awards?",
+    "slug": "will-little-nightmares-vr-altered-echoes-win-vr-game-of-the-year-steam-awards-20270102",
+    "outcome": "No",
+    "asset": "1321390016152865091959168854083788617895505008417231987741742558463362336257",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbe346221c69c2a9d4a3fc9f2348a534d652137073da2b663e4e09aeaf6b939e8",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
