@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xe7ebb70568351b6128501934cbb124e63f517c3a401a298161f9fba7cc18226e:33113891515024296448337526384249777656709832781750182389833125934346779976949:BUY",
-    "time": 1797612820893,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Katie Britt be the 2028 Republican Vice-Presidential nominee?",
-    "slug": "will-katie-britt-be-the-2028-republican-vice-presidential-nominee",
-    "outcome": "Yes",
-    "asset": "33113891515024296448337526384249777656709832781750182389833125934346779976949",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe7ebb70568351b6128501934cbb124e63f517c3a401a298161f9fba7cc18226e",
-    "reason": "settles 2028-11-08, more than 14 days out"
-  },
-  {
     "id": "0x7fc9a969c82ac6d47ae8584767390eeb1895d9ebcd15f0c88bc34a57345863a6:58958026272925465502756909652462416870904348509486730846825715531438131685488:BUY",
     "time": 1797612820912,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xec2f5a053aaf79a8f3ca476f26f9a45587f4251e2c79712a9da7e75d3370aeda",
     "reason": "not enough cash ($0.97) for $20.37"
+  },
+  {
+    "id": "0x12a5bcb3e070d5f0f13818fa6eaf0c426716057e1cf92d6b5ac68178cd085b9a:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
+    "time": 1797616089080,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Will Frosinone Calcio win on 2026-12-18?",
+    "slug": "sea-fro-laz-2026-12-18-fro",
+    "outcome": "Yes",
+    "asset": "961933737731975647955948430574224928470622656795811941797251443444533952512",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x12a5bcb3e070d5f0f13818fa6eaf0c426716057e1cf92d6b5ac68178cd085b9a",
+    "reason": "not enough cash ($0.97) for $20.34"
   }
 ]
