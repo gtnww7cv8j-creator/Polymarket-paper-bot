@@ -1,0 +1,25 @@
+// All settings can be overridden with environment variables.
+const num = (name: string, def: number): number => {
+  const v = process.env[name];
+  return v !== undefined && v !== "" && !Number.isNaN(Number(v)) ? Number(v) : def;
+};
+
+export const config = {
+  // "paper" only. Live trading is deliberately not wired up yet.
+  mode: (process.env.MODE ?? "paper").toLowerCase(),
+  topTraders: num("TOP_TRADERS", 20),        // follow the top N traders
+  leaderboardPeriod: process.env.LEADERBOARD_PERIOD ?? "WEEK", // DAY | WEEK | MONTH | ALL
+  tradeUsd: num("TRADE_USD", 5),              // base stake for a trader's typical-size bet
+  minStakeUsd: num("MIN_STAKE_USD", 1),       // Polymarket's practical minimum order
+  maxStakeUsd: num("MAX_STAKE_USD", 25),      // never bet more than this on one copy
+  maxStakePct: num("MAX_STAKE_PCT", 0.1),     // ...or more than this share of our equity
+  startingCash: num("STARTING_CASH", 100),    // paper bankroll
+  pollMs: num("POLL_MS", 30_000),             // how often to check traders
+  maxTradeAgeSec: num("MAX_TRADE_AGE_SEC", 600), // ignore trades older than this when first seen
+  maxDaysToSettle: num("MAX_DAYS_TO_SETTLE", 14), // only copy bets on markets that settle within this many days
+  minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
+  maxPrice: num("MAX_PRICE", 0.98),
+  dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",
+  clobApi: process.env.CLOB_API ?? "https://clob.polymarket.com",
+  gammaApi: process.env.GAMMA_API ?? "https://gamma-api.polymarket.com",
+};

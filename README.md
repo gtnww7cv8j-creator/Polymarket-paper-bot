@@ -1,0 +1,58 @@
+# Polymarket copy bot (paper trading)
+
+Built from the video **"Full Polymarket Bot Build | Claude Code Tutorial"** (Sharbel A., April 2026,
+https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one big difference:
+**it trades with fake money.** No wallet, keys, or deposit needed.
+
+## What it does (matches the video)
+- Pulls Polymarket's leaderboard, keeps traders with volume > 0, and follows the **top 20 by this week's P&L**.
+- Polls each trader's recent trades **every 30 seconds**.
+- New **buy** → copies it, sized like the trader: a bet that is 3x their usual size gets 3x our $5 base stake.
+  Stakes stay between $1 and $25 and never exceed 10% of the paper account. (The video used a flat $5.)
+- New **sell** → sells the same *fraction* of our position that the trader sold of theirs. Sells with no matching position are skipped.
+- Logs every trade (filled, skipped, failed) to `data/trades.json`. One bad trade never stops the loop.
+- **Auto-redeems** positions when their market resolves (paper payout of $1 or $0 per share).
+- Separate **dashboard** with total P&L, win rate, winners/losers, trade counts, the trade log, and a Start/Stop button. Refreshes every 5 seconds.
+
+## Differences from the video
+- The video uses the sponsor's **Bullpen CLI** with a real ~$99 account. This version reads Polymarket's own public APIs
+  directly (no sign-up), and simulates fills at the current midpoint price.
+- Paper bankroll starts at **$100**. Change it with `STARTING_CASH`.
+- Skips trades older than 10 minutes when first seen, and outcomes priced below 2¢ or above 98¢.
+- **Live trading is not wired up.** `MODE=live` refuses to run.
+
+## Running on GitHub (Mac can be off)
+`.github/workflows/paper-bot.yml` runs the bot on GitHub's servers in ~6-hour shifts, checking traders every 30 seconds.
+Every 10 minutes it commits the paper account to `data/` and a readable summary to **[data/REPORT.md](data/REPORT.md)**.
+To start it by hand: Actions tab → paper-bot → Run workflow. To stop it: Actions tab → paper-bot → ⋯ → Disable workflow.
+
+## Run it locally (Node 22.18+ — no `npm install` needed)
+```bash
+cd polymarket-bot
+npm run leaders      # see who it would follow right now
+npm run dashboard    # open http://localhost:3000 and press "Start bot"
+# or run the bot directly in a terminal:
+npm run bot
+npm run reset        # wipe the paper account and start over
+```
+
+## Settings (environment variables)
+| Variable | Default | Meaning |
+|---|---|---|
+| `TOP_TRADERS` | 20 | How many leaders to follow |
+| `LEADERBOARD_PERIOD` | WEEK | DAY, WEEK, MONTH or ALL (ALL counts realized P&L only) |
+| `TRADE_USD` | 5 | Base stake for a trader's typical-size bet |
+| `MIN_STAKE_USD` / `MAX_STAKE_USD` | 1 / 25 | Stake limits per copy |
+| `MAX_STAKE_PCT` | 0.1 | Max share of equity per copy |
+| `STARTING_CASH` | 100 | Paper bankroll (applies after `npm run reset`) |
+| `POLL_MS` | 30000 | Poll interval |
+| `MAX_TRADE_AGE_SEC` | 600 | Ignore trades older than this |
+| `MAX_DAYS_TO_SETTLE` | 14 | Only copy bets on markets that settle within this many days |
+| `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
+
+Example: `TRADE_USD=10 TOP_TRADERS=5 npm run bot`
+
+## Caveats
+Copy-trading lags the leader by up to a poll interval, and paper fills ignore slippage, fees and order-book depth,
+so paper results will look better than live ones. The video's own run was 3 wins / 5 losses over a few hours.
+Not financial advice.

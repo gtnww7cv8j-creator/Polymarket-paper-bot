@@ -1,0 +1,39 @@
+# Runs the PAPER-trading copy bot on GitHub's servers, so your Mac can be off.
+# No secrets, no wallet, no real orders. Every ~10 minutes it saves the paper
+# account (data/) and a readable report (data/REPORT.md) back into this repo.
+name: paper-bot
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # start a new ~6-hour shift every 6 hours (GitHub may start it a little late)
+  workflow_dispatch: {}      # "Run workflow" button for starting it by hand
+
+permissions:
+  contents: write            # only to commit the paper results back
+
+concurrency:
+  group: paper-bot
+  cancel-in-progress: false  # never run two bots at once
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      MODE: paper
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Trade on paper in 10-minute chunks, saving after each
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          for i in $(seq 1 33); do
+            timeout --signal=TERM 600 node src/bot.ts || true   # bot saves state when stopped
+            node src/report.ts
+            git add data
+            git commit -qm "paper bot: $(date -u +%Y-%m-%dT%H:%MZ)" || true
+            git pull -q --rebase && git push -q || echo "push failed, will retry next chunk"
+          done

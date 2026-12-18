@@ -1,0 +1,150 @@
+// Copy-trading bot (paper mode): follows the top Polymarket traders by P&L and
+// mirrors their trades with a fixed stake, the way the tutorial video does.
+import { config } from "./config.ts";
+import { getEndDate, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
+import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
+
+if (config.mode !== "paper") {
+  console.error(`MODE=${config.mode} is not supported. This bot only paper-trades; live trading has not been set up.`);
+  process.exit(1);
+}
+
+const once = process.argv.includes("--once");
+let running = true;
+const stop = () => { running = false; console.log("Stopping after this cycle…"); };
+process.on("SIGINT", stop); process.on("SIGTERM", stop);
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const r4 = (n: number) => Math.round(n * 1e4) / 1e4;
+
+function entry(t: Trade, who: Leader | undefined, p: Partial<LogEntry>): LogEntry {
+  return { id: `${t.txHash}:${t.asset}:${t.side}`, time: Date.now(), status: "SKIPPED", side: t.side,
+    trader: t.wallet, traderName: who?.name ?? "", title: t.title, slug: t.slug, outcome: t.outcome,
+    asset: t.asset, price: null, shares: 0, usd: 0, pnl: null, sourceTx: t.txHash, ...p };
+}
+
+async function refreshLeaders(s: State) {
+  const leaders = (await getLeaders(50)).filter((l) => l.volume > 0).sort((a, b) => b.pnl - a.pnl).slice(0, config.topTraders);
+  if (!leaders.length) throw new Error("Leaderboard came back empty");
+  s.followed = leaders;
+  console.log(`Following top ${leaders.length} traders (${config.leaderboardPeriod} P&L):`);
+  for (const l of leaders) console.log(`  #${l.rank} ${l.name || l.wallet}  pnl $${l.pnl.toFixed(0)}  vol ${l.volume.toFixed(0)} sh`);
+}
+
+// Size like the pro: a bet twice as big as their usual one gets twice our base stake.
+function stakeFor(s: State, t: Trade, typicalUsd: number): { usd: number; note: string } {
+  const conviction = typicalUsd > 0 ? t.usdcSize / typicalUsd : 1;
+  const equity = s.cash + Object.values(s.positions).reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
+  const cap = Math.min(config.maxStakeUsd, equity * config.maxStakePct);
+  const usd = Math.round(Math.max(config.minStakeUsd, Math.min(cap, config.tradeUsd * conviction)) * 100) / 100;
+  return { usd, note: `trader bet $${t.usdcSize.toFixed(0)} vs usual $${typicalUsd.toFixed(0)} (${conviction.toFixed(1)}x)` };
+}
+
+const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
+
+async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
+  const end = await getEndDate(t.conditionId);
+  if (!end || end - Date.now() > config.maxDaysToSettle * 864e5)
+    return appendTrade(entry(t, who, { reason: end ? `settles ${new Date(end).toISOString().slice(0, 10)}, more than ${config.maxDaysToSettle} days out` : "no settle date" }));
+  if (t.price < config.minPrice || t.price > config.maxPrice)
+    return appendTrade(entry(t, who, { reason: `price ${t.price} outside ${config.minPrice}-${config.maxPrice}` }));
+  const { usd: stake, note } = stakeFor(s, t, typicalUsd);
+  if (s.cash < stake)
+    return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
+  const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
+  const shares = r4(stake / price);
+  const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
+    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price };
+  pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + stake); pos.lastPrice = price;
+  s.positions[t.asset] = pos;
+  s.cash = r4(s.cash - stake);
+  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: stake, reason: note }));
+}
+
+async function copySell(s: State, t: Trade, who?: Leader) {
+  const pos = s.positions[t.asset];
+  if (!pos || pos.shares <= 0) return appendTrade(entry(t, who, { reason: "no matching position to sell" }));
+  // Sell the same fraction of our position as the trader sold of theirs.
+  const remaining = await getTraderPositionSize(t.wallet, t.conditionId, t.asset);
+  const fraction = remaining === null ? 1 : Math.min(1, t.size / (t.size + remaining));
+  const shares = r4(pos.shares * fraction);
+  const price = (await getMidpoint(t.asset)) ?? t.price;
+  const proceeds = r4(shares * price);
+  const costOut = r4(pos.cost * (shares / pos.shares));
+  const pnl = r4(proceeds - costOut);
+  pos.shares = r4(pos.shares - shares); pos.cost = r4(pos.cost - costOut); pos.lastPrice = price;
+  if (pos.shares <= 1e-6) delete s.positions[t.asset];
+  s.cash = r4(s.cash + proceeds); s.realizedPnl = r4(s.realizedPnl + pnl);
+  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: proceeds, pnl, reason: `sold ${(fraction * 100).toFixed(0)}% (mirrors trader)` }));
+}
+
+// Mark positions to market and auto-redeem any that have resolved.
+async function markAndRedeem(s: State) {
+  for (const pos of Object.values(s.positions)) {
+    const res = await getResolution(pos.conditionId, pos.asset);
+    if (res.closed && res.value !== null && (res.value === 0 || res.value === 1)) {
+      const payout = r4(pos.shares * res.value), pnl = r4(payout - pos.cost);
+      s.cash = r4(s.cash + payout); s.realizedPnl = r4(s.realizedPnl + pnl);
+      delete s.positions[pos.asset];
+      appendTrade({ id: `redeem:${pos.asset}`, time: Date.now(), status: "REDEEMED", side: "REDEEM", trader: pos.copiedFrom,
+        traderName: s.followed.find((l) => l.wallet === pos.copiedFrom)?.name ?? "", title: pos.title, slug: pos.slug,
+        outcome: pos.outcome, asset: pos.asset, price: res.value, shares: pos.shares, usd: payout, pnl,
+        reason: res.value === 1 ? "market resolved: won" : "market resolved: lost" });
+      continue;
+    }
+    pos.lastPrice = (await getMidpoint(pos.asset)) ?? res.value ?? pos.lastPrice;
+  }
+}
+
+async function cycle(s: State) {
+  const nowSec = Math.floor(Date.now() / 1000);
+  for (const leader of s.followed) {
+    try {
+      const trades = (await getTrades(leader.wallet)).sort((a, b) => a.timestamp - b.timestamp);
+      const typicalUsd = median(trades.filter((t) => t.side === "BUY").map((t) => t.usdcSize));
+      const last = s.lastSeen[leader.wallet];
+      if (last === undefined) {
+        // First time we see this trader: remember where they are, don't copy history.
+        s.lastSeen[leader.wallet] = trades.at(-1)?.timestamp ?? nowSec;
+        trades.forEach((t) => s.seenTx.push(`${t.txHash}:${t.asset}:${t.side}`));
+        continue;
+      }
+      for (const t of trades) {
+        const key = `${t.txHash}:${t.asset}:${t.side}`;
+        if (t.timestamp < last || s.seenTx.includes(key)) continue;
+        s.seenTx.push(key);
+        s.lastSeen[leader.wallet] = Math.max(s.lastSeen[leader.wallet], t.timestamp);
+        try {
+          if (nowSec - t.timestamp > config.maxTradeAgeSec) { appendTrade(entry(t, leader, { reason: "trade too old to copy" })); continue; }
+          if (t.side === "BUY") await copyBuy(s, t, leader, typicalUsd); else await copySell(s, t, leader);
+        } catch (err) {
+          appendTrade(entry(t, leader, { status: "FAILED", reason: String((err as Error).message ?? err) }));
+        }
+        saveState(s);
+      }
+    } catch (err) {
+      console.error(`Could not read trades for ${leader.name || leader.wallet}: ${(err as Error).message}`);
+    }
+  }
+  try { await markAndRedeem(s); } catch (err) { console.error(`Mark/redeem failed: ${(err as Error).message}`); }
+  saveState(s);
+}
+
+async function main() {
+  const s = loadState();
+  console.log(`Polymarket copy bot — PAPER mode, base $${config.tradeUsd}/trade ($${config.minStakeUsd}-$${config.maxStakeUsd}, scaled to trader conviction), polling every ${config.pollMs / 1000}s, cash $${s.cash.toFixed(2)}`);
+  await refreshLeaders(s);
+  saveState(s);
+  let n = 0;
+  while (running) {
+    await cycle(s); n++;
+    const open = Object.values(s.positions);
+    const value = open.reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
+    console.log(`[cycle ${n}] cash $${s.cash.toFixed(2)} | open ${open.length} worth $${value.toFixed(2)} | realized $${s.realizedPnl.toFixed(2)}`);
+    if (once) break;
+    if (n % 120 === 0) await refreshLeaders(s).catch((e) => console.error(`Leaderboard refresh failed: ${e.message}`)); // ~hourly
+    for (let w = 0; running && w < config.pollMs; w += 1000) await sleep(1000);
+  }
+  saveState(s);
+}
+
+main().catch((err) => { console.error(err); process.exit(1); });

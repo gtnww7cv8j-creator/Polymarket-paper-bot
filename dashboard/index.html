@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polymarket copy bot (paper)</title>
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#262b36;--text:#e6e8ee;--mute:#8b93a7;--up:#3fb950;--down:#f85149;--accent:#4c8dff}
+  *{box-sizing:border-box}body{margin:0;font:14px/1.4 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--text)}
+  header{display:flex;align-items:center;gap:12px;padding:16px 24px;border-bottom:1px solid var(--line)}
+  h1{font-size:16px;margin:0;flex:1}.pill{font-size:12px;padding:3px 8px;border-radius:99px;background:#2a2f3a;color:var(--mute)}
+  .pill.on{background:#123d22;color:var(--up)}button{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-weight:600;cursor:pointer}
+  button.stop{background:var(--down)}main{padding:20px 24px;display:grid;gap:16px}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .tile,.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+  .tile .k{color:var(--mute);font-size:12px}.tile .v{font-size:22px;font-weight:600;margin-top:4px;font-variant-numeric:tabular-nums}
+  .up{color:var(--up)}.down{color:var(--down)}h2{font-size:13px;margin:0 0 10px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+  table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  td.t{white-space:normal;max-width:380px}th{color:var(--mute);font-weight:500}.num{text-align:right;font-variant-numeric:tabular-nums}
+  pre{margin:0;max-height:220px;overflow:auto;font-size:12px;color:var(--mute)}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:900px){.two{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Polymarket copy bot</h1><span class="pill">PAPER</span><span id="status" class="pill">stopped</span><button id="toggle">Start bot</button></header>
+<main>
+  <div class="tiles" id="tiles"></div>
+  <div class="two">
+    <div class="card"><h2>Open positions</h2><table id="pos"></table></div>
+    <div class="card"><h2>Following</h2><table id="lead"></table></div>
+  </div>
+  <div class="card"><h2>Trade log</h2><table id="log"></table></div>
+  <div class="card"><h2>Bot output</h2><pre id="out"></pre></div>
+</main>
+<script>
+const $=id=>document.getElementById(id), usd=n=>(n<0?"-$":"$")+Math.abs(n).toFixed(2), cls=n=>n>0?"up":n<0?"down":"";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let running=false;
+async function load(){
+  const s=await (await fetch("/api/stats")).json(); running=s.running;
+  $("status").textContent=running?"running":"stopped"; $("status").className="pill"+(running?" on":"");
+  $("toggle").textContent=running?"Stop bot":"Start bot"; $("toggle").className=running?"stop":"";
+  const tiles=[["Total P&L",usd(s.totalPnl),cls(s.totalPnl)],["Equity",usd(s.equity)],["Cash",usd(s.cash)],
+    ["Realized",usd(s.realizedPnl),cls(s.realizedPnl)],["Unrealized",usd(s.unrealizedPnl),cls(s.unrealizedPnl)],
+    ["Win rate",s.winRate==null?"–":(s.winRate*100).toFixed(0)+"%"],["Winners / losers",s.winners+" / "+s.losers],
+    ["Filled",s.counts.filled],["Skipped",s.counts.skipped],["Failed",s.counts.failed],["Redeemed",s.counts.redeemed]];
+  $("tiles").innerHTML=tiles.map(([k,v,c])=>`<div class="tile"><div class="k">${k}</div><div class="v ${c||""}">${v}</div></div>`).join("");
+  $("pos").innerHTML="<tr><th>Market</th><th>Outcome</th><th class=num>Shares</th><th class=num>Cost</th><th class=num>Value</th></tr>"+
+    s.positions.map(p=>{const v=p.shares*(p.lastPrice??0);return `<tr><td class=t>${esc(p.title)}</td><td>${esc(p.outcome)}</td><td class=num>${p.shares.toFixed(2)}</td><td class=num>${usd(p.cost)}</td><td class="num ${cls(v-p.cost)}">${usd(v)}</td></tr>`}).join("");
+  $("lead").innerHTML="<tr><th>#</th><th>Trader</th><th class=num>P&L</th><th class=num>Volume (shares)</th></tr>"+
+    s.followed.map(l=>`<tr><td>${l.rank}</td><td>${esc(l.name||l.wallet.slice(0,10))}</td><td class=num>${usd(l.pnl)}</td><td class=num>${Math.round(l.volume).toLocaleString()}</td></tr>`).join("");
+  $("log").innerHTML="<tr><th>Time</th><th>Status</th><th>Side</th><th>Market</th><th>Outcome</th><th class=num>Price</th><th class=num>$</th><th class=num>P&L</th><th>Note</th></tr>"+
+    s.trades.map(t=>`<tr><td>${new Date(t.time).toLocaleTimeString()}</td><td>${t.status}</td><td>${t.side}</td><td class=t>${esc(t.title)}</td><td>${esc(t.outcome)}</td><td class=num>${t.price==null?"–":(+t.price).toFixed(3)}</td><td class=num>${usd(t.usd)}</td><td class="num ${cls(t.pnl??0)}">${t.pnl==null?"":usd(t.pnl)}</td><td class=t>${esc(t.reason||"")} <span style="color:var(--mute)">${esc(t.traderName)}</span></td></tr>`).join("");
+  $("out").textContent=s.log;
+}
+$("toggle").onclick=async()=>{await fetch(running?"/api/stop":"/api/start",{method:"POST"});setTimeout(load,800)};
+load(); setInterval(load,5000);
+</script></body></html>

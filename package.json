@@ -1,0 +1,15 @@
+{
+  "name": "polymarket-copy-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Paper-trading Polymarket copy bot, after the 'Full Polymarket Bot Build | Claude Code Tutorial' video",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "bot": "node src/bot.ts",
+    "once": "node src/bot.ts --once",
+    "leaders": "node src/leaders.ts",
+    "dashboard": "node dashboard/server.ts",
+    "reset": "node src/reset.ts"
+  }
+}
