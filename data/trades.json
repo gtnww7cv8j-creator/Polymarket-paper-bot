@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x0f255c009c64c6eaec87aed0250d07462260e5d39b2adf1763c44e8539093a4a:464658481262118150843562710257042158471345054512951997813066236731351629825:SELL",
-    "time": 1797629169450,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 4:10PM-4:15PM ET",
-    "slug": "btc-updown-5m-1797628200",
-    "outcome": "Down",
-    "asset": "464658481262118150843562710257042158471345054512951997813066236731351629825",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f255c009c64c6eaec87aed0250d07462260e5d39b2adf1763c44e8539093a4a",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x253b9a67ac4fded6e23e24d336d1db124c55c5174de43549e355f002d3ec9362:867749329278478564565043546640219153993374694994133714033601986814753636352:SELL",
     "time": 1797629169452,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xbc84b9472c3f6524432107ec2155f02b745d30a26aa0171c25abd9db5a65c3aa",
     "reason": "settles 2027-01-27, more than 14 days out"
+  },
+  {
+    "id": "0x17324119b3a5c0b3238b9ee230155b303ba9c1c0e0341d2a987dc9fd9ac35d25:1070721364835522778362550028406366259865190127183314563520668899685506746112:BUY",
+    "time": 1797633557319,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sara Rodriguez be the 2028 Democratic nominee for Senate in Wisconsin?",
+    "slug": "will-sara-rodriguez-be-the-2028-democratic-nominee-for-senate-in-wisconsin",
+    "outcome": "Yes",
+    "asset": "1070721364835522778362550028406366259865190127183314563520668899685506746112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x17324119b3a5c0b3238b9ee230155b303ba9c1c0e0341d2a987dc9fd9ac35d25",
+    "reason": "settles 2028-08-09, more than 14 days out"
   }
 ]
