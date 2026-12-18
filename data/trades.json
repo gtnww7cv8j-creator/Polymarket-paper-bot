@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x70084ee7ed888c1046bb7e660a5695ef0d066b610e2f953af7f41ea4f746189d:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
-    "time": 1797618895265,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Frosinone Calcio win on 2026-12-18?",
-    "slug": "sea-fro-laz-2026-12-18-fro",
-    "outcome": "Yes",
-    "asset": "961933737731975647955948430574224928470622656795811941797251443444533952512",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x70084ee7ed888c1046bb7e660a5695ef0d066b610e2f953af7f41ea4f746189d",
-    "reason": "not enough cash ($0.97) for $1.63"
-  },
-  {
     "id": "0xccc4ca11c47d11eb10f25dbd9cc6843d40016129acfdb52e7b5a233c6d1cc38b:961933737731975647955948430574224928470622656795811941797251443444533952512:BUY",
     "time": 1797618895268,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x4366523ee364c966f44c073096a72caa3cd11e6da792fe445dfb41831320956f",
     "reason": "not enough cash ($0.97) for $21.02"
+  },
+  {
+    "id": "0x2c02bb7101d24732f05e1790c6535573c57d70c748d3e6cca85fcdf07a74ee38:543542701657969706484298704962369827286851038666517741436539696984635736064:SELL",
+    "time": 1797621638785,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 18, 2:20PM-2:25PM ET",
+    "slug": "btc-updown-5m-1797621600",
+    "outcome": "Up",
+    "asset": "543542701657969706484298704962369827286851038666517741436539696984635736064",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c02bb7101d24732f05e1790c6535573c57d70c748d3e6cca85fcdf07a74ee38",
+    "reason": "no matching position to sell"
   }
 ]
