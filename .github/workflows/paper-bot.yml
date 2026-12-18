@@ -1,5 +1,5 @@
 # Runs the PAPER-trading copy bot on GitHub's servers, so your Mac can be off.
-# No secrets, no wallet, no real orders. Every ~10 minutes it saves the paper
+# No secrets, no wallet, no real orders. Every minute it saves the paper
 # account (data/) and a readable report (data/REPORT.md) back into this repo.
 name: paper-bot
 
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 358
     env:
       MODE: paper
     steps:
@@ -26,14 +26,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-      - name: Trade on paper in 10-minute chunks, saving after each
+      - name: Trade on paper, saving results every minute
         run: |
           git config user.name "paper-bot"
           git config user.email "paper-bot@users.noreply.github.com"
-          for i in $(seq 1 33); do
-            timeout --signal=TERM 600 node src/bot.ts || true   # bot saves state when stopped
-            node src/report.ts
+          # The bot runs for the whole shift; it stops cleanly (saving state) when the time is up.
+          timeout --signal=TERM 345m node src/bot.ts > bot.log 2>&1 &
+          BOT=$!
+          save() {
+            node src/report.ts >/dev/null 2>&1 || echo "report failed"
             git add data
             git commit -qm "paper bot: $(date -u +%Y-%m-%dT%H:%MZ)" || true
-            git pull -q --rebase && git push -q || echo "push failed, will retry next chunk"
+            git pull -q --rebase --autostash && git push -q || echo "push failed, will retry"
+          }
+          while kill -0 $BOT 2>/dev/null; do
+            sleep 60
+            save
           done
+          tail -20 bot.log
+          save

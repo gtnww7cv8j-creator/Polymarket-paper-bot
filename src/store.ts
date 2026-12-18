@@ -43,7 +43,11 @@ export const loadState = (): State => (existsSync(STATE_FILE) ? readJson(STATE_F
 export const saveState = (s: State) => { s.updatedAt = Date.now(); s.seenTx = s.seenTx.slice(-5000); writeJson(STATE_FILE, s); };
 export const loadTrades = (): LogEntry[] => readJson(TRADES_FILE, [] as LogEntry[]);
 export function appendTrade(e: LogEntry) {
-  const all = loadTrades(); all.push(e); writeJson(TRADES_FILE, all);
+  const all = loadTrades(); all.push(e);
+  // Keep every real trade, but only the latest 300 skipped ones so the file stays small.
+  const skipped = all.filter((t) => t.status === "SKIPPED");
+  const keep = new Set(skipped.slice(-300));
+  writeJson(TRADES_FILE, all.filter((t) => t.status !== "SKIPPED" || keep.has(t)));
   const tag = e.status === "FILLED" || e.status === "REDEEMED" ? "✔" : e.status === "SKIPPED" ? "·" : "✖";
   console.log(`${new Date(e.time).toISOString()} ${tag} ${e.status} ${e.side} $${e.usd.toFixed(2)} ${e.outcome} @ ${e.price ?? "-"} | ${e.title}${e.reason ? " | " + e.reason : ""}`);
 }

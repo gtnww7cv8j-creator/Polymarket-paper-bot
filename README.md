@@ -23,7 +23,7 @@ https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one
 
 ## Running on GitHub (Mac can be off)
 `.github/workflows/paper-bot.yml` runs the bot on GitHub's servers in ~6-hour shifts, checking traders every 30 seconds.
-Every 10 minutes it commits the paper account to `data/` and a readable summary to **[data/REPORT.md](data/REPORT.md)**.
+Every minute it commits the paper account to `data/` and a readable summary to **[data/REPORT.md](data/REPORT.md)**.
 To start it by hand: Actions tab → paper-bot → Run workflow. To stop it: Actions tab → paper-bot → ⋯ → Disable workflow.
 
 ## Run it locally (Node 22.18+ — no `npm install` needed)
