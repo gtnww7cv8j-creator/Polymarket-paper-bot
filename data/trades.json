@@ -5702,5 +5702,41 @@
     "pnl": null,
     "sourceTx": "0x07ffd7a6743da3ee8528110c29a2764c6dc50a181e57760faed9d742ffed7fb5",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x1525bbea988c9557b19908b950d92dfb7fef43666a4813afcb0674933a508a57:101687573039809378480923826418057859465710053721031088043882612111453910688974:BUY",
+    "time": 1797720092680,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+    "slug": "b200-average-rental-price-in-january-2027-above-8pt50",
+    "outcome": "No",
+    "asset": "101687573039809378480923826418057859465710053721031088043882612111453910688974",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1525bbea988c9557b19908b950d92dfb7fef43666a4813afcb0674933a508a57",
+    "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x1c4f1db46dfbe7d9eaeb656ba22e1f13adfdbbb6073f42cc925ce2f42c25d755:11494725517924635068122686231490957052129333245956517084216747376078222780443:BUY",
+    "time": 1797720092692,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"NAZA\" win Best Documentary Feature Film at the 99th Academy Awards?",
+    "slug": "will-naza-win-best-documentary-feature-film-at-the-99th-academy-awards",
+    "outcome": "Yes",
+    "asset": "11494725517924635068122686231490957052129333245956517084216747376078222780443",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1c4f1db46dfbe7d9eaeb656ba22e1f13adfdbbb6073f42cc925ce2f42c25d755",
+    "reason": "settles 2027-03-14, more than 2 days out"
   }
 ]
