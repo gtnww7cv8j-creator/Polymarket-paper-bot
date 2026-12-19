@@ -4802,5 +4802,23 @@
     "pnl": null,
     "sourceTx": "0xffc17ddc0de1738c53cd5ed0b3f5aef73062e7e44df33d8c20476fa6f111ba01",
     "reason": "trader bet $6 vs usual $31 (0.2x)"
+  },
+  {
+    "id": "0x03e9930d165c5730d877714b63ea9eef9167a957dba173f02d434678b16dce7b:754488661883115672299005005627661854805455260212393937675501499169860747264:BUY",
+    "time": 1797719066490,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in St. Louis, MO by December 31, 2027?",
+    "slug": "will-waymo-launch-in-stpt-louis-mo-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "754488661883115672299005005627661854805455260212393937675501499169860747264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x03e9930d165c5730d877714b63ea9eef9167a957dba173f02d434678b16dce7b",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
