@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xbd5ff3ba892729b5884b7ecaa7c3da2296a00c198cad62c943eb7b1e9c2fa307:3873809357963238433447542907796505232883314934955299275733610547091292406092:BUY",
-    "time": 1797655373490,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"I Play Rocky\" be nominated for Best Picture at the 99th Academy Awards?",
-    "slug": "will-i-play-rocky-be-nominated-for-best-picture-at-the-99th-academy-awards",
-    "outcome": "Yes",
-    "asset": "3873809357963238433447542907796505232883314934955299275733610547091292406092",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbd5ff3ba892729b5884b7ecaa7c3da2296a00c198cad62c943eb7b1e9c2fa307",
-    "reason": "settles 2027-03-15, more than 14 days out"
-  },
-  {
     "id": "0x7329be93b60189fcb09d618896f0046c64c049b4feb9036bb5d288410bf75e6d:52451102019965934660004639968184488270293016566203238892080406345948401673051:BUY",
     "time": 1797655410989,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x626fbb14f7de7ff776be3006513afdf7753d0e54ccb87bf48c18a4cd9ef1aeec",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x654fb3e0eb7289fa178b9c8c22dfcba5c608be8def12d2cad332d113c39f3811:84079475554145641730762823423819703553644500572947365770890373175718330752665:BUY",
+    "time": 1797665050063,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Dune: Part Three\" Opening Weekend Box Office be between 90m and 110m?",
+    "slug": "will-dune-part-three-opening-weekend-box-office-be-between-90m-and-110m",
+    "outcome": "No",
+    "asset": "84079475554145641730762823423819703553644500572947365770890373175718330752665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x654fb3e0eb7289fa178b9c8c22dfcba5c608be8def12d2cad332d113c39f3811",
+    "reason": "not enough cash ($0.01) for $7.17"
   }
 ]
