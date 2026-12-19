@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4b1253c7117cfa6b42bd577158ddcdef780534be6db5e331c4a07b4e047f74f4:777339727833292339283967051761634079852782442310477498912162334972651241472:BUY",
-    "time": 1797701782984,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
-    "slug": "epl-liv-tot-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "777339727833292339283967051761634079852782442310477498912162334972651241472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4b1253c7117cfa6b42bd577158ddcdef780534be6db5e331c4a07b4e047f74f4",
-    "reason": "not enough cash ($0.01) for $15.95"
-  },
-  {
     "id": "0x870964ab4aa7f04cdf69651a622889fdb61fdfb58784ff403c8498ad8c994c63:777339727833292339283967051761634079852782442310477498912162334972651241472:BUY",
     "time": 1797701782990,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x9422c3cc02c7f6ca167b18792cf511b5dd57bedb778bd3e7e412f98346fcec02",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x9a6b609bf934a9631656ae2757d58db8ff26ade62f8bc86a5d19a0274697fa75:2161577584688532783828290389438158606420197533544534709241717807480767007488:BUY",
+    "time": 1797710701970,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $7.5M on its 5th weekend?",
+    "slug": "the-hunger-games-sunrise-on-the-reaping-5th-weekend-box-office-02-threshold-75",
+    "outcome": "Yes",
+    "asset": "2161577584688532783828290389438158606420197533544534709241717807480767007488",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9a6b609bf934a9631656ae2757d58db8ff26ade62f8bc86a5d19a0274697fa75",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
