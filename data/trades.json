@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xd07bb1b007cdd16620baec9c1d876d4aaceffc2def4f57cd7e98488be2012d5e:502711277494912016076019276756743891206507104349348899642210524806827212801:BUY",
-    "time": 1797698005765,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-    "traderName": "Mentallyillgambld",
-    "title": "Iowa vs. Tennessee: O/U 38.5",
-    "slug": "cfb-iowa-tenn-2026-12-19-total-38pt5",
-    "outcome": "Under",
-    "asset": "502711277494912016076019276756743891206507104349348899642210524806827212801",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd07bb1b007cdd16620baec9c1d876d4aaceffc2def4f57cd7e98488be2012d5e",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x8a278ac998cefbd4a27cce49f155b9a22a90c2a119905a16c2c2a5b6609073b0:874079603585596069650206784491049321098142987176351940129568320978402934785:BUY",
     "time": 1797698042364,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xc3054aa67fd9e2a1e1b0d78d485b5fbb83900f613c682b0c83dae89e7231107d",
     "reason": "settles 2029-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x2bf349985100a242b208bce270c7da51e8b78e08fdecfb2b561cceed969073ce:869959452236416357118982774997726544799091532613011060224874479070757257216:BUY",
+    "time": 1797704220277,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ukraine target Moscow on December 19, 2026?",
+    "slug": "will-ukraine-target-moscow-on-december-19-2026",
+    "outcome": "Yes",
+    "asset": "869959452236416357118982774997726544799091532613011060224874479070757257216",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2bf349985100a242b208bce270c7da51e8b78e08fdecfb2b561cceed969073ce",
+    "reason": "not enough cash ($0.01) for $1.3"
   }
 ]
