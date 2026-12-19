@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x9603b3b35af9c55d7ff63d15a3b988965fa054410c863ffdd19c84f95a726bd4:3846533532930661180291298558314827648786405412231092530124351128414971688843:BUY",
-    "time": 1797669513583,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the U.S. invade a Latin American country in 2026?",
-    "slug": "will-the-us-invade-a-latin-american-country-in-2026",
-    "outcome": "No",
-    "asset": "3846533532930661180291298558314827648786405412231092530124351128414971688843",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9603b3b35af9c55d7ff63d15a3b988965fa054410c863ffdd19c84f95a726bd4",
-    "reason": "not enough cash ($0.01) for $1.98"
-  },
-  {
     "id": "0x3e8889568e1f3b4eb130507a02b31f8f6c30371d2c61e77db17af0022706bfe8:1078062713282885891698374100679194626463552497596976434682094373180907979776:BUY",
     "time": 1797669513590,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xdf6fa2133ed078b71fcda0cc1869c5f77188b96002d96b3e5f971431e7c5fefd",
     "reason": "not enough cash ($0.01) for $8.66"
+  },
+  {
+    "id": "0x722488bd31ff8a416bfb5c0ace770cec683a51b13bd0b5646994949c7ccace52:59531468775932911383022966150366413192474221362618345748535383654908488083005:BUY",
+    "time": 1797679035284,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Grok Model (4.8+) released by December 31, 2026?",
+    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "59531468775932911383022966150366413192474221362618345748535383654908488083005",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x722488bd31ff8a416bfb5c0ace770cec683a51b13bd0b5646994949c7ccace52",
+    "reason": "not enough cash ($0.01) for $15.66"
   }
 ]
