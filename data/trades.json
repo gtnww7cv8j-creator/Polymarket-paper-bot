@@ -250,5 +250,23 @@
     "pnl": null,
     "sourceTx": "0xb1a56abcf14e18530755d74386e17443e9716e6dd77f80511d9c4cd7e77da706",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xaa9f28c4476d478ab9a9289e3812f4ddfaa42c924548db5c6b41db8d85d53dce:572516258596586298940358909900806626130885536534802946653526591195685322753:BUY",
+    "time": 1797715656573,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Seahawks (-9.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-9pt5",
+    "outcome": "Eagles",
+    "asset": "572516258596586298940358909900806626130885536534802946653526591195685322753",
+    "price": 0.425,
+    "shares": 38.8235,
+    "usd": 16.5,
+    "pnl": null,
+    "sourceTx": "0xaa9f28c4476d478ab9a9289e3812f4ddfaa42c924548db5c6b41db8d85d53dce",
+    "reason": "trader bet $83 vs usual $22 (3.8x)"
   }
 ]
