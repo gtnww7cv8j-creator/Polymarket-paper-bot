@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xf9d5bb652135e21b7320416fdc02574d490669ffc6c5a1d7058d7f154f41a9d1:1115192445649145265023716891223197131877828880438730169566191480456368621056:BUY",
-    "time": 1797643536519,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marjorie Taylor Greene be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-marjorie-taylor-greene-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368621056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf9d5bb652135e21b7320416fdc02574d490669ffc6c5a1d7058d7f154f41a9d1",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0xa16537ae3fc357469dbfcc25df39ef468738788612b8e49c12cdd9a3b9a6a355:1115192445649145265023716891223197131877828880438730169566191480456368621824:BUY",
     "time": 1797643536522,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x0c483e1f84b439da4497a5c1a02d1887cab2189b8430e5dfa73e3c8ae0823d4b",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x4172a7f5b9e384bae97beab10e6fc984d4594ae7182089c59f96ea5d603e96a0:1232892713778641247352734556420875154634432019236607296794444799217238016256:BUY",
+    "time": 1797648538852,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Woking FC vs. Eastleigh FC: Draw at halftime?",
+    "slug": "enl-wok-eas-2026-12-19-halftime-result-draw",
+    "outcome": "Yes",
+    "asset": "1232892713778641247352734556420875154634432019236607296794444799217238016256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4172a7f5b9e384bae97beab10e6fc984d4594ae7182089c59f96ea5d603e96a0",
+    "reason": "not enough cash ($0.97) for $10.38"
   }
 ]
