@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x4b8a3b9ce0a636ab653633665cd38b7600ff58decc1548da5071559ec6d48ff0:108277637622301424910202580455977782996552336022795329677720740094671922067298:BUY",
-    "time": 1797675911025,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
-    "slug": "will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
-    "outcome": "No",
-    "asset": "108277637622301424910202580455977782996552336022795329677720740094671922067298",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4b8a3b9ce0a636ab653633665cd38b7600ff58decc1548da5071559ec6d48ff0",
-    "reason": "settles 2027-01-31, more than 14 days out"
-  },
-  {
     "id": "0xd7de2b1ebda28108454de99999822478b1186aced11cb9302a8c0d3af801d2b3:844515484571482390996425994938329572300143987315345331894932598188083773441:BUY",
     "time": 1797675946600,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xd4bf606b2f1dc488ecadcc063ee36310730b2e7aecc03c98da503c385297564d",
     "reason": "settles 2027-06-14, more than 14 days out"
+  },
+  {
+    "id": "0xa46c6a7075f96483decc14f48fd31fe84061fa8399ccb6fc9e45541aa72e33eb:17784964398700628575598402223520731622844306654847111532061418490692915696739:BUY",
+    "time": 1797685573035,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Revolut launch a USD stablecoin in 2026?",
+    "slug": "will-revolut-launch-a-usd-stablecoin-in-2026",
+    "outcome": "No",
+    "asset": "17784964398700628575598402223520731622844306654847111532061418490692915696739",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa46c6a7075f96483decc14f48fd31fe84061fa8399ccb6fc9e45541aa72e33eb",
+    "reason": "not enough cash ($0.01) for $15.51"
   }
 ]
