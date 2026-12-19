@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x82e874638c49ba31f8d896c496f9475638a004b44c0eeb912b0a4f50aff1dce1:894183588061847864366995318264559556095391452107029650072127426673697095680:BUY",
-    "time": 1797699173952,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Manchester City FC vs. Hull City AFC: O/U 3.5",
-    "slug": "epl-mac-hul-2026-12-19-total-3pt5",
-    "outcome": "Over",
-    "asset": "894183588061847864366995318264559556095391452107029650072127426673697095680",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x82e874638c49ba31f8d896c496f9475638a004b44c0eeb912b0a4f50aff1dce1",
-    "reason": "not enough cash ($0.01) for $5"
-  },
-  {
     "id": "0x08c3be040be0b564e1c3b095bc3faaedb3f29958356c36c656db989088a8fa68:894183588061847864366995318264559556095391452107029650072127426673697095680:BUY",
     "time": 1797699173959,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x6948ae344aea3a55ea7feb805b8caae12539cbcae5f099ea231f9290cf209b84",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x4170e01504e7699c87d8f74a4d94da27c55af1413ef9bbc981bdcd2dfdba92da:9372949060812459798835261243307141491462306345190756342313285133372827839836:BUY",
+    "time": 1797706088518,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Israeli election called by December 31, 2027?",
+    "slug": "next-israeli-election-called-by-december-31-2027",
+    "outcome": "No",
+    "asset": "9372949060812459798835261243307141491462306345190756342313285133372827839836",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4170e01504e7699c87d8f74a4d94da27c55af1413ef9bbc981bdcd2dfdba92da",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
