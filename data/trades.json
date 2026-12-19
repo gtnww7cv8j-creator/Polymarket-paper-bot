@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xed09981721e7982f55a2ed3c0ff6b2a5fcfb503c47cf542f8ab0b508e50994ae:96922135508627982531640272433530153669186986156718570496721846418704922055157:BUY",
-    "time": 1797686348600,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" score at least 50 on the Rotten Tomatoes Tomatometer?",
-    "slug": "will-jumanji-open-world-score-at-least-50-on-the-rotten-tomatoes-tomatometer-20261228",
-    "outcome": "Yes",
-    "asset": "96922135508627982531640272433530153669186986156718570496721846418704922055157",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xed09981721e7982f55a2ed3c0ff6b2a5fcfb503c47cf542f8ab0b508e50994ae",
-    "reason": "not enough cash ($0.01) for $5.83"
-  },
-  {
     "id": "0x406ed001ef43aa3511d625742e66c6a7066da1716c6413a85fa5a1ce9fef9709:509345225771288451941797247032447101594307613698825144535551744668472442881:BUY",
     "time": 1797686383529,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x17c685a7857a6bd242f033fc654e23db12b9404b93a98a05805e83bf92a9a650",
     "reason": "settles 2027-04-28, more than 14 days out"
+  },
+  {
+    "id": "0xce1f49124049052e6f16d2e8edccedca0422d5480f929fb28b3c51a84348606c:78742857737699260512862712879477683131791982908732282036983061840018267631286:BUY",
+    "time": 1797692561040,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",
+    "slug": "will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place-in-the-uae-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "78742857737699260512862712879477683131791982908732282036983061840018267631286",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xce1f49124049052e6f16d2e8edccedca0422d5480f929fb28b3c51a84348606c",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
