@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdbb15f7af293551f13378f52c46c975df830990213c3a80f5fdd29f2c783fa0a:499448090236542039323222002224431381010472006572065009100011461738844127232:BUY",
-    "time": 1797673227725,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Brentford FC vs. Newcastle United FC: O/U 7.5 Total Corners",
-    "slug": "epl-bre-new-2026-12-19-corners-total-7pt5",
-    "outcome": "Over",
-    "asset": "499448090236542039323222002224431381010472006572065009100011461738844127232",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdbb15f7af293551f13378f52c46c975df830990213c3a80f5fdd29f2c783fa0a",
-    "reason": "not enough cash ($0.01) for $16.26"
-  },
-  {
     "id": "0x998c90cda6ce4856f94ee9f3ea25faeb17c878364de51ef4142c1e5354751886:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
     "time": 1797673227732,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xed1ae021eab19759664fc0aecb0f0ebb150928fef8cb25ef738d7171db4d9284",
     "reason": "settles 2028-06-07, more than 14 days out"
+  },
+  {
+    "id": "0x429c61c4d261dc6a269801b2337d3840fe11645f295253e8b3720e87ed881fe6:1158764216956713326319911105968929207413183491392390886530821466275585196545:BUY",
+    "time": 1797683424918,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?",
+    "slug": "will-connor-storrie-be-named-peoples-sexiest-man-alive-in-2027",
+    "outcome": "No",
+    "asset": "1158764216956713326319911105968929207413183491392390886530821466275585196545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x429c61c4d261dc6a269801b2337d3840fe11645f295253e8b3720e87ed881fe6",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
