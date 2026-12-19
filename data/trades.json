@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x524cc73bf2c6bafdc72e66ffb39b11a53fee4661025dd0ed9dc6e7369fda4f85:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
-    "time": 1797701605982,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "CA Osasuna vs. Villarreal CF: O/U 2.5",
-    "slug": "lal-osa-vil-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "590712910270487452363229318344696967921503814150816979083362717202563203072",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x524cc73bf2c6bafdc72e66ffb39b11a53fee4661025dd0ed9dc6e7369fda4f85",
-    "reason": "not enough cash ($0.01) for $1.4"
-  },
-  {
     "id": "0xe2415cec258470e79b6aa25366c5c880c230b6090f91cce245c99a8029ebe484:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
     "time": 1797701605989,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xc816bda3af102fdea474477ef54f0ef4c16eeeb06259fa01325b5861dce7f751",
     "reason": "settles 2027-03-01, more than 14 days out"
+  },
+  {
+    "id": "0xbf6a7bcad7a42f2ff4792dd66650d76c3cb7ec1aa0f10c9a530a2e0f334be5fc:1848113643517668174210897493863093875851585726215323151190727199794990725645:BUY",
+    "time": 1797709612442,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Lazio win the 2026-27 Serie A Championship?",
+    "slug": "will-lazio-win-the-2026-27-serie-a-championship-20260701200118399",
+    "outcome": "Yes",
+    "asset": "1848113643517668174210897493863093875851585726215323151190727199794990725645",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf6a7bcad7a42f2ff4792dd66650d76c3cb7ec1aa0f10c9a530a2e0f334be5fc",
+    "reason": "settles 2027-05-30, more than 14 days out"
   }
 ]
