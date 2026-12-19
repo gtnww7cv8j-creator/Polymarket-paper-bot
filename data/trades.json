@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x271cdb914afe15552f1e471207678a191bcdcf9cdc9c895642d512687d0d70da:70318850909786934109256371424694194702158796836959799405449106595325699629627:BUY",
-    "time": 1797672437843,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Steven Stamkos record 100+ points?",
-    "slug": "will-steven-stamkos-record-100-points",
-    "outcome": "Yes",
-    "asset": "70318850909786934109256371424694194702158796836959799405449106595325699629627",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x271cdb914afe15552f1e471207678a191bcdcf9cdc9c895642d512687d0d70da",
-    "reason": "settles 2027-04-30, more than 14 days out"
-  },
-  {
     "id": "0x1c8ad8be4f460ce18ab1bd22411c44b1e86af7bc152d3540128b4b7ee3aee8d7:28463331704684150028760911295642145693285962654820323972966185509487753276788:BUY",
     "time": 1797672476537,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x91eba0ec3185eb6ee9d6fede37b0c82ab84e72e8a1ab24ee9d9b9bc7ab6ddc88",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x901286b55d5d813d538143dbeb1c0d16253e1f0fc03dc4ff370299b0deaef19b:6931842133072788063149134512439690350242846853677132294003245518355625323450:BUY",
+    "time": 1797682085960,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Suez Canal be 40+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-suez-canal-be-40-on-december-31",
+    "outcome": "Yes",
+    "asset": "6931842133072788063149134512439690350242846853677132294003245518355625323450",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x901286b55d5d813d538143dbeb1c0d16253e1f0fc03dc4ff370299b0deaef19b",
+    "reason": "not enough cash ($0.01) for $7.18"
   }
 ]
