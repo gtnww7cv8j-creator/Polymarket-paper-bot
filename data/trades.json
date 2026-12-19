@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x5b8b6aff24de307b553eabc440df998c5cc4fcca0869092c7b8331c4ed855a2f:561410253141493704244124983209332611581540401536435223748249840452661936129:BUY",
-    "time": 1797690513163,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Inception Labs be acquired or acquihired before 2028?",
-    "slug": "will-inception-labs-be-acquired-or-acquihired-before-2028",
-    "outcome": "No",
-    "asset": "561410253141493704244124983209332611581540401536435223748249840452661936129",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5b8b6aff24de307b553eabc440df998c5cc4fcca0869092c7b8331c4ed855a2f",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x26c70bc6e443fdf6c368fb064d3c40923cc7022be32a0b8a78e85a2e3b27d65a:561410253141493704244124983209332611581540401536435223748249840452661936129:BUY",
     "time": 1797690513172,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x4e6b69852d5086c9b3fcce2c25218418dc9f6ba3e1badda7c45e5f394906b446",
     "reason": "not enough cash ($0.01) for $4.74"
+  },
+  {
+    "id": "0x9e1571d53c98c8d7d049ee1294a623a62e6a6063c390baddae0dd09244a002f6:766530474109417840244330164163174655144984403496820682516608782973490167809:SELL",
+    "time": 1797694605815,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 4.5",
+    "slug": "bun-b04-ein-2026-12-19-total-4pt5",
+    "outcome": "Under",
+    "asset": "766530474109417840244330164163174655144984403496820682516608782973490167809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9e1571d53c98c8d7d049ee1294a623a62e6a6063c390baddae0dd09244a002f6",
+    "reason": "no matching position to sell"
   }
 ]
