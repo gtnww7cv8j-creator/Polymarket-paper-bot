@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x99cf84cb467f3d9146fda18796b24a0c06c801e2a14a6d72abaff07741073dee:1137012298736171544358619618614482592300970068922253768023225819001249595393:BUY",
-    "time": 1797669701345,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will PPI YoY be 5.2% or less in December?",
-    "slug": "will-ppi-yoy-be-5pt2-or-less-in-december",
-    "outcome": "No",
-    "asset": "1137012298736171544358619618614482592300970068922253768023225819001249595393",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x99cf84cb467f3d9146fda18796b24a0c06c801e2a14a6d72abaff07741073dee",
-    "reason": "settles 2027-01-15, more than 14 days out"
-  },
-  {
     "id": "0x6a763836ae054d8b6bda1d36254798ad125bb70b9ff110abb7cdf44c2dde1cee:880596806017586038997925283211062419769396663923442185618889382568300380161:BUY",
     "time": 1797669850027,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x3dbc94a92eb6ec447bc9226476a88d16e3b7328b5b3640619d9adae68d06abfa",
     "reason": "settles 2027-01-31, more than 14 days out"
+  },
+  {
+    "id": "0xdc567635c2287e7c0af2609e95489de766671ec8e2425ef1958fc666be86745d:722986348055297078105279338103979049800995197652351352995245311053231292417:BUY",
+    "time": 1797679558283,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Zhejiang Golden Bulls (-8.5)",
+    "slug": "bkcba-fuj-zhe2-2026-12-19-spread-away-8pt5",
+    "outcome": "Fujian Sturgeons",
+    "asset": "722986348055297078105279338103979049800995197652351352995245311053231292417",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdc567635c2287e7c0af2609e95489de766671ec8e2425ef1958fc666be86745d",
+    "reason": "not enough cash ($0.01) for $15.52"
   }
 ]
