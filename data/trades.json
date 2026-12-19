@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x6bfd7858fa6bf8a940820065ef246b9245fa973076f1dc29a11cc9af3ab40e3b:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
-    "time": 1797642819712,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: UConn (-2.5)",
-    "slug": "cfb-uconn-flatl-2026-12-18-spread-away-2pt5",
-    "outcome": "Florida Atlantic",
-    "asset": "616421976846629685918049112955443695100008143637710126735621591629893206017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6bfd7858fa6bf8a940820065ef246b9245fa973076f1dc29a11cc9af3ab40e3b",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x0af33a705871a4422ce9ac6fbfd17caae2d0e2be87a884b2bc630895ffc1323d:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
     "time": 1797642819714,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xae3be9106c497e99a597121dc937728134e9b716aa350d66613f7b1382b6a29f",
     "reason": "settles 2028-11-08, more than 14 days out"
+  },
+  {
+    "id": "0x5a2514581816564c8a04514868e93e0d443d61f13b4da60f76800e72c240d45c:60707031149574892181525001387065751362654343192945067944156081862708194648988:BUY",
+    "time": 1797647257902,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Hyperliquid hit $100 by March 31, 2027?",
+    "slug": "will-hyperliquid-hit-100-by-march-31-2027",
+    "outcome": "No",
+    "asset": "60707031149574892181525001387065751362654343192945067944156081862708194648988",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5a2514581816564c8a04514868e93e0d443d61f13b4da60f76800e72c240d45c",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
