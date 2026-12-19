@@ -1170,24 +1170,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf0d7018f9d6ee6361656024ee45be2d5f1e064b69e56220e87ee40a6ca282bfa:764216083371710289478229639352963323420196274600709988794188997409443414017:SELL",
-    "time": 1797654174246,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 11:20PM-11:25PM ET",
-    "slug": "btc-updown-5m-1797654000",
-    "outcome": "Down",
-    "asset": "764216083371710289478229639352963323420196274600709988794188997409443414017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf0d7018f9d6ee6361656024ee45be2d5f1e064b69e56220e87ee40a6ca282bfa",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x7a7b517896293ca1e0aa9f024fbff22d9f536d94393771079993cc8c64a18bb0:764216083371710289478229639352963323420196274600709988794188997409443414017:SELL",
     "time": 1797654174251,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xdebc087b7fc3e100b008996c5b17055142469206ac0ee2d23125f4b3c5a05e11",
     "reason": "settles 2027-11-03, more than 14 days out"
+  },
+  {
+    "id": "0xb759640bf48e3679c0f5481e4586ee6212f1cb81325f3b4c999635c48fea5ae8:22234624520033293165503408622118524615311059814571862110631706681007632130666:BUY",
+    "time": 1797662574497,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be 24 or below on April 30?",
+    "slug": "will-the-fear-greed-index-be-0-24-on-april-30-2027",
+    "outcome": "Yes",
+    "asset": "22234624520033293165503408622118524615311059814571862110631706681007632130666",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb759640bf48e3679c0f5481e4586ee6212f1cb81325f3b4c999635c48fea5ae8",
+    "reason": "settles 2027-05-01, more than 14 days out"
   }
 ]
