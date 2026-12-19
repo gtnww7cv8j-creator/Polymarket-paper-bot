@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x57c7c4559f5f9eefa0a096548a3fc5d8b08b0c17afe3d71d2337a0bc5e661aa8:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
-    "time": 1797701605996,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "CA Osasuna vs. Villarreal CF: O/U 2.5",
-    "slug": "lal-osa-vil-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "590712910270487452363229318344696967921503814150816979083362717202563203072",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x57c7c4559f5f9eefa0a096548a3fc5d8b08b0c17afe3d71d2337a0bc5e661aa8",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0xc10662f8d9c9d207562c6e291188a84e0063e947a3c3166d7cdaeac4921aca3f:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
     "time": 1797701606004,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x063cfd88c089d7468f6f976da92a54dd9f9beb8d100a2e69a140468f206496aa",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x412d3fb3d1a84fdf85ae7975be33dd402828e22e5d8e38e7d4cb4bf391a25c5c:808359414712058931523194337734384187973305845629049344812673403270065029120:BUY",
+    "time": 1797709718121,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Iowa vs. Tennessee",
+    "slug": "cfb-iowa-tenn-2026-12-19",
+    "outcome": "Iowa",
+    "asset": "808359414712058931523194337734384187973305845629049344812673403270065029120",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x412d3fb3d1a84fdf85ae7975be33dd402828e22e5d8e38e7d4cb4bf391a25c5c",
+    "reason": "not enough cash ($0.01) for $16.27"
   }
 ]
