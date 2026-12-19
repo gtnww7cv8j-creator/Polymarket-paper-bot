@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x039190265f0aae8aca9458acb7db050a3f13fa45a6681c3b523b076cbc95a475:592356686174745356352183737394780154711714086330980357466113635441337958400:BUY",
-    "time": 1797639232282,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Spread: Celtics (-12.5)",
-    "slug": "nba-uta-bos-2026-12-18-spread-home-12pt5",
-    "outcome": "Celtics",
-    "asset": "592356686174745356352183737394780154711714086330980357466113635441337958400",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x039190265f0aae8aca9458acb7db050a3f13fa45a6681c3b523b076cbc95a475",
-    "reason": "not enough cash ($0.97) for $20.02"
-  },
-  {
     "id": "0xda7192b71be05037197ef525c016a083a725638ef69a1cac67a030f46f20d7df:539052192356360760763190327406513177384286401075138994143551341103830532097:BUY",
     "time": 1797639268798,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xee98d362f5944e5251341ae6d85f47fa29013eb3cdc80a8c108e422b5ab80526",
     "reason": "not enough cash ($0.97) for $6.6"
+  },
+  {
+    "id": "0x4c9aef8742d88a2cca78154dbe7addb51611ecd7637a8e933a96878c2189c8f6:1209448941184915218667511600366058631936018760071832734552736712343662100736:BUY",
+    "time": 1797641688054,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Stan VanderWerf win the 2027 Colorado Springs mayoral election?",
+    "slug": "will-stan-vanderwerf-win-the-2027-colorado-springs-mayoral-election",
+    "outcome": "Yes",
+    "asset": "1209448941184915218667511600366058631936018760071832734552736712343662100736",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c9aef8742d88a2cca78154dbe7addb51611ecd7637a8e933a96878c2189c8f6",
+    "reason": "settles 2027-04-07, more than 14 days out"
   }
 ]
