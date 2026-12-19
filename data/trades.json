@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x01fefa0a9d0dfa4b36fd9180df61a17b91e49a3672a5127bae918cdf74b21311:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
-    "time": 1797696764415,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 2.5",
-    "slug": "bun-b04-ein-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "615796415352871695655733151999015439478214991696955093927950260598904717312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x01fefa0a9d0dfa4b36fd9180df61a17b91e49a3672a5127bae918cdf74b21311",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf20ba17e6645de0a397eb24c9199cf274d501bb914f7d3e4d749be38935c7387:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
     "time": 1797696764421,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xe2cb1d487686eb3dc1d556209485c88be978863168a3e83316c4a3cda90d9641",
     "reason": "settles 2028-03-16, more than 14 days out"
+  },
+  {
+    "id": "0x6c8796c997d2aba2d51c80744408ec25b0e034df7cfb5e8539c2703498c857d0:66333961507318913179306831195745903568764809539782842812044490126936676257357:BUY",
+    "time": 1797701430376,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
+    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
+    "outcome": "No",
+    "asset": "66333961507318913179306831195745903568764809539782842812044490126936676257357",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c8796c997d2aba2d51c80744408ec25b0e034df7cfb5e8539c2703498c857d0",
+    "reason": "not enough cash ($0.01) for $6.33"
   }
 ]
