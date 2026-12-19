@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x9739b1bbb23836dd417575b7b722a3d4f03959728039678bcd3c18a53c2e363c:1321390016152865091959168854083788617895505008417231987741742558463362335232:BUY",
-    "time": 1797641273933,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR Game of the Year at the 2026 Steam Awards?",
-    "slug": "will-hot-dogs-horseshoes-and-hand-grenades-win-vr-game-of-the-year-steam-awards-20270102",
-    "outcome": "Yes",
-    "asset": "1321390016152865091959168854083788617895505008417231987741742558463362335232",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9739b1bbb23836dd417575b7b722a3d4f03959728039678bcd3c18a53c2e363c",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0xc77f5e78b0dfbd7b73fcc15ddc7724e0c56aa843f9e46173506f63f0b0b3e5aa:628471474490159740545333274035561750198115559407367061816456328481188347904:BUY",
     "time": 1797641310198,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xd56e8603088c7a654e13cd1fc9decf664d3898cf49c0d18c1c7462d1c33a467b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1de605b2c8777ea18f32a79af409ed08e5af853765bbaf915aa6b7964a717700:552380401219419357601551977348271416747863184718690976534403891085671661569:BUY",
+    "time": 1797643911389,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Google acquire or acquihire an AI lab before 2028?",
+    "slug": "will-google-acquire-or-acquihire-an-ai-lab-before-2028",
+    "outcome": "No",
+    "asset": "552380401219419357601551977348271416747863184718690976534403891085671661569",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1de605b2c8777ea18f32a79af409ed08e5af853765bbaf915aa6b7964a717700",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
