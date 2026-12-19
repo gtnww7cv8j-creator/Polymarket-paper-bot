@@ -522,24 +522,6 @@
     "reason": "trader bet $1 vs usual $14 (0.1x)"
   },
   {
-    "id": "0xc8fa28a54ac501405cd02d7cb7fbbc5a789d6b6734b8b372223e478ee36f936c:72737033593506287956261043539432960379914978788263058073671104865510932788640:BUY",
-    "time": 1797717298454,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 24, 2026?",
-    "slug": "next-claude-opus-released-by-december-24-2026",
-    "outcome": "Yes",
-    "asset": "72737033593506287956261043539432960379914978788263058073671104865510932788640",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc8fa28a54ac501405cd02d7cb7fbbc5a789d6b6734b8b372223e478ee36f936c",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0x13b0403497eb2d82098a98ecc78973aa618b583c5dd6c5b3b0f05eb4679d6e05:635329603108819583215205123698853554175146463866162418656918596709414600705:BUY",
     "time": 1797717298481,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0x8dd80b0947a3051e31cd5c10466cf619ec20ef03769fc2b570dbc57e63e547aa",
     "reason": "settles 2028-03-08, more than 2 days out"
+  },
+  {
+    "id": "0xbbd82270aee268330a532959e5049b88883559f7b034119d8a5874d9e641ea83:1267514862705260432349688217412319930634793651795632983223288410295142187776:BUY",
+    "time": 1797723369232,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Republicans win the Mississippi governorship, and Democrats win Louisiana and Kentucky?",
+    "slug": "will-republicans-win-the-mississippi-governorship-and-democrats-win-louisiana-and-kentucky",
+    "outcome": "Yes",
+    "asset": "1267514862705260432349688217412319930634793651795632983223288410295142187776",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbbd82270aee268330a532959e5049b88883559f7b034119d8a5874d9e641ea83",
+    "reason": "settles 2027-11-30, more than 2 days out"
   }
 ]
