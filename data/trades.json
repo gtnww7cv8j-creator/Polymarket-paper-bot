@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdc0a36ef7794ea8bc3faa0b6510f843b318773a1b78b0d7fffe8476b52d59825:1115192445649145265023716891223197131877828880438730169566191480456368622080:BUY",
-    "time": 1797657176080,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Andrew Clyde be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-andrew-clyde-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368622080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdc0a36ef7794ea8bc3faa0b6510f843b318773a1b78b0d7fffe8476b52d59825",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0x7a12677f755a6d35bb8ca28596d7e596271f1fad361f56baaa5f6af62a2a5917:1115192445649145265023716891223197131877828880438730169566191480456368622336:BUY",
     "time": 1797657176205,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xbb4eb6fdd4370d42b4201d4bbcf15fa45a442417ac4e0d66c2aa8bb8b2b2cd13",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x06baf3301578e7f985371de64f63f2894363f7e6ca0f3f3f9330171445176795:1137012298736171544358619618614482592300970068922253768023225819001249595393:BUY",
+    "time": 1797667487134,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PPI YoY be 5.2% or less in December?",
+    "slug": "will-ppi-yoy-be-5pt2-or-less-in-december",
+    "outcome": "No",
+    "asset": "1137012298736171544358619618614482592300970068922253768023225819001249595393",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x06baf3301578e7f985371de64f63f2894363f7e6ca0f3f3f9330171445176795",
+    "reason": "settles 2027-01-15, more than 14 days out"
   }
 ]
