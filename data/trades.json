@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x27d7ea2f5b58bef9b50a6b81f59c302af7ac32362237ffe90b471f87001d6d8c:58418290241808394781066056270901065302343726834868436424320461774592425354014:BUY",
-    "time": 1797701220238,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 22, 2026?",
-    "slug": "next-claude-opus-released-by-december-22-2026",
-    "outcome": "Yes",
-    "asset": "58418290241808394781066056270901065302343726834868436424320461774592425354014",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x27d7ea2f5b58bef9b50a6b81f59c302af7ac32362237ffe90b471f87001d6d8c",
-    "reason": "not enough cash ($0.01) for $15.9"
-  },
-  {
     "id": "0x1242346582d1ec0d5dcec79c6a8336af264188e10226268eeab70c00bec1c814:54020810568536558102044943736853088942540778635729331825696487814926395878195:BUY",
     "time": 1797701255093,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xad68f95d2aec46017791f42462807fe41a9bf5033154b3d1722ce7bd5531989d",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x11122c266cfaab2059562e07b674dc78132784d90a8631a54588fb8bc7ce4679:53022263486673827543232456557265273525223237299236195103920028805306104635341:BUY",
+    "time": 1797708695963,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Felix Protocol launch a token by December 31, 2026?",
+    "slug": "will-felix-protocol-launch-a-token-by-december-31-2026",
+    "outcome": "No",
+    "asset": "53022263486673827543232456557265273525223237299236195103920028805306104635341",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11122c266cfaab2059562e07b674dc78132784d90a8631a54588fb8bc7ce4679",
+    "reason": "not enough cash ($0.01) for $16.01"
   }
 ]
