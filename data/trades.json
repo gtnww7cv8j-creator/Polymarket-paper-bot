@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdd70259b1fc9493b05bb5648a5199266c5b8dc7bd19fa5454abfd69e01ba4811:536392007347659927005434536466611397678565427253460171704197014816955564033:BUY",
-    "time": 1797671237449,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Mike Waltz announced resignation or removal by March 31, 2027?",
-    "slug": "mike-waltz-announced-resignation-or-removal-by-march-31-2027",
-    "outcome": "No",
-    "asset": "536392007347659927005434536466611397678565427253460171704197014816955564033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdd70259b1fc9493b05bb5648a5199266c5b8dc7bd19fa5454abfd69e01ba4811",
-    "reason": "settles 2027-04-01, more than 14 days out"
-  },
-  {
     "id": "0xe06d60b06ae259fd9eaf825f2e89e7cb805ac47eeed095b7c986062436ad9cac:63993497353535235349234018960710981119312493792595660848175395129895928975458:BUY",
     "time": 1797671237495,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xdf2c7f38d5326c77331facd75249f794bf930418adfc85d0336d7b0f9c57b225",
     "reason": "not enough cash ($0.01) for $15.55"
+  },
+  {
+    "id": "0xb3bc007caf23a57cd65dbb0d0ef6eeba7f93bb0946a414c8fa2ec409f2b18d9b:666838583231903687792786381719428061910095535029586602821534585921048936448:BUY",
+    "time": 1797680783389,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vox hold the Ministry of Foreign Affairs in the next Spanish government?",
+    "slug": "will-vox-hold-the-foreign-affairs-ministry-in-the-next-spanish-government",
+    "outcome": "Yes",
+    "asset": "666838583231903687792786381719428061910095535029586602821534585921048936448",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb3bc007caf23a57cd65dbb0d0ef6eeba7f93bb0946a414c8fa2ec409f2b18d9b",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
