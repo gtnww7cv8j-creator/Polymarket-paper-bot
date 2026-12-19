@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xc0ced1575b8f3d0931dda12105e96cba036f0c60de8d75c6f6bf4fef8249208b:883240801456168150845094190793384354424994010631120450556078847083935694848:SELL",
-    "time": 1797648802731,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 9:50PM-9:55PM ET",
-    "slug": "btc-updown-5m-1797648600",
-    "outcome": "Up",
-    "asset": "883240801456168150845094190793384354424994010631120450556078847083935694848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc0ced1575b8f3d0931dda12105e96cba036f0c60de8d75c6f6bf4fef8249208b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xfa9ba3e4e7ea6c9aeb6da26b2a451d2a76f62aa6199c9392323775c2125dc47a:883240801456168150845094190793384354424994010631120450556078847083935694849:SELL",
     "time": 1797648803034,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x19c51cd924dea591f5ec5c387eba84e674c43d830a8458e4bbc9a0d3b5486dd5",
     "reason": "not enough cash ($0.01) for $8.35"
+  },
+  {
+    "id": "0x743d5a4503f6a03b427fc166499414c82e7e11de0224cf607dc046042ac41654:35333420365512578892257233512052112213476845034567571902719107094816848251673:BUY",
+    "time": 1797656162380,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI labs announce 2 Millennium solutions in 2026?",
+    "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+    "outcome": "No",
+    "asset": "35333420365512578892257233512052112213476845034567571902719107094816848251673",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x743d5a4503f6a03b427fc166499414c82e7e11de0224cf607dc046042ac41654",
+    "reason": "not enough cash ($0.01) for $8.38"
   }
 ]
