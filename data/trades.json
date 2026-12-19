@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xd1464de31697a0fc2ab00e1910c8959089fabaf779c0f03f573df28b477f2286:13512363538272928308160801758854276682475990875302430606173509132483367006396:BUY",
-    "time": 1797695807345,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Miami Hurricanes win the 2027 CFP National Championship?",
-    "slug": "will-miami-hurricanes-win-the-2027-cfp-national-championship",
-    "outcome": "No",
-    "asset": "13512363538272928308160801758854276682475990875302430606173509132483367006396",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd1464de31697a0fc2ab00e1910c8959089fabaf779c0f03f573df28b477f2286",
-    "reason": "settles 2027-01-26, more than 14 days out"
-  },
-  {
     "id": "0xfa307f6289f6b11f2acae13329d9df4df2686c7e03d6608a028a18e7d3d7cf8a:1037902987061406346153375477000418200878765346653046892804589909872744595713:BUY",
     "time": 1797695877434,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "usd": 0,
     "pnl": -1,
     "reason": "market resolved: lost"
+  },
+  {
+    "id": "0x4e74954850d9f9da76a62e6c4157229616b144f3adbee44270c39274827bd6d4:99283068681105012624163998162421672564792534834993749474266818416217941374070:BUY",
+    "time": 1797699881999,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
+    "outcome": "Yes",
+    "asset": "99283068681105012624163998162421672564792534834993749474266818416217941374070",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4e74954850d9f9da76a62e6c4157229616b144f3adbee44270c39274827bd6d4",
+    "reason": "settles 2027-01-05, more than 14 days out"
   }
 ]
