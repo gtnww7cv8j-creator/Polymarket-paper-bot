@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x0bcf15976e84c2594e2ea19a2f0aba844dab30c1c782ca2c77bba52987be5061:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
-    "time": 1797673077453,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
-    "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
-    "outcome": "Yes",
-    "asset": "19052863478273362554032686182701950911385254246318349339823352177943397548986",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0bcf15976e84c2594e2ea19a2f0aba844dab30c1c782ca2c77bba52987be5061",
-    "reason": "settles 2027-03-01, more than 14 days out"
-  },
-  {
     "id": "0x32baf33a1fd19e6df30752b6417afdc20d9680fafb65ec503104647d022ce0bb:65380124645344421583618638566934455373707987126943567944339778335971290087296:BUY",
     "time": 1797673114831,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xef4dd5c8aa641af3655af076d3b0674ca754298daec7cd817c82f85fc6fa1a46",
     "reason": "no settle date"
+  },
+  {
+    "id": "0x58d03ef18669ddde1d7c3e804a12f3bcb1cbfa86d760cdb287ccf9874662f339:899439129629285281333809123130756675415094904685751226365404965292505825281:BUY",
+    "time": 1797683072056,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine major prisoner exchange by January 31, 2027?",
+    "slug": "russia-x-ukraine-major-prisoner-exchange-by-january-31-2027-20261216",
+    "outcome": "No",
+    "asset": "899439129629285281333809123130756675415094904685751226365404965292505825281",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x58d03ef18669ddde1d7c3e804a12f3bcb1cbfa86d760cdb287ccf9874662f339",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
