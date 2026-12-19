@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x1fff07524b310d53cb4f27e5d0402f8f1d78a4e3c16847e0e40c3db3b9c45062:788096837671255176378669911103904484325311241821480012721664630456454217729:SELL",
-    "time": 1797643422926,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x797ad2392ba98534582866b38338f17019710ca0",
-    "traderName": "0xA0657D2B591E35eE216c76ad1AdF8e9386b7F043-1779887388672",
-    "title": "Bitcoin Up or Down - December 18, 8:20PM-8:25PM ET",
-    "slug": "btc-updown-5m-1797643200",
-    "outcome": "Down",
-    "asset": "788096837671255176378669911103904484325311241821480012721664630456454217729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1fff07524b310d53cb4f27e5d0402f8f1d78a4e3c16847e0e40c3db3b9c45062",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb570ac9ac2086740c9b96c6455fb6fc44abfd481967137e69ef5f6441f59d0e0:788096837671255176378669911103904484325311241821480012721664630456454217729:SELL",
     "time": 1797643422929,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x2ae5701976df188bb40da931f1f057930e154e9623d918bad0fe1a7ce95a31cb",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x82c23b461c06a79cb21cd52b81a8cbf310a46ce7f181b475d7f5a51224ba15e7:91347612786802644190925791289262433398369982302977284584087325347999217860500:BUY",
+    "time": 1797647785164,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944211",
+    "outcome": "No",
+    "asset": "91347612786802644190925791289262433398369982302977284584087325347999217860500",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x82c23b461c06a79cb21cd52b81a8cbf310a46ce7f181b475d7f5a51224ba15e7",
+    "reason": "not enough cash ($0.97) for $8.5"
   }
 ]
