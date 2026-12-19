@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xbb46a613d74fcd140da483dac7df1d1f2bfba21e7c8721e7d951d11ad90614b4:766530474109417840244330164163174655144984403496820682516608782973490167809:BUY",
-    "time": 1797691466926,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 4.5",
-    "slug": "bun-b04-ein-2026-12-19-total-4pt5",
-    "outcome": "Under",
-    "asset": "766530474109417840244330164163174655144984403496820682516608782973490167809",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbb46a613d74fcd140da483dac7df1d1f2bfba21e7c8721e7d951d11ad90614b4",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x9d9255586c30f058d7734cece86556037be2cfdddab1fc2d43e5ee2ba1121d12:766530474109417840244330164163174655144984403496820682516608782973490167809:BUY",
     "time": 1797691466932,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xce0e4e2f38ff987d9db0889a7015fec597919221b6e042d0aea66ecd29cbd267",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x2b70ae853e61a6306ed0a83e44900ccf5aec5fd95c65f8c37ca4a7e6a769c3ba:493058739723503619056117226650826163578811264675561299252327386006731882496:BUY",
+    "time": 1797696412667,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 10.5 Total Corners",
+    "slug": "epl-liv-tot-2026-12-19-corners-total-10pt5",
+    "outcome": "Over",
+    "asset": "493058739723503619056117226650826163578811264675561299252327386006731882496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b70ae853e61a6306ed0a83e44900ccf5aec5fd95c65f8c37ca4a7e6a769c3ba",
+    "reason": "not enough cash ($0.01) for $15.28"
   }
 ]
