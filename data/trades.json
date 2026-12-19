@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xa9297179f40527e36373e2ceb3065a6074becc8ccf6590c36fff84b2c85ac0f9:106870569204761245907301123670362366337366952419226439399106107271285836371495:BUY",
-    "time": 1797672664608,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Trump meets with Kim Jong Un by December 31, 2027?",
-    "slug": "trump-meets-with-kim-jong-un-by-december-31-2027",
-    "outcome": "No",
-    "asset": "106870569204761245907301123670362366337366952419226439399106107271285836371495",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa9297179f40527e36373e2ceb3065a6074becc8ccf6590c36fff84b2c85ac0f9",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x3b61d5d263c4fd9d49354e56b08a1ac5c25bab43fe8e301ccfc56ab3c8a0a4a7:102593217231488881477313407860622739492832987157932711134464619013609203192489:BUY",
     "time": 1797672664615,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x0efe9920c952c974833690eb2b27a5ec9848b7a0ea67ad798cfd01fe559ce18e",
     "reason": "settles 2027-04-19, more than 14 days out"
+  },
+  {
+    "id": "0xdecdb0073fdd308fb57053b5cbf142071b5c1de534bd51deb5120f9b824e48fc:44183060841007941425106083403659372506826645943816662119342483666562083275269:BUY",
+    "time": 1797682474053,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Norway be top 5 in the World Happiness Report 2027?",
+    "slug": "will-norway-be-top-5-in-the-world-happiness-report-2027",
+    "outcome": "No",
+    "asset": "44183060841007941425106083403659372506826645943816662119342483666562083275269",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdecdb0073fdd308fb57053b5cbf142071b5c1de534bd51deb5120f9b824e48fc",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
