@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xaf94b85e748e0f385ba09c7d3a41c5e782605d053232d7b05f5a153614375fc9:6090392942176571210841358565359296984279310628733007934070367307072941270546:BUY",
-    "time": 1797665350591,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?",
-    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
-    "outcome": "No",
-    "asset": "6090392942176571210841358565359296984279310628733007934070367307072941270546",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf94b85e748e0f385ba09c7d3a41c5e782605d053232d7b05f5a153614375fc9",
-    "reason": "not enough cash ($0.01) for $6.29"
-  },
-  {
     "id": "0x55ce3474f6dea75c52f3eb6168d31fd8f57f8f3426fed5f490eeb2a9bdf2cba0:95187385916021332154851385924507761018869367136677107702920295942566634709913:BUY",
     "time": 1797665425937,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xe3be994482420bf2ad6e68aa15f16ccd794ae2bf55e13b3b113d40b890baad8c",
     "reason": "not enough cash ($0.01) for $9.67"
+  },
+  {
+    "id": "0x6c0b106d062e08f49f49361e5871c6fc4684d8be56df48a76072c89ec700ab2f:84802581882665908907711053333173824936492586602401376389214648144171578678124:BUY",
+    "time": 1797675595101,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Le Pen endorses non-Bardella PM by April 17, 2027?",
+    "slug": "le-pen-endorses-non-bardella-pm-by-april-17-2027-20260708195808582",
+    "outcome": "No",
+    "asset": "84802581882665908907711053333173824936492586602401376389214648144171578678124",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c0b106d062e08f49f49361e5871c6fc4684d8be56df48a76072c89ec700ab2f",
+    "reason": "settles 2027-04-17, more than 14 days out"
   }
 ]
