@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x2a7d9cd2c34d7486c14429dade85be37a1d18440c114312538839f068b109970:541103724406496417720858086643025434660930883678785731990621219345622106113:BUY",
-    "time": 1797654096134,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Lakers vs. Timberwolves",
-    "slug": "nba-lal-min-2026-12-18",
-    "outcome": "Timberwolves",
-    "asset": "541103724406496417720858086643025434660930883678785731990621219345622106113",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2a7d9cd2c34d7486c14429dade85be37a1d18440c114312538839f068b109970",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xb25cc589b5977958be69921b78d342eeb2c322c3e3f6ee344c1f72276e5e2227:541103724406496417720858086643025434660930883678785731990621219345622106113:BUY",
     "time": 1797654096136,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x3da58a44ea338a8c1c16de0a4be6113994110be6f1464c9b41a59de90b070838",
     "reason": "settles 2027-01-20, more than 14 days out"
+  },
+  {
+    "id": "0xd82714b108fc830cede45b7e3eacd88f5286f456ac6a935a693cab2025d5852c:115004615660367824580886164064239503044878848033928763484460229091102712722773:BUY",
+    "time": 1797659469698,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jon Ossoff win the Democratic nomination but lose the 2028 election?",
+    "slug": "will-jon-ossoff-win-the-democratic-nomination-but-lose-the-2028-election",
+    "outcome": "No",
+    "asset": "115004615660367824580886164064239503044878848033928763484460229091102712722773",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd82714b108fc830cede45b7e3eacd88f5286f456ac6a935a693cab2025d5852c",
+    "reason": "settles 2028-11-08, more than 14 days out"
   }
 ]
