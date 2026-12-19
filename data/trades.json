@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xbfcea9eeba13a1080abbf28395f904624c2c1e89d4b926cb797258adfa418c67:10100242637659065356344833208609483492314348521867965736876278352533703558201:BUY",
-    "time": 1797660816075,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will it snow in Philadelphia on Christmas 2026?",
-    "slug": "will-it-snow-in-philadelphia-on-christmas-2026",
-    "outcome": "Yes",
-    "asset": "10100242637659065356344833208609483492314348521867965736876278352533703558201",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbfcea9eeba13a1080abbf28395f904624c2c1e89d4b926cb797258adfa418c67",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x3eb11df90caec305e0bfaaf65d6dc55f42f417c6bd95d2503b5b53f9b98157fe:10100242637659065356344833208609483492314348521867965736876278352533703558201:BUY",
     "time": 1797660816082,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x1115cacfc668c24d2a5f92e92f52663b1fa203b33f77498f1deb7104fc675200",
+    "reason": "settles 2027-04-19, more than 14 days out"
+  },
+  {
+    "id": "0xfefcee9117f128ffb85858fe79a6d73bb9fec98c68fb99fe96364e59bd89a2d3:60664469699546499364262515572828056576567344311187200566614415417264494676821:BUY",
+    "time": 1797670150364,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Will David Lisnard advance to the second round of the next French presidential election?",
+    "slug": "will-david-lisnard-advance-to-the-second-round-of-the-next-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "60664469699546499364262515572828056576567344311187200566614415417264494676821",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfefcee9117f128ffb85858fe79a6d73bb9fec98c68fb99fe96364e59bd89a2d3",
     "reason": "settles 2027-04-19, more than 14 days out"
   }
 ]
