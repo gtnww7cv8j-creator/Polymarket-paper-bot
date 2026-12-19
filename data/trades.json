@@ -522,24 +522,6 @@
     "reason": "trader bet $1 vs usual $14 (0.1x)"
   },
   {
-    "id": "0x356ad4f77c18f9c3d350521b3f83b59ee60493c9e0b62c7e9f6e8ebc43fed1a3:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
-    "time": 1797716815156,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Miami (FL) (-7.5)",
-    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
-    "outcome": "Miami (FL)",
-    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x356ad4f77c18f9c3d350521b3f83b59ee60493c9e0b62c7e9f6e8ebc43fed1a3",
-    "reason": "not enough cash ($0.22) for $2.5"
-  },
-  {
     "id": "0x221e70ae422bc6abd50f2b741af7e15bba38033236795650196fb4d793b5905c:1090751152044606702987808277839382071416709014875783721717260523294179721728:BUY",
     "time": 1797716846708,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xeec7751c59f6cc95d77289b8eb740979703139660c259c9f3e44ca2b328d4ec7",
     "reason": "settles 2026-12-24, more than 2 days out"
+  },
+  {
+    "id": "0xfd3c588e670f1814bb9bf9ea834ff6930a2004cc6b7656d98fd5a5c5038ac375:554605118241815893901556054795895568840693514577661726262638969359391784961:BUY",
+    "time": 1797722437139,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
+    "slug": "will-nvidia-close-above-its-jensen-return-close-by-december-31",
+    "outcome": "No",
+    "asset": "554605118241815893901556054795895568840693514577661726262638969359391784961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfd3c588e670f1814bb9bf9ea834ff6930a2004cc6b7656d98fd5a5c5038ac375",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
