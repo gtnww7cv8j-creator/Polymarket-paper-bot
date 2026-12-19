@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xbe2c5068550b0a27dc01509142c4867abba548a5cb68c565908aa7547bef4701:1037902987061406346153375477000418200878765346653046892804589909872744595457:BUY",
-    "time": 1797697012607,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will FC Augsburg win on 2026-12-19?",
-    "slug": "bun-aug-scp-2026-12-19-aug",
-    "outcome": "No",
-    "asset": "1037902987061406346153375477000418200878765346653046892804589909872744595457",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbe2c5068550b0a27dc01509142c4867abba548a5cb68c565908aa7547bef4701",
-    "reason": "not enough cash ($0.01) for $1.75"
-  },
-  {
     "id": "0x9413d7c20158d11aabade8b27c10d58815f119c69df9dafb2df462a82697e472:1037902987061406346153375477000418200878765346653046892804589909872744595457:BUY",
     "time": 1797697012616,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x8e4e98f726185a1dfd96dd0bbf02f32a24e8e8a5b962dcc904a53f9a91211561",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0xb2ca3100995307b7338168909b501e32ec06104df5688d36c1707d02080ab98f:777339727833292339283967051761634079852782442310477498912162334972651241472:SELL",
+    "time": 1797702985288,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
+    "slug": "epl-liv-tot-2026-12-19-total-2pt5",
+    "outcome": "Over",
+    "asset": "777339727833292339283967051761634079852782442310477498912162334972651241472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb2ca3100995307b7338168909b501e32ec06104df5688d36c1707d02080ab98f",
+    "reason": "no matching position to sell"
   }
 ]
