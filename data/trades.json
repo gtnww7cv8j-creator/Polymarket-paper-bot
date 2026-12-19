@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xb1b1ea4d1f1b13054f9481c0d4afa30526db5f554e395ba7e093b75737eb5e3f:894183588061847864366995318264559556095391452107029650072127426673697095680:BUY",
-    "time": 1797699243829,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Manchester City FC vs. Hull City AFC: O/U 3.5",
-    "slug": "epl-mac-hul-2026-12-19-total-3pt5",
-    "outcome": "Over",
-    "asset": "894183588061847864366995318264559556095391452107029650072127426673697095680",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb1b1ea4d1f1b13054f9481c0d4afa30526db5f554e395ba7e093b75737eb5e3f",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x49607d9b6c05e61730811511523baae746eb28cb67e4bc3b96ee51a0f904c00d:894183588061847864366995318264559556095391452107029650072127426673697095680:BUY",
     "time": 1797699243835,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x3b11dc597b0a55f9219e267e419e9e25b81fabf7a09f7b3f8c4f7c9092a84aae",
     "reason": "not enough cash ($0.01) for $14.19"
+  },
+  {
+    "id": "0xe2dc171abf83f594f483e49035cee3022c1a0d314c55ecd3b7d0857afe3fa4c1:564579400811802466547534150890104221828584451268618067669046519864554946560:BUY",
+    "time": 1797706194769,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Freddie Mac IPO before 2028?",
+    "slug": "will-freddie-mac-ipo-before-2028",
+    "outcome": "Yes",
+    "asset": "564579400811802466547534150890104221828584451268618067669046519864554946560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe2dc171abf83f594f483e49035cee3022c1a0d314c55ecd3b7d0857afe3fa4c1",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
