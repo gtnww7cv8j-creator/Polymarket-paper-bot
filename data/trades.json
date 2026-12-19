@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x642bcffe5372a88dd79a69b891ad8eb7f0cc1626e11411db6faf989d57dc01d9:452829208783212594981104047258766515360344162669474931658927410365138468864:BUY",
-    "time": 1797661228748,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Gamba Ōsaka vs. FC Machida Zelvia: O/U 1.5",
-    "slug": "jap-gam-zel-2026-12-19-total-1pt5",
-    "outcome": "Over",
-    "asset": "452829208783212594981104047258766515360344162669474931658927410365138468864",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x642bcffe5372a88dd79a69b891ad8eb7f0cc1626e11411db6faf989d57dc01d9",
-    "reason": "not enough cash ($0.01) for $16.16"
-  },
-  {
     "id": "0x14fe9ff443f1f1fd539c6ef6cf41f2ca98f455212e49885a551c8547da202c85:838313027671887825272212780018563317138487496977110796310488723729420386305:BUY",
     "time": 1797661266215,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x72594cd9e47e997743f47c4f1325f931f696fe57782fceb083ad1c0cb696ec0b",
     "reason": "not enough cash ($0.01) for $16.17"
+  },
+  {
+    "id": "0x24f0f80b394d8b4a7ca8b8670664b7cbb5f537c55dfa27ff318b0f5a380b26f6:91347242536105459969213788769929618447748782724898414007495579710952664644740:BUY",
+    "time": 1797670637622,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US strike on Cuba by December 31?",
+    "slug": "us-strike-on-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x24f0f80b394d8b4a7ca8b8670664b7cbb5f537c55dfa27ff318b0f5a380b26f6",
+    "reason": "not enough cash ($0.01) for $6.74"
   }
 ]
