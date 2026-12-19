@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xbeb860e085d4a27f61a5d2849dd7f919bfd6919d67774f5aa881fef1e121f8a3:51592631287802958252540893249896177087511079167144077271590070210160091808843:BUY",
-    "time": 1797675699377,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Gemini Krypton released by March 31, 2027?",
-    "slug": "gemini-krypton-released-by-march-31-2027-20261110",
-    "outcome": "No",
-    "asset": "51592631287802958252540893249896177087511079167144077271590070210160091808843",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbeb860e085d4a27f61a5d2849dd7f919bfd6919d67774f5aa881fef1e121f8a3",
-    "reason": "settles 2027-04-01, more than 14 days out"
-  },
-  {
     "id": "0x7bf440985b3fde9bd6479a9ff087537e007a7aa9262dee8d1c23da0eacf2c0ea:1039667300387118452748718826890150804646047056086333600730349996466340103169:BUY",
     "time": 1797675769543,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xaa793c0d17fa5a0a9c0054af7bb77da22ebf8ee5c15a4c4f2b76bbda61105a10",
     "reason": "not enough cash ($0.01) for $5.82"
+  },
+  {
+    "id": "0xd3fe2bc900ff7b951bb7cc90d29113dc206a22b470e22aa153bf6e8a2b455126:683853220673623763418541620622047276607983847419353936792991969502233100289:BUY",
+    "time": 1797685149843,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Brentford FC vs. Newcastle United FC: O/U 3.5",
+    "slug": "epl-bre-new-2026-12-19-total-3pt5",
+    "outcome": "Under",
+    "asset": "683853220673623763418541620622047276607983847419353936792991969502233100289",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd3fe2bc900ff7b951bb7cc90d29113dc206a22b470e22aa153bf6e8a2b455126",
+    "reason": "not enough cash ($0.01) for $15.47"
   }
 ]
