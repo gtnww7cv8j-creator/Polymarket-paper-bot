@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xf4a5679f85a06d7040af8a18057b3380033b87934c6a6152e73ecdbcfbdbf707:41165944222709628512236041489642224719887675711712260406682072602503421402797:BUY",
-    "time": 1797671538482,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 56 and 65 on December 18?",
-    "slug": "will-the-fear-greed-index-be-56-65-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "41165944222709628512236041489642224719887675711712260406682072602503421402797",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf4a5679f85a06d7040af8a18057b3380033b87934c6a6152e73ecdbcfbdbf707",
-    "reason": "price 0.003 outside 0.02-0.98"
-  },
-  {
     "id": "0xb1e9689e412421b9aef3c2aff28a4b465d59efd662c3c6defcda1951e9c92191:41165944222709628512236041489642224719887675711712260406682072602503421402797:BUY",
     "time": 1797671538489,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xe2b281c429cc42e9bc89d17a8ddb9df5a0e33ed7ee739b6dedced51400f62e35",
     "reason": "not enough cash ($0.01) for $15.5"
+  },
+  {
+    "id": "0x2acf65deeaed47b677170f56238c97c7889d77255903cd58fd96086dc94d2843:56744960523067216708088577780737386609755066752336622497008151970898856724825:BUY",
+    "time": 1797681099020,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B200 rental price in January 2027 be above $7.50?",
+    "slug": "b200-average-rental-price-in-january-2027-above-7pt50",
+    "outcome": "Yes",
+    "asset": "56744960523067216708088577780737386609755066752336622497008151970898856724825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2acf65deeaed47b677170f56238c97c7889d77255903cd58fd96086dc94d2843",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
