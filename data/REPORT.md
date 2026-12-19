@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 12:44:38 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 12:45:39 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $153.90 | **$53.90** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $153.89 | **$53.89** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -25,7 +25,7 @@ _Updated Sat, 19 Dec 2026 12:44:38 GMT · paper money only_
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.17 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.40 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.02 | xtxpleasecallme |
-| Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $0.79 | xtxpleasecallme |
+| Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $0.78 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $0.94 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $0.53 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.62 | xtxpleasecallme |
