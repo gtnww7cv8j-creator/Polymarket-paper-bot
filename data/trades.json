@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6c8796c997d2aba2d51c80744408ec25b0e034df7cfb5e8539c2703498c857d0:66333961507318913179306831195745903568764809539782842812044490126936676257357:BUY",
-    "time": 1797701430376,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
-    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
-    "outcome": "No",
-    "asset": "66333961507318913179306831195745903568764809539782842812044490126936676257357",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c8796c997d2aba2d51c80744408ec25b0e034df7cfb5e8539c2703498c857d0",
-    "reason": "not enough cash ($0.01) for $6.33"
-  },
-  {
     "id": "0xe73a3a5179f4216e3fc9571aec0761805475450621a907a48cfc79b5c7f09eee:8067316899689627490361951940689668400713169807358237700930099329726428870740:BUY",
     "time": 1797701500153,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x40cf5a274efbd14c572af2c68bc8aac907e96997c64142e5674c140beb5271ff",
     "reason": "settles 2027-03-14, more than 14 days out"
+  },
+  {
+    "id": "0x812a8c52c7fbcd6f40d34bd8331050bfb50d5f416ebefc69741c64c28bed2d88:1037080366199899058605745443001644189146733548130135618978554396914187502081:BUY",
+    "time": 1797709119022,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tabby Stoecker & Mark Karmalita win Strictly Come Dancing 2026?",
+    "slug": "will-tabby-stoecker-and-mark-karmalita-win-strictly-come-dancing-2026",
+    "outcome": "No",
+    "asset": "1037080366199899058605745443001644189146733548130135618978554396914187502081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x812a8c52c7fbcd6f40d34bd8331050bfb50d5f416ebefc69741c64c28bed2d88",
+    "reason": "not enough cash ($0.01) for $2.04"
   }
 ]
