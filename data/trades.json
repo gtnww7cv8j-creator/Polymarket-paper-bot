@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x68f21e816100728551a5764d6631984579cc4b27f5ac42c8b0661405f01fc358:472865709531002126221314798737992650125580437222430398989346714522094665729:BUY",
-    "time": 1797680258699,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Stockport County FC (-1.5)",
-    "slug": "el1-sto-mkd-2026-12-19-spread-home-1pt5",
-    "outcome": "Milton Keynes Dons FC",
-    "asset": "472865709531002126221314798737992650125580437222430398989346714522094665729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x68f21e816100728551a5764d6631984579cc4b27f5ac42c8b0661405f01fc358",
-    "reason": "not enough cash ($0.01) for $15.56"
-  },
-  {
     "id": "0x80547f8129a57922227171b15120beaa88aff879984dcc2101f02b20abe47c34:59636464215286021132979645012393152940688537748853872036877424938611254587559:BUY",
     "time": 1797680258714,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x744f331a2763098ede87b14d7dea97cb25f02b26b9bdbd4046d5afbfc8b3be25",
     "reason": "settles 2027-06-07, more than 14 days out"
+  },
+  {
+    "id": "0x11c47c6260a81236295c2811a2e9e2c927afaa0ee4745de31f5d0ce18004173c:1774857183100866845599924965988727942701536213680254621855115660693270953985:BUY",
+    "time": 1797689877140,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dolphins vs. Packers AND Seahawks vs. Eagles AND Eli Junior Kroupi: Anytime Goalscorer",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1774857183100866845599924965988727942701536213680254621855115660693270953985",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11c47c6260a81236295c2811a2e9e2c927afaa0ee4745de31f5d0ce18004173c",
+    "reason": "no settle date"
   }
 ]
