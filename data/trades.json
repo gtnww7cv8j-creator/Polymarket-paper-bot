@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xb66508f4851ce18893533c553a2c8d3ef32d43b87d92574cda6bf7063fb2f05e:51300095947675323237740072486314873466298168319381689114398996467190241185098:BUY",
-    "time": 1797666962395,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the median home value in Dallas Metro be between $387,000 and $391,000 on December 31?",
-    "slug": "will-the-median-home-value-in-dallas-metro-be-between-387000-and-391000-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "51300095947675323237740072486314873466298168319381689114398996467190241185098",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb66508f4851ce18893533c553a2c8d3ef32d43b87d92574cda6bf7063fb2f05e",
-    "reason": "settles 2027-01-11, more than 14 days out"
-  },
-  {
     "id": "0x179fcc3977c88c122eb8dc5ad05aa1380369465c9e750d2d261c372f96c43593:80325284406862491157972274795534715902949185876955219596511597007871035184431:BUY",
     "time": 1797666962533,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x8a7afd75c24cffc9858fa0469a33fc444d222c8ae4eff1c76b12a03c7e2887d5",
     "reason": "settles 2027-01-22, more than 14 days out"
+  },
+  {
+    "id": "0xaeb3fc52580d45d4b6bcf9da147036f1cabafdd9469787daaee11a3dadf58e09:95061518882030674387294415650193141971601773782396876302607454729434509424674:BUY",
+    "time": 1797676365499,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PAN win the most seats in the 2027 Nuevo León Congress election?",
+    "slug": "will-pan-win-the-most-seats-in-the-2027-nuevo-leon-congress-election",
+    "outcome": "Yes",
+    "asset": "95061518882030674387294415650193141971601773782396876302607454729434509424674",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaeb3fc52580d45d4b6bcf9da147036f1cabafdd9469787daaee11a3dadf58e09",
+    "reason": "settles 2027-06-07, more than 14 days out"
   }
 ]
