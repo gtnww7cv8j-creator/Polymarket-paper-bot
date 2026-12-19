@@ -1170,24 +1170,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x742127097f34578eda8fdf88c22ff00878a49b4904ed5b59693ab1e2cb0d00f2:764216083371710289478229639352963323420196274600709988794188997409443414017:SELL",
-    "time": 1797654174227,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 11:20PM-11:25PM ET",
-    "slug": "btc-updown-5m-1797654000",
-    "outcome": "Down",
-    "asset": "764216083371710289478229639352963323420196274600709988794188997409443414017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x742127097f34578eda8fdf88c22ff00878a49b4904ed5b59693ab1e2cb0d00f2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x28b1db9202a62368e42430a95600114a1b4fb2c2d130d4d087870d53a8a8efe1:764216083371710289478229639352963323420196274600709988794188997409443414017:SELL",
     "time": 1797654174235,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x81023d152e7b92f25529d35cc68c980497f2514bacf371e4d73c7cdb4e9fbf6a",
     "reason": "not enough cash ($0.01) for $1.45"
+  },
+  {
+    "id": "0xaab02c56e4e84b0ce72d0aaf005839a518656d19fdd44a6bbb3a4f2a6bfc33f9:838313027671887825272212780018563317138487496977110796310488723729420386305:BUY",
+    "time": 1797662425627,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Jets vs. Cardinals: 1Q O/U 13.5",
+    "slug": "nfl-nyj-ari-2026-12-20-1q-total-13pt5",
+    "outcome": "Under",
+    "asset": "838313027671887825272212780018563317138487496977110796310488723729420386305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaab02c56e4e84b0ce72d0aaf005839a518656d19fdd44a6bbb3a4f2a6bfc33f9",
+    "reason": "not enough cash ($0.01) for $2.94"
   }
 ]
