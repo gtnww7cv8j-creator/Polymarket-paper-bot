@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x3a759d1f73654ff1f036ef293bfe2f4538d8615a623fb806b14d28eeb5449f2a:58079372519285256206071281503941058048938757477798320409232164179750206855927:BUY",
-    "time": 1797661642265,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540",
-    "outcome": "No",
-    "asset": "58079372519285256206071281503941058048938757477798320409232164179750206855927",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3a759d1f73654ff1f036ef293bfe2f4538d8615a623fb806b14d28eeb5449f2a",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0xb16217a03c2654929f51d2da21656021a0052defc09b4889dc7a62fe45645366:58419103350049075941040353969100588509889502886425695188255745276165157978877:BUY",
     "time": 1797661679493,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xfc15dcdd253c3d054c862ad326f9fb9b55e5d33fcb7088d390d703cf32c16847",
     "reason": "not enough cash ($0.01) for $7.17"
+  },
+  {
+    "id": "0xd5d2f992f96646b0602df39a4fc2e248c41fd3cd752f66a749dbe7df01e8e9aa:895479504930317718621483546553563363254786404281747554833040030160792846337:BUY",
+    "time": 1797671350220,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Woking FC vs. Eastleigh FC: O/U 5.5",
+    "slug": "enl-wok-eas-2026-12-19-total-5pt5",
+    "outcome": "Under",
+    "asset": "895479504930317718621483546553563363254786404281747554833040030160792846337",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd5d2f992f96646b0602df39a4fc2e248c41fd3cd752f66a749dbe7df01e8e9aa",
+    "reason": "not enough cash ($0.01) for $10.01"
   }
 ]
