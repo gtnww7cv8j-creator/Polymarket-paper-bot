@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0xbd84989c3c6154a351cddeebdaa7023c1b98c4ca762f8b67cd13113ac1c11fde:901461461635005021221415892124966921457029894602193461293057916165433589760:BUY",
-    "time": 1797654096094,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Warriors vs. Raptors",
-    "slug": "nba-gsw-tor-2026-12-18",
-    "outcome": "Warriors",
-    "asset": "901461461635005021221415892124966921457029894602193461293057916165433589760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbd84989c3c6154a351cddeebdaa7023c1b98c4ca762f8b67cd13113ac1c11fde",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x306fba1146ef08e3de4749702cd7c8a3004259d4a5f42d1371b558abee608420:541103724406496417720858086643025434660930883678785731990621219345622106113:BUY",
     "time": 1797654096096,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x0ff89292ca20511f1ba919c900cf9e98192397ff8d4f83daed7d87a8d0dfa905",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x3eae672f0febb9927b36092f60f305577d5a5c273715f6c6465e0688b6e13860:1231139771579695527897470030758498608691031041093499871230429077969462886656:BUY",
+    "time": 1797659055346,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic's next Claude release be a Sonnet model?",
+    "slug": "will-anthropics-next-claude-release-be-a-sonnet-model",
+    "outcome": "Yes",
+    "asset": "1231139771579695527897470030758498608691031041093499871230429077969462886656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3eae672f0febb9927b36092f60f305577d5a5c273715f6c6465e0688b6e13860",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
