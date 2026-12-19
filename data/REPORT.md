@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 17:15:55 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 17:16:57 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $159.45 | **$59.45** | $0.01 | $54.55 | 30 | 7 / 10 |
+| $159.43 | **$59.43** | $0.01 | $54.55 | 30 | 7 / 10 |
 
 ## Open bets
 
@@ -30,7 +30,7 @@ _Updated Sat, 19 Dec 2026 17:15:55 GMT · paper money only_
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $0.46 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.45 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.23 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.69 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.67 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.10 | xtxpleasecallme |
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.01 | xtxpleasecallme |
