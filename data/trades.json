@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x59105fa54a856b60cafb58c0855fdb21e94f9c5e2cf476ee09cbd3c461a81cfc:22152796314047473364737353664534636208245732956656124904509871968249065093894:BUY",
-    "time": 1797670749863,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Madrid host the final of the 2030 FIFA World Cup?",
-    "slug": "will-madrid-host-the-final-of-the-2030-fifa-world-cup-20260805200159831",
-    "outcome": "No",
-    "asset": "22152796314047473364737353664534636208245732956656124904509871968249065093894",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x59105fa54a856b60cafb58c0855fdb21e94f9c5e2cf476ee09cbd3c461a81cfc",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0xf912213b02932b6ed19a693f22f42d59e0e015e13dc4fcbd4b550891ecad2137:1188798982240256167316615911513322384572489881331520905506605811080810725376:BUY",
     "time": 1797670824515,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xcc7e07c88c2e60c001990190c3dd02b17397e7cf18113505abd0cf18c5ab92de",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x2f6853775eeaceb626fc97a97cadb2bed62859781260cf295ae2a5f0916eadcd:93326918259024916154867823545869906956149693126926336243853040058039211747348:BUY",
+    "time": 1797680364496,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the South African Reserve Bank make no change to the repo rate at the January meeting?",
+    "slug": "will-the-south-african-reserve-bank-make-no-change-to-the-repo-rate-at-the-january-2027-meeting",
+    "outcome": "No",
+    "asset": "93326918259024916154867823545869906956149693126926336243853040058039211747348",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2f6853775eeaceb626fc97a97cadb2bed62859781260cf295ae2a5f0916eadcd",
+    "reason": "settles 2027-01-28, more than 14 days out"
   }
 ]
