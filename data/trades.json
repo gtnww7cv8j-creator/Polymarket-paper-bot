@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8ec4f5159df26ac5b6c72efce75b420b58bc3a27180e220a12120c99f432df99:24008301120639626284183659345425473336217777877996805928583982207989440857223:BUY",
-    "time": 1797701078500,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "OpenAI IPO closing market cap above $1.6T?",
-    "slug": "openai-ipo-closing-market-cap-above-1pt6t",
-    "outcome": "No",
-    "asset": "24008301120639626284183659345425473336217777877996805928583982207989440857223",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8ec4f5159df26ac5b6c72efce75b420b58bc3a27180e220a12120c99f432df99",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x2b822a60ea85b6e3af2a9d4b2e6e0323fe114214f4874f4b7df03815605e8e4d:24008301120639626284183659345425473336217777877996805928583982207989440857223:BUY",
     "time": 1797701078508,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xf768bc062cc9c048a38fb24b113199c297b8ce6796d6aee568fa92ee39ad2ff7",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x1a869c573c9cc6ba7243da070b3fb802636c26b5291cf43d10d7ee4cbc07412b:1802669005860066120795860448679223165988715060616377365807698983694804975617:BUY",
+    "time": 1797708308954,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "FC Basel 1893 vs. FC Zurich: Both Teams to Score AND AS Roma vs. Juventus FC: Both Teams to Score AND Spread: FC Barcelona (-2.5)",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1802669005860066120795860448679223165988715060616377365807698983694804975617",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1a869c573c9cc6ba7243da070b3fb802636c26b5291cf43d10d7ee4cbc07412b",
+    "reason": "no settle date"
   }
 ]
