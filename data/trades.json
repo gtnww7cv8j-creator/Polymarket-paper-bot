@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xde9673add71ddb70c6f41d3d3fa100d7535669e9da33e5f35618cb5f8488a33e:1048334961441849631379742670241075974499746562812249455708990402211614818305:BUY",
-    "time": 1797672890507,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $800M by December 31?",
-    "slug": "will-the-total-domestic-gross-for-avengers-doomsday-be-less-than-800m-by-december-31",
-    "outcome": "No",
-    "asset": "1048334961441849631379742670241075974499746562812249455708990402211614818305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xde9673add71ddb70c6f41d3d3fa100d7535669e9da33e5f35618cb5f8488a33e",
-    "reason": "not enough cash ($0.01) for $16.1"
-  },
-  {
     "id": "0x8bd1da11cd7e3fff8734fe860099f719439f10dff83285d695840218bd556052:1137012298736171544358619618614482592300970068922253768023225819001249597696:BUY",
     "time": 1797672965219,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xeca2a766a0dd6c8e1e1da884d7e493a012648fbe2df9ea2b9cf8a6cbab792170",
     "reason": "settles 2027-01-14, more than 14 days out"
+  },
+  {
+    "id": "0x8309e0e21427b9bb8391fc141e813fba152dc28971491595123b4a360324b7f7:67333573321401760751998189214273355816870316366170871279089985117644832349293:BUY",
+    "time": 1797682649556,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will London have between 25-40mm of precipitation in December?",
+    "slug": "will-london-have-between-25-40mm-of-precipitation-in-december",
+    "outcome": "Yes",
+    "asset": "67333573321401760751998189214273355816870316366170871279089985117644832349293",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8309e0e21427b9bb8391fc141e813fba152dc28971491595123b4a360324b7f7",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
