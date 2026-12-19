@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x998c90cda6ce4856f94ee9f3ea25faeb17c878364de51ef4142c1e5354751886:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797673227732,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x998c90cda6ce4856f94ee9f3ea25faeb17c878364de51ef4142c1e5354751886",
-    "reason": "not enough cash ($0.01) for $6.73"
-  },
-  {
     "id": "0x65ef3e845d595adf5c2bd826d8ca48af143f0195056bd7f3c520a0692c7a3181:59963905291769609339374977437907907694040803251956064588582269566470050225035:BUY",
     "time": 1797673265363,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x429c61c4d261dc6a269801b2337d3840fe11645f295253e8b3720e87ed881fe6",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x2ffbf4f0c6c61a31d33408f58eaafdc8086792e0b49a3c00b82a47f0a8015dd3:59419636293222219488471455185259622547948211149374686212263439063024624567190:BUY",
+    "time": 1797683598838,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn H200 rental price in December 2028 be above $17.00?",
+    "slug": "h200-average-rental-price-in-december-2028-above-17pt00",
+    "outcome": "Yes",
+    "asset": "59419636293222219488471455185259622547948211149374686212263439063024624567190",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2ffbf4f0c6c61a31d33408f58eaafdc8086792e0b49a3c00b82a47f0a8015dd3",
+    "reason": "settles 2029-01-01, more than 14 days out"
   }
 ]
