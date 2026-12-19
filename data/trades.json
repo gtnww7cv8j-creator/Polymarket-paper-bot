@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xb5e64a031019dcd80c6692bfd895b56d073e3acb20fd6b7032b4681ed19d62ab:829733117380047518717131766345915669119250163391618033553557724945121804289:BUY",
-    "time": 1797641048916,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Rockets vs. Grizzlies",
-    "slug": "nba-hou-mem-2026-12-18",
-    "outcome": "Grizzlies",
-    "asset": "829733117380047518717131766345915669119250163391618033553557724945121804289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb5e64a031019dcd80c6692bfd895b56d073e3acb20fd6b7032b4681ed19d62ab",
-    "reason": "not enough cash ($0.97) for $1"
-  },
-  {
     "id": "0x8d49fd6bdb05ff7b51d8d830370e5117ff29730bc9d4bb29261a8c0a0629699f:713965791885798041364774509366520596248622311743284895771488392507364999168:SELL",
     "time": 1797641050600,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x4f91641e9ecde6c5a3f95959277c817fbef976240f330e146b306833d0703121",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5607b17d69534ef9e06d4022c8afba4850ee63d22ecd2a52085b3e89d47832d2:9372949060812459798835261243307141491462306345190756342313285133372827839836:BUY",
+    "time": 1797643459952,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Israeli election called by December 31, 2027?",
+    "slug": "next-israeli-election-called-by-december-31-2027",
+    "outcome": "No",
+    "asset": "9372949060812459798835261243307141491462306345190756342313285133372827839836",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5607b17d69534ef9e06d4022c8afba4850ee63d22ecd2a52085b3e89d47832d2",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
