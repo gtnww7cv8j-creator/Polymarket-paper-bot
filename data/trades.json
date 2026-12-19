@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe3b052a936f33ab76b5144af0e52cc9e95b6d742dc0bd0df198ed4b3304e5d62:96556356067811513831576388768774176708546026207612995582032350128910350040324:BUY",
-    "time": 1797677803659,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Bola Tinubu win the 2027 Nigerian Presidential Election?",
-    "slug": "will-bola-tinubu-win-the-2027-nigerian-presidential-election-20260602163030949",
-    "outcome": "No",
-    "asset": "96556356067811513831576388768774176708546026207612995582032350128910350040324",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe3b052a936f33ab76b5144af0e52cc9e95b6d742dc0bd0df198ed4b3304e5d62",
-    "reason": "settles 2027-01-17, more than 14 days out"
-  },
-  {
     "id": "0xb3bacd9ff0174f6fe211b2dac1a98f3a1fa955dc0f414689cadfbee7d8cdd405:1848113643517668174210897493863093875851585726215323151190727199794990725645:BUY",
     "time": 1797677838142,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xa679bed8fcddbc0c311eff7dc08359145ceca241b661575d0d849c7cc86af114",
+    "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0xd3b9402ddb89ac6b32e0eb62c722b5789b50250f4dea83511ca1c2d29529a86d:113932186081518129072889415862448339111820628509339080976028232809448587413780:BUY",
+    "time": 1797687935554,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Manchester United be relegated from the 2026-27 Premier League?",
+    "slug": "will-manchester-united-be-relegated-from-premier-league-2026-27",
+    "outcome": "Yes",
+    "asset": "113932186081518129072889415862448339111820628509339080976028232809448587413780",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd3b9402ddb89ac6b32e0eb62c722b5789b50250f4dea83511ca1c2d29529a86d",
     "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
