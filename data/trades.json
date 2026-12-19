@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x17b7d5f91ae1fceda2df7927449771b0c421f081d5b2b781ae2e9ff285491a0f:1184394209276256078832225878824738415033293313267120133382417481042650726656:BUY",
-    "time": 1797681698890,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will NVIDIA be the 2nd largest company by market cap end of 2027?",
-    "slug": "will-nvidia-be-the-second-largest-company-in-the-world-by-market-cap-on-december-31-2027",
-    "outcome": "Yes",
-    "asset": "1184394209276256078832225878824738415033293313267120133382417481042650726656",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x17b7d5f91ae1fceda2df7927449771b0c421f081d5b2b781ae2e9ff285491a0f",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x65cfdcc26d9935144c48ca219d8a76869dc9920b0e73ce701beee2b04078da43:43065119752092015217487765231672101634549696439027840695890322965867235522990:BUY",
     "time": 1797681733979,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xe894f7f792d63db917f6a5ec55e580b08e331cc4b0d02005de9cbc22767fa035",
     "reason": "not enough cash ($0.01) for $5.91"
+  },
+  {
+    "id": "0x4c319a97a4d62fac2f58aec32ce32393ac22bfc1b93002726654f8ad45c220ef:735190538201166907716144772136564468589144474529735445222396598215143063553:BUY",
+    "time": 1797690900766,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "SK Beveren vs. Yellow-Red KV Mechelen: O/U 3.5",
+    "slug": "bel1-bev-yrm-2026-12-19-total-3pt5",
+    "outcome": "Under",
+    "asset": "735190538201166907716144772136564468589144474529735445222396598215143063553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c319a97a4d62fac2f58aec32ce32393ac22bfc1b93002726654f8ad45c220ef",
+    "reason": "not enough cash ($0.01) for $1.59"
   }
 ]
