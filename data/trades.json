@@ -4820,5 +4820,41 @@
     "pnl": null,
     "sourceTx": "0x03e9930d165c5730d877714b63ea9eef9167a957dba173f02d434678b16dce7b",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x2b89a01527ca8276fa2ec5bc6b65283a2769f65a34d756b3575a30ab92d3f8fc:98870155524523739892290657289956254521139477844592706058863957781434604398487:BUY",
+    "time": 1797719131557,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
+    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "98870155524523739892290657289956254521139477844592706058863957781434604398487",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b89a01527ca8276fa2ec5bc6b65283a2769f65a34d756b3575a30ab92d3f8fc",
+    "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0c19e58b2ac31ad4201b3c2920e357bf28ba37b1648227041f83c90448b42d3b:10141922899931052444489403904363311076586973531642767046209252219218178227039:BUY",
+    "time": 1797719163602,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Gemini Krypton released by January 31, 2027?",
+    "slug": "gemini-krypton-released-by-january-31-2027-20261110",
+    "outcome": "Yes",
+    "asset": "10141922899931052444489403904363311076586973531642767046209252219218178227039",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0c19e58b2ac31ad4201b3c2920e357bf28ba37b1648227041f83c90448b42d3b",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
