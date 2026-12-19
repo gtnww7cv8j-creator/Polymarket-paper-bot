@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xac15f286fe28857405939fc04a039ce83c260ab4826ea0bfe108f238b15d52c9:713965791885798041364774509366520596248622311743284895771488392507364999169:SELL",
-    "time": 1797640822819,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 18, 7:40PM-7:45PM ET",
-    "slug": "btc-updown-5m-1797640800",
-    "outcome": "Down",
-    "asset": "713965791885798041364774509366520596248622311743284895771488392507364999169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xac15f286fe28857405939fc04a039ce83c260ab4826ea0bfe108f238b15d52c9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf4681242cc70acc6bdce83ac70eeb0114f75d14cf38970855ffbd8d154602d37:713965791885798041364774509366520596248622311743284895771488392507364999169:SELL",
     "time": 1797640822822,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x53954cd51bf26e7a90d23e81448c48e9b53f87d54ea975c3efc84cb470b50800",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x0e397f7af26e8d56d96831d8ddbbde653ded121cca7105b571c1831bc8da7271:34238628793638213603069234967769237415528137445701503301120257988440628257265:BUY",
+    "time": 1797642934371,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US imposes new sanctions on China by December 31, 2026?",
+    "slug": "us-imposes-new-sanctions-on-china-by-december-31-20261120",
+    "outcome": "No",
+    "asset": "34238628793638213603069234967769237415528137445701503301120257988440628257265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0e397f7af26e8d56d96831d8ddbbde653ded121cca7105b571c1831bc8da7271",
+    "reason": "not enough cash ($0.97) for $20.09"
   }
 ]
