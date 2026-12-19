@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x20cf30294d145592a39a3859d8b458d5770ab91d60745a8d4490ad7acf682044:28463331704684150028760911295642145693285962654820323972966185509487753276788:BUY",
-    "time": 1797671914232,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yin Li be the next member of China’s Politburo Standing Committee?",
-    "slug": "will-yin-li-be-the-next-member-of-chinas-politburo-standing-committee",
-    "outcome": "Yes",
-    "asset": "28463331704684150028760911295642145693285962654820323972966185509487753276788",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x20cf30294d145592a39a3859d8b458d5770ab91d60745a8d4490ad7acf682044",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x0f4745c4c5c0349386f8edc75cba2f185e0000dfcfc998a14a0bb03c096c36d2:1188798982240256167316615911513322384572489881331520905506605811080810725376:BUY",
     "time": 1797671988862,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x65cfdcc26d9935144c48ca219d8a76869dc9920b0e73ce701beee2b04078da43",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x7975d4614c4a74219c9bd6a4372a7e705ecea6e4401672c7c94cf97e0bbbce3b:1188798982240256167316615911513322384572489881331520905506605811080810725632:BUY",
+    "time": 1797681805113,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-355m-and-365m-tighter-brackets",
+    "outcome": "Yes",
+    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725632",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7975d4614c4a74219c9bd6a4372a7e705ecea6e4401672c7c94cf97e0bbbce3b",
+    "reason": "not enough cash ($0.01) for $3.19"
   }
 ]
