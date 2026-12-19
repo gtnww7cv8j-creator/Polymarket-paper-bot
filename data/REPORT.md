@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 17:11:49 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 17:12:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $160.22 | **$60.22** | $0.01 | $54.55 | 30 | 7 / 10 |
+| $160.29 | **$60.29** | $0.01 | $54.55 | 30 | 7 / 10 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 19 Dec 2026 17:11:49 GMT · paper money only_
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.50 | xtxpleasecallme |
 | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $15.71 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.66 | xtxpleasecallme |
-| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $12.05 | xtxpleasecallme |
+| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $12.12 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $7.96 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.61 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.40 | xtxpleasecallme |
