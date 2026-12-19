@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x66328e16fe48e8e71076ceade663c6299fc06be2b24a12f1fa4c7579526c48f8:1336506066362664081736624071178469961535112947936537325604956614611441811456:BUY",
-    "time": 1797655262559,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will UK annual inflation be 3.1% or less in December?",
-    "slug": "will-uk-annual-inflation-be-3pt1-or-less-in-december",
-    "outcome": "Yes",
-    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441811456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x66328e16fe48e8e71076ceade663c6299fc06be2b24a12f1fa4c7579526c48f8",
-    "reason": "settles 2027-01-20, more than 14 days out"
-  },
-  {
     "id": "0xbd5ff3ba892729b5884b7ecaa7c3da2296a00c198cad62c943eb7b1e9c2fa307:3873809357963238433447542907796505232883314934955299275733610547091292406092:BUY",
     "time": 1797655373490,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x6e496eaf3ccf9f5954c26de3a0ed49b9f08479e9f9e79b78844122e5cb76496e",
     "reason": "settles 2029-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x626fbb14f7de7ff776be3006513afdf7753d0e54ccb87bf48c18a4cd9ef1aeec:60890427119103498326049151021373687429730355626262527707995530426148565412193:BUY",
+    "time": 1797664938936,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Another NATO Article 4 invocation by March 31, 2027?",
+    "slug": "another-nato-article-4-invocation-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "60890427119103498326049151021373687429730355626262527707995530426148565412193",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x626fbb14f7de7ff776be3006513afdf7753d0e54ccb87bf48c18a4cd9ef1aeec",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
