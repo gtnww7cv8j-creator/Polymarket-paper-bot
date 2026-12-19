@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 13:25:43 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 13:26:44 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $154.43 | **$54.43** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $154.30 | **$54.30** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -22,7 +22,7 @@ _Updated Sat, 19 Dec 2026 13:25:43 GMT · paper money only_
 | Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $3.03 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.85 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.02 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $4.01 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.88 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.40 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.02 | xtxpleasecallme |
 | Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $0.64 | xtxpleasecallme |
