@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 01:00:27 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 01:01:29 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $195.85 | **$95.85** | $0.97 | $82.01 | 26 | 5 / 6 |
+| $194.53 | **$94.53** | $0.97 | $82.01 | 26 | 5 / 6 |
 
 ## Open bets
 
@@ -15,13 +15,13 @@ _Updated Sat, 19 Dec 2026 01:00:27 GMT · paper money only_
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $20.79 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 218.5 | Under | $16.51 | $15.06 | xtxpleasecallme |
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $19.00 | xtxpleasecallme |
-| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $8.14 | xtxpleasecallme |
+| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $6.64 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.48 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $14.11 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.98 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $8.63 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.99 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $8.88 | xtxpleasecallme |
 | Knicks vs. Wizards: O/U 219.5 | Under | $5.00 | $4.59 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $10.17 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $10.10 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.06 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.65 | xtxpleasecallme |
