@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x6e173bfc623fa3c8a513acebc0b9cf68fb8262d395f7e0ad283a7f39b3af2d65:745765088966977908436478612892413115579072120902645371399599028908750536705:BUY",
-    "time": 1797675804513,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: SV 07 Elversberg (-3.5)",
-    "slug": "bun-elv-hsv-2026-12-19-spread-home-3pt5",
-    "outcome": "Hamburger SV",
-    "asset": "745765088966977908436478612892413115579072120902645371399599028908750536705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6e173bfc623fa3c8a513acebc0b9cf68fb8262d395f7e0ad283a7f39b3af2d65",
-    "reason": "not enough cash ($0.01) for $16.07"
-  },
-  {
     "id": "0x6f9b8a679c78c532be4d2303df89f2dc6c5caee830878f2eceaa64f145e23507:114454770900128706216677308990258349646144717988369436940913435975260692501417:BUY",
     "time": 1797675875273,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xad8bcc0d18c52988bde42849fb2ed12c3c65ea7372ca970d43825b7f9c48f421",
     "reason": "not enough cash ($0.01) for $7.71"
+  },
+  {
+    "id": "0xe6ba1619ba40b41aa9dbd13578e8d907688964384180f83bd474e4fef7db94d3:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
+    "time": 1797685291808,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
+    "outcome": "Yes",
+    "asset": "108666902993460052548356894576792031068019553485832706137527731404107083354939",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe6ba1619ba40b41aa9dbd13578e8d907688964384180f83bd474e4fef7db94d3",
+    "reason": "not enough cash ($0.01) for $15.44"
   }
 ]
