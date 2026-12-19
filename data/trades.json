@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x9b013b7899610eed9f9497f0c8de2cb61bfe5fd72b075870531916d60bbece62:668837647062159388875520532309379318593580159419498254071275781366308929537:BUY",
-    "time": 1797637900910,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Knicks vs. Wizards",
-    "slug": "nba-nyk-was-2026-12-18",
-    "outcome": "Wizards",
-    "asset": "668837647062159388875520532309379318593580159419498254071275781366308929537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b013b7899610eed9f9497f0c8de2cb61bfe5fd72b075870531916d60bbece62",
-    "reason": "not enough cash ($0.97) for $1.01"
-  },
-  {
     "id": "0xae467376ec9fc05e27a8f6f5fca0d9960271ed965953b72cac4ec803c2a9892a:1321390016152865091959168854083788617895505008417231987741742558463362336256:BUY",
     "time": 1797637901522,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xc798c0906dc7e0de3c7cedabdd55ff23ea326142778eb38cc91f950573da9dc5",
     "reason": "not enough cash ($0.97) for $6.4"
+  },
+  {
+    "id": "0x57b4f0c017cc985d44ca89eea1777b3ec98e044043692888183d3d5d197ddfad:681190030568961274575679721038678877140855988685918902810646681701687754752:BUY",
+    "time": 1797639343397,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+    "traderName": "Robloxlegend2008",
+    "title": "Cavaliers vs. Pistons",
+    "slug": "nba-cle-det-2026-12-18",
+    "outcome": "Cavaliers",
+    "asset": "681190030568961274575679721038678877140855988685918902810646681701687754752",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x57b4f0c017cc985d44ca89eea1777b3ec98e044043692888183d3d5d197ddfad",
+    "reason": "not enough cash ($0.97) for $19.95"
   }
 ]
