@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x2aa8c7cbb23156492d9982fa3563f3dda4a92b43137a8dc4e1c9d4790bad7ab3:900533623583194634704524414277737548165830715259211212033485555896418304001:BUY",
-    "time": 1797680469309,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Nvidia acquire or acquihire an AI lab before 2028?",
-    "slug": "will-nvidia-acquire-or-acquihire-an-ai-lab-before-2028",
-    "outcome": "No",
-    "asset": "900533623583194634704524414277737548165830715259211212033485555896418304001",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2aa8c7cbb23156492d9982fa3563f3dda4a92b43137a8dc4e1c9d4790bad7ab3",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x70d7d1eba0723e348f27b413645a537240a911023032093327a42f21c16e45f9:900533623583194634704524414277737548165830715259211212033485555896418304001:BUY",
     "time": 1797680469318,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xeaaf6ef0cba18a1d49137fc550af5c0414f7bfeffce9875438b6404a099d8be2",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xee2521cf78ff884fd26d6e60e9aa5289a6be1844de0ae33e2dc9bf2089670852:1131163246258089437399363296307377042780291967657598008921237793718721839360:BUY",
+    "time": 1797690123471,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
+    "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261222",
+    "outcome": "Yes",
+    "asset": "1131163246258089437399363296307377042780291967657598008921237793718721839360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xee2521cf78ff884fd26d6e60e9aa5289a6be1844de0ae33e2dc9bf2089670852",
+    "reason": "not enough cash ($0.01) for $1.24"
   }
 ]
