@@ -4442,5 +4442,23 @@
     "pnl": null,
     "sourceTx": "0x16f80a9b1b7043281b7098a9268d3b44d2e2c418d6c8416f31599c1089d4b158",
     "reason": "trader bet $10 vs usual $31 (0.3x)"
+  },
+  {
+    "id": "0xc825b5af39ba7f520ebb022ce071697cb0d51c7ea2b109b328d4696871e7be08:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797718204994,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": 0.525,
+    "shares": 1.9048,
+    "usd": 1,
+    "pnl": null,
+    "sourceTx": "0xc825b5af39ba7f520ebb022ce071697cb0d51c7ea2b109b328d4696871e7be08",
+    "reason": "trader bet $5 vs usual $31 (0.2x)"
   }
 ]
