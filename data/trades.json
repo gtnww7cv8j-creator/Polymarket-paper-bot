@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xfbbafd5ff8eb1119ac90a1c46f3f0daee9b740981e7519609e03d65f3ab4e820:489153450378136512700520163729379974016655171448417651527639988632681447425:BUY",
-    "time": 1797677734116,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: VfL Wolfsburg (-1.5)",
-    "slug": "bl2-wob-bie-2026-12-19-spread-home-1pt5",
-    "outcome": "DSC Arminia Bielefeld",
-    "asset": "489153450378136512700520163729379974016655171448417651527639988632681447425",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfbbafd5ff8eb1119ac90a1c46f3f0daee9b740981e7519609e03d65f3ab4e820",
-    "reason": "not enough cash ($0.01) for $15.72"
-  },
-  {
     "id": "0x65eedf3655d91667ee6dbc4e07a5970b04551b696d3c494be27112e7d09f7877:947133539351580420996174845730322548646223846683143667776355981664834291712:BUY",
     "time": 1797677734133,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xd34bb0d8d602ee6a31f02446645727cec89cf2ecda4ff49921d62d5719d09310",
     "reason": "trade too old to copy"
+  },
+  {
+    "id": "0xe4eb6e10345a12e78ab8a3eebb1de5cbd26ba3f8e613ac3461c278b788536fd5:773824585316998903682910440556155963729922136057981179590080336821848375297:BUY",
+    "time": 1797687547979,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+    "traderName": "fantasy7788",
+    "title": "Counter-Strike: B8 vs HOTU - Map 2 Winner",
+    "slug": "cs2-b8-hotu-2026-12-19-game2",
+    "outcome": "HOTU",
+    "asset": "773824585316998903682910440556155963729922136057981179590080336821848375297",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe4eb6e10345a12e78ab8a3eebb1de5cbd26ba3f8e613ac3461c278b788536fd5",
+    "reason": "not enough cash ($0.01) for $15.23"
   }
 ]
