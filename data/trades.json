@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xc5ff4447aaa28a1a2a989619a81f03f2e7350c6b7d9820ae6bdd6e0b43e5d430:630226421667979427419021436030410736615261641944622021916768138411923996672:BUY",
-    "time": 1797644739207,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "traderName": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "title": "Jazz vs. Celtics: O/U 239.5",
-    "slug": "nba-uta-bos-2026-12-18-total-239pt5",
-    "outcome": "Over",
-    "asset": "630226421667979427419021436030410736615261641944622021916768138411923996672",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc5ff4447aaa28a1a2a989619a81f03f2e7350c6b7d9820ae6bdd6e0b43e5d430",
-    "reason": "not enough cash ($0.97) for $21.11"
-  },
-  {
     "id": "0x6976f15f09a9e0572e2a15176fd4d25b9e90c2a5bb17dae83b671e40f12fdcdd:717263186728514443056347182328467118590122171942307820580929186252088934400:BUY",
     "time": 1797644739211,
     "status": "SKIPPED",
@@ -6516,6 +6498,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x9adb3fa5e891be78c71fe0e95b3bd3a1324d5026fb2d6502b6a32de48d15c598",
+    "reason": "not enough cash ($1.01) for $19.14"
+  },
+  {
+    "id": "0xb66879309114cd8c8419e6178600ddc6d375797d06a17abafeb53467c35a7e64:34238628793638213603069234967769237415528137445701503301120257988440628257265:BUY",
+    "time": 1797649799115,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US imposes new sanctions on China by December 31, 2026?",
+    "slug": "us-imposes-new-sanctions-on-china-by-december-31-20261120",
+    "outcome": "No",
+    "asset": "34238628793638213603069234967769237415528137445701503301120257988440628257265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb66879309114cd8c8419e6178600ddc6d375797d06a17abafeb53467c35a7e64",
     "reason": "not enough cash ($1.01) for $19.14"
   }
 ]
