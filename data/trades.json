@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x9f10cdf5b230dfb3e4a41a50d93101757a74040b0ae704522eb3792de620984e:1192313594430190678879781009328122725301465249396466240506643491715199008768:BUY",
-    "time": 1797702032329,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will no Politburo member be purged by June 30, 2027?",
-    "slug": "will-no-politburo-member-be-purged-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199008768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9f10cdf5b230dfb3e4a41a50d93101757a74040b0ae704522eb3792de620984e",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0x705eddbab6b95a3ad51d82da53b59970ff2d66fdbfad9d6a600d0e3ab96eb770:482750950334184155915624327820394407200773831119409868502942978834991939584:BUY",
     "time": 1797702032355,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xb389d4389d5c919e7d47786f110cfb5629cf11d30e75e7ed040a9b0fcc052d46",
     "reason": "settles 2027-06-15, more than 14 days out"
+  },
+  {
+    "id": "0x7d3815b40406e33b99283699a2c8e77dad87791b01e898d0c26c8fc54b61e3a1:19172092728866319417917807320767122924718793854254927329847657947084242022123:BUY",
+    "time": 1797711193208,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Minnesota Timberwolves be the 2027 NBA Western Conference Champion?",
+    "slug": "will-the-minnesota-timberwolves-be-the-2027-nba-western-conference-champion-20260624160106894",
+    "outcome": "No",
+    "asset": "19172092728866319417917807320767122924718793854254927329847657947084242022123",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7d3815b40406e33b99283699a2c8e77dad87791b01e898d0c26c8fc54b61e3a1",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
