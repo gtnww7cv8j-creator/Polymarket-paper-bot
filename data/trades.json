@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x575adacadcd23eb6718adf28ff48a89a957c2ab12c722f7f0aaa13167f7a2251:561410253141493704244124983209332611581540401536435223748249840452661936129:BUY",
-    "time": 1797669251632,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Inception Labs be acquired or acquihired before 2028?",
-    "slug": "will-inception-labs-be-acquired-or-acquihired-before-2028",
-    "outcome": "No",
-    "asset": "561410253141493704244124983209332611581540401536435223748249840452661936129",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x575adacadcd23eb6718adf28ff48a89a957c2ab12c722f7f0aaa13167f7a2251",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x71900b3bb61b580fa5df0df64a2b90d3b90afb08f2d198f9c31340f8200b0447:16652533203551722679698414617934595928205144654033011150400971648157008693963:BUY",
     "time": 1797669251639,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x7ff76b3bff1d0a36491d7378a07c670ea774164cbb727951861054084299b73b",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0xefc03643cb377dd61a0e43946ad116cd446980c583de90bba04587c7cea2fb3e:500620041059641207922996534348689982424774800500577494217707436306170118145:BUY",
+    "time": 1797678368613,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Woking FC (-1.5)",
+    "slug": "enl-wok-eas-2026-12-19-spread-home-1pt5",
+    "outcome": "Eastleigh FC",
+    "asset": "500620041059641207922996534348689982424774800500577494217707436306170118145",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xefc03643cb377dd61a0e43946ad116cd446980c583de90bba04587c7cea2fb3e",
+    "reason": "not enough cash ($0.01) for $15.52"
   }
 ]
