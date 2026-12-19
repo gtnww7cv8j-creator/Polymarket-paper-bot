@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x938dc06fb677966e8aebe5b78c3fe9ecfd1f0f75a6abadce82199cebf748fc1d:82346061831502380442074724374824702528081367043527994427101759528201503471068:BUY",
-    "time": 1797673603091,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 66 and 75 on February 26?",
-    "slug": "will-the-fear-greed-index-be-66-75-on-february-26-2027",
-    "outcome": "Yes",
-    "asset": "82346061831502380442074724374824702528081367043527994427101759528201503471068",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x938dc06fb677966e8aebe5b78c3fe9ecfd1f0f75a6abadce82199cebf748fc1d",
-    "reason": "settles 2027-02-27, more than 14 days out"
-  },
-  {
     "id": "0x9472812c3f48bb0411819c3162c1de51346ca97e33ab79df8501fc3fc0ea5990:786811054554549347447694208035980311201545073073732508388621612282172932097:BUY",
     "time": 1797673603236,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x406bba1cf3c51eb489938eb384f6bfd533dfc9802f3b79c41286a7bc4f6b4176",
     "reason": "settles 2028-11-08, more than 14 days out"
+  },
+  {
+    "id": "0x4835342fcfc4d139059cf9b489eb1489571776a6943265c72476b3937d115e58:1202811554601978293410890661434974277172785943998439602350242771447368908801:BUY",
+    "time": 1797683917821,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Chen Chi-mai be the next Premier of Taiwan?",
+    "slug": "will-chen-chi-mai-be-the-next-premier-of-taiwan-before-2028",
+    "outcome": "No",
+    "asset": "1202811554601978293410890661434974277172785943998439602350242771447368908801",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4835342fcfc4d139059cf9b489eb1489571776a6943265c72476b3937d115e58",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
