@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x1c8ad8be4f460ce18ab1bd22411c44b1e86af7bc152d3540128b4b7ee3aee8d7:28463331704684150028760911295642145693285962654820323972966185509487753276788:BUY",
-    "time": 1797672476537,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yin Li be the next member of China’s Politburo Standing Committee?",
-    "slug": "will-yin-li-be-the-next-member-of-chinas-politburo-standing-committee",
-    "outcome": "Yes",
-    "asset": "28463331704684150028760911295642145693285962654820323972966185509487753276788",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1c8ad8be4f460ce18ab1bd22411c44b1e86af7bc152d3540128b4b7ee3aee8d7",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x47f6e86bb57a29ac0e9385e9ad25bc568cefc59ccd22389332ac2daa846546b8:50243054486283115964728005728841581201549814147906178949699587535503857938104:BUY",
     "time": 1797672476782,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x901286b55d5d813d538143dbeb1c0d16253e1f0fc03dc4ff370299b0deaef19b",
     "reason": "not enough cash ($0.01) for $7.18"
+  },
+  {
+    "id": "0x77a92052d656f3071a352099f4b3b02616a6dac6ded3bfc46da10389a3ce51ce:83999789555344683621222190862318611016282261321916392229344612731937447892798:BUY",
+    "time": 1797682192664,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Pedro Sánchez out as PM of Spain by January 15, 2027?",
+    "slug": "pedro-snchez-out-as-pm-of-spain-by-january-15-2027",
+    "outcome": "No",
+    "asset": "83999789555344683621222190862318611016282261321916392229344612731937447892798",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x77a92052d656f3071a352099f4b3b02616a6dac6ded3bfc46da10389a3ce51ce",
+    "reason": "settles 2027-01-16, more than 14 days out"
   }
 ]
