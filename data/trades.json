@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x1d488086a06d4177637b2062621c9f07b95590930241236f6d7077bd0e518996:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
-    "time": 1797642819728,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: UConn (-2.5)",
-    "slug": "cfb-uconn-flatl-2026-12-18-spread-away-2pt5",
-    "outcome": "Florida Atlantic",
-    "asset": "616421976846629685918049112955443695100008143637710126735621591629893206017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1d488086a06d4177637b2062621c9f07b95590930241236f6d7077bd0e518996",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xc4cc0617e099b4ef027e261158e562f43c44fbcc0b2f7cba0ec24f6684fe82f3:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
     "time": 1797642819729,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x777fef7aad136d28532c368e0e55804662fb4de11fcb8a2031c033c4fd47a433",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1e7bf396aac15c19919856e03816904a398e023b31f361138efc4539e5c51dd7:1355495401336334324455692907617356255381970389950585999023724864598815277568:BUY",
+    "time": 1797647369651,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marty Jackley be the 2028 Republican nominee for Senate in South Dakota?",
+    "slug": "will-marty-jackley-be-the-2028-republican-nominee-for-senate-in-south-dakota",
+    "outcome": "Yes",
+    "asset": "1355495401336334324455692907617356255381970389950585999023724864598815277568",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1e7bf396aac15c19919856e03816904a398e023b31f361138efc4539e5c51dd7",
+    "reason": "settles 2028-06-07, more than 14 days out"
   }
 ]
