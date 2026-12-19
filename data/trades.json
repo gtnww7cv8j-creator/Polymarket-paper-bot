@@ -5594,5 +5594,41 @@
     "pnl": null,
     "sourceTx": "0x68ab4bcdf907618ec6e369a0a2a7d17937e3de1186a74ed7aec7a4b550c3e704",
     "reason": "not enough cash ($0.21) for $21.01"
+  },
+  {
+    "id": "0xcb43a7304b34526e44bc057c0687086612244c5851b8d3bfad392b13126a2e53:1160010437657843320033668530682166047174338756983782828442220738758790088704:BUY",
+    "time": 1797719868712,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jamie Ager be the 2028 Democratic nominee for Senate in North Carolina?",
+    "slug": "will-jamie-ager-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
+    "outcome": "Yes",
+    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790088704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcb43a7304b34526e44bc057c0687086612244c5851b8d3bfad392b13126a2e53",
+    "reason": "settles 2028-03-08, more than 2 days out"
+  },
+  {
+    "id": "0xa66c9397f170de40b6a673b8eb161fcd45ee2d33cd7f575774905ba72dd2c6e2:635329603108819583215205123698853554175146463866162418656918596709414600704:BUY",
+    "time": 1797719869171,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Seahawks (-6.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-6pt5",
+    "outcome": "Seahawks",
+    "asset": "635329603108819583215205123698853554175146463866162418656918596709414600704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa66c9397f170de40b6a673b8eb161fcd45ee2d33cd7f575774905ba72dd2c6e2",
+    "reason": "not enough cash ($0.21) for $21.01"
   }
 ]
