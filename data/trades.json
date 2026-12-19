@@ -957,24 +957,6 @@
     "reason": "trader bet $13 vs usual $7 (2.0x)"
   },
   {
-    "id": "0x5b2da97044b764557a712aa3abadc45e30f44398fca795f7d8948472217c175b:498158953028535553905536935324016019030922431480173156080772320853714010112:SELL",
-    "time": 1797648914527,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 9:55PM-10:00PM ET",
-    "slug": "btc-updown-5m-1797648900",
-    "outcome": "Up",
-    "asset": "498158953028535553905536935324016019030922431480173156080772320853714010112",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5b2da97044b764557a712aa3abadc45e30f44398fca795f7d8948472217c175b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x5101445462fa33bff1f58afa21859742664ee5d3e37ceb2ef60bff2e726268d8:498158953028535553905536935324016019030922431480173156080772320853714010112:SELL",
     "time": 1797648915042,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xf02c7f4197ab95edf7fd4c3a387b8b6b0da0366af0c7272e204bcb75661f1738",
     "reason": "not enough cash ($0.01) for $16.08"
+  },
+  {
+    "id": "0xf98be908d86a7fa3d906700e6ab21c950adfabe258809f98c7f0c18d7803efef:84013251575036609625714153358046472810975905524622446351980249299481842671853:BUY",
+    "time": 1797656650280,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+    "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf98be908d86a7fa3d906700e6ab21c950adfabe258809f98c7f0c18d7803efef",
+    "reason": "not enough cash ($0.01) for $4.28"
   }
 ]
