@@ -2014,5 +2014,41 @@
     "pnl": null,
     "sourceTx": "0xe360e965ce848b4485762424ce04eaff1aab439225df2b440e9d406a7d497411",
     "reason": "not enough cash ($0.22) for $11.75"
+  },
+  {
+    "id": "0x623f8f9baf97c041c60254d387d09fbb972a49af94c8c2bc8cf6d835ec364bd9:531986959577548971055714146443795569001496488800022600285814096010126819328:BUY",
+    "time": 1797716814871,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Seahawks (-13.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-13pt5",
+    "outcome": "Seahawks",
+    "asset": "531986959577548971055714146443795569001496488800022600285814096010126819328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x623f8f9baf97c041c60254d387d09fbb972a49af94c8c2bc8cf6d835ec364bd9",
+    "reason": "not enough cash ($0.22) for $1.18"
+  },
+  {
+    "id": "0x356ad4f77c18f9c3d350521b3f83b59ee60493c9e0b62c7e9f6e8ebc43fed1a3:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797716815156,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x356ad4f77c18f9c3d350521b3f83b59ee60493c9e0b62c7e9f6e8ebc43fed1a3",
+    "reason": "not enough cash ($0.22) for $2.5"
   }
 ]
