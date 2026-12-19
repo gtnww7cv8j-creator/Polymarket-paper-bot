@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xcdc74062fd35c101708fb91db24763f7fa1803f47c99455a6051d7f895b4faa3:1188798982240256167316615911513322384572489881331520905506605811080810725376:BUY",
-    "time": 1797659318602,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 355m?",
-    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-less-than-355m-tighter-brackets",
-    "outcome": "Yes",
-    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcdc74062fd35c101708fb91db24763f7fa1803f47c99455a6051d7f895b4faa3",
-    "reason": "not enough cash ($0.01) for $2.84"
-  },
-  {
     "id": "0x3da58a44ea338a8c1c16de0a4be6113994110be6f1464c9b41a59de90b070838:1336506066362664081736624071178469961535112947936537325604956614611441812736:BUY",
     "time": 1797659318732,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x6dd069bf9ed0254990a63df49f3e5daa8443d29beece9cdd56fdc4e8705b5317",
     "reason": "settles 2027-01-19, more than 14 days out"
+  },
+  {
+    "id": "0x7e7783a6010cb28078d5b38dd354b98e74d0796c6724e601809b6c1f247f1b3a:72462514912914940166334920583853001835023998368835697910341655892717196263119:BUY",
+    "time": 1797668315671,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Teyonah Parris as Monica Rambeau?",
+    "slug": "teyonah-parris-as-monica-rambeau",
+    "outcome": "Yes",
+    "asset": "72462514912914940166334920583853001835023998368835697910341655892717196263119",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7e7783a6010cb28078d5b38dd354b98e74d0796c6724e601809b6c1f247f1b3a",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
