@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xd882987393f3373aab8054458a2bcc826c12fd09aed509daaa32dc522d479c2a:942283985279751975540413188833446554311970971747082800717009792049480729088:BUY",
-    "time": 1797660554007,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be 8 earthquakes of 5.5 or above magnitude worldwide?",
-    "slug": "will-there-be-8-earthquakes-of-5pt5-or-above-magnitude-worldwide-december-14-december-20",
-    "outcome": "Yes",
-    "asset": "942283985279751975540413188833446554311970971747082800717009792049480729088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd882987393f3373aab8054458a2bcc826c12fd09aed509daaa32dc522d479c2a",
-    "reason": "not enough cash ($0.01) for $1.51"
-  },
-  {
     "id": "0x7324a8643d7b170b5ff67a9939c8f01adbfe7f04a0071d4267d8a6a219dbf8b7:618556867515471131747266398269153392983411395910561317501885369881945178113:BUY",
     "time": 1797660628603,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x99cf84cb467f3d9146fda18796b24a0c06c801e2a14a6d72abaff07741073dee",
     "reason": "settles 2027-01-15, more than 14 days out"
+  },
+  {
+    "id": "0x6a763836ae054d8b6bda1d36254798ad125bb70b9ff110abb7cdf44c2dde1cee:880596806017586038997925283211062419769396663923442185618889382568300380161:BUY",
+    "time": 1797669850027,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Florida Panthers (-1.5)",
+    "slug": "nhl-cal-fla-2026-12-19-spread-home-1pt5",
+    "outcome": "Calgary Flames",
+    "asset": "880596806017586038997925283211062419769396663923442185618889382568300380161",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6a763836ae054d8b6bda1d36254798ad125bb70b9ff110abb7cdf44c2dde1cee",
+    "reason": "not enough cash ($0.01) for $15.72"
   }
 ]
