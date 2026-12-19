@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x0cd9cdc2e5d80a4abbca5845fbee1ef01aa56691cf1f20960cf3945f0d134f3b:1165698642870200034198314304540872423660773067996994486505745563526021251584:BUY",
-    "time": 1797659582360,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will ISM Manufacturing PMI be between 52.0 and 52.9 in December?",
-    "slug": "will-ism-manufacturing-pmi-be-between-52pt0-and-52pt9-in-december",
-    "outcome": "Yes",
-    "asset": "1165698642870200034198314304540872423660773067996994486505745563526021251584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0cd9cdc2e5d80a4abbca5845fbee1ef01aa56691cf1f20960cf3945f0d134f3b",
-    "reason": "settles 2027-01-05, more than 14 days out"
-  },
-  {
     "id": "0x34bfd16d2761cfc74a3c041fc0654bba1dd1eddee9917391eaf2830f3b008e0d:1165698642870200034198314304540872423660773067996994486505745563526021251584:BUY",
     "time": 1797659582369,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x237a18e6e529983e7921a6e6b600f4c5260095fadea2d684e57319635e58a568",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xdf57ad68e7c1d3d3fd7b7062bb928526bfd8242217ce125ab7259eaf40dac823:59636464215286021132979645012393152940688537748853872036877424938611254587559:BUY",
+    "time": 1797668689986,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?",
+    "slug": "will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-march-2027-meeting",
+    "outcome": "No",
+    "asset": "59636464215286021132979645012393152940688537748853872036877424938611254587559",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdf57ad68e7c1d3d3fd7b7062bb928526bfd8242217ce125ab7259eaf40dac823",
+    "reason": "settles 2027-03-30, more than 14 days out"
   }
 ]
