@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xc8fc20758f9ec08a1a3c6c89825f1c2b8550aa7eb6ae2ad3c3598c4ca2ee2e25:1039667300387118452748718826890150804646047056086333600730349996466340103936:BUY",
-    "time": 1797704113569,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yuli Edelstein be the next President of Israel?",
-    "slug": "will-yuli-edelstein-be-the-next-president-of-israel",
-    "outcome": "Yes",
-    "asset": "1039667300387118452748718826890150804646047056086333600730349996466340103936",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc8fc20758f9ec08a1a3c6c89825f1c2b8550aa7eb6ae2ad3c3598c4ca2ee2e25",
-    "reason": "settles 2029-01-01, more than 14 days out"
-  },
-  {
     "id": "0xf46f301bcfd0c48bba6ec5b4b5323e7ffac95e31184881886dd3cecbc2ae3712:1039667300387118452748718826890150804646047056086333600730349996466340103680:BUY",
     "time": 1797704148938,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x9397831e18891b2d1fb4939654c873af50d86f8c260392509a6c55a26883cbf8",
     "reason": "not enough cash ($0.01) for $16.24"
+  },
+  {
+    "id": "0xb389b7b6a7d165ef282bcd7711be15febc953ddffb1fe1d573cb56b85a1724d7:48727080730742515846964534872096107910133771076534801350709195687552643942039:BUY",
+    "time": 1797712916505,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?",
+    "slug": "will-mexico-gdp-growth-in-q4-2026-be-between-2pt5-and-3pt0",
+    "outcome": "No",
+    "asset": "48727080730742515846964534872096107910133771076534801350709195687552643942039",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb389b7b6a7d165ef282bcd7711be15febc953ddffb1fe1d573cb56b85a1724d7",
+    "reason": "settles 2027-01-29, more than 14 days out"
   }
 ]
