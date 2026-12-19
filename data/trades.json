@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x9472812c3f48bb0411819c3162c1de51346ca97e33ab79df8501fc3fc0ea5990:786811054554549347447694208035980311201545073073732508388621612282172932097:BUY",
-    "time": 1797673603236,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Syria recognize Israel by December 31, 2027?",
-    "slug": "will-syria-recognize-israel-by-december-31-2027",
-    "outcome": "No",
-    "asset": "786811054554549347447694208035980311201545073073732508388621612282172932097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9472812c3f48bb0411819c3162c1de51346ca97e33ab79df8501fc3fc0ea5990",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x76720d5354547deb66001959425baf194e627e390fd7762a1d811a4a92b7ee95:1301915765321435203400988625384351998008847182802136857399613544444788212736:SELL",
     "time": 1797673603538,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x4835342fcfc4d139059cf9b489eb1489571776a6943265c72476b3937d115e58",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x14404869223a84f07b1b154bb17811ebf47ba1c632cd4c4ccf6f2ae898a0beb0:756740956539785214550814164219211346694474522386176039269155007316164083712:BUY",
+    "time": 1797683987927,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Bills (-2.5)",
+    "slug": "nfl-chi-buf-2026-12-20-spread-home-2pt5",
+    "outcome": "Bills",
+    "asset": "756740956539785214550814164219211346694474522386176039269155007316164083712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x14404869223a84f07b1b154bb17811ebf47ba1c632cd4c4ccf6f2ae898a0beb0",
+    "reason": "not enough cash ($0.01) for $4.03"
   }
 ]
