@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe1930b19729bb898c94475103feb57ff57ecf7846f9163aa499c5da45353eb51:78504560284417372038323068001457497167098578560409183637702820172929862747192:SELL",
-    "time": 1797669513887,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb320a88b354b77e5d6e26580b82105c976141acb",
-    "traderName": "arhamgod",
-    "title": "Clippers vs. Spurs",
-    "slug": "nba-lac-sas-2026-12-13",
-    "outcome": "Spurs",
-    "asset": "78504560284417372038323068001457497167098578560409183637702820172929862747192",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe1930b19729bb898c94475103feb57ff57ecf7846f9163aa499c5da45353eb51",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x3c6c50de468d2cfdc67d336e048f635b88838c1c6ad2bc11b5ac8c886ed85259:12181029956371401504980280078232917011855401640608481530805687001788560085850:BUY",
     "time": 1797669551361,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xa6530b8ead4b705053a7aa2c5300bc915be14160164442d3c333a56c4963a564",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0xdd5ed6f2125060147306a82d6c5286eacdc7530f24a95862a3ce763102e71376:76350207604228854349553222832834384108945773505358710701292583536913684983496:BUY",
+    "time": 1797679349956,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Christopher Nolan win Best Director at the 99th Academy Awards?",
+    "slug": "will-christopher-nolan-win-best-director-at-the-99th-academy-awards-20260727173335232",
+    "outcome": "Yes",
+    "asset": "76350207604228854349553222832834384108945773505358710701292583536913684983496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdd5ed6f2125060147306a82d6c5286eacdc7530f24a95862a3ce763102e71376",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
