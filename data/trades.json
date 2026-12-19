@@ -4174,5 +4174,23 @@
     "pnl": null,
     "sourceTx": "0x971840fba5d20d46d02cb268a45acf60a2b18b3f07fa2150aaf676e8431eb3d3",
     "reason": "not enough cash ($0.22) for $6.49"
+  },
+  {
+    "id": "0x4e9d909c44e59dfb854434d1da7f8900ecd0b4c5997191ff9dcd13ccf71cf8bd:14747920523409517943603022484293597837342067959471484102807491581571718181588:BUY",
+    "time": 1797717658457,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Gavin Newsom not announce a run for the Democratic nomination before 2028?",
+    "slug": "will-gavin-newsom-not-announce-a-run-for-the-democratic-nomination-before-2028",
+    "outcome": "No",
+    "asset": "14747920523409517943603022484293597837342067959471484102807491581571718181588",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4e9d909c44e59dfb854434d1da7f8900ecd0b4c5997191ff9dcd13ccf71cf8bd",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
