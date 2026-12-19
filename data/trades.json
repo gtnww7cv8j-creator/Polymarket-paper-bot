@@ -4640,5 +4640,41 @@
     "pnl": null,
     "sourceTx": "0xb77bbd08961dc941d70dc34c7ff8f614f15a5aebae7181129f982cd3fc906f40",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0x6090bcb5e4d08e162240d4dd4a67113563d9b393f86d1d5c6ef4a693235c8b03:113440016457940826009236086498968568405848748080700799381555403835869559832844:BUY",
+    "time": 1797718811796,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US-Canada diplomatic agreement to lower tariffs by December 31?",
+    "slug": "us-canada-diplomatic-agreement-to-lower-tariffs-by-december-31-134",
+    "outcome": "No",
+    "asset": "113440016457940826009236086498968568405848748080700799381555403835869559832844",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6090bcb5e4d08e162240d4dd4a67113563d9b393f86d1d5c6ef4a693235c8b03",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x38672610147bcfb0f8a035180533242d1641e83d633727097e031ab4dea13d81:1227790507907761545664280041815022120035142344318069041224576831177325805825:BUY",
+    "time": 1797718844086,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Rama Duwaji be named StopAntisemitism's 2026 Antisemite of the Year?",
+    "slug": "will-rama-duwaji-be-named-stopantisemitisms-2026-antisemite-of-the-year",
+    "outcome": "No",
+    "asset": "1227790507907761545664280041815022120035142344318069041224576831177325805825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x38672610147bcfb0f8a035180533242d1641e83d633727097e031ab4dea13d81",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
