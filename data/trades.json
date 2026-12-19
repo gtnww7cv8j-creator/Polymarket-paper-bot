@@ -522,24 +522,6 @@
     "reason": "trader bet $1 vs usual $14 (0.1x)"
   },
   {
-    "id": "0xeb751253ef4681dae65a63d3db260ab83f6ee5e2c1ad177dbf7d3c878db40139:630078897787742898832536787718797983696900579546563603193004340892437315584:BUY",
-    "time": 1797716651280,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "FC Barcelona vs. Real Sociedad de Fútbol: Both Teams to Score",
-    "slug": "lal-bar-rso-2026-12-19-btts",
-    "outcome": "Yes",
-    "asset": "630078897787742898832536787718797983696900579546563603193004340892437315584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeb751253ef4681dae65a63d3db260ab83f6ee5e2c1ad177dbf7d3c878db40139",
-    "reason": "not enough cash ($0.22) for $1"
-  },
-  {
     "id": "0x19b89d3c92039444e692473cb5a0b50c34a8d347626c6ff38361e7e531817ec9:630078897787742898832536787718797983696900579546563603193004340892437315584:BUY",
     "time": 1797716651282,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0x89f50c2e6fe5aaf417a4f2485162fae9da27db8bf68ad228f4b2a448a8b55cbb",
     "reason": "not enough cash ($0.21) for $1.73"
+  },
+  {
+    "id": "0xbd2bf11a0193c0e46091c6a74f78de303db3092dae527124f02a3b305ab5aeeb:16652533203551722679698414617934595928205144654033011150400971648157008693963:BUY",
+    "time": 1797721955272,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+    "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+    "outcome": "Yes",
+    "asset": "16652533203551722679698414617934595928205144654033011150400971648157008693963",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd2bf11a0193c0e46091c6a74f78de303db3092dae527124f02a3b305ab5aeeb",
+    "reason": "settles 2028-07-01, more than 2 days out"
   }
 ]
