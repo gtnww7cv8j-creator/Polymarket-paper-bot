@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 05:42:48 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 05:43:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $161.59 | **$61.59** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $161.53 | **$61.53** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -30,15 +30,15 @@ _Updated Sat, 19 Dec 2026 05:42:48 GMT · paper money only_
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $1.78 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.30 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.80 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.74 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.73 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.96 | xtxpleasecallme |
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $0.99 | xtxpleasecallme |
 | Will Russia target Kyiv on December 18, 2026? | No | $1.00 | $0.87 | xtxpleasecallme |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.15 | xtxpleasecallme |
-| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.97 | xtxpleasecallme |
+| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.99 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $1.10 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $1.92 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $1.84 | xtxpleasecallme |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will London have between 25-40mm of precipitation in December? | Yes | $1.00 | $0.80 | xtxpleasecallme |
 
