@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x4dbc0d592ae4e3f49bfd902559275274bfae775442d229b889e9d4bdd8603c15:754050041525515375859986126523278820823510593072197223019247677454950596609:SELL",
-    "time": 1797654097196,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 10:25PM-10:30PM ET",
-    "slug": "btc-updown-5m-1797650700",
-    "outcome": "Down",
-    "asset": "754050041525515375859986126523278820823510593072197223019247677454950596609",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4dbc0d592ae4e3f49bfd902559275274bfae775442d229b889e9d4bdd8603c15",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x765cf5675b167245dfb9f0029d3b98979ca9b76ab007b54d8cc9062e0e42bafa:754050041525515375859986126523278820823510593072197223019247677454950596609:SELL",
     "time": 1797654097236,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x3909eff3b977988dffdedc2a1d36dfd8cd5abb79b84d4fc7588818a02c7c62d0",
     "reason": "settles 2027-04-19, more than 14 days out"
+  },
+  {
+    "id": "0xf1f4a5d8d69504c35b66ef82591d3861c2a21b257ba2722d3f95aa4a3b9a01a5:738249430556859181954040113318889241803225442829502083522587811440370909185:BUY",
+    "time": 1797659918318,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Konyaspor (-1.5)",
+    "slug": "tur-kon-eyu-2026-12-19-spread-home-1pt5",
+    "outcome": "Eyüpspor",
+    "asset": "738249430556859181954040113318889241803225442829502083522587811440370909185",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf1f4a5d8d69504c35b66ef82591d3861c2a21b257ba2722d3f95aa4a3b9a01a5",
+    "reason": "not enough cash ($0.01) for $16.14"
   }
 ]
