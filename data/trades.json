@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x5293211d9111ef620c77094746271d195012440b924ec57c30d4c03fb9389430:106870569204761245907301123670362366337366952419226439399106107271285836371495:BUY",
-    "time": 1797654435338,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Trump meets with Kim Jong Un by December 31, 2027?",
-    "slug": "trump-meets-with-kim-jong-un-by-december-31-2027",
-    "outcome": "No",
-    "asset": "106870569204761245907301123670362366337366952419226439399106107271285836371495",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5293211d9111ef620c77094746271d195012440b924ec57c30d4c03fb9389430",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0xa930def8ec84ccaabcbd77826c007d1f1dab62d877f9104a2702c17a01d5f48e:72243809179294745097544298235940311800897647569802611110185637654301494765875:BUY",
     "time": 1797654435378,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xb04aa869a083085e96e67ecb169b0828f88dbb59e31b237400044c52fce87294",
     "reason": "not enough cash ($0.01) for $16.67"
+  },
+  {
+    "id": "0x1019017baea090bd681b33196ed8e3cc5f3a834c34aa4dfebe803cc73ed40772:52418846392643941990171285343014799331181127681659196552739026391031317493122:BUY",
+    "time": 1797662874076,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant by June 30, 2027?",
+    "slug": "taylor-swift-pregnant-by-june-30-2027",
+    "outcome": "No",
+    "asset": "52418846392643941990171285343014799331181127681659196552739026391031317493122",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1019017baea090bd681b33196ed8e3cc5f3a834c34aa4dfebe803cc73ed40772",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
