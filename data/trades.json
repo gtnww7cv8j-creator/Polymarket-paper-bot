@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x3fa04169dbae2d2cfb0f4dc6a5c185a711afae3bf54adf5e4f6052d9cf8f2d12:708523077207698592653544265225742783293443630253986254013256467163402731520:BUY",
-    "time": 1797654095483,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Meta default before 2028?",
-    "slug": "will-meta-default-before-2028",
-    "outcome": "Yes",
-    "asset": "708523077207698592653544265225742783293443630253986254013256467163402731520",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3fa04169dbae2d2cfb0f4dc6a5c185a711afae3bf54adf5e4f6052d9cf8f2d12",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xad028778fe3e27a9367d210825bb0d27062f61ac5e0d9349d074c7b4056e009c:84102537054939381936017079900741346429828544212367073563209167073201098607284:BUY",
     "time": 1797654095485,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xddc104d1b2868203e331263d0df2032fc09c4d41790aec22a1317c5380fcfa7d",
     "reason": "settles 2027-01-09, more than 14 days out"
+  },
+  {
+    "id": "0xcc4446a49377f111f495f2d0d3ff3b7ba87fcfa4aaf736cf8defbaf7b34699b4:1336506066362664081736624071178469961535112947936537325604956614611441812480:BUY",
+    "time": 1797657930540,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will UK annual inflation be between 4.1% and 4.3% in December?",
+    "slug": "will-uk-annual-inflation-be-between-4pt1-and-4pt3-in-december",
+    "outcome": "Yes",
+    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441812480",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcc4446a49377f111f495f2d0d3ff3b7ba87fcfa4aaf736cf8defbaf7b34699b4",
+    "reason": "settles 2027-01-20, more than 14 days out"
   }
 ]
