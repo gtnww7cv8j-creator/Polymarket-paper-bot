@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xc61f0a17f63d5b3fc2d322eac8b0e34f9066dfd59276b87e93ead10857783bdb:788268576843322827011824011976894250946238402085612337699888104581997002753:BUY",
-    "time": 1797693654915,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Eastern Illinois Panthers vs. Northern Illinois Huskies: O/U 137.5",
-    "slug": "cbb-eill-nill-2026-12-19-total-137pt5",
-    "outcome": "Under",
-    "asset": "788268576843322827011824011976894250946238402085612337699888104581997002753",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc61f0a17f63d5b3fc2d322eac8b0e34f9066dfd59276b87e93ead10857783bdb",
-    "reason": "not enough cash ($0.01) for $7.27"
-  },
-  {
     "id": "0x2ab761eb148d91f05c9427ab214891410fc930138fe86cc9f894e26f50a1daf6:778308136155714455195684808307336350886432711085464037382135939831437459456:SELL",
     "time": 1797693689939,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xa6b7492a44b695aa0705516bf87ff8265d0089cdfc5117a748148b16b771e0e4",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x753e1c7a2bfacf027197d639b935ceea70eb40cc7660d20049a4c35a5ccc257b:604224733641521358103340266763466976626641783035380479282888782715006484481:BUY",
+    "time": 1797697263998,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Bill Clinton be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-bill-clinton-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "No",
+    "asset": "604224733641521358103340266763466976626641783035380479282888782715006484481",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x753e1c7a2bfacf027197d639b935ceea70eb40cc7660d20049a4c35a5ccc257b",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
