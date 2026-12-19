@@ -4856,5 +4856,23 @@
     "pnl": null,
     "sourceTx": "0x0c19e58b2ac31ad4201b3c2920e357bf28ba37b1648227041f83c90448b42d3b",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x69382ab809cc96f6b84c7369283f94fd7070a5aea7150e66a2a6254f4cda8f28:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797719196529,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x69382ab809cc96f6b84c7369283f94fd7070a5aea7150e66a2a6254f4cda8f28",
+    "reason": "not enough cash ($0.21) for $18.56"
   }
 ]
