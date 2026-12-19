@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 04:24:37 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 04:25:39 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $170.67 | **$70.67** | $1.01 | $55.55 | 30 | 7 / 9 |
+| $170.86 | **$70.86** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -17,9 +17,9 @@ _Updated Sat, 19 Dec 2026 04:24:37 GMT · paper money only_
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $12.09 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $10.51 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.86 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.28 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $8.63 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $10.17 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $1.31 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $8.72 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $10.24 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $1.93 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.53 | xtxpleasecallme |
@@ -38,13 +38,15 @@ _Updated Sat, 19 Dec 2026 04:24:37 GMT · paper money only_
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.17 | xtxpleasecallme |
 | Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.96 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $1.10 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.57 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.58 | xtxpleasecallme |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 | $1.01 | xtxpleasecallme |
+| Will London have between 25-40mm of precipitation in December? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-19 04:25 | BUY | Will London have between 25-40mm of precipitation in December? | Yes | $1.00 |  | trader bet $1 vs usual $7 (0.1x) |
 | 12-19 04:21 | SETTLED | Suns vs. Bucks: O/U 228.5 | Under | $0.00 | -$18.64 | market resolved: lost |
 | 12-19 04:21 | SETTLED | Clippers vs. Heat: O/U 227.5 | Over | $0.00 | -$16.47 | market resolved: lost |
 | 12-19 04:21 | SETTLED | Magic vs. Nets: O/U 215.5 | Over | $0.00 | -$16.44 | market resolved: lost |
@@ -84,4 +86,3 @@ _Updated Sat, 19 Dec 2026 04:24:37 GMT · paper money only_
 | 12-18 01:10 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 01:10 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 01:10 | SELL | Spread: 49ers (-10.5) | Chargers | $0.05 | $0.00 | sold 0% (mirrors trader) |
-| 12-18 01:09 | SELL | Spread: 49ers (-10.5) | Chargers | $0.11 | $0.00 | sold 1% (mirrors trader) |
