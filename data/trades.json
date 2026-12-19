@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x85de51ed2142d5cf8f1c47e0ea7e699e827a97e7d84653f1ed31e9527841a796:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
-    "time": 1797654776358,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 18, 11:30PM-11:35PM ET",
-    "slug": "btc-updown-5m-1797654600",
-    "outcome": "Up",
-    "asset": "877199813827853765239465056315446854765933286123917383558617991464263614464",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x85de51ed2142d5cf8f1c47e0ea7e699e827a97e7d84653f1ed31e9527841a796",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9faf99a175060ca20795a421f673962e5a78f034a7647cb4c8872f880f415110:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
     "time": 1797654776364,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xd00cbc3ded7fef86684c02f7dfd8ae81a1e8cb5dc4b0c067b217bf4758df4c26",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x11998a504dac9e1455089ce3ec724019bcfd859b4148542fbb17195ec76e09f6:1188798982240256167316615911513322384572489881331520905506605811080810725632:BUY",
+    "time": 1797663400443,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-355m-and-365m-tighter-brackets",
+    "outcome": "Yes",
+    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725632",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11998a504dac9e1455089ce3ec724019bcfd859b4148542fbb17195ec76e09f6",
+    "reason": "not enough cash ($0.01) for $5.75"
   }
 ]
