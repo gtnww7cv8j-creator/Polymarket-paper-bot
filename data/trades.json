@@ -4622,5 +4622,23 @@
     "pnl": null,
     "sourceTx": "0x4a29b789c4fd6b5f8468bfa053124893dfb543d0e0af3fb97152666ca0d95e64",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xb77bbd08961dc941d70dc34c7ff8f614f15a5aebae7181129f982cd3fc906f40:19463264909803053598132665826232373952956533201389308136784107803299231841620:BUY",
+    "time": 1797718716645,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will US births in 2026 be between 3.56 million and 3.59 million?",
+    "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
+    "outcome": "Yes",
+    "asset": "19463264909803053598132665826232373952956533201389308136784107803299231841620",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb77bbd08961dc941d70dc34c7ff8f614f15a5aebae7181129f982cd3fc906f40",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
