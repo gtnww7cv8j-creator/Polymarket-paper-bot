@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x4e2a5dcfcb8bf0ce8e9736c07d087af3ae07140a6ebc2b330b8b1c4ce3a6fc6e:750876853872178824278143782209764980631188400646592719318782116809018441728:SELL",
-    "time": 1797641956294,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 18, 7:55PM-8:00PM ET",
-    "slug": "btc-updown-5m-1797641700",
-    "outcome": "Up",
-    "asset": "750876853872178824278143782209764980631188400646592719318782116809018441728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e2a5dcfcb8bf0ce8e9736c07d087af3ae07140a6ebc2b330b8b1c4ce3a6fc6e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf03827b40a2e00e2bf269fc497cd0b99382d6358ff3fe6ca2e92ee91f4c9b07a:750876853872178824278143782209764980631188400646592719318782116809018441728:SELL",
     "time": 1797641956297,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xecdc5e4f877c283c027932d55104f18066428f9ce2685e297c3a4b2c06f20e9a",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0x7bd0d2ec6251e4a20da5c6dbdf4d1e086f5e98da4415b180ca7ac2c82e9c5139:50453087429596358565626113131569878621860637040344870433169497200881325783691:BUY",
+    "time": 1797645639482,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Raphinha (Barcelona) be the top goalscorer of the 2026-27 La Liga season?",
+    "slug": "will-raphinha-barcelona-be-the-top-goalscorer-of-the-2026-27-la-liga-season",
+    "outcome": "Yes",
+    "asset": "50453087429596358565626113131569878621860637040344870433169497200881325783691",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7bd0d2ec6251e4a20da5c6dbdf4d1e086f5e98da4415b180ca7ac2c82e9c5139",
+    "reason": "settles 2027-06-15, more than 14 days out"
   }
 ]
