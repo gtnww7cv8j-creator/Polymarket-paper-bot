@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 09:04:25 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 09:05:26 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $162.01 | **$62.01** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $162.02 | **$62.02** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $37.02 | xtxpleasecallme |
+| Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $37.04 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $20.14 | xtxpleasecallme |
 | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $15.71 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.75 | xtxpleasecallme |
