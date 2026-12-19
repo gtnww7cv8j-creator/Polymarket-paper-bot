@@ -522,24 +522,6 @@
     "reason": "trader bet $1 vs usual $14 (0.1x)"
   },
   {
-    "id": "0x13ee9c837e711e60135d0bdf0104a7dd59fd7348b5d2b26aa2df55a11c2d8f9a:630078897787742898832536787718797983696900579546563603193004340892437315584:BUY",
-    "time": 1797716651279,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "FC Barcelona vs. Real Sociedad de Fútbol: Both Teams to Score",
-    "slug": "lal-bar-rso-2026-12-19-btts",
-    "outcome": "Yes",
-    "asset": "630078897787742898832536787718797983696900579546563603193004340892437315584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x13ee9c837e711e60135d0bdf0104a7dd59fd7348b5d2b26aa2df55a11c2d8f9a",
-    "reason": "not enough cash ($0.22) for $1"
-  },
-  {
     "id": "0xeb751253ef4681dae65a63d3db260ab83f6ee5e2c1ad177dbf7d3c878db40139:630078897787742898832536787718797983696900579546563603193004340892437315584:BUY",
     "time": 1797716651280,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xdadb1bde8dbff67c5fe77c159c52e7a31ca49c06da7073c45760fb08c736658f",
     "reason": "not enough cash ($0.21) for $15.5"
+  },
+  {
+    "id": "0x89f50c2e6fe5aaf417a4f2485162fae9da27db8bf68ad228f4b2a448a8b55cbb:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797721923489,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x89f50c2e6fe5aaf417a4f2485162fae9da27db8bf68ad228f4b2a448a8b55cbb",
+    "reason": "not enough cash ($0.21) for $1.73"
   }
 ]
