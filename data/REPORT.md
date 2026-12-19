@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 06:33:12 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 06:34:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $160.82 | **$60.82** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $160.98 | **$60.98** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -16,8 +16,8 @@ _Updated Sat, 19 Dec 2026 06:33:12 GMT · paper money only_
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.75 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $11.90 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $10.02 | xtxpleasecallme |
-| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.73 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.76 | xtxpleasecallme |
+| Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.86 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.79 | xtxpleasecallme |
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $4.56 | xtxpleasecallme |
 | Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $4.52 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.85 | xtxpleasecallme |
