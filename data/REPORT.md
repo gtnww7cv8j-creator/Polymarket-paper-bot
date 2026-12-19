@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 03:08:12 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 03:09:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $220.95 | **$120.95** | $2.51 | $107.10 | 32 | 7 / 6 |
+| $220.12 | **$120.12** | $1.01 | $107.10 | 33 | 7 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $37.04 | xtxpleasecallme |
-| Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $34.97 | xtxpleasecallme |
+| Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $34.30 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $20.27 | xtxpleasecallme |
 | Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $12.83 | xtxpleasecallme |
 | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $14.59 | xtxpleasecallme |
@@ -20,14 +20,15 @@ _Updated Sat, 19 Dec 2026 03:08:12 GMT · paper money only_
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $12.77 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $10.51 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
-| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.96 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $7.98 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $12.76 | xtxpleasecallme |
+| Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.97 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $7.90 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $12.68 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $1.93 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.53 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.03 | xtxpleasecallme |
+| Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $1.50 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $1.37 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $1.43 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.30 | xtxpleasecallme |
@@ -47,6 +48,7 @@ _Updated Sat, 19 Dec 2026 03:08:12 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-19 03:08 | BUY | Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 |  | trader bet $1 vs usual $3 (0.3x) |
 | 12-19 03:06 | BUY | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 |  | trader bet $0 vs usual $3 (0.0x) |
 | 12-19 03:00 | BUY | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $5.04 |  | trader bet $3 vs usual $3 (1.0x) |
 | 12-19 02:59 | BUY | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $11.43 |  | trader bet $8 vs usual $4 (2.3x) |
@@ -85,5 +87,4 @@ _Updated Sat, 19 Dec 2026 03:08:12 GMT · paper money only_
 | 12-18 01:09 | SELL | Spread: 49ers (-10.5) | Chargers | $0.11 | $0.00 | sold 1% (mirrors trader) |
 | 12-18 01:08 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 01:05 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
-| 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
