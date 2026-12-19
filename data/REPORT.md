@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 20:52:37 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 20:53:39 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $163.16 | **$63.16** | $0.01 | $54.55 | 30 | 7 / 10 |
+| $163.18 | **$63.18** | $0.01 | $54.55 | 30 | 7 / 10 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 19 Dec 2026 20:52:37 GMT · paper money only_
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.50 | xtxpleasecallme |
 | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $15.71 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.75 | xtxpleasecallme |
-| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $14.40 | xtxpleasecallme |
+| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $14.38 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $7.07 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.61 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.15 | xtxpleasecallme |
@@ -30,7 +30,7 @@ _Updated Sat, 19 Dec 2026 20:52:37 GMT · paper money only_
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $0.06 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.66 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.23 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.67 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.71 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.09 | xtxpleasecallme |
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.01 | xtxpleasecallme |
