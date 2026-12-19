@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x91a1246cca85763a9d471436a752ca42348e431240501c5c0a299142657d8376:502711277494912016076019276756743891206507104349348899642210524806827212800:BUY",
-    "time": 1797704113263,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Iowa vs. Tennessee: O/U 38.5",
-    "slug": "cfb-iowa-tenn-2026-12-19-total-38pt5",
-    "outcome": "Over",
-    "asset": "502711277494912016076019276756743891206507104349348899642210524806827212800",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x91a1246cca85763a9d471436a752ca42348e431240501c5c0a299142657d8376",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x4b2badbcda67ba756b09d4ef72f9c407b56aae1629e3a7322329196cdc2210ed:502711277494912016076019276756743891206507104349348899642210524806827212800:BUY",
     "time": 1797704113267,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xf4ecdd742b196502d9b2ab7019da70ce788050e577be417de67db17dfdb53bb4",
     "reason": "not enough cash ($0.01) for $1.08"
+  },
+  {
+    "id": "0xc0f62652f5cedd4d45b9c7942964f9d2909f3a5a0d29529c7a82e956cfdbcbd9:40476735558579907780132713532520564520925793982769706979729648259019300696618:BUY",
+    "time": 1797712354582,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will AC Milan finish in the top 4 of the 2026-27 Serie A season?",
+    "slug": "will-ac-milan-finish-in-the-top-4-of-the-2026-27-serie-a-season",
+    "outcome": "Yes",
+    "asset": "40476735558579907780132713532520564520925793982769706979729648259019300696618",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc0f62652f5cedd4d45b9c7942964f9d2909f3a5a0d29529c7a82e956cfdbcbd9",
+    "reason": "settles 2027-05-30, more than 14 days out"
   }
 ]
