@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x9b3f2e6c36f57c88fc02493bca211a6141b5c1a395db3be675f5dee03654ba4e:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797673227671,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b3f2e6c36f57c88fc02493bca211a6141b5c1a395db3be675f5dee03654ba4e",
-    "reason": "not enough cash ($0.01) for $5.96"
-  },
-  {
     "id": "0xdbb15f7af293551f13378f52c46c975df830990213c3a80f5fdd29f2c783fa0a:499448090236542039323222002224431381010472006572065009100011461738844127232:BUY",
     "time": 1797673227725,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x8ed5fcb720b81084d7feec446c71dc58ad1d24df13cee10fa2b0c40f728581b4",
     "reason": "settles 2027-02-16, more than 14 days out"
+  },
+  {
+    "id": "0xed1ae021eab19759664fc0aecb0f0ebb150928fef8cb25ef738d7171db4d9284:1355495401336334324455692907617356255381970389950585999023724864598815278336:BUY",
+    "time": 1797683317971,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dusty Johnson be the 2028 Republican nominee for Senate in South Dakota?",
+    "slug": "will-dusty-johnson-be-the-2028-republican-nominee-for-senate-in-south-dakota",
+    "outcome": "Yes",
+    "asset": "1355495401336334324455692907617356255381970389950585999023724864598815278336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xed1ae021eab19759664fc0aecb0f0ebb150928fef8cb25ef738d7171db4d9284",
+    "reason": "settles 2028-06-07, more than 14 days out"
   }
 ]
