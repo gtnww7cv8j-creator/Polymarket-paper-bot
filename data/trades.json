@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x609144bb8c4e5ac2006f1560a0c377403a2350063936e69cc03ce5a7ff4e1642:37573228338665283688604106386288247955339098122616134537282110500293411203970:BUY",
-    "time": 1797680994844,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
-    "outcome": "Yes",
-    "asset": "37573228338665283688604106386288247955339098122616134537282110500293411203970",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x609144bb8c4e5ac2006f1560a0c377403a2350063936e69cc03ce5a7ff4e1642",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0x034af35cb64f0e5a92165f46420802a497524f46dd32c82cbfe80f920d6bb7e8:26982065803903800033457341583586452059225174765951597079232073980980850955660:BUY",
     "time": 1797681029139,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xbfdc18271870db0ce1ba4ac96bea27ed1ff5ed0a3b4bfb0f243d7ea39b5d5cda",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x4b03d06e76ddb92fd5e754b77ad13e1f909743c0e40a0472344542facb4e5166:864384808047084813955165224348067435938492101333702508837109566726337462272:BUY",
+    "time": 1797690407693,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "SBV Excelsior vs. AZ: O/U 1.5",
+    "slug": "ere-exc-az-2026-12-19-total-1pt5",
+    "outcome": "Over",
+    "asset": "864384808047084813955165224348067435938492101333702508837109566726337462272",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4b03d06e76ddb92fd5e754b77ad13e1f909743c0e40a0472344542facb4e5166",
+    "reason": "not enough cash ($0.01) for $15.32"
   }
 ]
