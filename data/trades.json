@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0xed472a92da7f5af584594b152f4a4ee847b023b48cdf9ad8c2440fe59a2baa6a:469110869511675304705980834582493553995539803389482291195736826451737968641:SELL",
-    "time": 1797654098341,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 18, 11:00PM-11:05PM ET",
-    "slug": "btc-updown-5m-1797652800",
-    "outcome": "Down",
-    "asset": "469110869511675304705980834582493553995539803389482291195736826451737968641",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xed472a92da7f5af584594b152f4a4ee847b023b48cdf9ad8c2440fe59a2baa6a",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x7ddd4918c97c25dfdf3410192c8e126ae067647e341f8c3e538ee5ed74fb53a7:469110869511675304705980834582493553995539803389482291195736826451737968641:SELL",
     "time": 1797654098343,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x83e362ce3147e3996164c8f4f2bdaf70ceee60d93f9dbc36c57a9714379262e1",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x7935613e367409fa2ea49acbf9e8e108a9a47e7d1a3ee0abcc68d0b67c9142d6:99507712795652164179050193447669039181881719656945884181977166199531438030224:BUY",
+    "time": 1797661754241,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+    "slug": "will-the-median-home-value-in-the-us-be-between-403000-and-407000-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "99507712795652164179050193447669039181881719656945884181977166199531438030224",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7935613e367409fa2ea49acbf9e8e108a9a47e7d1a3ee0abcc68d0b67c9142d6",
+    "reason": "settles 2027-01-11, more than 14 days out"
   }
 ]
