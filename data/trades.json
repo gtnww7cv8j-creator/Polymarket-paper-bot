@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe13c03c5149b45be168d9377189cba0b120b74ae53937c5c9cd1fc02feac8742:95222301670822507421908151209238160325179742070644565470549425166104030444473:BUY",
-    "time": 1797689030288,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "APYX FDV above $200M one day after launch?",
-    "slug": "apyx-fdv-above-200m-one-day-after-launch",
-    "outcome": "No",
-    "asset": "95222301670822507421908151209238160325179742070644565470549425166104030444473",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe13c03c5149b45be168d9377189cba0b120b74ae53937c5c9cd1fc02feac8742",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x19478f6c26c8b5d98a8dfcc2f88e2c5f788c5b281140bf7a16711e82a27e0479:939337464512113318017360955686557019907517905899530345906536743301147525120:BUY",
     "time": 1797689206153,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x876e38b462dfa2c2e949d9809126a1de6aa513944ccdfce131a88201f423a142",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x372d62e13889423941f23b2f66a0d46a27dab0614b703daaf40e8ef06de48b7a:86880974282670664602657023453242190518945927621333673532066513078314064122760:BUY",
+    "time": 1797694288226,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+    "slug": "how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+    "outcome": "Yes",
+    "asset": "86880974282670664602657023453242190518945927621333673532066513078314064122760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x372d62e13889423941f23b2f66a0d46a27dab0614b703daaf40e8ef06de48b7a",
+    "reason": "not enough cash ($0.01) for $15.74"
   }
 ]
