@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6c495feefe98d8ec865663c9e96555cb63245e67e765ea4bf886b466530fdbbd:34239394021326037283012949208790466330925114288058050753618205309710867582168:BUY",
-    "time": 1797704290643,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-    "outcome": "Yes",
-    "asset": "34239394021326037283012949208790466330925114288058050753618205309710867582168",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c495feefe98d8ec865663c9e96555cb63245e67e765ea4bf886b466530fdbbd",
-    "reason": "not enough cash ($0.01) for $12.42"
-  },
-  {
     "id": "0xd5b79acc58061b53ef4d800c15c0a26fbb8c9286fd003ccb59b552136ebb1cdd:3014282286678642989534318484546975598243352442399405891517490750568280721491:BUY",
     "time": 1797704290657,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x328d960e021a5b45a5988cf0ddcb9ce3ec3e9c02e6502907fcc99ba685acd75a",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x1419ec2e0b9105d48d44b4953607553b4d69f7f51ca514be4c4c61ee70ccf66a:1264460988182393384903363811184838157678846225477975642139947432578606170112:BUY",
+    "time": 1797713196436,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marine Le Pen finish first in the first round of the 2027 French presidential election by at least 20%?",
+    "slug": "will-marine-le-pen-finish-first-in-the-first-round-of-the-2027-french-presidential-election-at-least-20",
+    "outcome": "Yes",
+    "asset": "1264460988182393384903363811184838157678846225477975642139947432578606170112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1419ec2e0b9105d48d44b4953607553b4d69f7f51ca514be4c4c61ee70ccf66a",
+    "reason": "settles 2027-04-19, more than 14 days out"
   }
 ]
