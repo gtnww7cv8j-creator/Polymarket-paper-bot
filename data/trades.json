@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x723d3f060029a5fb165d404df2874f6d95216fa5239267a88716eebd03298722:777339727833292339283967051761634079852782442310477498912162334972651241472:SELL",
-    "time": 1797702349854,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
-    "slug": "epl-liv-tot-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "777339727833292339283967051761634079852782442310477498912162334972651241472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x723d3f060029a5fb165d404df2874f6d95216fa5239267a88716eebd03298722",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x7221f1162a59286d636d8e3e339d740063cfe38d69b29403de72a411f47b2aae:777339727833292339283967051761634079852782442310477498912162334972651241472:SELL",
     "time": 1797702349861,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x13b32d15476b056ca8e561fc01e73ee533b643f7fb38b2d6dc931e017b85f34e",
     "reason": "not enough cash ($0.01) for $16.21"
+  },
+  {
+    "id": "0x7f86fac74457b42126c5820b8eb582994292be944d2962adb3c81d02566557ee:19463264909803053598132665826232373952956533201389308136784107803299231841620:BUY",
+    "time": 1797711511314,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will US births in 2026 be between 3.56 million and 3.59 million?",
+    "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
+    "outcome": "Yes",
+    "asset": "19463264909803053598132665826232373952956533201389308136784107803299231841620",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7f86fac74457b42126c5820b8eb582994292be944d2962adb3c81d02566557ee",
+    "reason": "settles 2027-05-01, more than 14 days out"
   }
 ]
