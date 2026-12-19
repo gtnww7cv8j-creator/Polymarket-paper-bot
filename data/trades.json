@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x1603a168dce3905e09168ddaae7a20f1887d2b0c0e2c094436822633cd55b496:750789792703664654463139145521394417686572040061766399347666114076171304960:SELL",
-    "time": 1797655412727,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 18, 11:40PM-11:45PM ET",
-    "slug": "btc-updown-5m-1797655200",
-    "outcome": "Up",
-    "asset": "750789792703664654463139145521394417686572040061766399347666114076171304960",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1603a168dce3905e09168ddaae7a20f1887d2b0c0e2c094436822633cd55b496",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xab563b60a3b120dd2bd7387f9e13261d301194115b7c38e0de64d6cbff7f3f6d:750789792703664654463139145521394417686572040061766399347666114076171304960:SELL",
     "time": 1797655412734,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xff23e5be7341034f7882deab2387e43536a4ed292fb1b4553699711f9ab53b05",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0xaf94b85e748e0f385ba09c7d3a41c5e782605d053232d7b05f5a153614375fc9:6090392942176571210841358565359296984279310628733007934070367307072941270546:BUY",
+    "time": 1797665350591,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?",
+    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt7-and-2pt9",
+    "outcome": "No",
+    "asset": "6090392942176571210841358565359296984279310628733007934070367307072941270546",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaf94b85e748e0f385ba09c7d3a41c5e782605d053232d7b05f5a153614375fc9",
+    "reason": "not enough cash ($0.01) for $6.29"
   }
 ]
