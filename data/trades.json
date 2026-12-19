@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x1c3914eb6d10b4063210b8481bee72da4439619c6e491cf2fbe7b77ed81094a2:549937292643895365920572012688962512994478480269735279064169265603874390016:SELL",
-    "time": 1797654097925,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 18, 10:15PM-10:20PM ET",
-    "slug": "btc-updown-5m-1797650100",
-    "outcome": "Up",
-    "asset": "549937292643895365920572012688962512994478480269735279064169265603874390016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1c3914eb6d10b4063210b8481bee72da4439619c6e491cf2fbe7b77ed81094a2",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x7a7373a0a2eda20b6619b10e13901f44b3f3f50825c1c250ea3832490d311f41:653931483478249698514677073065114312413795430753782394721213714408182644737:SELL",
     "time": 1797654097928,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xd882987393f3373aab8054458a2bcc826c12fd09aed509daaa32dc522d479c2a",
     "reason": "not enough cash ($0.01) for $1.51"
+  },
+  {
+    "id": "0x7324a8643d7b170b5ff67a9939c8f01adbfe7f04a0071d4267d8a6a219dbf8b7:618556867515471131747266398269153392983411395910561317501885369881945178113:BUY",
+    "time": 1797660628603,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Barnsley FC vs. Huddersfield Town AFC: O/U 3.5",
+    "slug": "el1-bar-hud-2026-12-19-total-3pt5",
+    "outcome": "Under",
+    "asset": "618556867515471131747266398269153392983411395910561317501885369881945178113",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7324a8643d7b170b5ff67a9939c8f01adbfe7f04a0071d4267d8a6a219dbf8b7",
+    "reason": "not enough cash ($0.01) for $16.14"
   }
 ]
