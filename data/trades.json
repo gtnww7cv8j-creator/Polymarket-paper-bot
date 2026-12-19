@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdced432431283004ecdc11afd081a78fc2c9cda535f4909fdd9fb278ab3a5706:765273113826538433540378946165876931694531466569312023265121165349652267009:SELL",
-    "time": 1797663101653,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x61d77b3ccfae96843d8463501267a6d038955e00",
-    "traderName": "0x7328630eCf36cD83fFdC48Da3ffEdB89168cc581-1779887395743",
-    "title": "Bitcoin Up or Down - December 18, 11:35PM-11:40PM ET",
-    "slug": "btc-updown-5m-1797654900",
-    "outcome": "Down",
-    "asset": "765273113826538433540378946165876931694531466569312023265121165349652267009",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdced432431283004ecdc11afd081a78fc2c9cda535f4909fdd9fb278ab3a5706",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xa1e2112d88e850633c4104079caa7271d7d909b6c8f274bdcfb930233937a889:765273113826538433540378946165876931694531466569312023265121165349652267009:SELL",
     "time": 1797663101655,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x22c830678d0abbe9ead57607c67bb7487b41bdedbbbe953d2989fcf381e614ab",
     "reason": "not enough cash ($0.01) for $6.76"
+  },
+  {
+    "id": "0xc9e4106ea31ae45ad01ea778e5bb279b0e16a58cf87b3a0f57ef44646845bc5e:569404649230226209840169903281720100920419665892779734054990645781074018305:BUY",
+    "time": 1797673190236,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
+    "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office",
+    "outcome": "No",
+    "asset": "569404649230226209840169903281720100920419665892779734054990645781074018305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc9e4106ea31ae45ad01ea778e5bb279b0e16a58cf87b3a0f57ef44646845bc5e",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
