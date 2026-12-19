@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x9f78cacc018f86a20f5713925570390ebc84ca5be20ab2fb7a6178ca0edb74f8:29475559649568375806646988221075951035206045850409499329454199593997378472559:BUY",
-    "time": 1797702631311,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Multipli.fi FDV above $500M one day after launch?",
-    "slug": "multiplifi-fdv-above-500m-one-day-after-launch",
-    "outcome": "No",
-    "asset": "29475559649568375806646988221075951035206045850409499329454199593997378472559",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9f78cacc018f86a20f5713925570390ebc84ca5be20ab2fb7a6178ca0edb74f8",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0xca4ea80a08937b6b5a9c151deae471f0495305dd946bc44c5e047bd46ac25fc3:965315004198592078205055392026943842061526797159398540270804522803646173441:BUY",
     "time": 1797702631479,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xa4c62782442fef73dad35c21b05eb4021b8b9b92652e4b1ebdabbbe0eba8dedf",
     "reason": "settles 2028-11-08, more than 14 days out"
+  },
+  {
+    "id": "0xbd286ada4ea7fa688f4ed6ece12c98bcd59bfde7d5498374051236924fc79675:1305883182608677996153164991832113952172501281362340253433684332088840421376:BUY",
+    "time": 1797711862256,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
+    "slug": "will-how-to-fish-win-better-with-friends-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "1305883182608677996153164991832113952172501281362340253433684332088840421376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd286ada4ea7fa688f4ed6ece12c98bcd59bfde7d5498374051236924fc79675",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
