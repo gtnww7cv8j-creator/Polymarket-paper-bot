@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x0a9f81b288051d61d5b8d3116f7108a6431be5b95577e56493cbe617a150e95b:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
-    "time": 1797696764436,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 2.5",
-    "slug": "bun-b04-ein-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "615796415352871695655733151999015439478214991696955093927950260598904717312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0a9f81b288051d61d5b8d3116f7108a6431be5b95577e56493cbe617a150e95b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x799d7da3b94f8dad90cdf140c3ee22ed57544c44b847f5659f691b1f7b848482:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
     "time": 1797696764443,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x9f587f2753c4f9cfdf35c36c0910619a81785c5824e93f06c8aaac73ee1a4a9d",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xed8af33940d7f3f1e1b21ebf14f4c22e4cd90d2dc61133d24be85b23675c7481:777339727833292339283967051761634079852782442310477498912162334972651241472:BUY",
+    "time": 1797701570051,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
+    "slug": "epl-liv-tot-2026-12-19-total-2pt5",
+    "outcome": "Over",
+    "asset": "777339727833292339283967051761634079852782442310477498912162334972651241472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xed8af33940d7f3f1e1b21ebf14f4c22e4cd90d2dc61133d24be85b23675c7481",
+    "reason": "not enough cash ($0.01) for $15.88"
   }
 ]
