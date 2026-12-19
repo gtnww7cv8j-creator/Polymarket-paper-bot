@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x8a7afd75c24cffc9858fa0469a33fc444d222c8ae4eff1c76b12a03c7e2887d5:91548901007128999970165628812859137362335341878121739246398567526821466051603:BUY",
-    "time": 1797676261407,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Japan's core CPI increase by between 2.0 and 2.4% in 2026?",
-    "slug": "will-japans-core-cpi-increase-by-between-2pt0-and-2pt4-in-2026-20260617224132719",
-    "outcome": "No",
-    "asset": "91548901007128999970165628812859137362335341878121739246398567526821466051603",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8a7afd75c24cffc9858fa0469a33fc444d222c8ae4eff1c76b12a03c7e2887d5",
-    "reason": "settles 2027-01-22, more than 14 days out"
-  },
-  {
     "id": "0xaeb3fc52580d45d4b6bcf9da147036f1cabafdd9469787daaee11a3dadf58e09:95061518882030674387294415650193141971601773782396876302607454729434509424674:BUY",
     "time": 1797676365499,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x7261fd54e45df1e70d3a2bb67231edb4ccd6e04eb088f9a75171c770323fe60a",
     "reason": "not enough cash ($0.01) for $15.47"
+  },
+  {
+    "id": "0x64215911956714bc1e5cf7d8176a15dfd6eb4a06d70295966db84578aa69e48d:911360037843174086502311950720593658386497306196419985949978427447012491521:BUY",
+    "time": 1797686525008,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Lisa Calderón win the 2027 Denver mayoral election?",
+    "slug": "will-lisa-calderon-win-the-2027-denver-mayoral-election",
+    "outcome": "No",
+    "asset": "911360037843174086502311950720593658386497306196419985949978427447012491521",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x64215911956714bc1e5cf7d8176a15dfd6eb4a06d70295966db84578aa69e48d",
+    "reason": "settles 2027-04-07, more than 14 days out"
   }
 ]
