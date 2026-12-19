@@ -5918,5 +5918,41 @@
     "pnl": null,
     "sourceTx": "0xd2f73aa8b5a8af7985bed22ce845707f76a41aee2d292786316d6045e3a6ae3d",
     "reason": "settles 2028-03-08, more than 2 days out"
+  },
+  {
+    "id": "0x83e3ad488dcd5f5838629680039df2baf6e712edf401419e3f362efdec9a8480:501374197003912259577601462015264242309789757174285898870232459414196977665:BUY",
+    "time": 1797720479080,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Seahawks vs. Eagles",
+    "slug": "nfl-sea-phi-2026-12-19",
+    "outcome": "Eagles",
+    "asset": "501374197003912259577601462015264242309789757174285898870232459414196977665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x83e3ad488dcd5f5838629680039df2baf6e712edf401419e3f362efdec9a8480",
+    "reason": "not enough cash ($0.21) for $1"
+  },
+  {
+    "id": "0xbc15b450bbfe8a5150f4143d2f4f61e56ae07d9ae79626d5e9cf75feb144b25a:48473883682600707005098412865804303754496452983474980263602779701747181706691:BUY",
+    "time": 1797720511271,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the best domestic opening week in 2026?",
+    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-week-in-2026",
+    "outcome": "Yes",
+    "asset": "48473883682600707005098412865804303754496452983474980263602779701747181706691",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbc15b450bbfe8a5150f4143d2f4f61e56ae07d9ae79626d5e9cf75feb144b25a",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
