@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x27e5da62749e6d3fdd0e71d83b93e8d9bdf90030ab1a72c187db43578b19781f:53022263486673827543232456557265273525223237299236195103920028805306104635341:BUY",
-    "time": 1797694749225,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Felix Protocol launch a token by December 31, 2026?",
-    "slug": "will-felix-protocol-launch-a-token-by-december-31-2026",
-    "outcome": "No",
-    "asset": "53022263486673827543232456557265273525223237299236195103920028805306104635341",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x27e5da62749e6d3fdd0e71d83b93e8d9bdf90030ab1a72c187db43578b19781f",
-    "reason": "not enough cash ($0.01) for $7.24"
-  },
-  {
     "id": "0x12415884bde3a2567f040fca999798c11e711fe53ae9a5d6193caf99bfbb2e7c:766530474109417840244330164163174655144984403496820682516608782973490167809:SELL",
     "time": 1797694784519,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x5adc58583fb50bf690035f5d45906f8e45bd9fe8849498dfe82b1fc682c0e94a",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0xada4e570bb9cd554f503e4be0ed962f560ea35db6217554ff538c5fcaec66832:493058739723503619056117226650826163578811264675561299252327386006731882496:BUY",
+    "time": 1797698999326,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 10.5 Total Corners",
+    "slug": "epl-liv-tot-2026-12-19-corners-total-10pt5",
+    "outcome": "Over",
+    "asset": "493058739723503619056117226650826163578811264675561299252327386006731882496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xada4e570bb9cd554f503e4be0ed962f560ea35db6217554ff538c5fcaec66832",
+    "reason": "not enough cash ($0.01) for $5.23"
   }
 ]
