@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x510aa99fa2f524e07d5eefdc4367a9a1c52ba6938c88189a6bda403797359393:24820972234274712310926164025774740690520427877004604605213687085835991609227:BUY",
-    "time": 1797664300488,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" score at least 41 on the Rotten Tomatoes Tomatometer?",
-    "slug": "will-avengers-doomsday-score-at-least-41-on-the-rotten-tomatoes-tomatometer",
-    "outcome": "No",
-    "asset": "24820972234274712310926164025774740690520427877004604605213687085835991609227",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x510aa99fa2f524e07d5eefdc4367a9a1c52ba6938c88189a6bda403797359393",
-    "reason": "not enough cash ($0.01) for $16.78"
-  },
-  {
     "id": "0x3e96813159ae8555fa1fa483329b833ad258fbba895d6679296449d0e9ec44d2:59419636293222219488471455185259622547948211149374686212263439063024624567190:BUY",
     "time": 1797664300516,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xeec874af333a6b5afb0b95627795e3923db33d3215f4bc17ea1feb0746f32e84",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x1427e05e3e7a35600550f6cf8de5ef0a87726748e18df5008bfd18924544f2f6:790412336157468315447495742240346555575268163311256574228248594803710754816:BUY",
+    "time": 1797674502963,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 190+ ships transit the Bab el-Mandeb Strait week of December 14?",
+    "slug": "will-190-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
+    "outcome": "Yes",
+    "asset": "790412336157468315447495742240346555575268163311256574228248594803710754816",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1427e05e3e7a35600550f6cf8de5ef0a87726748e18df5008bfd18924544f2f6",
+    "reason": "not enough cash ($0.01) for $7.9"
   }
 ]
