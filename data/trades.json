@@ -5954,5 +5954,41 @@
     "pnl": null,
     "sourceTx": "0xbc15b450bbfe8a5150f4143d2f4f61e56ae07d9ae79626d5e9cf75feb144b25a",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x941c2cda49776d25084af85b42b50f014d3a2f03c7c1dacccb9f0adc82637d8a:501374197003912259577601462015264242309789757174285898870232459414196977665:BUY",
+    "time": 1797720574934,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Seahawks vs. Eagles",
+    "slug": "nfl-sea-phi-2026-12-19",
+    "outcome": "Eagles",
+    "asset": "501374197003912259577601462015264242309789757174285898870232459414196977665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x941c2cda49776d25084af85b42b50f014d3a2f03c7c1dacccb9f0adc82637d8a",
+    "reason": "not enough cash ($0.21) for $21.77"
+  },
+  {
+    "id": "0xafb5c862b4116af59f825eff4b9406c28925751490e40f0a847d259fd27bad5d:729210486664192039785705075786633590218792207165005223550082358686630543360:BUY",
+    "time": 1797720575006,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Madrid, Spain by December 31, 2027?",
+    "slug": "will-waymo-launch-in-madrid-spain-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "729210486664192039785705075786633590218792207165005223550082358686630543360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xafb5c862b4116af59f825eff4b9406c28925751490e40f0a847d259fd27bad5d",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
