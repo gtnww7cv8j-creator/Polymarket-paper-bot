@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xed8af33940d7f3f1e1b21ebf14f4c22e4cd90d2dc61133d24be85b23675c7481:777339727833292339283967051761634079852782442310477498912162334972651241472:BUY",
-    "time": 1797701570051,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Liverpool FC vs. Tottenham Hotspur FC: O/U 2.5",
-    "slug": "epl-liv-tot-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "777339727833292339283967051761634079852782442310477498912162334972651241472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xed8af33940d7f3f1e1b21ebf14f4c22e4cd90d2dc61133d24be85b23675c7481",
-    "reason": "not enough cash ($0.01) for $15.88"
-  },
-  {
     "id": "0x924b14c7057ca3bd8af64d607f8797dec43a9b0f6b20954f6327f26a61e501b2:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
     "time": 1797701605924,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xf0af3dc3719ba0eb69f7385662fb35e5b87c53194c2a247cff4335bd034cf799",
     "reason": "price 0.015 outside 0.02-0.98"
+  },
+  {
+    "id": "0xd443cbb8676c15b271ebea0695ce8b6ec689e1a05e3cc37997792e8c7597bfa1:1059479438603677077894230125683543887045583014377858360844577619011824520704:BUY",
+    "time": 1797709189723,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) be released on December 17, 2026?",
+    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-17-2026",
+    "outcome": "Yes",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824520704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd443cbb8676c15b271ebea0695ce8b6ec689e1a05e3cc37997792e8c7597bfa1",
+    "reason": "not enough cash ($0.01) for $1.38"
   }
 ]
