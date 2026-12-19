@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x78f84c7e4d1a07c8a401e54c13975f0df675bfaebd905ff93afb7096e8a6febb:602185169390202512006055893841965376202882334369619981283271081386278125569:BUY",
-    "time": 1797662799844,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 20+ ships transit the Strait of Hormuz week of December 14?",
-    "slug": "will-20-ships-transit-the-strait-of-hormuz-week-of-december-14",
-    "outcome": "No",
-    "asset": "602185169390202512006055893841965376202882334369619981283271081386278125569",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x78f84c7e4d1a07c8a401e54c13975f0df675bfaebd905ff93afb7096e8a6febb",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x600b194d5fc65f2ac6c0ab13c27705cd02aba7019bbb3b632092dc299ba30040:602185169390202512006055893841965376202882334369619981283271081386278125569:BUY",
     "time": 1797662799850,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xfc5fd9bf534550ff8201ca4e010fb8709bb473721aef79fb14bad71582d4a3d9",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0xc1e490f4a518ad40822d92ca336b02023e3d889bda792ac6946f1b3fb1dac713:500620041059641207922996534348689982424774800500577494217707436306170118145:BUY",
+    "time": 1797672853130,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Woking FC (-1.5)",
+    "slug": "enl-wok-eas-2026-12-19-spread-home-1pt5",
+    "outcome": "Eastleigh FC",
+    "asset": "500620041059641207922996534348689982424774800500577494217707436306170118145",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1e490f4a518ad40822d92ca336b02023e3d889bda792ac6946f1b3fb1dac713",
+    "reason": "not enough cash ($0.01) for $16.22"
   }
 ]
