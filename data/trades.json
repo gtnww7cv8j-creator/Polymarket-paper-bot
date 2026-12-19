@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xc8adfd06c8da58b0b2bc4c0b1314cb81c7a1d85597ae2701256a6e3ce4584e53:493645073904116755260650515921905727255530865843054570684155181862309855232:BUY",
-    "time": 1797685748696,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia target Kyiv on December 18, 2026?",
-    "slug": "will-russia-target-kyiv-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "493645073904116755260650515921905727255530865843054570684155181862309855232",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc8adfd06c8da58b0b2bc4c0b1314cb81c7a1d85597ae2701256a6e3ce4584e53",
-    "reason": "not enough cash ($0.01) for $5"
-  },
-  {
     "id": "0xdbcd227941b70af07d088deb840880e4ec32c13c9bdf0946f48b68108dea041d:100448413203442875274401674534714559927670821663383572180619458461064801056800:BUY",
     "time": 1797685890043,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xb74dbd70c789dfbffb87bd7a74ad721d31b06fc5bdb92e50a0cd9db84a00f782",
     "reason": "not enough cash ($0.01) for $5.49"
+  },
+  {
+    "id": "0x4c2475405a7dde80897e49f641d2cc7ed58417cb1265e73821fb8d04b007af58:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
+    "time": 1797691888797,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "Yes",
+    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c2475405a7dde80897e49f641d2cc7ed58417cb1265e73821fb8d04b007af58",
+    "reason": "settles 2027-03-01, more than 14 days out"
   }
 ]
