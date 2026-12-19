@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xbe91d6aa32f212dcdee747bd1a2c6c82952bddbd6ec03fdb7e01470956721add:21602676841513089380598109883754944344489910537305422087918483135686469939005:BUY",
-    "time": 1797700478903,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Gregor Kobel (Dortmund) record the most clean sheets in the 2026-27 Bundesliga season?",
-    "slug": "will-gregor-kobel-dortmund-record-the-most-clean-sheets-in-the-2026-27-bundesliga-season",
-    "outcome": "Yes",
-    "asset": "21602676841513089380598109883754944344489910537305422087918483135686469939005",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbe91d6aa32f212dcdee747bd1a2c6c82952bddbd6ec03fdb7e01470956721add",
-    "reason": "settles 2027-06-15, more than 14 days out"
-  },
-  {
     "id": "0xad0e1fbac13b5c09161876254f17bfb7472b35d6d3bbf27b8aae7fdb4daafd78:918032195363338567921974452582014188270335212464016458121920100896803389440:SELL",
     "time": 1797700479508,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x2ee9a7388d785b971aee370b9816825c253fc5f2dddeb82b72d4b1e9a2e3826a",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xb0e0ba1de8d430a1ce57650502c3e7c4fdcbb2a2176874175804c8a3105a5038:1265448065047321756201624147444526862090085487592730278852791042746368393473:BUY",
+    "time": 1797707462451,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Natasha von Imhof win the 2027 Anchorage mayoral election?",
+    "slug": "will-natasha-von-imhof-win-the-2027-anchorage-mayoral-election",
+    "outcome": "No",
+    "asset": "1265448065047321756201624147444526862090085487592730278852791042746368393473",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb0e0ba1de8d430a1ce57650502c3e7c4fdcbb2a2176874175804c8a3105a5038",
+    "reason": "settles 2027-04-07, more than 14 days out"
   }
 ]
