@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x765cf5675b167245dfb9f0029d3b98979ca9b76ab007b54d8cc9062e0e42bafa:754050041525515375859986126523278820823510593072197223019247677454950596609:SELL",
-    "time": 1797654097236,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 18, 10:25PM-10:30PM ET",
-    "slug": "btc-updown-5m-1797650700",
-    "outcome": "Down",
-    "asset": "754050041525515375859986126523278820823510593072197223019247677454950596609",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x765cf5675b167245dfb9f0029d3b98979ca9b76ab007b54d8cc9062e0e42bafa",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x053691ae67ce8f2278737f4535d55103b0382e19979fe9e52ac38d4341b4dd57:754050041525515375859986126523278820823510593072197223019247677454950596609:SELL",
     "time": 1797654097255,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xf1f4a5d8d69504c35b66ef82591d3861c2a21b257ba2722d3f95aa4a3b9a01a5",
     "reason": "not enough cash ($0.01) for $16.14"
+  },
+  {
+    "id": "0xc416a245e94fd2a86875f84b33adc3c1842b2c08423d9d265ac10e8190e17988:1267755275455357925251744697106996834410635761578566328531217537458723880961:BUY",
+    "time": 1797659993106,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Yoshinori Yamaguchi win the 2026 Saga gubernatorial election?",
+    "slug": "will-yoshinori-yamaguchi-win-the-2026-saga-gubernatorial-election",
+    "outcome": "No",
+    "asset": "1267755275455357925251744697106996834410635761578566328531217537458723880961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc416a245e94fd2a86875f84b33adc3c1842b2c08423d9d265ac10e8190e17988",
+    "reason": "not enough cash ($0.01) for $4.98"
   }
 ]
