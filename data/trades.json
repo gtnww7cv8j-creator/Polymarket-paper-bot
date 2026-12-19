@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x2af9e8c63707fb066ebf3620b0d47e3eced603ee449d6bdf96ef398345332f74:469518748068702542774348554176169432663271704512259257541658812261427314688:BUY",
-    "time": 1797675135810,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Beijing Royal Fighters (-7.5)",
-    "slug": "bkcba-gua-bei2-2026-12-19-spread-away-7pt5",
-    "outcome": "Beijing Royal Fighters",
-    "asset": "469518748068702542774348554176169432663271704512259257541658812261427314688",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2af9e8c63707fb066ebf3620b0d47e3eced603ee449d6bdf96ef398345332f74",
-    "reason": "not enough cash ($0.01) for $3.63"
-  },
-  {
     "id": "0xf80095209da463e14b5fbd4ede04d8e5548357537df0ba6189ccad3063ee85b1:72246778151096036004261210303650832670214775547989248509739917036432244823213:BUY",
     "time": 1797675171221,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x4ab78e02714b269e8546d9aeaada85f30bd543badc90069125fe90f937cbb797",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x350a771e4c42ec0afe393144885d486ac76d27b313692d51478f1a75e1937f9e:969846595168207317501093740101512467133527462517849799393042284370599084033:BUY",
+    "time": 1797684797715,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Democrats win the Montana governor race in 2028?",
+    "slug": "will-the-democrats-win-the-montana-governor-race-in-2028",
+    "outcome": "No",
+    "asset": "969846595168207317501093740101512467133527462517849799393042284370599084033",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x350a771e4c42ec0afe393144885d486ac76d27b313692d51478f1a75e1937f9e",
+    "reason": "settles 2028-11-08, more than 14 days out"
   }
 ]
