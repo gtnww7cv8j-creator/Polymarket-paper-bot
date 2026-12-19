@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x2c404f6327d75d454cdad06c44aa6b8a61afc2f41460395e1d03e20104772c9c:1115192445649145265023716891223197131877828880438730169566191480456368620544:BUY",
-    "time": 1797643536488,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kelly Loeffler be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-kelly-loeffler-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368620544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2c404f6327d75d454cdad06c44aa6b8a61afc2f41460395e1d03e20104772c9c",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0x9fe1f92acd14516178313bfec4ddb0788817451d22b6116a8856a730fac773a0:1115192445649145265023716891223197131877828880438730169566191480456368622592:BUY",
     "time": 1797643536491,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x51009935b46cf90fff62433cdfd65acfc0149be390d6655284bef0da258debb9",
     "reason": "settles 2027-03-02, more than 14 days out"
+  },
+  {
+    "id": "0x0ad3a243df8f723ec8f6916ec2ad38ed006bb707e315bb6a744294657cf0ffa3:102593217231488881477313407860622739492832987157932711134464619013609203192489:BUY",
+    "time": 1797648200115,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Spider-Man die in Avengers: Doomsday?",
+    "slug": "will-spider-man-die-in-avengers-doomsday-20260701214259199",
+    "outcome": "Yes",
+    "asset": "102593217231488881477313407860622739492832987157932711134464619013609203192489",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0ad3a243df8f723ec8f6916ec2ad38ed006bb707e315bb6a744294657cf0ffa3",
+    "reason": "not enough cash ($0.97) for $17.65"
   }
 ]
