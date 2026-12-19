@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x063339bb643a1ff58ea9ca5a1369b28e7e2c0318a5c099eefa670b34092b7c1a:483730139621408971705164762581777002007347924369400372190233498402275983361:BUY",
-    "time": 1797691218929,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-    "traderName": "fantasy7788",
-    "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
-    "slug": "cs2-b8-hotu-2026-12-19",
-    "outcome": "HOTU",
-    "asset": "483730139621408971705164762581777002007347924369400372190233498402275983361",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x063339bb643a1ff58ea9ca5a1369b28e7e2c0318a5c099eefa670b34092b7c1a",
-    "reason": "not enough cash ($0.01) for $15.38"
-  },
-  {
     "id": "0x07b37efd70e750a5fab7f529adf62ea0098eef9e23faa4dc8cbe5269c6c16073:692764704047556561387473418722635067421386943096646902624490752345840287745:BUY",
     "time": 1797691254211,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x9ddca46bb03dc6072adf3b58d7e193df6744cb7fe15ce8002c8993c191f79289",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3e144bcb675b945fdcfa17c10864081403d027930ec4ef866c6b2eb0ffd67aa2:502711277494912016076019276756743891206507104349348899642210524806827212801:BUY",
+    "time": 1797695213487,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
+    "traderName": "Mentallyillgambld",
+    "title": "Iowa vs. Tennessee: O/U 38.5",
+    "slug": "cfb-iowa-tenn-2026-12-19-total-38pt5",
+    "outcome": "Under",
+    "asset": "502711277494912016076019276756743891206507104349348899642210524806827212801",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3e144bcb675b945fdcfa17c10864081403d027930ec4ef866c6b2eb0ffd67aa2",
+    "reason": "not enough cash ($0.01) for $3.65"
   }
 ]
