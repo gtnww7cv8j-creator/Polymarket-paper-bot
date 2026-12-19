@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 21:44:17 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 21:45:18 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $165.08 | **$0.08** | $0.22 | $0.00 | 6 | 0 / 0 |
+| $165.06 | **$0.06** | $0.22 | $0.00 | 6 | 0 / 0 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 19 Dec 2026 21:44:17 GMT · paper money only_
 | Spread: Seahawks (-9.5) | Eagles | $69.46 | $69.46 | VirIntrepidus |
 | Spread: Seahawks (-13.5) | Seahawks | $5.00 | $5.00 | VirIntrepidus |
 | AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 | $3.66 | skk1ch |
-| Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $2.55 | xtxpleasecallme |
+| Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $2.53 | xtxpleasecallme |
 | AS Roma vs. Juventus FC: Juventus FC O/U 3.5 | Over | $1.00 | $0.01 | skk1ch |
 
 ## Latest trades
