@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x0f060fef1a404bf13cb27d678fc1df68b09fd194a78c3e3ba787afab77903244:15782004654165098590147934324858088538063948257131001140990503067097813316077:BUY",
-    "time": 1797669327413,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in January 2027 be above $4.50?",
-    "slug": "h200-average-rental-price-in-january-2027-above-4pt50",
-    "outcome": "Yes",
-    "asset": "15782004654165098590147934324858088538063948257131001140990503067097813316077",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f060fef1a404bf13cb27d678fc1df68b09fd194a78c3e3ba787afab77903244",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0x2f57d8e4717b5b11c952577776a3fadfe8ff2055f3c621b70de3ca391580d40e:1188798982240256167316615911513322384572489881331520905506605811080810725376:BUY",
     "time": 1797669327420,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x6c51fb22cb333e76d74ee6e8f4c51f58381c7727fac6558a292b0d6412cc7d10",
     "reason": "settles 2027-02-16, more than 14 days out"
+  },
+  {
+    "id": "0xd153b7fcb49c275349f6a9a31eb4958c817e4562eaf0991d406c675d90041d7c:469518748068702542774348554176169432663271704512259257541658812261427314689:BUY",
+    "time": 1797678719522,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Beijing Royal Fighters (-7.5)",
+    "slug": "bkcba-gua-bei2-2026-12-19-spread-away-7pt5",
+    "outcome": "Guangdong Southern Tigers",
+    "asset": "469518748068702542774348554176169432663271704512259257541658812261427314689",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd153b7fcb49c275349f6a9a31eb4958c817e4562eaf0991d406c675d90041d7c",
+    "reason": "not enough cash ($0.01) for $15.72"
   }
 ]
