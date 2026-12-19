@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x1f641193fee1a69ae6204aa714b13234d7474b91c642121f51f33ad15a8dc65f:538526316321067676052639834281964823922635685564846514313761782178395455489:SELL",
-    "time": 1797694110872,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "FC Augsburg vs. SC Paderborn 07: O/U 2.5",
-    "slug": "bun-aug-scp-2026-12-19-total-2pt5",
-    "outcome": "Under",
-    "asset": "538526316321067676052639834281964823922635685564846514313761782178395455489",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1f641193fee1a69ae6204aa714b13234d7474b91c642121f51f33ad15a8dc65f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x876e38b462dfa2c2e949d9809126a1de6aa513944ccdfce131a88201f423a142:538526316321067676052639834281964823922635685564846514313761782178395455489:SELL",
     "time": 1797694146064,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xd07bb1b007cdd16620baec9c1d876d4aaceffc2def4f57cd7e98488be2012d5e",
+    "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x8a278ac998cefbd4a27cce49f155b9a22a90c2a119905a16c2c2a5b6609073b0:874079603585596069650206784491049321098142987176351940129568320978402934785:BUY",
+    "time": 1797698042364,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
+    "traderName": "Mentallyillgambld",
+    "title": "Spread: Tennessee (-3.5)",
+    "slug": "cfb-iowa-tenn-2026-12-19-spread-home-3pt5",
+    "outcome": "Iowa",
+    "asset": "874079603585596069650206784491049321098142987176351940129568320978402934785",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8a278ac998cefbd4a27cce49f155b9a22a90c2a119905a16c2c2a5b6609073b0",
     "reason": "not enough cash ($0.01) for $1"
   }
 ]
