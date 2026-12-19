@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 04:25:39 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 04:26:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $170.86 | **$70.86** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $170.85 | **$70.85** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -38,7 +38,7 @@ _Updated Sat, 19 Dec 2026 04:25:39 GMT · paper money only_
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.17 | xtxpleasecallme |
 | Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.96 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $1.10 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.58 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.57 | xtxpleasecallme |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will London have between 25-40mm of precipitation in December? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
