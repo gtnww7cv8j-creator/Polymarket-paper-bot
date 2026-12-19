@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x6f9b8a679c78c532be4d2303df89f2dc6c5caee830878f2eceaa64f145e23507:114454770900128706216677308990258349646144717988369436940913435975260692501417:BUY",
-    "time": 1797675875273,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-4pt50-and-5pt00-on-december-31-2026-20260709164949065",
-    "outcome": "No",
-    "asset": "114454770900128706216677308990258349646144717988369436940913435975260692501417",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6f9b8a679c78c532be4d2303df89f2dc6c5caee830878f2eceaa64f145e23507",
-    "reason": "not enough cash ($0.01) for $3.3"
-  },
-  {
     "id": "0xe0dc916557ceb654002a94efbb9d8a8eb52964ce858304bcddce38d2f35f79ba:94037294068086159641585452714661358781577894234431892073745485611864588612904:BUY",
     "time": 1797675875292,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xe6ba1619ba40b41aa9dbd13578e8d907688964384180f83bd474e4fef7db94d3",
     "reason": "not enough cash ($0.01) for $15.44"
+  },
+  {
+    "id": "0xa21cf837adc11fa12b2b139cbc3bab533c536ad6dc54d66705c0917204a03f2f:866731983172064342537863656279253548620554156684085969559464019163409809409:BUY",
+    "time": 1797685362367,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Coastal Carolina Chanticleers vs. Troy Trojans: O/U 139.5",
+    "slug": "cbb-coast-troy-2026-12-19-total-139pt5",
+    "outcome": "Under",
+    "asset": "866731983172064342537863656279253548620554156684085969559464019163409809409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa21cf837adc11fa12b2b139cbc3bab533c536ad6dc54d66705c0917204a03f2f",
+    "reason": "not enough cash ($0.01) for $2.71"
   }
 ]
