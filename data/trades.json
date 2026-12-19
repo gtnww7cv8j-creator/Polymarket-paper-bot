@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x54e7f384a08758214e422c4f615853d8367a585563fa4146e79f2fa1bbc60f9a:552820813204198109066259486016885931635810569838855608570478817025147797505:SELL",
-    "time": 1797655562314,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 18, 11:45PM-11:50PM ET",
-    "slug": "btc-updown-5m-1797655500",
-    "outcome": "Down",
-    "asset": "552820813204198109066259486016885931635810569838855608570478817025147797505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x54e7f384a08758214e422c4f615853d8367a585563fa4146e79f2fa1bbc60f9a",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x17035aa9d8ec5267de28fe8d163ea721df6d607f0ab16c47000bc36761b6cc21:552820813204198109066259486016885931635810569838855608570478817025147797505:SELL",
     "time": 1797655562321,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xd43f676bcf74197826a2dc3b3d61c0082148e36a00a58ab762c5dd51bbf0dc93",
     "reason": "settles 2027-04-01, more than 14 days out"
+  },
+  {
+    "id": "0x0b45f4c70812ef3855ceec5878f541ee17b986e593cd730638ffe02b0f4ff833:621751191072259931734206224351613552624209217766019730725950423755464376320:BUY",
+    "time": 1797665724772,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Hornchurch FC vs. Harrogate Town AFC: O/U 0.5",
+    "slug": "enl-hor-ht-2026-12-19-total-0pt5",
+    "outcome": "Over",
+    "asset": "621751191072259931734206224351613552624209217766019730725950423755464376320",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b45f4c70812ef3855ceec5878f541ee17b986e593cd730638ffe02b0f4ff833",
+    "reason": "not enough cash ($0.01) for $4.17"
   }
 ]
