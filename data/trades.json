@@ -592,24 +592,6 @@
     "reason": "trader bet $5 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x2f578a16eb2e6632b5d6741a994df932f75e898a76c9308cdd5fe892e513d152:66333961507318913179306831195745903568764809539782842812044490126936676257357:BUY",
-    "time": 1797718556245,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
-    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
-    "outcome": "No",
-    "asset": "66333961507318913179306831195745903568764809539782842812044490126936676257357",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2f578a16eb2e6632b5d6741a994df932f75e898a76c9308cdd5fe892e513d152",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc88dbaeabfe2be555da8a666affa1ba01513135130292aaa2fa1ab4e85242e1d:715860287340135612142656138746832979750590139378649111182387546525569908737:BUY",
     "time": 1797718588319,
     "status": "SKIPPED",
@@ -6007,6 +5989,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x0c09bb3fed4cfb86aa32f7f764690adff16102f4dacf952246219d346e0ab022",
+    "reason": "not enough cash ($0.21) for $1"
+  },
+  {
+    "id": "0x0d37ce29b0645c6a2bc3ff64b8b8d2e2b3708884dd6c368091c13fbf3f3b8697:751733276327132287742767324671503296064448770741813725479232486725690327040:BUY",
+    "time": 1797724504118,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Los Angeles Kings (-1.5)",
+    "slug": "nhl-lak-cbj-2026-12-19-spread-away-1pt5",
+    "outcome": "Los Angeles Kings",
+    "asset": "751733276327132287742767324671503296064448770741813725479232486725690327040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0d37ce29b0645c6a2bc3ff64b8b8d2e2b3708884dd6c368091c13fbf3f3b8697",
     "reason": "not enough cash ($0.21) for $1"
   }
 ]
