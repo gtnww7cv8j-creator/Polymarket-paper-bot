@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xc7133e4ad57fc4950c39e6be84ec4c63c11d66eef0e978c0b6b67f4ad31be52f:735190538201166907716144772136564468589144474529735445222396598215143063553:BUY",
-    "time": 1797677347774,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "SK Beveren vs. Yellow-Red KV Mechelen: O/U 3.5",
-    "slug": "bel1-bev-yrm-2026-12-19-total-3pt5",
-    "outcome": "Under",
-    "asset": "735190538201166907716144772136564468589144474529735445222396598215143063553",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc7133e4ad57fc4950c39e6be84ec4c63c11d66eef0e978c0b6b67f4ad31be52f",
-    "reason": "not enough cash ($0.01) for $15.94"
-  },
-  {
     "id": "0x30d47c883ff992cc887d81ef9833f2196157b0b435119ea074d83369399bf7ab:75734514456100130366233008964042326420280526690526578960972324976400215034102:BUY",
     "time": 1797677382136,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x44899e54cb19f2b94c85210aade6e52a674681fb9cfd118fa4b7de30ca970fdd",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x9dfd91d5b68dd089c97d76bae1bb687cb706eaf478beb8f56bdd6aa4f5499114:832777288400073734795012314995918025249295328748507773282458554986489970688:BUY",
+    "time": 1797687370180,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "New Serbian government sworn in by February 15, 2027?",
+    "slug": "new-serbian-government-sworn-in-by-february-15-2027",
+    "outcome": "Yes",
+    "asset": "832777288400073734795012314995918025249295328748507773282458554986489970688",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9dfd91d5b68dd089c97d76bae1bb687cb706eaf478beb8f56bdd6aa4f5499114",
+    "reason": "settles 2027-02-16, more than 14 days out"
   }
 ]
