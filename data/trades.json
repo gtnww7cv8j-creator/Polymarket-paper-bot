@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x8eb291728dc3292fbd02d92742c7c063c45b60925260e51744d81423c7cbc09c:1161297403051423488981722242737552176255246701156341893708792157761131517184:BUY",
-    "time": 1797677803645,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Meta Muse Spark model be released on December 24, 2026?",
-    "slug": "will-the-next-meta-muse-spark-model-be-released-on-december-24-2026",
-    "outcome": "Yes",
-    "asset": "1161297403051423488981722242737552176255246701156341893708792157761131517184",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8eb291728dc3292fbd02d92742c7c063c45b60925260e51744d81423c7cbc09c",
-    "reason": "price 0.011 outside 0.02-0.98"
-  },
-  {
     "id": "0xe3b052a936f33ab76b5144af0e52cc9e95b6d742dc0bd0df198ed4b3304e5d62:96556356067811513831576388768774176708546026207612995582032350128910350040324:BUY",
     "time": 1797677803659,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xb0b72dfcc54b04c79dff05a7f3adc21b3644ddc0fb4e0c4f021e98149bfeab8a",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xa679bed8fcddbc0c311eff7dc08359145ceca241b661575d0d849c7cc86af114:84664635245760052726973934877024059061096056582216938345166601547844472764738:BUY",
+    "time": 1797687791748,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Philadelphia 76ers be the 2027 NBA Eastern Conference Champion?",
+    "slug": "will-the-philadelphia-76ers-be-the-2027-nba-eastern-conference-champion-20260624155839407",
+    "outcome": "No",
+    "asset": "84664635245760052726973934877024059061096056582216938345166601547844472764738",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa679bed8fcddbc0c311eff7dc08359145ceca241b661575d0d849c7cc86af114",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
