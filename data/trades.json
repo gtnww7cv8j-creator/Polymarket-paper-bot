@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xcae5c317e9a0b6a7a08cf84600d888c27f2cc362f303498c6401f10d6bafe92d:922088395971885775354856076144436639863533190511164484905164595656361247232:BUY",
-    "time": 1797698112926,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Fulham FC win on 2026-12-19?",
-    "slug": "epl-lee-ful-2026-12-19-ful",
-    "outcome": "Yes",
-    "asset": "922088395971885775354856076144436639863533190511164484905164595656361247232",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcae5c317e9a0b6a7a08cf84600d888c27f2cc362f303498c6401f10d6bafe92d",
-    "reason": "not enough cash ($0.01) for $15.9"
-  },
-  {
     "id": "0xf63729a02b4c110850d6a4a5bc378fe3557cc32e83c95712cf309debdcb6b9e8:922088395971885775354856076144436639863533190511164484905164595656361247232:BUY",
     "time": 1797698112933,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xd5b79acc58061b53ef4d800c15c0a26fbb8c9286fd003ccb59b552136ebb1cdd",
     "reason": "price 0.016 outside 0.02-0.98"
+  },
+  {
+    "id": "0x4c1f293ac89c6adcdef7e2e8d66c0dbffaa93a79698df9c6b60d76dfe57e7645:96922135508627982531640272433530153669186986156718570496721846418704922055157:BUY",
+    "time": 1797704361078,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" score at least 50 on the Rotten Tomatoes Tomatometer?",
+    "slug": "will-jumanji-open-world-score-at-least-50-on-the-rotten-tomatoes-tomatometer-20261228",
+    "outcome": "Yes",
+    "asset": "96922135508627982531640272433530153669186986156718570496721846418704922055157",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c1f293ac89c6adcdef7e2e8d66c0dbffaa93a79698df9c6b60d76dfe57e7645",
+    "reason": "not enough cash ($0.01) for $5"
   }
 ]
