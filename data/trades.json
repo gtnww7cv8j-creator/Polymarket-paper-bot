@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x8c82b5755496b9196ce85af85272a06c808caa9c825fa8bdd43cae301975fb0b:901461461635005021221415892124966921457029894602193461293057916165433589761:BUY",
-    "time": 1797638243705,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Warriors vs. Raptors",
-    "slug": "nba-gsw-tor-2026-12-18",
-    "outcome": "Raptors",
-    "asset": "901461461635005021221415892124966921457029894602193461293057916165433589761",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8c82b5755496b9196ce85af85272a06c808caa9c825fa8bdd43cae301975fb0b",
-    "reason": "not enough cash ($0.97) for $1"
-  },
-  {
     "id": "0xdf5a345f94cffe2776babcbabaaacf9d243113c8a3a272561e2995a6202a15d7:901461461635005021221415892124966921457029894602193461293057916165433589761:BUY",
     "time": 1797638243708,
     "status": "SKIPPED",
@@ -6302,6 +6284,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xc80575c1da9e9d2a1d219d2def7e1ea042d383fba6be7bbc62966a298d4855fe",
+    "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0xae4344f66540158070d2e234a5b0ee201574e26b4f29c1fe4ac896b22c2377b3:61079900342727628003358586818124025235969000796909086677660079470597293999420:BUY",
+    "time": 1797640516991,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
+    "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "61079900342727628003358586818124025235969000796909086677660079470597293999420",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xae4344f66540158070d2e234a5b0ee201574e26b4f29c1fe4ac896b22c2377b3",
     "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
