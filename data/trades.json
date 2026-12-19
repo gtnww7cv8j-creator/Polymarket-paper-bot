@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x410cde01e99cc77ed3e00175592aaf3caa5c2a85e23220f6962397550210ad58:1149414779922099831644266829839810594666181992733513907149153844104657895936:BUY",
-    "time": 1797707181394,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Tottenham Hotspur FC win on 2026-12-19?",
-    "slug": "epl-liv-tot-2026-12-19-tot",
-    "outcome": "Yes",
-    "asset": "1149414779922099831644266829839810594666181992733513907149153844104657895936",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x410cde01e99cc77ed3e00175592aaf3caa5c2a85e23220f6962397550210ad58",
-    "reason": "not enough cash ($0.01) for $16.33"
-  },
-  {
     "id": "0x33c9cd1bcac8aa68927459bf49dcb370cb609fe382f1ef8861f83980779137bc:1149414779922099831644266829839810594666181992733513907149153844104657895936:BUY",
     "time": 1797707181403,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x87d867ac5a02a78d80fa620ac2f1376ea07c0da7f464700edc063f54d68a8837",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0x4a6f60ceace3a79647ee024e32b3a77a84775a7d049bd3c1057bcdff4b7067f7:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797714881877,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4a6f60ceace3a79647ee024e32b3a77a84775a7d049bd3c1057bcdff4b7067f7",
+    "reason": "not enough cash ($0.01) for $1.02"
   }
 ]
