@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xfc512a6255bc6647865100e9df18388c31417777775601dca906328e2aaacde3:58079372519285256206071281503941058048938757477798320409232164179750206855927:BUY",
-    "time": 1797656762898,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540",
-    "outcome": "No",
-    "asset": "58079372519285256206071281503941058048938757477798320409232164179750206855927",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfc512a6255bc6647865100e9df18388c31417777775601dca906328e2aaacde3",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0xe84a12832166e7451522db1f345ea3d44a296e18f07d482d62840f0f22539c4e:64543324917663691115371696991757865454247742038284927684622083232310008554946:BUY",
     "time": 1797656762917,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xbbcbcc4c282a3bf8347a88fdf487f58a307707a79fc019914bce99eb45a64317",
     "reason": "settles 2027-01-15, more than 14 days out"
+  },
+  {
+    "id": "0xac662cd6923eda1167b374b1e8e9c2c75ee35138279d6316e5c8b8e655956a86:773100745389192865794508231842269915510857152749030971644183283708622536705:BUY",
+    "time": 1797666624381,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Minneapolis, MN by December 31, 2027?",
+    "slug": "will-waymo-launch-in-minneapolis-mn-by-december-31-2027",
+    "outcome": "No",
+    "asset": "773100745389192865794508231842269915510857152749030971644183283708622536705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xac662cd6923eda1167b374b1e8e9c2c75ee35138279d6316e5c8b8e655956a86",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
