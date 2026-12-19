@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xec524085c1d6aa72c6f2de81d61a1ee6be832a5b1cd7493313d37288d1d5bc08:750789792703664654463139145521394417686572040061766399347666114076171304961:SELL",
-    "time": 1797667602081,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3",
-    "traderName": "0x6BE68b475d7B0f0382912C59A669B6C3E29339A0-1779887477443",
-    "title": "Bitcoin Up or Down - December 18, 11:40PM-11:45PM ET",
-    "slug": "btc-updown-5m-1797655200",
-    "outcome": "Down",
-    "asset": "750789792703664654463139145521394417686572040061766399347666114076171304961",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xec524085c1d6aa72c6f2de81d61a1ee6be832a5b1cd7493313d37288d1d5bc08",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xe81525e076d961fc548d6ac7ca067eeb390bb295f95ada5ee389849622ed9cd1:750789792703664654463139145521394417686572040061766399347666114076171304961:SELL",
     "time": 1797667602083,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x3f8e6071a0335a594d7c780c9e4973318af714f9bff457988f1af3d1353ccdc3",
     "reason": "settles 2027-01-09, more than 14 days out"
+  },
+  {
+    "id": "0xcff6d5e8c27462f7fb4b8dd749dfe1f35e2437478fa65e295976e13c5e2eab5e:1318346670610652747417344723802282054205055281335447381736357962831483634176:BUY",
+    "time": 1797677312664,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Reserve Bank of Australia make no change to the cash rate target at the May meeting?",
+    "slug": "will-the-reserve-bank-of-australia-make-no-change-to-the-cash-rate-target-at-the-may-2027-meeting",
+    "outcome": "Yes",
+    "asset": "1318346670610652747417344723802282054205055281335447381736357962831483634176",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcff6d5e8c27462f7fb4b8dd749dfe1f35e2437478fa65e295976e13c5e2eab5e",
+    "reason": "settles 2027-05-04, more than 14 days out"
   }
 ]
