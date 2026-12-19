@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xaeb3fc52580d45d4b6bcf9da147036f1cabafdd9469787daaee11a3dadf58e09:95061518882030674387294415650193141971601773782396876302607454729434509424674:BUY",
-    "time": 1797676365499,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will PAN win the most seats in the 2027 Nuevo León Congress election?",
-    "slug": "will-pan-win-the-most-seats-in-the-2027-nuevo-leon-congress-election",
-    "outcome": "Yes",
-    "asset": "95061518882030674387294415650193141971601773782396876302607454729434509424674",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaeb3fc52580d45d4b6bcf9da147036f1cabafdd9469787daaee11a3dadf58e09",
-    "reason": "settles 2027-06-07, more than 14 days out"
-  },
-  {
     "id": "0x51d28baa756281f5244339df1f1bf154ca1d2df75712922f5f0f79022a4afc86:60267630056776274016380644023585319337561602043897180704785918200627738678113:BUY",
     "time": 1797676400726,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x64215911956714bc1e5cf7d8176a15dfd6eb4a06d70295966db84578aa69e48d",
     "reason": "settles 2027-04-07, more than 14 days out"
+  },
+  {
+    "id": "0x4ca72d2d2c99951a5183ceae182183dcda07e1100e6de510b45198fe0ed4c358:458051160199234416942135934237923656327527564463065702008127292874132815873:BUY",
+    "time": 1797686596277,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will IREN default before 2028?",
+    "slug": "will-iren-default-before-2028-1",
+    "outcome": "No",
+    "asset": "458051160199234416942135934237923656327527564463065702008127292874132815873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4ca72d2d2c99951a5183ceae182183dcda07e1100e6de510b45198fe0ed4c358",
+    "reason": "settles 2028-01-31, more than 14 days out"
   }
 ]
