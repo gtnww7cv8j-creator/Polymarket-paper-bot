@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x7b8b884a5dee142d72475b07ccf11d92c16db9fce4e0c3d5819d87049416e858:541103724406496417720858086643025434660930883678785731990621219345622106113:BUY",
-    "time": 1797654096127,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Lakers vs. Timberwolves",
-    "slug": "nba-lal-min-2026-12-18",
-    "outcome": "Timberwolves",
-    "asset": "541103724406496417720858086643025434660930883678785731990621219345622106113",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7b8b884a5dee142d72475b07ccf11d92c16db9fce4e0c3d5819d87049416e858",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xe1823f98a75304f27b48cb2c89f994551174027bb776c371be5f006bc887a9b4:541103724406496417720858086643025434660930883678785731990621219345622106113:BUY",
     "time": 1797654096129,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x282ffc54deb67a4f782dde503e27fa5c1967404a28b59c8821d40b6849bc0e66",
     "reason": "settles 2027-06-07, more than 14 days out"
+  },
+  {
+    "id": "0x3eeb78de0b48baebca5024c05569cf80cd27381e165354b184d0d4c89111963f:61371441917995783761706990607573951646880237796683453244719301289670873215471:BUY",
+    "time": 1797659243262,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
+    "outcome": "No",
+    "asset": "61371441917995783761706990607573951646880237796683453244719301289670873215471",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3eeb78de0b48baebca5024c05569cf80cd27381e165354b184d0d4c89111963f",
+    "reason": "not enough cash ($0.01) for $2.19"
   }
 ]
