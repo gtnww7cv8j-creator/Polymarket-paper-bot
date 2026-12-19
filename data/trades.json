@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xa311a23ef5ba696aa6272c02fc78ec922aeb6bb8839dc2ca3636c6c0f9e03613:103638516172763713207996675715980016121445556591257898155948750658247827973431:BUY",
-    "time": 1797661341236,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut in the top 3 of the Text Arena leaderboard by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-in-the-top-3-of-the-text-arena-leaderboard-by-june-30-2027",
-    "outcome": "No",
-    "asset": "103638516172763713207996675715980016121445556591257898155948750658247827973431",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa311a23ef5ba696aa6272c02fc78ec922aeb6bb8839dc2ca3636c6c0f9e03613",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0x5844aab76188f640fd7f08dbc4780c802240af1ae16e55faf27d484bb2e8f7d5:1078062713282885891698374100679194626463552497596976434682094373180907979776:BUY",
     "time": 1797661378958,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x3231640fcf7f83f7aff7a95fe00b3c31b226a434024e8a3b4af5aba155c3987b",
+    "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xb0e778e59d5aac26f2b897659c213eed3219bc5d08556acdf9d4726317fbdff8:32087151234066936605117234502626933734844301544454509280399287460207959838022:BUY",
+    "time": 1797671049695,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 56 and 65 on December 31?",
+    "slug": "will-the-fear-greed-index-be-56-65-on-december-31-2026",
+    "outcome": "No",
+    "asset": "32087151234066936605117234502626933734844301544454509280399287460207959838022",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb0e778e59d5aac26f2b897659c213eed3219bc5d08556acdf9d4726317fbdff8",
     "reason": "not enough cash ($0.01) for $1"
   }
 ]
