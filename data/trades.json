@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2b822a60ea85b6e3af2a9d4b2e6e0323fe114214f4874f4b7df03815605e8e4d:24008301120639626284183659345425473336217777877996805928583982207989440857223:BUY",
-    "time": 1797701078508,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "OpenAI IPO closing market cap above $1.6T?",
-    "slug": "openai-ipo-closing-market-cap-above-1pt6t",
-    "outcome": "No",
-    "asset": "24008301120639626284183659345425473336217777877996805928583982207989440857223",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2b822a60ea85b6e3af2a9d4b2e6e0323fe114214f4874f4b7df03815605e8e4d",
-    "reason": "settles 2028-01-01, more than 14 days out"
-  },
-  {
     "id": "0x9f30d33e4f0906a3e76121e700a7ca0dfd1094534e8f4efc73c8e0727a354c02:24008301120639626284183659345425473336217777877996805928583982207989440857223:BUY",
     "time": 1797701113133,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x1a869c573c9cc6ba7243da070b3fb802636c26b5291cf43d10d7ee4cbc07412b",
     "reason": "no settle date"
+  },
+  {
+    "id": "0x04fdbf6e1d929086c2a598d5455ab2437d547efba01c8f8aee2535164207f07c:1350872689672624382538271015587981317346952424452627638269789914731370250496:BUY",
+    "time": 1797708344196,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Canada's GDP growth rate MoM in October 2026 be between 0.0% and 0.1%?",
+    "slug": "will-canadas-gdp-growth-rate-mom-in-october-2026-be-between-0pt0-and-0pt1",
+    "outcome": "Yes",
+    "asset": "1350872689672624382538271015587981317346952424452627638269789914731370250496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x04fdbf6e1d929086c2a598d5455ab2437d547efba01c8f8aee2535164207f07c",
+    "reason": "not enough cash ($0.01) for $1.39"
   }
 ]
