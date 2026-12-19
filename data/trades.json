@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x8febf395d8ea00abf3a04043831f66d68b4ba4f9d35c81e8cbcd360a84467e98:1115192445649145265023716891223197131877828880438730169566191480456368622336:BUY",
-    "time": 1797642178430,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Houston Gaines be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-houston-gaines-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "Yes",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368622336",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8febf395d8ea00abf3a04043831f66d68b4ba4f9d35c81e8cbcd360a84467e98",
-    "reason": "settles 2028-05-24, more than 14 days out"
-  },
-  {
     "id": "0x568c07700bf9085469bba01f4821fce048376b6375ea2d95f43feabeb5300102:1115192445649145265023716891223197131877828880438730169566191480456368620544:BUY",
     "time": 1797642178433,
     "status": "SKIPPED",
@@ -6302,6 +6284,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x5e0fb2cd15ba778770df1c28b98a283300b49a8f8779b94c286196308e2038a7",
+    "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x48266c0ae10a5bd4651b11f766b6f74ff34f5fad693c053cf5df8cdc13ab61ec:641540266797809653042006680817887016508104142324717005688230450970270629889:BUY",
+    "time": 1797646317964,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Skydive available to ChatGPT Plus users by January 31, 2027?",
+    "slug": "skydive-available-to-chatgpt-plus-users-by-january-31-2027",
+    "outcome": "No",
+    "asset": "641540266797809653042006680817887016508104142324717005688230450970270629889",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x48266c0ae10a5bd4651b11f766b6f74ff34f5fad693c053cf5df8cdc13ab61ec",
     "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
