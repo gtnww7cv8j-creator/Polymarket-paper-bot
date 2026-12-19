@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe759170b80153188543eee8ed7627be44ab3dd07685d0cb60c887329a70f3fdb:58419103350049075941040353969100588509889502886425695188255745276165157978877:BUY",
-    "time": 1797661679500,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Dominique de Villepin be on the ballot for the 2027 French presidential election?",
-    "slug": "will-dominique-de-villepin-be-on-the-ballot-for-the-2027-french-presidential-election",
-    "outcome": "No",
-    "asset": "58419103350049075941040353969100588509889502886425695188255745276165157978877",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe759170b80153188543eee8ed7627be44ab3dd07685d0cb60c887329a70f3fdb",
-    "reason": "settles 2027-04-18, more than 14 days out"
-  },
-  {
     "id": "0x2f3772287808b1047e101b34683917995c5d667ae9936edcdeded63914440dcf:58419103350049075941040353969100588509889502886425695188255745276165157978877:BUY",
     "time": 1797661679506,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x8c350a2c1a17f434ac5745345ec24434807aef58d10cd2a7e0e35e7445a1afe0",
     "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x169652a75b7cb92d261f71e0777ac1ea4cc70814f3af46293cba8a6a4f670a8d:105328973666908908364217144156937329835287967020506099351142543808427698174178:BUY",
+    "time": 1797671463190,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ronaldo play with Ronaldo Jr. before the end of 2026?",
+    "slug": "will-ronaldo-play-with-ronaldo-jr-before-the-end-of-2026",
+    "outcome": "Yes",
+    "asset": "105328973666908908364217144156937329835287967020506099351142543808427698174178",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x169652a75b7cb92d261f71e0777ac1ea4cc70814f3af46293cba8a6a4f670a8d",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
