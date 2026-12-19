@@ -957,24 +957,6 @@
     "reason": "trader bet $13 vs usual $7 (2.0x)"
   },
   {
-    "id": "0x5101445462fa33bff1f58afa21859742664ee5d3e37ceb2ef60bff2e726268d8:498158953028535553905536935324016019030922431480173156080772320853714010112:SELL",
-    "time": 1797648915042,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x797ad2392ba98534582866b38338f17019710ca0",
-    "traderName": "0xA0657D2B591E35eE216c76ad1AdF8e9386b7F043-1779887388672",
-    "title": "Bitcoin Up or Down - December 18, 9:55PM-10:00PM ET",
-    "slug": "btc-updown-5m-1797648900",
-    "outcome": "Up",
-    "asset": "498158953028535553905536935324016019030922431480173156080772320853714010112",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5101445462fa33bff1f58afa21859742664ee5d3e37ceb2ef60bff2e726268d8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x510a72a8053fffb190e1f9e3550d104934f86cac97eae7b48ee06554c494f313:83563314172155691917507274581686893229901654239772308562295855070065237579082:BUY",
     "time": 1797648951009,
     "status": "FILLED",
@@ -1027,24 +1009,6 @@
     "pnl": null,
     "sourceTx": "0xee2ac3851c07b805f28b1ac7974d07f258ef9d720439e18a5dddbc52b234e812",
     "reason": "trader bet $0 vs usual $5 (0.0x)"
-  },
-  {
-    "id": "0x9c8b0189e3375382613825ca9c1acfd20d2436196770d453cac1077834e33b23:28463331704684150028760911295642145693285962654820323972966185509487753276788:BUY",
-    "time": 1797648989630,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yin Li be the next member of China’s Politburo Standing Committee?",
-    "slug": "will-yin-li-be-the-next-member-of-chinas-politburo-standing-committee",
-    "outcome": "Yes",
-    "asset": "28463331704684150028760911295642145693285962654820323972966185509487753276788",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9c8b0189e3375382613825ca9c1acfd20d2436196770d453cac1077834e33b23",
-    "reason": "settles 2028-01-01, more than 14 days out"
   },
   {
     "id": "0xcce0530a2e95f351d64c71aacc3d54029080e861503b4b89b8b7304587579004:109751916871670718536087652664134824639964661006655464041748735563665538893937:BUY",
@@ -6586,5 +6550,41 @@
     "pnl": null,
     "sourceTx": "0xf98be908d86a7fa3d906700e6ab21c950adfabe258809f98c7f0c18d7803efef",
     "reason": "not enough cash ($0.01) for $4.28"
+  },
+  {
+    "id": "0xbb0f0f21d1951a6abd7e7fb0ee5b57f95430df5a27cb63a9e6f7059c06bffe16:104493648559552973268344564887196938913115724354730663574296430960697011188967:BUY",
+    "time": 1797656724773,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
+    "slug": "will-alphabets-market-capitalization-be-between-3pt00t-and-3pt50t-at-the-end-of-2026-1785882876117",
+    "outcome": "No",
+    "asset": "104493648559552973268344564887196938913115724354730663574296430960697011188967",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb0f0f21d1951a6abd7e7fb0ee5b57f95430df5a27cb63a9e6f7059c06bffe16",
+    "reason": "not enough cash ($0.01) for $11.84"
+  },
+  {
+    "id": "0x6e4191ae4170f39d9650c8616f0064f9354023fc77938ca09f8b282fe3b75d0c:482608927449374586112144889264396972392625682661995716874324497112514953217:BUY",
+    "time": 1797656724780,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: RB Leipzig (-3.5)",
+    "slug": "bun-lei-dor-2026-12-19-spread-home-3pt5",
+    "outcome": "BV Borussia 09 Dortmund",
+    "asset": "482608927449374586112144889264396972392625682661995716874324497112514953217",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6e4191ae4170f39d9650c8616f0064f9354023fc77938ca09f8b282fe3b75d0c",
+    "reason": "not enough cash ($0.01) for $16.08"
   }
 ]
