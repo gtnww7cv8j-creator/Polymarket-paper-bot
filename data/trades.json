@@ -5738,5 +5738,41 @@
     "pnl": null,
     "sourceTx": "0x1c4f1db46dfbe7d9eaeb656ba22e1f13adfdbbb6073f42cc925ce2f42c25d755",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0xf3eea6f5ea50eb40b2d098eeff9afa7230730f17cc00dda8957b610229e4bce3:501374197003912259577601462015264242309789757174285898870232459414196977665:BUY",
+    "time": 1797720286049,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Seahawks vs. Eagles",
+    "slug": "nfl-sea-phi-2026-12-19",
+    "outcome": "Eagles",
+    "asset": "501374197003912259577601462015264242309789757174285898870232459414196977665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3eea6f5ea50eb40b2d098eeff9afa7230730f17cc00dda8957b610229e4bce3",
+    "reason": "not enough cash ($0.21) for $17.56"
+  },
+  {
+    "id": "0x6df9b4bb14dc904696c89a90682cd87f295e2e0467dbb1bd17cce032b9fb4c01:501374197003912259577601462015264242309789757174285898870232459414196977665:BUY",
+    "time": 1797720286051,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Seahawks vs. Eagles",
+    "slug": "nfl-sea-phi-2026-12-19",
+    "outcome": "Eagles",
+    "asset": "501374197003912259577601462015264242309789757174285898870232459414196977665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6df9b4bb14dc904696c89a90682cd87f295e2e0467dbb1bd17cce032b9fb4c01",
+    "reason": "not enough cash ($0.21) for $2.28"
   }
 ]
