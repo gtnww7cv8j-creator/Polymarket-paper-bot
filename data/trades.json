@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe2415cec258470e79b6aa25366c5c880c230b6090f91cce245c99a8029ebe484:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
-    "time": 1797701605989,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "CA Osasuna vs. Villarreal CF: O/U 2.5",
-    "slug": "lal-osa-vil-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "590712910270487452363229318344696967921503814150816979083362717202563203072",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2415cec258470e79b6aa25366c5c880c230b6090f91cce245c99a8029ebe484",
-    "reason": "not enough cash ($0.01) for $15"
-  },
-  {
     "id": "0x57c7c4559f5f9eefa0a096548a3fc5d8b08b0c17afe3d71d2337a0bc5e661aa8:590712910270487452363229318344696967921503814150816979083362717202563203072:BUY",
     "time": 1797701605996,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xbf6a7bcad7a42f2ff4792dd66650d76c3cb7ec1aa0f10c9a530a2e0f334be5fc",
     "reason": "settles 2027-05-30, more than 14 days out"
+  },
+  {
+    "id": "0x063cfd88c089d7468f6f976da92a54dd9f9beb8d100a2e69a140468f206496aa:37111252030505195900155233152347626098019946384999969699939424924025202148859:BUY",
+    "time": 1797709647222,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Alice Huang be federally charged by March 31, 2027?",
+    "slug": "alice-huang-federally-charged-by-march-31-2027",
+    "outcome": "No",
+    "asset": "37111252030505195900155233152347626098019946384999969699939424924025202148859",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x063cfd88c089d7468f6f976da92a54dd9f9beb8d100a2e69a140468f206496aa",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
