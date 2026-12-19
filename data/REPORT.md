@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 07:30:48 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 07:31:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $165.96 | **$65.96** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $165.89 | **$65.89** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -30,7 +30,7 @@ _Updated Sat, 19 Dec 2026 07:30:48 GMT · paper money only_
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $1.80 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.30 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.54 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.72 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.70 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.96 | xtxpleasecallme |
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.00 | xtxpleasecallme |
@@ -38,7 +38,7 @@ _Updated Sat, 19 Dec 2026 07:30:48 GMT · paper money only_
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.17 | xtxpleasecallme |
 | Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $1.00 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $2.48 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $2.43 | xtxpleasecallme |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will London have between 25-40mm of precipitation in December? | Yes | $1.00 | $0.60 | xtxpleasecallme |
 
