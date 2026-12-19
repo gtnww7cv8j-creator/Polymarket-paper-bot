@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x7f0a47a9751b8067dac97bc65b37cfc37f956037e151136cb0f36472e062a05b:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
-    "time": 1797642819700,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: UConn (-2.5)",
-    "slug": "cfb-uconn-flatl-2026-12-18-spread-away-2pt5",
-    "outcome": "Florida Atlantic",
-    "asset": "616421976846629685918049112955443695100008143637710126735621591629893206017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7f0a47a9751b8067dac97bc65b37cfc37f956037e151136cb0f36472e062a05b",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x91101189d43b835e069598a72290dc6b2cc651036d14075cbbf565dc43edae43:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
     "time": 1797642819702,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x7752a85c2593eedc295bcbf8f23392b99d8a55e6c6afd2881dc3638490c211be",
     "reason": "not enough cash ($0.97) for $6.74"
+  },
+  {
+    "id": "0x17cf1f8afc0017a20c0cfd14924c6000637ce396489e47c6a127627783165024:968104065152540872806347371783285672975310343975104498943384274806664856320:BUY",
+    "time": 1797646883803,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Édouard Philippe win the fifth-most votes in the first round of the 2027 French presidential election?",
+    "slug": "will-edouard-philippe-win-the-fifth-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "968104065152540872806347371783285672975310343975104498943384274806664856320",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x17cf1f8afc0017a20c0cfd14924c6000637ce396489e47c6a127627783165024",
+    "reason": "settles 2027-04-19, more than 14 days out"
   }
 ]
