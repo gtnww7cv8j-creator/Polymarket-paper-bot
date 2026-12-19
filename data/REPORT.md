@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 02:59:57 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 03:00:59 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $235.91 | **$135.91** | $8.55 | $107.10 | 31 | 7 / 6 |
+| $237.23 | **$137.23** | $3.51 | $107.10 | 31 | 7 / 6 |
 
 ## Open bets
 
@@ -13,23 +13,23 @@ _Updated Sat, 19 Dec 2026 02:59:57 GMT · paper money only_
 | Will the Fear & Greed Index be 76 or above on December 24? | No | $28.74 | $37.04 | xtxpleasecallme |
 | Suns vs. Bucks: O/U 228.5 | Under | $18.64 | $29.65 | xtxpleasecallme |
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $20.53 | xtxpleasecallme |
-| Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $15.20 | xtxpleasecallme |
-| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.12 | xtxpleasecallme |
+| Clippers vs. Heat: O/U 227.5 | Over | $16.47 | $14.73 | xtxpleasecallme |
+| Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $15.71 | xtxpleasecallme |
+| Magic vs. Nets: O/U 215.5 | Over | $16.44 | $16.62 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.57 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $13.28 | xtxpleasecallme |
-| Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $11.43 | $10.67 | xtxpleasecallme |
-| Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $10.41 | xtxpleasecallme |
+| Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $10.51 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.98 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.96 | xtxpleasecallme |
-| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $8.31 | xtxpleasecallme |
-| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $12.46 | xtxpleasecallme |
+| Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $9.12 | xtxpleasecallme |
+| Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $12.76 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.86 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $1.93 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $2.53 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.47 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.03 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $1.31 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $1.35 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $1.39 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $1.45 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.30 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.80 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.73 | xtxpleasecallme |
@@ -40,12 +40,13 @@ _Updated Sat, 19 Dec 2026 02:59:57 GMT · paper money only_
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $1.17 | xtxpleasecallme |
 | Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $0.95 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $1.00 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.98 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.89 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-19 03:00 | BUY | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $5.04 |  | trader bet $3 vs usual $3 (1.0x) |
 | 12-19 02:59 | BUY | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $11.43 |  | trader bet $8 vs usual $4 (2.3x) |
 | 12-19 02:57 | BUY | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 |  | trader bet $9 vs usual $4 (2.6x) |
 | 12-19 02:56 | BUY | Will US gas hit $3.35 (Low) in December? | No | $1.00 |  | trader bet $0 vs usual $4 (0.1x) |
@@ -82,7 +83,6 @@ _Updated Sat, 19 Dec 2026 02:59:57 GMT · paper money only_
 | 12-18 01:09 | SELL | Spread: 49ers (-10.5) | Chargers | $0.11 | $0.00 | sold 1% (mirrors trader) |
 | 12-18 01:08 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 01:05 | SELL | Spread: 49ers (-10.5) | Chargers | $0.01 | $0.00 | sold 0% (mirrors trader) |
-| 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
 | 12-18 00:41 | SELL | Spread: 49ers (-10.5) | Chargers | $0.00 | $0.00 | sold 0% (mirrors trader) |
