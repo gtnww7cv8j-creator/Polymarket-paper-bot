@@ -1083,24 +1083,6 @@
     "reason": "trader bet $3 vs usual $3 (1.0x)"
   },
   {
-    "id": "0x6eb8037d2ac20577afd0dbdc6d521b045535343713a6c239e9dd8a817cdf1e5d:531437606188386333435148948733689059222535638671149921462608797276246638593:BUY",
-    "time": 1797649337368,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "traderName": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "title": "Lakers vs. Timberwolves: O/U 247.5",
-    "slug": "nba-lal-min-2026-12-18-total-247pt5",
-    "outcome": "Under",
-    "asset": "531437606188386333435148948733689059222535638671149921462608797276246638593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6eb8037d2ac20577afd0dbdc6d521b045535343713a6c239e9dd8a817cdf1e5d",
-    "reason": "not enough cash ($3.51) for $23.38"
-  },
-  {
     "id": "0x9ac5e73e3d751f97f75d0e31119320b12be07ddeb114a6175d5b2b48c7fa5d79:816267215645297054675776075025975393590197494611245491671149777363570524161:BUY",
     "time": 1797649337416,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x0a5540fde2e363473f486ef8d5eceee9948ab887d4156a58215b604bf933058b",
     "reason": "not enough cash ($0.01) for $16.05"
+  },
+  {
+    "id": "0xbd8d521716c10872eb0e29421d5daa899997e656611310387d333d1f7ee35978:104493648559552973268344564887196938913115724354730663574296430960697011188967:BUY",
+    "time": 1797656837329,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Alphabet’s market capitalization be between $3.50T and $4.00T at the end of 2026?",
+    "slug": "will-alphabets-market-capitalization-be-between-3pt00t-and-3pt50t-at-the-end-of-2026-1785882876117",
+    "outcome": "No",
+    "asset": "104493648559552973268344564887196938913115724354730663574296430960697011188967",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd8d521716c10872eb0e29421d5daa899997e656611310387d333d1f7ee35978",
+    "reason": "not enough cash ($0.01) for $8.36"
   }
 ]
