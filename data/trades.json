@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xf66ffe45e61dc774e7d94dc7de0595df7ae500f298a847f7919084a0093df37a:655334627209704404867632172330734450709003230128385015361332563072732102657:BUY",
-    "time": 1797660554000,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Burgos CF vs. Girona FC: O/U 2.5",
-    "slug": "es2-bur-gir-2026-12-19-total-2pt5",
-    "outcome": "Under",
-    "asset": "655334627209704404867632172330734450709003230128385015361332563072732102657",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf66ffe45e61dc774e7d94dc7de0595df7ae500f298a847f7919084a0093df37a",
-    "reason": "not enough cash ($0.01) for $10.6"
-  },
-  {
     "id": "0xd882987393f3373aab8054458a2bcc826c12fd09aed509daaa32dc522d479c2a:942283985279751975540413188833446554311970971747082800717009792049480729088:BUY",
     "time": 1797660554007,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xb243fec9de4f35c88bd096a5f83b4c59b6c08bdc604b8dea2d714cf335813c93",
     "reason": "trade too old to copy"
+  },
+  {
+    "id": "0x99cf84cb467f3d9146fda18796b24a0c06c801e2a14a6d72abaff07741073dee:1137012298736171544358619618614482592300970068922253768023225819001249595393:BUY",
+    "time": 1797669701345,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PPI YoY be 5.2% or less in December?",
+    "slug": "will-ppi-yoy-be-5pt2-or-less-in-december",
+    "outcome": "No",
+    "asset": "1137012298736171544358619618614482592300970068922253768023225819001249595393",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99cf84cb467f3d9146fda18796b24a0c06c801e2a14a6d72abaff07741073dee",
+    "reason": "settles 2027-01-15, more than 14 days out"
   }
 ]
