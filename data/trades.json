@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x80547f8129a57922227171b15120beaa88aff879984dcc2101f02b20abe47c34:59636464215286021132979645012393152940688537748853872036877424938611254587559:BUY",
-    "time": 1797680258714,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?",
-    "slug": "will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-march-2027-meeting",
-    "outcome": "No",
-    "asset": "59636464215286021132979645012393152940688537748853872036877424938611254587559",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x80547f8129a57922227171b15120beaa88aff879984dcc2101f02b20abe47c34",
-    "reason": "settles 2027-03-30, more than 14 days out"
-  },
-  {
     "id": "0x3c784dbfde2dfee33e7af2686caba903649665964b4555dc5651b3a262543728:592008334109134278228141702856394130038989834893318576021853122361695404032:BUY",
     "time": 1797680258727,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x11c47c6260a81236295c2811a2e9e2c927afaa0ee4745de31f5d0ce18004173c",
     "reason": "no settle date"
+  },
+  {
+    "id": "0x0501798d42c2a8df986c7a1e37547f79bd99fa32fc85514e470f4f32750cfffd:60320775210574023394720055740565254740760539232866853331847776830696348607266:BUY",
+    "time": 1797689911843,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "NATO downs another Russian drone by December 31?",
+    "slug": "nato-downs-another-russian-drone-by-december-31-20261022",
+    "outcome": "No",
+    "asset": "60320775210574023394720055740565254740760539232866853331847776830696348607266",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0501798d42c2a8df986c7a1e37547f79bd99fa32fc85514e470f4f32750cfffd",
+    "reason": "not enough cash ($0.01) for $9.73"
   }
 ]
