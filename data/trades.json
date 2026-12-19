@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xf51f3eed1792e458f24183670de68b421fdd52c754155a0c35cc265b3c1b8fd1:509345225771288451941797247032447101594307613698825144535551744668472442881:BUY",
-    "time": 1797686348489,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Sevilla FC vs. Real Racing Club: O/U 4.5",
-    "slug": "lal-sev-rrc-2026-12-19-total-4pt5",
-    "outcome": "Under",
-    "asset": "509345225771288451941797247032447101594307613698825144535551744668472442881",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf51f3eed1792e458f24183670de68b421fdd52c754155a0c35cc265b3c1b8fd1",
-    "reason": "not enough cash ($0.01) for $15.4"
-  },
-  {
     "id": "0xfc8aa626089b4bda4e680235d0fcb3eeaac5a0ce1e795baf22b4b19de0ba8cd8:99283068681105012624163998162421672564792534834993749474266818416217941374070:BUY",
     "time": 1797686348575,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x6f2ef4af3792239f399449b05c3f3b79da8034e1b8786fdf4a8311336bc2c089",
     "reason": "not enough cash ($0.01) for $2.25"
+  },
+  {
+    "id": "0x7acffc256984d247f4d6803df6d540128a72e8c2b892d448413e5314741cee9a:1131163246258089437399363296307377042780291967657598008921237793718721839360:BUY",
+    "time": 1797692456106,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Dr. Seuss' The Grinch\" be the #2 US Netflix movie this week?",
+    "slug": "will-dr-seuss-the-grinch-be-the-2-us-netflix-movie-this-week-20261222",
+    "outcome": "Yes",
+    "asset": "1131163246258089437399363296307377042780291967657598008921237793718721839360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7acffc256984d247f4d6803df6d540128a72e8c2b892d448413e5314741cee9a",
+    "reason": "not enough cash ($0.01) for $5"
   }
 ]
