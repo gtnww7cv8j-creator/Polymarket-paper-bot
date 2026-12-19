@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdcb4efb6b97e813314fe5987154225788f74eef7673e7ed19c6fe4af486deab2:765717252857121800829887812374170118125000428014028355752543374365545201664:SELL",
-    "time": 1797667602053,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3",
-    "traderName": "0x6BE68b475d7B0f0382912C59A669B6C3E29339A0-1779887477443",
-    "title": "Bitcoin Up or Down - December 18, 11:15PM-11:20PM ET",
-    "slug": "btc-updown-5m-1797653700",
-    "outcome": "Up",
-    "asset": "765717252857121800829887812374170118125000428014028355752543374365545201664",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdcb4efb6b97e813314fe5987154225788f74eef7673e7ed19c6fe4af486deab2",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x9e4492c2bd22d86c956750c14f375886df6d0c70e18fb7c178f8d847eab0323e:765717252857121800829887812374170118125000428014028355752543374365545201664:SELL",
     "time": 1797667602055,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xbfabc83293378dd1e70c545aa5863dd618b32c1ab9e4f800950319c4ba0af046",
     "reason": "settles 2027-04-18, more than 14 days out"
+  },
+  {
+    "id": "0x98d904f2f0318385da718aa9077fa88f475352858a9e97331708e1ff8f8ccf2f:96558675241595175920272936687278704891833367862723916429185759385108023263681:BUY",
+    "time": 1797676996876,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Zhao Leji be a member of China’s 21st Politburo Standing Committee?",
+    "slug": "will-zhao-leji-be-a-member-of-chinas-21st-politburo-standing-committee",
+    "outcome": "Yes",
+    "asset": "96558675241595175920272936687278704891833367862723916429185759385108023263681",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x98d904f2f0318385da718aa9077fa88f475352858a9e97331708e1ff8f8ccf2f",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
