@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xd1f3cb24f011de6337d4c000c3fdcaac2f8d32240a8c3ac2ffdfdb3ee5a3e531:67373916574892147187303350639912478865725471574290142157843896025797680800073:BUY",
-    "time": 1797641953544,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will AJ Dybantsa win the 2026-27 NBA Rookie of the Year?",
-    "slug": "will-aj-dybantsa-win-the-2026-27-nba-rookie-of-the-year-20260624161716880",
-    "outcome": "No",
-    "asset": "67373916574892147187303350639912478865725471574290142157843896025797680800073",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd1f3cb24f011de6337d4c000c3fdcaac2f8d32240a8c3ac2ffdfdb3ee5a3e531",
-    "reason": "settles 2027-05-01, more than 14 days out"
-  },
-  {
     "id": "0xa8f3905afd219f482a555ed0df20b3262b8e7bb1078a1046fff65d2b28712e56:514436418139096578105856354222527256311994914573159758883268587522225078273:BUY",
     "time": 1797641953689,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x0b3942b3ce8148838ff515c7bad257eb7be34a5d4d0d93bcd41ae2cdf22fb4ce",
     "reason": "not enough cash ($0.97) for $1"
+  },
+  {
+    "id": "0xb492600bcd990fd5bb0d603c58a68d90a9bc7263f830ececae2390f9555e742a:8243066188439897487796017371261294434590585001123390171520168333639037656754:BUY",
+    "time": 1797645374679,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B300 rental price in June 2027 be above $13.00?",
+    "slug": "b300-average-rental-price-in-june-2027-above-13pt00",
+    "outcome": "No",
+    "asset": "8243066188439897487796017371261294434590585001123390171520168333639037656754",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb492600bcd990fd5bb0d603c58a68d90a9bc7263f830ececae2390f9555e742a",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
