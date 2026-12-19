@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x705eddbab6b95a3ad51d82da53b59970ff2d66fdbfad9d6a600d0e3ab96eb770:482750950334184155915624327820394407200773831119409868502942978834991939584:BUY",
-    "time": 1797702032355,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Spanish government pardon Álvaro García Ortiz by December 31, 2026?",
-    "slug": "will-the-spanish-government-pardon-alvaro-garcia-ortiz-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "482750950334184155915624327820394407200773831119409868502942978834991939584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x705eddbab6b95a3ad51d82da53b59970ff2d66fdbfad9d6a600d0e3ab96eb770",
-    "reason": "not enough cash ($0.01) for $15.91"
-  },
-  {
     "id": "0xb039a4bf7e20f6af3b1664c1cbaf811d5595f42542d59fa19aa9e222eba042e0:800186514855925206258312717191241756024045025361028949219538929792659226624:BUY",
     "time": 1797702102823,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x7d3815b40406e33b99283699a2c8e77dad87791b01e898d0c26c8fc54b61e3a1",
     "reason": "settles 2027-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x2c6dfb240b0387739aa523bb8543f8a6027a72b5b77c58b6ce91c5305a2e69e9:15137995856881041017126989441101629899024556039793376904788526195154501424476:BUY",
+    "time": 1797711228969,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Claude Opus model (5.6+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-claude-opus-model-5pt6-release-by-december-31-2026",
+    "outcome": "No",
+    "asset": "15137995856881041017126989441101629899024556039793376904788526195154501424476",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c6dfb240b0387739aa523bb8543f8a6027a72b5b77c58b6ce91c5305a2e69e9",
+    "reason": "not enough cash ($0.01) for $9.76"
   }
 ]
