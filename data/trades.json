@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x0f4745c4c5c0349386f8edc75cba2f185e0000dfcfc998a14a0bb03c096c36d2:1188798982240256167316615911513322384572489881331520905506605811080810725376:BUY",
-    "time": 1797671988862,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 355m?",
-    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-less-than-355m-tighter-brackets",
-    "outcome": "Yes",
-    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f4745c4c5c0349386f8edc75cba2f185e0000dfcfc998a14a0bb03c096c36d2",
-    "reason": "not enough cash ($0.01) for $13.22"
-  },
-  {
     "id": "0x671f0c83956d74d0c244619225e828a9d7a868eeb6f4451404382e1a90ae2705:1039667300387118452748718826890150804646047056086333600730349996466340103168:BUY",
     "time": 1797671988941,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x7975d4614c4a74219c9bd6a4372a7e705ecea6e4401672c7c94cf97e0bbbce3b",
     "reason": "not enough cash ($0.01) for $3.19"
+  },
+  {
+    "id": "0x1ab9088e5f40521231f616243e1263a9b5b092081a90677f6c3db407972193db:69851161271495939609955838803848837587371018154957935880245043374711097718873:BUY",
+    "time": 1797681841671,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump pardon Keonne Rodriguez before 2027?",
+    "slug": "will-trump-pardon-keonne-rodriguez-before-2027",
+    "outcome": "No",
+    "asset": "69851161271495939609955838803848837587371018154957935880245043374711097718873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1ab9088e5f40521231f616243e1263a9b5b092081a90677f6c3db407972193db",
+    "reason": "not enough cash ($0.01) for $4.64"
   }
 ]
