@@ -6427,5 +6427,23 @@
     "pnl": null,
     "sourceTx": "0x9b880dd948f732adcf97a2b19bf1bc2e1841f6c364f28d6151fb2732126bfe6d",
     "reason": "trader bet $0 vs usual $4 (0.1x)"
+  },
+  {
+    "id": "0xf3154c8326dec96db4edb1ee1785ac098bf984bb11d42761bc8a6ed1dd8dfcee:1090751152044606702987808277839382071416709014875783721717260523294179721729:BUY",
+    "time": 1797649028192,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 450m and 500m?",
+    "slug": "will-dune-part-three-avengers-doomsday-combined-opening-weekend-box-office-be-between-450m-and-500m",
+    "outcome": "No",
+    "asset": "1090751152044606702987808277839382071416709014875783721717260523294179721729",
+    "price": 0.6795,
+    "shares": 18.9551,
+    "usd": 12.88,
+    "pnl": null,
+    "sourceTx": "0xf3154c8326dec96db4edb1ee1785ac098bf984bb11d42761bc8a6ed1dd8dfcee",
+    "reason": "trader bet $9 vs usual $4 (2.6x)"
   }
 ]
