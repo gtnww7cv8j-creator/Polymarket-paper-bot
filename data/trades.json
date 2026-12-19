@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe2d3791e4bf05ab6126ceb73cde302243ba48413f7beea7818fbaf819b8e7300:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
-    "time": 1797654776599,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x6ac3d218dc5fe6a943a2a560734f66b2006d9c6f",
-    "traderName": "0x3cdE8864B83064B6C3Fea5e28453026F96a46Fc0-1779887524769",
-    "title": "Bitcoin Up or Down - December 18, 11:30PM-11:35PM ET",
-    "slug": "btc-updown-5m-1797654600",
-    "outcome": "Up",
-    "asset": "877199813827853765239465056315446854765933286123917383558617991464263614464",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2d3791e4bf05ab6126ceb73cde302243ba48413f7beea7818fbaf819b8e7300",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x19c8b5038d9facf97a8f823ef8e3c95445f85762a9e088aae665f37c8c3f427b:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
     "time": 1797654776605,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x8d7157ba11ad8aca2ebd19cd5e3bf1edd80f785dd05c75f81cb83098bdcd2605",
     "reason": "settles 2027-01-19, more than 14 days out"
+  },
+  {
+    "id": "0x03f4c35c6e140d0566f3613adb8a4ec3a24bdaa9d6ad924daa767d552403f1a8:538970220785745164034233994261055628900289660143180927347640840908322111488:BUY",
+    "time": 1797664187203,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Susie Wiles be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-susie-wiles-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "538970220785745164034233994261055628900289660143180927347640840908322111488",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x03f4c35c6e140d0566f3613adb8a4ec3a24bdaa9d6ad924daa767d552403f1a8",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
