@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x9fe3486eeed070520d8cb2d0c6b0f7da913d8fcb46f87c77e5fde37e83842692:655334627209704404867632172330734450709003230128385015361332563072732102657:BUY",
-    "time": 1797661077970,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Burgos CF vs. Girona FC: O/U 2.5",
-    "slug": "es2-bur-gir-2026-12-19-total-2pt5",
-    "outcome": "Under",
-    "asset": "655334627209704404867632172330734450709003230128385015361332563072732102657",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9fe3486eeed070520d8cb2d0c6b0f7da913d8fcb46f87c77e5fde37e83842692",
-    "reason": "not enough cash ($0.01) for $16.18"
-  },
-  {
     "id": "0x642bcffe5372a88dd79a69b891ad8eb7f0cc1626e11411db6faf989d57dc01d9:452829208783212594981104047258766515360344162669474931658927410365138468864:BUY",
     "time": 1797661228748,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xc9d2d3770a5d0b8512967eac22f76c8383d268d2749c294432e90d7370148b57",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x72594cd9e47e997743f47c4f1325f931f696fe57782fceb083ad1c0cb696ec0b:647334560640019254241111980073799385810455238225396062347704239146376626177:BUY",
+    "time": 1797670600525,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "VfL Bochum vs. 1. FC Magdeburg: O/U 5.5",
+    "slug": "bl2-boc-fcm-2026-12-19-total-5pt5",
+    "outcome": "Under",
+    "asset": "647334560640019254241111980073799385810455238225396062347704239146376626177",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x72594cd9e47e997743f47c4f1325f931f696fe57782fceb083ad1c0cb696ec0b",
+    "reason": "not enough cash ($0.01) for $16.17"
   }
 ]
