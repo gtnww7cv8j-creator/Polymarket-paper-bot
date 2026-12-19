@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xc65c8f7db01cbfd32d2c38ecba425ff78c4fbef1505698d41b6b82081168d591:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
-    "time": 1797642819710,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: UConn (-2.5)",
-    "slug": "cfb-uconn-flatl-2026-12-18-spread-away-2pt5",
-    "outcome": "Florida Atlantic",
-    "asset": "616421976846629685918049112955443695100008143637710126735621591629893206017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc65c8f7db01cbfd32d2c38ecba425ff78c4fbef1505698d41b6b82081168d591",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x6bfd7858fa6bf8a940820065ef246b9245fa973076f1dc29a11cc9af3ab40e3b:616421976846629685918049112955443695100008143637710126735621591629893206017:BUY",
     "time": 1797642819712,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0xe3fa3abd01ca5adea550adb93471ae9ddf8b1f6c8b9977f8c0855f6a74add6c0",
     "reason": "settles 2027-01-19, more than 14 days out"
+  },
+  {
+    "id": "0xae3be9106c497e99a597121dc937728134e9b716aa350d66613f7b1382b6a29f:75424064564680973434366247932100316083792844458285439518406030938580742399549:BUY",
+    "time": 1797647183255,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Katie Britt be the 2028 Republican Vice-Presidential nominee?",
+    "slug": "will-katie-britt-be-the-2028-republican-vice-presidential-nominee",
+    "outcome": "No",
+    "asset": "75424064564680973434366247932100316083792844458285439518406030938580742399549",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xae3be9106c497e99a597121dc937728134e9b716aa350d66613f7b1382b6a29f",
+    "reason": "settles 2028-11-08, more than 14 days out"
   }
 ]
