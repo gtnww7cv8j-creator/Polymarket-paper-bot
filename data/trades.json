@@ -4192,5 +4192,40 @@
     "pnl": null,
     "sourceTx": "0x4e9d909c44e59dfb854434d1da7f8900ecd0b4c5997191ff9dcd13ccf71cf8bd",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0x8574af609a5185ebcae6cdd7f73eead74496a6cad0ac7bc34d8cdee455838bb0:1320428122828295683361446882855400854726349910209977543790942018234562379776:BUY",
+    "time": 1797717722511,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Winston Peters be the next New Zealand Minister of Foreign Affairs?",
+    "slug": "will-winston-peters-be-the-next-new-zealand-minister-of-foreign-affairs",
+    "outcome": "Yes",
+    "asset": "1320428122828295683361446882855400854726349910209977543790942018234562379776",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8574af609a5185ebcae6cdd7f73eead74496a6cad0ac7bc34d8cdee455838bb0",
+    "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:565890693256751868987518321039027608282687424505551118266552136343624876032",
+    "time": 1797717756023,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "AS Roma vs. Juventus FC: Juventus FC O/U 3.5",
+    "slug": "sea-rom-juv-2026-12-19-team-total-away-3pt5",
+    "outcome": "Over",
+    "asset": "565890693256751868987518321039027608282687424505551118266552136343624876032",
+    "price": 0,
+    "shares": 13.1579,
+    "usd": 0,
+    "pnl": -1,
+    "reason": "market resolved: lost"
   }
 ]
