@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdb2f8d710bd36bdc051f3ada870f74f0ae7ade5d9d126c146d162a69f06c11ff:79573545395113607499457980203629849481438069774375121306971189413049799198986:BUY",
-    "time": 1797676120880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jordan Bardella be on the ballot for the 2027 French presidential election?",
-    "slug": "will-jordan-bardella-be-on-the-ballot-for-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "79573545395113607499457980203629849481438069774375121306971189413049799198986",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdb2f8d710bd36bdc051f3ada870f74f0ae7ade5d9d126c146d162a69f06c11ff",
-    "reason": "settles 2027-04-18, more than 14 days out"
-  },
-  {
     "id": "0xdccc5f65fc6fce2b25415feadaaab72e9ac1ab10dece68c0db4a74bda43dc562:58419103350049075941040353969100588509889502886425695188255745276165157978877:BUY",
     "time": 1797676120897,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x9183cc5462c68c7dc2e67b9b2c14b82d09a343fe32ae794e9917fd2dd5149dc8",
+    "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0x88f17b5a01032c65b19f38e485addce4c4317934243078883efc2218ddfaa303:780303289630043870300533115153459234218491886490181244421127679512758190081:BUY",
+    "time": 1797686206804,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "New Serbian government sworn in by January 31, 2027?",
+    "slug": "new-serbian-government-sworn-in-by-january-31-2027",
+    "outcome": "No",
+    "asset": "780303289630043870300533115153459234218491886490181244421127679512758190081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88f17b5a01032c65b19f38e485addce4c4317934243078883efc2218ddfaa303",
     "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
