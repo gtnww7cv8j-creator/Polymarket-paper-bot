@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 14:47:50 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 14:48:51 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $155.29 | **$55.29** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $155.54 | **$55.54** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -21,24 +21,24 @@ _Updated Sat, 19 Dec 2026 14:47:50 GMT · paper money only_
 | Will "Zero A.D." gross at least $4M on its 2nd weekend? | No | $5.62 | $13.11 | xtxpleasecallme |
 | Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $2.51 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.85 | xtxpleasecallme |
-| Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $1.93 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.56 | xtxpleasecallme |
+| Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $1.97 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.63 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.40 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.02 | xtxpleasecallme |
 | Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $0.75 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $0.94 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $1.11 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $0.55 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.42 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.43 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.23 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.70 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 25 and 34 on December 24? | Yes | $1.00 | $0.68 | xtxpleasecallme |
 | Will Ariana Grande have the second-greatest number of monthly Spotify listeners this month? | No | $1.00 | $0.12 | xtxpleasecallme |
 | Will it snow in New York City on Christmas 2026? | No | $1.00 | $1.05 | xtxpleasecallme |
 | Will US gas hit $3.20 (Low) in December? | No | $1.00 | $1.01 | xtxpleasecallme |
 | Will Russia target Kyiv on December 18, 2026? | No | $1.00 | $1.41 | xtxpleasecallme |
 | Will the total domestic gross for "The Hunger Games: Sunrise on the Reaping" be between $320M and $340M by December 31? | No | $1.00 | $0.95 | xtxpleasecallme |
-| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $1.08 | xtxpleasecallme |
+| Will SpaceX Starship Flight Test 16 launch by December 20, 2026? | Yes | $1.00 | $1.09 | xtxpleasecallme |
 | Will the Fear & Greed Index be 24 or below on December 18? | Yes | $1.00 | $0.10 | xtxpleasecallme |
-| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.17 | xtxpleasecallme |
+| Will US gas hit $3.35 (Low) in December? | No | $1.00 | $0.14 | xtxpleasecallme |
 | Will there be at least 10000 measles cases in the U.S. in 2026? | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will London have between 25-40mm of precipitation in December? | Yes | $1.00 | $0.50 | xtxpleasecallme |
 
