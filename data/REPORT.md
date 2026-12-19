@@ -1,25 +1,27 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 21:33:01 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 21:34:02 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $164.92 | **-$0.08** | $15.43 | $0.00 | 5 | 0 / 0 |
+| $164.96 | **-$0.04** | $9.66 | $0.00 | 5 | 0 / 0 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $83.18 | $83.18 | sinasinner |
-| Spread: Seahawks (-9.5) | Eagles | $56.25 | $56.25 | VirIntrepidus |
+| Spread: Seahawks (-9.5) | Eagles | $62.02 | $62.02 | VirIntrepidus |
 | Spread: Seahawks (-13.5) | Seahawks | $5.00 | $5.00 | VirIntrepidus |
-| AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 | $2.99 | skk1ch |
+| AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 | $3.02 | skk1ch |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $2.08 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-19 21:34 | BUY | Spread: Seahawks (-9.5) | Eagles | $4.77 |  | trader bet $14 vs usual $15 (1.0x) |
+| 12-19 21:33 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $2 vs usual $15 (0.1x) |
 | 12-19 21:32 | BUY | Spread: Seahawks (-13.5) | Seahawks | $5.00 |  | trader bet $15 vs usual $15 (1.0x) |
 | 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $2 vs usual $15 (0.1x) |
 | 12-19 21:32 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.49 |  | trader bet $98 vs usual $21 (4.7x) |
