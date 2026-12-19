@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x600b194d5fc65f2ac6c0ab13c27705cd02aba7019bbb3b632092dc299ba30040:602185169390202512006055893841965376202882334369619981283271081386278125569:BUY",
-    "time": 1797662799850,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 20+ ships transit the Strait of Hormuz week of December 14?",
-    "slug": "will-20-ships-transit-the-strait-of-hormuz-week-of-december-14",
-    "outcome": "No",
-    "asset": "602185169390202512006055893841965376202882334369619981283271081386278125569",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x600b194d5fc65f2ac6c0ab13c27705cd02aba7019bbb3b632092dc299ba30040",
-    "reason": "not enough cash ($0.01) for $5.16"
-  },
-  {
     "id": "0x98790d46acffcec59f07c2c63c31377a31b6d369b6275f549f77de2ce8236ca4:602185169390202512006055893841965376202882334369619981283271081386278125569:BUY",
     "time": 1797662799856,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xc1e490f4a518ad40822d92ca336b02023e3d889bda792ac6946f1b3fb1dac713",
     "reason": "not enough cash ($0.01) for $16.22"
+  },
+  {
+    "id": "0xde9673add71ddb70c6f41d3d3fa100d7535669e9da33e5f35618cb5f8488a33e:1048334961441849631379742670241075974499746562812249455708990402211614818305:BUY",
+    "time": 1797672890507,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $800M by December 31?",
+    "slug": "will-the-total-domestic-gross-for-avengers-doomsday-be-less-than-800m-by-december-31",
+    "outcome": "No",
+    "asset": "1048334961441849631379742670241075974499746562812249455708990402211614818305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xde9673add71ddb70c6f41d3d3fa100d7535669e9da33e5f35618cb5f8488a33e",
+    "reason": "not enough cash ($0.01) for $16.1"
   }
 ]
