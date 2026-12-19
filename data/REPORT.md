@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 22:08:52 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 22:09:53 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $180.99 | **$15.99** | $2.21 | -$0.29 | 4 | 1 / 1 |
+| $183.93 | **$18.93** | $2.21 | -$0.29 | 4 | 1 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $85.85 | $85.85 | sinasinner |
-| Spread: Seahawks (-9.5) | Eagles | $69.46 | $85.80 | VirIntrepidus |
-| Spread: Seahawks (-13.5) | Seahawks | $5.00 | $3.99 | VirIntrepidus |
+| Spread: Seahawks (-9.5) | Eagles | $69.46 | $89.07 | VirIntrepidus |
+| Spread: Seahawks (-13.5) | Seahawks | $5.00 | $3.65 | VirIntrepidus |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.14 | xtxpleasecallme |
 
 ## Latest trades
