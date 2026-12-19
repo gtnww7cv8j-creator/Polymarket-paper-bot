@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x066eeddbfda29c68e3189662fd887a27a8fa604a4e425990a3b8737cff13afc6:104359114102688142165235364810571443355302692641107377191891675314023077436201:BUY",
-    "time": 1797679698995,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Google have the #1 AI model at the end of January 2027?",
-    "slug": "will-google-have-the-1-ai-model-at-the-end-of-january-2027",
-    "outcome": "Yes",
-    "asset": "104359114102688142165235364810571443355302692641107377191891675314023077436201",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x066eeddbfda29c68e3189662fd887a27a8fa604a4e425990a3b8737cff13afc6",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0x6a48e2fab9a91a52dcbe0bd358648083430b2ab55cb6e21215b2a0a70755791f:37429219773410971707849816241382343281463864750059946195138282297265609614003:BUY",
     "time": 1797679803930,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x19478f6c26c8b5d98a8dfcc2f88e2c5f788c5b281140bf7a16711e82a27e0479",
     "reason": "settles 2027-03-01, more than 14 days out"
+  },
+  {
+    "id": "0xbf4d4283f74c83cbc028126e424d5977edee5afa79b291dcecfbea566d44255b:866731983172064342537863656279253548620554156684085969559464019163409809409:BUY",
+    "time": 1797689241753,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Coastal Carolina Chanticleers vs. Troy Trojans: O/U 139.5",
+    "slug": "cbb-coast-troy-2026-12-19-total-139pt5",
+    "outcome": "Under",
+    "asset": "866731983172064342537863656279253548620554156684085969559464019163409809409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf4d4283f74c83cbc028126e424d5977edee5afa79b291dcecfbea566d44255b",
+    "reason": "not enough cash ($0.01) for $5"
   }
 ]
