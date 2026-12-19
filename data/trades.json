@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xee99f2ababd4a4a2a9c2afe021623747c79ab1b9fbe0f52d92d975d1b6df8185:794567461121821531569345715802450040669302909686169507997397156789657534464:BUY",
-    "time": 1797641198442,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Clippers vs. Heat: O/U 232.5",
-    "slug": "nba-lac-mia-2026-12-18-total-232pt5",
-    "outcome": "Over",
-    "asset": "794567461121821531569345715802450040669302909686169507997397156789657534464",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xee99f2ababd4a4a2a9c2afe021623747c79ab1b9fbe0f52d92d975d1b6df8185",
-    "reason": "not enough cash ($0.97) for $19.78"
-  },
-  {
     "id": "0x54259348892bd4301c4b21a3ee1f410709d301c4f520525dfa21c3dca57471d1:522505247016876181591503981506254896988625180388330559619112761553015799808:BUY",
     "time": 1797641198445,
     "status": "SKIPPED",
@@ -6303,5 +6285,23 @@
     "pnl": null,
     "sourceTx": "0x695d341182b572a3487ec1b61b034a6766f1d861188faa5ac159127b782d4511",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xac0d3f12d84d0b7c007fc88eeb8766061e4e737b578bf7dc361ec78f14ca3a9b:79218280155274379124830791798945331315645345153156373796165902075823331423999:BUY",
+    "time": 1797643611570,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "David Lisnard French presidential odds leader on December 31?",
+    "slug": "david-lisnard-french-presidential-odds-leader-on-december-31",
+    "outcome": "Yes",
+    "asset": "79218280155274379124830791798945331315645345153156373796165902075823331423999",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xac0d3f12d84d0b7c007fc88eeb8766061e4e737b578bf7dc361ec78f14ca3a9b",
+    "reason": "not enough cash ($0.97) for $20.33"
   }
 ]
