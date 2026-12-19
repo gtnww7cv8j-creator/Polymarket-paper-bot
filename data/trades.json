@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xb80212a5ecb99752e52cd56df39afa923a64240821655926ba315c0948b520b0:468825635579790661062066949435024769263309247189839301209568379229737844737:BUY",
-    "time": 1797679873742,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "RB Leipzig vs. BV Borussia 09 Dortmund: O/U 10.5 Total Corners",
-    "slug": "bun-lei-dor-2026-12-19-corners-total-10pt5",
-    "outcome": "Under",
-    "asset": "468825635579790661062066949435024769263309247189839301209568379229737844737",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb80212a5ecb99752e52cd56df39afa923a64240821655926ba315c0948b520b0",
-    "reason": "not enough cash ($0.01) for $7.09"
-  },
-  {
     "id": "0x3f827d271be36dd8d55806920fd3524d390f327352eda014f61f5d580c4dd57e:621751191072259931734206224351613552624209217766019730725950423755464376320:BUY",
     "time": 1797679873760,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xa6bfbf798db8031c452da98828655876d73083b7df4214cef72e7ab2342a5f0d",
     "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x9e808861135838a61baf8d31a1011e019d29622f9a84ff35701711b6845ac9cf:710122563657880406245981803249636674813883253919408281445455601712515514368:BUY",
+    "time": 1797689522667,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Bromley FC vs. Bradford City AFC: O/U 2.5",
+    "slug": "el1-bro-bra-2026-12-19-total-2pt5",
+    "outcome": "Over",
+    "asset": "710122563657880406245981803249636674813883253919408281445455601712515514368",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9e808861135838a61baf8d31a1011e019d29622f9a84ff35701711b6845ac9cf",
+    "reason": "not enough cash ($0.01) for $11.58"
   }
 ]
