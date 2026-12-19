@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xc24c56a5d7e98c9331e18207aea5f6e6079bb44199a74a8f2c202044e4e71b33:648079334937394064879440125733154355655048177481005797005747232626278662145:BUY",
-    "time": 1797693830001,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "VVV Venlo vs. Jong FC Utrecht: O/U 4.5",
-    "slug": "ned2-ven-utr-2026-12-19-total-4pt5",
-    "outcome": "Under",
-    "asset": "648079334937394064879440125733154355655048177481005797005747232626278662145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc24c56a5d7e98c9331e18207aea5f6e6079bb44199a74a8f2c202044e4e71b33",
-    "reason": "not enough cash ($0.01) for $15.57"
-  },
-  {
     "id": "0xc3eebdf413351a273571639915179e090c4b1e6db0711c2da319ae4ea4555985:788268576843322827011824011976894250946238402085612337699888104581997002753:BUY",
     "time": 1797693830008,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x31027a6a0a7270721428b2fe4fa638ee8846672bd672cd844151c15e141e2c18",
+    "reason": "settles 2028-01-01, more than 14 days out"
+  },
+  {
+    "id": "0x69632926ffb7a0a493e2a349f968ea3b66c3bb0137e0234ee0b27d450c4ea55d:686373433046613903310165533207930870920998512470917702553955981737597075457:BUY",
+    "time": 1797697792909,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Detroit, MI by December 31, 2027?",
+    "slug": "will-waymo-launch-in-detroit-mi-by-december-31-2027",
+    "outcome": "No",
+    "asset": "686373433046613903310165533207930870920998512470917702553955981737597075457",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x69632926ffb7a0a493e2a349f968ea3b66c3bb0137e0234ee0b27d450c4ea55d",
     "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
