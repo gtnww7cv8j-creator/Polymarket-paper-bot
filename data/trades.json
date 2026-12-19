@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x86070cccb1c8f9ca38a8e65145aee31b3267bd39c8cb5c525b585c04fd7cb1e4:37573228338665283688604106386288247955339098122616134537282110500293411203970:BUY",
-    "time": 1797697192035,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
-    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
-    "outcome": "Yes",
-    "asset": "37573228338665283688604106386288247955339098122616134537282110500293411203970",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x86070cccb1c8f9ca38a8e65145aee31b3267bd39c8cb5c525b585c04fd7cb1e4",
-    "reason": "settles 2027-02-01, more than 14 days out"
-  },
-  {
     "id": "0x8ea3a530b4fb31b24b269a6b3dfaf7cc4f547b8d7b42ff9cd745811e34acdce1:37573228338665283688604106386288247955339098122616134537282110500293411203970:BUY",
     "time": 1797697192042,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xb41d5c74eb5868d07a3a53fe15744958158029c3f157172cd101c17ae321e241",
     "reason": "settles 2028-01-31, more than 14 days out"
+  },
+  {
+    "id": "0xa4890c962d209e400fa917b435c32a604caa8a36e2b757e508d91a6f7794ddc7:1058182859729531968974213657718213865746823243479651356424303970339981886977:BUY",
+    "time": 1797703654453,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get 25 million or more views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-25-million-or-more-views-on-day-1-20261218",
+    "outcome": "No",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981886977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa4890c962d209e400fa917b435c32a604caa8a36e2b757e508d91a6f7794ddc7",
+    "reason": "not enough cash ($0.01) for $7.6"
   }
 ]
