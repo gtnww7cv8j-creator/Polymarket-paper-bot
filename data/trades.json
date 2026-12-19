@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x63e218e55e9981187dfdeabc3a7b5cd5bef69af70cd81cf18a6320d3eb3731f1:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
-    "time": 1797654776401,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 18, 11:30PM-11:35PM ET",
-    "slug": "btc-updown-5m-1797654600",
-    "outcome": "Up",
-    "asset": "877199813827853765239465056315446854765933286123917383558617991464263614464",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x63e218e55e9981187dfdeabc3a7b5cd5bef69af70cd81cf18a6320d3eb3731f1",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb0dd636437fc42cf43e9bd705308a94e5886a26952e885b16989e8176654a668:877199813827853765239465056315446854765933286123917383558617991464263614464:SELL",
     "time": 1797654776406,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x935f39380e70b704f7772066ca1c260bc07c1c3bec0c0ef15b910e4747590b76",
     "reason": "not enough cash ($0.01) for $16.65"
+  },
+  {
+    "id": "0x81db81cd0609e0fb8ecdb43c72b07073134e4ed05be21b67e941746c10824312:50749222470590483731112527227565414498793423259173697164386221803592781364080:BUY",
+    "time": 1797663812853,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant by June 30, 2027?",
+    "slug": "taylor-swift-pregnant-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "50749222470590483731112527227565414498793423259173697164386221803592781364080",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x81db81cd0609e0fb8ecdb43c72b07073134e4ed05be21b67e941746c10824312",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
