@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x8b73af5fe71fa1f347635504933f9b345ea99e1e6ca655ac8765857ef24eb6ba:41403768601974888048976644609081631719378041951452533558385178335684368501587:BUY",
-    "time": 1797669289735,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" score at least 40 on the Rotten Tomatoes Tomatometer?",
-    "slug": "will-avengers-doomsday-score-at-least-40-on-the-rotten-tomatoes-tomatometer",
-    "outcome": "No",
-    "asset": "41403768601974888048976644609081631719378041951452533558385178335684368501587",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8b73af5fe71fa1f347635504933f9b345ea99e1e6ca655ac8765857ef24eb6ba",
-    "reason": "not enough cash ($0.01) for $15.7"
-  },
-  {
     "id": "0x0f060fef1a404bf13cb27d678fc1df68b09fd194a78c3e3ba787afab77903244:15782004654165098590147934324858088538063948257131001140990503067097813316077:BUY",
     "time": 1797669327413,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xc2cae9e549a05324a623980bf0b68e734b67f7eb92d7b5303fd551ca4311fba9",
     "reason": "not enough cash ($0.01) for $5"
+  },
+  {
+    "id": "0x6c51fb22cb333e76d74ee6e8f4c51f58381c7727fac6558a292b0d6412cc7d10:30743970063877511691860459588328309298457960062352476335662829615643751951929:BUY",
+    "time": 1797678578080,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Japan Q4 GDP growth (annualized) be between 0.0% and 0.8%?",
+    "slug": "will-japan-q4-gdp-growth-annualized-be-between-0pt0-and-0pt8",
+    "outcome": "No",
+    "asset": "30743970063877511691860459588328309298457960062352476335662829615643751951929",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c51fb22cb333e76d74ee6e8f4c51f58381c7727fac6558a292b0d6412cc7d10",
+    "reason": "settles 2027-02-16, more than 14 days out"
   }
 ]
