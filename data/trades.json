@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x7d96134a56065bacd41742ba2adc9f35fbdebc804df430d40064ce3127101529:105278041614499489805207965921161957909198885444805675468453208524931937380249:BUY",
-    "time": 1797676086438,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will world GDP growth be 3.3% in 2026?",
-    "slug": "will-world-gdp-growth-be-3pt3-in-2026",
-    "outcome": "No",
-    "asset": "105278041614499489805207965921161957909198885444805675468453208524931937380249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7d96134a56065bacd41742ba2adc9f35fbdebc804df430d40064ce3127101529",
-    "reason": "settles 2027-01-15, more than 14 days out"
-  },
-  {
     "id": "0xcd38b101395f6f04e06b668a2b61eaf12c713678ec5d5693e158bd9de43a025d:23947147514924027220513793977727543444257411704746906920687607630715790550560:BUY",
     "time": 1797676086454,
     "status": "SKIPPED",
@@ -6585,6 +6567,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x9d97b46f20a245a6ca2e957f20d9d64cfb187cb37d9c9f2efdf2bc628f17cd7f",
+    "reason": "settles 2027-02-01, more than 14 days out"
+  },
+  {
+    "id": "0xe632c09b55c25b545020ac4ef75510dca8786f3617ed007ed24c84033939376b:100448413203442875274401674534714559927670821663383572180619458461064801056800:BUY",
+    "time": 1797686067077,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 2026 rank between 7th and 9th among the highest domestic box office years?",
+    "slug": "will-2026-rank-between-7th-and-9th-among-the-highest-domestic-box-office-years-20260807033449403",
+    "outcome": "Yes",
+    "asset": "100448413203442875274401674534714559927670821663383572180619458461064801056800",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe632c09b55c25b545020ac4ef75510dca8786f3617ed007ed24c84033939376b",
     "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
