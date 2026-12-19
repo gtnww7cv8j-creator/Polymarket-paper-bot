@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xb184543d8482d2cf50b2faf4d89255ae41261c63991d8425d95174b54bac327b:3451024044235402152833842144324717789188989381376621793580635543603619999804:BUY",
-    "time": 1797657024768,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia capture all of Chasiv Yar by December 31?",
-    "slug": "will-russia-capture-all-of-chasiv-yar-by-december-31",
-    "outcome": "No",
-    "asset": "3451024044235402152833842144324717789188989381376621793580635543603619999804",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb184543d8482d2cf50b2faf4d89255ae41261c63991d8425d95174b54bac327b",
-    "reason": "not enough cash ($0.01) for $16.08"
-  },
-  {
     "id": "0x2c2f34bdd8859481538385d1ca1ecc798499276ebb06e181f82b37c42ee36269:83904617748987077445826053174824297828613093491674757041932411865009345410752:BUY",
     "time": 1797657100677,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x9dfa333ddf3c5b3baa010f8c1bf62b91434b6cd125f6fa39b5d9d8501201253f",
     "reason": "not enough cash ($0.01) for $4.79"
+  },
+  {
+    "id": "0x40e697360b765696ccc785b31f63ef4fac2e37126416d6d5b4e9ceff37bc8da3:86880974282670664602657023453242190518945927621333673532066513078314064122760:BUY",
+    "time": 1797667112260,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+    "slug": "how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+    "outcome": "Yes",
+    "asset": "86880974282670664602657023453242190518945927621333673532066513078314064122760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x40e697360b765696ccc785b31f63ef4fac2e37126416d6d5b4e9ceff37bc8da3",
+    "reason": "not enough cash ($0.01) for $16.14"
   }
 ]
