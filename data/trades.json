@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xe1e23b1326879d9720b01e11f80a1c4ffa33803fa691785c1969229269165b6f:660309457089203325625950231181844015282560809328250663784000255082727735297:BUY",
-    "time": 1797676086420,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will NVIDIA close above its Jensen-return close by February 26, 2027?",
-    "slug": "will-nvidia-close-above-its-jensen-return-close-by-february-26",
-    "outcome": "No",
-    "asset": "660309457089203325625950231181844015282560809328250663784000255082727735297",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe1e23b1326879d9720b01e11f80a1c4ffa33803fa691785c1969229269165b6f",
-    "reason": "settles 2027-02-27, more than 14 days out"
-  },
-  {
     "id": "0x7d96134a56065bacd41742ba2adc9f35fbdebc804df430d40064ce3127101529:105278041614499489805207965921161957909198885444805675468453208524931937380249:BUY",
     "time": 1797676086438,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xcca0597f5c2023584b581cf2c10049829c33c1cb137ac11b479c29fb2076209e",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x9d97b46f20a245a6ca2e957f20d9d64cfb187cb37d9c9f2efdf2bc628f17cd7f:100448413203442875274401674534714559927670821663383572180619458461064801056800:BUY",
+    "time": 1797685961250,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 2026 rank between 7th and 9th among the highest domestic box office years?",
+    "slug": "will-2026-rank-between-7th-and-9th-among-the-highest-domestic-box-office-years-20260807033449403",
+    "outcome": "Yes",
+    "asset": "100448413203442875274401674534714559927670821663383572180619458461064801056800",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9d97b46f20a245a6ca2e957f20d9d64cfb187cb37d9c9f2efdf2bc628f17cd7f",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
