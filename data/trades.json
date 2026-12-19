@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0x6c175089b1616031239f9bb0f9a894df8f0b5210a1d65c6e284ccedbf9487f12:630226421667979427419021436030410736615261641944622021916768138411923996672:BUY",
-    "time": 1797644739176,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "traderName": "0xb14d2301f9efb07805f82c7348c1f38721395b38",
-    "title": "Jazz vs. Celtics: O/U 239.5",
-    "slug": "nba-uta-bos-2026-12-18-total-239pt5",
-    "outcome": "Over",
-    "asset": "630226421667979427419021436030410736615261641944622021916768138411923996672",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c175089b1616031239f9bb0f9a894df8f0b5210a1d65c6e284ccedbf9487f12",
-    "reason": "not enough cash ($0.97) for $10.06"
-  },
-  {
     "id": "0xcc374940e8e216b658696fe2c9b895c5c9384149f92e38457b518df13020be18:749719785571605038287621877127518922910527351477064554979690680471789764608:BUY",
     "time": 1797644739179,
     "status": "SKIPPED",
@@ -6481,5 +6463,41 @@
     "pnl": null,
     "sourceTx": "0xe44e07b35cd13d8fd0c6a1781190559f5e9dd9c7a7ae3b881656b59b91ff7d82",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9ad5fb7b60b71e060143c292ff8ac15d0a799bded0fff0d1d40ab9bad7ad85df:4484808021962406449433758451887746009620333950593248550104832620782754066861:BUY",
+    "time": 1797649567094,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Claude Opus model (5.6+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-claude-opus-model-5pt6-release-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "4484808021962406449433758451887746009620333950593248550104832620782754066861",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9ad5fb7b60b71e060143c292ff8ac15d0a799bded0fff0d1d40ab9bad7ad85df",
+    "reason": "not enough cash ($3.51) for $10.87"
+  },
+  {
+    "id": "0x6de3daa398e1f5edb2c1ab8f22288940e6c062377d5c849dd07008d2612e80fa:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
+    "time": 1797649567265,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
+    "outcome": "Yes",
+    "asset": "108666902993460052548356894576792031068019553485832706137527731404107083354939",
+    "price": 0.8505,
+    "shares": 1.1758,
+    "usd": 1,
+    "pnl": null,
+    "sourceTx": "0x6de3daa398e1f5edb2c1ab8f22288940e6c062377d5c849dd07008d2612e80fa",
+    "reason": "trader bet $0 vs usual $3 (0.0x)"
   }
 ]
