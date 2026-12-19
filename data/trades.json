@@ -1205,24 +1205,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xba06b7451857d54e606f3e596a650f6dc0fdc65aa4e55f035a640a3db6305437:42388848369802840584856844962284116700712561249657933751539481632094448755289:BUY",
-    "time": 1797700726083,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 24, 2026?",
-    "slug": "next-claude-opus-released-by-december-24-2026",
-    "outcome": "No",
-    "asset": "42388848369802840584856844962284116700712561249657933751539481632094448755289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xba06b7451857d54e606f3e596a650f6dc0fdc65aa4e55f035a640a3db6305437",
-    "reason": "not enough cash ($0.01) for $1.97"
-  },
-  {
     "id": "0xf1e60fee78f23ffc89ad72fcb32acf67f267c8a04095e2e1e385a1ab99b12de2:42388848369802840584856844962284116700712561249657933751539481632094448755289:BUY",
     "time": 1797700726091,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x8df76906d0598ac72acd552587b75c0f6b9f464178d3706454d8000d22db3cbd",
     "reason": "not enough cash ($0.01) for $5.96"
+  },
+  {
+    "id": "0x25745ea877d1f15530c0a22c752cd9a6fd1f1ed1cbf497017ec72b3c809fbd15:24033254451567682036077190541785698427639440206569391715225767818933599288263:BUY",
+    "time": 1797707674769,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn A100 Index be between $0.75 and $1.00 on December 31, 2026?",
+    "slug": "will-the-ornn-a100-index-be-between-0pt75-and-1pt00-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "24033254451567682036077190541785698427639440206569391715225767818933599288263",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x25745ea877d1f15530c0a22c752cd9a6fd1f1ed1cbf497017ec72b3c809fbd15",
+    "reason": "not enough cash ($0.01) for $16.19"
   }
 ]
