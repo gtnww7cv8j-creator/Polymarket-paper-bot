@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x3e96813159ae8555fa1fa483329b833ad258fbba895d6679296449d0e9ec44d2:59419636293222219488471455185259622547948211149374686212263439063024624567190:BUY",
-    "time": 1797664300516,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in December 2028 be above $17.00?",
-    "slug": "h200-average-rental-price-in-december-2028-above-17pt00",
-    "outcome": "Yes",
-    "asset": "59419636293222219488471455185259622547948211149374686212263439063024624567190",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3e96813159ae8555fa1fa483329b833ad258fbba895d6679296449d0e9ec44d2",
-    "reason": "settles 2029-01-01, more than 14 days out"
-  },
-  {
     "id": "0xd779c7a6ed9924c170ce20846267b117da11b39c71edbef513b31d94a9e92909:59419636293222219488471455185259622547948211149374686212263439063024624567190:BUY",
     "time": 1797664300522,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x1427e05e3e7a35600550f6cf8de5ef0a87726748e18df5008bfd18924544f2f6",
     "reason": "not enough cash ($0.01) for $7.9"
+  },
+  {
+    "id": "0x7280a5ea6319e63ed37c86d9bb21479e441af20349bd57e463e3dd83bd56d731:790412336157468315447495742240346555575268163311256574228248594803710754816:BUY",
+    "time": 1797674540634,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 190+ ships transit the Bab el-Mandeb Strait week of December 14?",
+    "slug": "will-190-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
+    "outcome": "Yes",
+    "asset": "790412336157468315447495742240346555575268163311256574228248594803710754816",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7280a5ea6319e63ed37c86d9bb21479e441af20349bd57e463e3dd83bd56d731",
+    "reason": "not enough cash ($0.01) for $3.07"
   }
 ]
