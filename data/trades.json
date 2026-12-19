@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xd4547f082ad49135f2fbf71f2bbeff29d392d6dae737dcca315706042fc336fc:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
-    "time": 1797696799311,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Bayer 04 Leverkusen vs. Eintracht Frankfurt: O/U 2.5",
-    "slug": "bun-b04-ein-2026-12-19-total-2pt5",
-    "outcome": "Over",
-    "asset": "615796415352871695655733151999015439478214991696955093927950260598904717312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd4547f082ad49135f2fbf71f2bbeff29d392d6dae737dcca315706042fc336fc",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x3ab0cce8a540e536ed7ac8e0036b4ba562e6aadb8dd7c00754f974107d4583ab:615796415352871695655733151999015439478214991696955093927950260598904717312:SELL",
     "time": 1797696799317,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0xf3027fe2b63bc1b3572d5cb1c4503bf616788036c0013227e1d134243a65ee2b",
     "reason": "settles 2028-01-31, more than 14 days out"
+  },
+  {
+    "id": "0xe86afc36db9a3012ea1655afe3d2e203af33e44b42471b4f8cacf88d0871c540:1154662283180471610362556145978146788189221692411134827874995590867915374849:BUY",
+    "time": 1797701818839,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Cayetana Álvarez de Toledo be the next Spanish Minister of Foreign Affairs?",
+    "slug": "will-cayetana-alvarez-de-toledo-be-the-next-spanish-minister-of-foreign-affairs",
+    "outcome": "No",
+    "asset": "1154662283180471610362556145978146788189221692411134827874995590867915374849",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe86afc36db9a3012ea1655afe3d2e203af33e44b42471b4f8cacf88d0871c540",
+    "reason": "settles 2027-04-01, more than 14 days out"
   }
 ]
