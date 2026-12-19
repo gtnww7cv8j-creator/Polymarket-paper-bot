@@ -1366,5 +1366,41 @@
     "pnl": null,
     "sourceTx": "0xa2de039e1a78a30d8a784809141f73c4c43ebefcfd7581bef8d6d837163b4f33",
     "reason": "not enough cash ($0.22) for $16.5"
+  },
+  {
+    "id": "0xca31d0a4615b45d9546d9c0f46535705979763612ef27db891d04561bf43eedc:635329603108819583215205123698853554175146463866162418656918596709414600705:BUY",
+    "time": 1797716427914,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Seahawks (-6.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-6pt5",
+    "outcome": "Eagles",
+    "asset": "635329603108819583215205123698853554175146463866162418656918596709414600705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xca31d0a4615b45d9546d9c0f46535705979763612ef27db891d04561bf43eedc",
+    "reason": "not enough cash ($0.22) for $10.36"
+  },
+  {
+    "id": "0xb4edf9d116ab0987e4e091a38e02c2f9efb1e8c40afb3d22097fc78f82dce6ce:531986959577548971055714146443795569001496488800022600285814096010126819328:BUY",
+    "time": 1797716427915,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Seahawks (-13.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-13pt5",
+    "outcome": "Seahawks",
+    "asset": "531986959577548971055714146443795569001496488800022600285814096010126819328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb4edf9d116ab0987e4e091a38e02c2f9efb1e8c40afb3d22097fc78f82dce6ce",
+    "reason": "not enough cash ($0.22) for $6.18"
   }
 ]
