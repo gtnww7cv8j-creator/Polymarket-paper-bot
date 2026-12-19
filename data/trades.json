@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x1187ee812590579b87eac1e9cea53ddb37c9c78bc9db23ce59715c02e1a6c967:765717252857121800829887812374170118125000428014028355752543374365545201664:SELL",
-    "time": 1797667602060,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3",
-    "traderName": "0x6BE68b475d7B0f0382912C59A669B6C3E29339A0-1779887477443",
-    "title": "Bitcoin Up or Down - December 18, 11:15PM-11:20PM ET",
-    "slug": "btc-updown-5m-1797653700",
-    "outcome": "Up",
-    "asset": "765717252857121800829887812374170118125000428014028355752543374365545201664",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1187ee812590579b87eac1e9cea53ddb37c9c78bc9db23ce59715c02e1a6c967",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xbc366ff6affd40657fa0dd4fe59b9ff3618c4f779f02f2450da6cddbd8d02455:765717252857121800829887812374170118125000428014028355752543374365545201664:SELL",
     "time": 1797667602062,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xf31ceaf5b6f62fec1f7ef804bf8daddd222a53b47dfb2ac94c81e37f7229af17",
     "reason": "not enough cash ($0.01) for $15.81"
+  },
+  {
+    "id": "0xc64c138b9c0f0bcc6d2c0db84755d2b4747dbbe301a2b5fa8b928287aea8243b:57414263290998396392898985454581401411226488478420126224585521987768615206667:BUY",
+    "time": 1797677102949,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trey McBride have 10.5+ receiving touchdowns in the 2026-27 NFL regular season?",
+    "slug": "trey-mcbride-10pt5-receiving-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "57414263290998396392898985454581401411226488478420126224585521987768615206667",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc64c138b9c0f0bcc6d2c0db84755d2b4747dbbe301a2b5fa8b928287aea8243b",
+    "reason": "settles 2027-01-27, more than 14 days out"
   }
 ]
