@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x6782542db59c3f52099377bd6f3ef54910db79fd39f441e2d158ff33c7579f65:112822188734560499639378597492693236514276419372349816013561830720130890571409:BUY",
-    "time": 1797697227891,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will London have between 70-85mm of precipitation in December?",
-    "slug": "will-london-have-between-70-85mm-of-precipitation-in-december",
-    "outcome": "Yes",
-    "asset": "112822188734560499639378597492693236514276419372349816013561830720130890571409",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6782542db59c3f52099377bd6f3ef54910db79fd39f441e2d158ff33c7579f65",
-    "reason": "not enough cash ($0.01) for $2.15"
-  },
-  {
     "id": "0xa6b7492a44b695aa0705516bf87ff8265d0089cdfc5117a748148b16b771e0e4:67333573321401760751998189214273355816870316366170871279089985117644832349293:BUY",
     "time": 1797697227906,
     "status": "SKIPPED",
@@ -6603,5 +6585,23 @@
     "pnl": null,
     "sourceTx": "0x813e3634cc44eb3e74e366e23afa2f8869b11c8354ad2491dc906f5f88c16e5c",
     "reason": "not enough cash ($0.01) for $15.71"
+  },
+  {
+    "id": "0x560bed1e8e4e017709c8fb1953a2622db37538ecc81fd1649a2ca4c1de6b3411:579505030875642889027290482706340100898247906671872111055310633743794831361:BUY",
+    "time": 1797703794665,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Bowling Green Falcons vs. Akron Zips: O/U 151.5",
+    "slug": "cbb-bowlgr-akron-2026-12-19-total-151pt5",
+    "outcome": "Under",
+    "asset": "579505030875642889027290482706340100898247906671872111055310633743794831361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x560bed1e8e4e017709c8fb1953a2622db37538ecc81fd1649a2ca4c1de6b3411",
+    "reason": "not enough cash ($0.01) for $13.89"
   }
 ]
