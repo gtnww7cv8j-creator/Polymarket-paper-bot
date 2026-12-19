@@ -44,10 +44,10 @@ npm run reset        # wipe the paper account and start over
 | `TRADE_USD` | 5 | Base stake for a trader's typical-size bet |
 | `MIN_STAKE_USD` / `MAX_STAKE_USD` | 1 / 25 | Stake limits per copy |
 | `MAX_STAKE_PCT` | 0.1 | Max share of equity per copy |
-| `STARTING_CASH` | 100 | Paper bankroll (applies after `npm run reset`) |
+| `STARTING_CASH` | 165 | Paper bankroll (applies after `npm run reset`) |
 | `POLL_MS` | 30000 | Poll interval |
 | `MAX_TRADE_AGE_SEC` | 600 | Ignore trades older than this |
-| `MAX_DAYS_TO_SETTLE` | 14 | Only copy bets on markets that settle within this many days |
+| `MAX_DAYS_TO_SETTLE` | 2 | Only copy bets on markets that settle within this many days |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
 
 Example: `TRADE_USD=10 TOP_TRADERS=5 npm run bot`

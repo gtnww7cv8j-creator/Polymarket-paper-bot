@@ -13,10 +13,10 @@ export const config = {
   minStakeUsd: num("MIN_STAKE_USD", 1),       // Polymarket's practical minimum order
   maxStakeUsd: num("MAX_STAKE_USD", 25),      // never bet more than this on one copy
   maxStakePct: num("MAX_STAKE_PCT", 0.1),     // ...or more than this share of our equity
-  startingCash: num("STARTING_CASH", 100),    // paper bankroll
+  startingCash: num("STARTING_CASH", 165),    // paper bankroll
   pollMs: num("POLL_MS", 30_000),             // how often to check traders
   maxTradeAgeSec: num("MAX_TRADE_AGE_SEC", 600), // ignore trades older than this when first seen
-  maxDaysToSettle: num("MAX_DAYS_TO_SETTLE", 14), // only copy bets on markets that settle within this many days
+  maxDaysToSettle: num("MAX_DAYS_TO_SETTLE", 2), // only copy bets on markets that settle within this many days
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),
   dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",
