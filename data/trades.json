@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xc4c40ff9bf2ee307841b894d4aa4b0687223546d17dd8519840d32483769bd97:757810857468871148760137479331664822967869185207770269956628041625338118144:SELL",
-    "time": 1797654325326,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x6ac3d218dc5fe6a943a2a560734f66b2006d9c6f",
-    "traderName": "0x3cdE8864B83064B6C3Fea5e28453026F96a46Fc0-1779887524769",
-    "title": "Bitcoin Up or Down - December 18, 11:25PM-11:30PM ET",
-    "slug": "btc-updown-5m-1797654300",
-    "outcome": "Up",
-    "asset": "757810857468871148760137479331664822967869185207770269956628041625338118144",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc4c40ff9bf2ee307841b894d4aa4b0687223546d17dd8519840d32483769bd97",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf62777ed143d57d22d5b2b78f21180508dd6eb8cbb97f1db84502e6bba3941cb:757810857468871148760137479331664822967869185207770269956628041625338118144:SELL",
     "time": 1797654325333,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x13901c527ee0df1021044dd9d5cea0a68a57519e643368e6f2fc383250a7c34c",
     "reason": "settles 2028-07-01, more than 14 days out"
+  },
+  {
+    "id": "0x4beb9381433b1d41d0d2b74d37cf745dfa01f892fe3ff0b3bc05022c926be7c0:789092958341996287378604087857850047506619911516005217423748899485255729152:BUY",
+    "time": 1797662687117,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the DFM Real Estate Index hit 18,000 in 2027?",
+    "slug": "will-the-dfm-real-estate-index-hit-18000-in-2027",
+    "outcome": "Yes",
+    "asset": "789092958341996287378604087857850047506619911516005217423748899485255729152",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4beb9381433b1d41d0d2b74d37cf745dfa01f892fe3ff0b3bc05022c926be7c0",
+    "reason": "settles 2028-01-01, more than 14 days out"
   }
 ]
