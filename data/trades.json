@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xb60fc4f3e0b7181ba758129fe0ed0c56c53da6f66139dfd2b21aac88781e63c0:483730139621408971705164762581777002007347924369400372190233498402275983361:BUY",
-    "time": 1797687511547,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
-    "traderName": "fantasy7788",
-    "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
-    "slug": "cs2-b8-hotu-2026-12-19",
-    "outcome": "HOTU",
-    "asset": "483730139621408971705164762581777002007347924369400372190233498402275983361",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb60fc4f3e0b7181ba758129fe0ed0c56c53da6f66139dfd2b21aac88781e63c0",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x8d570c6ff1ff45bc2afe6e43160c17e084ad3c5dc80b41f0ac6fb91414021bb1:483730139621408971705164762581777002007347924369400372190233498402275983361:BUY",
     "time": 1797687511550,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x0baabe84e9cd542e18d321da792969862e620869aa50bbd58d299f9a045d4782",
     "reason": "not enough cash ($0.01) for $15.65"
+  },
+  {
+    "id": "0x4937e2c908f540a9a9811cc1ca27037f431c1aa6ba8fdadf25d1d5e1d484d760:918032195363338567921974452582014188270335212464016458121920100896803389440:BUY",
+    "time": 1797693160872,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
+    "traderName": "Mentallyillgambld",
+    "title": "Will Manchester City FC win on 2026-12-19?",
+    "slug": "epl-mac-hul-2026-12-19-mac",
+    "outcome": "Yes",
+    "asset": "918032195363338567921974452582014188270335212464016458121920100896803389440",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4937e2c908f540a9a9811cc1ca27037f431c1aa6ba8fdadf25d1d5e1d484d760",
+    "reason": "not enough cash ($0.01) for $8.68"
   }
 ]

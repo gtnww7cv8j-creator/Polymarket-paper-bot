@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 15:12:29 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 15:13:30 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $156.50 | **$56.50** | $0.01 | $55.55 | 31 | 7 / 9 |
+| $156.26 | **$56.26** | $0.01 | $55.55 | 31 | 7 / 9 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 19 Dec 2026 15:12:29 GMT · paper money only_
 | Russia x Ukraine prisoner exchange by December 31, 2026? | Yes | $18.22 | $19.76 | xtxpleasecallme |
 | Will Anthropic’s market capitalization be between $1.25T and $1.50T at the end of December 2026? | Yes | $16.47 | $15.71 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $15.01 | $14.57 | xtxpleasecallme |
-| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $6.43 | xtxpleasecallme |
+| Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be between 450m and 500m? | No | $12.88 | $6.42 | xtxpleasecallme |
 | Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? | Yes | $10.02 | $8.64 | xtxpleasecallme |
 | Will Trump meet with Dario Amodei by December 31, 2026? | Yes | $7.34 | $13.61 | xtxpleasecallme |
 | Will "Avengers: Doomsday" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $5.67 | $0.47 | xtxpleasecallme |
@@ -22,11 +22,11 @@ _Updated Sat, 19 Dec 2026 15:12:29 GMT · paper money only_
 | Will Shang-Chi die in Avengers: Doomsday? | Yes | $4.25 | $2.51 | xtxpleasecallme |
 | Will "Dune: Part Three" + "Avengers: Doomsday" Combined Opening Weekend Box Office be less than 400m? | No | $3.47 | $3.85 | xtxpleasecallme |
 | Will 1500+ ships transit the Malacca Strait week of December 14? | No | $3.30 | $2.06 | xtxpleasecallme |
-| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.82 | xtxpleasecallme |
+| Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%? | Yes | $2.59 | $3.63 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%? | Yes | $2.47 | $2.40 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 80 on the Rotten Tomatoes Popcornmeter? | No | $2.13 | $0.02 | xtxpleasecallme |
 | Will Spider-Man die in Avengers: Doomsday? | Yes | $1.50 | $0.72 | xtxpleasecallme |
-| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $0.99 | xtxpleasecallme |
+| Will the Fear & Greed Index be between 45 and 55 on December 18? | Yes | $1.38 | $0.96 | xtxpleasecallme |
 | Will the Fear & Greed Index be between 25 and 34 on December 18? | Yes | $1.31 | $0.55 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be less than 30%? | Yes | $1.09 | $0.44 | xtxpleasecallme |
 | Will voter turnout in the first round of the 2026 Serbia presidential election be 50-55%? | Yes | $1.08 | $1.23 | xtxpleasecallme |
