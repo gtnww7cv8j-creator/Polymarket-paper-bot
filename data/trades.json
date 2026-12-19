@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xa3f6c289669911c5a82c96d0db6cf27830d6e9cfc17e49b62c32ee2802897dab:85497076524642383629534976200435443780684864932219506535413178556172263076592:BUY",
-    "time": 1797656426408,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Spider-Man: Brand New Day have the 2nd best domestic opening weekend in 2026?",
-    "slug": "will-spider-man-brand-new-day-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944209",
-    "outcome": "Yes",
-    "asset": "85497076524642383629534976200435443780684864932219506535413178556172263076592",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa3f6c289669911c5a82c96d0db6cf27830d6e9cfc17e49b62c32ee2802897dab",
-    "reason": "not enough cash ($0.01) for $4.06"
-  },
-  {
     "id": "0x25e5b272292088a1385f9594cb6ebdcff08734a4432d175158b7bf403ca7266a:111069693345647925035516534904021398533270427293741429791845821873001425767085:BUY",
     "time": 1797656426430,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xfbb8fc410abfe4e8b5c30f1ef0a859be08e42f2cc26ea8de6988337c6abe7eb8",
     "reason": "not enough cash ($0.01) for $16.53"
+  },
+  {
+    "id": "0xcb6ec1a0502480bcffe4629c083f445ef19b780cf8aafde95cd7c2a6548d1a1a:37573228338665283688604106386288247955339098122616134537282110500293411203970:BUY",
+    "time": 1797666399106,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+    "outcome": "Yes",
+    "asset": "37573228338665283688604106386288247955339098122616134537282110500293411203970",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcb6ec1a0502480bcffe4629c083f445ef19b780cf8aafde95cd7c2a6548d1a1a",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
