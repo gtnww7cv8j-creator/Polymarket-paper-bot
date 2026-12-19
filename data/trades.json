@@ -466,5 +466,41 @@
     "pnl": null,
     "sourceTx": "0xa262f05715cfc7e27c7db22f56a16e1c203fb131eb92a0d48a87a5dfe4e77478",
     "reason": "trader bet $26 vs usual $21 (1.3x)"
+  },
+  {
+    "id": "0xf24b81913d707c26a4e43e2d1ccc0ef81ff94a1af073949e06857f5884a650ed:572516258596586298940358909900806626130885536534802946653526591195685322753:BUY",
+    "time": 1797715911958,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Seahawks (-9.5)",
+    "slug": "nfl-sea-phi-2026-12-19-spread-away-9pt5",
+    "outcome": "Eagles",
+    "asset": "572516258596586298940358909900806626130885536534802946653526591195685322753",
+    "price": 0.425,
+    "shares": 25.9294,
+    "usd": 11.02,
+    "pnl": null,
+    "sourceTx": "0xf24b81913d707c26a4e43e2d1ccc0ef81ff94a1af073949e06857f5884a650ed",
+    "reason": "trader bet $40 vs usual $18 (2.2x)"
+  },
+  {
+    "id": "0x09e3c33ae0fa66ac4ec4855bdd8ae6469b521de4ab92efca7baafef53eb35716:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
+    "time": 1797715912437,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Miami (FL) (-7.5)",
+    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
+    "outcome": "Miami (FL)",
+    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
+    "price": 0.525,
+    "shares": 5.0095,
+    "usd": 2.63,
+    "pnl": null,
+    "sourceTx": "0x09e3c33ae0fa66ac4ec4855bdd8ae6469b521de4ab92efca7baafef53eb35716",
+    "reason": "trader bet $11 vs usual $21 (0.5x)"
   }
 ]
