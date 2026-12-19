@@ -1119,24 +1119,6 @@
     "reason": "trader bet $1 vs usual $3 (0.3x)"
   },
   {
-    "id": "0x6d0c884d1b4d4ffd00820f29a8c865cf8d3fc462260f0d28ce5bd7901454ed18:1232892713778641247352734556420875154634432019236607296794444799217238016257:BUY",
-    "time": 1797654095773,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Woking FC vs. Eastleigh FC: Draw at halftime?",
-    "slug": "enl-wok-eas-2026-12-19-halftime-result-draw",
-    "outcome": "No",
-    "asset": "1232892713778641247352734556420875154634432019236607296794444799217238016257",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d0c884d1b4d4ffd00820f29a8c865cf8d3fc462260f0d28ce5bd7901454ed18",
-    "reason": "not enough cash ($1.01) for $22.09"
-  },
-  {
     "id": "0x58c9c15418e3f1f19bf9e8c59d61c2e0c45f7781254df1b6d667ad52f297e0f0:71988146703560358454407015187989878440015342553715453575945080003659981751041:BUY",
     "time": 1797654095907,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x6b2b710ed2c516c965a34f56862de4f168fee62d4c12c29d7a381a1fb5b4697d",
     "reason": "not enough cash ($0.01) for $16.19"
+  },
+  {
+    "id": "0x60f9a1fd2e6af8aefb797f9c53df6778c7ffc3b1ea4470642fa55c8400d40719:52418846392643941990171285343014799331181127681659196552739026391031317493122:BUY",
+    "time": 1797658678959,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant by June 30, 2027?",
+    "slug": "taylor-swift-pregnant-by-june-30-2027",
+    "outcome": "No",
+    "asset": "52418846392643941990171285343014799331181127681659196552739026391031317493122",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x60f9a1fd2e6af8aefb797f9c53df6778c7ffc3b1ea4470642fa55c8400d40719",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
