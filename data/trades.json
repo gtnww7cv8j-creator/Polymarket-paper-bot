@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xcff6d5e8c27462f7fb4b8dd749dfe1f35e2437478fa65e295976e13c5e2eab5e:1318346670610652747417344723802282054205055281335447381736357962831483634176:BUY",
-    "time": 1797677312664,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Reserve Bank of Australia make no change to the cash rate target at the May meeting?",
-    "slug": "will-the-reserve-bank-of-australia-make-no-change-to-the-cash-rate-target-at-the-may-2027-meeting",
-    "outcome": "Yes",
-    "asset": "1318346670610652747417344723802282054205055281335447381736357962831483634176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcff6d5e8c27462f7fb4b8dd749dfe1f35e2437478fa65e295976e13c5e2eab5e",
-    "reason": "settles 2027-05-04, more than 14 days out"
-  },
-  {
     "id": "0xc7133e4ad57fc4950c39e6be84ec4c63c11d66eef0e978c0b6b67f4ad31be52f:735190538201166907716144772136564468589144474529735445222396598215143063553:BUY",
     "time": 1797677347774,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xe893f853ca9a731ecc344c172835395409abd4ce0bae18695f8ba63bf12135a2",
     "reason": "settles 2027-04-18, more than 14 days out"
+  },
+  {
+    "id": "0x44899e54cb19f2b94c85210aade6e52a674681fb9cfd118fa4b7de30ca970fdd:87248097993899637431796645283471597567823139363911646085934986230494936953521:BUY",
+    "time": 1797687334592,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be at least 3.0%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-at-least-3pt0",
+    "outcome": "Yes",
+    "asset": "87248097993899637431796645283471597567823139363911646085934986230494936953521",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x44899e54cb19f2b94c85210aade6e52a674681fb9cfd118fa4b7de30ca970fdd",
+    "reason": "settles 2027-02-01, more than 14 days out"
   }
 ]
