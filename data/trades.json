@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0xdebc087b7fc3e100b008996c5b17055142469206ac0ee2d23125f4b3c5a05e11:1058638923119963642036893719420845682327860043359153126265181704006701941505:BUY",
-    "time": 1797662499526,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ryan Mears win the 2027 Indianapolis mayoral election?",
-    "slug": "will-ryan-mears-win-the-2027-indianapolis-mayoral-election",
-    "outcome": "No",
-    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdebc087b7fc3e100b008996c5b17055142469206ac0ee2d23125f4b3c5a05e11",
-    "reason": "settles 2027-11-03, more than 14 days out"
-  },
-  {
     "id": "0xb759640bf48e3679c0f5481e4586ee6212f1cb81325f3b4c999635c48fea5ae8:22234624520033293165503408622118524615311059814571862110631706681007632130666:BUY",
     "time": 1797662574497,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x47f6e86bb57a29ac0e9385e9ad25bc568cefc59ccd22389332ac2daa846546b8",
     "reason": "not enough cash ($0.01) for $3.99"
+  },
+  {
+    "id": "0xaee21e4bf715b53d18c07014b963dd9c10e8f18acd2d83d032a80f1acc761521:106211812343654421206302213008885542790922407129014830661366097050497608623840:BUY",
+    "time": 1797672514337,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Cuba military clash in 2026?",
+    "slug": "us-x-cuba-military-clash-in-2026",
+    "outcome": "Yes",
+    "asset": "106211812343654421206302213008885542790922407129014830661366097050497608623840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaee21e4bf715b53d18c07014b963dd9c10e8f18acd2d83d032a80f1acc761521",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
