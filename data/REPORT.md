@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Sat, 19 Dec 2026 22:02:43 GMT · paper money only_
+_Updated Sat, 19 Dec 2026 22:03:45 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $165.48 | **$0.48** | $0.22 | -$1.00 | 5 | 0 / 1 |
+| $167.12 | **$2.12** | $3.88 | -$0.29 | 4 | 1 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $84.18 | $84.18 | sinasinner |
-| Spread: Seahawks (-9.5) | Eagles | $69.46 | $69.46 | VirIntrepidus |
+| Spread: Seahawks (-9.5) | Eagles | $69.46 | $71.09 | VirIntrepidus |
 | Spread: Seahawks (-13.5) | Seahawks | $5.00 | $5.00 | VirIntrepidus |
-| AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 | $3.66 | skk1ch |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $2.96 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-19 22:03 | SETTLED | AS Roma vs. Juventus FC: O/U 3.5 | Under | $3.66 | $0.71 | market resolved: won |
 | 12-19 22:02 | SETTLED | AS Roma vs. Juventus FC: Juventus FC O/U 3.5 | Over | $0.00 | -$1.00 | market resolved: lost |
 | 12-19 21:36 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $14 (0.1x) |
 | 12-19 21:35 | BUY | Spread: Seahawks (-9.5) | Eagles | $4.77 |  | trader bet $14 vs usual $15 (1.0x) |
