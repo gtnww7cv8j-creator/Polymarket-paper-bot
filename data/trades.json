@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x960e6006dbd9b01e5287da66a2e5c535150fc3d21abcb91e031a3883010b5be7:52418846392643941990171285343014799331181127681659196552739026391031317493122:BUY",
-    "time": 1797664638566,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Taylor Swift pregnant by June 30, 2027?",
-    "slug": "taylor-swift-pregnant-by-june-30-2027",
-    "outcome": "No",
-    "asset": "52418846392643941990171285343014799331181127681659196552739026391031317493122",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x960e6006dbd9b01e5287da66a2e5c535150fc3d21abcb91e031a3883010b5be7",
-    "reason": "settles 2027-07-01, more than 14 days out"
-  },
-  {
     "id": "0x962ba1cac3b6452b02c82a41ae9e4d6fa82d51f93b31b9cc0a3fd0d2a314db58:1285298413122936994132689397631341085525925907197333084754221729250996651008:BUY",
     "time": 1797664638855,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0xf63365e727a450024a2f9d4536f97f9fe354fd40819294c826d0f791d447eea7",
     "reason": "not enough cash ($0.01) for $10.14"
+  },
+  {
+    "id": "0x8242186ec53eb76e43030d880a4d306be5ec9c324430498e9ff4035235d3cc17:103059081193400565973154023693597373412456518629498268257916162052743274726169:BUY",
+    "time": 1797674995764,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 450000 and 475000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-450k-to-475k",
+    "outcome": "Yes",
+    "asset": "103059081193400565973154023693597373412456518629498268257916162052743274726169",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8242186ec53eb76e43030d880a4d306be5ec9c324430498e9ff4035235d3cc17",
+    "reason": "settles 2027-03-01, more than 14 days out"
   }
 ]
