@@ -1188,24 +1188,6 @@
     "reason": "trader bet $1 vs usual $7 (0.1x)"
   },
   {
-    "id": "0x40e697360b765696ccc785b31f63ef4fac2e37126416d6d5b4e9ceff37bc8da3:86880974282670664602657023453242190518945927621333673532066513078314064122760:BUY",
-    "time": 1797667112260,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
-    "slug": "how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
-    "outcome": "Yes",
-    "asset": "86880974282670664602657023453242190518945927621333673532066513078314064122760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x40e697360b765696ccc785b31f63ef4fac2e37126416d6d5b4e9ceff37bc8da3",
-    "reason": "not enough cash ($0.01) for $16.14"
-  },
-  {
     "id": "0x3f7e02efe4d6fac6857c4be8a19df790c0cc65cfd3f8b564442c4c4b05bf2442:83201787050308502410742445171790395744733929910744203384994153939355662570847:BUY",
     "time": 1797667187007,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x5479f0f3fa43eaffe50689bbf9feddb76d8136cae1781be770d2d4c2fdd63582",
     "reason": "not enough cash ($0.01) for $13.44"
+  },
+  {
+    "id": "0x6a6da714df7b58123bb398c17a06f4bc6a55f910eec5fc0b66792b9ee30a8ad4:1058182859729531968974213657718213865746823243479651356424303970339981886976:BUY",
+    "time": 1797676541417,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get 25 million or more views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-25-million-or-more-views-on-day-1-20261218",
+    "outcome": "Yes",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981886976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6a6da714df7b58123bb398c17a06f4bc6a55f910eec5fc0b66792b9ee30a8ad4",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
