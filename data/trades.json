@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xf9c242533f594d1db57332cee59cf9b07f5fd42b64b0cab7aed7df6c4aa8f40b:1051831794099681891775782931218741168541275250261848158344054726994367087360:BUY",
-    "time": 1797648088242,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.5% and -0.3%?",
-    "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt5-and-negative-0pt3",
-    "outcome": "Yes",
-    "asset": "1051831794099681891775782931218741168541275250261848158344054726994367087360",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf9c242533f594d1db57332cee59cf9b07f5fd42b64b0cab7aed7df6c4aa8f40b",
-    "reason": "settles 2027-03-02, more than 14 days out"
-  },
-  {
     "id": "0x51009935b46cf90fff62433cdfd65acfc0149be390d6655284bef0da258debb9:1051831794099681891775782931218741168541275250261848158344054726994367087360:BUY",
     "time": 1797648088245,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x66328e16fe48e8e71076ceade663c6299fc06be2b24a12f1fa4c7579526c48f8",
     "reason": "settles 2027-01-20, more than 14 days out"
+  },
+  {
+    "id": "0xbd5ff3ba892729b5884b7ecaa7c3da2296a00c198cad62c943eb7b1e9c2fa307:3873809357963238433447542907796505232883314934955299275733610547091292406092:BUY",
+    "time": 1797655373490,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"I Play Rocky\" be nominated for Best Picture at the 99th Academy Awards?",
+    "slug": "will-i-play-rocky-be-nominated-for-best-picture-at-the-99th-academy-awards",
+    "outcome": "Yes",
+    "asset": "3873809357963238433447542907796505232883314934955299275733610547091292406092",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd5ff3ba892729b5884b7ecaa7c3da2296a00c198cad62c943eb7b1e9c2fa307",
+    "reason": "settles 2027-03-15, more than 14 days out"
   }
 ]
