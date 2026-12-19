@@ -905,24 +905,6 @@
     "reason": "trader bet $0 vs usual $6 (0.1x)"
   },
   {
-    "id": "0xfa9ba3e4e7ea6c9aeb6da26b2a451d2a76f62aa6199c9392323775c2125dc47a:883240801456168150845094190793384354424994010631120450556078847083935694849:SELL",
-    "time": 1797648803034,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
-    "traderName": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
-    "title": "Bitcoin Up or Down - December 18, 9:50PM-9:55PM ET",
-    "slug": "btc-updown-5m-1797648600",
-    "outcome": "Down",
-    "asset": "883240801456168150845094190793384354424994010631120450556078847083935694849",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfa9ba3e4e7ea6c9aeb6da26b2a451d2a76f62aa6199c9392323775c2125dc47a",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf798a0514d921b9d88dfe11d7e44ec41d682db589f047778ff20015d6e5e12bf:883240801456168150845094190793384354424994010631120450556078847083935694849:SELL",
     "time": 1797648803182,
     "status": "SKIPPED",
@@ -6586,5 +6568,23 @@
     "pnl": null,
     "sourceTx": "0x743d5a4503f6a03b427fc166499414c82e7e11de0224cf607dc046042ac41654",
     "reason": "not enough cash ($0.01) for $8.38"
+  },
+  {
+    "id": "0x8136f30067ab27a947946202a5ca48bd4cb8c5c53d4a48853e14d7e73dd719eb:3006591124667745142442773101368760932788798442428420621639746164979063858142:BUY",
+    "time": 1797656199782,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MegaETH hit $0.10 by June 30, 2027?",
+    "slug": "will-megaeth-hit-0pt10-by-june-30-2027",
+    "outcome": "No",
+    "asset": "3006591124667745142442773101368760932788798442428420621639746164979063858142",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8136f30067ab27a947946202a5ca48bd4cb8c5c53d4a48853e14d7e73dd719eb",
+    "reason": "settles 2027-07-01, more than 14 days out"
   }
 ]
