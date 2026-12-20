@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x68d453d33d6ba0b4891a064495d9dd7667171df94a31ef1979c467ebe421e877:1355495401336334324455692907617356255381970389950585999023724864598815277824:BUY",
-    "time": 1797754164684,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Spencer Pratt be the 2028 Republican nominee for Senate in South Dakota?",
-    "slug": "will-spencer-pratt-be-the-2028-republican-nominee-for-senate-in-south-dakota",
-    "outcome": "Yes",
-    "asset": "1355495401336334324455692907617356255381970389950585999023724864598815277824",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x68d453d33d6ba0b4891a064495d9dd7667171df94a31ef1979c467ebe421e877",
-    "reason": "settles 2028-06-07, more than 2 days out"
-  },
-  {
     "id": "0x970be364cbed6f2e797204913034d31e5cd741dfa4efe9e95fe949053670966b:3877305837578677820422333272550564582154994557292151445221564100774755470164:BUY",
     "time": 1797754164688,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x7fda9f6ca6a8ba90f242cc9d1d830ad9bb9b0fc117c8737525fcdf50c2e1bb82",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x61d05d64b2dda548df5bdfb8c007466c274e8c0b0dd0e994968e9f60b0c43263:492773911993051897737898106370786323402589713801389300096332398903016030209:BUY",
+    "time": 1797762865398,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Shandong Hi-Speed Kirin (-16.5)",
+    "slug": "bkcba-sha2-she-2026-12-20-spread-home-16pt5",
+    "outcome": "Shenzhen Leopards",
+    "asset": "492773911993051897737898106370786323402589713801389300096332398903016030209",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x61d05d64b2dda548df5bdfb8c007466c274e8c0b0dd0e994968e9f60b0c43263",
+    "reason": "not enough cash ($0.61) for $6.29"
   }
 ]
