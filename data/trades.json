@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x5079387781ae9a42002755f134c660023e79a0efc5a460efb8aa48c6ddb9dd91:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
-    "time": 1797792954071,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 3 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
-    "outcome": "No",
-    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5079387781ae9a42002755f134c660023e79a0efc5a460efb8aa48c6ddb9dd91",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xad5fe643120054ec0dc8270556c454f04ca5e031216fcb45d59010cac7ecc5df:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
     "time": 1797792989880,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x37c6c61f615ad8d935b25491012ad2d53c17528322fe9db5909e5ea3833ea0ea",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x666ae10422346581a96e1ae74aadd6fb37fc0017136bb0adc5e4e3bb4845c7db:21922429189864867174789783915294757522610408883292739393157172482280534008287:BUY",
+    "time": 1797796891786,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "U.S. enacts Protect College Sports Act before 2027?",
+    "slug": "uptspt-enacts-protect-college-sports-act-before-2027",
+    "outcome": "Yes",
+    "asset": "21922429189864867174789783915294757522610408883292739393157172482280534008287",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x666ae10422346581a96e1ae74aadd6fb37fc0017136bb0adc5e4e3bb4845c7db",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
