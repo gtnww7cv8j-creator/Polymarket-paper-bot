@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xc170d81f0c75069339e26b394708fa0efc86fa008a31d3d675e0bc4f1f3e79b1:941032606854595164623617757007244949109049006569395695116056899358163992833:BUY",
-    "time": 1797801321432,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will Atalanta BC vs. SSC Napoli end in a draw?",
-    "slug": "sea-ata-nap-2026-12-20-draw",
-    "outcome": "No",
-    "asset": "941032606854595164623617757007244949109049006569395695116056899358163992833",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc170d81f0c75069339e26b394708fa0efc86fa008a31d3d675e0bc4f1f3e79b1",
-    "reason": "not enough cash ($0.49) for $1.67"
-  },
-  {
     "id": "0x8b0243454cb3abc28e8a3dfb2ae718b4bfdb90ae387008db4c2943336bc21e0a:941032606854595164623617757007244949109049006569395695116056899358163992833:BUY",
     "time": 1797801321436,
     "status": "SKIPPED",
@@ -6734,5 +6716,23 @@
     "pnl": null,
     "sourceTx": "0x3fb0a6b0865222a54527c551fd563b61a0a476fd38276ca4cf61c767ec52ec32",
     "reason": "not enough cash ($0.60) for $1"
+  },
+  {
+    "id": "0x87af9f68fe2d56b16b8efef53fa6de7b0b5b3a125a4ea325b95909a347425534:785081004519595191627578998821534796848292524900800415155414343105745256448:BUY",
+    "time": 1797806797334,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+    "traderName": "Robloxlegend2008",
+    "title": "Jazz vs. Cavaliers: O/U 241.5",
+    "slug": "nba-uta-cle-2026-12-20-total-241pt5",
+    "outcome": "Over",
+    "asset": "785081004519595191627578998821534796848292524900800415155414343105745256448",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x87af9f68fe2d56b16b8efef53fa6de7b0b5b3a125a4ea325b95909a347425534",
+    "reason": "not enough cash ($0.60) for $6.41"
   }
 ]
