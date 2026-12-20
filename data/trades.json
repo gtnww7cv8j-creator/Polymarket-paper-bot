@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb1540de65246035a87cea34e34158c4ec3baabe2531b4663a644d7cd6f7bdcc9:1343682206965047058727021154822193045632021220663122641302591132092275361536:BUY",
-    "time": 1797749550245,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $375M and $400M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-375m-and-400m-by-january-31",
-    "outcome": "Yes",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275361536",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb1540de65246035a87cea34e34158c4ec3baabe2531b4663a644d7cd6f7bdcc9",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xbaaddce42873458856b4780c6d9b23e9e53563e2863f88555e7e2a18af6557aa:1343682206965047058727021154822193045632021220663122641302591132092275360000:BUY",
     "time": 1797749550262,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xce573c7eea42035427fe1bb9525f879f091918e5e9e359e6fdcb258923970cc4",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xc4b8de5f2fce433b368eb9a4ef94692f1f4aefe1b826a34dac18f157bc00b625:84508516994297241911682690418747908793302393026465137868931658014066128421823:BUY",
+    "time": 1797759324125,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index hit $4.00 (LOW) by December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-hit-4pt00-low-by-december-31-2026-20260709171105509",
+    "outcome": "No",
+    "asset": "84508516994297241911682690418747908793302393026465137868931658014066128421823",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc4b8de5f2fce433b368eb9a4ef94692f1f4aefe1b826a34dac18f157bc00b625",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
