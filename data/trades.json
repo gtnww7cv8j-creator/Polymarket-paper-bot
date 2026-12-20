@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x28a9fdc634b987107700f21238c2fa3d1f5d65e6758277ec649d1632de81f549:716725899053151904620862733546389768027961865679974481677634977572411408384:BUY",
-    "time": 1797755591485,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Another Frontier Math Problem Solved by December 31, 2026?",
-    "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
-    "outcome": "Yes",
-    "asset": "716725899053151904620862733546389768027961865679974481677634977572411408384",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x28a9fdc634b987107700f21238c2fa3d1f5d65e6758277ec649d1632de81f549",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8d5b6791790a7660f192c21afe849ba634b0292088a307a48581627e9944f0b8:30112600609015126814702153958090905007709977159491177946053361510417097518611:BUY",
     "time": 1797755623398,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xd4023a83533ccf753fe29d3f648ab7623940bd781eda0fa7412800be9d394c4a",
     "reason": "not enough cash ($0.61) for $6.22"
+  },
+  {
+    "id": "0x58acba7daaa38b314f4e5511e6d4eca25128bf10e67f0c4589c6565a2bd19877:32293446459884657896838858910784228175189928179903744319201950740155723771305:BUY",
+    "time": 1797764359130,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mexico GDP growth in Q4 2026 be between 2.0% and 2.5%?",
+    "slug": "will-mexico-gdp-growth-in-q4-2026-be-between-2pt0-and-2pt5",
+    "outcome": "Yes",
+    "asset": "32293446459884657896838858910784228175189928179903744319201950740155723771305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x58acba7daaa38b314f4e5511e6d4eca25128bf10e67f0c4589c6565a2bd19877",
+    "reason": "settles 2027-01-29, more than 2 days out"
   }
 ]
