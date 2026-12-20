@@ -734,24 +734,6 @@
     "reason": "trader bet $1 vs usual $2 (0.5x)"
   },
   {
-    "id": "0x32e68419211af0461b36784b28ffa4391cee5a4dc177daa13ef0c6d17c06b4ec:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
-    "time": 1797731004467,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 3 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
-    "outcome": "No",
-    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x32e68419211af0461b36784b28ffa4391cee5a4dc177daa13ef0c6d17c06b4ec",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xd72a9ed6f8574ad179e41da50741bc1ee9eab41c5f6f189c55dfd5713682ab56:1188798982240256167316615911513322384572489881331520905506605811080810725888:BUY",
     "time": 1797731004593,
     "status": "FILLED",
@@ -804,24 +786,6 @@
     "pnl": null,
     "sourceTx": "0x421e8ece87db5eef914ef08aeb7f2f22c07f9a7d775fb681c751efdc31b502d1",
     "reason": "trader bet $3 vs usual $4 (0.8x)"
-  },
-  {
-    "id": "0xe785badcf0de2b28041c61983eac2cf395eca58480ed3b0f61db76102d82131f:715860287340135612142656138746832979750590139378649111182387546525569908737:BUY",
-    "time": 1797731037198,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Óscar Pérez-Oliva Fraga leave Cuba by June 30, 2027?",
-    "slug": "will-oscar-perez-oliva-fraga-leave-cuba-by-june-30-2027",
-    "outcome": "No",
-    "asset": "715860287340135612142656138746832979750590139378649111182387546525569908737",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe785badcf0de2b28041c61983eac2cf395eca58480ed3b0f61db76102d82131f",
-    "reason": "settles 2027-07-01, more than 2 days out"
   },
   {
     "id": "0x7757ab1cd408310a4a54e122f6305bf00cf4deb85edb9824960b2cc59dc32fbb:30112600609015126814702153958090905007709977159491177946053361510417097518611:BUY",
@@ -6526,5 +6490,41 @@
     "pnl": null,
     "sourceTx": "0xd3e01384b7a2db0435583b22cc13189606dc50fa1223db7191559ce3561f11da",
     "reason": "settles 2027-01-15, more than 2 days out"
+  },
+  {
+    "id": "0x79f0837746d9b654f84632e3a76920b79919214dd11d98491454e4b1de4f8577:24820972234274712310926164025774740690520427877004604605213687085835991609227:BUY",
+    "time": 1797741201482,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" score at least 41 on the Rotten Tomatoes Tomatometer?",
+    "slug": "will-avengers-doomsday-score-at-least-41-on-the-rotten-tomatoes-tomatometer",
+    "outcome": "No",
+    "asset": "24820972234274712310926164025774740690520427877004604605213687085835991609227",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x79f0837746d9b654f84632e3a76920b79919214dd11d98491454e4b1de4f8577",
+    "reason": "not enough cash ($0.61) for $8.92"
+  },
+  {
+    "id": "0x987ae9eee92a8b00e0745bfa5eaab71570d7aa0a853fa82a68a80f29079ce23f:24820972234274712310926164025774740690520427877004604605213687085835991609227:BUY",
+    "time": 1797741201492,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" score at least 41 on the Rotten Tomatoes Tomatometer?",
+    "slug": "will-avengers-doomsday-score-at-least-41-on-the-rotten-tomatoes-tomatometer",
+    "outcome": "No",
+    "asset": "24820972234274712310926164025774740690520427877004604605213687085835991609227",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x987ae9eee92a8b00e0745bfa5eaab71570d7aa0a853fa82a68a80f29079ce23f",
+    "reason": "not enough cash ($0.61) for $8.92"
   }
 ]
