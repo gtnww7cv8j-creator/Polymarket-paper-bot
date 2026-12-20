@@ -627,24 +627,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0f62816190a47a1d0723ec53fd9b1b66a83b8239fbd81d7e0c6983c818073073:77382165368967948826624675302773039341261185197693102431189628690399531333888:BUY",
-    "time": 1797729740805,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
-    "slug": "will-li-qiang-be-the-next-general-secretary-of-the-chinese-communist-party",
-    "outcome": "Yes",
-    "asset": "77382165368967948826624675302773039341261185197693102431189628690399531333888",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f62816190a47a1d0723ec53fd9b1b66a83b8239fbd81d7e0c6983c818073073",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa2bfbd468c54730eff69041fd74c7801352a381213070c8640994f1f977492b6:77382165368967948826624675302773039341261185197693102431189628690399531333888:BUY",
     "time": 1797729740808,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0x103690f537c76f8e867d4d14263fc780671aedb8f234b5269fc6b0c9c3e3bb1b",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x54e2667ad4dd864fa468509011204c9a48864490d0a19e5485444ead1cf555f7:499376056325811077048908584895653988872628738377586168677350173646637760513:BUY",
+    "time": 1797739776043,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Suns vs. Grizzlies: O/U 222.5",
+    "slug": "nba-phx-mem-2026-12-20-total-222pt5",
+    "outcome": "Under",
+    "asset": "499376056325811077048908584895653988872628738377586168677350173646637760513",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x54e2667ad4dd864fa468509011204c9a48864490d0a19e5485444ead1cf555f7",
+    "reason": "not enough cash ($0.61) for $10.22"
   }
 ]
