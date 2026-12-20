@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 04:55:57 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 04:56:58 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $101.95 | **-$63.05** | $0.61 | $94.70 | 12 | 4 / 2 |
+| $106.54 | **-$58.46** | $0.61 | $94.70 | 12 | 4 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $45.66 | sinasinner |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $50.20 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $0.04 | 0x4bff30af |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $0.02 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
@@ -21,7 +21,7 @@ _Updated Sun, 20 Dec 2026 04:55:57 GMT · paper money only_
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.01 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $0.41 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $0.45 | xtxpleasecallme |
 
 ## Latest trades
 
