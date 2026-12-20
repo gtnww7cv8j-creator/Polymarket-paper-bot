@@ -895,24 +895,6 @@
     "reason": "trader bet $3 vs usual $43 (0.1x)"
   },
   {
-    "id": "0x81d7cc995288f063ae04e661ddda21b57b11622db7c17625dd1e3936cea1c793:83904617748987077445826053174824297828613093491674757041932411865009345410752:BUY",
-    "time": 1797732550604,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Teyonah Parris as Monica Rambeau?",
-    "slug": "teyonah-parris-as-monica-rambeau",
-    "outcome": "No",
-    "asset": "83904617748987077445826053174824297828613093491674757041932411865009345410752",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x81d7cc995288f063ae04e661ddda21b57b11622db7c17625dd1e3936cea1c793",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x9f4e89947361977e6ddee39a700834222710d6bc0dee7035af220bf425d0e30c:23420206783821751040363387574875268983060880616967208850047573023773868801783:BUY",
     "time": 1797732550608,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0x53badf5f2d66b55f2896cb1417d40cb58d3da40c0adc75511ae0e45e577020ca",
     "reason": "not enough cash ($0.61) for $5.53"
+  },
+  {
+    "id": "0x1ea6bb18fa8ef046a9b0982f0643e8c54b5bca6ce53e3b43c42f82e5e1a87f60:1020327638066862699460771438302361250801077989288497977699301991217297884160:BUY",
+    "time": 1797742668596,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump's approval rating be between 38.0 and 38.4 on December 25, 2026?",
+    "slug": "will-trumps-approval-rating-be-between-38pt0-and-38pt4-on-december-25-2026",
+    "outcome": "Yes",
+    "asset": "1020327638066862699460771438302361250801077989288497977699301991217297884160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1ea6bb18fa8ef046a9b0982f0643e8c54b5bca6ce53e3b43c42f82e5e1a87f60",
+    "reason": "settles 2026-12-26, more than 2 days out"
   }
 ]
