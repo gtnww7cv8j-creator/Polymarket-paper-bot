@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xa903492dc3adfa2cfee1ab07a347bfe48a7348d7135397ee440df9d840b6dc74:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728253845,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa903492dc3adfa2cfee1ab07a347bfe48a7348d7135397ee440df9d840b6dc74",
-    "reason": "not enough cash ($0.21) for $4.89"
-  },
-  {
     "id": "0xaa4957f9e95d3d78a1b31078c31765338e10bf45b437b42237196a7c890902e8:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728253847,
     "status": "SKIPPED",
@@ -6203,6 +6185,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x1798063455d335ef80904f204380eb653f9f0d8ccd95d4dd69850d7f8027dd56",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4a351fa59f147e8ae076eef3b0fface2e82339ea9aa11d989c98755de65e93ca:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
+    "time": 1797731235713,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI labs announce 3 Millennium solutions in 2026?",
+    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
+    "outcome": "No",
+    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4a351fa59f147e8ae076eef3b0fface2e82339ea9aa11d989c98755de65e93ca",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
