@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0699383734ff83a7f1984d3dcb54c9eb56f4fef7b49f0f002d21769a32f7eea6:114824899023332103315222013538600932688520260251168791014041399271363019758282:BUY",
-    "time": 1797750296504,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kristalina Georgieva be the next Secretary General of the United Nations?",
-    "slug": "will-kristalina-georgieva-be-the-next-secretary-general-of-the-united-nations",
-    "outcome": "Yes",
-    "asset": "114824899023332103315222013538600932688520260251168791014041399271363019758282",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0699383734ff83a7f1984d3dcb54c9eb56f4fef7b49f0f002d21769a32f7eea6",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x5c4ccca920c21a2615ce46716d1a70336b06667207303484da710de2e1cce081:647390587707632992146114667690878760520521759927502163005161792712657076225:BUY",
     "time": 1797750394933,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x23346fab5817acb9026383505eb4d1a05a446fdcc7c84ef41b0b4a58125dedef",
     "reason": "settles 2027-03-18, more than 2 days out"
+  },
+  {
+    "id": "0x8416f5a2d9a3334e46af3a9ecd3405a48f26754d6b1eb336e016bba38da4a6ec:989869172492114647890896098594640020617742799827431435481025996560537747712:BUY",
+    "time": 1797760138290,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Phantom Blade Zero\" win Game of the Year at the 2026 Steam Awards?",
+    "slug": "will-phantom-blade-zero-win-game-of-the-year-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "989869172492114647890896098594640020617742799827431435481025996560537747712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8416f5a2d9a3334e46af3a9ecd3405a48f26754d6b1eb336e016bba38da4a6ec",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
