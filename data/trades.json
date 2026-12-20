@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6222471b10ebdbad55858e67e03da7ff64dadca897f601b2cf348cbb484e7196:1044857747457224980069645448253519910286737036709493421284003276968156988672:BUY",
-    "time": 1797748181726,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kim Reynolds be the 2028 Republican nominee for Senate in Iowa?",
-    "slug": "will-kim-reynolds-be-the-2028-republican-nominee-for-senate-in-iowa",
-    "outcome": "Yes",
-    "asset": "1044857747457224980069645448253519910286737036709493421284003276968156988672",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6222471b10ebdbad55858e67e03da7ff64dadca897f601b2cf348cbb484e7196",
-    "reason": "settles 2028-06-07, more than 2 days out"
-  },
-  {
     "id": "0xb81ba103c58be7e53632a52263dcd99b93b244f18d218c876be3d885c5520157:1044857747457224980069645448253519910286737036709493421284003276968156989440:BUY",
     "time": 1797748181744,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xddaa9cb9bfa37d3d364b4acab0f654e1c01eceb3ae6ff24b2d8af954d365daf3",
     "reason": "not enough cash ($0.61) for $6.14"
+  },
+  {
+    "id": "0x47252b25534789f58d930c6de5a07aa32ef61784e744f327309ed811a805299c:44442174423255410949283280038699708627678172869731971445934228685080227158529:BUY",
+    "time": 1797758416932,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Variational launch a token by December 31, 2026?",
+    "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+    "outcome": "Yes",
+    "asset": "44442174423255410949283280038699708627678172869731971445934228685080227158529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x47252b25534789f58d930c6de5a07aa32ef61784e744f327309ed811a805299c",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
