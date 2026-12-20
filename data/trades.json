@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x01d7389091c976597d5ec7648f3d049f5283b3eaf3187a25e34333600a48abe4:102262115230237987453449161184134133676754192566164424185713585786398680729646:BUY",
-    "time": 1797789357617,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will François Hollande be on the ballot for the 2027 French presidential election?",
-    "slug": "will-franois-hollande-be-on-the-ballot-for-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "102262115230237987453449161184134133676754192566164424185713585786398680729646",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x01d7389091c976597d5ec7648f3d049f5283b3eaf3187a25e34333600a48abe4",
-    "reason": "settles 2027-04-18, more than 2 days out"
-  },
-  {
     "id": "0xffd010df77380c7d8b52a8dea331d21e1e203bead4e693fbbb1745abfa08aea3:495357180500740605679085959298151459921584603014575797520244719779754016769:BUY",
     "time": 1797789392677,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xbebf19ea3643bf6c30125d5389b5813e784ecd821f903bc8aa65335b3455fd9c",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0xbce01a4c4e8f6105a5e896cbf314db8934ca11f7e2dd5e725b72b6bbbeb4a49d:1115192445649145265023716891223197131877828880438730169566191480456368619520:BUY",
+    "time": 1797793655371,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brian Kemp be the 2028 Republican nominee for Senate in Georgia?",
+    "slug": "will-brian-kemp-be-the-2028-republican-nominee-for-senate-in-georgia",
+    "outcome": "Yes",
+    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368619520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbce01a4c4e8f6105a5e896cbf314db8934ca11f7e2dd5e725b72b6bbbeb4a49d",
+    "reason": "settles 2028-05-24, more than 2 days out"
   }
 ]
