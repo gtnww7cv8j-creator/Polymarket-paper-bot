@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x7673e9351119bdd905ca429261613b12aa1c0b7a8df5ca0e3c01290fe1358e94:577873911634240028982371456737671066885920912459386188545905602806895607809:BUY",
-    "time": 1797779128208,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Ravens vs. Steelers: O/U 38.5",
-    "slug": "nfl-bal-pit-2026-12-20-total-38pt5",
-    "outcome": "Under",
-    "asset": "577873911634240028982371456737671066885920912459386188545905602806895607809",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7673e9351119bdd905ca429261613b12aa1c0b7a8df5ca0e3c01290fe1358e94",
-    "reason": "not enough cash ($0.61) for $1"
-  },
-  {
     "id": "0x7e9f138a40ea18ad641a3100adb1231ea2636671a0b0c4f81495d52c118d15b4:459971005835359740713303797520550730043114909554618422550482237533898932225:BUY",
     "time": 1797779128213,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xf1af680fe46c8e8ce993a6b7478bf4143dcb619d545eebb9dcd5f6e3a2ad8861",
     "reason": "not enough cash ($0.61) for $4.75"
+  },
+  {
+    "id": "0x82b505a75355a3907b966869d42cc5c81897534b9c7c21545424aebccb14007b:577873911634240028982371456737671066885920912459386188545905602806895607809:BUY",
+    "time": 1797783189485,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Ravens vs. Steelers: O/U 38.5",
+    "slug": "nfl-bal-pit-2026-12-20-total-38pt5",
+    "outcome": "Under",
+    "asset": "577873911634240028982371456737671066885920912459386188545905602806895607809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x82b505a75355a3907b966869d42cc5c81897534b9c7c21545424aebccb14007b",
+    "reason": "not enough cash ($0.61) for $4.48"
   }
 ]
