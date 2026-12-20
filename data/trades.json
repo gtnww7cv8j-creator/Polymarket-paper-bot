@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x9c22ed7b3fb1cfa9ac943a85d2381a6539fb79ee7f912fc306b3217779e96580:1058182859729531968974213657718213865746823243479651356424303970339981885440:BUY",
-    "time": 1797722340342,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will MrBeast Gaming's next video get less than 15 million views on day 1?",
-    "slug": "will-mrbeast-gamings-next-video-get-less-than-15-million-views-on-day-1-20261218",
-    "outcome": "Yes",
-    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885440",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9c22ed7b3fb1cfa9ac943a85d2381a6539fb79ee7f912fc306b3217779e96580",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0xf43a830f8001949b9f32b590e845e8db1044fe6a6f67c37e52db7e2fa90c6684:1202811554601978293410890661434974277172785943998439602350242771447368908801:BUY",
     "time": 1797722340361,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xd2a8c45a0dce98c7e9b9926f7be49517f936722cc57275188aa4d1c22a48adb1",
     "reason": "not enough cash ($0.21) for $5.47"
+  },
+  {
+    "id": "0x9df212740e35cd681b86b4af4ca7dd19f602348eaa48f7c6446a0e9198d53482:710637817956622151438316420437166424139175914478526572917847383181119979520:BUY",
+    "time": 1797727024648,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
+    "traderName": "Mentallyillgambld",
+    "title": "Texas Tech vs. Miami (FL)",
+    "slug": "cfb-txtech-mia-2026-12-19",
+    "outcome": "Texas Tech",
+    "asset": "710637817956622151438316420437166424139175914478526572917847383181119979520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9df212740e35cd681b86b4af4ca7dd19f602348eaa48f7c6446a0e9198d53482",
+    "reason": "not enough cash ($0.21) for $11.48"
   }
 ]
