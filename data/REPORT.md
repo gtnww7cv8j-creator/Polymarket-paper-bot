@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:32:43 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:33:45 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $269.21 | **$104.21** | $98.46 | $88.69 | 5 | 2 / 2 |
+| $269.36 | **$104.36** | $98.46 | $88.69 | 5 | 2 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $101.24 | 0x8a260eba |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.65 | xtxpleasecallme |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.00 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Magic vs. Hawks | Hawks | $15.19 | $16.60 | Sassy-Bucket |
+| Magic vs. Hawks | Hawks | $15.19 | $16.40 | Sassy-Bucket |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.27 | xtxpleasecallme |
 
 ## Latest trades
