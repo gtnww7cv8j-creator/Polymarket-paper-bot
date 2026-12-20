@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:40:55 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:41:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $250.30 | **$85.30** | $71.16 | $88.69 | 7 | 2 / 2 |
+| $250.90 | **$85.90** | $71.16 | $88.69 | 7 | 2 / 2 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sun, 20 Dec 2026 01:40:55 GMT · paper money only_
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.00 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $24.74 | Robloxlegend2008 |
-| Magic vs. Hawks | Hawks | $15.19 | $15.99 | Sassy-Bucket |
+| Magic vs. Hawks | Hawks | $15.19 | $16.60 | Sassy-Bucket |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.27 | xtxpleasecallme |
 
