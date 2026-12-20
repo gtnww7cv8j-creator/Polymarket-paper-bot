@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 02:46:34 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 02:47:35 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $293.97 | **$128.97** | $0.24 | $89.77 | 9 | 3 / 2 |
+| $292.90 | **$127.90** | $0.24 | $89.77 | 9 | 3 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $122.99 | sinasinner |
-| Bears vs. Bills | Bears | $50.00 | $44.96 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.31 | xtxpleasecallme |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $122.15 | sinasinner |
+| Bears vs. Bills | Bears | $50.00 | $44.12 | Sassy-Bucket |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $23.96 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $26.28 | Robloxlegend2008 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $22.38 | xtxpleasecallme |
+| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.77 | Robloxlegend2008 |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $23.84 | xtxpleasecallme |
 | Magic vs. Hawks | Hawks | $15.19 | $20.11 | Sassy-Bucket |
 | Spread: Bears (-1.5) | Bears | $6.00 | $5.41 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
