@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x43b4454deb44400490676988dc56ff9af0d7c8f6b6587ea8ec06977350e0b7d0:756740956539785214550814164219211346694474522386176039269155007316164083712:BUY",
-    "time": 1797729289914,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-2.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-2pt5",
-    "outcome": "Bills",
-    "asset": "756740956539785214550814164219211346694474522386176039269155007316164083712",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x43b4454deb44400490676988dc56ff9af0d7c8f6b6587ea8ec06977350e0b7d0",
-    "reason": "not enough cash ($0.21) for $1.75"
-  },
-  {
     "id": "0xc43ed37a9458d4deb5245d0a10e2455b9ec623a2426276cc34926cf4677ad351:756740956539785214550814164219211346694474522386176039269155007316164083712:BUY",
     "time": 1797729289917,
     "status": "SKIPPED",
@@ -6525,6 +6507,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x792754a2587dae607233a1ad134933a212f39094aa9114f398048900cccb30c3",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x8824ceeb8695a8da8647b0d53b972db49e0488ad1cd6b5f49279781facf90bc2:17145772970155534292361119294361327854815463253910054833411588868182255113499:BUY",
+    "time": 1797738284581,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+    "outcome": "Yes",
+    "asset": "17145772970155534292361119294361327854815463253910054833411588868182255113499",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8824ceeb8695a8da8647b0d53b972db49e0488ad1cd6b5f49279781facf90bc2",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
