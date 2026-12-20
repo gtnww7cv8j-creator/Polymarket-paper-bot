@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe484216b90986bff2126c64e720b2b9b2c0f0791011da96f598fe363e279019e:875966715214146031739302687959398340347242320085995436603925161037159989249:BUY",
-    "time": 1797747531601,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "SC Freiburg vs. VfB Stuttgart: O/U 3.5",
-    "slug": "bun-fre-stu-2026-12-20-total-3pt5",
-    "outcome": "Under",
-    "asset": "875966715214146031739302687959398340347242320085995436603925161037159989249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe484216b90986bff2126c64e720b2b9b2c0f0791011da96f598fe363e279019e",
-    "reason": "not enough cash ($0.61) for $5.76"
-  },
-  {
     "id": "0x2a326b04674f0d2249ce3bf68e8dfa4606a4c82430a472b2bff9b49cf07eec4f:887188692004852263205808665590855911378916540622871885945175499952950870016:BUY",
     "time": 1797747659415,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xa0caf900c03f6b608602e0b8ff60285a2c298d56d2a1f91ace1c99521d21286a",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xe2aaba9ee2948e7814c2480329ff2deabfe77aa557803e1cc3e1e2168c1bd572:30112600609015126814702153958090905007709977159491177946053361510417097518611:BUY",
+    "time": 1797757605495,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) be released on December 22, 2026?",
+    "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-22-2026",
+    "outcome": "Yes",
+    "asset": "30112600609015126814702153958090905007709977159491177946053361510417097518611",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe2aaba9ee2948e7814c2480329ff2deabfe77aa557803e1cc3e1e2168c1bd572",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
