@@ -1,28 +1,28 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:50:09 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:51:10 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $262.45 | **$97.45** | $57.29 | $88.69 | 8 | 2 / 2 |
+| $260.44 | **$95.44** | $60.56 | $89.77 | 7 | 3 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $94.54 | sinasinner |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $92.87 | sinasinner |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.83 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.26 | Robloxlegend2008 |
-| Magic vs. Hawks | Hawks | $15.19 | $15.39 | Sassy-Bucket |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $14.58 | xtxpleasecallme |
+| Magic vs. Hawks | Hawks | $15.19 | $13.98 | Sassy-Bucket |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $15.65 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
-| Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.27 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 01:51 | SETTLED | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $3.27 | $1.08 | market resolved: won |
 | 12-20 01:45 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $1.00 |  | trader bet $1 vs usual $5 (0.2x) |
 | 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.25 |  | trader bet $3 vs usual $4 (0.8x) |
 | 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.72 |  | trader bet $3 vs usual $4 (0.9x) |
@@ -62,4 +62,3 @@ _Updated Sun, 20 Dec 2026 01:50:09 GMT · paper money only_
 | 12-19 21:29 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.50 |  | trader bet $261 vs usual $15 (17.3x) |
 | 12-19 21:28 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $3.28 |  | trader bet $10 vs usual $15 (0.7x) |
 | 12-19 21:28 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $3 vs usual $18 (0.1x) |
-| 12-19 21:27 | BUY | Spread: Seahawks (-9.5) | Eagles | $16.50 |  | trader bet $83 vs usual $22 (3.8x) |
