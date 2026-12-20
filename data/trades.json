@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe440aee62806017a2a6480e587619051b4eb32694091078179091213281a83ec:580485960962864823560499193188602339701671025360345206030140916084982677505:BUY",
-    "time": 1797777986834,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Dolphins vs. Packers: O/U 44.5",
-    "slug": "nfl-mia-gb-2026-12-20-total-44pt5",
-    "outcome": "Under",
-    "asset": "580485960962864823560499193188602339701671025360345206030140916084982677505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe440aee62806017a2a6480e587619051b4eb32694091078179091213281a83ec",
-    "reason": "not enough cash ($0.61) for $6.81"
-  },
-  {
     "id": "0x528c5528c9ca64dae325347f3071f6039d0395d24f93cddf352573c7838f6a3a:541161347227199369482872577421104156412560094616372044476088412223014174720:BUY",
     "time": 1797778701790,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xdf89ffe43c0b1f11978077d6dc42ca27acfd4ba55ddbb9ab0fa3f3da462f0070",
     "reason": "not enough cash ($0.61) for $5.3"
+  },
+  {
+    "id": "0x0a55f85d730a1a7ade6c523b6ab0c6b5bdcc8b629089377d48e0b8214f26f5d4:2161577584688532783828290389438158606420197533544534709241717807480767003648:BUY",
+    "time": 1797780709350,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Hunger Games: Sunrise on the Reaping\" gross at least $6M on its 5th weekend?",
+    "slug": "the-hunger-games-sunrise-on-the-reaping-5th-weekend-box-office-02-threshold-60",
+    "outcome": "Yes",
+    "asset": "2161577584688532783828290389438158606420197533544534709241717807480767003648",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0a55f85d730a1a7ade6c523b6ab0c6b5bdcc8b629089377d48e0b8214f26f5d4",
+    "reason": "not enough cash ($0.61) for $5.53"
   }
 ]
