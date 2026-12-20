@@ -1179,24 +1179,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe65d57aa5433fd14bf39f02d9a502d7645df9875f7727e0805bb9d27791029e9:60707031149574892181525001387065751362654343192945067944156081862708194648988:BUY",
-    "time": 1797742832973,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Hyperliquid hit $100 by March 31, 2027?",
-    "slug": "will-hyperliquid-hit-100-by-march-31-2027",
-    "outcome": "No",
-    "asset": "60707031149574892181525001387065751362654343192945067944156081862708194648988",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe65d57aa5433fd14bf39f02d9a502d7645df9875f7727e0805bb9d27791029e9",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x4bb069906250cca2c21cec5f5138befdeaa22113aaed9d16518e9e027157f11c:60707031149574892181525001387065751362654343192945067944156081862708194648988:BUY",
     "time": 1797742832989,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xdf8a2ffb5eccb622e7960f42f70ad5a41f76208bb3022d08ec842333c2e15c0a",
     "reason": "not enough cash ($0.61) for $1.27"
+  },
+  {
+    "id": "0x9ab31491f1a7384836ed5d8fffbfe073f1854d242d5462dcfc4dfd83fb3fb647:1387810188606212445283516233782904618865348361886344131557703113240477696001:BUY",
+    "time": 1797751371661,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Stade Rennais FC 1901 win on 2026-12-20? AND Will Olympique Lyonnais win on 2026-12-20? AND Will Lille OSC win on 2026-12-20? AND Will Paris FC win on 2026-12-20? AND Will Olympique de Marseille win on 2026-12-20?",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1387810188606212445283516233782904618865348361886344131557703113240477696001",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9ab31491f1a7384836ed5d8fffbfe073f1854d242d5462dcfc4dfd83fb3fb647",
+    "reason": "no settle date"
   }
 ]
