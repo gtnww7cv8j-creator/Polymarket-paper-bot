@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xbe116e49d5c34626a9425ba25867b440531fd264092916e14eecb359edc47033:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
-    "time": 1797720832370,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Miami (FL) (-7.5)",
-    "slug": "cfb-txtech-mia-2026-12-19-spread-home-7pt5",
-    "outcome": "Miami (FL)",
-    "asset": "719202950658720129665340741988121446171004733363521326786986571870762958848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbe116e49d5c34626a9425ba25867b440531fd264092916e14eecb359edc47033",
-    "reason": "not enough cash ($0.21) for $1.15"
-  },
-  {
     "id": "0xc608489a52b3c825b4af55196f76d1fa52a17e425fe8b9bf65747078ae567987:719202950658720129665340741988121446171004733363521326786986571870762958848:BUY",
     "time": 1797720832372,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xf364e33780c7df029e7dbdeb6f94a8c0b9f42a8256698b8e20eb14aa7bc70ce1",
     "reason": "not enough cash ($0.21) for $1.09"
+  },
+  {
+    "id": "0x219c27bb2045bd491bf67a7cb3bdc79e993b62bde51d2f052888045befad1e71:628536685600559437835697354711600178907135568123251997697279203716007723009:BUY",
+    "time": 1797725697346,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Bakersfield Roadrunners vs. Loyola Marymount Lions: O/U 149.5",
+    "slug": "cbb-csu-loymry-2026-12-19-total-149pt5",
+    "outcome": "Under",
+    "asset": "628536685600559437835697354711600178907135568123251997697279203716007723009",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x219c27bb2045bd491bf67a7cb3bdc79e993b62bde51d2f052888045befad1e71",
+    "reason": "not enough cash ($0.21) for $3.64"
   }
 ]
