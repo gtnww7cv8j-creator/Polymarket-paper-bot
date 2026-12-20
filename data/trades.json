@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x0e26eff3a61ca43a9b6c2f86f6beddbc4155cdb5cc98a9ae11e2c108e55b916c:546330937307977236745302939652503282028603055116679482843734316922555072513:BUY",
-    "time": 1797739344404,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "FY2027 NDAA becomes law by December 31, 2026?",
-    "slug": "fy2027-ndaa-becomes-law-by-december-31-2026",
-    "outcome": "No",
-    "asset": "546330937307977236745302939652503282028603055116679482843734316922555072513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0e26eff3a61ca43a9b6c2f86f6beddbc4155cdb5cc98a9ae11e2c108e55b916c",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xe62c33fc4813a2eec34f281a2be502c6fb81cd4efa6e0e008b2214fc95f150c4:77731105689365176548015304628005710271048604975503657416458110225645213385795:BUY",
     "time": 1797739377740,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x4c37cda48939173ce4ba4918c9cdc31362070703e7e25eb56339361760fbe09c",
     "reason": "settles 2028-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x65d347853f1a10e52e873be3911d440e3370ca07a628070a26056f3bc1882ee0:6535331689425959725248197199994009025873646740834293899056201750744873367406:BUY",
+    "time": 1797748116759,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be exactly 3 North Korea tests in December 2026?",
+    "slug": "will-there-be-exactly-3-north-korea-tests-in-december-2026",
+    "outcome": "No",
+    "asset": "6535331689425959725248197199994009025873646740834293899056201750744873367406",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x65d347853f1a10e52e873be3911d440e3370ca07a628070a26056f3bc1882ee0",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
