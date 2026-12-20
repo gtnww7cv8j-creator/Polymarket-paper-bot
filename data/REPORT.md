@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 23:51:59 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 23:53:01 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $66.95 | **-$98.05** | $0.01 | -$111.69 | 8 | 7 / 8 |
+| $64.45 | **-$100.55** | $0.01 | -$111.69 | 8 | 7 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Heat (-10.5) | Heat | $25.00 | $30.46 | xtxpleasecallme |
+| Spread: Heat (-10.5) | Heat | $25.00 | $28.15 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $26.27 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.68 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.67 | xtxpleasecallme |
-| Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $1.96 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $1.03 | Robloxlegend2008 |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.64 | xtxpleasecallme |
+| Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $1.52 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $1.31 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.06 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.81 | xtxpleasecallme |
 
