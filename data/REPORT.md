@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 22:14:10 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 22:15:12 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $64.87 | **-$100.13** | $2.60 | -$112.21 | 6 | 6 / 8 |
+| $64.82 | **-$100.18** | $2.60 | -$112.21 | 6 | 6 / 8 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Sun, 20 Dec 2026 22:14:10 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.63 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.98 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.03 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.99 | xtxpleasecallme |
 
 ## Latest trades
 
