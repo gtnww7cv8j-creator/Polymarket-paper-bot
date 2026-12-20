@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x7817feac5fb6bb53322ba7b56a1eea19bc6eda815e2e7f0bdb5f827d46ed3948:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797744825970,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7817feac5fb6bb53322ba7b56a1eea19bc6eda815e2e7f0bdb5f827d46ed3948",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xeee5ee0a1c77d809424e6888b69b8a9178cda7d552e780d9287aea14df1cfb20:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797744858192,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xb777456d8cbf9984ef9930a082daa9d18295b7991dba7ef702048f0e11beb4b1",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4338dbbacdbe2ebfc772fdcefdd6013d40bc6b4448326e6f86c0afacef3d7135:724733192782975698790982998199066684334730285072965296404079918707176898560:BUY",
+    "time": 1797756725609,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "CD Santa Clara vs. Vitória SC: Both Teams to Score",
+    "slug": "por-cds-gui-2026-12-20-btts",
+    "outcome": "Yes",
+    "asset": "724733192782975698790982998199066684334730285072965296404079918707176898560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4338dbbacdbe2ebfc772fdcefdd6013d40bc6b4448326e6f86c0afacef3d7135",
+    "reason": "not enough cash ($0.61) for $6.16"
   }
 ]
