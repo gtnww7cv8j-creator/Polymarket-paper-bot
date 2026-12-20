@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfee38089891a70fbff0a5ba6ef826534d1d1012d98368f979a82e074935bc060:1189435879151658145841044535277106289913024842985163196247533187884682052864:BUY",
-    "time": 1797753711415,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Canada’s December 2026 unemployment rate be 6.6%?",
-    "slug": "will-canadas-december-2026-unemployment-rate-be-6pt6",
-    "outcome": "Yes",
-    "asset": "1189435879151658145841044535277106289913024842985163196247533187884682052864",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfee38089891a70fbff0a5ba6ef826534d1d1012d98368f979a82e074935bc060",
-    "reason": "settles 2027-01-08, more than 2 days out"
-  },
-  {
     "id": "0xf81a4863b67eb2843c93aac16e0ad2a275bf82047cc408852d999dbf1ca0eb04:87570027626982324300430248198774127929921052557564574417688302930549908152080:BUY",
     "time": 1797753711419,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x4130aecbe946976205a884e73b17994a5295472ef8848cb77d35aa0bba7586af",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x78ed4027944bbc47676fc38fb74cd8b0212dc1d5eb72f84525a948b8316dec6d:43152064068504863135456224874653716023748814105925012835698312158360615156056:BUY",
+    "time": 1797762410516,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will AI-chip export licensing become law this year?",
+    "slug": "will-ai-chip-export-licensing-become-law-this-year",
+    "outcome": "No",
+    "asset": "43152064068504863135456224874653716023748814105925012835698312158360615156056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x78ed4027944bbc47676fc38fb74cd8b0212dc1d5eb72f84525a948b8316dec6d",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
