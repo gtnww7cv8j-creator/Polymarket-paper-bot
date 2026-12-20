@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5b856fcd754cd76645916e7cb8fb2ffe128d635f36219bdc100c4e625bb1f302:73967759465094013518046434576841468571933217723788833031735607216352070578663:BUY",
-    "time": 1797764717602,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Germany GDP growth in Q4 2026 be between 1.6% and 1.8%?",
-    "slug": "will-germany-gdp-growth-in-q4-2026-be-between-1pt6-and-1pt8",
-    "outcome": "Yes",
-    "asset": "73967759465094013518046434576841468571933217723788833031735607216352070578663",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5b856fcd754cd76645916e7cb8fb2ffe128d635f36219bdc100c4e625bb1f302",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0xa45b7e409f7bb6d9feca935e92b5223376048e2f4f0a18a2470d8676492fc97f:34200413747818962815758076039654063532217200900946646994098082132027606371227:BUY",
     "time": 1797764717607,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x6af85f40d4f6556cf640999ec0e74501c626f1d9961c7dc8da8a8fd1a58d0a02",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x14837c61427f482f74a007689b9046afc5a521628ece3cee9f6ba812a2b5cce7:531287319846405849966266507663778904926066325172333196287990453523309395969:BUY",
+    "time": 1797771540917,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Dallas Stars (-1.5)",
+    "slug": "nhl-dal-wpg-2026-12-20-spread-away-1pt5",
+    "outcome": "Winnipeg Jets",
+    "asset": "531287319846405849966266507663778904926066325172333196287990453523309395969",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x14837c61427f482f74a007689b9046afc5a521628ece3cee9f6ba812a2b5cce7",
+    "reason": "not enough cash ($0.61) for $5.82"
   }
 ]
