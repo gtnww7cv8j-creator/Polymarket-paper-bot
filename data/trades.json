@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1dfc4b4a5e23027357dc2e55fc961e9302a2778bc625de4bfb3a281632bfd375:102872312472653752878508987385146670361299024356032092150135020797115613210995:BUY",
-    "time": 1797756371834,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be 24 or below on March 31?",
-    "slug": "will-the-fear-greed-index-be-0-24-on-march-31-2027",
-    "outcome": "Yes",
-    "asset": "102872312472653752878508987385146670361299024356032092150135020797115613210995",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1dfc4b4a5e23027357dc2e55fc961e9302a2778bc625de4bfb3a281632bfd375",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x50c5f08af8b206511f905ed116397fac134f13ba5d688b989ae175e88235403d:64784782637578652179787513645533253534943785287406326276683496477619607259134:BUY",
     "time": 1797756371838,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x3a9a4e2e9ee929a08a6c27223e43d74e03799ae3971b971043a9cafad6b716b3",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xd0fbe544e78b23f33462c858a9a6fd1bfde6bf551bbf2e998cf1589c032a881e:886503176500208647227220972326359605527059823559683408172098612053288157185:BUY",
+    "time": 1797765170174,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: CD Castellón (-1.5)",
+    "slug": "es2-cas-gra-2026-12-20-spread-home-1pt5",
+    "outcome": "Granada CF",
+    "asset": "886503176500208647227220972326359605527059823559683408172098612053288157185",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd0fbe544e78b23f33462c858a9a6fd1bfde6bf551bbf2e998cf1589c032a881e",
+    "reason": "not enough cash ($0.61) for $1"
   }
 ]
