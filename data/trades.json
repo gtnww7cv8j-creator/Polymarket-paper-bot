@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xceb3abd70f30d3506ab3e7f093f477357b6b7dad033e844331873fa45fdb5494:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797756858589,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xceb3abd70f30d3506ab3e7f093f477357b6b7dad033e844331873fa45fdb5494",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf5e49d69d1b2cd07db42b93f8cd8e76977880cb5f8439e100695692a28b7e9e9:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797756858595,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xe3a6a15c5258f18fdd99bbb137d3b275a396a0023229776fe837470d02d9d3a3",
     "reason": "settles 2027-04-07, more than 2 days out"
+  },
+  {
+    "id": "0x8518e128ee430bb86593404022b3037c269d5b58d6ca55219b2f2441d454e59f:12274391869121492582334680273693252707486360897550722346059090532340835489782:BUY",
+    "time": 1797766273400,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Al Hilal Saudi Club (-4.5)",
+    "slug": "spl-riy-hil-2026-10-16-spread-away-4pt5",
+    "outcome": "Al Riyadh Saudi Club",
+    "asset": "12274391869121492582334680273693252707486360897550722346059090532340835489782",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8518e128ee430bb86593404022b3037c269d5b58d6ca55219b2f2441d454e59f",
+    "reason": "not enough cash ($0.61) for $5.84"
   }
 ]
