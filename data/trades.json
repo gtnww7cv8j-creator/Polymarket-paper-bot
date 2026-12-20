@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0xe140deb419cce938c073f1233a4589d64046ad7253ad1f59ea918fce009c70f4:1020327638066862699460771438302361250801077989288497977699301991217297883392:BUY",
-    "time": 1797740141049,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Trump's approval rating be between 36.5 and 36.9 on December 25, 2026?",
-    "slug": "will-trumps-approval-rating-be-between-36pt5-and-36pt9-on-december-25-2026",
-    "outcome": "Yes",
-    "asset": "1020327638066862699460771438302361250801077989288497977699301991217297883392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe140deb419cce938c073f1233a4589d64046ad7253ad1f59ea918fce009c70f4",
-    "reason": "settles 2026-12-26, more than 2 days out"
-  },
-  {
     "id": "0x578742907bac4c18fbe6f555d83defb0888490ec0dbbbfe38e8e1a6cc6e3ce7c:989869172492114647890896098594640020617742799827431435481025996560537747712:BUY",
     "time": 1797740141083,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xcab54a21683326e6b20f938c73dda936050f17cd3670a56a184939d07b85021b",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x33c191779a9069968f73e38b00cec9c2142aa30955062e08f6eabc8cf914f568:71848578047635780575663152201886297383294913770637165846985877819413822700079:BUY",
+    "time": 1797748636756,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA (NVDA) Q4 Data Center revenue be above $125B?",
+    "slug": "will-nvidia-nvda-q4-data-center-revenue-be-above-125b",
+    "outcome": "No",
+    "asset": "71848578047635780575663152201886297383294913770637165846985877819413822700079",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x33c191779a9069968f73e38b00cec9c2142aa30955062e08f6eabc8cf914f568",
+    "reason": "settles 2027-02-25, more than 2 days out"
   }
 ]
