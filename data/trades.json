@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x9c83715c1e04385d0086351f59e1eaa3a9f7c9918430fddfd99537536f796973:827543885844187719639178672337931612153519601533279735026793599004737273857:BUY",
-    "time": 1797737688317,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Amazon guide 2027 capex above $325B?",
-    "slug": "amazon-2027-capex-guidance-above-325b",
-    "outcome": "No",
-    "asset": "827543885844187719639178672337931612153519601533279735026793599004737273857",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9c83715c1e04385d0086351f59e1eaa3a9f7c9918430fddfd99537536f796973",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x357cc92ddfcc082f08cab73e44b7aeca0456c49e37ea3ba6727b5b09af15ab31:33616013911308772278185947133315433075783369950223921456293610803374273588169:BUY",
     "time": 1797737721438,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x5a3cd512b3ab0fecdccd340da56808c91f74f55bf41021a65926323b4f3d5824",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x9cd049390286c072cd733be6541db8e16fd3dc379de5f11cee1b8a90315af236:76350207604228854349553222832834384108945773505358710701292583536913684983496:BUY",
+    "time": 1797745214549,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Christopher Nolan win Best Director at the 99th Academy Awards?",
+    "slug": "will-christopher-nolan-win-best-director-at-the-99th-academy-awards-20260727173335232",
+    "outcome": "Yes",
+    "asset": "76350207604228854349553222832834384108945773505358710701292583536913684983496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9cd049390286c072cd733be6541db8e16fd3dc379de5f11cee1b8a90315af236",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
