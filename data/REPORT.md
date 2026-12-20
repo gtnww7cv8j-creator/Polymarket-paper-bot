@@ -1,26 +1,28 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:37:50 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:38:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $261.14 | **$96.14** | $73.46 | $88.69 | 6 | 2 / 2 |
+| $263.86 | **$98.86** | $71.16 | $88.69 | 7 | 2 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $92.87 | 0x8a260eba |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.00 | xtxpleasecallme |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $96.22 | 0x8a260eba |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.17 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $24.74 | Robloxlegend2008 |
-| Magic vs. Hawks | Hawks | $15.19 | $16.80 | Sassy-Bucket |
+| Magic vs. Hawks | Hawks | $15.19 | $15.99 | Sassy-Bucket |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.27 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 01:37 | BUY | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 |  | trader bet $1 vs usual $2 (0.5x) |
 | 12-20 01:36 | BUY | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 |  | trader bet $49813 vs usual $442 (112.6x) |
 | 12-20 01:26 | BUY | Spread: Heat (-10.5) | Heat | $25.00 |  | trader bet $50 vs usual $2 (29.0x) |
 | 12-20 01:25 | BUY | Spread: Lakers (-1.5) | Nuggets | $25.00 |  | trader bet $11 vs usual $2 (6.7x) |
@@ -60,4 +62,3 @@ _Updated Sun, 20 Dec 2026 01:37:50 GMT · paper money only_
 | 12-19 21:24 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.53 |  | trader bet $10 vs usual $21 (0.5x) |
 | 12-19 21:24 | BUY | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 |  | trader bet $3 vs usual $8 (0.4x) |
 | 12-19 21:24 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.50 |  | trader bet $10 vs usual $21 (0.5x) |
-| 12-19 21:23 | BUY | Spread: Seahawks (-9.5) | Eagles | $12.76 |  | trader bet $46 vs usual $18 (2.6x) |
