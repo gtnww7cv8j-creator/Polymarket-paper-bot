@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4eec6f5957c83bc4eeab9217aa4947cad043d2a3e243cf10b6b3c0415d0263ba:58079372519285256206071281503941058048938757477798320409232164179750206855927:BUY",
-    "time": 1797755527124,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1540 by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1540",
-    "outcome": "No",
-    "asset": "58079372519285256206071281503941058048938757477798320409232164179750206855927",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4eec6f5957c83bc4eeab9217aa4947cad043d2a3e243cf10b6b3c0415d0263ba",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xc440ee9eb00d1651b285bf8675676d9c5d742021d05a2a75ccbf8ef985cc6a40:1078062713282885891698374100679194626463552497596976434682094373180907979520:BUY",
     "time": 1797755559601,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x26dc37647124a8291f701c8ae2fbf950c282883904e25ac0b2ac2bfb8b8cc8fc",
     "reason": "settles 2027-01-21, more than 2 days out"
+  },
+  {
+    "id": "0x037a9a3fc418e978a18f86469621708fb19be74c38f5198d71c9462b39d38d88:1058182859729531968974213657718213865746823243479651356424303970339981885952:BUY",
+    "time": 1797764132434,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get between 17 and 19 million views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-between-17-and-19-million-views-on-day-1-20261218",
+    "outcome": "Yes",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885952",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x037a9a3fc418e978a18f86469621708fb19be74c38f5198d71c9462b39d38d88",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
