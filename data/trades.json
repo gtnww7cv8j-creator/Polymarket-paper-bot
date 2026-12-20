@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x7a761206257331505b4d005c5c27e9f3836ab730d14642d2d224321b41a9c27d:619219999170554306213217388382269416427282067735201326900268122480721264641:BUY",
-    "time": 1797767508132,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sierra be acquired or acquihired before 2028?",
-    "slug": "will-sierra-be-acquired-or-acquihired-before-2028",
-    "outcome": "No",
-    "asset": "619219999170554306213217388382269416427282067735201326900268122480721264641",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7a761206257331505b4d005c5c27e9f3836ab730d14642d2d224321b41a9c27d",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc9e41eb763f41b28d78b4607e990b854fd49424be9c1184138f5a9d34f620400:53746058649554615859963591553976566699870213642523604920122390734907056929481:BUY",
     "time": 1797767508259,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x2162ccf3026b9ea50e238f5d3a768bbdbc3ae4597b5fc2640b244759ceaf16af",
     "reason": "settles 2027-04-18, more than 2 days out"
+  },
+  {
+    "id": "0x0267ad31c4244d5165d083cb3da204ba8db1df111cea37c5a4fe6c83f031782e:14397639537257906536437800123450650423521861224468764072251461857727901205478:BUY",
+    "time": 1797774005869,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will a Senate committee vote to subpoena Pete Hegseth before 2028?",
+    "slug": "will-a-senate-committee-vote-to-subpoena-pete-hegseth-before-2028",
+    "outcome": "No",
+    "asset": "14397639537257906536437800123450650423521861224468764072251461857727901205478",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0267ad31c4244d5165d083cb3da204ba8db1df111cea37c5a4fe6c83f031782e",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
