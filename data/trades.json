@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x03a372a3aed661392ce7506273b65f7e57bd62766c582e882d6e6b31b68059d1:58581732587346251933692649430578343296206458033504594450291198622987331242132:BUY",
-    "time": 1797740903260,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Julianne Moore win Best Actress at the 32nd Critics Choice Awards?",
-    "slug": "will-julianne-moore-win-best-actress-at-the-32nd-critics-choice-awards",
-    "outcome": "No",
-    "asset": "58581732587346251933692649430578343296206458033504594450291198622987331242132",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x03a372a3aed661392ce7506273b65f7e57bd62766c582e882d6e6b31b68059d1",
-    "reason": "settles 2027-01-04, more than 2 days out"
-  },
-  {
     "id": "0x62e91467e9ac567ed1f4d8e5ab87fd1e07389774cba2508e6c2b40ad7759779d:32293446459884657896838858910784228175189928179903744319201950740155723771305:BUY",
     "time": 1797741002565,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x8e6d05b389cda8668f3b863dd05d5140e6bcfb94804880b2d2f2a812d1711321",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0x4fe64342112f686da87569beec5b80c758c1a6866b828e121f6fa20c461bb03d:103233456944535770064535084746323132698241141769628138054370458021432484856079:BUY",
+    "time": 1797749809700,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+    "outcome": "No",
+    "asset": "103233456944535770064535084746323132698241141769628138054370458021432484856079",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4fe64342112f686da87569beec5b80c758c1a6866b828e121f6fa20c461bb03d",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
