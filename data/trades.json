@@ -1179,24 +1179,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf424756181df3cabfbc84ea7e1a4954764eec115bc042da2c5ee142bb734b032:16652533203551722679698414617934595928205144654033011150400971648157008693963:BUY",
-    "time": 1797742965977,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
-    "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
-    "outcome": "Yes",
-    "asset": "16652533203551722679698414617934595928205144654033011150400971648157008693963",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf424756181df3cabfbc84ea7e1a4954764eec115bc042da2c5ee142bb734b032",
-    "reason": "settles 2028-07-01, more than 2 days out"
-  },
-  {
     "id": "0xfbb6c358d554d6a7f1526549fafe11038be3a94af1c21859f28f8ace3fb89724:84474848199850726829472137815241072508830582682295539197825552308420822117668:BUY",
     "time": 1797743063639,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x19f5990ce15d1b287180253baa8757df46df9ef1aa1e090b77fd30c9104360b1",
     "reason": "not enough cash ($0.61) for $5.73"
+  },
+  {
+    "id": "0xf979086f92a56dd0289194c5731d98af2749ae06b26ce3742374132cb9cdcee3:715235722156692083303362942850856197369724800549565366461915030779777253377:BUY",
+    "time": 1797752216554,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Buriram United vs. Lamphun Warriors FC: Both Teams to Score",
+    "slug": "tha1-bur-lam-2026-12-20-btts",
+    "outcome": "No",
+    "asset": "715235722156692083303362942850856197369724800549565366461915030779777253377",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf979086f92a56dd0289194c5731d98af2749ae06b26ce3742374132cb9cdcee3",
+    "reason": "not enough cash ($0.61) for $1.93"
   }
 ]
