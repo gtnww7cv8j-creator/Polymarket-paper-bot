@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:17:30 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:18:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $225.62 | **$60.62** | $18.36 | $94.70 | 10 | 4 / 2 |
+| $225.63 | **$60.63** | $17.36 | $94.70 | 11 | 4 / 2 |
 
 ## Open bets
 
@@ -18,13 +18,15 @@ _Updated Sun, 20 Dec 2026 03:17:30 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $24.33 | xtxpleasecallme |
 | Spread: Bears (-1.5) | Bears | $6.00 | $5.41 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
-| GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 03:17 | BUY | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 |  | trader bet $1 vs usual $8 (0.1x) |
 | 12-20 03:09 | BUY | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
 | 12-20 03:09 | BUY | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
 | 12-20 02:57 | SETTLED | Magic vs. Hawks | Hawks | $20.12 | $4.93 | market resolved: won |
@@ -64,4 +66,3 @@ _Updated Sun, 20 Dec 2026 03:17:30 GMT · paper money only_
 | 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $15 (0.1x) |
 | 12-19 21:32 | BUY | AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 |  | trader bet $18 vs usual $30 (0.6x) |
 | 12-19 21:31 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.63 |  | trader bet $11 vs usual $21 (0.5x) |
-| 12-19 21:31 | BUY | Spread: Seahawks (-9.5) | Eagles | $11.02 |  | trader bet $40 vs usual $18 (2.2x) |
