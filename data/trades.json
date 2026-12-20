@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x3961e3cd7e4ae9d4ff9ee23021d4ed0fe823f3d6928e491c7cb42cf7c11feec6:1002503526892802108019434349608756305665026824101426057527761389349849009152:BUY",
-    "time": 1797743881135,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Robert F. Kennedy Jr. win the Michigan Republican primary?",
-    "slug": "will-robert-f-kennedy-jr-win-the-michigan-republican-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "1002503526892802108019434349608756305665026824101426057527761389349849009152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3961e3cd7e4ae9d4ff9ee23021d4ed0fe823f3d6928e491c7cb42cf7c11feec6",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x53b47f00f1ef886c78ee4634b2168b7b714552b2ecebe53dc72c26131c562ab3:1002503526892802108019434349608756305665026824101426057527761389349849006336:BUY",
     "time": 1797743881332,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x4370f3a62025de85fad645efa9d0f2e3b8eafeba295ff3de77a2c0f2eb679f7e",
     "reason": "settles 2027-02-26, more than 2 days out"
+  },
+  {
+    "id": "0x90385f41361df7ea006352f6599a9ceb6c2996696dc88e34054f23d97ab6ba2f:1303601261053955234486980030352813831123112129914146808437711828467314590209:BUY",
+    "time": 1797753905665,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get between 40 and 45 million views in week 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-between-40-and-45-million-views-in-week-1-20261218",
+    "outcome": "No",
+    "asset": "1303601261053955234486980030352813831123112129914146808437711828467314590209",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x90385f41361df7ea006352f6599a9ceb6c2996696dc88e34054f23d97ab6ba2f",
+    "reason": "settles 2026-12-29, more than 2 days out"
   }
 ]
