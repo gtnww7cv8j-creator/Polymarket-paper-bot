@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa4a40daace3b8ccf132cda81569195e0e99a2e25ed7fa85a25f7627e8c10687c:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
-    "time": 1797751142579,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will San Antonio Spurs win the 2027 NBA Finals?",
-    "slug": "will-san-antonio-spurs-win-the-2027-nba-finals",
-    "outcome": "Yes",
-    "asset": "47942880964158617614279118228047750547985543191564455484169740327839925876869",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa4a40daace3b8ccf132cda81569195e0e99a2e25ed7fa85a25f7627e8c10687c",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x964c950b08d85ef0f29972efa1d5a113c8620c38c1a4f0a961b12cc3b86b3639:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
     "time": 1797751142584,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x6ad04392647a884b54e68e1b95c72e94c8b6e42cf7a100e01f73bd8f1c37b7b8",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0xe112c503d264ef4a2ff42891f5e0881ff2252e4316ee76046aa728ad5bf109f6:34200413747818962815758076039654063532217200900946646994098082132027606371227:BUY",
+    "time": 1797761307132,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will world GDP growth be 3.2% in 2026?",
+    "slug": "will-world-gdp-growth-be-3pt2-in-2026",
+    "outcome": "Yes",
+    "asset": "34200413747818962815758076039654063532217200900946646994098082132027606371227",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe112c503d264ef4a2ff42891f5e0881ff2252e4316ee76046aa728ad5bf109f6",
+    "reason": "settles 2027-01-15, more than 2 days out"
   }
 ]
