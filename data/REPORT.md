@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 17:25:01 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 17:26:03 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $72.23 | **-$92.77** | $0.49 | -$112.32 | 8 | 5 / 7 |
+| $89.50 | **-$75.50** | $0.49 | -$112.32 | 8 | 5 / 7 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.63 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $36.49 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.30 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.98 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $54.49 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.62 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.93 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.34 | xtxpleasecallme |
 | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $0.98 | VirIntrepidus |
