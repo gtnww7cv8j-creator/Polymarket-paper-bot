@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:57:19 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:58:20 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $254.52 | **$89.52** | $5.56 | $89.77 | 9 | 3 / 2 |
+| $251.62 | **$86.62** | $5.56 | $89.77 | 9 | 3 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $84.50 | sinasinner |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $82.83 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $50.00 | Sassy-Bucket |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.65 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.26 | Robloxlegend2008 |
-| Magic vs. Hawks | Hawks | $15.19 | $17.00 | Sassy-Bucket |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $15.29 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $5.00 | $4.96 | sinasinner |
+| Magic vs. Hawks | Hawks | $15.19 | $16.80 | Sassy-Bucket |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $14.23 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $5.00 | $5.00 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 
 ## Latest trades
