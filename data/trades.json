@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x57b40996d96ea109d13e2fec9ac80d98892e743ec7a81b99d018087362f2f9da:849602771877736821745352259821703149979746309144987339001597743195987378176:BUY",
-    "time": 1797766500239,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score",
-    "slug": "hr1-din-haj-2026-12-20-btts",
-    "outcome": "Yes",
-    "asset": "849602771877736821745352259821703149979746309144987339001597743195987378176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x57b40996d96ea109d13e2fec9ac80d98892e743ec7a81b99d018087362f2f9da",
-    "reason": "not enough cash ($0.61) for $4.96"
-  },
-  {
     "id": "0x22ea148f491838240d4960f786523bbce9682d757edd32f3724d19aac7c4240e:87206275881950801751122410470560311960536818733464484009658685674492390368918:BUY",
     "time": 1797766533289,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x61d536f1e86b45b3460063b1d2e110db826859e41b75312ed548e0a3ad6b18c6",
     "reason": "not enough cash ($0.61) for $5.96"
+  },
+  {
+    "id": "0x37bf4f5aee99c51d454e1eaca4df9ff0b73e2a480f16c1f5fa6b23bcfb408a18:870868682160784739490926796007896014642295341260801664881910363148733382656:BUY",
+    "time": 1797773004214,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Hapoel Be`er Sheva FC (-1.5)",
+    "slug": "isr-hbs-rgg-2026-12-20-spread-home-1pt5",
+    "outcome": "Hapoel Be`er Sheva FC",
+    "asset": "870868682160784739490926796007896014642295341260801664881910363148733382656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x37bf4f5aee99c51d454e1eaca4df9ff0b73e2a480f16c1f5fa6b23bcfb408a18",
+    "reason": "not enough cash ($0.61) for $5.73"
   }
 ]
