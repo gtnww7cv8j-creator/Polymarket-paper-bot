@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x142cbbc2dc2138735a91a4edb2b816482894e6148ffe50de4217dc77624c3ed4:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728675100,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x142cbbc2dc2138735a91a4edb2b816482894e6148ffe50de4217dc77624c3ed4",
-    "reason": "not enough cash ($0.21) for $10.38"
-  },
-  {
     "id": "0x296f46992a7cb9f20ba23362a96ec64a914cdd74d772e0c1a2701399ff42ce25:543836979922359949946080062708776247011331341300067789652135292587709825025:BUY",
     "time": 1797728675222,
     "status": "SKIPPED",
@@ -6328,5 +6310,23 @@
     "pnl": null,
     "sourceTx": "0xd9df81f6ac6843bb6a52e0d670c87f9bdab1b3153384fe1e7ef095e2cf072549",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xba49e5182d2cb3778031be8c35214e771f074ad4adb7275458093c5b5334e567:489788410977398991848586777835347210350389289069348706729333291398041960449:BUY",
+    "time": 1797735729389,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "U.S. anti-cartel operation outside of the U.S. by December 31, 2026?",
+    "slug": "uptspt-anti-cartel-operation-outside-of-the-uptspt-by-december-31-2026-20261216",
+    "outcome": "No",
+    "asset": "489788410977398991848586777835347210350389289069348706729333291398041960449",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xba49e5182d2cb3778031be8c35214e771f074ad4adb7275458093c5b5334e567",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
