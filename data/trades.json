@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8f34062f953a969be242113080ad890f56de32fa631c31b16ec3839a7ad3c7c2:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797744729051,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8f34062f953a969be242113080ad890f56de32fa631c31b16ec3839a7ad3c7c2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc0c8e7c6efb2c4d396cf3f2e19216b40cf00bf699fe86dc3d76fcddea40de4d7:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797744729055,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x2e179590093de59600152cb7caee831738fe2bd9d2b0c751484203c15806fc0b",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x4a7b54697b97b640be420b52070127d7160ed02ad65dd8ebe4cb3c3b75a7189f:59864035342025365015135559127977086237721303781563157426313994024698137626805:BUY",
+    "time": 1797755720447,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SpaceX Starship Flight Test 16 launch by December 20, 2026?",
+    "slug": "will-spacex-starship-flight-test-16-launch-by-december-20-2026",
+    "outcome": "No",
+    "asset": "59864035342025365015135559127977086237721303781563157426313994024698137626805",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4a7b54697b97b640be420b52070127d7160ed02ad65dd8ebe4cb3c3b75a7189f",
+    "reason": "not enough cash ($0.61) for $6.21"
   }
 ]
