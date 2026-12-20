@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 15:30:20 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 15:31:22 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $52.51 | **-$112.49** | $0.61 | -$113.20 | 7 | 4 / 7 |
+| $55.32 | **-$109.68** | $0.61 | -$113.20 | 7 | 4 / 7 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.42 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $16.54 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $3.05 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $19.46 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.94 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.98 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.89 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
