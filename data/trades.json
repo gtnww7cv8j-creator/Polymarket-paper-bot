@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x7e7652b0173b43fbb8bfeb8c1cfda4c9aa5f9ee0798ac4fd692e282f2bb6f22a:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728123305,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7e7652b0173b43fbb8bfeb8c1cfda4c9aa5f9ee0798ac4fd692e282f2bb6f22a",
-    "reason": "not enough cash ($0.21) for $24.02"
-  },
-  {
     "id": "0xf2399473ce7c9c2bf00d6eff561227ac4745b167334547565f1f80200cff04b0:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728123308,
     "status": "SKIPPED",
@@ -6096,5 +6078,23 @@
     "pnl": null,
     "sourceTx": "0xbf5f4dc38430c2e37351ed98e91a167a22bb997db02377b1f916a6ec51cca67a",
     "reason": "settles 2027-05-16, more than 2 days out"
+  },
+  {
+    "id": "0x6802ad36495e67c2fc468d9395765644398366ed751c6c9ebb4840cd5c2dae9c:48077523484849838335633941889385724285309584234936556800698606892441152891623:BUY",
+    "time": 1797730516074,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Birch and Swinnerton-Dyer solved by end of 2028?",
+    "slug": "birch-and-swinnerton-dyer-solved-by-end-of-2028",
+    "outcome": "No",
+    "asset": "48077523484849838335633941889385724285309584234936556800698606892441152891623",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6802ad36495e67c2fc468d9395765644398366ed751c6c9ebb4840cd5c2dae9c",
+    "reason": "settles 2029-01-01, more than 2 days out"
   }
 ]
