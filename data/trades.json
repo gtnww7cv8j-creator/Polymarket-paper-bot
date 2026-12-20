@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x49d7779bb9a9df33178abc776fb7ab9e6e8ba523e5a06646fe7ae6dabe8889aa:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797727507809,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x49d7779bb9a9df33178abc776fb7ab9e6e8ba523e5a06646fe7ae6dabe8889aa",
-    "reason": "not enough cash ($0.21) for $23.64"
-  },
-  {
     "id": "0x95d039f49996a552f557b038a9d064ebbb53d742358d4c957cc65e662c1ab3a0:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797727540415,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0x5c5f5f84d3e75966bd6b3474aa92510fe1685b2c353231e0cb0da22bd9f1e7dd",
     "reason": "settles 2031-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5cf41d79e32d3bb9d287b96bc68f696c9f4e5e89502e3b3ed23fb087a0ba9800:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
+    "time": 1797729063118,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Bills (-3.5)",
+    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
+    "outcome": "Bills",
+    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5cf41d79e32d3bb9d287b96bc68f696c9f4e5e89502e3b3ed23fb087a0ba9800",
+    "reason": "not enough cash ($0.21) for $1.71"
   }
 ]
