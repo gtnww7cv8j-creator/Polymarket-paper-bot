@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x895986adcfacb6c09961cb0d42b6b908faf9657e13cca777dc4442319e698b57:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728675090,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x895986adcfacb6c09961cb0d42b6b908faf9657e13cca777dc4442319e698b57",
-    "reason": "not enough cash ($0.21) for $1"
-  },
-  {
     "id": "0xc7e18563c5d4d531c130669d15db126949571d0d1d96faf46190dfff7472125b:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728675093,
     "status": "SKIPPED",
@@ -6328,5 +6310,23 @@
     "usd": 20.1192,
     "pnl": 4.9292,
     "reason": "market resolved: won"
+  },
+  {
+    "id": "0xa97d0d646a01e53ef06204926ef3757a5533151051f41ce553f501c2f97957d7:99258505833274674759085458020508016594546467046443835943650764401215030249264:BUY",
+    "time": 1797735501321,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944211",
+    "outcome": "Yes",
+    "asset": "99258505833274674759085458020508016594546467046443835943650764401215030249264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa97d0d646a01e53ef06204926ef3757a5533151051f41ce553f501c2f97957d7",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
