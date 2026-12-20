@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 18:33:11 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 18:34:13 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $64.63 | **-$100.37** | $0.49 | -$112.32 | 8 | 5 / 7 |
+| $64.73 | **-$100.27** | $0.49 | -$112.32 | 8 | 5 / 7 |
 
 ## Open bets
 
@@ -13,11 +13,11 @@ _Updated Sun, 20 Dec 2026 18:33:11 GMT · paper money only_
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.63 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $28.71 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.59 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.98 | xtxpleasecallme |
-| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.73 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.30 | xtxpleasecallme |
-| Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $0.83 | VirIntrepidus |
-| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.37 | VirIntrepidus |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.01 | xtxpleasecallme |
+| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.19 | xtxpleasecallme |
+| Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $0.86 | VirIntrepidus |
+| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.24 | VirIntrepidus |
 
 ## Latest trades
 
