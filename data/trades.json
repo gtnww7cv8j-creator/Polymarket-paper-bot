@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x19f11ad8902db44e58ffd859a4c94853fd2c4de100eee42daf4d0e26fc9495a4:757810857468871148760137479331664822967869185207770269956628041625338118144:SELL",
-    "time": 1797801009414,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x797ad2392ba98534582866b38338f17019710ca0",
-    "traderName": "0xA0657D2B591E35eE216c76ad1AdF8e9386b7F043-1779887388672",
-    "title": "Bitcoin Up or Down - December 18, 11:25PM-11:30PM ET",
-    "slug": "btc-updown-5m-1797654300",
-    "outcome": "Up",
-    "asset": "757810857468871148760137479331664822967869185207770269956628041625338118144",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x19f11ad8902db44e58ffd859a4c94853fd2c4de100eee42daf4d0e26fc9495a4",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x90426a303cf955c5a7483785cd7dd2d3a84f8de473b0c1f94a0985463c193ee3:729503605426542953467409087415525278721397287866799166824196206255660859392:BUY",
     "time": 1797801042232,
     "status": "SKIPPED",
@@ -6734,5 +6716,23 @@
     "pnl": null,
     "sourceTx": "0x4ede4b92d0ed6df949996497bbeb844cd2dcea48384a5131da1519742a6644d4",
     "reason": "not enough cash ($0.60) for $6.49"
+  },
+  {
+    "id": "0x68604852d77820a103d8d2aa52deb1eac3c02d44babbad457eeb72bce595b420:80117219921753639563996003708434984634502600009668848747574146928178888522651:BUY",
+    "time": 1797805932220,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in Miami be between $830,000 and $851,000 on December 31?",
+    "slug": "will-the-median-home-value-in-miami-be-between-830000-and-851000-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "80117219921753639563996003708434984634502600009668848747574146928178888522651",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x68604852d77820a103d8d2aa52deb1eac3c02d44babbad457eeb72bce595b420",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
