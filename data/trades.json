@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xaf508836fc332170588ee3422c202a17456b014349a53890834dc0f7fd0e7ee5:748393509177662154204580061913935107023111634653466248230610204302839382017:BUY",
-    "time": 1797744273366,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ra'am join the new Israeli government within 60 days of its formation?",
-    "slug": "will-raam-join-the-new-israeli-government-within-60-days-of-its-formation",
-    "outcome": "No",
-    "asset": "748393509177662154204580061913935107023111634653466248230610204302839382017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf508836fc332170588ee3422c202a17456b014349a53890834dc0f7fd0e7ee5",
-    "reason": "settles 2027-05-31, more than 2 days out"
-  },
-  {
     "id": "0x151d5191a74b153b91f3e97d9c3c9192686d42b435a3e6d15ddad904aae814bf:748393509177662154204580061913935107023111634653466248230610204302839382017:BUY",
     "time": 1797744304925,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x12c8c0608e6824b364f487bf8e0f0773f3d76e4cbeb18a25511c3c5995533999",
     "reason": "settles 2027-01-09, more than 2 days out"
+  },
+  {
+    "id": "0xe37ff0a880e98d4d32f2af47b4514026c277f3acaecd68f241014be56e0ba9de:1294801498073389687779189248259151038397634208327984067813333593567120064768:BUY",
+    "time": 1797755008002,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jensen Huang's resignation or removal be announced again and Nvidia's market cap be below $4T at the end of 2027?",
+    "slug": "jensen-huang-resigned-or-removed-again-and-nvidia-4t-end-of-2027-resigned-under",
+    "outcome": "Yes",
+    "asset": "1294801498073389687779189248259151038397634208327984067813333593567120064768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe37ff0a880e98d4d32f2af47b4514026c277f3acaecd68f241014be56e0ba9de",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
