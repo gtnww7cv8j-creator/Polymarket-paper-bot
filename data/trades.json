@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x792ea9950fbdb95c8e182ddc97ded7206cd2ebb9afac797bf774aad04c335ca1:808555501124844385588626044079853293763415523104230798352717506079113609216:BUY",
-    "time": 1797756306531,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sleigh Ride - The Ronettes be in the Billboard Top 10 for the week of January 2, 2027?",
-    "slug": "will-sleigh-ride-the-ronettes-be-in-the-billboard-top-10-for-the-week-of-january-2-2027-02",
-    "outcome": "Yes",
-    "asset": "808555501124844385588626044079853293763415523104230798352717506079113609216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x792ea9950fbdb95c8e182ddc97ded7206cd2ebb9afac797bf774aad04c335ca1",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0x2347df598bd8d90a6df2ea09273f5148393e22877f486f47e924b8b73d9db5f1:583025040488088081327680503281132232335114873519029542992678847185472004822:BUY",
     "time": 1797756339379,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x252c4021f0506065121dad04a7301643782be440de28d9e1d57fdbdaad6244c1",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xd1f5ff025d4e401de262d3fb74e01050b283b31720ae46537f862b8d8cd7e339:17662956838845763313888332899249217048170035227562355670592953332518715008451:BUY",
+    "time": 1797764846249,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Christian McCaffrey be the highest-scoring RB of the 2026-27 NFL season?",
+    "slug": "will-christian-mccaffrey-be-the-highest-scoring-rb-of-the-2026-27-nfl-season-20260806224130430",
+    "outcome": "Yes",
+    "asset": "17662956838845763313888332899249217048170035227562355670592953332518715008451",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd1f5ff025d4e401de262d3fb74e01050b283b31720ae46537f862b8d8cd7e339",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
