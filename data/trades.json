@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x70483bffb1b30dc88d7ed1993207b296afcf13c8f983e35b49e53b3b9e969a30:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
-    "time": 1797729387350,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Bears vs. Bills",
-    "slug": "nfl-chi-buf-2026-12-20",
-    "outcome": "Bills",
-    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411265",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x70483bffb1b30dc88d7ed1993207b296afcf13c8f983e35b49e53b3b9e969a30",
-    "reason": "not enough cash ($0.21) for $8.72"
-  },
-  {
     "id": "0x595fa0ddcd5588386c7941413b6d6aba5411f2ced0fc4a8ce7794d5fbedc1e63:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
     "time": 1797729387352,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xa1deddf70ff2c43ec0da994990cc150c8b8e69d6bad8cc53f016f7ba8f5bf0e7",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0xfd5b8ae5eb585795c786a909a5e7a0c08adbaf6761314c29e27616ef7de085d6:99258505833274674759085458020508016594546467046443835943650764401215030249264:BUY",
+    "time": 1797738615195,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944211",
+    "outcome": "Yes",
+    "asset": "99258505833274674759085458020508016594546467046443835943650764401215030249264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfd5b8ae5eb585795c786a909a5e7a0c08adbaf6761314c29e27616ef7de085d6",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
