@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x856eee426f08f6c520c39c1cfcc38ada0f4d813c3ca924177eaf42e1570d20cd:808555501124844385588626044079853293763415523104230798352717506079113609216:BUY",
-    "time": 1797756306526,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sleigh Ride - The Ronettes be in the Billboard Top 10 for the week of January 2, 2027?",
-    "slug": "will-sleigh-ride-the-ronettes-be-in-the-billboard-top-10-for-the-week-of-january-2-2027-02",
-    "outcome": "Yes",
-    "asset": "808555501124844385588626044079853293763415523104230798352717506079113609216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x856eee426f08f6c520c39c1cfcc38ada0f4d813c3ca924177eaf42e1570d20cd",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0x792ea9950fbdb95c8e182ddc97ded7206cd2ebb9afac797bf774aad04c335ca1:808555501124844385588626044079853293763415523104230798352717506079113609216:BUY",
     "time": 1797756306531,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xa45b7e409f7bb6d9feca935e92b5223376048e2f4f0a18a2470d8676492fc97f",
     "reason": "settles 2027-01-15, more than 2 days out"
+  },
+  {
+    "id": "0x252c4021f0506065121dad04a7301643782be440de28d9e1d57fdbdaad6244c1:896537219195520720070778514448245704491896236362211550594473264347057487872:BUY",
+    "time": 1797764749740,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will a Brainpool curve be broken by June 30, 2027?",
+    "slug": "brainpool-curve-broken-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "896537219195520720070778514448245704491896236362211550594473264347057487872",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x252c4021f0506065121dad04a7301643782be440de28d9e1d57fdbdaad6244c1",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
