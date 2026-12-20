@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xe4366d25bd7a67253f236f624f9ab3b3c981fec4f8a3dc37a5f8ff9ef2962cde:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728285530,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4366d25bd7a67253f236f624f9ab3b3c981fec4f8a3dc37a5f8ff9ef2962cde",
-    "reason": "not enough cash ($0.21) for $8.48"
-  },
-  {
     "id": "0x9338c66692abbffde70e1df29290822e0b9cffaabd966cb11015ce2a8c89eaf9:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728285532,
     "status": "SKIPPED",
@@ -6204,5 +6186,23 @@
     "pnl": null,
     "sourceTx": "0x45f5a99f75cac2a2e963bf470f91896cbefd7c1ed546f8237c4ce27e0ffc003c",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x91349fe5392f5fa2d96edd0cc6e7e67e5e654cb958cc7c23907c3a8276e88f4b:561410253141493704244124983209332611581540401536435223748249840452661936128:BUY",
+    "time": 1797731367168,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Inception Labs be acquired or acquihired before 2028?",
+    "slug": "will-inception-labs-be-acquired-or-acquihired-before-2028",
+    "outcome": "Yes",
+    "asset": "561410253141493704244124983209332611581540401536435223748249840452661936128",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x91349fe5392f5fa2d96edd0cc6e7e67e5e654cb958cc7c23907c3a8276e88f4b",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
