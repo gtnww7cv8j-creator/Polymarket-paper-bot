@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa63fae62cb538c0ccf7ac3371e25e9702fa691983963b44101ff7e6cd50ff745:62871309352580869763467510094297200879845182176270015180148839092907382240560:BUY",
-    "time": 1797765626486,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 35 and 44 on January 8?",
-    "slug": "will-the-fear-greed-index-be-35-44-on-january-8-2027",
-    "outcome": "Yes",
-    "asset": "62871309352580869763467510094297200879845182176270015180148839092907382240560",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa63fae62cb538c0ccf7ac3371e25e9702fa691983963b44101ff7e6cd50ff745",
-    "reason": "settles 2027-01-09, more than 2 days out"
-  },
-  {
     "id": "0x0c025b5093e7820dd7036c278751a347478c29a0da9b6ed793c454dc72802e5f:62871309352580869763467510094297200879845182176270015180148839092907382240560:BUY",
     "time": 1797765626492,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xc305dba3d1ced7d4f04712c842ee2e84f69f9aea70933e5a1a1ff28dd18697b0",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x59a1904d49e0e0168ba0edb978a0a4b8a28a78880e09964cb007e3b6f94623bf:56578590296466843530583347291490825842698068202811796064562708127671138529551:BUY",
+    "time": 1797771831553,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US imposes new sanctions on China by December 31, 2026?",
+    "slug": "us-imposes-new-sanctions-on-china-by-december-31-20261120",
+    "outcome": "Yes",
+    "asset": "56578590296466843530583347291490825842698068202811796064562708127671138529551",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x59a1904d49e0e0168ba0edb978a0a4b8a28a78880e09964cb007e3b6f94623bf",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
