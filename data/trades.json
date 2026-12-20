@@ -6257,5 +6257,23 @@
     "pnl": null,
     "sourceTx": "0x35f035d181daa2a159db5d0d36a56844315f8bc3dde1103ada0e49349ba7bba1",
     "reason": "not enough cash ($10.56) for $25"
+  },
+  {
+    "id": "0x1cf7ce93827eaec98e9112024ee2b32ce0561b4d0c67698826e28589b124c827:611016305978917493359104571938345603751778564462115858538026859639120855040:BUY",
+    "time": 1797731791704,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Bears (-1.5)",
+    "slug": "nfl-chi-buf-2026-12-20-spread-away-1pt5",
+    "outcome": "Bears",
+    "asset": "611016305978917493359104571938345603751778564462115858538026859639120855040",
+    "price": 0.57,
+    "shares": 8.7719,
+    "usd": 5,
+    "pnl": null,
+    "sourceTx": "0x1cf7ce93827eaec98e9112024ee2b32ce0561b4d0c67698826e28589b124c827",
+    "reason": "trader bet $43 vs usual $43 (1.0x)"
   }
 ]
