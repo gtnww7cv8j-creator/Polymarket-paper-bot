@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xb0656ee76ede6698b69db43ebeb6a4544a1e3a02d1e9e130fb416f9fcdf80453:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728804711,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb0656ee76ede6698b69db43ebeb6a4544a1e3a02d1e9e130fb416f9fcdf80453",
-    "reason": "not enough cash ($0.21) for $4.69"
-  },
-  {
     "id": "0x94891fb09f0c00bca9ec2c7abecb682179e3648641269a61eefe2c3c21b308ee:942283985279751975540413188833446554311970971747082800717009792049480729344:BUY",
     "time": 1797728804849,
     "status": "SKIPPED",
@@ -6418,5 +6400,23 @@
     "pnl": null,
     "sourceTx": "0x3f9fb73c8ded11b4662b206698222f730f8c4c5ffcf8928032883821e3ab02e6",
     "reason": "settles 2027-04-19, more than 2 days out"
+  },
+  {
+    "id": "0x1dc47f2fdd6c6f8bfd6861b6e661b35b584836956bcca4742aa46e5439d9ba3a:880241298229296780083426354055466530301142981352714314073380038003272974337:BUY",
+    "time": 1797737321872,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Odisha FC vs. Kerala Blasters FC: O/U 2.5",
+    "slug": "isp-ddy-ker-2026-12-20-total-2pt5",
+    "outcome": "Under",
+    "asset": "880241298229296780083426354055466530301142981352714314073380038003272974337",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1dc47f2fdd6c6f8bfd6861b6e661b35b584836956bcca4742aa46e5439d9ba3a",
+    "reason": "not enough cash ($10.61) for $18.82"
   }
 ]
