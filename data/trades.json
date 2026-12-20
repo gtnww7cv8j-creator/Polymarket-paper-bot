@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd0fbe544e78b23f33462c858a9a6fd1bfde6bf551bbf2e998cf1589c032a881e:886503176500208647227220972326359605527059823559683408172098612053288157185:BUY",
-    "time": 1797765170174,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: CD Castellón (-1.5)",
-    "slug": "es2-cas-gra-2026-12-20-spread-home-1pt5",
-    "outcome": "Granada CF",
-    "asset": "886503176500208647227220972326359605527059823559683408172098612053288157185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd0fbe544e78b23f33462c858a9a6fd1bfde6bf551bbf2e998cf1589c032a881e",
-    "reason": "not enough cash ($0.61) for $1"
-  },
-  {
     "id": "0xe1eddf562d7aa5d54b42c5389d0e74a68308806a1ab57c14fd13d3d054bd8797:6796158731768612885321317019766516000092978449643179056146534163660778392486:BUY",
     "time": 1797765266282,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xf92f6689e1f1a7177c50e5ae957c9b0e483e588c1d5bc9f7579da7623d0f115c",
     "reason": "settles 2027-01-11, more than 2 days out"
+  },
+  {
+    "id": "0x769630c85467b7c146bb3c69dbb228f839cea9878585cd554de7dbe3f2dcea46:70964271120688637747469471233682571076277052753177407567493890091730291749571:BUY",
+    "time": 1797771636909,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Fiorentina be relegated from the 2026-27 Serie A?",
+    "slug": "will-fiorentina-be-relegated-from-serie-a-2026-27",
+    "outcome": "No",
+    "asset": "70964271120688637747469471233682571076277052753177407567493890091730291749571",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x769630c85467b7c146bb3c69dbb228f839cea9878585cd554de7dbe3f2dcea46",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
