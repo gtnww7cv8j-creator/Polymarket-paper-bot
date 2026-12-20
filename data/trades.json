@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5c4ccca920c21a2615ce46716d1a70336b06667207303484da710de2e1cce081:647390587707632992146114667690878760520521759927502163005161792712657076225:BUY",
-    "time": 1797750394933,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will DeepSeek be added to the Entity List before 2028?",
-    "slug": "will-deepseek-be-added-to-the-entity-list-before-2028",
-    "outcome": "No",
-    "asset": "647390587707632992146114667690878760520521759927502163005161792712657076225",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5c4ccca920c21a2615ce46716d1a70336b06667207303484da710de2e1cce081",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x29134a8172ea04c5c7a3404a8b8f6889acb61b882c522ef734a0ade3fa1c820f:647390587707632992146114667690878760520521759927502163005161792712657076225:BUY",
     "time": 1797750394938,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x8416f5a2d9a3334e46af3a9ecd3405a48f26754d6b1eb336e016bba38da4a6ec",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xf3f6eeb0560464a3f4e1281cdf3a972626f67bb1e8081528ca29f1201b97901f:96076518431843920442292630367661417212274890671660279177527169049762638545307:BUY",
+    "time": 1797760234153,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "outcome": "Yes",
+    "asset": "96076518431843920442292630367661417212274890671660279177527169049762638545307",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3f6eeb0560464a3f4e1281cdf3a972626f67bb1e8081528ca29f1201b97901f",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
