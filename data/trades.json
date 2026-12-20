@@ -1092,24 +1092,6 @@
     "reason": "trader bet $170 vs usual $1282 (0.1x)"
   },
   {
-    "id": "0xcdd0bc53d00f95178ffc54d635b8e1eb9b917930df81c17c17bb010571e9e2e3:611016305978917493359104571938345603751778564462115858538026859639120855040:BUY",
-    "time": 1797737555021,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Bears (-1.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-away-1pt5",
-    "outcome": "Bears",
-    "asset": "611016305978917493359104571938345603751778564462115858538026859639120855040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcdd0bc53d00f95178ffc54d635b8e1eb9b917930df81c17c17bb010571e9e2e3",
-    "reason": "not enough cash ($2.61) for $18.66"
-  },
-  {
     "id": "0x4eb2d4838f725cab2ac8a6ecbbaa4c84bd1314a8695b913357d706d90130f3dc:611016305978917493359104571938345603751778564462115858538026859639120855040:BUY",
     "time": 1797737555120,
     "status": "FILLED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x08d47635f62239e7de3d3c4aca4c9ca1e0ab9dde70e2d899377fbd2226fb9db8",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe50977dcbe43ea7a953d3a1a37fd1d308c5c74f52921e2078e3e031140c276e7:719882981158707890034022246330522431869587980029245806098674146255721988097:BUY",
+    "time": 1797744955314,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: NEC (-1.5)",
+    "slug": "ere-nec-ado-2026-12-20-spread-home-1pt5",
+    "outcome": "ADO Den Haag",
+    "asset": "719882981158707890034022246330522431869587980029245806098674146255721988097",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe50977dcbe43ea7a953d3a1a37fd1d308c5c74f52921e2078e3e031140c276e7",
+    "reason": "not enough cash ($0.61) for $5.68"
   }
 ]
