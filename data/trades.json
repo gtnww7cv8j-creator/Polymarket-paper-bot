@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x438095f3ca0b40d3b7708441f3be2c83141645ef0d551f58e085f76c2ad6d085:95673930524068711699636122651053389769249911806187907233331426263541126660808:BUY",
-    "time": 1797744045527,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ivar Stenberg win the 2026-27 Calder Trophy?",
-    "slug": "will-ivar-stenberg-win-the-2026-27-calder-trophy-20260624213343996",
-    "outcome": "No",
-    "asset": "95673930524068711699636122651053389769249911806187907233331426263541126660808",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x438095f3ca0b40d3b7708441f3be2c83141645ef0d551f58e085f76c2ad6d085",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x9ac1eedcfbe4af9f623abb5fac54b971c91f117438b350118c6bccd547273f69:59334892388314364343641330268117731667539171131691190627803524484537035828660:BUY",
     "time": 1797744045531,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x5c38b2b58ce4bf6f0b9ed3799f015b84f46d71fe808c77ec03f00a919545d6c5",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x9f5fec0ef2306b2cf40b1ffeddeac46e0b2b435cc5a73f1bcb304b5d206c6df0:779294914166678240041393099349755187554438604448142814745537513523651805185:BUY",
+    "time": 1797754423411,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: St. Truidense VV (-1.5)",
+    "slug": "bel1-stt-kor-2026-12-20-spread-home-1pt5",
+    "outcome": "KV Kortrijk",
+    "asset": "779294914166678240041393099349755187554438604448142814745537513523651805185",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9f5fec0ef2306b2cf40b1ffeddeac46e0b2b435cc5a73f1bcb304b5d206c6df0",
+    "reason": "not enough cash ($0.61) for $1.12"
   }
 ]
