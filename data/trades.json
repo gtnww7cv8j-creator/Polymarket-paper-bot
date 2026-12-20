@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x9b71853341611e1364faef10c01cb8928ac80b567bd327515a6d303eb4765517:1086925153758494995401848256839464398198290164382717013454272517417505653760:BUY",
-    "time": 1797737622111,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marine Le Pen win the second round of the 2027 French presidential election by less than 5%?",
-    "slug": "will-marine-le-pen-win-the-second-round-of-the-2027-french-presidential-election-less-than-5",
-    "outcome": "Yes",
-    "asset": "1086925153758494995401848256839464398198290164382717013454272517417505653760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b71853341611e1364faef10c01cb8928ac80b567bd327515a6d303eb4765517",
-    "reason": "settles 2027-05-03, more than 2 days out"
-  },
-  {
     "id": "0x712c2f65a63f2406df8e8e3d77c21d2e44b185381a7d9655388afad3b8135a23:43221730769523594374671225082925163360726154703451787310645374445748090687452:BUY",
     "time": 1797737655190,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xeb6e881b294e26d94f4a5a154ea487572aaa1c3200f08ef5e95067198dc7fbf6",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5f0422999321bfd6b7a58732febc92fab424772f0b366bf7aa9e714583f29ab6:577867214321537182923463731907910114668887889493383185816392646252331794433:BUY",
+    "time": 1797745052313,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Cavaliers (-7.5)",
+    "slug": "nba-uta-cle-2026-12-20-spread-home-7pt5",
+    "outcome": "Jazz",
+    "asset": "577867214321537182923463731907910114668887889493383185816392646252331794433",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f0422999321bfd6b7a58732febc92fab424772f0b366bf7aa9e714583f29ab6",
+    "reason": "not enough cash ($0.61) for $5.68"
   }
 ]
