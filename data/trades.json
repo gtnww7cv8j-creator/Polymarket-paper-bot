@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1f939efcb87fef85690eba42c36402d0193fa782ed8d7ce45872019230f7ed97:30072348565478302750198876081143273757119653365741275677520918105022287518421:BUY",
-    "time": 1797755267133,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index hit $4.00 (LOW) by December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-hit-4pt00-low-by-december-31-2026-20260709171105509",
-    "outcome": "Yes",
-    "asset": "30072348565478302750198876081143273757119653365741275677520918105022287518421",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1f939efcb87fef85690eba42c36402d0193fa782ed8d7ce45872019230f7ed97",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x9020199bb6ee67a8a1cff4ee19c2e4a91ef9ed5f346023265d3521f7f01ef9cd:69178802358315281116585880798121785806944483212655941729140882923499753788758:BUY",
     "time": 1797755299267,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xc7ac31accae3f0505d090a8170010625c35b9a44e4cc18795c80570721919471",
     "reason": "settles 2027-01-19, more than 2 days out"
+  },
+  {
+    "id": "0x11de546a8953ed29301ebe99d55c370d238dd23e2780773515c0dcf76d8ab6a9:27009828131226961984270464935109579094943094734484465062113393728407151490708:BUY",
+    "time": 1797763709886,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will South African inflation be between 4.4% and 4.7% in 2026?",
+    "slug": "will-south-african-inflation-be-between-4pt4-and-4pt7-in-2026",
+    "outcome": "No",
+    "asset": "27009828131226961984270464935109579094943094734484465062113393728407151490708",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11de546a8953ed29301ebe99d55c370d238dd23e2780773515c0dcf76d8ab6a9",
+    "reason": "settles 2027-01-21, more than 2 days out"
   }
 ]
