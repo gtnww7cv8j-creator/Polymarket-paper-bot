@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x01af751160cb72c0ffc5c352d951cae1b1e9c153879c9c769a331c94c8118926:55021988917924481043518007211446871274659907904193052903340081599743852791196:BUY",
-    "time": 1797737885337,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI lab announces Yang-Mills solution in 2026?",
-    "slug": "will-ai-solve-yang-mills-in-2026",
-    "outcome": "No",
-    "asset": "55021988917924481043518007211446871274659907904193052903340081599743852791196",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x01af751160cb72c0ffc5c352d951cae1b1e9c153879c9c769a331c94c8118926",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb209fdf3f76fefcaac891e9d7911227db6981318127b8e21a5a71ad3e6d90501:82581313058890085421008842067671553203830530700369010103297716435245404523305:BUY",
     "time": 1797737952386,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xa98975241e96f8168d34d879d45bd33925fa2bb5f0b7ed86e6916e710b3f0dde",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0xf818005562aa98c2f2dd0c969a20596faefb4eca5df4bbf5ed40ebb70568211b:30072348565478302750198876081143273757119653365741275677520918105022287518421:BUY",
+    "time": 1797746027355,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index hit $4.00 (LOW) by December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-hit-4pt00-low-by-december-31-2026-20260709171105509",
+    "outcome": "Yes",
+    "asset": "30072348565478302750198876081143273757119653365741275677520918105022287518421",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf818005562aa98c2f2dd0c969a20596faefb4eca5df4bbf5ed40ebb70568211b",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
