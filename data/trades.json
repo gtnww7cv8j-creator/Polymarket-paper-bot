@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x58d886fb0e032762160e6b9f5c37f3ca448627eaba73ff1633db5b0217edee24:1002503526892802108019434349608756305665026824101426057527761389349849009152:BUY",
-    "time": 1797757476291,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Robert F. Kennedy Jr. win the Michigan Republican primary?",
-    "slug": "will-robert-f-kennedy-jr-win-the-michigan-republican-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "1002503526892802108019434349608756305665026824101426057527761389349849009152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x58d886fb0e032762160e6b9f5c37f3ca448627eaba73ff1633db5b0217edee24",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x4d0492efb3101b8fe128cc6bb22ba097e56007180b6765f1a737534033c24a99:1002503526892802108019434349608756305665026824101426057527761389349849009920:BUY",
     "time": 1797757476306,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x917b5bee7d9937b2ce873caf1b484984a28b3a59a20c0c5f6671d1da7149a0d6",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0x484f9a2f5abdbba9e7444aea856f64c142a0189e7ad4942e56ddb1c218291ca7:3351280184394629167493284830212813001116956262089727901595103690299967605966:BUY",
+    "time": 1797767346054,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic have a #1 AI model by December 31, 2026?",
+    "slug": "will-anthropic-have-a-1-ai-model-by-december-31-2026",
+    "outcome": "No",
+    "asset": "3351280184394629167493284830212813001116956262089727901595103690299967605966",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x484f9a2f5abdbba9e7444aea856f64c142a0189e7ad4942e56ddb1c218291ca7",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
