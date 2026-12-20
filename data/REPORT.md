@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 02:56:48 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 02:57:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $275.01 | **$110.01** | $0.24 | $89.77 | 9 | 3 / 2 |
+| $277.76 | **$112.76** | $20.36 | $94.70 | 8 | 4 / 2 |
 
 ## Open bets
 
@@ -12,11 +12,10 @@ _Updated Sun, 20 Dec 2026 02:56:48 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $111.28 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $44.12 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $19.97 | xtxpleasecallme |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $20.66 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $22.96 | Robloxlegend2008 |
+| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.00 | Robloxlegend2008 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $23.84 | xtxpleasecallme |
-| Magic vs. Hawks | Hawks | $15.19 | $20.11 | Sassy-Bucket |
 | Spread: Bears (-1.5) | Bears | $6.00 | $5.20 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 
@@ -24,6 +23,7 @@ _Updated Sun, 20 Dec 2026 02:56:48 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 02:57 | SETTLED | Magic vs. Hawks | Hawks | $20.12 | $4.93 | market resolved: won |
 | 12-20 02:29 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.32 |  | trader bet $2 vs usual $2 (0.9x) |
 | 12-20 02:03 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $3 vs usual $43 (0.1x) |
 | 12-20 01:56 | BUY | Spread: Bears (-1.5) | Bears | $5.00 |  | trader bet $43 vs usual $43 (1.0x) |
@@ -63,4 +63,3 @@ _Updated Sun, 20 Dec 2026 02:56:48 GMT · paper money only_
 | 12-19 21:31 | BUY | Spread: Seahawks (-9.5) | Eagles | $11.02 |  | trader bet $40 vs usual $18 (2.2x) |
 | 12-19 21:30 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $6.25 |  | trader bet $26 vs usual $21 (1.3x) |
 | 12-19 21:30 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.50 |  | trader bet $209 vs usual $21 (10.0x) |
-| 12-19 21:30 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.50 |  | trader bet $105 vs usual $21 (5.0x) |

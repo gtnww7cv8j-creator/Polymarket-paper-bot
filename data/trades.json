@@ -6311,5 +6311,22 @@
     "pnl": null,
     "sourceTx": "0xd7cfd5bfc703c4bd1a672a16c34a40591abc0f5f80488bcf258aca5430540e1e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:512347229939121026426350496239700350641506705163393035659425361434301693953",
+    "time": 1797735438084,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Magic vs. Hawks",
+    "slug": "nba-orl-atl-2026-12-19",
+    "outcome": "Hawks",
+    "asset": "512347229939121026426350496239700350641506705163393035659425361434301693953",
+    "price": 1,
+    "shares": 20.1192,
+    "usd": 20.1192,
+    "pnl": 4.9292,
+    "reason": "market resolved: won"
   }
 ]
