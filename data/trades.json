@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x18792a6ba569dbf904358133c8cd8357270ee7fbe1a156ece7b8b4260db3d0b8:48349102296964244565265972893084318904691323140601622321179657529411865522559:BUY",
-    "time": 1797799392192,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Cleveland Browns win the 2026 AFC North?",
-    "slug": "will-cleveland-browns-win-the-2026-afc-north",
-    "outcome": "Yes",
-    "asset": "48349102296964244565265972893084318904691323140601622321179657529411865522559",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x18792a6ba569dbf904358133c8cd8357270ee7fbe1a156ece7b8b4260db3d0b8",
-    "reason": "settles 2027-01-18, more than 2 days out"
-  },
-  {
     "id": "0xe82e08eb8224048c69f7f2919283a63725ad9bec54e56b80f985ef716acd419d:510841735720971034984739356007726959575786263305475649665621110179619667968:BUY",
     "time": 1797799477537,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x61f2c0401bb494e9db10112ecac7c52e80d0a6465adfda4832dc89603e036f50",
     "reason": "not enough cash ($0.49) for $1.67"
+  },
+  {
+    "id": "0xb50a513175b6fb49201bfd6860dbf2b4597e5d89635b3557e58d8ef0bd07aa96:8182284244573721811007104153480778118004340430993350515122130470706726063028:BUY",
+    "time": 1797801948786,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jean Silva fight Lerone Murphy next?",
+    "slug": "will-jean-silva-fight-lerone-murphy-next",
+    "outcome": "Yes",
+    "asset": "8182284244573721811007104153480778118004340430993350515122130470706726063028",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb50a513175b6fb49201bfd6860dbf2b4597e5d89635b3557e58d8ef0bd07aa96",
+    "reason": "settles 2027-09-15, more than 2 days out"
   }
 ]
