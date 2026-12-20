@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x637ed52a4a72f1992a887e8a5346582fc29d325ac27608e446adf3876125a3e9:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797727671642,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x637ed52a4a72f1992a887e8a5346582fc29d325ac27608e446adf3876125a3e9",
-    "reason": "not enough cash ($0.21) for $1.32"
-  },
-  {
     "id": "0x12d696b546275a8ec4763a5787ecd54c5832d4f7d512c96b2ae9cd41acc9bafb:22706899755666661902144066624612265850022970410531855194693142318577580210233:BUY",
     "time": 1797727671785,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0x9c3a290adc9f5069d0bdb90a2276047ba996250ce594c9f509ce6898d0d1c2ab",
     "reason": "not enough cash ($0.21) for $24.47"
+  },
+  {
+    "id": "0xe0906d9f5b7a91ef4c78a5b4a279379a0a30da286b07ba91e36260be6c277769:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
+    "time": 1797729355215,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Bears vs. Bills",
+    "slug": "nfl-chi-buf-2026-12-20",
+    "outcome": "Bills",
+    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe0906d9f5b7a91ef4c78a5b4a279379a0a30da286b07ba91e36260be6c277769",
+    "reason": "not enough cash ($0.21) for $10.09"
   }
 ]
