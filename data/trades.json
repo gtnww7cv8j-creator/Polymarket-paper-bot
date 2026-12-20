@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x73ef7f01101eb6644e049a6b9de8791862609a8287ee4f91bcfbf8159ea52c3f:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
-    "time": 1797787128802,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Will Arsenal FC win on 2026-12-20?",
-    "slug": "epl-ars-mun-2026-12-20-ars",
-    "outcome": "Yes",
-    "asset": "1278685767996035909267155121657126208052433482612169254470823295784339898368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x73ef7f01101eb6644e049a6b9de8791862609a8287ee4f91bcfbf8159ea52c3f",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x5473b3046eca11512a411bd588d72e65ef4130287c108f275b20078405199153:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
     "time": 1797787128805,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xaaa8bc38af2d7bbc4ac229e1ec2e635e349dbf1d09f9653f91f802c36fbe54fc",
     "reason": "settles 2027-02-04, more than 2 days out"
+  },
+  {
+    "id": "0x13ac34490e86bfe7cb6c51dedf9444d8ffbc41f4a311b55e7e690fba44f0c537:459734730090133282528004079483031499802750196606294180353032285838525857792:BUY",
+    "time": 1797789640280,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+    "traderName": "Robloxlegend2008",
+    "title": "Jaguars vs. Texans: O/U 40.5",
+    "slug": "nfl-jax-hou-2026-12-20-total-40pt5",
+    "outcome": "Over",
+    "asset": "459734730090133282528004079483031499802750196606294180353032285838525857792",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x13ac34490e86bfe7cb6c51dedf9444d8ffbc41f4a311b55e7e690fba44f0c537",
+    "reason": "not enough cash ($0.49) for $6.81"
   }
 ]
