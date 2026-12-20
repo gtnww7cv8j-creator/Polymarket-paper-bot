@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x9ffd117907c3282f891b912f294054d213e528a18c127a4dce9c759165f03f76:1346861253692658861807565671784867780126228185109283166000289679539477414145:BUY",
-    "time": 1797800591658,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Dr. Seuss' The Grinch\" be the #2 global Netflix movie this week?",
-    "slug": "will-dr-seuss-the-grinch-be-the-2-global-netflix-movie-this-week-20261222",
-    "outcome": "No",
-    "asset": "1346861253692658861807565671784867780126228185109283166000289679539477414145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9ffd117907c3282f891b912f294054d213e528a18c127a4dce9c759165f03f76",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0x4758def5d4244bc961670795567d8249757d0ca77b1d330fbbdcf1b96cbdd0f0:531865553586586955192160414950578851110842883127873753898480490958406287361:BUY",
     "time": 1797800625366,
     "status": "SKIPPED",
@@ -6698,5 +6680,23 @@
     "pnl": null,
     "sourceTx": "0x532a2f1a9e5871c463342605e55ebfe80f9f696f0394b3392e2ac117d12c4e3c",
     "reason": "settles 2027-01-18, more than 2 days out"
+  },
+  {
+    "id": "0x09f540f8e04a2533f1b1af4e3935b910d9a5db89dd7b96f1ccf847cd7305f299:1160010437657843320033668530682166047174338756983782828442220738758790088192:BUY",
+    "time": 1797804688989,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Cyril Jefferson be the 2028 Democratic nominee for Senate in North Carolina?",
+    "slug": "will-cyril-jefferson-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
+    "outcome": "Yes",
+    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790088192",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x09f540f8e04a2533f1b1af4e3935b910d9a5db89dd7b96f1ccf847cd7305f299",
+    "reason": "settles 2028-03-08, more than 2 days out"
   }
 ]
