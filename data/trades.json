@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x3434ab1bdf8bfac7531f952b4b00cede7c5d79fca4ac704f736293dacf2f06c7:710553351877554252866114627677872147130618094885739620582349468831542411264:BUY",
-    "time": 1797738151742,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Bears vs. Bills",
-    "slug": "nfl-chi-buf-2026-12-20",
-    "outcome": "Bears",
-    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411264",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3434ab1bdf8bfac7531f952b4b00cede7c5d79fca4ac704f736293dacf2f06c7",
-    "reason": "not enough cash ($0.61) for $5.13"
-  },
-  {
     "id": "0xf5a8c7503d9f56b63bb0930aba1163f57f28b443a8e8c44e7075df804bf1de1f:710553351877554252866114627677872147130618094885739620582349468831542411264:BUY",
     "time": 1797738151748,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x13f1c75d4921026a59a5e6ed914a0d1fc434c958382830a45a247f613048cf40",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x951b3de5e7db0595887dc9be813bc3392423df62c1c0f083adde78adae764e8d:11926802849086801581889865065937476762056961308967306687645181823297079131589:BUY",
+    "time": 1797746617407,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 25 and 34 on March 31?",
+    "slug": "will-the-fear-greed-index-be-25-34-on-march-31-2027",
+    "outcome": "Yes",
+    "asset": "11926802849086801581889865065937476762056961308967306687645181823297079131589",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x951b3de5e7db0595887dc9be813bc3392423df62c1c0f083adde78adae764e8d",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
