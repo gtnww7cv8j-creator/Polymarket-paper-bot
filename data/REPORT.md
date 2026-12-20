@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:25:43 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:26:44 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $192.16 | **$27.16** | $10.61 | $94.70 | 12 | 4 / 2 |
+| $204.55 | **$39.55** | $10.61 | $94.70 | 12 | 4 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $29.99 | sinasinner |
-| Bears vs. Bills | Bears | $50.00 | $37.39 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $22.57 | xtxpleasecallme |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $31.92 | sinasinner |
+| Bears vs. Bills | Bears | $50.00 | $43.28 | Sassy-Bucket |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.13 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $28.06 | Robloxlegend2008 |
+| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $30.36 | Robloxlegend2008 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $26.27 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $6.00 | $4.26 | sinasinner |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.70 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $6.00 | $4.99 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.68 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
