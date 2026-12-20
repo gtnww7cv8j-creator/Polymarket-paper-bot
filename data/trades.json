@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x296f46992a7cb9f20ba23362a96ec64a914cdd74d772e0c1a2701399ff42ce25:543836979922359949946080062708776247011331341300067789652135292587709825025:BUY",
-    "time": 1797728675222,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Bakersfield Roadrunners vs. Loyola Marymount Lions: O/U 150.5",
-    "slug": "cbb-csu-loymry-2026-12-19-total-150pt5",
-    "outcome": "Under",
-    "asset": "543836979922359949946080062708776247011331341300067789652135292587709825025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x296f46992a7cb9f20ba23362a96ec64a914cdd74d772e0c1a2701399ff42ce25",
-    "reason": "not enough cash ($0.21) for $14.8"
-  },
-  {
     "id": "0x0082d32693e78a61b3ad894f8123e1cb12f91ecb1a8630e1dd92037bed4f103a:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728707785,
     "status": "SKIPPED",
@@ -6328,5 +6310,23 @@
     "pnl": null,
     "sourceTx": "0xba49e5182d2cb3778031be8c35214e771f074ad4adb7275458093c5b5334e567",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4047e1e182e413ec4f0301a67ae8f0989d69799da7f249ea06ce48afea98f528:23001740401751492520663287567453153409379489508426378457851747246818764436568:BUY",
+    "time": 1797735794498,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Grok 5 be released by March 31, 2027?",
+    "slug": "will-grok-5-be-released-by-march-31-2027",
+    "outcome": "No",
+    "asset": "23001740401751492520663287567453153409379489508426378457851747246818764436568",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4047e1e182e413ec4f0301a67ae8f0989d69799da7f249ea06ce48afea98f528",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
