@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x83b01b52d14de932725814295bcd6cf7c7626a85e32aa3eda3b510a353958cbe:541161347227199369482872577421104156412560094616372044476088412223014174720:BUY",
-    "time": 1797778701828,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Torino FC vs. Cagliari Calcio: Torino FC O/U 1.5",
-    "slug": "sea-tor-cag-2026-12-20-team-total-home-1pt5",
-    "outcome": "Over",
-    "asset": "541161347227199369482872577421104156412560094616372044476088412223014174720",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x83b01b52d14de932725814295bcd6cf7c7626a85e32aa3eda3b510a353958cbe",
-    "reason": "not enough cash ($0.61) for $6.78"
-  },
-  {
     "id": "0x16f223da6da11eeb352653d8969a2468622873020d1aa17a1659c6c9453a329e:541161347227199369482872577421104156412560094616372044476088412223014174720:BUY",
     "time": 1797778701833,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x2839ff7ccfcf33361fc9c152f4f723b6eb7675545bfefac481625184fa1901fe",
     "reason": "not enough cash ($0.61) for $1.72"
+  },
+  {
+    "id": "0x98cc8af449488dfc3a1fa06b40331e047fbb0834d5e412e2998ee7a858800598:54453917424525034278074552213416826993417912628721671366210736565823460411250:BUY",
+    "time": 1797781022527,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Democrats win Idaho in the 2028 Presidential Election?",
+    "slug": "will-the-democrats-win-idaho-in-the-2028-presidential-election",
+    "outcome": "No",
+    "asset": "54453917424525034278074552213416826993417912628721671366210736565823460411250",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x98cc8af449488dfc3a1fa06b40331e047fbb0834d5e412e2998ee7a858800598",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
