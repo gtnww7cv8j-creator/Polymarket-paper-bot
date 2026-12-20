@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x4e095c700cda75b6278d585b875ea6886f9a0476c6e9368b6a499115609234bc:643612717970844616333027375384405552806535753087823696393203677172126973953:BUY",
-    "time": 1797728090170,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Bulls vs. Mavericks",
-    "slug": "nba-chi-dal-2026-12-19",
-    "outcome": "Mavericks",
-    "asset": "643612717970844616333027375384405552806535753087823696393203677172126973953",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e095c700cda75b6278d585b875ea6886f9a0476c6e9368b6a499115609234bc",
-    "reason": "not enough cash ($0.21) for $1"
-  },
-  {
     "id": "0x74535bb8b64ef4ee888157f311d76eba358d97b4fa3aa00aa43aa5e9217802d9:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728090514,
     "status": "SKIPPED",
@@ -6095,6 +6077,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x24b19e4375051b43a65a4d6f7ddd5723778c095b2f727260f95d21c8694d7678",
+    "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xd4c6a5ae8258c4db16986a0e10254fb19f43f5cdef0fcc5e84548855eb06c8eb:26320205644351634023870208580685420943451662704476755973374133459652138850994:BUY",
+    "time": 1797730225014,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jake Oettinger win the 2026-27 Vezina Trophy?",
+    "slug": "will-jake-oettinger-win-the-2026-27-vezina-trophy",
+    "outcome": "Yes",
+    "asset": "26320205644351634023870208580685420943451662704476755973374133459652138850994",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd4c6a5ae8258c4db16986a0e10254fb19f43f5cdef0fcc5e84548855eb06c8eb",
     "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
