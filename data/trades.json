@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x50c5f08af8b206511f905ed116397fac134f13ba5d688b989ae175e88235403d:64784782637578652179787513645533253534943785287406326276683496477619607259134:BUY",
-    "time": 1797756371838,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 66 and 75 on March 31?",
-    "slug": "will-the-fear-greed-index-be-66-75-on-march-31-2027",
-    "outcome": "Yes",
-    "asset": "64784782637578652179787513645533253534943785287406326276683496477619607259134",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x50c5f08af8b206511f905ed116397fac134f13ba5d688b989ae175e88235403d",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x51d26e1b668c63a9bcf004c3731b571cd44aeaa5b74d0c983c1e4960a357131d:83842677111566694296768351062691753071184594242530747523486799407211237768313:BUY",
     "time": 1797756371874,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xd0fbe544e78b23f33462c858a9a6fd1bfde6bf551bbf2e998cf1589c032a881e",
     "reason": "not enough cash ($0.61) for $1"
+  },
+  {
+    "id": "0xe1eddf562d7aa5d54b42c5389d0e74a68308806a1ab57c14fd13d3d054bd8797:6796158731768612885321317019766516000092978449643179056146534163660778392486:BUY",
+    "time": 1797765266282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Yang-Mills mass gap solved by end of 2028?",
+    "slug": "yang-mills-mass-gap-solved-by-end-of-2028",
+    "outcome": "No",
+    "asset": "6796158731768612885321317019766516000092978449643179056146534163660778392486",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe1eddf562d7aa5d54b42c5389d0e74a68308806a1ab57c14fd13d3d054bd8797",
+    "reason": "settles 2029-01-01, more than 2 days out"
   }
 ]
