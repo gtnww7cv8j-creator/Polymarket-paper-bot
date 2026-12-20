@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xe408e2aaf0f8f17cea480839eb985f15c675bffa759fe96db0e3b4f7455b3404:968104065152540872806347371783285672975310343975104498943384274806664859392:BUY",
-    "time": 1797789534838,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Nathalie Arthaud win the fifth-most votes in the first round of the 2027 French presidential election?",
-    "slug": "will-nathalie-arthaud-win-the-fifth-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "968104065152540872806347371783285672975310343975104498943384274806664859392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe408e2aaf0f8f17cea480839eb985f15c675bffa759fe96db0e3b4f7455b3404",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x8478e3f016e19912ee694596138d95a3e6ee9b5095cf7746062b9f65fea0fbf5:1278685767996035909267155121657126208052433482612169254470823295784339898369:BUY",
     "time": 1797789569293,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x8858c4a416db99f4d1a75ebd4846616cf587ef84e88b36714a431e4a0c675695",
     "reason": "settles 2027-01-15, more than 2 days out"
+  },
+  {
+    "id": "0xebb8723f1dab978d6ce05e39f3ee0406407d0e13b74b656762c99e8913455903:1236509371955967729917708105807588644455419919479828484739814823905198080257:SELL",
+    "time": 1797794566665,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Will Deportivo Alavés vs. Elche CF end in a draw?",
+    "slug": "lal-ala-elc-2026-12-20-draw",
+    "outcome": "No",
+    "asset": "1236509371955967729917708105807588644455419919479828484739814823905198080257",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xebb8723f1dab978d6ce05e39f3ee0406407d0e13b74b656762c99e8913455903",
+    "reason": "no matching position to sell"
   }
 ]
