@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0d9e877a44acf39897ebd8ea287bb557e449ab8d01fa11edcfacc22cd9bd2340:645749201100797833704488585767126411985282785201469079480279609698521448448:BUY",
-    "time": 1797743750421,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Houthis successfully target shipping by January 31, 2027?",
-    "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027",
-    "outcome": "Yes",
-    "asset": "645749201100797833704488585767126411985282785201469079480279609698521448448",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0d9e877a44acf39897ebd8ea287bb557e449ab8d01fa11edcfacc22cd9bd2340",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xf55af6c34fa3788b673672a4fb274847237d5daf21ea31a0d6b51ef9b3f0d8d5:645749201100797833704488585767126411985282785201469079480279609698521448448:BUY",
     "time": 1797743750425,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xb13e530ea7659fdb65bee5d9f5e54ed88d3a5be4c3f829b850761aa2d4c0c590",
     "reason": "no settle date"
+  },
+  {
+    "id": "0xe2d2d7529ac81f3a21821572a3bc4ce24c907157b891515085e22a25e5481c91:34238628793638213603069234967769237415528137445701503301120257988440628257265:BUY",
+    "time": 1797753481885,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US imposes new sanctions on China by December 31, 2026?",
+    "slug": "us-imposes-new-sanctions-on-china-by-december-31-20261120",
+    "outcome": "No",
+    "asset": "34238628793638213603069234967769237415528137445701503301120257988440628257265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe2d2d7529ac81f3a21821572a3bc4ce24c907157b891515085e22a25e5481c91",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
