@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5c6d814f6e1cefb1b1e4f616c8139e173f70f4c09a82a52def72a06ec4fe60a7:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
-    "time": 1797751176137,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will San Antonio Spurs win the 2027 NBA Finals?",
-    "slug": "will-san-antonio-spurs-win-the-2027-nba-finals",
-    "outcome": "Yes",
-    "asset": "47942880964158617614279118228047750547985543191564455484169740327839925876869",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5c6d814f6e1cefb1b1e4f616c8139e173f70f4c09a82a52def72a06ec4fe60a7",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x859c6ac12659a409d5c6a70714f6214b20400af1a2ad26272e2d37b16eb3e752:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
     "time": 1797751176142,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xc91e03cffabcc5c30b55cc3f3f74e0d54fbd4d2ba54f6ddd4da389254b7e7719",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5f99c576da98f84744a9ba0ab97819c7408837dd31a478a036a1d489566320aa:696830487871223837083837506596245064510488387895491978738425772036509925376:BUY",
+    "time": 1797761662794,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Rayo Vallecano de Madrid vs. Málaga CF: Málaga CF O/U 0.5",
+    "slug": "lal-ray-mala-2026-12-20-team-total-away-0pt5",
+    "outcome": "Over",
+    "asset": "696830487871223837083837506596245064510488387895491978738425772036509925376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f99c576da98f84744a9ba0ab97819c7408837dd31a478a036a1d489566320aa",
+    "reason": "not enough cash ($0.61) for $6.27"
   }
 ]
