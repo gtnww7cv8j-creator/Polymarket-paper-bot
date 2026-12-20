@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 11:33:18 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 11:34:20 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $61.25 | **-$103.75** | $0.61 | -$113.20 | 7 | 4 / 7 |
+| $61.24 | **-$103.76** | $0.61 | -$113.20 | 7 | 4 / 7 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Sun, 20 Dec 2026 11:33:18 GMT · paper money only_
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.98 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $0.99 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.10 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.09 | xtxpleasecallme |
 
 ## Latest trades
 
