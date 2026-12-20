@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x22ea148f491838240d4960f786523bbce9682d757edd32f3724d19aac7c4240e:87206275881950801751122410470560311960536818733464484009658685674492390368918:BUY",
-    "time": 1797766533289,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia enter Stavky by December 31, 2026?",
-    "slug": "will-russia-enter-stavky-by-december-31-2026",
-    "outcome": "No",
-    "asset": "87206275881950801751122410470560311960536818733464484009658685674492390368918",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x22ea148f491838240d4960f786523bbce9682d757edd32f3724d19aac7c4240e",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc2e76e3c5b9ffddec0a5bd25e82f80d3713bc0e576cf8d0fa5cf73d491b84540:87206275881950801751122410470560311960536818733464484009658685674492390368918:BUY",
     "time": 1797766533295,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x37bf4f5aee99c51d454e1eaca4df9ff0b73e2a480f16c1f5fa6b23bcfb408a18",
     "reason": "not enough cash ($0.61) for $5.73"
+  },
+  {
+    "id": "0xafdb9c6280d0a08ada7107a517596b074d76448021410734a35399e427b25266:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
+    "time": 1797773068362,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI labs announce 3 Millennium solutions in 2026?",
+    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
+    "outcome": "No",
+    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xafdb9c6280d0a08ada7107a517596b074d76448021410734a35399e427b25266",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
