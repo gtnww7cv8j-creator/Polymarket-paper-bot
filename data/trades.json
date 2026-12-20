@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb063a80f525f23e7b8e20b634b3223413b492839b15f732fa058a5bc2052c0e0:969554425460390927439429230034328069695237695178499631206953451436617237249:BUY",
-    "time": 1797743980752,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Elon Musk’s net worth be between $800B and $900B on December 31, 2026?",
-    "slug": "will-elon-musks-net-worth-be-between-800b-and-900b-on-december-31-2026",
-    "outcome": "No",
-    "asset": "969554425460390927439429230034328069695237695178499631206953451436617237249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb063a80f525f23e7b8e20b634b3223413b492839b15f732fa058a5bc2052c0e0",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x9de4a8bdd75e724d1767420aa4bbf9baac334d80f94d800e2667ce90243a7f24:60264078889174576404301781233915081279449680172027118015131648130288765310869:BUY",
     "time": 1797744013330,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x9141e79b21491546663533fd6cf646c439f0e4d1e33c9fb06ecff93bdb461c89",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x299225f2bab5f33da3803496de7059d97939d265294ba32bad2f53bb8f22413d:59963905291769609339374977437907907694040803251956064588582269566470050225035:BUY",
+    "time": 1797754260781,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SpaceX Starship Flight Test 16 launch by December 21, 2026?",
+    "slug": "will-spacex-starship-flight-test-16-launch-by-december-21-2026",
+    "outcome": "Yes",
+    "asset": "59963905291769609339374977437907907694040803251956064588582269566470050225035",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x299225f2bab5f33da3803496de7059d97939d265294ba32bad2f53bb8f22413d",
+    "reason": "not enough cash ($0.61) for $6.05"
   }
 ]
