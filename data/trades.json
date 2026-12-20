@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x1e13cf2bdacad17730906c9df68b53aac32a7da0eb93cf7c06d05f24f24cf8ff:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
-    "time": 1797787128830,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Will Arsenal FC win on 2026-12-20?",
-    "slug": "epl-ars-mun-2026-12-20-ars",
-    "outcome": "Yes",
-    "asset": "1278685767996035909267155121657126208052433482612169254470823295784339898368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1e13cf2bdacad17730906c9df68b53aac32a7da0eb93cf7c06d05f24f24cf8ff",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xfc7bae68cdd398e9bbba5df9192fa02b75d4a08f00e079703d386d5ec6d8dff2:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
     "time": 1797787128833,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xed7edf760be7aef5057b3ddccaad78ab6af05829c35a184c22b07ecc54518439",
     "reason": "not enough cash ($0.49) for $6.72"
+  },
+  {
+    "id": "0x6cb604776dae1d26a5d83fbb5561d3c6522d4719af6fd7f3511ab6f9a2c91840:22071892340393375182284122191968008340354719027018814774652408859541094854081:BUY",
+    "time": 1797790066455,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Labor win the most seats in the next New South Wales state election?",
+    "slug": "will-labor-win-the-most-seats-in-the-next-new-south-wales-state-election",
+    "outcome": "Yes",
+    "asset": "22071892340393375182284122191968008340354719027018814774652408859541094854081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6cb604776dae1d26a5d83fbb5561d3c6522d4719af6fd7f3511ab6f9a2c91840",
+    "reason": "settles 2027-03-28, more than 2 days out"
   }
 ]
