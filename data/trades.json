@@ -806,24 +806,6 @@
     "reason": "trader bet $1 vs usual $5 (0.2x)"
   },
   {
-    "id": "0x55007337bb90aa845da604f608736b70fe0d3ee99ea97c3a30ed8302c9b04a4e:72899848462865543220945202532588425068495923433389493382406947679185484132813:BUY",
-    "time": 1797731301292,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Brie Larson as Captain Marvel?",
-    "slug": "brie-larson-as-captain-marvel",
-    "outcome": "Yes",
-    "asset": "72899848462865543220945202532588425068495923433389493382406947679185484132813",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x55007337bb90aa845da604f608736b70fe0d3ee99ea97c3a30ed8302c9b04a4e",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xf4632fb88caa6c94dc7da58334af5b74697c7b15a8ef2ffaacc3190eb8144bde:58391467081855327160506735992195157760163010112382131578233801495091502400832:BUY",
     "time": 1797731301302,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xc58e72f937c8477118ec24c42c8135970e8de3456dd7fad350c0bc43a9c457a2",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6c365210e889ac90beb4cf7b9dae6c3815672610946605083805aa9eba53c0f1:1137012298736171544358619618614482592300970068922253768023225819001249597953:BUY",
+    "time": 1797741368388,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PPI YoY be 6.2% or more in December?",
+    "slug": "will-ppi-yoy-be-6pt2-or-more-in-december",
+    "outcome": "No",
+    "asset": "1137012298736171544358619618614482592300970068922253768023225819001249597953",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c365210e889ac90beb4cf7b9dae6c3815672610946605083805aa9eba53c0f1",
+    "reason": "settles 2027-01-15, more than 2 days out"
   }
 ]
