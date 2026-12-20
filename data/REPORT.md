@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:58:20 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:59:22 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $251.62 | **$86.62** | $5.56 | $89.77 | 9 | 3 / 2 |
+| $251.13 | **$86.13** | $5.56 | $89.77 | 9 | 3 / 2 |
 
 ## Open bets
 
@@ -16,8 +16,8 @@ _Updated Sun, 20 Dec 2026 01:58:20 GMT · paper money only_
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.26 | Robloxlegend2008 |
 | Magic vs. Hawks | Hawks | $15.19 | $16.80 | Sassy-Bucket |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $14.23 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $5.00 | $5.00 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $13.87 | $13.87 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $5.00 | $4.87 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 
 ## Latest trades
