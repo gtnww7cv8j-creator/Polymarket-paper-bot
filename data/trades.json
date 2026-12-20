@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe631c8e6e4f8256e24ec59e13ed834a5f0a3f6fc6ae68c8766f83817843448bd:715235722156692083303362942850856197369724800549565366461915030779777253376:BUY",
-    "time": 1797757312987,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Buriram United vs. Lamphun Warriors FC: Both Teams to Score",
-    "slug": "tha1-bur-lam-2026-12-20-btts",
-    "outcome": "Yes",
-    "asset": "715235722156692083303362942850856197369724800549565366461915030779777253376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe631c8e6e4f8256e24ec59e13ed834a5f0a3f6fc6ae68c8766f83817843448bd",
-    "reason": "not enough cash ($0.61) for $6.33"
-  },
-  {
     "id": "0x57b8f6a02556cab65f90c41e0bbf11c96f1c54cd2b5a567c05341508969b2433:95187385916021332154851385924507761018869367136677107702920295942566634709913:BUY",
     "time": 1797757345432,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x3c4eb8bb4982710ee9c4ed7b8ba458d58771efaf1a5b26e4ccb9602619557803",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf5887fe0b6656d26ccd75a8f9cda5f7040b4283e3effc9b9ac49162ab0179e14:1058182859729531968974213657718213865746823243479651356424303970339981885441:BUY",
+    "time": 1797766860226,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get less than 15 million views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-less-than-15-million-views-on-day-1-20261218",
+    "outcome": "No",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885441",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5887fe0b6656d26ccd75a8f9cda5f7040b4283e3effc9b9ac49162ab0179e14",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
