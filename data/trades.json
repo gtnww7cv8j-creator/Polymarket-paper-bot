@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1fa9e921d8ce1318c64f714ea928f6f3b0cae4185575701287649e1b952f5ecf:32742496737637514774127551301737166681726080892661322869571541934297331295607:BUY",
-    "time": 1797748213691,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will J.D. Vance win the 2028 presidential election?",
-    "slug": "will-jd-vance-win-the-2028-presidential-election-path",
-    "outcome": "No",
-    "asset": "32742496737637514774127551301737166681726080892661322869571541934297331295607",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1fa9e921d8ce1318c64f714ea928f6f3b0cae4185575701287649e1b952f5ecf",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x9a37093e4be34d89785ad5b5332a944ea35f075ef0014b29a97fa2f17a8db0f0:79602597152199907294335029925828817068518963016023047926155170849738530186033:BUY",
     "time": 1797748213705,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x701367784980e79f07091c3d0fe6e29e6eb0cdf130bcc8155766f389c107e110",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xa49cbda818d598ec8420d04fc15bb3394dd4ae94a5c27f78d48e6fa47f150b47:82369192700276362635437266221221002775115899198767855580747142534154921196454:BUY",
+    "time": 1797758740201,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic’s market capitalization be between $1.50T and $1.75T at the end of December 2026?",
+    "slug": "will-anthropics-market-capitalization-be-between-1pt50t-and-1pt75t-at-the-end-of-december-2026",
+    "outcome": "No",
+    "asset": "82369192700276362635437266221221002775115899198767855580747142534154921196454",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa49cbda818d598ec8420d04fc15bb3394dd4ae94a5c27f78d48e6fa47f150b47",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
