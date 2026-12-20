@@ -1,20 +1,21 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:42:58 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:43:59 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $250.93 | **$85.93** | $71.16 | $88.69 | 7 | 2 / 2 |
+| $250.96 | **$85.96** | $58.29 | $88.69 | 8 | 2 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $82.83 | sinasinner |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.83 | xtxpleasecallme |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $24.65 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $24.74 | Robloxlegend2008 |
-| Magic vs. Hawks | Hawks | $15.19 | $16.80 | Sassy-Bucket |
+| Magic vs. Hawks | Hawks | $15.19 | $17.00 | Sassy-Bucket |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $12.87 | $12.87 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 | $3.27 | xtxpleasecallme |
 
@@ -22,6 +23,9 @@ _Updated Sun, 20 Dec 2026 01:42:58 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.25 |  | trader bet $3 vs usual $4 (0.8x) |
+| 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.72 |  | trader bet $3 vs usual $4 (0.9x) |
+| 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $3.90 |  | trader bet $3 vs usual $4 (0.8x) |
 | 12-20 01:37 | BUY | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 |  | trader bet $1 vs usual $2 (0.5x) |
 | 12-20 01:36 | BUY | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 |  | trader bet $49813 vs usual $442 (112.6x) |
 | 12-20 01:26 | BUY | Spread: Heat (-10.5) | Heat | $25.00 |  | trader bet $50 vs usual $2 (29.0x) |
@@ -59,6 +63,3 @@ _Updated Sun, 20 Dec 2026 01:42:58 GMT · paper money only_
 | 12-19 21:28 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $3 vs usual $18 (0.1x) |
 | 12-19 21:27 | BUY | Spread: Seahawks (-9.5) | Eagles | $16.50 |  | trader bet $83 vs usual $22 (3.8x) |
 | 12-19 21:25 | BUY | Spread: Seahawks (-9.5) | Eagles | $3.71 |  | trader bet $13 vs usual $18 (0.7x) |
-| 12-19 21:24 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.53 |  | trader bet $10 vs usual $21 (0.5x) |
-| 12-19 21:24 | BUY | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $2.19 |  | trader bet $3 vs usual $8 (0.4x) |
-| 12-19 21:24 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.50 |  | trader bet $10 vs usual $21 (0.5x) |
