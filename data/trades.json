@@ -698,24 +698,6 @@
     "reason": "trader bet $50 vs usual $2 (29.0x)"
   },
   {
-    "id": "0xd4c6a5ae8258c4db16986a0e10254fb19f43f5cdef0fcc5e84548855eb06c8eb:26320205644351634023870208580685420943451662704476755973374133459652138850994:BUY",
-    "time": 1797730225014,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jake Oettinger win the 2026-27 Vezina Trophy?",
-    "slug": "will-jake-oettinger-win-the-2026-27-vezina-trophy",
-    "outcome": "Yes",
-    "asset": "26320205644351634023870208580685420943451662704476755973374133459652138850994",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd4c6a5ae8258c4db16986a0e10254fb19f43f5cdef0fcc5e84548855eb06c8eb",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x1dfe5c082ae5c5d27787beb6fd601153870ae75ddbe6ef97f4274ec2cda22fe1:1189435879151658145841044535277106289913024842985163196247533187884682052608:BUY",
     "time": 1797730322390,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0x9d8718c516f0a1400f61f61f1a14e75285338238f3ab1cf385e9a25e91b45c19",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x6255e5fe8ad4abfbae91a6ae0a991860523dd83becdf4205fdd7b40f37a6fe96:74507631360506895335643405841274038376728111179213418389614455138365083276427:BUY",
+    "time": 1797740438799,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Chicago Bears win the 2027 NFL NFC Championship?",
+    "slug": "will-chicago-bears-win-the-2027-nfl-nfc-championship-449",
+    "outcome": "Yes",
+    "asset": "74507631360506895335643405841274038376728111179213418389614455138365083276427",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6255e5fe8ad4abfbae91a6ae0a991860523dd83becdf4205fdd7b40f37a6fe96",
+    "reason": "settles 2027-01-25, more than 2 days out"
   }
 ]
