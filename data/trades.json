@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xfa89b89c737de38c0b992a4ae3af3cecb1890654a83b2b6d6630883a7ab5175f:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
-    "time": 1797787128857,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Will Arsenal FC win on 2026-12-20?",
-    "slug": "epl-ars-mun-2026-12-20-ars",
-    "outcome": "Yes",
-    "asset": "1278685767996035909267155121657126208052433482612169254470823295784339898368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfa89b89c737de38c0b992a4ae3af3cecb1890654a83b2b6d6630883a7ab5175f",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xb9952684f8f0ba29327e4eb35ae1e849761658ae3373e64da8052ae475fa86ac:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
     "time": 1797787128860,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x34a99196d7abd15cd16157b8b64587bfc233d140bbfca8654f89d224f66fd378",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0x10afbbb9b133882a3bdb7c38dc7f9f904ebbcc0195794b0626847a4c3a7eafc3:101574069370079140608220747992619403797813221627603520703013964346549873142355:BUY",
+    "time": 1797790666673,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Israel x Iran ceasefire continues through December 23?",
+    "slug": "israel-x-iran-ceasefire-continues-through-december-23",
+    "outcome": "No",
+    "asset": "101574069370079140608220747992619403797813221627603520703013964346549873142355",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x10afbbb9b133882a3bdb7c38dc7f9f904ebbcc0195794b0626847a4c3a7eafc3",
+    "reason": "settles 2026-12-24, more than 2 days out"
   }
 ]
