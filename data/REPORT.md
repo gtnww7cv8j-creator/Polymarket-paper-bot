@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 16:44:42 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 16:45:44 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $58.90 | **-$106.10** | $1.49 | -$112.32 | 7 | 5 / 7 |
+| $58.85 | **-$106.15** | $1.49 | -$112.32 | 7 | 5 / 7 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sun, 20 Dec 2026 16:44:42 GMT · paper money only_
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.63 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $22.38 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.83 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.61 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.55 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.04 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.92 | xtxpleasecallme |
 | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $1.00 | VirIntrepidus |
