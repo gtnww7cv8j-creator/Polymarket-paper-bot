@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa3c578eb667aa94789e1cbe6e158635a083df77a61d99b8b03c1dbd32d39f0c2:633413890098996467909501738656943839457245861092791704338889183908245536768:SELL",
-    "time": 1797768059121,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "ACF Fiorentina vs. Bologna FC 1909: O/U 2.5",
-    "slug": "sea-fio-bol-2026-12-20-total-2pt5",
-    "outcome": "Over",
-    "asset": "633413890098996467909501738656943839457245861092791704338889183908245536768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa3c578eb667aa94789e1cbe6e158635a083df77a61d99b8b03c1dbd32d39f0c2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x066873893b351d8fd5200aa651325af96e41c0f30ca8f65f0f211fc33c0c6d58:564349118846130616811336589479023453179750070682453457492713112139420663809:BUY",
     "time": 1797768059187,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x27929f74eefe7328b320a41b6e6b25dc88bc43777d52d81502eeb1c09ac0b7c5",
     "reason": "settles 2028-05-24, more than 2 days out"
+  },
+  {
+    "id": "0xced2392e6ff5cd339474274542d1bdc68d1b60ad8d5a314b42eba52a4a846b6c:23621345077884346461436657226143319311433439104987556389485136179044324977726:BUY",
+    "time": 1797774559662,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Variational launch a token by December 31, 2026?",
+    "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+    "outcome": "No",
+    "asset": "23621345077884346461436657226143319311433439104987556389485136179044324977726",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xced2392e6ff5cd339474274542d1bdc68d1b60ad8d5a314b42eba52a4a846b6c",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
