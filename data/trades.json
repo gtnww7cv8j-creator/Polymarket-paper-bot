@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x7693deff238e317a4514443a2c51dbc1c85b5ff0b45c137df312a9f02b23a6e5:1339616738558930444117207575486477514159662163887624061052745259052661997825:BUY",
-    "time": 1797737852358,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
-    "slug": "will-mrbeasts-next-video-get-60-70m-views-on-week-1-20261210",
-    "outcome": "No",
-    "asset": "1339616738558930444117207575486477514159662163887624061052745259052661997825",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7693deff238e317a4514443a2c51dbc1c85b5ff0b45c137df312a9f02b23a6e5",
-    "reason": "not enough cash ($0.61) for $16.03"
-  },
-  {
     "id": "0x8189c026c0a260d77790fa38acbb5469ec831969c121f4a9404c5b689b15ebce:710553351877554252866114627677872147130618094885739620582349468831542411264:BUY",
     "time": 1797737852584,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xa716f4a3db2b720b2c0ef9af6b7d4c642c84a6a90ac733ee730c374b173c0778",
     "reason": "settles 2026-12-22, more than 2 days out"
+  },
+  {
+    "id": "0x56d0e162ff56d81e3013ff1c6490c5dfb64f973a67145bb32d01a8afd0ce62a2:875966715214146031739302687959398340347242320085995436603925161037159989249:BUY",
+    "time": 1797745832290,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "SC Freiburg vs. VfB Stuttgart: O/U 3.5",
+    "slug": "bun-fre-stu-2026-12-20-total-3pt5",
+    "outcome": "Under",
+    "asset": "875966715214146031739302687959398340347242320085995436603925161037159989249",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x56d0e162ff56d81e3013ff1c6490c5dfb64f973a67145bb32d01a8afd0ce62a2",
+    "reason": "not enough cash ($0.61) for $2.27"
   }
 ]
