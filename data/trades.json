@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x5c8a3ffd616d2f8f2b88097cacd1dd626a138f480b990559c416cd279483e824:877015005904678152705930158884319550623646419247526107120791299268840259584:BUY",
-    "time": 1797721283006,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Seahawks (-3.5)",
-    "slug": "nfl-sea-phi-2026-12-19-spread-away-3pt5",
-    "outcome": "Seahawks",
-    "asset": "877015005904678152705930158884319550623646419247526107120791299268840259584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5c8a3ffd616d2f8f2b88097cacd1dd626a138f480b990559c416cd279483e824",
-    "reason": "not enough cash ($0.21) for $3.28"
-  },
-  {
     "id": "0x07adc25c0bb9746a9bdfef18f8c2556a7afcd202ba8eabf2d0d2637e5dcf0955:877015005904678152705930158884319550623646419247526107120791299268840259584:BUY",
     "time": 1797721283009,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0x0717f81e0cdb5be6b4e2a3c06c031e1335c96290fb7d82f5d6bf69e82e6bcd56",
     "reason": "not enough cash ($0.21) for $3.12"
+  },
+  {
+    "id": "0x7663873eca560b27caa6c06119241a5c582a59cd1b2e38e63e417e70c9fad3c8:728685515085197310827204447991723072653316550328528694997549586870305816577:BUY",
+    "time": 1797726373673,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "FC UTA Arad vs. FC Universitatea Cluj: Both Teams to Score",
+    "slug": "rou1-fua-fuc-2026-12-20-btts",
+    "outcome": "No",
+    "asset": "728685515085197310827204447991723072653316550328528694997549586870305816577",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7663873eca560b27caa6c06119241a5c582a59cd1b2e38e63e417e70c9fad3c8",
+    "reason": "not enough cash ($0.21) for $1"
   }
 ]
