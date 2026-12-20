@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2735c9bd436e06fcef6f83899b0acc955ac5224a4456b07d303896308ca8f1e7:1343682206965047058727021154822193045632021220663122641302591132092275361536:BUY",
-    "time": 1797749550337,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $375M and $400M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-375m-and-400m-by-january-31",
-    "outcome": "Yes",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275361536",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2735c9bd436e06fcef6f83899b0acc955ac5224a4456b07d303896308ca8f1e7",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xd97bff335a77f77c9b192e37029d886a1744084f514afce085c151d175360bd1:1343682206965047058727021154822193045632021220663122641302591132092275360512:BUY",
     "time": 1797749550343,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x74a34b59be7dd2fb34e6b775a5ee48947e2c368065c0ee7235a3ffe8ff46209a",
     "reason": "not enough cash ($0.61) for $1"
+  },
+  {
+    "id": "0x2c9e7d6555593c9d670c236fe6ab651f12b96dfcb4924a67e0c1b32ae38cf1b7:80094471780665232401511069421496032251381985087596706186997330965572789519009:BUY",
+    "time": 1797759682449,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant before 2028?",
+    "slug": "taylor-swift-pregnant-before-2028",
+    "outcome": "Yes",
+    "asset": "80094471780665232401511069421496032251381985087596706186997330965572789519009",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c9e7d6555593c9d670c236fe6ab651f12b96dfcb4924a67e0c1b32ae38cf1b7",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
