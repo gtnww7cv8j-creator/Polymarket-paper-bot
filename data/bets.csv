@@ -1,12 +1,13 @@
 "Date (UTC)","Bet","Pick","Category","Copied from","Bought for ($)","Payout if wins ($)","Current cash out ($)","P&L ($)","Status"
 "2026-12-19 21:23","Spread: Seahawks (-9.5)","Eagles","NFL","VirIntrepidus",69.46,163.44,163.44,93.98,"Won"
-"2026-12-19 21:24","Spread: Miami (FL) (-7.5)","Miami (FL)","College Football","sinasinner",87.85,167.33,87.85,0.00,"Open"
+"2026-12-19 21:24","Spread: Miami (FL) (-7.5)","Miami (FL)","College Football","sinasinner",87.85,167.33,92.87,5.02,"Open"
 "2026-12-19 21:24","Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5","Over","Sports (other)","xtxpleasecallme",2.19,3.27,3.27,1.08,"Open"
 "2026-12-19 21:32","AS Roma vs. Juventus FC: O/U 3.5","Under","Soccer","skk1ch",2.95,3.66,3.66,0.71,"Won"
 "2026-12-19 21:32","Spread: Seahawks (-13.5)","Seahawks","NFL","VirIntrepidus",5.00,11.24,0.00,-5.00,"Lost"
 "2026-12-19 21:34","AS Roma vs. Juventus FC: Juventus FC O/U 3.5","Over","Soccer","skk1ch",1.00,13.16,0.00,-1.00,"Lost"
+"2026-12-20 01:23","Magic vs. Hawks","Hawks","NBA","Sassy-Bucket",15.19,20.12,15.99,0.80,"Open"
 
-"TOTAL (all bets)",,,,,168.45,,258.22,89.77,
-"Cash on hand",,,,,,,163.65,,
-"Account value",,,,,165.00,,254.77,89.77,"P&L vs $165 start"
-"Updated 2026-12-20 01:23 UTC · paper money only"
+"TOTAL (all bets)",,,,,183.64,,279.23,95.59,
+"Cash on hand",,,,,,,148.46,,
+"Account value",,,,,165.00,,260.59,95.59,"P&L vs $165 start"
+"Updated 2026-12-20 01:24 UTC · paper money only"
