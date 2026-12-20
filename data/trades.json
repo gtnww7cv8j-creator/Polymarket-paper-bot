@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2d5f5b172dfa3c76a49f7126310cff6cdf155748e34fc6145b28f20020d7435b:1002503526892802108019434349608756305665026824101426057527761389349849006336:BUY",
-    "time": 1797757476279,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marco Rubio win the Michigan Republican primary?",
-    "slug": "will-marco-rubio-win-the-michigan-republican-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "1002503526892802108019434349608756305665026824101426057527761389349849006336",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2d5f5b172dfa3c76a49f7126310cff6cdf155748e34fc6145b28f20020d7435b",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x58d886fb0e032762160e6b9f5c37f3ca448627eaba73ff1633db5b0217edee24:1002503526892802108019434349608756305665026824101426057527761389349849009152:BUY",
     "time": 1797757476291,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xabaa588b300d92dd18aaff0c4af40e0b0ac63802ebf358a7fcaf70971bea660f",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0x917b5bee7d9937b2ce873caf1b484984a28b3a59a20c0c5f6671d1da7149a0d6:99844826028663002483097720268595243173476098116330191278526232658274353567892:BUY",
+    "time": 1797767248474,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 56 and 65 on April 30?",
+    "slug": "will-the-fear-greed-index-be-56-65-on-april-30-2027",
+    "outcome": "No",
+    "asset": "99844826028663002483097720268595243173476098116330191278526232658274353567892",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x917b5bee7d9937b2ce873caf1b484984a28b3a59a20c0c5f6671d1da7149a0d6",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
