@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x251d0e66932816d0f5b91119c90cd091d8d8e3a83fe760a1c2416d701ae21903:1160010437657843320033668530682166047174338756983782828442220738758790089728:BUY",
-    "time": 1797726504622,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Rachel Hunt be the 2028 Democratic nominee for Senate in North Carolina?",
-    "slug": "will-rachel-hunt-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
-    "outcome": "Yes",
-    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790089728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x251d0e66932816d0f5b91119c90cd091d8d8e3a83fe760a1c2416d701ae21903",
-    "reason": "settles 2028-03-08, more than 2 days out"
-  },
-  {
     "id": "0x99ff8d18300bb7351f314a47f91b7190cfdc47d5b05ee430e7b925382084eaf8:1160010437657843320033668530682166047174338756983782828442220738758790088448:BUY",
     "time": 1797726504624,
     "status": "SKIPPED",
@@ -6007,6 +5989,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xce15e0077c82e4db6668d2480788d67764878865a2160d2c362315b08b9d6a50",
+    "reason": "not enough cash ($0.21) for $24.13"
+  },
+  {
+    "id": "0xefdb5dda9a74bf61623c62f9c0bf503f1d16abe96aeeaafa064bcb6741ec86a2:530815399366040050845781149163784202104835362152011872910624120906998349825:BUY",
+    "time": 1797728611250,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Suns vs. Grizzlies: O/U 220.5",
+    "slug": "nba-phx-mem-2026-12-20-total-220pt5",
+    "outcome": "Under",
+    "asset": "530815399366040050845781149163784202104835362152011872910624120906998349825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xefdb5dda9a74bf61623c62f9c0bf503f1d16abe96aeeaafa064bcb6741ec86a2",
     "reason": "not enough cash ($0.21) for $24.13"
   }
 ]
