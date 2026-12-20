@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xec3f97cbc17e797adac13622216c9b5e247d823b9e9f7cff7549dcc9c8784abc:84508516994297241911682690418747908793302393026465137868931658014066128421823:BUY",
-    "time": 1797781688328,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index hit $4.00 (LOW) by December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-hit-4pt00-low-by-december-31-2026-20260709171105509",
-    "outcome": "No",
-    "asset": "84508516994297241911682690418747908793302393026465137868931658014066128421823",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xec3f97cbc17e797adac13622216c9b5e247d823b9e9f7cff7549dcc9c8784abc",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x15229a95c8e023e183907dc8f6dafa3235b5ea61d2777ba42dc4cf3262644af2:45618799395155942424234007557643669012750085368468978237357699778964383322890:BUY",
     "time": 1797781688535,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x0098e8cf95857bbeed3ecc32c1aeba151c665aaae2775d2ba42ca7e8bb834bfa",
     "reason": "not enough cash ($0.49) for $1"
+  },
+  {
+    "id": "0x7020dd656c6fdb4675ee0a49af7b24af786dde5638a367eb50fa4dae421eef04:577873911634240028982371456737671066885920912459386188545905602806895607809:BUY",
+    "time": 1797787234993,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Ravens vs. Steelers: O/U 38.5",
+    "slug": "nfl-bal-pit-2026-12-20-total-38pt5",
+    "outcome": "Under",
+    "asset": "577873911634240028982371456737671066885920912459386188545905602806895607809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7020dd656c6fdb4675ee0a49af7b24af786dde5638a367eb50fa4dae421eef04",
+    "reason": "not enough cash ($0.49) for $6.97"
   }
 ]
