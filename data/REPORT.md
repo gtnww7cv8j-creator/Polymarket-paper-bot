@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 02:43:29 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 02:44:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $288.95 | **$123.95** | $0.24 | $89.77 | 9 | 3 / 2 |
+| $289.13 | **$124.13** | $0.24 | $89.77 | 9 | 3 / 2 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Sun, 20 Dec 2026 02:43:29 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $122.99 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $40.76 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.52 | xtxpleasecallme |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.69 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $25.26 | Robloxlegend2008 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $21.89 | xtxpleasecallme |

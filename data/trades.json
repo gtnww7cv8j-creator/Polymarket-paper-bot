@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x6447a6a0528723d3d40e0145639c3bbcbf391497d4a539adb691824c8dbe60dd:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728642845,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6447a6a0528723d3d40e0145639c3bbcbf391497d4a539adb691824c8dbe60dd",
-    "reason": "not enough cash ($0.21) for $16.17"
-  },
-  {
     "id": "0x4926bee03af47beda7fb263301967fe931d0c62585fa70affbba54fa3fa2d170:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728642848,
     "status": "SKIPPED",
@@ -6311,5 +6293,23 @@
     "pnl": null,
     "sourceTx": "0xb85d25cb8be652a26fb5a0d2406fff90334b5d5ed9c2b5745e232138d724e3d9",
     "reason": "not enough cash ($0.24) for $10.87"
+  },
+  {
+    "id": "0xbc0c5321d3a94db8c9c3461183eb497cf4c90137c062f25ec0abc796a535153f:1058182859729531968974213657718213865746823243479651356424303970339981885697:BUY",
+    "time": 1797734621587,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get between 15 and 17 million views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-between-15-and-17-million-views-on-day-1-20261218",
+    "outcome": "No",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885697",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbc0c5321d3a94db8c9c3461183eb497cf4c90137c062f25ec0abc796a535153f",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
