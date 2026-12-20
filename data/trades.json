@@ -734,24 +734,6 @@
     "reason": "trader bet $1 vs usual $2 (0.5x)"
   },
   {
-    "id": "0xf5281d9c11af7308f883ac1c0d0e4fe2c1c115dab22e2d36a335b170989288c6:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
-    "time": 1797730971657,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 3 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
-    "outcome": "No",
-    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf5281d9c11af7308f883ac1c0d0e4fe2c1c115dab22e2d36a335b170989288c6",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x32e68419211af0461b36784b28ffa4391cee5a4dc177daa13ef0c6d17c06b4ec:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
     "time": 1797731004467,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xf8c27f247462a1ead9ede2d6f48403c593f64cb4e3d91f160a4dad45f4afaeac",
     "reason": "settles 2027-01-29, more than 2 days out"
+  },
+  {
+    "id": "0xd3e01384b7a2db0435583b22cc13189606dc50fa1223db7191559ce3561f11da:1137012298736171544358619618614482592300970068922253768023225819001249597953:BUY",
+    "time": 1797741134512,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PPI YoY be 6.2% or more in December?",
+    "slug": "will-ppi-yoy-be-6pt2-or-more-in-december",
+    "outcome": "No",
+    "asset": "1137012298736171544358619618614482592300970068922253768023225819001249597953",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd3e01384b7a2db0435583b22cc13189606dc50fa1223db7191559ce3561f11da",
+    "reason": "settles 2027-01-15, more than 2 days out"
   }
 ]
