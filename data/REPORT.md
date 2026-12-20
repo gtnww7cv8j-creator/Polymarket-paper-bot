@@ -1,22 +1,23 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:23:39 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:24:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $200.92 | **$35.92** | $13.31 | $94.70 | 11 | 4 / 2 |
+| $196.42 | **$31.42** | $10.61 | $94.70 | 12 | 4 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $29.99 | sinasinner |
-| Bears vs. Bills | Bears | $50.00 | $43.28 | Sassy-Bucket |
+| Bears vs. Bills | Bears | $50.00 | $41.60 | Sassy-Bucket |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $22.74 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $27.81 | Robloxlegend2008 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $28.71 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $6.00 | $4.78 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $25.79 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $6.00 | $4.89 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.70 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
@@ -26,6 +27,7 @@ _Updated Sun, 20 Dec 2026 03:23:39 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 03:24 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 |  | trader bet $2 vs usual $4 (0.5x) |
 | 12-20 03:22 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $4.05 |  | trader bet $309 vs usual $381 (0.8x) |
 | 12-20 03:17 | BUY | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 |  | trader bet $1 vs usual $8 (0.1x) |
 | 12-20 03:09 | BUY | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
@@ -65,4 +67,3 @@ _Updated Sun, 20 Dec 2026 03:23:39 GMT · paper money only_
 | 12-19 21:32 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.49 |  | trader bet $98 vs usual $21 (4.7x) |
 | 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.82 |  | trader bet $5 vs usual $15 (0.4x) |
 | 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $15 (0.1x) |
-| 12-19 21:32 | BUY | AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 |  | trader bet $18 vs usual $30 (0.6x) |
