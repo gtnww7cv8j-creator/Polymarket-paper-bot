@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xb81a55478ff3c3a0022f74d8825ef306a1180708df63c5497252b70f43bccd06:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
-    "time": 1797787128866,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Will Arsenal FC win on 2026-12-20?",
-    "slug": "epl-ars-mun-2026-12-20-ars",
-    "outcome": "Yes",
-    "asset": "1278685767996035909267155121657126208052433482612169254470823295784339898368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb81a55478ff3c3a0022f74d8825ef306a1180708df63c5497252b70f43bccd06",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xd5fbb60151c3ad561e2983a1092757add0f4b15d6d3e54308656508c1995c8e1:1278685767996035909267155121657126208052433482612169254470823295784339898368:BUY",
     "time": 1797787128869,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x5da9b64c928048ddaf55d2aa5a9581359f3f522f05249ecad3ae588bf2bc958c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x322aa5ad9bebe90cd247b01f038772974044ba4b80e2ceaa2b23fa4e8a614217:3021088379763823357906812356897280942726264762862629214891134985429820968308:BUY",
+    "time": 1797790948901,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Cleveland Browns win the 2026 AFC North?",
+    "slug": "will-cleveland-browns-win-the-2026-afc-north",
+    "outcome": "No",
+    "asset": "3021088379763823357906812356897280942726264762862629214891134985429820968308",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x322aa5ad9bebe90cd247b01f038772974044ba4b80e2ceaa2b23fa4e8a614217",
+    "reason": "settles 2027-01-18, more than 2 days out"
   }
 ]
