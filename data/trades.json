@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x339895abbb282e96b93192de745f02006cf79791ec85cf498c59677e7f0cfae0:1343682206965047058727021154822193045632021220663122641302591132092275360768:BUY",
-    "time": 1797749550302,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $300M and $325M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-300m-and-325m-by-january-31",
-    "outcome": "Yes",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275360768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x339895abbb282e96b93192de745f02006cf79791ec85cf498c59677e7f0cfae0",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xe264f1792d44456badcaf2ccff0c96600e10c8d2bd2272242fa0ad39584231ba:1343682206965047058727021154822193045632021220663122641302591132092275360768:BUY",
     "time": 1797749550306,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xeab8ede961e20e1d2906f8ad3363f72d16d0bd2b7e7478731eb77b8ed0d1bc6d",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xb8fa93cc924c1c7171c9d141938f71fead6d985497f1d0a5c72abba44922f245:748393509177662154204580061913935107023111634653466248230610204302839382017:BUY",
+    "time": 1797759551588,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ra'am join the new Israeli government within 60 days of its formation?",
+    "slug": "will-raam-join-the-new-israeli-government-within-60-days-of-its-formation",
+    "outcome": "No",
+    "asset": "748393509177662154204580061913935107023111634653466248230610204302839382017",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb8fa93cc924c1c7171c9d141938f71fead6d985497f1d0a5c72abba44922f245",
+    "reason": "settles 2027-05-31, more than 2 days out"
   }
 ]
