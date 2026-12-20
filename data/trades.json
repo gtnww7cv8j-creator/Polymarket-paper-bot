@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1b6dc17992763a7809b7fff666821148bb092f8f76b5ec29d9714a552df96559:459971005835359740713303797520550730043114909554618422550482237533898932225:BUY",
-    "time": 1797779197581,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Ravens vs. Steelers: O/U 40.5",
-    "slug": "nfl-bal-pit-2026-12-20-total-40pt5",
-    "outcome": "Under",
-    "asset": "459971005835359740713303797520550730043114909554618422550482237533898932225",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1b6dc17992763a7809b7fff666821148bb092f8f76b5ec29d9714a552df96559",
-    "reason": "not enough cash ($0.61) for $1"
-  },
-  {
     "id": "0xccc5cfb5af2e11bbf7fb08484073304646d2b5251f0911772ef11c117e9e959c:459971005835359740713303797520550730043114909554618422550482237533898932225:BUY",
     "time": 1797779197585,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xd1d7e54578b25692aea4a7c7f99c9516e5af648bd1c82266b9f7bbce93d8c76d",
     "reason": "not enough cash ($0.61) for $6.46"
+  },
+  {
+    "id": "0x9b5d46dc561689fe699ec48f931f6ea6a67d57596a23c42a30e6d6b5e2524216:1278685767996035909267155121657126208052433482612169254470823295784339898881:BUY",
+    "time": 1797784204019,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will Manchester United FC win on 2026-12-20?",
+    "slug": "epl-ars-mun-2026-12-20-mun",
+    "outcome": "No",
+    "asset": "1278685767996035909267155121657126208052433482612169254470823295784339898881",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9b5d46dc561689fe699ec48f931f6ea6a67d57596a23c42a30e6d6b5e2524216",
+    "reason": "not enough cash ($0.61) for $6.36"
   }
 ]
