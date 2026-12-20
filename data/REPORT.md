@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 22:18:17 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 22:19:19 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $64.21 | **-$100.79** | $2.60 | -$112.21 | 6 | 6 / 8 |
+| $64.17 | **-$100.83** | $0.60 | -$112.21 | 7 | 6 / 8 |
 
 ## Open bets
 
@@ -14,13 +14,16 @@ _Updated Sun, 20 Dec 2026 22:18:17 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $27.25 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.64 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.01 | xtxpleasecallme |
-| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.04 | xtxpleasecallme |
+| Wizards vs. Nets | Nets | $2.00 | $2.00 | Sassy-Bucket |
+| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.98 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $7 vs usual $327 (0.0x) |
+| 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $11 vs usual $327 (0.0x) |
 | 12-20 22:08 | SETTLED | Ravens vs. Steelers: O/U 38.5 | Under | $2.11 | $1.11 | market resolved: won |
 | 12-20 21:47 | SETTLED | Spread: Buccaneers (-6.5) | Buccaneers | $0.00 | -$1.00 | market resolved: lost |
 | 12-20 16:49 | BUY | Ravens vs. Steelers: O/U 38.5 | Under | $1.00 |  | trader bet $2 vs usual $47 (0.0x) |
@@ -59,5 +62,3 @@ _Updated Sun, 20 Dec 2026 22:18:17 GMT · paper money only_
 | 12-20 01:25 | BUY | Spread: Lakers (-1.5) | Nuggets | $25.00 |  | trader bet $11 vs usual $2 (6.7x) |
 | 12-20 01:23 | BUY | Magic vs. Hawks | Hawks | $15.19 |  | trader bet $1637 vs usual $539 (3.0x) |
 | 12-20 01:22 | SETTLED | Spread: Seahawks (-9.5) | Eagles | $163.44 | $93.97 | market resolved: won |
-| 12-20 01:20 | SETTLED | Spread: Seahawks (-13.5) | Seahawks | $0.00 | -$5.00 | market resolved: lost |
-| 12-19 22:22 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.00 |  | trader bet $6 vs usual $31 (0.2x) |
