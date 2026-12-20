@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xede0d519e08ebb292001cc32ae751278fd1f2ffa7e7fbf06b5462fb4ef111bb6:814239259856602231071094317855568985929244372321856665210561236034413133824:BUY",
-    "time": 1797779232313,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Appalachian State (-6.5)",
-    "slug": "cfb-applst-mtnst-2026-12-21-spread-away-6pt5",
-    "outcome": "Appalachian State",
-    "asset": "814239259856602231071094317855568985929244372321856665210561236034413133824",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xede0d519e08ebb292001cc32ae751278fd1f2ffa7e7fbf06b5462fb4ef111bb6",
-    "reason": "not enough cash ($0.61) for $6.55"
-  },
-  {
     "id": "0x64bd7a6d444ecca72ceaa5b44105ae5775270db8d28d7a8da4abbd7a2986dc5b:1148196057440033937694714940201302581879177243682053141421094555152247948033:BUY",
     "time": 1797779232508,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xc7b05da54495b32b2e78bc7e19d3d13a290c7e8bc32a5b8248f9aa718a368361",
     "reason": "not enough cash ($0.61) for $6.27"
+  },
+  {
+    "id": "0x6501a9873916f56fd2e1af6ffb019cc83acf23f85441bcbded2361bba3832634:577873911634240028982371456737671066885920912459386188545905602806895607809:BUY",
+    "time": 1797784518038,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Ravens vs. Steelers: O/U 38.5",
+    "slug": "nfl-bal-pit-2026-12-20-total-38pt5",
+    "outcome": "Under",
+    "asset": "577873911634240028982371456737671066885920912459386188545905602806895607809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6501a9873916f56fd2e1af6ffb019cc83acf23f85441bcbded2361bba3832634",
+    "reason": "not enough cash ($0.61) for $5.8"
   }
 ]
