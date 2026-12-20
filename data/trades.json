@@ -1283,24 +1283,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd045f9daea9994d281bbe32229f044ffa0191871f878b32fcfc576311123ed30:82746816215823076630488526462267308932909432920607379388519993287400928244153:BUY",
-    "time": 1797804377818,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Democrats sweep the House and Senate and no Chinese company have the #1 AI model by the end of 2027?",
-    "slug": "chinese-ai-model-number-1-by-end-of-2027-dem-sweep-no",
-    "outcome": "Yes",
-    "asset": "82746816215823076630488526462267308932909432920607379388519993287400928244153",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd045f9daea9994d281bbe32229f044ffa0191871f878b32fcfc576311123ed30",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x2a652ed544285adb9e5d075e0e7d937894b06fa2988df038541cf38aa3a6c150:38667196958602416137463628517439560119304765709104570192447644733106171420112:BUY",
     "time": 1797804377839,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x0289a13a29180d53b33a10f7797624f999a56ec442ea8b52558f48d6916dd12f",
     "reason": "settles 2027-04-19, more than 2 days out"
+  },
+  {
+    "id": "0xac9e323f32510da788e245c9c93ec7e581ca2f7889486863d14a63c2e1d6b54e:1078062713282885891698374100679194626463552497596976434682094373180907979521:BUY",
+    "time": 1797807701171,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Argentina's monthly inflation in December 2026 be between 1.4% and 1.6%?",
+    "slug": "will-argentinas-monthly-inflation-in-december-2026-be-between-1pt4-and-1pt6",
+    "outcome": "No",
+    "asset": "1078062713282885891698374100679194626463552497596976434682094373180907979521",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xac9e323f32510da788e245c9c93ec7e581ca2f7889486863d14a63c2e1d6b54e",
+    "reason": "settles 2027-01-14, more than 2 days out"
   }
 ]
