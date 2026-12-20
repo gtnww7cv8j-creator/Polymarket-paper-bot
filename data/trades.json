@@ -627,24 +627,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa2bfbd468c54730eff69041fd74c7801352a381213070c8640994f1f977492b6:77382165368967948826624675302773039341261185197693102431189628690399531333888:BUY",
-    "time": 1797729740808,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
-    "slug": "will-li-qiang-be-the-next-general-secretary-of-the-chinese-communist-party",
-    "outcome": "Yes",
-    "asset": "77382165368967948826624675302773039341261185197693102431189628690399531333888",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa2bfbd468c54730eff69041fd74c7801352a381213070c8640994f1f977492b6",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xaf45dc3180c5d1ee6672efb24f786c8cdcad793530e2ca12062851bbb3bc784e:1305883182608677996153164991832113952172501281362340253433684332088840421376:BUY",
     "time": 1797729740810,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0x54e2667ad4dd864fa468509011204c9a48864490d0a19e5485444ead1cf555f7",
     "reason": "not enough cash ($0.61) for $10.22"
+  },
+  {
+    "id": "0x75244c03f6b2fd83ab1b74f700e082c0dd45bc2695d2afe7918075f168d7c46c:710553351877554252866114627677872147130618094885739620582349468831542411264:BUY",
+    "time": 1797739809432,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Bears vs. Bills",
+    "slug": "nfl-chi-buf-2026-12-20",
+    "outcome": "Bears",
+    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x75244c03f6b2fd83ab1b74f700e082c0dd45bc2695d2afe7918075f168d7c46c",
+    "reason": "not enough cash ($0.61) for $10.43"
   }
 ]
