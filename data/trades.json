@@ -895,24 +895,6 @@
     "reason": "trader bet $3 vs usual $43 (0.1x)"
   },
   {
-    "id": "0xf30b348f5a106878c74a8afaed1e9c6b7acc32efb242faf2a492482ceaf630bb:1160010437657843320033668530682166047174338756983782828442220738758790088704:BUY",
-    "time": 1797733208705,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jamie Ager be the 2028 Democratic nominee for Senate in North Carolina?",
-    "slug": "will-jamie-ager-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
-    "outcome": "Yes",
-    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790088704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf30b348f5a106878c74a8afaed1e9c6b7acc32efb242faf2a492482ceaf630bb",
-    "reason": "settles 2028-03-08, more than 2 days out"
-  },
-  {
     "id": "0x3fa32a9001338d4de2b9fbcb24a045bf39cdb74c06780f2513d854069c2c9638:1160010437657843320033668530682166047174338756983782828442220738758790088448:BUY",
     "time": 1797733208708,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x78dcd3b17480a5f0ae35e6d8ef9b218aa43adddb66b12d11b9161eb186ce624b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x96719254e8cc3ce6279464f3ce0474778b2c8c385ac606ea3713fd9baaa73a7d:746257386338164683544087823424452528981648463475983907543526001014470606849:BUY",
+    "time": 1797743422940,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Adelaide United FC vs. Newcastle United Jets FC: O/U 3.5",
+    "slug": "aus-ade-new-2026-12-20-total-3pt5",
+    "outcome": "Under",
+    "asset": "746257386338164683544087823424452528981648463475983907543526001014470606849",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x96719254e8cc3ce6279464f3ce0474778b2c8c385ac606ea3713fd9baaa73a7d",
+    "reason": "not enough cash ($0.61) for $5.43"
   }
 ]
