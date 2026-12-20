@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:29:49 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:30:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $184.68 | **$19.68** | $10.61 | $94.70 | 12 | 4 / 2 |
+| $187.21 | **$22.21** | $4.61 | $94.70 | 12 | 4 / 2 |
 
 ## Open bets
 
@@ -12,12 +12,12 @@ _Updated Sun, 20 Dec 2026 03:29:49 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $24.18 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $30.67 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $26.39 | xtxpleasecallme |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $26.56 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $30.36 | Robloxlegend2008 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $26.27 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $6.00 | $3.21 | sinasinner |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.68 | xtxpleasecallme |
+| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $29.34 | Robloxlegend2008 |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $29.68 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $12.00 | $9.31 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.55 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
@@ -27,6 +27,8 @@ _Updated Sun, 20 Dec 2026 03:29:49 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 03:30 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $6 vs usual $701 (0.0x) |
+| 12-20 03:29 | BUY | Spread: Bears (-1.5) | Bears | $5.00 |  | trader bet $596 vs usual $596 (1.0x) |
 | 12-20 03:24 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 |  | trader bet $2 vs usual $4 (0.5x) |
 | 12-20 03:22 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $4.05 |  | trader bet $309 vs usual $381 (0.8x) |
 | 12-20 03:17 | BUY | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 |  | trader bet $1 vs usual $8 (0.1x) |
@@ -65,5 +67,3 @@ _Updated Sun, 20 Dec 2026 03:29:49 GMT · paper money only_
 | 12-19 21:32 | BUY | Spread: Seahawks (-13.5) | Seahawks | $5.00 |  | trader bet $15 vs usual $15 (1.0x) |
 | 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $2 vs usual $15 (0.1x) |
 | 12-19 21:32 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.49 |  | trader bet $98 vs usual $21 (4.7x) |
-| 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.82 |  | trader bet $5 vs usual $15 (0.4x) |
-| 12-19 21:32 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $15 (0.1x) |
