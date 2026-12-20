@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xbd206ad2067dd46881043009308439ac7023eebf7c335bcc3f22c2d22524f57c:74690223030553516172994131411972971784173090617380770090660503048202633722166:BUY",
-    "time": 1797778704678,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Bank of Russia make no change to the key rate at the February meeting?",
-    "slug": "will-the-bank-of-russia-make-no-change-to-the-key-rate-at-the-february-2027-meeting",
-    "outcome": "Yes",
-    "asset": "74690223030553516172994131411972971784173090617380770090660503048202633722166",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbd206ad2067dd46881043009308439ac7023eebf7c335bcc3f22c2d22524f57c",
-    "reason": "settles 2027-02-12, more than 2 days out"
-  },
-  {
     "id": "0x40ee6056c2a9b9af6f716b6aa479be82c0c14e1e9c917459ef8904565fc7ab83:74690223030553516172994131411972971784173090617380770090660503048202633722166:BUY",
     "time": 1797778704682,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x5a18bb66d30d84347f680b6466341c0b9179407e77e1122e3418d7eb957c1da5",
     "reason": "not enough cash ($0.61) for $1.99"
+  },
+  {
+    "id": "0xaa97742c19d335fe340a3cbf019c2d75890d74e98a43e10759f7d1a47adb6f5a:1058182859729531968974213657718213865746823243479651356424303970339981885697:BUY",
+    "time": 1797781583345,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get between 15 and 17 million views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-between-15-and-17-million-views-on-day-1-20261218",
+    "outcome": "No",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885697",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaa97742c19d335fe340a3cbf019c2d75890d74e98a43e10759f7d1a47adb6f5a",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
