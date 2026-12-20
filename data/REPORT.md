@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 16:48:50 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 16:49:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $56.18 | **-$108.82** | $1.49 | -$112.32 | 7 | 5 / 7 |
+| $56.18 | **-$108.82** | $0.49 | -$112.32 | 8 | 5 / 7 |
 
 ## Open bets
 
@@ -17,11 +17,13 @@ _Updated Sun, 20 Dec 2026 16:48:50 GMT · paper money only_
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.04 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.08 | xtxpleasecallme |
 | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $0.98 | VirIntrepidus |
+| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.00 | VirIntrepidus |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 16:49 | BUY | Ravens vs. Steelers: O/U 38.5 | Under | $1.00 |  | trader bet $2 vs usual $47 (0.0x) |
 | 12-20 16:44 | BUY | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 |  | trader bet $3 vs usual $84 (0.0x) |
 | 12-20 16:43 | SETTLED | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.89 | $0.89 | market resolved: won |
 | 12-20 08:01 | SETTLED | Spread: Miami (FL) (-7.5) | Miami (FL) | $0.00 | -$91.90 | market resolved: lost |
@@ -61,4 +63,3 @@ _Updated Sun, 20 Dec 2026 16:48:50 GMT · paper money only_
 | 12-19 22:22 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.00 |  | trader bet $6 vs usual $31 (0.2x) |
 | 12-19 22:10 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.00 |  | trader bet $5 vs usual $31 (0.2x) |
 | 12-19 22:07 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.67 |  | trader bet $10 vs usual $31 (0.3x) |
-| 12-19 22:03 | SETTLED | AS Roma vs. Juventus FC: O/U 3.5 | Under | $3.66 | $0.71 | market resolved: won |
