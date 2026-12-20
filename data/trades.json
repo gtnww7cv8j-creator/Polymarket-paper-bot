@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x411c6d886bc61649f96bf8cf77301ddd2af02d0ce22b914d96c6709ab33b16c2:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728579335,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x411c6d886bc61649f96bf8cf77301ddd2af02d0ce22b914d96c6709ab33b16c2",
-    "reason": "not enough cash ($0.21) for $14.31"
-  },
-  {
     "id": "0x3ab37423e2626752e9e0b33ab95252a51f559a533d055068700976b57ec94e0b:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728579338,
     "status": "SKIPPED",
@@ -6311,5 +6293,23 @@
     "pnl": null,
     "sourceTx": "0xbfbb06a73425ee8a77c09cb09da0468e276221ddf9d0bf60ffb202f2f8e1ad15",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x12d5ebb88acc31ae7d8af7ef9c21f687f4b74f206cfa5f1a0c78e2febd61feb8:96862866162086119967169416473493600169936712841511554848098760769019973185514:BUY",
+    "time": 1797734129622,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Arc FDV above $1B one day after launch?",
+    "slug": "arc-fdv-above-1b-one-day-after-launch",
+    "outcome": "No",
+    "asset": "96862866162086119967169416473493600169936712841511554848098760769019973185514",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x12d5ebb88acc31ae7d8af7ef9c21f687f4b74f206cfa5f1a0c78e2febd61feb8",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
