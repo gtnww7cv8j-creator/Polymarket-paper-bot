@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x506d5e7d207f5626fae65e038d5e6e4d37b7e62eea3c96ff676bb0db76a5698e:609562780983681404079342953268289777443373996552646616342872058694574538753:BUY",
-    "time": 1797740272921,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Haley Stevens joins Trump administration by June 30, 2027?",
-    "slug": "haley-stevens-joins-trump-administration-by-june-30-2027",
-    "outcome": "No",
-    "asset": "609562780983681404079342953268289777443373996552646616342872058694574538753",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x506d5e7d207f5626fae65e038d5e6e4d37b7e62eea3c96ff676bb0db76a5698e",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xad61d6786b3c03b9ed7e556e55cc1a116b3e6e3011a122d7acb30bc6a4a82650:61371441917995783761706990607573951646880237796683453244719301289670873215471:BUY",
     "time": 1797740273061,
     "status": "SKIPPED",
@@ -6593,6 +6575,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x39db29add09a5c8fbd6a0c04b3203130434b7be622fd3fcacb0417b4b8b84ee3",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x52fbdbb3edba5cc5fb8786083badbf74fe541a19cd1a4beae57f4194a68fda9e:59531468775932911383022966150366413192474221362618345748535383654908488083005:BUY",
+    "time": 1797748799528,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Grok Model (4.8+) released by December 31, 2026?",
+    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "59531468775932911383022966150366413192474221362618345748535383654908488083005",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x52fbdbb3edba5cc5fb8786083badbf74fe541a19cd1a4beae57f4194a68fda9e",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
