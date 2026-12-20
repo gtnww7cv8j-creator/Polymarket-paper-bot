@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8ae110870d6c475c82e121892194fcdcc97d7b2e4ce469472043a5f6c0a9c0ed:63005693750750345586215017107960173346364835037699877632593089997492619107815:BUY",
-    "time": 1797743489022,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia capture all of Kostyantynivka by June 30, 2027?",
-    "slug": "will-russia-capture-all-of-kostyantynivka-by-june-30-2027",
-    "outcome": "No",
-    "asset": "63005693750750345586215017107960173346364835037699877632593089997492619107815",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8ae110870d6c475c82e121892194fcdcc97d7b2e4ce469472043a5f6c0a9c0ed",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x46cb7f1a931cdd6984971aabc09c6e546e1311f0835b8a10ba37b045e542a171:59963905291769609339374977437907907694040803251956064588582269566470050225035:BUY",
     "time": 1797743521051,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xc845759e56d9b884a57236369cf5605e25d5168770fccbcdcc2fafb7a2d649d0",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x54496b95bf4b164707730b39775ac971b1bbdfa25a62399d8e75cd1397adfb53:580658145490061204774557238229104592776329866404656770035495981411641327616:BUY",
+    "time": 1797753027059,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Arema FC vs. Persib Bandung: O/U 2.5",
+    "slug": "idn1-are-pba-2026-12-20-total-2pt5",
+    "outcome": "Over",
+    "asset": "580658145490061204774557238229104592776329866404656770035495981411641327616",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x54496b95bf4b164707730b39775ac971b1bbdfa25a62399d8e75cd1397adfb53",
+    "reason": "not enough cash ($0.61) for $5.72"
   }
 ]
