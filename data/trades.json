@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xa0007c1eab5d2cd6cda811ef30a5b6626c7be6fba74d3677f29a4c41a41cc497:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728546883,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa0007c1eab5d2cd6cda811ef30a5b6626c7be6fba74d3677f29a4c41a41cc497",
-    "reason": "not enough cash ($0.21) for $1"
-  },
-  {
     "id": "0x78acd19279e10f8e6b01b21426aa5367bd240dc88ba537a3164230d10754a211:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728546885,
     "status": "SKIPPED",
@@ -6311,5 +6293,23 @@
     "pnl": null,
     "sourceTx": "0xd7138386b43ef0ab03d6adc24d853159bc8644e25a9ffbbe383a3b852a55988c",
     "reason": "settles 2028-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x04b4b04a9389055d27940183beadf95fc907f0a4bd0f32d9c687cecfb4f7a113:84508516994297241911682690418747908793302393026465137868931658014066128421823:BUY",
+    "time": 1797733964218,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index hit $4.00 (LOW) by December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-hit-4pt00-low-by-december-31-2026-20260709171105509",
+    "outcome": "No",
+    "asset": "84508516994297241911682690418747908793302393026465137868931658014066128421823",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x04b4b04a9389055d27940183beadf95fc907f0a4bd0f32d9c687cecfb4f7a113",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
