@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0fbfd799ebc8598ffaf330c4fe3923818b9da705aa70101afaabd658c9d81559:674311353764024946070171145188809342291178911400404620111995527484204384256:BUY",
-    "time": 1797750622397,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anduril's valuation hit (HIGH) $175B by June 30, 2027?",
-    "slug": "will-andurils-valuation-hit-high-175b-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "674311353764024946070171145188809342291178911400404620111995527484204384256",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0fbfd799ebc8598ffaf330c4fe3923818b9da705aa70101afaabd658c9d81559",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x36497c8cbaf95efe2bdabb60f1b7db5b547f98c88fb71e215ee1abcd7fa0a6ad:647390587707632992146114667690878760520521759927502163005161792712657076224:BUY",
     "time": 1797750688163,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xef3d5a36dad8975e648bc0c9a1019ffa263f1b81e34c0681e3f6c4c69f62c2ef",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0x86c5614882a5c1acb82abbc30ba5ffad621fc3fe7a0408271e58e1422da81950:80351685684833113475920494086988997010351163374825832419718923215327677925930:BUY",
+    "time": 1797760819063,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in Miami be between $767,000 and $788,000 on December 31?",
+    "slug": "will-the-median-home-value-in-miami-be-between-767000-and-788000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "80351685684833113475920494086988997010351163374825832419718923215327677925930",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x86c5614882a5c1acb82abbc30ba5ffad621fc3fe7a0408271e58e1422da81950",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
