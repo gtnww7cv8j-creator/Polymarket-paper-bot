@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1ecccbf0bf602506c1aceeaaf3ba82852286f5d838cae5fe59899144437e45ce:82427602785399440007932096957288635807954312228237367063501196832890444644805:BUY",
-    "time": 1797757541006,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in December 2026 be above $5.25?",
-    "slug": "h200-average-rental-price-in-december-2026-above-5pt25",
-    "outcome": "No",
-    "asset": "82427602785399440007932096957288635807954312228237367063501196832890444644805",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1ecccbf0bf602506c1aceeaaf3ba82852286f5d838cae5fe59899144437e45ce",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8fcd6062d9e7bd7a755321d6b09b6b661d3171460d59954be2f3815de9609338:30112600609015126814702153958090905007709977159491177946053361510417097518611:BUY",
     "time": 1797757541029,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x60169ed58815076cf727e65475e96cfb3027c61d0c47d4528ebbc2924690ded0",
     "reason": "settles 2028-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xf60f1df130118bd44e7a17624f8ddb438598b2faed17d932e88ea54be4b67ea4:619219999170554306213217388382269416427282067735201326900268122480721264641:BUY",
+    "time": 1797767476063,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sierra be acquired or acquihired before 2028?",
+    "slug": "will-sierra-be-acquired-or-acquihired-before-2028",
+    "outcome": "No",
+    "asset": "619219999170554306213217388382269416427282067735201326900268122480721264641",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf60f1df130118bd44e7a17624f8ddb438598b2faed17d932e88ea54be4b67ea4",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
