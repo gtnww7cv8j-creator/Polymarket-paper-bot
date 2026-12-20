@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xad5fe643120054ec0dc8270556c454f04ca5e031216fcb45d59010cac7ecc5df:55682226748875317689729404038551062229499659537334580603721628924666969327774:BUY",
-    "time": 1797792989880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 3 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
-    "outcome": "No",
-    "asset": "55682226748875317689729404038551062229499659537334580603721628924666969327774",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad5fe643120054ec0dc8270556c454f04ca5e031216fcb45d59010cac7ecc5df",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4b6b4be685f26d29c35e710c191c7570d2e782c42c272683a49788ec600a083c:61006191127311865475421336302517106173234559588707564312694775383948504439897:BUY",
     "time": 1797792989886,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0x666ae10422346581a96e1ae74aadd6fb37fc0017136bb0adc5e4e3bb4845c7db",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xc0b918522efefa403e68f9f122f9cddb0bc2558b49d477b84d8ae5ec50788574:73185623840099909128764310310607715861022884963971022693026158238318595585200:BUY",
+    "time": 1797796961716,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will David Bailey win the 2026 NFL Defensive Rookie of the Year award for the 2026-27 NFL season?",
+    "slug": "will-david-bailey-win-the-2026-nfl-defensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005218377",
+    "outcome": "Yes",
+    "asset": "73185623840099909128764310310607715861022884963971022693026158238318595585200",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc0b918522efefa403e68f9f122f9cddb0bc2558b49d477b84d8ae5ec50788574",
+    "reason": "settles 2027-02-11, more than 2 days out"
   }
 ]
