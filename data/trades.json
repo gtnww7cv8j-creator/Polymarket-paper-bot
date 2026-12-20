@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xbef5ef2b068ae0cb65d5cb7939dcf107865e1e75aa5dd2745e5097df35d8d148:633413890098996467909501738656943839457245861092791704338889183908245536768:SELL",
-    "time": 1797768254273,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "ACF Fiorentina vs. Bologna FC 1909: O/U 2.5",
-    "slug": "sea-fio-bol-2026-12-20-total-2pt5",
-    "outcome": "Over",
-    "asset": "633413890098996467909501738656943839457245861092791704338889183908245536768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbef5ef2b068ae0cb65d5cb7939dcf107865e1e75aa5dd2745e5097df35d8d148",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x328371465ee510bb28da3fecc1dadb5fa4cad67f32d47606050140490220562d:633413890098996467909501738656943839457245861092791704338889183908245536768:SELL",
     "time": 1797768254279,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x782a49fc35fb72f3a0328e3c9b49aa6d040f7f20ab67a9574ffd8b9a160aaf47",
     "reason": "not enough cash ($0.61) for $2.81"
+  },
+  {
+    "id": "0xb7932227597c512d739b94bad58fe6a74ef3cc068faa077777172c775f4e9f1e:1035611234148738607904148271337742199048523186128035680120392447726133969408:BUY",
+    "time": 1797774754685,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will Crystal Palace FC win on 2026-12-20?",
+    "slug": "epl-sun-cry-2026-12-20-cry",
+    "outcome": "Yes",
+    "asset": "1035611234148738607904148271337742199048523186128035680120392447726133969408",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb7932227597c512d739b94bad58fe6a74ef3cc068faa077777172c775f4e9f1e",
+    "reason": "not enough cash ($0.61) for $6.52"
   }
 ]
