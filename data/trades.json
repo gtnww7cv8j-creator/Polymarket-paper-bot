@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x78acd19279e10f8e6b01b21426aa5367bd240dc88ba537a3164230d10754a211:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728546885,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x78acd19279e10f8e6b01b21426aa5367bd240dc88ba537a3164230d10754a211",
-    "reason": "not enough cash ($0.21) for $1.03"
-  },
-  {
     "id": "0xbf6e49361b35d898eaee5a0bac57bf939dc75ebbb8869d0d5197762ab95f591a:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728546888,
     "status": "SKIPPED",
@@ -6311,5 +6293,23 @@
     "pnl": null,
     "sourceTx": "0x04b4b04a9389055d27940183beadf95fc907f0a4bd0f32d9c687cecfb4f7a113",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe15f080c90039f5b3ca3804c77e83b5b7ba58f5c60d4e39807eac57f15327bfc:58391467081855327160506735992195157760163010112382131578233801495091502400832:BUY",
+    "time": 1797733997241,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Chicago Bears win the 2027 NFL league championship?",
+    "slug": "will-the-chicago-bears-win-the-2027-nfl-league-championship",
+    "outcome": "No",
+    "asset": "58391467081855327160506735992195157760163010112382131578233801495091502400832",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe15f080c90039f5b3ca3804c77e83b5b7ba58f5c60d4e39807eac57f15327bfc",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
