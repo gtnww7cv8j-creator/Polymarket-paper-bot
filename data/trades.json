@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x42a7b280525ce1357d985c8987205efa0f9ff7ea3f671c39f8d180e53298bfdf:1355495401336334324455692907617356255381970389950585999023724864598815277312:BUY",
-    "time": 1797754164665,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kristi Noem be the 2028 Republican nominee for Senate in South Dakota?",
-    "slug": "will-kristi-noem-be-the-2028-republican-nominee-for-senate-in-south-dakota",
-    "outcome": "Yes",
-    "asset": "1355495401336334324455692907617356255381970389950585999023724864598815277312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x42a7b280525ce1357d985c8987205efa0f9ff7ea3f671c39f8d180e53298bfdf",
-    "reason": "settles 2028-06-07, more than 2 days out"
-  },
-  {
     "id": "0x68d453d33d6ba0b4891a064495d9dd7667171df94a31ef1979c467ebe421e877:1355495401336334324455692907617356255381970389950585999023724864598815277824:BUY",
     "time": 1797754164684,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x618d89f9ab7a31899deecc8bef86cf54f7ca92fb10db5451f745e84994662fe7",
+    "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x7fda9f6ca6a8ba90f242cc9d1d830ad9bb9b0fc117c8737525fcdf50c2e1bb82:1343682206965047058727021154822193045632021220663122641302591132092275360768:BUY",
+    "time": 1797762735923,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $300M and $325M by January 31?",
+    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-300m-and-325m-by-january-31",
+    "outcome": "Yes",
+    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275360768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7fda9f6ca6a8ba90f242cc9d1d830ad9bb9b0fc117c8737525fcdf50c2e1bb82",
     "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
