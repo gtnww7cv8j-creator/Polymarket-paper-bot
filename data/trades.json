@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x58cab60a050246dbbb08033f6f132d9e48d35304112da8f7214c377427d08983:1044857747457224980069645448253519910286737036709493421284003276968156988416:BUY",
-    "time": 1797748181669,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kari Lake be the 2028 Republican nominee for Senate in Iowa?",
-    "slug": "will-kari-lake-be-the-2028-republican-nominee-for-senate-in-iowa",
-    "outcome": "Yes",
-    "asset": "1044857747457224980069645448253519910286737036709493421284003276968156988416",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x58cab60a050246dbbb08033f6f132d9e48d35304112da8f7214c377427d08983",
-    "reason": "settles 2028-06-07, more than 2 days out"
-  },
-  {
     "id": "0x1c0363f9b9d9872c06840b176aac9a89f702972a2e9b27c2a3b842c821560a2e:1044857747457224980069645448253519910286737036709493421284003276968156988928:BUY",
     "time": 1797748181689,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xefefb0b40f2fb1632de12866bc7090f507c4b5ac45bb1fc0a45190ea18eb46fc",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x5785857303524e5709161eb9d6b60e50fde522d2e14d4698ab41b81b7e516fc1:724733192782975698790982998199066684334730285072965296404079918707176898560:BUY",
+    "time": 1797758289100,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "CD Santa Clara vs. Vitória SC: Both Teams to Score",
+    "slug": "por-cds-gui-2026-12-20-btts",
+    "outcome": "Yes",
+    "asset": "724733192782975698790982998199066684334730285072965296404079918707176898560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5785857303524e5709161eb9d6b60e50fde522d2e14d4698ab41b81b7e516fc1",
+    "reason": "not enough cash ($0.61) for $6.09"
   }
 ]
