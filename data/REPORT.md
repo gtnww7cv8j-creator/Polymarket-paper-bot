@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 01:38:52 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 01:39:53 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $263.86 | **$98.86** | $71.16 | $88.69 | 7 | 2 / 2 |
+| $249.63 | **$84.63** | $71.16 | $88.69 | 7 | 2 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $96.22 | 0x8a260eba |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $81.99 | 0x8a260eba |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $25.17 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $24.74 | Robloxlegend2008 |
