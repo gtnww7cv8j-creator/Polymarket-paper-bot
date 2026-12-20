@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xcf385cbface0b800b01fd167b543bc5d3a5f6f0516eb164099fa57415349d182:896654782285195205802096762457859465844111730617718198138848977219091431425:BUY",
-    "time": 1797759064617,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Tianjin Pioneers vs. Jilin Northeast Tigers: O/U 192.5",
-    "slug": "bkcba-tia-jil-2026-12-20-total-192pt5",
-    "outcome": "Under",
-    "asset": "896654782285195205802096762457859465844111730617718198138848977219091431425",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcf385cbface0b800b01fd167b543bc5d3a5f6f0516eb164099fa57415349d182",
-    "reason": "not enough cash ($0.61) for $4.88"
-  },
-  {
     "id": "0x09212c650143f0a6ea07545d4b7c66a9b7e0b50cc4430ca1d271c3bf67f95155:12413620479698096285247690587969006011095067756926148353664679333648243831950:BUY",
     "time": 1797759160766,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x95c8c26333ff6b7f6dd47b9bc74e4d20b7a3784547ef2644d15270d7f370a2a8",
+    "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xbd295bb874867c5463040f7ed2bb626dd8435f6110fbf553927e598d75492ee1:600073392300678824876486086935382770316926130961571992992070072490981851136:BUY",
+    "time": 1797768450382,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump pardon Ryan Salame before 2028?",
+    "slug": "will-trump-pardon-ryan-salame-before-2028",
+    "outcome": "Yes",
+    "asset": "600073392300678824876486086935382770316926130961571992992070072490981851136",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd295bb874867c5463040f7ed2bb626dd8435f6110fbf553927e598d75492ee1",
     "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
