@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x595fa0ddcd5588386c7941413b6d6aba5411f2ced0fc4a8ce7794d5fbedc1e63:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
-    "time": 1797729387352,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Bears vs. Bills",
-    "slug": "nfl-chi-buf-2026-12-20",
-    "outcome": "Bills",
-    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411265",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x595fa0ddcd5588386c7941413b6d6aba5411f2ced0fc4a8ce7794d5fbedc1e63",
-    "reason": "not enough cash ($0.21) for $4.07"
-  },
-  {
     "id": "0xc209468d36a19d555ac0a87e4536a7824ef0a1f01d4b94711796159254ffbd90:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797729418943,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xfd5b8ae5eb585795c786a909a5e7a0c08adbaf6761314c29e27616ef7de085d6",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf8cb32cf38be31922965ff9dc50e84d196773f8172327384ae66788d456dc9d3:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
+    "time": 1797738648644,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?",
+    "slug": "will-openais-valuation-be-between-1pt00t-and-1pt15t-at-the-end-of-december-2026",
+    "outcome": "Yes",
+    "asset": "8481929977994385474672349399495945589279171073958684955968549586006925253679",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8cb32cf38be31922965ff9dc50e84d196773f8172327384ae66788d456dc9d3",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
