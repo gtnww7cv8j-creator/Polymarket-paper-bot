@@ -1,27 +1,31 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 22:58:26 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 22:59:28 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $64.01 | **-$100.99** | $0.60 | -$112.21 | 7 | 6 / 8 |
+| $63.52 | **-$101.48** | $1.01 | -$111.69 | 8 | 7 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Heat (-10.5) | Heat | $25.00 | $26.47 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $26.76 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.66 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.04 | xtxpleasecallme |
-| Wizards vs. Nets | Nets | $2.00 | $2.51 | Sassy-Bucket |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $26.27 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.68 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.01 | xtxpleasecallme |
+| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $1.11 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.04 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
+| Jazz vs. Cavaliers: O/U 237.5 | Under | $1.00 | $1.00 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 22:59 | BUY | Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 |  | trader bet $1 vs usual $4 (0.2x) |
+| 12-20 22:59 | BUY | Jazz vs. Cavaliers: O/U 237.5 | Under | $1.00 |  | trader bet $1048 vs usual $6515 (0.2x) |
+| 12-20 22:58 | SETTLED | Wizards vs. Nets | Nets | $2.52 | $0.52 | market resolved: won |
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $7 vs usual $327 (0.0x) |
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $11 vs usual $327 (0.0x) |
 | 12-20 22:08 | SETTLED | Ravens vs. Steelers: O/U 38.5 | Under | $2.11 | $1.11 | market resolved: won |
@@ -59,6 +63,3 @@ _Updated Sun, 20 Dec 2026 22:58:26 GMT · paper money only_
 | 12-20 01:37 | BUY | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 |  | trader bet $1 vs usual $2 (0.5x) |
 | 12-20 01:36 | BUY | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 |  | trader bet $49813 vs usual $442 (112.6x) |
 | 12-20 01:26 | BUY | Spread: Heat (-10.5) | Heat | $25.00 |  | trader bet $50 vs usual $2 (29.0x) |
-| 12-20 01:25 | BUY | Spread: Lakers (-1.5) | Nuggets | $25.00 |  | trader bet $11 vs usual $2 (6.7x) |
-| 12-20 01:23 | BUY | Magic vs. Hawks | Hawks | $15.19 |  | trader bet $1637 vs usual $539 (3.0x) |
-| 12-20 01:22 | SETTLED | Spread: Seahawks (-9.5) | Eagles | $163.44 | $93.97 | market resolved: won |
