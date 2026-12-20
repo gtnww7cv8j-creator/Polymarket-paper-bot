@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xeea5b1781eae761c916645dfd2b5af00b86387341728c4b25aff4754e6c69fc3:941032606854595164623617757007244949109049006569395695116056899358163993088:SELL",
-    "time": 1797799999991,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Will SSC Napoli win on 2026-12-20?",
-    "slug": "sea-ata-nap-2026-12-20-nap",
-    "outcome": "Yes",
-    "asset": "941032606854595164623617757007244949109049006569395695116056899358163993088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeea5b1781eae761c916645dfd2b5af00b86387341728c4b25aff4754e6c69fc3",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4ea021ec72f693f5cbbfbb5e88a7c9eb3b214869e0079aecd20275c4d3761da4:51181961012783349448178828959138981398688876937402019763041137346794828645543:BUY",
     "time": 1797800000755,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xaed26a3b60ed4fef633913da86b7a1bfcf2f1701173556c9bd7222fb720333ec",
     "reason": "settles 2028-03-08, more than 2 days out"
+  },
+  {
+    "id": "0x7d1d90609d8876e5cda16bdc35531aaef53e7faed249836d10999c34fad05528:67936429041607039227236610257471312695499454372532531744881918326332187803983:BUY",
+    "time": 1797803027103,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Oracle (ORCL) get a credit rating downgrade before 2028?",
+    "slug": "will-oracle-get-a-credit-rating-downgrade-before-2028",
+    "outcome": "Yes",
+    "asset": "67936429041607039227236610257471312695499454372532531744881918326332187803983",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7d1d90609d8876e5cda16bdc35531aaef53e7faed249836d10999c34fad05528",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
