@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb8b0aac2c9ec08bafdbba621a0fafe222f599624ee97fa9b6a97d5f88cf9eaeb:1017620145252408459598302643231887962202161112857219695971457785863755268096:BUY",
-    "time": 1797750914267,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Lu Shiow-yen be the next KMT Chairperson?",
-    "slug": "will-lu-shiow-yen-be-the-next-kmt-chairperson",
-    "outcome": "Yes",
-    "asset": "1017620145252408459598302643231887962202161112857219695971457785863755268096",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb8b0aac2c9ec08bafdbba621a0fafe222f599624ee97fa9b6a97d5f88cf9eaeb",
-    "reason": "settles 2028-07-01, more than 2 days out"
-  },
-  {
     "id": "0x57beb381fd1f7be50e6160f23446c83d03283b0df7b08985c3d9ef6d25354e9f:66525581428615379722785141552215127605605884303864880542181853788943488083291:BUY",
     "time": 1797751142183,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xd8e391d104f05e618793f2863d72a29c1084478979813cbedee3ac432d8344db",
     "reason": "settles 2028-05-24, more than 2 days out"
+  },
+  {
+    "id": "0x2f8eaa887bbb21537dddfa875e7f8496e16de3f7defa0965fe77d14986851ad0:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
+    "time": 1797761144565,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "Yes",
+    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2f8eaa887bbb21537dddfa875e7f8496e16de3f7defa0965fe77d14986851ad0",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
