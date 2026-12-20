@@ -877,24 +877,6 @@
     "reason": "trader bet $43 vs usual $43 (1.0x)"
   },
   {
-    "id": "0xbbdd6174b6013c8eacff5d90bff937a662aa8c0680fd3939ad31f8e1ade4665b:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
-    "time": 1797732021577,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?",
-    "slug": "will-openais-valuation-be-between-1pt00t-and-1pt15t-at-the-end-of-december-2026",
-    "outcome": "Yes",
-    "asset": "8481929977994385474672349399495945589279171073958684955968549586006925253679",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbbdd6174b6013c8eacff5d90bff937a662aa8c0680fd3939ad31f8e1ade4665b",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x7a6dc7f7b98a880e1f87bbd233efa32479077af7788e8765d3854faca5993712:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
     "time": 1797732021581,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xf9d664a959f084717968deaa89c9390e3efe3dca650517fd06dcecba55de8fb5",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd5d43f0c09b7d52a5320d696a51d82e653104ff0c10c617e98e7a0f2d74c5502:99870341841944207364550391066489731410857977291863966739616141812111692747698:BUY",
+    "time": 1797742001541,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will it snow in Philadelphia on Christmas 2026?",
+    "slug": "will-it-snow-in-philadelphia-on-christmas-2026",
+    "outcome": "No",
+    "asset": "99870341841944207364550391066489731410857977291863966739616141812111692747698",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd5d43f0c09b7d52a5320d696a51d82e653104ff0c10c617e98e7a0f2d74c5502",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
