@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:21:36 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:22:38 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $201.45 | **$36.45** | $17.36 | $94.70 | 11 | 4 / 2 |
+| $202.70 | **$37.70** | $17.36 | $94.70 | 11 | 4 / 2 |
 
 ## Open bets
 
@@ -15,8 +15,8 @@ _Updated Sun, 20 Dec 2026 03:21:36 GMT · paper money only_
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $22.74 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $27.81 | Robloxlegend2008 |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $27.25 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $6.00 | $5.10 | sinasinner |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $28.71 | xtxpleasecallme |
+| Spread: Bears (-1.5) | Bears | $6.00 | $4.89 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
