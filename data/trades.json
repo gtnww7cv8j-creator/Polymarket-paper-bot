@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0xa682f0473bc2bdd6caf41b23e7bddc8b538042da40a03f3da0725db4cbd865f1:715413755047475041748553359515829856736237546287440309529635647850096361473:BUY",
-    "time": 1797793481520,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ukraine re-enter the Royal Café Alex in Kostyantynivka by March 31, 2027?",
-    "slug": "will-ukraine-re-enter-the-royal-cafe-alex-in-kostyantynivka-by-march-31-2027",
-    "outcome": "No",
-    "asset": "715413755047475041748553359515829856736237546287440309529635647850096361473",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa682f0473bc2bdd6caf41b23e7bddc8b538042da40a03f3da0725db4cbd865f1",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x7b43ced6bacd0c2673b8e01cd93bbb840861c462a650ab24330800b8dfe66336:38667196958602416137463628517439560119304765709104570192447644733106171420112:BUY",
     "time": 1797793481525,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xb511a12027d433976bce2d7c5da209fb286a9af6e2fdee448ff97c247cf18e62",
     "reason": "settles 2027-04-07, more than 2 days out"
+  },
+  {
+    "id": "0x5621d81438cea844052c0b31990584ad1aaa1ceea6f08e36a28eb388da63bf18:60627611922741067460925016602165487743117047836226934701962220609565073390497:BUY",
+    "time": 1797797350377,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will any state enact a data center moratorium by December 31?",
+    "slug": "will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282",
+    "outcome": "Yes",
+    "asset": "60627611922741067460925016602165487743117047836226934701962220609565073390497",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5621d81438cea844052c0b31990584ad1aaa1ceea6f08e36a28eb388da63bf18",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
