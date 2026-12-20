@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x90906dd2e786a1928d879d334144b426b111afb4e88d979755a36dee0bdbee77:85497076524642383629534976200435443780684864932219506535413178556172263076592:BUY",
-    "time": 1797720703902,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Spider-Man: Brand New Day have the 2nd best domestic opening weekend in 2026?",
-    "slug": "will-spider-man-brand-new-day-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944209",
-    "outcome": "Yes",
-    "asset": "85497076524642383629534976200435443780684864932219506535413178556172263076592",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x90906dd2e786a1928d879d334144b426b111afb4e88d979755a36dee0bdbee77",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x1a0bad7570c466d2c171389c4ee069f2b33fec76a2edad948573f6e0cc1ceae4:85497076524642383629534976200435443780684864932219506535413178556172263076592:BUY",
     "time": 1797720703905,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xe5a0c822564a53f872794612a312e4fa7be97b4dc00fd9e560825c252a314b97",
     "reason": "not enough cash ($0.21) for $1"
+  },
+  {
+    "id": "0x5d410228df2120eb00faac47e5d51940d849d198e61e872ab254824a23f784ba:756740956539785214550814164219211346694474522386176039269155007316164083712:BUY",
+    "time": 1797725441524,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Bills (-2.5)",
+    "slug": "nfl-chi-buf-2026-12-20-spread-home-2pt5",
+    "outcome": "Bills",
+    "asset": "756740956539785214550814164219211346694474522386176039269155007316164083712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5d410228df2120eb00faac47e5d51940d849d198e61e872ab254824a23f784ba",
+    "reason": "not enough cash ($0.21) for $4.7"
   }
 ]
