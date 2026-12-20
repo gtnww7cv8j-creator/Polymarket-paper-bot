@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0xcd620e8cac2b0019cde837d656e31f537c401c92f8a410d5a824e7e64ca19ad7:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
-    "time": 1797807004259,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Lions",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcd620e8cac2b0019cde837d656e31f537c401c92f8a410d5a824e7e64ca19ad7",
-    "reason": "not enough cash ($0.60) for $1"
-  },
-  {
     "id": "0xdd778c84bd49d8e3ff37a0cb67e16b2866cad4e45829de3df6a8aa6199c53f0b:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
     "time": 1797807004264,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x70f0312535f727de015459264282341a0afd58c92bd60a211925ee1c50d0cdad",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x23d5da267cc0814a347a204f4e615274fc02b611afaf5182ed29683f2d722d89:591444422665704362153754203816651517749685688576240734434194077730776023040:BUY",
+    "time": 1797809930014,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+    "traderName": "Robloxlegend2008",
+    "title": "Thunder vs. Hawks: O/U 232.5",
+    "slug": "nba-okc-atl-2026-12-20-total-232pt5",
+    "outcome": "Over",
+    "asset": "591444422665704362153754203816651517749685688576240734434194077730776023040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23d5da267cc0814a347a204f4e615274fc02b611afaf5182ed29683f2d722d89",
+    "reason": "not enough cash ($0.01) for $1"
   }
 ]
