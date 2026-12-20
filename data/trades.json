@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xc0c8e7c6efb2c4d396cf3f2e19216b40cf00bf699fe86dc3d76fcddea40de4d7:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797744729055,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc0c8e7c6efb2c4d396cf3f2e19216b40cf00bf699fe86dc3d76fcddea40de4d7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc9f9e4d364d109cc1225936d47fc5ef7e8025dd6bd997803d57695eff312a903:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797744729059,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x4a7b54697b97b640be420b52070127d7160ed02ad65dd8ebe4cb3c3b75a7189f",
     "reason": "not enough cash ($0.61) for $6.21"
+  },
+  {
+    "id": "0xa90ce758da3ba17c2b16ea31ed8f84788e0d228e666c9a31960eaa6dffc2b2b7:1336506066362664081736624071178469961535112947936537325604956614611441811713:BUY",
+    "time": 1797755753406,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+    "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december",
+    "outcome": "No",
+    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441811713",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa90ce758da3ba17c2b16ea31ed8f84788e0d228e666c9a31960eaa6dffc2b2b7",
+    "reason": "settles 2027-01-20, more than 2 days out"
   }
 ]
