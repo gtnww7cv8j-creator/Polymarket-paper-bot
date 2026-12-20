@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0x8f5344ca4a645f80f6d5e89a2052a63413492c2a94acd68c783c0d25b89db54a:1188798982240256167316615911513322384572489881331520905506605811080810725889:BUY",
-    "time": 1797807073661,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 365m and 375m?",
-    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-365m-and-375m-tighter-brackets",
-    "outcome": "No",
-    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725889",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8f5344ca4a645f80f6d5e89a2052a63413492c2a94acd68c783c0d25b89db54a",
-    "reason": "not enough cash ($0.60) for $6.3"
-  },
-  {
     "id": "0x533ddedc18080e9d81ab0c4be67c427682fd4a5c49e16a588e1881c12eb43764:804097198264168328869344314099652567703831165694495401655565943839823757312:BUY",
     "time": 1797807073811,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x1c9c0de0306195b42bc820a8a094ae555086343bfa445e78bf553d6c39ace536",
     "reason": "not enough cash ($0.01) for $6.83"
+  },
+  {
+    "id": "0x1864298a9181ca75bacab93bd1a4b0917613ecd8ecf6cdbc9b3c498885bb52cf:1098069470278714115969738462176559148352210071892986462747126919979692196096:BUY",
+    "time": 1797811113487,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the December 2026 unemployment rate be 3.9%?",
+    "slug": "will-the-december-2026-unemployment-rate-be-3pt9",
+    "outcome": "Yes",
+    "asset": "1098069470278714115969738462176559148352210071892986462747126919979692196096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1864298a9181ca75bacab93bd1a4b0917613ecd8ecf6cdbc9b3c498885bb52cf",
+    "reason": "settles 2027-01-08, more than 2 days out"
   }
 ]
