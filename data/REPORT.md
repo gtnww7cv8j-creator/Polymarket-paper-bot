@@ -1,28 +1,32 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 03:09:18 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 03:10:19 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $246.35 | **$81.35** | $20.36 | $94.70 | 8 | 4 / 2 |
+| $246.54 | **$81.54** | $18.36 | $94.70 | 10 | 4 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Miami (FL) (-7.5) | Miami (FL) | $87.85 | $69.44 | sinasinner |
-| Bears vs. Bills | Bears | $50.00 | $50.00 | Sassy-Bucket |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $20.49 | xtxpleasecallme |
+| Bears vs. Bills | Bears | $50.00 | $47.48 | Sassy-Bucket |
+| Spread: Lakers (-1.5) | Nuggets | $25.00 | $22.74 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
-| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $27.04 | Robloxlegend2008 |
+| Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $27.81 | Robloxlegend2008 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $25.79 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $6.00 | $5.94 | sinasinner |
+| Spread: Bears (-1.5) | Bears | $6.00 | $5.62 | sinasinner |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.30 | xtxpleasecallme |
+| GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 03:09 | BUY | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
+| 12-20 03:09 | BUY | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
 | 12-20 02:57 | SETTLED | Magic vs. Hawks | Hawks | $20.12 | $4.93 | market resolved: won |
 | 12-20 02:29 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.32 |  | trader bet $2 vs usual $2 (0.9x) |
 | 12-20 02:03 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $3 vs usual $43 (0.1x) |
@@ -61,5 +65,3 @@ _Updated Sun, 20 Dec 2026 03:09:18 GMT · paper money only_
 | 12-19 21:32 | BUY | AS Roma vs. Juventus FC: O/U 3.5 | Under | $2.95 |  | trader bet $18 vs usual $30 (0.6x) |
 | 12-19 21:31 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $2.63 |  | trader bet $11 vs usual $21 (0.5x) |
 | 12-19 21:31 | BUY | Spread: Seahawks (-9.5) | Eagles | $11.02 |  | trader bet $40 vs usual $18 (2.2x) |
-| 12-19 21:30 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $6.25 |  | trader bet $26 vs usual $21 (1.3x) |
-| 12-19 21:30 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $16.50 |  | trader bet $209 vs usual $21 (10.0x) |
