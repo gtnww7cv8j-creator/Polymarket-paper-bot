@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x67fd99ac9076edb02edeb40c0ef566d1beeaaf611ee1207ca71cd2d0c49092da:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
-    "time": 1797744825962,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Manchester United win the 2026-27 English Premier League (EPL) Championship?",
-    "slug": "will-manchester-united-win-the-2026-27-english-premier-league-epl-championship-20260701200428762",
-    "outcome": "Yes",
-    "asset": "73050236093508473398082398966067213274195424600650056280148681977814431775527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x67fd99ac9076edb02edeb40c0ef566d1beeaaf611ee1207ca71cd2d0c49092da",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x14576fdd2acc121c00de1ac248b75881411c3e40e9071ac579f0dece0cc78435:73050236093508473398082398966067213274195424600650056280148681977814431775527:SELL",
     "time": 1797744825966,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x2d8a8646b8636f66ac6e6abb5f4fe921aab9a6f4e16776c7d122b5b02f7068d2",
     "reason": "settles 2027-01-09, more than 2 days out"
+  },
+  {
+    "id": "0x055b90ee88912139154f34b58cbccdfb941ac2012210fcb45761419d55643562:887093564422210451311972967191373127897471372333572776230801742181926174721:BUY",
+    "time": 1797756532104,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 190+ ships transit the Panama Canal week of December 21?",
+    "slug": "will-190-ships-transit-the-panama-canal-week-of-december-21",
+    "outcome": "No",
+    "asset": "887093564422210451311972967191373127897471372333572776230801742181926174721",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x055b90ee88912139154f34b58cbccdfb941ac2012210fcb45761419d55643562",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
