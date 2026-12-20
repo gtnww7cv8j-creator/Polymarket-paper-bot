@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0x59c4ae6c876f0557c7d88d543b1ace97cde50dfc9a55522dd878ce3d7259d3d5:705133915475172278081247873141252959263873524241014830957731334684179169280:BUY",
-    "time": 1797806278592,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Kings vs. Heat: O/U 238.5",
-    "slug": "nba-sac-mia-2026-12-20-total-238pt5",
-    "outcome": "Over",
-    "asset": "705133915475172278081247873141252959263873524241014830957731334684179169280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x59c4ae6c876f0557c7d88d543b1ace97cde50dfc9a55522dd878ce3d7259d3d5",
-    "reason": "not enough cash ($0.60) for $1"
-  },
-  {
     "id": "0xb1fe331cc7cbb05be6ef051eb5e359221cb419d1bd9168b695307a380cc70ebf:705133915475172278081247873141252959263873524241014830957731334684179169280:BUY",
     "time": 1797806278596,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x51df403f851c9850168be2dd72c514a16bb2cbdd875ad738e1e7856b009e65f4",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x89ed492fa7fdd1668177f49df25e52f4bf957e54fdb690cc43da679acea27863:715769958191002530182543186127165092540201748416411968378211720866216017920:BUY",
+    "time": 1797809025453,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
+    "traderName": "Robloxlegend2008",
+    "title": "Spurs vs. Pelicans: O/U 225.5",
+    "slug": "nba-sas-nop-2026-12-20-total-225pt5",
+    "outcome": "Over",
+    "asset": "715769958191002530182543186127165092540201748416411968378211720866216017920",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x89ed492fa7fdd1668177f49df25e52f4bf957e54fdb690cc43da679acea27863",
+    "reason": "not enough cash ($0.01) for $6.64"
   }
 ]
