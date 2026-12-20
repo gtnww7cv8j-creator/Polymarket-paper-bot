@@ -877,24 +877,6 @@
     "reason": "trader bet $43 vs usual $43 (1.0x)"
   },
   {
-    "id": "0x7a6dc7f7b98a880e1f87bbd233efa32479077af7788e8765d3854faca5993712:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
-    "time": 1797732021581,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?",
-    "slug": "will-openais-valuation-be-between-1pt00t-and-1pt15t-at-the-end-of-december-2026",
-    "outcome": "Yes",
-    "asset": "8481929977994385474672349399495945589279171073958684955968549586006925253679",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7a6dc7f7b98a880e1f87bbd233efa32479077af7788e8765d3854faca5993712",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x7c38878e36165cf6378ed6de416fc82da97e1808af5e30716095432bbee907ef:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
     "time": 1797732021584,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xd5d43f0c09b7d52a5320d696a51d82e653104ff0c10c617e98e7a0f2d74c5502",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0xe2976ea1c53f8621f9dfc7dbe80ca333923a3f36f72309fec8665718089a44cd:1364013853854031667791454320931372164790761588240951457696555918949779243009:BUY",
+    "time": 1797742035311,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Aberdeen FC win on 2026-12-20? AND Will Crystal Palace FC win on 2026-12-20? AND Will VfB Stuttgart win on 2026-12-20? AND Will Málaga CF win on 2026-12-20? AND Will ACF Fiorentina win on 2026-12-20?",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1364013853854031667791454320931372164790761588240951457696555918949779243009",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe2976ea1c53f8621f9dfc7dbe80ca333923a3f36f72309fec8665718089a44cd",
+    "reason": "no settle date"
   }
 ]
