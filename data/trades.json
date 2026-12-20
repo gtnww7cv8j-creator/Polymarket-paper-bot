@@ -6060,5 +6060,23 @@
     "pnl": null,
     "sourceTx": "0xeb90b401d7ec0a5499f79bcbd7b6c75d5fe40cf4ca0eda9e53df0a638c93c1ee",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x71aa3a009fea49c6bc9a9b76d1ce69c69d36e474cd9d9ebe10bfd2153d8347e4:564773834109743169366857633818438982733686744793958041633200777168175497217:BUY",
+    "time": 1797729931430,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Lakers (-1.5)",
+    "slug": "nba-lal-den-2026-12-19-spread-away-1pt5",
+    "outcome": "Nuggets",
+    "asset": "564773834109743169366857633818438982733686744793958041633200777168175497217",
+    "price": 0.72,
+    "shares": 34.7222,
+    "usd": 25,
+    "pnl": null,
+    "sourceTx": "0x71aa3a009fea49c6bc9a9b76d1ce69c69d36e474cd9d9ebe10bfd2153d8347e4",
+    "reason": "trader bet $11 vs usual $2 (6.7x)"
   }
 ]
