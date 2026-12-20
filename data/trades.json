@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x14eface8e139222f37e7639d5ac831880cd8852b9e24bcd112e4c5e6d622e5a6:541161347227199369482872577421104156412560094616372044476088412223014174720:BUY",
-    "time": 1797778701815,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Torino FC vs. Cagliari Calcio: Torino FC O/U 1.5",
-    "slug": "sea-tor-cag-2026-12-20-team-total-home-1pt5",
-    "outcome": "Over",
-    "asset": "541161347227199369482872577421104156412560094616372044476088412223014174720",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x14eface8e139222f37e7639d5ac831880cd8852b9e24bcd112e4c5e6d622e5a6",
-    "reason": "not enough cash ($0.61) for $6.78"
-  },
-  {
     "id": "0x2ccd5836fdd9df9d66c7cc7cdb4f6f740a9bb0e336c10f6aa70f16494fd7185c:541161347227199369482872577421104156412560094616372044476088412223014174720:BUY",
     "time": 1797778701820,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xdecaa727b4258ad19ada71433d31f33d4fb612f7717cf5a7504997c29ff6ff09",
     "reason": "not enough cash ($0.61) for $1.99"
+  },
+  {
+    "id": "0x98c38d97fb66d3afef6e6630e6fa5cc42318b557a311be36170892e52eb81504:12916221742014310012732619965216316870142729001285781797359115346549142141025:BUY",
+    "time": 1797780883497,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+    "slug": "will-john-lee-be-the-next-chief-executive-of-hong-kong",
+    "outcome": "Yes",
+    "asset": "12916221742014310012732619965216316870142729001285781797359115346549142141025",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x98c38d97fb66d3afef6e6630e6fa5cc42318b557a311be36170892e52eb81504",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
