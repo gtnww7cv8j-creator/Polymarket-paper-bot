@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 16:42:38 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 16:43:40 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $59.49 | **-$105.51** | $0.61 | -$113.20 | 7 | 4 / 7 |
+| $58.96 | **-$106.04** | $2.49 | -$112.32 | 6 | 5 / 7 |
 
 ## Open bets
 
@@ -13,15 +13,15 @@ _Updated Sun, 20 Dec 2026 16:42:38 GMT · paper money only_
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.63 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $22.38 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.83 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.72 | xtxpleasecallme |
-| GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.89 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.67 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.04 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $3.39 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.92 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 16:43 | SETTLED | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.89 | $0.89 | market resolved: won |
 | 12-20 08:01 | SETTLED | Spread: Miami (FL) (-7.5) | Miami (FL) | $0.00 | -$91.90 | market resolved: lost |
 | 12-20 05:04 | SETTLED | Lakers vs. Nuggets: O/U 233.5 | Over | $0.00 | -$25.00 | market resolved: lost |
 | 12-20 05:00 | SETTLED | Spread: Bears (-1.5) | Bears | $0.00 | -$16.00 | market resolved: lost |
@@ -61,4 +61,3 @@ _Updated Sun, 20 Dec 2026 16:42:38 GMT · paper money only_
 | 12-19 22:07 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.67 |  | trader bet $10 vs usual $31 (0.3x) |
 | 12-19 22:03 | SETTLED | AS Roma vs. Juventus FC: O/U 3.5 | Under | $3.66 | $0.71 | market resolved: won |
 | 12-19 22:02 | SETTLED | AS Roma vs. Juventus FC: Juventus FC O/U 3.5 | Over | $0.00 | -$1.00 | market resolved: lost |
-| 12-19 21:36 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $14 (0.1x) |
