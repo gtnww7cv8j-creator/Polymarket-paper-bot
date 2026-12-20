@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 11:44:35 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 11:45:37 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $60.90 | **-$104.10** | $0.61 | -$113.20 | 7 | 4 / 7 |
+| $60.89 | **-$104.11** | $0.61 | -$113.20 | 7 | 4 / 7 |
 
 ## Open bets
 
