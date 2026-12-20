@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0x0b2edd29588fc08cc03831e146160fd51d9a28f78297bc7b1019d5855962c85b:613537775427607673028460334248374954672609185042559923452370950415104081921:BUY",
-    "time": 1797806105709,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Cowboys vs. Rams",
-    "slug": "nfl-dal-la-2026-12-20",
-    "outcome": "Rams",
-    "asset": "613537775427607673028460334248374954672609185042559923452370950415104081921",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b2edd29588fc08cc03831e146160fd51d9a28f78297bc7b1019d5855962c85b",
-    "reason": "not enough cash ($0.60) for $6.49"
-  },
-  {
     "id": "0x5b22f979415ecc2225679141b4d96c4fd288bdd736f78d368cb425c3de27dad4:57258402764650733610588900471375935286581167577732695813256684793968921781022:BUY",
     "time": 1797806243467,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x0c6243105724ce4ddd7c0f8e92a30bb977cd841c59cc41ffd855147b8ad9e924",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x90d80731970d9eed54597231873e2a131f0285193921c651e8ec9438a5f6407b:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
+    "time": 1797808713064,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Vikings (-3.5)",
+    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
+    "outcome": "Lions",
+    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x90d80731970d9eed54597231873e2a131f0285193921c651e8ec9438a5f6407b",
+    "reason": "not enough cash ($0.01) for $2.44"
   }
 ]
