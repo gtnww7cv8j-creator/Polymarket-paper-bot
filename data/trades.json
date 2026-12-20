@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xeab8ede961e20e1d2906f8ad3363f72d16d0bd2b7e7478731eb77b8ed0d1bc6d:28189434294857334488297755216361893433438191781648288880462718730618083247903:BUY",
-    "time": 1797759485971,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Another NVIDIA board member announced resignation or removal by January 31, 2027?",
-    "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027",
-    "outcome": "No",
-    "asset": "28189434294857334488297755216361893433438191781648288880462718730618083247903",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeab8ede961e20e1d2906f8ad3363f72d16d0bd2b7e7478731eb77b8ed0d1bc6d",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xb8fa93cc924c1c7171c9d141938f71fead6d985497f1d0a5c72abba44922f245:748393509177662154204580061913935107023111634653466248230610204302839382017:BUY",
     "time": 1797759551588,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xe1c13ded6328de0ce28f9265390dadd650c4571db074fe5794be448f6118378b",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6b2323cc39c2ae13eb61d8c2faa8ceeb09dee54878f0bd5fe1831e871f5ff80b:887306321856440220080413773843091739567261897913238634082057950154199138305:BUY",
+    "time": 1797768807993,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Runway default before 2028?",
+    "slug": "will-runway-default-before-2028",
+    "outcome": "No",
+    "asset": "887306321856440220080413773843091739567261897913238634082057950154199138305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b2323cc39c2ae13eb61d8c2faa8ceeb09dee54878f0bd5fe1831e871f5ff80b",
+    "reason": "settles 2028-01-31, more than 2 days out"
   }
 ]
