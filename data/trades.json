@@ -877,24 +877,6 @@
     "reason": "trader bet $43 vs usual $43 (1.0x)"
   },
   {
-    "id": "0x7c38878e36165cf6378ed6de416fc82da97e1808af5e30716095432bbee907ef:8481929977994385474672349399495945589279171073958684955968549586006925253679:BUY",
-    "time": 1797732021584,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI’s valuation be between $1.00T and $1.15T at the end of December 2026?",
-    "slug": "will-openais-valuation-be-between-1pt00t-and-1pt15t-at-the-end-of-december-2026",
-    "outcome": "Yes",
-    "asset": "8481929977994385474672349399495945589279171073958684955968549586006925253679",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7c38878e36165cf6378ed6de416fc82da97e1808af5e30716095432bbee907ef",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x0e47f5b185db03c0f8ab64d91ba9a103c5e296531d0e7c53e3eee8eab10e74e6:633912401250902983069597862531760669311811765263606123362368706031460024321:BUY",
     "time": 1797732021595,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xe2976ea1c53f8621f9dfc7dbe80ca333923a3f36f72309fec8665718089a44cd",
     "reason": "no settle date"
+  },
+  {
+    "id": "0xba6f5c85a84a1b2752db36ffe39a8aefb02d8dc73f1dbb19415cf35583590353:22706899755666661902144066624612265850022970410531855194693142318577580210233:BUY",
+    "time": 1797742069578,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jon Ossoff run but lose the 2028 Democratic nomination?",
+    "slug": "will-jon-ossoff-run-but-lose-the-2028-democratic-nomination",
+    "outcome": "No",
+    "asset": "22706899755666661902144066624612265850022970410531855194693142318577580210233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xba6f5c85a84a1b2752db36ffe39a8aefb02d8dc73f1dbb19415cf35583590353",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
