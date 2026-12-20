@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5308aaf4ffc619c5f8e72edf98f1d698fa5001bf6766fb5443d8644c57cadf6e:459971005835359740713303797520550730043114909554618422550482237533898932225:BUY",
-    "time": 1797779197576,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Ravens vs. Steelers: O/U 40.5",
-    "slug": "nfl-bal-pit-2026-12-20-total-40pt5",
-    "outcome": "Under",
-    "asset": "459971005835359740713303797520550730043114909554618422550482237533898932225",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5308aaf4ffc619c5f8e72edf98f1d698fa5001bf6766fb5443d8644c57cadf6e",
-    "reason": "not enough cash ($0.61) for $2.33"
-  },
-  {
     "id": "0x1b6dc17992763a7809b7fff666821148bb092f8f76b5ec29d9714a552df96559:459971005835359740713303797520550730043114909554618422550482237533898932225:BUY",
     "time": 1797779197581,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xb53e6640df217279e660b5db1080e450d63c1ac6864e3226cdffde85b50e40e4",
     "reason": "not enough cash ($0.61) for $6.9"
+  },
+  {
+    "id": "0xd1d7e54578b25692aea4a7c7f99c9516e5af648bd1c82266b9f7bbce93d8c76d:814794326915227075923359227829708984090239964799556515316476421608478605312:BUY",
+    "time": 1797784061896,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Packers (-10.5)",
+    "slug": "nfl-mia-gb-2026-12-20-spread-home-10pt5",
+    "outcome": "Packers",
+    "asset": "814794326915227075923359227829708984090239964799556515316476421608478605312",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd1d7e54578b25692aea4a7c7f99c9516e5af648bd1c82266b9f7bbce93d8c76d",
+    "reason": "not enough cash ($0.61) for $6.46"
   }
 ]
