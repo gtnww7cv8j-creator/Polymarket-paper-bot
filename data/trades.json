@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1db79c7e9f6426f5a723d3a57ee13d314fef787467866c5d98478863f40af126:580485960962864823560499193188602339701671025360345206030140916084982677505:BUY",
-    "time": 1797781653424,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Dolphins vs. Packers: O/U 44.5",
-    "slug": "nfl-mia-gb-2026-12-20-total-44pt5",
-    "outcome": "Under",
-    "asset": "580485960962864823560499193188602339701671025360345206030140916084982677505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1db79c7e9f6426f5a723d3a57ee13d314fef787467866c5d98478863f40af126",
-    "reason": "not enough cash ($0.61) for $1.64"
-  },
-  {
     "id": "0xec3f97cbc17e797adac13622216c9b5e247d823b9e9f7cff7549dcc9c8784abc:84508516994297241911682690418747908793302393026465137868931658014066128421823:BUY",
     "time": 1797781688328,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xe5009a498dbe3d3cfa4852b6c666a975dc178299db432906c7fd6ab105cd078e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0098e8cf95857bbeed3ecc32c1aeba151c665aaae2775d2ba42ca7e8bb834bfa:647571161425508757578389986262751529973160306397796884183080803563500208128:BUY",
+    "time": 1797787164290,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Falcons vs. Commanders: O/U 44.5",
+    "slug": "nfl-atl-was-2026-12-20-total-44pt5",
+    "outcome": "Over",
+    "asset": "647571161425508757578389986262751529973160306397796884183080803563500208128",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0098e8cf95857bbeed3ecc32c1aeba151c665aaae2775d2ba42ca7e8bb834bfa",
+    "reason": "not enough cash ($0.49) for $1"
   }
 ]
