@@ -1266,24 +1266,6 @@
     "reason": "trader bet $2 vs usual $47 (0.0x)"
   },
   {
-    "id": "0x693430ad989d85af11ff0828057b3f664091044ff0dafd1880798a029c5e8e21:725869440302335125053641745441941566993616386060641369686333556388152737793:SELL",
-    "time": 1797797066299,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Atalanta BC vs. SSC Napoli: O/U 3.5",
-    "slug": "sea-ata-nap-2026-12-20-total-3pt5",
-    "outcome": "Under",
-    "asset": "725869440302335125053641745441941566993616386060641369686333556388152737793",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x693430ad989d85af11ff0828057b3f664091044ff0dafd1880798a029c5e8e21",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2240600695ef393a7b3605312c79e702177fe384aa304c5092e41840424bc045:725869440302335125053641745441941566993616386060641369686333556388152737793:SELL",
     "time": 1797797066304,
     "status": "SKIPPED",
@@ -6664,5 +6646,23 @@
     "pnl": null,
     "sourceTx": "0xddf1889c6ca7fcb8d6e91f2f1b49ee69f29c57751d3de67e40b0cbf863e174e8",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x2fa31229cb1859074e27f102b9df69dc2891fd53a71c81b214b33848a11efb67:785552418296296732457998550297645178512241137380222063952799212975436070912:BUY",
+    "time": 1797800278376,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Weed rescheduled by December 31, 2027?",
+    "slug": "weed-rescheduled-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "785552418296296732457998550297645178512241137380222063952799212975436070912",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2fa31229cb1859074e27f102b9df69dc2891fd53a71c81b214b33848a11efb67",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
