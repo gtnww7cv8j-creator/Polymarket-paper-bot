@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 21:10:19 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 21:11:21 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $62.19 | **-$102.81** | $0.49 | -$112.32 | 8 | 5 / 7 |
+| $62.17 | **-$102.83** | $0.49 | -$112.32 | 8 | 5 / 7 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Sun, 20 Dec 2026 21:10:19 GMT · paper money only_
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.98 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.36 | xtxpleasecallme |
 | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $0.01 | VirIntrepidus |
-| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.97 | VirIntrepidus |
+| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.96 | VirIntrepidus |
 
 ## Latest trades
 
