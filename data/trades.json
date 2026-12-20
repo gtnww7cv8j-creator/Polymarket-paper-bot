@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4cd07a5b3a397c27d1aab1bdf6c8dde9d8301f43f6c07f788d3a8ec38df5201f:666449098970175258299575521543484040263087518344652951714636397329397055488:BUY",
-    "time": 1797753645112,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "RC Deportivo A Coruña vs. Real Madrid CF: Both Teams to Score",
-    "slug": "lal-dep-rea-2026-12-20-btts",
-    "outcome": "Yes",
-    "asset": "666449098970175258299575521543484040263087518344652951714636397329397055488",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4cd07a5b3a397c27d1aab1bdf6c8dde9d8301f43f6c07f788d3a8ec38df5201f",
-    "reason": "not enough cash ($0.61) for $5.78"
-  },
-  {
     "id": "redeem:719202950658720129665340741988121446171004733363521326786986571870762958848",
     "time": 1797753680001,
     "status": "REDEEMED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x395cb34386b4b7d0c533538cd298519b46ebcd5c3636d8345d6af59961129e36",
     "reason": "settles 2027-01-08, more than 2 days out"
+  },
+  {
+    "id": "0x4130aecbe946976205a884e73b17994a5295472ef8848cb77d35aa0bba7586af:60435509071952752044636712616575672126312052013843334874364845504321976238046:BUY",
+    "time": 1797762346198,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 32+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-be-32-on-december-31",
+    "outcome": "No",
+    "asset": "60435509071952752044636712616575672126312052013843334874364845504321976238046",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4130aecbe946976205a884e73b17994a5295472ef8848cb77d35aa0bba7586af",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
