@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb7bee8610efab4b0331ffd7f7c0c8684c13b7c3f079e934159a9b4025b81ccd7:893238421684618989175438666071777991336595191686867400553609683861332033537:BUY",
-    "time": 1797778986721,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Dolphins vs. Packers: O/U 42.5",
-    "slug": "nfl-mia-gb-2026-12-20-total-42pt5",
-    "outcome": "Under",
-    "asset": "893238421684618989175438666071777991336595191686867400553609683861332033537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb7bee8610efab4b0331ffd7f7c0c8684c13b7c3f079e934159a9b4025b81ccd7",
-    "reason": "not enough cash ($0.61) for $1.78"
-  },
-  {
     "id": "0x4d4f825e5f30076555c5c408c8c9705e48ece4e2a7a8d59e1890b65347257906:99896072326174182277450777172503973876896309923432369924769627263856366552575:BUY",
     "time": 1797779021298,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xa9c05258ca1b2929fdefd735e927706297f78b7a293d85e409c0c06152768080",
     "reason": "not enough cash ($0.61) for $3.33"
+  },
+  {
+    "id": "0x1bf06878c6a9873d2d5c0a3a9cba27b9937e609bac4750dd1baafbf07edee77e:480314158843451782650411734202546208648346513358929616176533679224247025664:BUY",
+    "time": 1797782456913,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Buccaneers (-6.5)",
+    "slug": "nfl-no-tb-2026-12-20-spread-home-6pt5",
+    "outcome": "Buccaneers",
+    "asset": "480314158843451782650411734202546208648346513358929616176533679224247025664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1bf06878c6a9873d2d5c0a3a9cba27b9937e609bac4750dd1baafbf07edee77e",
+    "reason": "not enough cash ($0.61) for $1"
   }
 ]
