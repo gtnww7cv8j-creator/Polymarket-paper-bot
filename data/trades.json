@@ -895,24 +895,6 @@
     "reason": "trader bet $3 vs usual $43 (0.1x)"
   },
   {
-    "id": "0x7f67e9456125867e24621dc606ea9674fbc7af9b2b0ea3c43fd1d5ebb195acfa:716725899053151904620862733546389768027961865679974481677634977572411408385:BUY",
-    "time": 1797732682132,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Another Frontier Math Problem Solved by December 31, 2026?",
-    "slug": "another-frontier-math-problem-solved-by-december-31-2026-20261219",
-    "outcome": "No",
-    "asset": "716725899053151904620862733546389768027961865679974481677634977572411408385",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7f67e9456125867e24621dc606ea9674fbc7af9b2b0ea3c43fd1d5ebb195acfa",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xf7ac6f10980233fd926d471e239c4e61e25ef5c3782e97d60ab8d3776d20b050:30072348565478302750198876081143273757119653365741275677520918105022287518421:BUY",
     "time": 1797732714253,
     "status": "SKIPPED",
@@ -6576,6 +6558,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xa91319e6a245138f1f0a7b696fc81257e4395c3b85a3a18deb412c95caf42644",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xfad1073914ebcb564f72e1e6c977ef987f9eaa21a865825eb872136f59e48028:6535331689425959725248197199994009025873646740834293899056201750744873367406:BUY",
+    "time": 1797742899558,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be exactly 3 North Korea tests in December 2026?",
+    "slug": "will-there-be-exactly-3-north-korea-tests-in-december-2026",
+    "outcome": "No",
+    "asset": "6535331689425959725248197199994009025873646740834293899056201750744873367406",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfad1073914ebcb564f72e1e6c977ef987f9eaa21a865825eb872136f59e48028",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
