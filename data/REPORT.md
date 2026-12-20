@@ -1,21 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 04:59:02 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 05:00:03 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $94.63 | **-$70.37** | $0.61 | $44.70 | 11 | 4 / 3 |
+| $96.72 | **-$68.28** | $0.61 | $3.70 | 9 | 4 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $38.31 | sinasinner |
-| Spread: Lakers (-1.5) | Nuggets | $25.00 | $0.02 | xtxpleasecallme |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $40.43 | sinasinner |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
 | Lakers vs. Nuggets: O/U 233.5 | Over | $25.00 | $0.03 | Robloxlegend2008 |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $23.35 | xtxpleasecallme |
-| Spread: Bears (-1.5) | Bears | $16.00 | $0.02 | sinasinner |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.79 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.04 | xtxpleasecallme |
 | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 | $1.01 | xtxpleasecallme |
@@ -26,6 +24,8 @@ _Updated Sun, 20 Dec 2026 04:59:02 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-20 05:00 | SETTLED | Spread: Bears (-1.5) | Bears | $0.00 | -$16.00 | market resolved: lost |
+| 12-20 05:00 | SETTLED | Spread: Lakers (-1.5) | Nuggets | $0.00 | -$25.00 | market resolved: lost |
 | 12-20 04:58 | SETTLED | Bears vs. Bills | Bears | $0.00 | -$50.00 | market resolved: lost |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $60 vs usual $1282 (0.0x) |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $167 vs usual $1282 (0.1x) |
@@ -64,5 +64,3 @@ _Updated Sun, 20 Dec 2026 04:59:02 GMT · paper money only_
 | 12-19 21:36 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.00 |  | trader bet $1 vs usual $14 (0.1x) |
 | 12-19 21:35 | BUY | Spread: Seahawks (-9.5) | Eagles | $4.77 |  | trader bet $14 vs usual $15 (1.0x) |
 | 12-19 21:35 | BUY | Spread: Miami (FL) (-7.5) | Miami (FL) | $1.00 |  | trader bet $2 vs usual $21 (0.1x) |
-| 12-19 21:35 | BUY | Spread: Seahawks (-9.5) | Eagles | $1.67 |  | trader bet $5 vs usual $16 (0.3x) |
-| 12-19 21:34 | BUY | AS Roma vs. Juventus FC: Juventus FC O/U 3.5 | Over | $1.00 |  | trader bet $0 vs usual $30 (0.0x) |
