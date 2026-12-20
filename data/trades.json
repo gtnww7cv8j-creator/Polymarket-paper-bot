@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xfb02580f867c845e351bfd652080b852f53503128b710eedbe1ec300037c747b:1058182859729531968974213657718213865746823243479651356424303970339981885440:BUY",
-    "time": 1797722340339,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will MrBeast Gaming's next video get less than 15 million views on day 1?",
-    "slug": "will-mrbeast-gamings-next-video-get-less-than-15-million-views-on-day-1-20261218",
-    "outcome": "Yes",
-    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885440",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfb02580f867c845e351bfd652080b852f53503128b710eedbe1ec300037c747b",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0x9c22ed7b3fb1cfa9ac943a85d2381a6539fb79ee7f912fc306b3217779e96580:1058182859729531968974213657718213865746823243479651356424303970339981885440:BUY",
     "time": 1797722340342,
     "status": "SKIPPED",
@@ -6008,5 +5990,23 @@
     "pnl": null,
     "sourceTx": "0xd0a69ba46fccf835915f45d398d44671a38acf6a0e411bdfcfe5a44af5518659",
     "reason": "no settle date"
+  },
+  {
+    "id": "0xd2a8c45a0dce98c7e9b9926f7be49517f936722cc57275188aa4d1c22a48adb1:628536685600559437835697354711600178907135568123251997697279203716007723009:BUY",
+    "time": 1797726928459,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Bakersfield Roadrunners vs. Loyola Marymount Lions: O/U 149.5",
+    "slug": "cbb-csu-loymry-2026-12-19-total-149pt5",
+    "outcome": "Under",
+    "asset": "628536685600559437835697354711600178907135568123251997697279203716007723009",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd2a8c45a0dce98c7e9b9926f7be49517f936722cc57275188aa4d1c22a48adb1",
+    "reason": "not enough cash ($0.21) for $5.47"
   }
 ]
