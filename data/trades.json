@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0e6245aaed59367ccf0cec9a83640824e129d8bcc24c29b03a4e437ad49b22f4:1002503526892802108019434349608756305665026824101426057527761389349849009664:BUY",
-    "time": 1797743226095,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Rand Paul win the Michigan Republican primary?",
-    "slug": "will-rand-paul-win-the-michigan-republican-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "1002503526892802108019434349608756305665026824101426057527761389349849009664",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0e6245aaed59367ccf0cec9a83640824e129d8bcc24c29b03a4e437ad49b22f4",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x89a91831674ce0d044e848a105ece44c477a168dc64ee2e8832c863a353c9075:969554425460390927439429230034328069695237695178499631206953451436617237249:BUY",
     "time": 1797743259330,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0xb23cfb8b60549852d074179c72bd9a7e3520d9605984055f1a3e0c40e8f7d854",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0x4997ed8b24d0e393f6138b879703e0cdd9830512fcbcf1410a0385213f39b71a:675833156634351164330770442074432001677869976039111771527851201318109577217:BUY",
+    "time": 1797752672384,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kuwait recognize Israel by December 31, 2027?",
+    "slug": "will-kuwait-recognize-israel-by-december-31-2027",
+    "outcome": "No",
+    "asset": "675833156634351164330770442074432001677869976039111771527851201318109577217",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4997ed8b24d0e393f6138b879703e0cdd9830512fcbcf1410a0385213f39b71a",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
