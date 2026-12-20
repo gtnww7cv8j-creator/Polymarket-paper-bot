@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2a326b04674f0d2249ce3bf68e8dfa4606a4c82430a472b2bff9b49cf07eec4f:887188692004852263205808665590855911378916540622871885945175499952950870016:BUY",
-    "time": 1797747659415,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Haley Stevens joins Trump administration by March 31, 2027?",
-    "slug": "haley-stevens-joins-trump-administration-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "887188692004852263205808665590855911378916540622871885945175499952950870016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2a326b04674f0d2249ce3bf68e8dfa4606a4c82430a472b2bff9b49cf07eec4f",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x30f0e2eb30f5be423d2b4138d4297630421801510cbd5a3384bfd3ee7dbf1db4:870868682160784739490926796007896014642295341260801664881910363148733382656:BUY",
     "time": 1797747659434,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xe2aaba9ee2948e7814c2480329ff2deabfe77aa557803e1cc3e1e2168c1bd572",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0x3894ded9edb2322332330a3d72e2a53b05a7949e8706ad260c7d86e0504a1a37:1321390016152865091959168854083788617895505008417231987741742558463362335233:BUY",
+    "time": 1797757703008,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR Game of the Year at the 2026 Steam Awards?",
+    "slug": "will-hot-dogs-horseshoes-and-hand-grenades-win-vr-game-of-the-year-steam-awards-20270102",
+    "outcome": "No",
+    "asset": "1321390016152865091959168854083788617895505008417231987741742558463362335233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3894ded9edb2322332330a3d72e2a53b05a7949e8706ad260c7d86e0504a1a37",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
