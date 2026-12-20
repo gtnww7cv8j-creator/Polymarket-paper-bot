@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 19:15:31 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 19:16:33 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $63.29 | **-$101.71** | $0.49 | -$112.32 | 8 | 5 / 7 |
+| $63.21 | **-$101.79** | $0.49 | -$112.32 | 8 | 5 / 7 |
 
 ## Open bets
 
@@ -16,8 +16,8 @@ _Updated Sun, 20 Dec 2026 19:15:31 GMT · paper money only_
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.96 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.98 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.08 | xtxpleasecallme |
-| Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $1.24 | VirIntrepidus |
-| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.48 | VirIntrepidus |
+| Spread: Buccaneers (-6.5) | Buccaneers | $1.00 | $1.22 | VirIntrepidus |
+| Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $1.42 | VirIntrepidus |
 
 ## Latest trades
 
