@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 04:54:55 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 04:55:57 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $92.08 | **-$72.92** | $0.61 | $94.70 | 12 | 4 / 2 |
+| $101.95 | **-$63.05** | $0.61 | $94.70 | 12 | 4 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $35.79 | sinasinner |
+| Spread: Miami (FL) (-7.5) | Miami (FL) | $91.90 | $45.66 | sinasinner |
 | Bears vs. Bills | Bears | $50.00 | $0.04 | 0x4bff30af |
 | Spread: Lakers (-1.5) | Nuggets | $25.00 | $0.02 | xtxpleasecallme |
 | Spread: Heat (-10.5) | Heat | $25.00 | $25.00 | xtxpleasecallme |
