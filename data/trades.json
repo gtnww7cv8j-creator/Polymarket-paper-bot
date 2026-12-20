@@ -1128,24 +1128,6 @@
     "reason": "trader bet $60 vs usual $1282 (0.0x)"
   },
   {
-    "id": "0x5d2e362ff0e89425eb5b40e9eadcc202001d43b6b49fb03f4fa598f8de92899a:95673930524068711699636122651053389769249911806187907233331426263541126660808:BUY",
-    "time": 1797741498900,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ivar Stenberg win the 2026-27 Calder Trophy?",
-    "slug": "will-ivar-stenberg-win-the-2026-27-calder-trophy-20260624213343996",
-    "outcome": "No",
-    "asset": "95673930524068711699636122651053389769249911806187907233331426263541126660808",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5d2e362ff0e89425eb5b40e9eadcc202001d43b6b49fb03f4fa598f8de92899a",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xd0c9cc780b6d153cf1775f2fe73fa38599d52b3692dcb7adb4a911687c34be6d:24820972234274712310926164025774740690520427877004604605213687085835991609227:BUY",
     "time": 1797741565193,
     "status": "SKIPPED",
@@ -6594,5 +6576,23 @@
     "pnl": null,
     "sourceTx": "0x81c5da9e5c566ab33bd6551c913f63a63b51a038b4edb2337dcf04deefe3c222",
     "reason": "settles 2028-05-24, more than 2 days out"
+  },
+  {
+    "id": "0x1337fc7558ec361d49ffa2c3dd9999cf42738135ab45140e18f41ecafc84dc5e:101505637867160001536997670261010923577622213585850327280726092557100877269715:BUY",
+    "time": 1797750590289,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jahmyr Gibbs be the highest-scoring RB of the 2026-27 NFL season?",
+    "slug": "will-jahmyr-gibbs-be-the-highest-scoring-rb-of-the-2026-27-nfl-season-20260806224130428",
+    "outcome": "Yes",
+    "asset": "101505637867160001536997670261010923577622213585850327280726092557100877269715",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1337fc7558ec361d49ffa2c3dd9999cf42738135ab45140e18f41ecafc84dc5e",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
