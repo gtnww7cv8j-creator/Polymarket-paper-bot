@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0b5e506f3d6d70d84a3743da7166edc880c3facdbaa7e3e1950c7b6f6c863137:1336506066362664081736624071178469961535112947936537325604956614611441811712:BUY",
-    "time": 1797760981676,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will UK annual inflation be between 3.2% and 3.4% in December?",
-    "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december",
-    "outcome": "Yes",
-    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441811712",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b5e506f3d6d70d84a3743da7166edc880c3facdbaa7e3e1950c7b6f6c863137",
-    "reason": "settles 2027-01-20, more than 2 days out"
-  },
-  {
     "id": "0xadcc5bcd4caa63d0c9c58d012b9962b7975793aea4fefc2ce1a16cefe78d0961:1115192445649145265023716891223197131877828880438730169566191480456368621824:BUY",
     "time": 1797761080515,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xa90f9ed15848ef14b91ab10ade0efcdef566605c6aab1f9b6e491d55fa8a1cda",
     "reason": "settles 2027-01-16, more than 2 days out"
+  },
+  {
+    "id": "0x357df05a7b3b44b4e20430bc885ce7e4ca56b9ddafdc0a85fadbc63097bafec7:483203478813446393848802790997540379838570951074891075871937265248529022977:SELL",
+    "time": 1797769556239,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "ACF Fiorentina vs. Bologna FC 1909: O/U 1.5",
+    "slug": "sea-fio-bol-2026-12-20-total-1pt5",
+    "outcome": "Under",
+    "asset": "483203478813446393848802790997540379838570951074891075871937265248529022977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x357df05a7b3b44b4e20430bc885ce7e4ca56b9ddafdc0a85fadbc63097bafec7",
+    "reason": "no matching position to sell"
   }
 ]
