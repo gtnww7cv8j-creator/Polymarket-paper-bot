@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4d4f825e5f30076555c5c408c8c9705e48ece4e2a7a8d59e1890b65347257906:99896072326174182277450777172503973876896309923432369924769627263856366552575:BUY",
-    "time": 1797779021298,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Coinbase run an Ad during Super Bowl LXI?",
-    "slug": "will-coinbase-run-an-ad-during-super-bowl-lxi",
-    "outcome": "No",
-    "asset": "99896072326174182277450777172503973876896309923432369924769627263856366552575",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4d4f825e5f30076555c5c408c8c9705e48ece4e2a7a8d59e1890b65347257906",
-    "reason": "settles 2027-02-15, more than 2 days out"
-  },
-  {
     "id": "0x604a4606066ba49be0ea420197d5df03d60e06e5f1e9097e9748ea68fe7eef7a:85575901342845168718948546606522539698309461642413571970426109699732798331897:BUY",
     "time": 1797779021683,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x1bf06878c6a9873d2d5c0a3a9cba27b9937e609bac4750dd1baafbf07edee77e",
+    "reason": "not enough cash ($0.61) for $1"
+  },
+  {
+    "id": "0x7d8709f2cf266093e25f54ad36d581ca53e5b4d8efd788699e519d0e3d530920:480314158843451782650411734202546208648346513358929616176533679224247025664:BUY",
+    "time": 1797782491685,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Buccaneers (-6.5)",
+    "slug": "nfl-no-tb-2026-12-20-spread-home-6pt5",
+    "outcome": "Buccaneers",
+    "asset": "480314158843451782650411734202546208648346513358929616176533679224247025664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7d8709f2cf266093e25f54ad36d581ca53e5b4d8efd788699e519d0e3d530920",
     "reason": "not enough cash ($0.61) for $1"
   }
 ]
