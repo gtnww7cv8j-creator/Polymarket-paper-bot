@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0052881b1654e7a29cc8d447717edece4d5d1c5f31031bca7f36be658758be79:861527521823089163980811842663046561841426774123114797029073793281716912129:BUY",
-    "time": 1797771930371,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "ACF Fiorentina vs. Bologna FC 1909: O/U 3.5",
-    "slug": "sea-fio-bol-2026-12-20-total-3pt5",
-    "outcome": "Under",
-    "asset": "861527521823089163980811842663046561841426774123114797029073793281716912129",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0052881b1654e7a29cc8d447717edece4d5d1c5f31031bca7f36be658758be79",
-    "reason": "not enough cash ($0.61) for $1"
-  },
-  {
     "id": "0xa250605738d8bd65476d53f39d561d2d87590297c290aeaa9c62695d470d6509:861527521823089163980811842663046561841426774123114797029073793281716912129:BUY",
     "time": 1797771930376,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x650f15e5541070935742ce15751fb3e71895fc82985a2855ac79e6d689d9c324",
     "reason": "not enough cash ($0.61) for $6.69"
+  },
+  {
+    "id": "0x329de4214f6942db46efbfffb5487a646c9f8b8acbbe4f812fa666590522e1c6:60953331900594527342588678000792388561050488042651109447945133897657984403462:BUY",
+    "time": 1797777722970,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "outcome": "No",
+    "asset": "60953331900594527342588678000792388561050488042651109447945133897657984403462",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x329de4214f6942db46efbfffb5487a646c9f8b8acbbe4f812fa666590522e1c6",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
