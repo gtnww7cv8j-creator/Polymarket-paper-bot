@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4a7b54697b97b640be420b52070127d7160ed02ad65dd8ebe4cb3c3b75a7189f:59864035342025365015135559127977086237721303781563157426313994024698137626805:BUY",
-    "time": 1797755720447,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will SpaceX Starship Flight Test 16 launch by December 20, 2026?",
-    "slug": "will-spacex-starship-flight-test-16-launch-by-december-20-2026",
-    "outcome": "No",
-    "asset": "59864035342025365015135559127977086237721303781563157426313994024698137626805",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a7b54697b97b640be420b52070127d7160ed02ad65dd8ebe4cb3c3b75a7189f",
-    "reason": "not enough cash ($0.61) for $6.21"
-  },
-  {
     "id": "0xa90ce758da3ba17c2b16ea31ed8f84788e0d228e666c9a31960eaa6dffc2b2b7:1336506066362664081736624071178469961535112947936537325604956614611441811713:BUY",
     "time": 1797755753406,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0xecad0907da65e354c45bc8ffe49272092e29967590d98de1f0af3aa92c97ce2e",
     "reason": "settles 2027-01-21, more than 2 days out"
+  },
+  {
+    "id": "0xd6dfaab0ee3cae53a67c328bf7c2813ce170bb9c04bd641100830b7de4fb903d:1058182859729531968974213657718213865746823243479651356424303970339981885952:BUY",
+    "time": 1797764457260,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will MrBeast Gaming's next video get between 17 and 19 million views on day 1?",
+    "slug": "will-mrbeast-gamings-next-video-get-between-17-and-19-million-views-on-day-1-20261218",
+    "outcome": "Yes",
+    "asset": "1058182859729531968974213657718213865746823243479651356424303970339981885952",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd6dfaab0ee3cae53a67c328bf7c2813ce170bb9c04bd641100830b7de4fb903d",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
