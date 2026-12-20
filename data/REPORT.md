@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 20 Dec 2026 21:55:37 GMT · paper money only_
+_Updated Sun, 20 Dec 2026 21:56:39 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $63.73 | **-$101.27** | $0.49 | -$113.32 | 7 | 5 / 8 |
+| $63.77 | **-$101.23** | $0.49 | -$113.32 | 7 | 5 / 8 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sun, 20 Dec 2026 21:55:37 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $27.25 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.64 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.01 | xtxpleasecallme |
-| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.73 | xtxpleasecallme |
+| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.77 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.03 | xtxpleasecallme |
 | Ravens vs. Steelers: O/U 38.5 | Under | $1.00 | $2.10 | VirIntrepidus |
 
