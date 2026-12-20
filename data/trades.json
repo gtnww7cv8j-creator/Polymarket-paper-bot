@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0x88682f60f94143aa6fd3f6c8f49d0b23ff67560d34410bd144f7c4d20940090a:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
-    "time": 1797728546880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Bills (-3.5)",
-    "slug": "nfl-chi-buf-2026-12-20-spread-home-3pt5",
-    "outcome": "Bills",
-    "asset": "531211044559047167785880055673849145413505125444521716694647415412805861376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x88682f60f94143aa6fd3f6c8f49d0b23ff67560d34410bd144f7c4d20940090a",
-    "reason": "not enough cash ($0.21) for $7.45"
-  },
-  {
     "id": "0xa0007c1eab5d2cd6cda811ef30a5b6626c7be6fba74d3677f29a4c41a41cc497:531211044559047167785880055673849145413505125444521716694647415412805861376:BUY",
     "time": 1797728546883,
     "status": "SKIPPED",
@@ -6310,6 +6292,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x6c58ae1c5f0d53f651ee28fe118669bc007e66864ab9f787abcc005bc4fbc0d0",
+    "reason": "settles 2028-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xd7138386b43ef0ab03d6adc24d853159bc8644e25a9ffbbe383a3b852a55988c:16652533203551722679698414617934595928205144654033011150400971648157008693963:BUY",
+    "time": 1797733931072,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+    "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+    "outcome": "Yes",
+    "asset": "16652533203551722679698414617934595928205144654033011150400971648157008693963",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd7138386b43ef0ab03d6adc24d853159bc8644e25a9ffbbe383a3b852a55988c",
     "reason": "settles 2028-07-01, more than 2 days out"
   }
 ]
