@@ -1213,24 +1213,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xef402c5367f2b647c4fac22d89c3ebb0447ee3616b74fafa34ff4a8d5276b7e9:849602771877736821745352259821703149979746309144987339001597743195987378176:BUY",
-    "time": 1797771050720,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score",
-    "slug": "hr1-din-haj-2026-12-20-btts",
-    "outcome": "Yes",
-    "asset": "849602771877736821745352259821703149979746309144987339001597743195987378176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xef402c5367f2b647c4fac22d89c3ebb0447ee3616b74fafa34ff4a8d5276b7e9",
-    "reason": "not enough cash ($0.61) for $5.82"
-  },
-  {
     "id": "0x1813273fcdce8e14f9282422b02f5f653d2f2b7759e4b5ee02c720d36dcf203b:454235169357506260487420299954366122976042608635413007696566884811814207488:BUY",
     "time": 1797771083734,
     "status": "SKIPPED",
@@ -6610,6 +6592,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xda08f6eb51df34b6e8d0d6ad2d9dc04d0e6f390018e7314541b64a54183ba4ac",
+    "reason": "not enough cash ($0.61) for $6.57"
+  },
+  {
+    "id": "0x99e147bb8634c62ae58c843db8fcdca7407d65b3d39b437f030d9352facf292c:521917955978746148180952624713810315715173826789606734686832587873517043713:BUY",
+    "time": 1797777199441,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: AFC Ajax (-1.5)",
+    "slug": "ere-goa-aja-2026-12-20-spread-away-1pt5",
+    "outcome": "Go Ahead Eagles",
+    "asset": "521917955978746148180952624713810315715173826789606734686832587873517043713",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99e147bb8634c62ae58c843db8fcdca7407d65b3d39b437f030d9352facf292c",
     "reason": "not enough cash ($0.61) for $6.57"
   }
 ]
