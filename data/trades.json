@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0xb7b76744154eeb4a96d1220a4f8f47f1d0914d3b08f1b9e363eb473c9492e773:37454371648135271822797369063459657892610029378025814496387218675567018092453:BUY",
-    "time": 1797806278376,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI lab announces Hodge Conjecture solution in 2026?",
-    "slug": "will-ai-solve-the-hodge-conjecture-in-2026",
-    "outcome": "Yes",
-    "asset": "37454371648135271822797369063459657892610029378025814496387218675567018092453",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb7b76744154eeb4a96d1220a4f8f47f1d0914d3b08f1b9e363eb473c9492e773",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x87be53efce3f924725b1e157316cb9a52e9ae899b3186744439ac7938c8c48fe:705133915475172278081247873141252959263873524241014830957731334684179169280:BUY",
     "time": 1797806278583,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x359ca91e689dc60dd918b7f44b1e1840e326fb21d593b5cd59508b777d292591",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe74e6f37687c79a9e98dad92100a39430fb880ea3398c07549b6dd4c9421d4dd:82255947800251865686030791004895474527889511995064252649325575483840278890258:BUY",
+    "time": 1797808921717,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?",
+    "slug": "will-fernando-mendoza-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217962",
+    "outcome": "No",
+    "asset": "82255947800251865686030791004895474527889511995064252649325575483840278890258",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe74e6f37687c79a9e98dad92100a39430fb880ea3398c07549b6dd4c9421d4dd",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
