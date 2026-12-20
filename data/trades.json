@@ -610,24 +610,6 @@
     "reason": "trader bet $6 vs usual $31 (0.2x)"
   },
   {
-    "id": "0xa9da3e53544a31666e06d5ccfc0bde4bf301b9de32b58e794e3fc2e9ff64541a:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
-    "time": 1797729160636,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Bears vs. Bills",
-    "slug": "nfl-chi-buf-2026-12-20",
-    "outcome": "Bills",
-    "asset": "710553351877554252866114627677872147130618094885739620582349468831542411265",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa9da3e53544a31666e06d5ccfc0bde4bf301b9de32b58e794e3fc2e9ff64541a",
-    "reason": "not enough cash ($0.21) for $24.47"
-  },
-  {
     "id": "0x8bb8d5d2d5e0e14b70718216f2ccfadf484c180debff7d0d19406fcc4b82f55e:710553351877554252866114627677872147130618094885739620582349468831542411265:BUY",
     "time": 1797729160639,
     "status": "SKIPPED",
@@ -6526,5 +6508,23 @@
     "pnl": null,
     "sourceTx": "0xe4f222fec5219ea1529e26bb6f2ec8549637e3c9f454582ff9257397aae615c1",
     "reason": "not enough cash ($0.61) for $16.03"
+  },
+  {
+    "id": "0x01af751160cb72c0ffc5c352d951cae1b1e9c153879c9c769a331c94c8118926:55021988917924481043518007211446871274659907904193052903340081599743852791196:BUY",
+    "time": 1797737885337,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI lab announces Yang-Mills solution in 2026?",
+    "slug": "will-ai-solve-yang-mills-in-2026",
+    "outcome": "No",
+    "asset": "55021988917924481043518007211446871274659907904193052903340081599743852791196",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x01af751160cb72c0ffc5c352d951cae1b1e9c153879c9c769a331c94c8118926",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
