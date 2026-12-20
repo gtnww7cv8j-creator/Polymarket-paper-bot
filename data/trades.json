@@ -1196,24 +1196,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x36497c8cbaf95efe2bdabb60f1b7db5b547f98c88fb71e215ee1abcd7fa0a6ad:647390587707632992146114667690878760520521759927502163005161792712657076224:BUY",
-    "time": 1797750688163,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will DeepSeek be added to the Entity List before 2028?",
-    "slug": "will-deepseek-be-added-to-the-entity-list-before-2028",
-    "outcome": "Yes",
-    "asset": "647390587707632992146114667690878760520521759927502163005161792712657076224",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x36497c8cbaf95efe2bdabb60f1b7db5b547f98c88fb71e215ee1abcd7fa0a6ad",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xf24f40b5cf961188e3a86ca73ada65f4e586d435dda38ded8e84a8179ee8dc47:674311353764024946070171145188809342291178911400404620111995527484204384256:BUY",
     "time": 1797750688167,
     "status": "SKIPPED",
@@ -6611,5 +6593,23 @@
     "pnl": null,
     "sourceTx": "0x86c5614882a5c1acb82abbc30ba5ffad621fc3fe7a0408271e58e1422da81950",
     "reason": "settles 2027-01-11, more than 2 days out"
+  },
+  {
+    "id": "0x0b5e506f3d6d70d84a3743da7166edc880c3facdbaa7e3e1950c7b6f6c863137:1336506066362664081736624071178469961535112947936537325604956614611441811712:BUY",
+    "time": 1797760981676,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+    "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december",
+    "outcome": "Yes",
+    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441811712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b5e506f3d6d70d84a3743da7166edc880c3facdbaa7e3e1950c7b6f6c863137",
+    "reason": "settles 2027-01-20, more than 2 days out"
   }
 ]
