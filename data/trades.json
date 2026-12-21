@@ -2136,24 +2136,6 @@
     "reason": "sold 17% (mirrors trader)"
   },
   {
-    "id": "0x58646072560cdf00ea123ca979998586eb3fb708abaa5f41847c6dedffb49710:687233474737081715581853403567423919559874936402299510981163627261814898689:SELL",
-    "time": 1797889383181,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
-    "slug": "epl-che-ast-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "687233474737081715581853403567423919559874936402299510981163627261814898689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x58646072560cdf00ea123ca979998586eb3fb708abaa5f41847c6dedffb49710",
-    "reason": "trader sold a tiny slice; nothing to mirror"
-  },
-  {
     "id": "0xcd9d405b8ec7530a8a24554131dead06cd5d028aa7c4e71b9b996a0190e12ee0:687233474737081715581853403567423919559874936402299510981163627261814898689:SELL",
     "time": 1797889383221,
     "status": "SKIPPED",
@@ -7856,6 +7838,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x06a6716d35c2a7ca725b181d4b74cedca01fd7ced7488cf5e1d7a224611f9e91",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf518e33846c78ae671caa71be3f313dcf1e45f4f40d8bba72ab5dd4d076bb7c5:453728240507911815260795838624999001588871339666449106053584894197497856001:SELL",
+    "time": 1797892062390,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
+    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
+    "title": "Bitcoin Up or Down - December 21, 5:25PM-5:30PM ET",
+    "slug": "btc-updown-5m-1797891900",
+    "outcome": "Down",
+    "asset": "453728240507911815260795838624999001588871339666449106053584894197497856001",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf518e33846c78ae671caa71be3f313dcf1e45f4f40d8bba72ab5dd4d076bb7c5",
     "reason": "no matching position to sell"
   }
 ]
