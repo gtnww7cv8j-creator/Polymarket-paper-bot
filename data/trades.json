@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0xf4733b819d199c118714c8e5cbeb89c9c28d646f7c35b668f316d6271ac6bc0b:877199813827853765239465056315446854765933286123917383558617991464263614465:SELL",
-    "time": 1797829600345,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 18, 11:30PM-11:35PM ET",
-    "slug": "btc-updown-5m-1797654600",
-    "outcome": "Down",
-    "asset": "877199813827853765239465056315446854765933286123917383558617991464263614465",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf4733b819d199c118714c8e5cbeb89c9c28d646f7c35b668f316d6271ac6bc0b",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xee8ebb176022e565ec8c57a42213b8751ec8b5c5e0551bce834d8439fb04fe28:594585962942917960928100309945027605680866505100829798049159241821335846912:BUY",
     "time": 1797829633553,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xe06954814dcd6debf5e1008f9dd0535af5cc992347c7a259ba4e757410fb2b28",
     "reason": "not enough cash ($0.39) for $1.07"
+  },
+  {
+    "id": "0x01ff1e93b1b701a90c1d9ea5eb8fa0063cea6442939ea3369ba23f5740b3513c:657571867258677046919450736143882943091426789169545331688045469698336227328:BUY",
+    "time": 1797844207907,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Chiefs (-10.5)",
+    "slug": "nfl-ne-kc-2026-12-22-spread-home-10pt5",
+    "outcome": "Chiefs",
+    "asset": "657571867258677046919450736143882943091426789169545331688045469698336227328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x01ff1e93b1b701a90c1d9ea5eb8fa0063cea6442939ea3369ba23f5740b3513c",
+    "reason": "not enough cash ($0.39) for $8.36"
   }
 ]
