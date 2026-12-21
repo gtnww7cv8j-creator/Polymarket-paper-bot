@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe84e19dd4927cc66aaf8c14c75698a1be145725b19fec145af130fcab3084aa3:1350831742604159887194516244105933867205454248819578559287461601560703796224:BUY",
-    "time": 1797838375270,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 85% and 90% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-85-90",
-    "outcome": "Yes",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703796224",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe84e19dd4927cc66aaf8c14c75698a1be145725b19fec145af130fcab3084aa3",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x8a9ab7e4168cfba57289a06dcf547de3e64bb266a67a652867598e80f803efee:1350831742604159887194516244105933867205454248819578559287461601560703795712:BUY",
     "time": 1797838375297,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xf3226443b06a683f348ff1b21ab337612bfc095b9e6052b9497c763d0e2f9b4a",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x789d8e5e46cacea8b552407891a05b3832942fa6ea11920d05dbac3c0eb650b3:90418756431968778257845739525994120604404730647261643499899647215249597986848:BUY",
+    "time": 1797851264922,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant before 2028?",
+    "slug": "taylor-swift-pregnant-before-2028",
+    "outcome": "No",
+    "asset": "90418756431968778257845739525994120604404730647261643499899647215249597986848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x789d8e5e46cacea8b552407891a05b3832942fa6ea11920d05dbac3c0eb650b3",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
