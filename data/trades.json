@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x670b799ee2c80e4c73507e41f1ca478476362395dfc5202493421d2926a3d501:102178500556835739430288880314724880997497039103099372139045110135182153731922:BUY",
-    "time": 1797826054077,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Core PCE MoM be 0.2% in November?",
-    "slug": "will-core-pce-mom-be-0pt2-in-november",
-    "outcome": "No",
-    "asset": "102178500556835739430288880314724880997497039103099372139045110135182153731922",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x670b799ee2c80e4c73507e41f1ca478476362395dfc5202493421d2926a3d501",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0xc034a89a6a8bb38fdc57003f05b82e21bc5f0d900fa523582ce2218c3d5fefa0:887864980839555062004357753250477926025370201775713178405673929208468865025:BUY",
     "time": 1797826119327,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x5f7a97239d831cab3765325663f714a4ee1dc1e10ba5cb14ab57279216efdb40",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4b45c78a71c3ad91b3f30c562ac35cc353b05e9ac25e0bd2d49f70146ff4a9ed:562418829984719416001147139396090494513709319845845177901910064498628100097:BUY",
+    "time": 1797839175501,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will P-384 be broken by June 30, 2027?",
+    "slug": "p-384-broken-by-june-30-2027",
+    "outcome": "No",
+    "asset": "562418829984719416001147139396090494513709319845845177901910064498628100097",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4b45c78a71c3ad91b3f30c562ac35cc353b05e9ac25e0bd2d49f70146ff4a9ed",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
