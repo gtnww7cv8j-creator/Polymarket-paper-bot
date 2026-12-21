@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0cdad4ed14ad5cecbd0839512680b426729edaa6c4cc52d4aeace6a96a52e21a:1918644942823137142879134759941888939895636005797553546361004530699369864255:BUY",
-    "time": 1797850007180,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will J.D. Vance announce a presidential run by March 31, 2027?",
-    "slug": "will-jd-vance-announce-a-presidential-run-by-march-31-2027",
-    "outcome": "No",
-    "asset": "1918644942823137142879134759941888939895636005797553546361004530699369864255",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0cdad4ed14ad5cecbd0839512680b426729edaa6c4cc52d4aeace6a96a52e21a",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x2cb762717c42de267794a7b5a9876939f59d4bbd6fa2c526b8aa17746ef006d8:1093386628953904600208537856824154539959363763366618550953937070417539760384:BUY",
     "time": 1797850007183,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xc2eeb37c9c006257d04768cb494143d5c7750f3009e9c0efec68199f82216188",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x8a5f41afe171e3f1ce14f422067a988f4c9885ac760035d47e9bdd06d4f67fde:61006191127311865475421336302517106173234559588707564312694775383948504439897:BUY",
+    "time": 1797861348464,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI lab announces Hodge Conjecture solution in 2026?",
+    "slug": "will-ai-solve-the-hodge-conjecture-in-2026",
+    "outcome": "No",
+    "asset": "61006191127311865475421336302517106173234559588707564312694775383948504439897",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8a5f41afe171e3f1ce14f422067a988f4c9885ac760035d47e9bdd06d4f67fde",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
