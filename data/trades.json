@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xeeccfa9b1c5dd9f16343a1ed052b896a0143445f294f1c1a59e691b59b3adc01:107101976316282638521518111879007768156008442567318752364790740975814461379085:BUY",
-    "time": 1797842464060,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest score achieved on Humanity’s Last Exam in 2026 be 90% or higher?",
-    "slug": "will-the-highest-score-achieved-on-humanitys-last-exam-in-2026-be-90-or-higher-20260723190142929",
-    "outcome": "No",
-    "asset": "107101976316282638521518111879007768156008442567318752364790740975814461379085",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeeccfa9b1c5dd9f16343a1ed052b896a0143445f294f1c1a59e691b59b3adc01",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xe4688a4864855fc8fa4498ce573fd2ef059927bfd458c6aba11949e00ddb7f8e:769500042546346667606535423587805888919154818056089935233442443377323802625:BUY",
     "time": 1797842638474,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x6760f3d25c7664b6b681d894d1ac5a61022ae7c3a706ed7496e002ccf111a84e",
     "reason": "not enough cash ($0.39) for $5.59"
+  },
+  {
+    "id": "0xea335cbcdb4085d55189ea6c22570deb9b88c379a28fa0be0ea129f27544358b:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
+    "time": 1797855027912,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 18, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xea335cbcdb4085d55189ea6c22570deb9b88c379a28fa0be0ea129f27544358b",
+    "reason": "not enough cash ($0.39) for $5.4"
   }
 ]
