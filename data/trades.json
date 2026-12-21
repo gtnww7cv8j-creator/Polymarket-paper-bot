@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xf514287c54a08739bda22790f736547c1057c4c21223cc1a4def41faae863271:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
-    "time": 1797821531915,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Lions vs. Vikings",
-    "slug": "nfl-det-min-2026-12-21",
-    "outcome": "Lions",
-    "asset": "568931851152137236948576901026446456643638812051782661406398126604926582784",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf514287c54a08739bda22790f736547c1057c4c21223cc1a4def41faae863271",
-    "reason": "not enough cash ($0.41) for $11.05"
-  },
-  {
     "id": "0xe2c3b9b817e2989af97c5a50ff394a38208e99090018a5a23bec5c7d5f30018b:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
     "time": 1797821531921,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x604f990806402195cb4151c0d57bbe8d2cd5ba72d1348fbb1c1c71b0bd5219b4",
     "reason": "not enough cash ($0.39) for $4.81"
+  },
+  {
+    "id": "0x0c719cc0dfc867e3ace0b73bc59e8ec57016cf1b37e28cee6ad22978dbaf7f74:574779555170157229917157319789912827195926862946031966643754157934007812097:BUY",
+    "time": 1797834879124,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Bucks vs. Spurs: O/U 226.5",
+    "slug": "nba-mil-sas-2026-12-21-total-226pt5",
+    "outcome": "Under",
+    "asset": "574779555170157229917157319789912827195926862946031966643754157934007812097",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0c719cc0dfc867e3ace0b73bc59e8ec57016cf1b37e28cee6ad22978dbaf7f74",
+    "reason": "not enough cash ($0.39) for $3.17"
   }
 ]
