@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0xb76e7fb2a175024b29247d9d606618f5eae5ec6b39c85139c9d07597f83c8da1:1035000128076140573463199953896051627427798250339495139050052406269249062657:BUY",
-    "time": 1797827928129,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m",
-    "outcome": "No",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062657",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb76e7fb2a175024b29247d9d606618f5eae5ec6b39c85139c9d07597f83c8da1",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x95e42d2ad10882b38d51698feada63be3bcffddfa2ef6690290dd4d4cd769872:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
     "time": 1797827961631,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xe570c2da5fb4a4f476eadd2cdc63d73f372241fb5e41aa4c3c582a0152314a13",
     "reason": "settles 2028-01-31, more than 2 days out"
+  },
+  {
+    "id": "0x20c664cddeef9cc8fbe392e86fb8ce20ab9fefd5b870e0a3d85339043e587b30:75184185460235875385343932552601861806273235321353622101075745551195596449064:BUY",
+    "time": 1797843091295,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
+    "slug": "will-nvidias-market-capitalization-be-less-than-3pt50t-at-the-end-of-2026-1785882876109",
+    "outcome": "Yes",
+    "asset": "75184185460235875385343932552601861806273235321353622101075745551195596449064",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x20c664cddeef9cc8fbe392e86fb8ce20ab9fefd5b870e0a3d85339043e587b30",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
