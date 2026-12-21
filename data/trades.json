@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x87fd100d29e719a9edc6822a0de48f923d88fcfbb15caead5e231555b5a09c1b:612589000979503285589640905697620239153905450303014289854339086136322818049:BUY",
-    "time": 1797851124989,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Athletic Club vs. Real Betis Balompié: Both Teams to Score in First Half",
-    "slug": "lal-bil-bet-2026-12-21-btts-first-half",
-    "outcome": "No",
-    "asset": "612589000979503285589640905697620239153905450303014289854339086136322818049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x87fd100d29e719a9edc6822a0de48f923d88fcfbb15caead5e231555b5a09c1b",
-    "reason": "not enough cash ($0.39) for $7.07"
-  },
-  {
     "id": "0x37450a8d3ee3e7b4ef8b4cb68f8ca6555b4e600d41975a86568c4b3914b5b6e6:108397583375897459614217926868734423921518866978284081675476398589823297129278:BUY",
     "time": 1797851125073,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xbe2217f7f4b0b5a63f1d6288f93a9e00796deca3e046a4c86cff14d3f282490d",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0e79aa9f334a1e3b7805438871913b0f491e6cd7f74cb17e83da477ebe713f21:1303402656218343868204147403613490084742094574536156096892842745107882967296:BUY",
+    "time": 1797862374962,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Japan’s November 2026 unemployment rate be 2.4%?",
+    "slug": "will-japans-november-2026-unemployment-rate-be-2pt4",
+    "outcome": "Yes",
+    "asset": "1303402656218343868204147403613490084742094574536156096892842745107882967296",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0e79aa9f334a1e3b7805438871913b0f491e6cd7f74cb17e83da477ebe713f21",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
