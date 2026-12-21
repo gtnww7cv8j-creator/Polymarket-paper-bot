@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 01:49:26 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 01:50:27 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $83.43 | **-$81.57** | $42.02 | -$94.68 | 7 | 8 / 8 |
+| $83.43 | **-$81.57** | $38.71 | -$94.68 | 8 | 8 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $31.63 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.31 | $3.31 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.48 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
 | Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $3.84 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
@@ -22,6 +23,7 @@ _Updated Mon, 21 Dec 2026 01:49:26 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 01:49 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.31 |  | trader bet $2 vs usual $3 (0.7x) |
 | 12-21 01:47 | SETTLED | Spread: Heat (-10.5) | Heat | $42.02 | $17.02 | market resolved: won |
 | 12-20 23:00 | BUY | Jazz vs. Cavaliers: O/U 237.5 | Under | $1.00 |  | trader bet $3 vs usual $5025 (0.0x) |
 | 12-20 22:59 | BUY | Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 |  | trader bet $1 vs usual $4 (0.2x) |
@@ -61,4 +63,3 @@ _Updated Mon, 21 Dec 2026 01:49:26 GMT · paper money only_
 | 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.25 |  | trader bet $3 vs usual $4 (0.8x) |
 | 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.72 |  | trader bet $3 vs usual $4 (0.9x) |
 | 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $3.90 |  | trader bet $3 vs usual $4 (0.8x) |
-| 12-20 01:37 | BUY | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 |  | trader bet $1 vs usual $2 (0.5x) |
