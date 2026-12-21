@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5fdcdd6a1431b498e125fc4c4d1a0892806fb178c0c66f76aec93c3a05f8b9af:757610002410480545817688726426258225266124332444047950745346337228298649601:BUY",
-    "time": 1797868161235,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: Team OverDrive vs Team Aunkere - Map 1 Winner",
-    "slug": "cs2-overdrive-aunk-2026-12-21-game1",
-    "outcome": "Team Aunkere",
-    "asset": "757610002410480545817688726426258225266124332444047950745346337228298649601",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5fdcdd6a1431b498e125fc4c4d1a0892806fb178c0c66f76aec93c3a05f8b9af",
-    "reason": "not enough cash ($0.39) for $8.03"
-  },
-  {
     "id": "0xe09a455ec8fa6f4eb2774e8c475e02debd5e4901259b3e96495ab5fe4a119a29:964019135995668634506847557250748026553076814250815889648794068124667216385:BUY",
     "time": 1797868161483,
     "status": "SKIPPED",
@@ -7318,6 +7300,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xee6effcecf07ca067ca801127a53835c85b92383029dbfaac490166640c69de7",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0dd8a612d1e18a73396efc53ebc294330df1a5be66e317c734470fcb0fc8bc99:78868692094450058008188413676220320550576608966483342830110379310499818848202:BUY",
+    "time": 1797873522361,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic’s market capitalization be between $2.00T and $2.25T at the end of December 2026?",
+    "slug": "will-anthropics-market-capitalization-be-between-2pt00t-and-2pt25t-at-the-end-of-december-2026",
+    "outcome": "No",
+    "asset": "78868692094450058008188413676220320550576608966483342830110379310499818848202",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0dd8a612d1e18a73396efc53ebc294330df1a5be66e317c734470fcb0fc8bc99",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
