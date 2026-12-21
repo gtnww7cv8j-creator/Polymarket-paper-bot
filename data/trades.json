@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb1c0c69f31d95f18d48c5e1367afa24794a3d8965344c292c8faecf06965d7ad:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
-    "time": 1797870879457,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
-    "outcome": "Yes",
-    "asset": "108666902993460052548356894576792031068019553485832706137527731404107083354939",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb1c0c69f31d95f18d48c5e1367afa24794a3d8965344c292c8faecf06965d7ad",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa54c6ef188cfeaa77743e99f60649c3c842a805d949f61e413205552e7901bb6:855071931721609233795032370578311824734771831218078736647159262522107756544:BUY",
     "time": 1797870879462,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x3322af6d7c2313229b7fc3326203161a7606bc73efa41d9b503377dffb084330",
     "reason": "not enough cash ($0.39) for $11.11"
+  },
+  {
+    "id": "0x83de2261c75693f1a4abd8b300c60cc9b3e2eef55d3c05f0125a33cb0f35974d:838559579457027381949481228867461836838507075986540403607077248271260844033:BUY",
+    "time": 1797876757176,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Troll Division vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
+    "slug": "dota2-trolld-v2-2026-12-21",
+    "outcome": "V",
+    "asset": "838559579457027381949481228867461836838507075986540403607077248271260844033",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x83de2261c75693f1a4abd8b300c60cc9b3e2eef55d3c05f0125a33cb0f35974d",
+    "reason": "not enough cash ($0.39) for $1.54"
   }
 ]
