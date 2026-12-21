@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe420b125ac8fa771ea46701f3d399c80269640732bb37c4b5830a80396b87418:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
-    "time": 1797869019520,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 21, 2026?",
-    "slug": "next-claude-opus-released-by-december-21-2026",
-    "outcome": "Yes",
-    "asset": "94355286248909293051399009113315228391686951831832441798518695774966937819889",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe420b125ac8fa771ea46701f3d399c80269640732bb37c4b5830a80396b87418",
-    "reason": "not enough cash ($0.39) for $11.97"
-  },
-  {
     "id": "0xa758ecd61e55159f10d489e4275134216d1a9793fd2c2e17837dc5062f9a690d:83366601025064914569346173587137003767309282287673123797445039836022857196088:BUY",
     "time": 1797869019525,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xc56c179c9fb9285b5e12514925d24e96eacd7d80eb7d1be84d155689c92c2400",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x248fc896c6c4a05859017b49377c1aa62c462795d4a8aa3a9281d537881b5491:850726659718097381358570870959962507859819262920928688584522286916584865793:SELL",
+    "time": 1797874447778,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 21, 12:30PM-12:35PM ET",
+    "slug": "btc-updown-5m-1797874200",
+    "outcome": "Down",
+    "asset": "850726659718097381358570870959962507859819262920928688584522286916584865793",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x248fc896c6c4a05859017b49377c1aa62c462795d4a8aa3a9281d537881b5491",
+    "reason": "no matching position to sell"
   }
 ]
