@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xc78f2779a081d218a06f8ef1944ad45db0c488b013b57732ede9dcbdbf91965a:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815306270,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc78f2779a081d218a06f8ef1944ad45db0c488b013b57732ede9dcbdbf91965a",
-    "reason": "not enough cash ($0.01) for $2.43"
-  },
-  {
     "id": "0x9b31b36295d25e17e6b2960e30ed4c8502022c53343bdbf1c0a0ab56c1d9af06:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815306274,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x5202f66c0c7fd2e66c3e9f147ed00fe1bdade9d89374762a7a1759858c1023fc",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x7768f2e0945eef893c37fe356f85413215fa091450c926a7991287a781f54f03:1039996489677189531058300767301734276750233484390743799446344646445873758976:BUY",
+    "time": 1797823108379,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the U.K.’s September 2026–November 2026 unemployment rate be 4.8%?",
+    "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt8",
+    "outcome": "Yes",
+    "asset": "1039996489677189531058300767301734276750233484390743799446344646445873758976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7768f2e0945eef893c37fe356f85413215fa091450c926a7991287a781f54f03",
+    "reason": "settles 2027-01-19, more than 2 days out"
   }
 ]
