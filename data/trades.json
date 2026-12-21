@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x94ff668a45841af05954f709daa3c8840038600178115b421773f97d09d271b5:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
-    "time": 1797820961659,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
-    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
-    "outcome": "Over",
-    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x94ff668a45841af05954f709daa3c8840038600178115b421773f97d09d271b5",
-    "reason": "not enough cash ($0.41) for $2.7"
-  },
-  {
     "id": "0x22ad083df8161bdd98a94b9ae22ed2b20782a04635362047422bed5efea252b4:534388208536886378492726371204226291070356856915950713498553392829336387585:BUY",
     "time": 1797820994945,
     "status": "SKIPPED",
@@ -7268,5 +7250,23 @@
     "pnl": null,
     "sourceTx": "0x3d241891a04658436dd9417ab4ee77a4620f688e88c3c8ab114a5cc0177d5319",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x7851805664de578e5505b836326bbfcdcad38ec5d528e4fe25ad9d7c8ac4a33f:71826634922581845425476895661395580229451471655903837768738590658877325015360:BUY",
+    "time": 1797832575717,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenAI’s valuation be between $850B and $1.00T at the end of December 2026?",
+    "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
+    "outcome": "No",
+    "asset": "71826634922581845425476895661395580229451471655903837768738590658877325015360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7851805664de578e5505b836326bbfcdcad38ec5d528e4fe25ad9d7c8ac4a33f",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
