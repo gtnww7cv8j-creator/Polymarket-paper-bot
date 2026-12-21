@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 04:38:32 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 04:39:34 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $93.70 | **-$71.30** | $3.00 | -$83.29 | 12 | 10 / 9 |
+| $93.69 | **-$71.31** | $1.00 | -$83.29 | 12 | 10 / 9 |
 
 ## Open bets
 
@@ -12,21 +12,23 @@ _Updated Mon, 21 Dec 2026 04:38:32 GMT · paper money only_
 |---|---|---|---|---|
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $21.79 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $29.19 | xtxpleasecallme |
+| Pacers vs. Clippers | Clippers | $9.32 | $10.52 | Sassy-Bucket |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.01 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
-| Pacers vs. Clippers | Clippers | $7.32 | $8.52 | Sassy-Bucket |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.57 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
 | Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $4.07 | 0x6ac5bb06 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.97 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.76 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.75 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 04:38 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $2 vs usual $2267 (0.0x) |
+| 12-21 04:38 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $1 vs usual $2267 (0.0x) |
 | 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $306 vs usual $4573 (0.1x) |
 | 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $2.48 |  | trader bet $2267 vs usual $4573 (0.5x) |
 | 12-21 04:33 | BUY | Pacers vs. Clippers | Clippers | $3.84 |  | trader bet $3509 vs usual $4573 (0.8x) |
@@ -65,5 +67,3 @@ _Updated Mon, 21 Dec 2026 04:38:32 GMT · paper money only_
 | 12-20 04:58 | SETTLED | Bears vs. Bills | Bears | $0.00 | -$50.00 | market resolved: lost |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $60 vs usual $1282 (0.0x) |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $167 vs usual $1282 (0.1x) |
-| 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $170 vs usual $1282 (0.1x) |
-| 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $6 vs usual $1282 (0.0x) |
