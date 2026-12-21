@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf3bdd20ee0efb48501ba665d508d3fcf853db20a40d542aecb879ab2e5928897:1020327638066862699460771438302361250801077989288497977699301991217297884161:BUY",
-    "time": 1797865875141,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Trump's approval rating be between 38.0 and 38.4 on December 25, 2026?",
-    "slug": "will-trumps-approval-rating-be-between-38pt0-and-38pt4-on-december-25-2026",
-    "outcome": "No",
-    "asset": "1020327638066862699460771438302361250801077989288497977699301991217297884161",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf3bdd20ee0efb48501ba665d508d3fcf853db20a40d542aecb879ab2e5928897",
-    "reason": "settles 2026-12-26, more than 2 days out"
-  },
-  {
     "id": "0x8af1dc698b6539986b831b6103b5292f9587d4193aba11e5c357cc9f8bd739cb:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
     "time": 1797865910930,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x59dce0ad2500657bf9d6fd7b5d6bb3668374a2b8a895c8d9f32a3778cc8cd4bf",
     "reason": "not enough cash ($0.39) for $1.87"
+  },
+  {
+    "id": "0x2c03737a9fb605d98dc3a30624d360a35385a2948a6d4d95f5d1311d03af05da:1307897373634515459183716712271328747723125494563097412160470284966157091073:BUY",
+    "time": 1797871737478,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Brazil decrease the target for the Selic rate by 25 bps at the April meeting?",
+    "slug": "will-the-bank-of-brazil-decrease-the-target-for-the-selic-rate-by-25-bps-at-the-april-2027-meeting",
+    "outcome": "No",
+    "asset": "1307897373634515459183716712271328747723125494563097412160470284966157091073",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c03737a9fb605d98dc3a30624d360a35385a2948a6d4d95f5d1311d03af05da",
+    "reason": "settles 2027-04-28, more than 2 days out"
   }
 ]
