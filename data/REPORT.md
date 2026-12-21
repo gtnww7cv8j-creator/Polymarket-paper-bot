@@ -1,22 +1,21 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:03:15 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:04:17 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $117.16 | **-$47.84** | $0.39 | -$93.27 | 10 | 11 / 12 |
+| $116.70 | **-$48.30** | $35.82 | -$80.16 | 9 | 12 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $35.41 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $48.66 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $48.17 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.86 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.84 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.86 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.21 | xtxpleasecallme |
@@ -25,6 +24,7 @@ _Updated Mon, 21 Dec 2026 21:03:15 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 21:03 | SETTLED | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $35.43 | $13.11 | market resolved: won |
 | 12-21 17:02 | SETTLED | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $0.00 | -$1.00 | market resolved: lost |
 | 12-21 11:31 | SETTLED | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $0.00 | -$1.78 | market resolved: lost |
 | 12-21 06:01 | SETTLED | Pacers vs. Clippers | Clippers | $0.00 | -$9.32 | market resolved: lost |
@@ -64,4 +64,3 @@ _Updated Mon, 21 Dec 2026 21:03:15 GMT · paper money only_
 | 12-20 21:47 | SETTLED | Spread: Buccaneers (-6.5) | Buccaneers | $0.00 | -$1.00 | market resolved: lost |
 | 12-20 16:49 | BUY | Ravens vs. Steelers: O/U 38.5 | Under | $1.00 |  | trader bet $2 vs usual $47 (0.0x) |
 | 12-20 16:44 | BUY | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 |  | trader bet $3 vs usual $84 (0.0x) |
-| 12-20 16:43 | SETTLED | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.89 | $0.89 | market resolved: won |
