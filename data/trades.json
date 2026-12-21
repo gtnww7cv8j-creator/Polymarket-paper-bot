@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x613f169199364762f6e55088bae3ee714aed8543ec8df4454c0ea8a2f4b4e203:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
-    "time": 1797821566039,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Lions vs. Vikings",
-    "slug": "nfl-det-min-2026-12-21",
-    "outcome": "Lions",
-    "asset": "568931851152137236948576901026446456643638812051782661406398126604926582784",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x613f169199364762f6e55088bae3ee714aed8543ec8df4454c0ea8a2f4b4e203",
-    "reason": "not enough cash ($0.41) for $11.06"
-  },
-  {
     "id": "0x42c766ac65e5e7414611e492c07c335872adfeeda9b66dccc96cc7e1f20a92c5:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
     "time": 1797821599845,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x9c7bafcc59f1c9c745e773a1af225b8feac26afe3857a1f2fef23350228dcd20",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x0d456eac95355e5827301794a6fbddc60a42477fcb02fdbc433985e592e25c22:761255537642995539394455881959849886606493496143141163769482542067453263873:BUY",
+    "time": 1797835243029,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5",
+    "slug": "idn1-adb-mak-2026-12-21-total-2pt5",
+    "outcome": "Under",
+    "asset": "761255537642995539394455881959849886606493496143141163769482542067453263873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0d456eac95355e5827301794a6fbddc60a42477fcb02fdbc433985e592e25c22",
+    "reason": "not enough cash ($0.39) for $7.58"
   }
 ]
