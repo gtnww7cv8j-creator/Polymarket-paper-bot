@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6902bbfd5fee1b1df3b1ddbeacd836b5149258c4fbbd63910281d73281507d97:15364943049781537511175519860315119706114391611382631372119895381532643503479:BUY",
-    "time": 1797847422392,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anthropic’s market capitalization be between $1.75T and $2.00T at the end of December 2026?",
-    "slug": "will-anthropics-market-capitalization-be-between-1pt75t-and-2pt00t-at-the-end-of-december-2026",
-    "outcome": "Yes",
-    "asset": "15364943049781537511175519860315119706114391611382631372119895381532643503479",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6902bbfd5fee1b1df3b1ddbeacd836b5149258c4fbbd63910281d73281507d97",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x22f8a0401c03cae21a01be0f527272f133d901b216ecb52867410039858a70fc:16693576880267933712050388318561397344007811001763329960902802186048073148639:BUY",
     "time": 1797847422409,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x2765a9c78c197af8dd9ba0be4ee2ad8b27e0394292475c5757a46c8f052339a7",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x313cd9424deb414a05cc34eefd7dc8a73a183fb15fa0c5ad59407207e637847a:53222751917084228857013933953402667943323465531579047294876778373439421922227:BUY",
+    "time": 1797859697520,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Zelenskyy out as Ukraine president by June 30, 2027?",
+    "slug": "zelenskyy-out-as-ukraine-president-by-june-30-2027",
+    "outcome": "No",
+    "asset": "53222751917084228857013933953402667943323465531579047294876778373439421922227",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x313cd9424deb414a05cc34eefd7dc8a73a183fb15fa0c5ad59407207e637847a",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
