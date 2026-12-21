@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 01:55:36 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 01:56:38 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $83.91 | **-$81.09** | $34.16 | -$94.68 | 9 | 8 / 8 |
+| $83.97 | **-$81.03** | $34.16 | -$94.68 | 9 | 8 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $32.11 | xtxpleasecallme |
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $6.86 | $6.86 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $6.86 | $6.91 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.46 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
 | Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $3.84 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
