@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 17:00:03 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 17:01:05 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $116.13 | **-$48.87** | $0.39 | -$92.27 | 11 | 11 / 11 |
+| $115.77 | **-$49.23** | $0.39 | -$92.27 | 11 | 11 / 11 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $24.45 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $24.09 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $60.82 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.81 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.38 | xtxpleasecallme |
