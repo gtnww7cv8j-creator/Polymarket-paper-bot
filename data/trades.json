@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xf66463a4e5d83b195c6d59eb07acafc1f75cccd53313994a67fb7fe457fa0bb6:518321528127807583553815738105070446233320037731409067614181020121132171265:BUY",
-    "time": 1797815306947,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Lions vs. Vikings: O/U 58.5",
-    "slug": "nfl-det-min-2026-12-21-total-58pt5",
-    "outcome": "Under",
-    "asset": "518321528127807583553815738105070446233320037731409067614181020121132171265",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf66463a4e5d83b195c6d59eb07acafc1f75cccd53313994a67fb7fe457fa0bb6",
-    "reason": "not enough cash ($0.01) for $7.75"
-  },
-  {
     "id": "0x038d591a8a9e34c34c57939c7a768768bc29b279feb634b5093474a2d9510512:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815341180,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x92afb697162ce7652a44b11ed26837ed6db4c9015cd212750ac231d29e270d36",
     "reason": "not enough cash ($0.41) for $3.15"
+  },
+  {
+    "id": "0x75448c9c325de08dd780f2fbad69c347fec469fb61a199b936656d98ac4579c8:1035000128076140573463199953896051627427798250339495139050052406269249062400:BUY",
+    "time": 1797823914273,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 60m and 65m?",
+    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-60m-and-65m",
+    "outcome": "Yes",
+    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062400",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x75448c9c325de08dd780f2fbad69c347fec469fb61a199b936656d98ac4579c8",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
