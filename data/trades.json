@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5560d928dce88f0486ba0afe2d86479b477080faa48f14d9d92601c319745f75:838559579457027381949481228867461836838507075986540403607077248271260844032:BUY",
-    "time": 1797868733058,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: Troll Division vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
-    "slug": "dota2-trolld-v2-2026-12-21",
-    "outcome": "Troll Division",
-    "asset": "838559579457027381949481228867461836838507075986540403607077248271260844032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5560d928dce88f0486ba0afe2d86479b477080faa48f14d9d92601c319745f75",
-    "reason": "not enough cash ($0.39) for $5.69"
-  },
-  {
     "id": "0xb3f83fe1105612e31d9da8499f687f70e4ae05cb435898a92e26c374739f72cc:941074751656172833121999251339402688572474859439662737474647656867039281408:BUY",
     "time": 1797868768304,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x45d6ae250766b82ad74858ca88bf89f85f5bebfa4445a08a0e37ee60c8c4baaf",
     "reason": "not enough cash ($0.39) for $12.32"
+  },
+  {
+    "id": "0x23019c2187fc91c3569c2daf47d7fe1ccebaf27da57ea3b5022379a1d927bf57:62976554175154867645498565394755888328899043568414998371226208561453549540222:BUY",
+    "time": 1797874126546,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) be released on December 22, 2026?",
+    "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-22-2026",
+    "outcome": "No",
+    "asset": "62976554175154867645498565394755888328899043568414998371226208561453549540222",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23019c2187fc91c3569c2daf47d7fe1ccebaf27da57ea3b5022379a1d927bf57",
+    "reason": "not enough cash ($0.39) for $12.34"
   }
 ]
