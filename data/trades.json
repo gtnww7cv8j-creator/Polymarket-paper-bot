@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x675d26981dd6e6316a6abc8f20162e51381e4e4552b82c787264d3ed4b3429e3:727337184497536076897646256967654536314802127224893293527429152940000018433:BUY",
-    "time": 1797843231314,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Russia x Ukraine prisoner exchange by December 31, 2026?",
-    "slug": "russia-x-ukraine-prisoner-exchange-by-december-31-2026-20261216",
-    "outcome": "No",
-    "asset": "727337184497536076897646256967654536314802127224893293527429152940000018433",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x675d26981dd6e6316a6abc8f20162e51381e4e4552b82c787264d3ed4b3429e3",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x6d46b14f4b4683af76295d888721af705c1a1cace38842ae19edb170e1b6e5a3:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
     "time": 1797843266188,
     "status": "SKIPPED",
@@ -7301,6 +7283,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x2979fc498e6f96ce356dabd3ce51a5fa97bf4e0973f10573ef965c77e9cb32a0",
+    "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x2206404dae0969201c77e2d3bebdc1e96b93f9f5dba0e473e7f43d20a728536c:41475010918094946803407670315873384555177044641418822423787133697983681785705:BUY",
+    "time": 1797855341711,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Joe Burrow finish the 2026-27 NFL regular season with the most passing touchdowns?",
+    "slug": "will-joe-burrow-finish-the-2026-27-nfl-regular-season-with-the-most-passing-touchdowns-20260715212611259",
+    "outcome": "No",
+    "asset": "41475010918094946803407670315873384555177044641418822423787133697983681785705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2206404dae0969201c77e2d3bebdc1e96b93f9f5dba0e473e7f43d20a728536c",
     "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
