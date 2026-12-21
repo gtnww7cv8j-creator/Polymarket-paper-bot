@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 02:01:47 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 02:02:49 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $84.94 | **-$80.06** | $34.14 | -$93.94 | 7 | 9 / 9 |
+| $84.94 | **-$80.06** | $31.07 | -$93.94 | 8 | 9 / 9 |
 
 ## Open bets
 
@@ -12,6 +12,7 @@ _Updated Mon, 21 Dec 2026 02:01:47 GMT · paper money only_
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $33.09 | xtxpleasecallme |
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $10.73 | $10.82 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.42 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
@@ -22,6 +23,7 @@ _Updated Mon, 21 Dec 2026 02:01:47 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 02:02 | BUY | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 |  | trader bet $1 vs usual $2 (0.6x) |
 | 12-21 01:58 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.87 |  | trader bet $2 vs usual $2 (0.8x) |
 | 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 239.5 | Over | $0.00 | -$1.11 | market resolved: lost |
 | 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 237.5 | Under | $3.85 | $1.85 | market resolved: won |
@@ -61,4 +63,3 @@ _Updated Mon, 21 Dec 2026 02:01:47 GMT · paper money only_
 | 12-20 02:03 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $3 vs usual $43 (0.1x) |
 | 12-20 01:56 | BUY | Spread: Bears (-1.5) | Bears | $5.00 |  | trader bet $43 vs usual $43 (1.0x) |
 | 12-20 01:54 | BUY | Bears vs. Bills | Bears | $25.00 |  | trader bet $50665 vs usual $539 (94.0x) |
-| 12-20 01:54 | BUY | Bears vs. Bills | Bears | $25.00 |  | trader bet $78903 vs usual $539 (146.4x) |
