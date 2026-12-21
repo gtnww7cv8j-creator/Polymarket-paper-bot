@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xad23352fbd41a0731f88ca2b8a778e0ba343d52855c836e2240d4037a1eb7fbf:55654950300728232303778656455084147543896539005986774910597084332815557247227:BUY",
-    "time": 1797843719689,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be 4 or more North Korea tests in December 2026?",
-    "slug": "will-there-be-4-or-more-north-korea-tests-in-december-2026",
-    "outcome": "No",
-    "asset": "55654950300728232303778656455084147543896539005986774910597084332815557247227",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad23352fbd41a0731f88ca2b8a778e0ba343d52855c836e2240d4037a1eb7fbf",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xe28a644df8b850532f1af02426c454319834f0df315eaa30b3a441f14039a08d:53149754334069033198729598650299218151129705857026497832930052606800644234393:BUY",
     "time": 1797843824893,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x4e3d0a20b0906226ba202dd62368d07be87d7b232a711e03fb278c71d141990c",
     "reason": "not enough cash ($0.39) for $8.12"
+  },
+  {
+    "id": "0x75b027c9b38be600ae53ebb4143a54c1b31540cde3801f60e4ff4603f6a67803:65647520981550133713068994915550762729280140815461074100223707666031535823896:BUY",
+    "time": 1797856036448,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Russia increase the key rate by 50+ bps at the April meeting?",
+    "slug": "will-the-bank-of-russia-increase-the-key-rate-by-50-bps-at-the-april-2027-meeting",
+    "outcome": "No",
+    "asset": "65647520981550133713068994915550762729280140815461074100223707666031535823896",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x75b027c9b38be600ae53ebb4143a54c1b31540cde3801f60e4ff4603f6a67803",
+    "reason": "settles 2027-04-30, more than 2 days out"
   }
 ]
