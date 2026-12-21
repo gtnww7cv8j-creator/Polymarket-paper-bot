@@ -1834,24 +1834,6 @@
     "reason": "trader bet $3 vs usual $8 (0.4x)"
   },
   {
-    "id": "0xd3c5b658a238879cacf5043f7d80d67e1be434d2bb847494b87127aa04c7eb14:914756202548700290418290781750771274552205414534799491757620010436916150785:BUY",
-    "time": 1797831670435,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25, 2026?",
-    "slug": "donald-trump-of-truth-social-posts-december-18-december-25-2026-40-59",
-    "outcome": "No",
-    "asset": "914756202548700290418290781750771274552205414534799491757620010436916150785",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd3c5b658a238879cacf5043f7d80d67e1be434d2bb847494b87127aa04c7eb14",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0xaebf291d391e74d2cc98b9b0c4e776954f082e9ea70c651f530f88ed751a5f01:591841087873476684144797838627398832998303154095220668458840641874243354624:BUY",
     "time": 1797831670441,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x6c05d9bdbe78fb7a2932d859161bc8f48ec8a661effc6ca150c1ece24e3e07c7",
     "reason": "not enough cash ($0.39) for $8.24"
+  },
+  {
+    "id": "0x3620987a7a426efeae6745cd211f47c128c4bd346f28716016f700b1c44d81c7:805752973800418109754959929817422373659432389113426335176071569114621018112:BUY",
+    "time": 1797847141339,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Universitatea Craiova CS vs. ASC Oțelul Galați: Both Teams to Score",
+    "slug": "rou1-ucc-aog-2026-12-21-btts",
+    "outcome": "Yes",
+    "asset": "805752973800418109754959929817422373659432389113426335176071569114621018112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3620987a7a426efeae6745cd211f47c128c4bd346f28716016f700b1c44d81c7",
+    "reason": "not enough cash ($0.39) for $8.21"
   }
 ]
