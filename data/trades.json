@@ -2424,24 +2424,6 @@
     "reason": "sold 100% (mirrors trader)"
   },
   {
-    "id": "0x8fd93e863247099b1f8d1226b2266381fa5c2daa47501aecb1e23d88a0322d44:1158764216956713326319911105968929207413183491392390886530821466275585196032:BUY",
-    "time": 1797890622356,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Bad Bunny be named People's Sexiest Man Alive in 2027?",
-    "slug": "will-bad-bunny-be-named-peoples-sexiest-man-alive-in-2027",
-    "outcome": "Yes",
-    "asset": "1158764216956713326319911105968929207413183491392390886530821466275585196032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8fd93e863247099b1f8d1226b2266381fa5c2daa47501aecb1e23d88a0322d44",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x9df7b1d300ffe938521cd1454a987489a8b4ce0657d62231ebe71335ab9ebcbb:456223306259606511652196399842737147450562136833657415303151063594258399232:SELL",
     "time": 1797890623790,
     "status": "SKIPPED",
@@ -7857,5 +7839,23 @@
     "pnl": null,
     "sourceTx": "0x3316ccceca31db937017ad53563dc953a67838ed63f04979b429a78af49702a7",
     "reason": "not enough cash ($0.62) for $1.14"
+  },
+  {
+    "id": "0x57626b81f842e872f9c46c4698efaf1d152f6770ee9997d32fd900ae98f132e7:18749536858144770045560117403383119270499067433859547102503612383310256771387:BUY",
+    "time": 1797894621930,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Iran effective ceasefire continues through December 25, 2026?",
+    "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
+    "outcome": "Yes",
+    "asset": "18749536858144770045560117403383119270499067433859547102503612383310256771387",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x57626b81f842e872f9c46c4698efaf1d152f6770ee9997d32fd900ae98f132e7",
+    "reason": "settles 2026-12-26, more than 2 days out"
   }
 ]
