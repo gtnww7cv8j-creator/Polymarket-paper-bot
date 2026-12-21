@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xd44bb6d8187731a77e6d794628ebbd7c30c6bdfcec53e5eddf681875c8fb11cc:23177206528463240246532816158284758365599988753711210884892258925261220090004:BUY",
-    "time": 1797821498815,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Morena win the most seats in the 2027 Baja California Sur Congress election?",
-    "slug": "will-morena-win-the-most-seats-in-the-2027-baja-california-sur-congress-election",
-    "outcome": "Yes",
-    "asset": "23177206528463240246532816158284758365599988753711210884892258925261220090004",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd44bb6d8187731a77e6d794628ebbd7c30c6bdfcec53e5eddf681875c8fb11cc",
-    "reason": "settles 2027-06-07, more than 2 days out"
-  },
-  {
     "id": "0xf514287c54a08739bda22790f736547c1057c4c21223cc1a4def41faae863271:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
     "time": 1797821531915,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x966efb86e5914b01308e2a6513d7cdc521ad64123849b2b2f381b438bbd671cc",
     "reason": "settles 2027-01-05, more than 2 days out"
+  },
+  {
+    "id": "0x604f990806402195cb4151c0d57bbe8d2cd5ba72d1348fbb1c1c71b0bd5219b4:808541673714306179584691828819361921548374410123494642977770893781000781824:BUY",
+    "time": 1797834680542,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Knicks vs. Cavaliers: O/U 219.5",
+    "slug": "nba-nyk-cle-2026-12-21-total-219pt5",
+    "outcome": "Over",
+    "asset": "808541673714306179584691828819361921548374410123494642977770893781000781824",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x604f990806402195cb4151c0d57bbe8d2cd5ba72d1348fbb1c1c71b0bd5219b4",
+    "reason": "not enough cash ($0.39) for $4.81"
   }
 ]
