@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa0bad2970c8744bc0740e421e461d5f9710f1f6881a6a89489c4250c3b35d7ae:788249388331821618570755320574645098313491813324156689278954130683054784513:BUY",
-    "time": 1797838175801,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
-    "slug": "cho-jung-tai-announced-resignation-or-removal-by-december-31-2027",
-    "outcome": "No",
-    "asset": "788249388331821618570755320574645098313491813324156689278954130683054784513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa0bad2970c8744bc0740e421e461d5f9710f1f6881a6a89489c4250c3b35d7ae",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x6e6ce695f73e69ff4ef84a704daa98655154aba04ae0036f13091751d4aba982:788249388331821618570755320574645098313491813324156689278954130683054784513:BUY",
     "time": 1797838175810,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x2158c9f34023a90da4c5e6fecf861e3ce6e92bb54ea77d8889511bfe60bae5e6",
     "reason": "not enough cash ($0.39) for $3.96"
+  },
+  {
+    "id": "0xdbcd2373265a1ce700990e259351d726b267d2be72e49e87518049d4fe57e09e:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
+    "time": 1797851055609,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 18, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbcd2373265a1ce700990e259351d726b267d2be72e49e87518049d4fe57e09e",
+    "reason": "not enough cash ($0.39) for $3.31"
   }
 ]
