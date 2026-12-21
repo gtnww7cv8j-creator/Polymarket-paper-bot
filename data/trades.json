@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x371dfefad2e4786f45a651316d1515f6543f798de82f66f6e436de2b66323f4e:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
-    "time": 1797821867581,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will no Fed rate cuts happen in 2027?",
-    "slug": "will-no-fed-rate-cuts-happen-in-2027",
-    "outcome": "Yes",
-    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x371dfefad2e4786f45a651316d1515f6543f798de82f66f6e436de2b66323f4e",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x6f1c2831b52384cbaa0012784f093afa596cfb3334f358af2acf6bc4b66d97de:115574520805314606181621752989496067806217533370248849655283807180601046006782:BUY",
     "time": 1797821867612,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xa1a124fabbb773644a683285690d883907657da9a043d2c5c9223d14273fab84",
     "reason": "settles 2027-01-20, more than 2 days out"
+  },
+  {
+    "id": "0x3902582bc00f980c39943179277a96bd913b03480806df75a3c66d553ae5cc4b:914756202548700290418290781750771274552205414534799491757620010436916150784:BUY",
+    "time": 1797835707222,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 40-59 Truth Social posts from December 18 to December 25, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-18-december-25-2026-40-59",
+    "outcome": "Yes",
+    "asset": "914756202548700290418290781750771274552205414534799491757620010436916150784",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3902582bc00f980c39943179277a96bd913b03480806df75a3c66d553ae5cc4b",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
