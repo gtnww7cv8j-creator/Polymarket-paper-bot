@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xda2577e2de8686dc0159498551cbf63af6dc1b53d41fe8768fd3e99a95220148:18778978574357109514974905620614046492907329150222307136164951331339246392557:BUY",
-    "time": 1797882720064,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
-    "slug": "will-jugoslav-gasic-be-the-next-prime-minister-of-serbia",
-    "outcome": "No",
-    "asset": "18778978574357109514974905620614046492907329150222307136164951331339246392557",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xda2577e2de8686dc0159498551cbf63af6dc1b53d41fe8768fd3e99a95220148",
-    "reason": "settles 2028-07-01, more than 2 days out"
-  },
-  {
     "id": "0x3750c246122de49b6c03e73ef8b7eee33f26c3a8f9084cdcb3c03dd2f505cf5b:1243596016281077341075231010628725202106849935740360368898871238496947798017:BUY",
     "time": 1797882753519,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x8dda446603a052a54eca7d5244be869b084836558ffeb6be4e945240eaecf76f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x7770aaf30820fc155de8465856fe4294b2cdf8922e00ca68883ec9c58b1c7357:104132359029489550568692032446864469967469030319613852126987204215266879423614:BUY",
+    "time": 1797886634459,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic’s market capitalization be between $2.25T and $2.50T at the end of December 2026?",
+    "slug": "will-anthropics-market-capitalization-be-between-2pt25t-and-2pt50t-at-the-end-of-december-2026",
+    "outcome": "No",
+    "asset": "104132359029489550568692032446864469967469030319613852126987204215266879423614",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7770aaf30820fc155de8465856fe4294b2cdf8922e00ca68883ec9c58b1c7357",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
