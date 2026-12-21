@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xffb47b370d109da1305b1148dae5f0445bce84cb8d64c811541a76a97e5df005:788249388331821618570755320574645098313491813324156689278954130683054784513:BUY",
-    "time": 1797838142556,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
-    "slug": "cho-jung-tai-announced-resignation-or-removal-by-december-31-2027",
-    "outcome": "No",
-    "asset": "788249388331821618570755320574645098313491813324156689278954130683054784513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xffb47b370d109da1305b1148dae5f0445bce84cb8d64c811541a76a97e5df005",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa0bad2970c8744bc0740e421e461d5f9710f1f6881a6a89489c4250c3b35d7ae:788249388331821618570755320574645098313491813324156689278954130683054784513:BUY",
     "time": 1797838175801,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xbb37f0e9ab1981f31533c66e7a7d0269084e80f72554393170a392290b94e5f4",
     "reason": "not enough cash ($0.39) for $7.84"
+  },
+  {
+    "id": "0x2158c9f34023a90da4c5e6fecf861e3ce6e92bb54ea77d8889511bfe60bae5e6:624417328032005804181965855213960699717236766873027007228873693239005151232:BUY",
+    "time": 1797850985559,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Universitatea Craiova CS vs. ASC Oțelul Galați: O/U 2.5",
+    "slug": "rou1-ucc-aog-2026-12-21-total-2pt5",
+    "outcome": "Over",
+    "asset": "624417328032005804181965855213960699717236766873027007228873693239005151232",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2158c9f34023a90da4c5e6fecf861e3ce6e92bb54ea77d8889511bfe60bae5e6",
+    "reason": "not enough cash ($0.39) for $3.96"
   }
 ]
