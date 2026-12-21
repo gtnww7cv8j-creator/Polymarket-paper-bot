@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0x64ceb8145a926e8e10dcc30b17968befbdcbf7dd0a6306594e3919b3a4dfd830:533359171818083204610329188259618181859736423399345499237523281574365233152:BUY",
-    "time": 1797807108901,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Jazz vs. Cavaliers: O/U 239.5",
-    "slug": "nba-uta-cle-2026-12-20-total-239pt5",
-    "outcome": "Over",
-    "asset": "533359171818083204610329188259618181859736423399345499237523281574365233152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x64ceb8145a926e8e10dcc30b17968befbdcbf7dd0a6306594e3919b3a4dfd830",
-    "reason": "not enough cash ($0.60) for $1"
-  },
-  {
     "id": "0xf40ee6b1866659e7624493bf3d5c4b6e3dd38e964ac47145e1c2257009fb6b6d:804097198264168328869344314099652567703831165694495401655565943839823757312:BUY",
     "time": 1797807108910,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0xaec62a4913f43ff5076498576f41e03189b26f2b7425df496a97933d09b15480",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x16543c25b3c25084130d6d9cf9d02e977f00e15739c401b09aebdda53f0bdcda:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
+    "time": 1797811597516,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Vikings (-3.5)",
+    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
+    "outcome": "Lions",
+    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x16543c25b3c25084130d6d9cf9d02e977f00e15739c401b09aebdda53f0bdcda",
+    "reason": "not enough cash ($0.01) for $6.55"
   }
 ]
