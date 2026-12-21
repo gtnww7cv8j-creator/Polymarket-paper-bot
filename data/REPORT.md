@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 02:25:29 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 02:26:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $85.25 | **-$79.75** | $0.41 | -$93.94 | 11 | 9 / 9 |
+| $85.22 | **-$79.78** | $0.41 | -$93.94 | 11 | 9 / 9 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Mon, 21 Dec 2026 02:25:29 GMT · paper money only_
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.47 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.41 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.49 | xtxpleasecallme |
 | Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $2.00 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.86 | xtxpleasecallme |
