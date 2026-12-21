@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 18:47:03 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 18:48:05 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $120.65 | **-$44.35** | $0.39 | -$93.27 | 10 | 11 / 12 |
+| $120.66 | **-$44.34** | $0.39 | -$93.27 | 10 | 11 / 12 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Mon, 21 Dec 2026 18:47:03 GMT · paper money only_
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $35.41 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $53.52 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $10.08 | xtxpleasecallme |
-| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
+| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.40 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.05 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.65 | xtxpleasecallme |
