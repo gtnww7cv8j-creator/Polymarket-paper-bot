@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 04:37:31 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 04:38:32 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $93.38 | **-$71.62** | $4.00 | -$83.29 | 12 | 10 / 9 |
+| $93.70 | **-$71.30** | $3.00 | -$83.29 | 12 | 10 / 9 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Mon, 21 Dec 2026 04:37:31 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $29.19 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.01 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
-| Pacers vs. Clippers | Clippers | $6.32 | $7.21 | Sassy-Bucket |
+| Pacers vs. Clippers | Clippers | $7.32 | $8.52 | Sassy-Bucket |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.57 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
@@ -27,6 +27,7 @@ _Updated Mon, 21 Dec 2026 04:37:31 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $306 vs usual $4573 (0.1x) |
 | 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $2.48 |  | trader bet $2267 vs usual $4573 (0.5x) |
 | 12-21 04:33 | BUY | Pacers vs. Clippers | Clippers | $3.84 |  | trader bet $3509 vs usual $4573 (0.8x) |
 | 12-21 04:32 | BUY | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 |  | trader bet $50 vs usual $9 (5.5x) |
@@ -66,4 +67,3 @@ _Updated Mon, 21 Dec 2026 04:37:31 GMT · paper money only_
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $167 vs usual $1282 (0.1x) |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $170 vs usual $1282 (0.1x) |
 | 12-20 03:32 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $6 vs usual $1282 (0.0x) |
-| 12-20 03:30 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $6 vs usual $701 (0.0x) |

@@ -7143,5 +7143,23 @@
     "pnl": null,
     "sourceTx": "0xe277375a263f84f1f375324f9fd3209acb40c854fe61b0b54181593f31535506",
     "reason": "not enough cash ($4.00) for $4.55"
+  },
+  {
+    "id": "0xd25cc228fb48bf07dabd2d4352728f4cbc1ecbdddb63ff8bdf5e2f72ec41758d:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
+    "time": 1797827860798,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Pacers vs. Clippers",
+    "slug": "nba-ind-lac-2026-12-20",
+    "outcome": "Clippers",
+    "asset": "867723859006581699770820094813981298413251670332241146592883579986609438721",
+    "price": 0.265,
+    "shares": 3.7736,
+    "usd": 1,
+    "pnl": null,
+    "sourceTx": "0xd25cc228fb48bf07dabd2d4352728f4cbc1ecbdddb63ff8bdf5e2f72ec41758d",
+    "reason": "trader bet $306 vs usual $4573 (0.1x)"
   }
 ]
