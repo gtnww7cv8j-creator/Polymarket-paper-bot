@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x093b5a4ed760d71012285aa9d925e8703d9c0f1d58061f31581294e684c74b05:1267514862705260432349688217412319930634793651795632983223288410295142188288:BUY",
-    "time": 1797839741844,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Democrats win the Mississippi and Kentucky governorships, and Republicans win Louisiana?",
-    "slug": "will-democrats-win-the-mississippi-and-kentucky-governorships-and-republicans-win-louisiana",
-    "outcome": "Yes",
-    "asset": "1267514862705260432349688217412319930634793651795632983223288410295142188288",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x093b5a4ed760d71012285aa9d925e8703d9c0f1d58061f31581294e684c74b05",
-    "reason": "settles 2027-11-30, more than 2 days out"
-  },
-  {
     "id": "0x4455cb8fe8e224370a63dbf3980485e72ba9d72e128b507d000007569907d9b2:25267324349891679927199711281424838305201472005262081094150590894312720016859:BUY",
     "time": 1797839741849,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x3c047176409d0937ee52de11d0387dba12d1bcc7ac381d1c7abd0b6ba73652a8",
     "reason": "not enough cash ($0.39) for $7.26"
+  },
+  {
+    "id": "0xd9c18cd7e8500d1b8f56dec68d529bde5888248e410c2ded023cb739b0bb7d52:604224733641521358103340266763466976626641783035380479282888782715006484481:BUY",
+    "time": 1797852487795,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Bill Clinton be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-bill-clinton-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "No",
+    "asset": "604224733641521358103340266763466976626641783035380479282888782715006484481",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd9c18cd7e8500d1b8f56dec68d529bde5888248e410c2ded023cb739b0bb7d52",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
