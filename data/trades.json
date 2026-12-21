@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x8184e2958af2d1d4a83d1ba93483c13cd34debe587b1de350fcb7573b710aebf:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815549777,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8184e2958af2d1d4a83d1ba93483c13cd34debe587b1de350fcb7573b710aebf",
-    "reason": "not enough cash ($0.01) for $4.86"
-  },
-  {
     "id": "0x7e48ec7e56262df473dc273555aca5db4faad6ed2387d185d3f419337367a3d2:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797815550416,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x9c835717f53445e0f832ab837976e107867c01107922dc8a8f1e384cdfa1631b",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x670b799ee2c80e4c73507e41f1ca478476362395dfc5202493421d2926a3d501:102178500556835739430288880314724880997497039103099372139045110135182153731922:BUY",
+    "time": 1797826054077,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Core PCE MoM be 0.2% in November?",
+    "slug": "will-core-pce-mom-be-0pt2-in-november",
+    "outcome": "No",
+    "asset": "102178500556835739430288880314724880997497039103099372139045110135182153731922",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x670b799ee2c80e4c73507e41f1ca478476362395dfc5202493421d2926a3d501",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
