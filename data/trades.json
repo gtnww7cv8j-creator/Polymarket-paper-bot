@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xadd3823b387c6a050fbf0c70f87b3635d4ce084f6db23310243cb71e366bc3a7:1350872689672624382538271015587981317346952424452627638269789914731370250752:BUY",
-    "time": 1797842255168,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Canada's GDP growth rate MoM in October 2026 be between 0.2% and 0.3%?",
-    "slug": "will-canadas-gdp-growth-rate-mom-in-october-2026-be-between-0pt2-and-0pt3",
-    "outcome": "Yes",
-    "asset": "1350872689672624382538271015587981317346952424452627638269789914731370250752",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xadd3823b387c6a050fbf0c70f87b3635d4ce084f6db23310243cb71e366bc3a7",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0x58c3e8d7bc0c8c45a2dd4d2f54ca5f2bb58d7636d44a385e33e9f8e65e75cd1d:1350872689672624382538271015587981317346952424452627638269789914731370250752:BUY",
     "time": 1797842255172,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x2e9072617e49a7a885cb9eddf1b67c2419de95ce95754f9d60aa681a4498f1eb",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x21e701253a9032d1131404addcf44c312842f77eade25f5c5a329a446db4bd07:99521864058047106327064515460667688400996043734706201101515760295784447835164:BUY",
+    "time": 1797854471720,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Getafe be relegated from the 2026-27 LaLiga?",
+    "slug": "will-getafe-be-relegated-from-laliga-2026-27",
+    "outcome": "Yes",
+    "asset": "99521864058047106327064515460667688400996043734706201101515760295784447835164",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x21e701253a9032d1131404addcf44c312842f77eade25f5c5a329a446db4bd07",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
