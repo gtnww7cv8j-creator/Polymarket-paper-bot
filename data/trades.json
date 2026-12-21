@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfe37758ddf32222587ca6e3c8d4d299e251df8f4523372c752fe688c737ec57a:92430497834311941814609723693815183361923238896553792398665254466045202953104:BUY",
-    "time": 1797838509384,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Hyperliquid hit $100 by March 31, 2027?",
-    "slug": "will-hyperliquid-hit-100-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "92430497834311941814609723693815183361923238896553792398665254466045202953104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfe37758ddf32222587ca6e3c8d4d299e251df8f4523372c752fe688c737ec57a",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xb301442458f9691f2fea928a3b3c409c5174b16c53884c635111e7f983f588f7:924096075114990859426103487739402164315734955279922039946337759574274081280:BUY",
     "time": 1797838576520,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x0aba4a8ccec4ed20ae196bb94f99d568da8e6fa49a68e8466777e8cfd7799ed5",
     "reason": "settles 2027-05-03, more than 2 days out"
+  },
+  {
+    "id": "0xc3552de886aaf9b4d88f77e2b7f882ad80640dac3e657e93ea74edfcff15a472:746528127422632174283810118312823953811976857168203833736217070800432267264:BUY",
+    "time": 1797851824308,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Amal Movement calls on supporters to join Hezbollah protests by January 31, 2027?",
+    "slug": "amal-movement-calls-on-supporters-to-join-hezbollah-protests-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "746528127422632174283810118312823953811976857168203833736217070800432267264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc3552de886aaf9b4d88f77e2b7f882ad80640dac3e657e93ea74edfcff15a472",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
