@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 02:57:39 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 02:58:40 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $102.95 | **-$62.05** | $0.41 | -$93.94 | 11 | 9 / 9 |
+| $102.98 | **-$62.02** | $0.41 | -$93.94 | 11 | 9 / 9 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Mon, 21 Dec 2026 02:57:39 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $52.06 | xtxpleasecallme |
 | Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 | $8.73 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.46 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.71 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
 | Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $2.04 | 0x6ac5bb06 |
