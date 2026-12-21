@@ -1870,24 +1870,6 @@
     "reason": "trader bet $3 vs usual $9 (0.4x)"
   },
   {
-    "id": "0x7028680def46c75c13c2fdccec457a5601da049ab7506f1e7ae53b294af361d4:694546115497916981286276185058216554862187749480563190617029712991813107713:BUY",
-    "time": 1797832608817,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Toronto Maple Leafs (-2.5)",
-    "slug": "nhl-wsh-tor-2026-12-21-spread-home-2pt5",
-    "outcome": "Washington Capitals",
-    "asset": "694546115497916981286276185058216554862187749480563190617029712991813107713",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7028680def46c75c13c2fdccec457a5601da049ab7506f1e7ae53b294af361d4",
-    "reason": "not enough cash ($0.39) for $3.48"
-  },
-  {
     "id": "0x8a1d010b8b2e7999d469017c198e7166b903ec5f1e1182c6b0584b8b55cf24ce:730358925696316560450373020801527069882666706523450018806720592063047401473:BUY",
     "time": 1797832642936,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x22f8a0401c03cae21a01be0f527272f133d901b216ecb52867410039858a70fc",
     "reason": "settles 2027-01-05, more than 2 days out"
+  },
+  {
+    "id": "0x0126aeff024a98ec48dd4b5a4352288bb8f9ce57739da39db970bd6254a7875b:1321390016152865091959168854083788617895505008417231987741742558463362336256:BUY",
+    "time": 1797847561353,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Little Nightmares VR: Altered Echoes\" win VR Game of the Year at the 2026 Steam Awards?",
+    "slug": "will-little-nightmares-vr-altered-echoes-win-vr-game-of-the-year-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "1321390016152865091959168854083788617895505008417231987741742558463362336256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0126aeff024a98ec48dd4b5a4352288bb8f9ce57739da39db970bd6254a7875b",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
