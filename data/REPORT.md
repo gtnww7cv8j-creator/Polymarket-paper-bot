@@ -1,35 +1,35 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 23:56:30 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 23:57:32 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $161.13 | **-$3.87** | $0.62 | -$79.49 | 15 | 20 / 12 |
+| $161.25 | **-$3.75** | $97.93 | -$4.07 | 12 | 21 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $97.26 | xtxpleasecallme |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.84 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.67 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $10.68 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.75 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.84 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.50 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.77 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.55 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $0.01 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $0.00 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.96 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.95 | xtxpleasecallme |
 | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.04 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $1.00 | $0.00 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $0.00 | -$2.70 | market resolved: lost |
+| 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $97.31 | $79.12 | market resolved: won |
+| 12-21 23:56 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $0.00 | -$1.00 | market resolved: lost |
 | 12-21 22:24 | BUY | Patriots vs. Chiefs: O/U 36.5 | Under | $8.86 |  | trader bet $19 vs usual $11 (1.8x) |
 | 12-21 22:23 | SETTLED | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.89 | $0.36 | market resolved: won |
 | 12-21 21:47 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 100% (mirrors trader) |
@@ -67,6 +67,3 @@ _Updated Mon, 21 Dec 2026 23:56:30 GMT · paper money only_
 | 12-21 05:41 | BUY | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $1.00 |  | trader bet $2 vs usual $9 (0.2x) |
 | 12-21 05:35 | BUY | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 |  | trader bet $3 vs usual $8 (0.4x) |
 | 12-21 05:32 | SETTLED | Pacers vs. Clippers: O/U 226.5 | Over | $4.12 | $2.12 | market resolved: won |
-| 12-21 04:38 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $2 vs usual $2267 (0.0x) |
-| 12-21 04:38 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $1 vs usual $2267 (0.0x) |
-| 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $306 vs usual $4573 (0.1x) |
