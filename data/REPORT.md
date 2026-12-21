@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 22:22:39 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 22:23:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $164.28 | **-$0.72** | $0.59 | -$79.85 | 16 | 19 / 12 |
+| $163.99 | **-$1.01** | $9.48 | -$79.49 | 15 | 20 / 12 |
 
 ## Open bets
 
@@ -14,9 +14,8 @@ _Updated Mon, 21 Dec 2026 22:22:39 GMT · paper money only_
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.67 | 0xe4a57385 |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
-| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.94 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.91 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.74 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $4.43 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $0.02 | xtxpleasecallme |
@@ -24,13 +23,14 @@ _Updated Mon, 21 Dec 2026 22:22:39 GMT · paper money only_
 | Patriots vs. Chiefs: O/U 36.5 | Under | $2.04 | $2.04 | VirIntrepidus |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.10 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.25 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.21 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $1.00 | $0.01 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 22:23 | SETTLED | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.89 | $0.36 | market resolved: won |
 | 12-21 21:47 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 100% (mirrors trader) |
 | 12-21 21:46 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.09 | $0.03 | sold 75% (mirrors trader) |
 | 12-21 21:46 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $1.00 |  | trader bet $0 vs usual $4 (0.1x) |
@@ -70,4 +70,3 @@ _Updated Mon, 21 Dec 2026 22:22:39 GMT · paper money only_
 | 12-21 04:38 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $1 vs usual $2267 (0.0x) |
 | 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $1.00 |  | trader bet $306 vs usual $4573 (0.1x) |
 | 12-21 04:37 | BUY | Pacers vs. Clippers | Clippers | $2.48 |  | trader bet $2267 vs usual $4573 (0.5x) |
-| 12-21 04:33 | BUY | Pacers vs. Clippers | Clippers | $3.84 |  | trader bet $3509 vs usual $4573 (0.8x) |
