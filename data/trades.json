@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x9746b760744d1ba62278914106de6316b3d7911a7b078b91f8114d921f374cb5:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815306264,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9746b760744d1ba62278914106de6316b3d7911a7b078b91f8114d921f374cb5",
-    "reason": "not enough cash ($0.01) for $7.75"
-  },
-  {
     "id": "0x84372a04658ac6a2f59ec34c5e8c7767cff3bc4fd213607f7af18fb857edba76:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815306267,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xfe297204bcadf0313779da3a0fe67035ef4ae0a4106b8a91d2fa170341741c1f",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x56f952ab936b5472ee1906ffe598a7085257698b7297c32fcd094544c25f317a:84825101307866823374740574803931144915348006771108049146856757366461145452320:BUY",
+    "time": 1797823008441,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+    "slug": "will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
+    "outcome": "Yes",
+    "asset": "84825101307866823374740574803931144915348006771108049146856757366461145452320",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x56f952ab936b5472ee1906ffe598a7085257698b7297c32fcd094544c25f317a",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]

@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 03:16:11 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 03:17:12 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $81.29 | **-$83.71** | $0.41 | -$93.94 | 11 | 9 / 9 |
+| $83.81 | **-$81.19** | $0.41 | -$93.94 | 11 | 9 / 9 |
 
 ## Open bets
 
@@ -12,12 +12,12 @@ _Updated Mon, 21 Dec 2026 03:16:11 GMT · paper money only_
 |---|---|---|---|---|
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.14 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $28.71 | xtxpleasecallme |
-| Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 | $9.60 | xtxpleasecallme |
-| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.44 | xtxpleasecallme |
+| Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 | $11.80 | xtxpleasecallme |
+| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.45 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.59 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
-| Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $2.19 | 0x6ac5bb06 |
+| Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $2.49 | 0x6ac5bb06 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.75 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.02 | xtxpleasecallme |
