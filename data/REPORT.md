@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 03:03:50 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 03:04:51 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $89.21 | **-$75.79** | $0.41 | -$93.94 | 11 | 9 / 9 |
+| $89.29 | **-$75.71** | $0.41 | -$93.94 | 11 | 9 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.32 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.50 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $37.95 | xtxpleasecallme |
-| Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 | $8.54 | xtxpleasecallme |
+| Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 | $8.44 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.46 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.24 | xtxpleasecallme |
