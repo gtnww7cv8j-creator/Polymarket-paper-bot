@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x1040d2db5511e66ace109a34294d4bc485238d1ad2160c415f7919b3dad50fdd:16057618710673648083178705996041238273142752996641592281266242358450304232527:BUY",
-    "time": 1797817177260,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
-    "slug": "will-lana-nusseibeh-be-the-next-secretary-general-of-the-united-nations-563",
-    "outcome": "No",
-    "asset": "16057618710673648083178705996041238273142752996641592281266242358450304232527",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1040d2db5511e66ace109a34294d4bc485238d1ad2160c415f7919b3dad50fdd",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x72f086214392fdc1a279a9c932e41a78d685b4fcf410347ad8c2f1caecc650b9:67958588945660370630916112859135819948586517910337353615404527663631229054878:BUY",
     "time": 1797817280538,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0xabc9bf7f72d314dd5065b2088e59e606ac29b937c13489e3493a924c957a475e",
     "reason": "not enough cash ($1.00) for $1"
+  },
+  {
+    "id": "0xaac98847885637019a4bfb89ba339c0832d3d7013e733de72765c577846a36fd:83402067134301533994907695002498659785355916873399829306177219802891121930345:BUY",
+    "time": 1797828127297,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "slug": "will-satoshi-move-any-bitcoin-by-december-31-2027",
+    "outcome": "No",
+    "asset": "83402067134301533994907695002498659785355916873399829306177219802891121930345",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaac98847885637019a4bfb89ba339c0832d3d7013e733de72765c577846a36fd",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
