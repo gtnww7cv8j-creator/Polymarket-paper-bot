@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x37fc08c865c25aba5bf8f0172ee9c6426618c786ef1e6d76e04e74b60449a6e7:591444422665704362153754203816651517749685688576240734434194077730776023040:BUY",
-    "time": 1797809477544,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Thunder vs. Hawks: O/U 232.5",
-    "slug": "nba-okc-atl-2026-12-20-total-232pt5",
-    "outcome": "Over",
-    "asset": "591444422665704362153754203816651517749685688576240734434194077730776023040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x37fc08c865c25aba5bf8f0172ee9c6426618c786ef1e6d76e04e74b60449a6e7",
-    "reason": "not enough cash ($0.01) for $6.8"
-  },
-  {
     "id": "0x2147d1967444234d26f2e1cbc10a85a14ff9e3e2e61cb53a2b171f477e8d5f9e:872196920904795042286672467199071730658626459725815080758542920852139147264:BUY",
     "time": 1797809477549,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x4c0d214adf82b5ff660fc403af34c2f902d5f5960e5120ecbbc54f0732a628b7",
     "reason": "not enough cash ($0.01) for $4.98"
+  },
+  {
+    "id": "0x13376be408ade250abd4a92b6d059d82cbb7c4970e2e156c4968d37f426fe993:804097198264168328869344314099652567703831165694495401655565943839823757312:BUY",
+    "time": 1797814301265,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Jazz vs. Cavaliers",
+    "slug": "nba-uta-cle-2026-12-20",
+    "outcome": "Jazz",
+    "asset": "804097198264168328869344314099652567703831165694495401655565943839823757312",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x13376be408ade250abd4a92b6d059d82cbb7c4970e2e156c4968d37f426fe993",
+    "reason": "not enough cash ($0.01) for $7.21"
   }
 ]
