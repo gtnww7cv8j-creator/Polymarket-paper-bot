@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xa6805bb35c18f344799bed8b1ae6f5e54c16d1e4b4a20ee68157fc1403b7963b:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
-    "time": 1797814681182,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Vikings",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6805bb35c18f344799bed8b1ae6f5e54c16d1e4b4a20ee68157fc1403b7963b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2ebdca27d67ae730a5afd25d69eed8bb4c61d3499cc2f822ca875b5958c2f025:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814681186,
     "status": "SKIPPED",
@@ -7036,5 +7018,23 @@
     "pnl": null,
     "sourceTx": "0x711856a61509ef615390d5369074095d4e4fb1130a05d616c05887e6f52eae04",
     "reason": "not enough cash ($2.41) for $2.68"
+  },
+  {
+    "id": "0x725f110299d76593672520f17f3da2da8c7fa8dcbb96480bdbeacf7ece677bde:568576357478298936409927831603076901018629686592538646415652371367997734912:BUY",
+    "time": 1797819458867,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Georgia Southern (-6.5)",
+    "slug": "cfb-toledo-gas-2026-12-22-spread-home-6pt5",
+    "outcome": "Georgia Southern",
+    "asset": "568576357478298936409927831603076901018629686592538646415652371367997734912",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x725f110299d76593672520f17f3da2da8c7fa8dcbb96480bdbeacf7ece677bde",
+    "reason": "not enough cash ($2.41) for $8.52"
   }
 ]
