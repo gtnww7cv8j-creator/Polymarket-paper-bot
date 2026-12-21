@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x6816d5ee8668117f1162657093ec11a6411924c69950f8231f7f7117feafce5b:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815271538,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6816d5ee8668117f1162657093ec11a6411924c69950f8231f7f7117feafce5b",
-    "reason": "not enough cash ($0.01) for $7.54"
-  },
-  {
     "id": "0x3b1a283fa0a4afe0fdc5d5932432fcaa6e504f185702bd31360bb15ac0179b0f:9206018840722498300427170289957432937879783105491359254980162367922576494422:BUY",
     "time": 1797815272130,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xcec881a7708cafb945d4db6a7a73898a62d55de7974e9e079291fc665aac0d81",
     "reason": "not enough cash ($0.41) for $10.3"
+  },
+  {
+    "id": "0x1fcc30d8be87b562f0eba8ce391f4fd2340a887f92748fc991966c1b87fb1776:90199511338307522275579436054522992777564155205460632956779554164398803627537:BUY",
+    "time": 1797821966934,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will J.D. Vance not announce a run for the Republican nomination before 2028?",
+    "slug": "will-jd-vance-not-run-for-president-by-the-end-of-2027",
+    "outcome": "No",
+    "asset": "90199511338307522275579436054522992777564155205460632956779554164398803627537",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1fcc30d8be87b562f0eba8ce391f4fd2340a887f92748fc991966c1b87fb1776",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
