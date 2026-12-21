@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x37b7ba61a33c0e71a68bfc98b3adf6426b692606cc3d24d050e91b9bb74b34bb:23001740401751492520663287567453153409379489508426378457851747246818764436568:BUY",
-    "time": 1797837908786,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Grok 5 be released by March 31, 2027?",
-    "slug": "will-grok-5-be-released-by-march-31-2027",
-    "outcome": "No",
-    "asset": "23001740401751492520663287567453153409379489508426378457851747246818764436568",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x37b7ba61a33c0e71a68bfc98b3adf6426b692606cc3d24d050e91b9bb74b34bb",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x7c6cea7967a21042f6b7f5eebbf135e168f53c1ce517972945dc1c27b57c2d7f:68981444222265260402582116962631196181704134238616582049357731706167162041165:BUY",
     "time": 1797837942610,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xe791863c36dc621db4a824ff5bf6879aafc6e0c9a97e0af1b5e6572bd90b79b5",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0x7a25b1b1182c2f27a3c0d228e7bf4eadfa8e944d520b4f6e96a5fd320560d355:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
+    "time": 1797850845349,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 18, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7a25b1b1182c2f27a3c0d228e7bf4eadfa8e944d520b4f6e96a5fd320560d355",
+    "reason": "not enough cash ($0.39) for $3.02"
   }
 ]
