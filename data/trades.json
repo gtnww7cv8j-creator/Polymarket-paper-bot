@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb236b6c93952b2292a902b432374395296021f4ec56b7bbf378767ee0ffd2023:83148505183342856954760106848107302598953592454489270244256718107916821967370:BUY",
-    "time": 1797857152556,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 56 and 65 on March 31?",
-    "slug": "will-the-fear-greed-index-be-56-65-on-march-31-2027",
-    "outcome": "Yes",
-    "asset": "83148505183342856954760106848107302598953592454489270244256718107916821967370",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb236b6c93952b2292a902b432374395296021f4ec56b7bbf378767ee0ffd2023",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x5d8bf16c1dd74b2c6dc783365326bb81b6331dee7c2ab2a2ed24808650ad2b70:77932048702622770263939608429160041559897233488032639258847390926094629423581:BUY",
     "time": 1797857152694,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x3d893a74e1cf84958883b8a2719f3949f599af4dff0a9eec9913e91b6af4819d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9a3cefb8193521e29467322666da0747a47f84fbb10c78b11895cf9b0bff1c78:35761751916294233968960983132073919395882149621754610498913351081198116257321:BUY",
+    "time": 1797865090019,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
+    "slug": "will-anthropics-valuation-hit-high-2pt5t-by-december-31-169",
+    "outcome": "Yes",
+    "asset": "35761751916294233968960983132073919395882149621754610498913351081198116257321",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9a3cefb8193521e29467322666da0747a47f84fbb10c78b11895cf9b0bff1c78",
+    "reason": "settles 2027-01-05, more than 2 days out"
   }
 ]
