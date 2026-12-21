@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 05:11:28 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 05:12:30 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $78.64 | **-$86.36** | $1.00 | -$83.29 | 12 | 10 / 9 |
+| $81.32 | **-$83.68** | $1.00 | -$83.29 | 12 | 10 / 9 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Mon, 21 Dec 2026 05:11:28 GMT · paper money only_
 |---|---|---|---|---|
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.14 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $16.54 | xtxpleasecallme |
-| Pacers vs. Clippers | Clippers | $9.32 | $7.08 | Sassy-Bucket |
+| Pacers vs. Clippers | Clippers | $9.32 | $9.76 | Sassy-Bucket |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.19 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |

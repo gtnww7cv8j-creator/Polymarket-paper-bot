@@ -1638,24 +1638,6 @@
     "reason": "trader bet $2 vs usual $2 (0.9x)"
   },
   {
-    "id": "0x17adc2bae9998f96c151443c7ea7f03500fd6c37b7b4b4aa9e93eb067a835413:976809566641174477187271404996284095751067345880044820667522897125742479616:BUY",
-    "time": 1797819319499,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Itamar Ben-Gvir be Israel's next Leader of the Opposition before 2028?",
-    "slug": "will-itamar-ben-gvir-be-israels-next-leader-of-the-opposition-before-2028",
-    "outcome": "Yes",
-    "asset": "976809566641174477187271404996284095751067345880044820667522897125742479616",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x17adc2bae9998f96c151443c7ea7f03500fd6c37b7b4b4aa9e93eb067a835413",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xd71fa85f41ceaba22ec8277624173e9108388bf1d8cd92085ae10a881aefb98b:976809566641174477187271404996284095751067345880044820667522897125742477312:BUY",
     "time": 1797819319503,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x24b49cb667e5ceb88c7fa5bdeeca9943c99eb71115e9753284b3bf85b1246156",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0x9ee0c746a0293230f7db30db7159e850df3ff750d4bf3b8853f8e3dcb72c7c00:989869172492114647890896098594640020617742799827431435481025996560537747712:BUY",
+    "time": 1797829934215,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Phantom Blade Zero\" win Game of the Year at the 2026 Steam Awards?",
+    "slug": "will-phantom-blade-zero-win-game-of-the-year-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "989869172492114647890896098594640020617742799827431435481025996560537747712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9ee0c746a0293230f7db30db7159e850df3ff750d4bf3b8853f8e3dcb72c7c00",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
