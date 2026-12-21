@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x319fa6d291febf9b8053736a051f7aa2c0d3fcb6584e51fef12fe9bc88ede7ba:793697743091160557589390393042742673482273912834055518224818832859245576193:SELL",
-    "time": 1797869057401,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
-    "traderName": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
-    "title": "Bitcoin Up or Down - December 21, 11:00AM-11:05AM ET",
-    "slug": "btc-updown-5m-1797868800",
-    "outcome": "Down",
-    "asset": "793697743091160557589390393042742673482273912834055518224818832859245576193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x319fa6d291febf9b8053736a051f7aa2c0d3fcb6584e51fef12fe9bc88ede7ba",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xfd0eab5be0b1f5f1ae2c36364332ea3098af27d7a6bce8a21003c5d72cb65a33:73967759465094013518046434576841468571933217723788833031735607216352070578663:BUY",
     "time": 1797869162962,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xe28ec6cf65cc71e62aeb3768e0ef87c3630afea722397b4ea4c12cfd73c25027",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5430ef7ca1b3b20b16683b88eb87470e7a04e58d3fd8f0ee0d9be18851d52d58:37573228338665283688604106386288247955339098122616134537282110500293411203970:BUY",
+    "time": 1797874588453,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+    "slug": "will-avengers-doomsday-have-the-best-domestic-opening-weekend-in-2026",
+    "outcome": "Yes",
+    "asset": "37573228338665283688604106386288247955339098122616134537282110500293411203970",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5430ef7ca1b3b20b16683b88eb87470e7a04e58d3fd8f0ee0d9be18851d52d58",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
