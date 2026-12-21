@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xaa58a50aceba7ebe1a46072c86cbaab0c4975137ec893107273779aeee87fa74:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815306232,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaa58a50aceba7ebe1a46072c86cbaab0c4975137ec893107273779aeee87fa74",
-    "reason": "not enough cash ($0.01) for $2.06"
-  },
-  {
     "id": "0x23721ee4c82772ddcd7dae34aec57c481ed298d557d16c12d663477dd8cf1eaa:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815306236,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xc8af80ee424c70f82bd9c3f3be5648e1dc830d9202412cb1a8113e01f5dffa3c",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xc82a069f9dd5fb6d0da3c8a81c5d9e03ae33322a6ec4a038935ee9155ffcd918:614832125464241623594378052264454697340903299065431648375568528680276721664:BUY",
+    "time": 1797822607368,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jay-Z be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-jay-z-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "614832125464241623594378052264454697340903299065431648375568528680276721664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc82a069f9dd5fb6d0da3c8a81c5d9e03ae33322a6ec4a038935ee9155ffcd918",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
