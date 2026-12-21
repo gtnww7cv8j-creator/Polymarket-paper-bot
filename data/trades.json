@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x7eb607c50c3704e5bf0ee7e4150c3658188de8b9c6c2364c81f427d8f0d08d2c:1113624002629125612171346195982885414679489718594607275479465838861747078799:BUY",
-    "time": 1797808226640,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Trey McBride finish the 2026-27 NFL regular season with the most receptions?",
-    "slug": "will-trey-mcbride-finish-the-2026-27-nfl-regular-season-with-the-most-receptions-20260715212154228",
-    "outcome": "Yes",
-    "asset": "1113624002629125612171346195982885414679489718594607275479465838861747078799",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7eb607c50c3704e5bf0ee7e4150c3658188de8b9c6c2364c81f427d8f0d08d2c",
-    "reason": "settles 2027-01-27, more than 2 days out"
-  },
-  {
     "id": "0x534070f12f91083130c4a66d3afeaaf58a1d70f24ffd1575d6139a7319a74952:1188798982240256167316615911513322384572489881331520905506605811080810725889:BUY",
     "time": 1797808261583,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0xb88cf02dab821699cb2522f184d247c19bae2b063be3cd7c26987bce63edb137",
     "reason": "not enough cash ($0.01) for $3.9"
+  },
+  {
+    "id": "0x0a5cba5057d7939e736426ee9c2dc9574ccfe73f11cbedbf4492e16e74baf093:594325212142697204096754791624276073516757996853764422893022074154478731265:BUY",
+    "time": 1797813299836,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Colorado Avalanche (-2.5)",
+    "slug": "nhl-sea-col-2026-12-20-spread-home-2pt5",
+    "outcome": "Seattle Kraken",
+    "asset": "594325212142697204096754791624276073516757996853764422893022074154478731265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0a5cba5057d7939e736426ee9c2dc9574ccfe73f11cbedbf4492e16e74baf093",
+    "reason": "not enough cash ($0.01) for $7.13"
   }
 ]
