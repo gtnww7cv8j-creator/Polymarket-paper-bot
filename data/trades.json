@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x9214eb40c38ed3eeb430f2aebc2a09c9f5643247df8be404d4f63f657f4c4de1:761255537642995539394455881959849886606493496143141163769482542067453263873:BUY",
-    "time": 1797826320960,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5",
-    "slug": "idn1-adb-mak-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "761255537642995539394455881959849886606493496143141163769482542067453263873",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9214eb40c38ed3eeb430f2aebc2a09c9f5643247df8be404d4f63f657f4c4de1",
-    "reason": "not enough cash ($0.41) for $2.41"
-  },
-  {
     "id": "0xe1ae68aa2a438be822b752c893337125651d28f4540b48a2d608a4a5f0272d03:29140331168386099326770568331905076099150043553668106763816347544871972404905:BUY",
     "time": 1797826556425,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x708265cdd66d469954bcffbb5d982954f6b01773178ce5a9b6c33ca5b78def4a",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x92eff4b3a94a9dff896ea3a8e5299581647cb2b936a949143b76ca6d56383c19:19463264909803053598132665826232373952956533201389308136784107803299231841620:BUY",
+    "time": 1797839708248,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will US births in 2026 be between 3.56 million and 3.59 million?",
+    "slug": "will-us-births-in-2026-be-between-3pt56-million-and-3pt59-million",
+    "outcome": "Yes",
+    "asset": "19463264909803053598132665826232373952956533201389308136784107803299231841620",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92eff4b3a94a9dff896ea3a8e5299581647cb2b936a949143b76ca6d56383c19",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
