@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xe2e8733b88d7831449f24081b71ceead7fe4d37586e325a12ccba938f219b187:1160010437657843320033668530682166047174338756983782828442220738758790086656:BUY",
-    "time": 1797808016474,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jeff Jackson be the 2028 Democratic nominee for Senate in North Carolina?",
-    "slug": "will-jeff-jackson-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
-    "outcome": "Yes",
-    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790086656",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2e8733b88d7831449f24081b71ceead7fe4d37586e325a12ccba938f219b187",
-    "reason": "settles 2028-03-08, more than 2 days out"
-  },
-  {
     "id": "0x8b0917a524a91f59f63e56e4bfc3419b020aaa1e3b8acaf5832258601899f7ff:1160010437657843320033668530682166047174338756983782828442220738758790087680:BUY",
     "time": 1797808016477,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x99cfe026c8403c250a4421bd4f6d7a0a246bf10d4330e4adb0d682a233de3e49",
     "reason": "not enough cash ($0.01) for $1.72"
+  },
+  {
+    "id": "0xa77f9229c04407639a59910fb04449e9972def96c2c2e4731bdc8eb8626d2a5a:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
+    "time": 1797812537756,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Vikings (-2.5)",
+    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
+    "outcome": "Lions",
+    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa77f9229c04407639a59910fb04449e9972def96c2c2e4731bdc8eb8626d2a5a",
+    "reason": "not enough cash ($0.01) for $1.78"
   }
 ]
