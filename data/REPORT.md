@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 01:06:11 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 01:07:13 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $76.18 | **-$88.82** | $0.01 | -$111.69 | 8 | 7 / 8 |
+| $75.55 | **-$89.45** | $0.01 | -$111.69 | 8 | 7 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Heat (-10.5) | Heat | $25.00 | $35.29 | xtxpleasecallme |
+| Spread: Heat (-10.5) | Heat | $25.00 | $34.66 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $30.65 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.52 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.72 | xtxpleasecallme |
