@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6e5e293477532e9e7d26abc443d61070609c513ac0e78de51804d6111296052d:941074751656172833121999251339402688572474859439662737474647656867039282176:BUY",
-    "time": 1797868052162,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Aseri Radrodro be the next Prime Minister of Fiji?",
-    "slug": "will-aseri-radrodro-be-the-next-prime-minister-of-fiji",
-    "outcome": "Yes",
-    "asset": "941074751656172833121999251339402688572474859439662737474647656867039282176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6e5e293477532e9e7d26abc443d61070609c513ac0e78de51804d6111296052d",
-    "reason": "settles 2027-02-07, more than 2 days out"
-  },
-  {
     "id": "0x6d9dfc97db3e67cc4c730b396af0776053f2cafe6f338e84aa8988897e6b90a9:941074751656172833121999251339402688572474859439662737474647656867039281408:BUY",
     "time": 1797868052325,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xc9a2dae1a8ee782be57d23f3339f7571dfac9fc545017156e2abc22d8a464786",
     "reason": "settles 2027-03-17, more than 2 days out"
+  },
+  {
+    "id": "0x17414c409004a55af40076a5a1ffb742cd99aea5007c396e68dd66e306b61560:789375628113653564972049534555119734940902662432106709520454140258762620928:BUY",
+    "time": 1797873130816,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Chelsea FC vs. Aston Villa FC: O/U 7.5 Total Corners",
+    "slug": "epl-che-ast-2026-12-21-corners-total-7pt5",
+    "outcome": "Over",
+    "asset": "789375628113653564972049534555119734940902662432106709520454140258762620928",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x17414c409004a55af40076a5a1ffb742cd99aea5007c396e68dd66e306b61560",
+    "reason": "not enough cash ($0.39) for $12.45"
   }
 ]
