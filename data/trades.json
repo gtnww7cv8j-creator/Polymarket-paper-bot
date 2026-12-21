@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x69df79292fed1b6273fda63bc2f0009db8850a275b7d4bc779cd5fa7adc0a917:9195167346712773414705644823775271777573852397051185497067681933964488364977:BUY",
-    "time": 1797837775519,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Fjord\" be nominated for Best International Feature Film at the 99th Academy Awards?",
-    "slug": "will-fjord-be-nominated-for-best-international-feature-film-at-the-99th-academy-awards-20261013180153422",
-    "outcome": "Yes",
-    "asset": "9195167346712773414705644823775271777573852397051185497067681933964488364977",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x69df79292fed1b6273fda63bc2f0009db8850a275b7d4bc779cd5fa7adc0a917",
-    "reason": "settles 2027-03-15, more than 2 days out"
-  },
-  {
     "id": "0x37b7ba61a33c0e71a68bfc98b3adf6426b692606cc3d24d050e91b9bb74b34bb:23001740401751492520663287567453153409379489508426378457851747246818764436568:BUY",
     "time": 1797837908786,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x41391578c17a7fd41724d3d4b09a03ebf8b116850a85252c3f5e3f0b20b35494",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe791863c36dc621db4a824ff5bf6879aafc6e0c9a97e0af1b5e6572bd90b79b5:785684283937203339172780954757233626851159821084015040822096448798890917889:BUY",
+    "time": 1797850775876,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 1600+ ships transit the Malacca Strait week of December 21?",
+    "slug": "will-1600-ships-transit-the-malacca-strait-week-of-december-21",
+    "outcome": "No",
+    "asset": "785684283937203339172780954757233626851159821084015040822096448798890917889",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe791863c36dc621db4a824ff5bf6879aafc6e0c9a97e0af1b5e6572bd90b79b5",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
