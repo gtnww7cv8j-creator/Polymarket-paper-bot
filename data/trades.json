@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x8298aa41b534adba16d7f49896cd54b31ed22d8071adf590b632cd64bfd93649:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
-    "time": 1797821263145,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Lions vs. Vikings",
-    "slug": "nfl-det-min-2026-12-21",
-    "outcome": "Lions",
-    "asset": "568931851152137236948576901026446456643638812051782661406398126604926582784",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8298aa41b534adba16d7f49896cd54b31ed22d8071adf590b632cd64bfd93649",
-    "reason": "not enough cash ($0.41) for $3.57"
-  },
-  {
     "id": "0x4aa62c05ae647fcef16a431770c567c50ef8b58b89c0abd4968dd5fcf28deb79:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
     "time": 1797821263150,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x79f080a0af469bcb24a7e490150f0653863e7ea16f25aa7b2b5e2c27f260252e",
     "reason": "not enough cash ($0.39) for $2.35"
+  },
+  {
+    "id": "0x4c198fd729faacedd65fd62b4b4c7f80f15dc5d726c91d9ba44e95c5ce23af0b:15819983066475093640661444399062927463616903548439632792987992468334972200738:BUY",
+    "time": 1797833410214,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Manchester City be relegated from the 2026-27 Premier League?",
+    "slug": "will-manchester-city-be-relegated-from-premier-league-2026-27",
+    "outcome": "No",
+    "asset": "15819983066475093640661444399062927463616903548439632792987992468334972200738",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c198fd729faacedd65fd62b4b4c7f80f15dc5d726c91d9ba44e95c5ce23af0b",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
