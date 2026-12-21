@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1d4ecbe3c431b8615d55b48d433b28dc3f6d8f3cc2b826d8584a2b355e744bed:1022780076959565655812855234740234423069990513582520907692112063629772194049:BUY",
-    "time": 1797861525308,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will KC Crosbie win the RNC Chair election?",
-    "slug": "will-kc-crosbie-win-the-rnc-chair-election",
-    "outcome": "No",
-    "asset": "1022780076959565655812855234740234423069990513582520907692112063629772194049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1d4ecbe3c431b8615d55b48d433b28dc3f6d8f3cc2b826d8584a2b355e744bed",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x4ecf01594b2555099d5f21626a2f1f8c39ed0010a266076fd22a98434fcdb9c2:41172687193471328753282308231667946675846155382356503883825985301577077929452:BUY",
     "time": 1797861525354,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x94b7b4fd75fddc6ea134c5fa133787f24b187b0daf9424fae5b04499423323b4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xecb503e5c315510c56df11c0e637cfec2637245c521f94beacfe05fbb0c95b74:782658237252106159523926473760405461359274829670512170410808426926478196736:BUY",
+    "time": 1797867551666,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Cooman Club vs Daxak Club - Game 2 Winner",
+    "slug": "dota2-cooman-daxakc-2026-12-21-game2",
+    "outcome": "Cooman Club",
+    "asset": "782658237252106159523926473760405461359274829670512170410808426926478196736",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xecb503e5c315510c56df11c0e637cfec2637245c521f94beacfe05fbb0c95b74",
+    "reason": "not enough cash ($0.39) for $7.55"
   }
 ]
