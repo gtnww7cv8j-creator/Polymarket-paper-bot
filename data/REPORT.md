@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 02:07:58 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 02:09:00 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $84.89 | **-$80.11** | $31.07 | -$93.94 | 8 | 9 / 9 |
+| $85.28 | **-$79.72** | $27.52 | -$93.94 | 8 | 9 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $33.09 | xtxpleasecallme |
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $10.73 | $10.82 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $33.57 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $14.28 | $14.28 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.42 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.41 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.86 | xtxpleasecallme |
@@ -23,6 +23,7 @@ _Updated Mon, 21 Dec 2026 02:07:58 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 02:08 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
 | 12-21 02:02 | BUY | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 |  | trader bet $1 vs usual $2 (0.6x) |
 | 12-21 01:58 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.87 |  | trader bet $2 vs usual $2 (0.8x) |
 | 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 239.5 | Over | $0.00 | -$1.11 | market resolved: lost |
@@ -62,4 +63,3 @@ _Updated Mon, 21 Dec 2026 02:07:58 GMT · paper money only_
 | 12-20 02:29 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.32 |  | trader bet $2 vs usual $2 (0.9x) |
 | 12-20 02:03 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $3 vs usual $43 (0.1x) |
 | 12-20 01:56 | BUY | Spread: Bears (-1.5) | Bears | $5.00 |  | trader bet $43 vs usual $43 (1.0x) |
-| 12-20 01:54 | BUY | Bears vs. Bills | Bears | $25.00 |  | trader bet $50665 vs usual $539 (94.0x) |
