@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 19:34:21 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 19:35:23 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $127.09 | **-$37.91** | $0.39 | -$93.27 | 10 | 11 / 12 |
+| $127.11 | **-$37.89** | $0.39 | -$93.27 | 10 | 11 / 12 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Mon, 21 Dec 2026 19:34:21 GMT · paper money only_
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.46 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.38 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.41 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.43 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.05 | xtxpleasecallme |
