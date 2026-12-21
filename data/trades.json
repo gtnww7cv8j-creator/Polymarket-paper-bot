@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x35505ab4b76163c9fd02017e5afbf8bf9daf54771f788361e4a394afa3ce0362:55237267382663318639829930283291478171269752819972048100705552975221794631659:BUY",
-    "time": 1797811667812,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will any AI model reach a Chatbot Arena score of at least 1550 by December 31?",
-    "slug": "will-any-ai-model-reach-a-chatbot-arena-score-of-at-least-1550-by-december-31-144-471-117",
-    "outcome": "Yes",
-    "asset": "55237267382663318639829930283291478171269752819972048100705552975221794631659",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x35505ab4b76163c9fd02017e5afbf8bf9daf54771f788361e4a394afa3ce0362",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb67755dd55a2aba7c439f9d67f422187065e2c5967e5fb121cda63b9eed0eeea:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
     "time": 1797811702395,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x1c05b4912123298c2046e6b979eedd0a47ef6950657b24dd8b957001329adbd1",
     "reason": "not enough cash ($0.01) for $1"
+  },
+  {
+    "id": "0xbb058ee219dca9cfe490920e70c5adc949f0ab6e7fd45373a45a7b9011683559:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
+    "time": 1797814855792,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Vikings (-3.5)",
+    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
+    "outcome": "Vikings",
+    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb058ee219dca9cfe490920e70c5adc949f0ab6e7fd45373a45a7b9011683559",
+    "reason": "no matching position to sell"
   }
 ]
