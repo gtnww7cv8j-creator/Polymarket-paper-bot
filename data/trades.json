@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x8634c690d0c8adad318be853d1bb178573875a79dfd073b9270b0f99719e8824:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
-    "time": 1797814612048,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Vikings",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8634c690d0c8adad318be853d1bb178573875a79dfd073b9270b0f99719e8824",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8b3587d45549fd1ae2ca72d09c9cd0f2b5335e9df18626d65873b3784773b2df:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814612057,
     "status": "SKIPPED",
@@ -6946,5 +6928,23 @@
     "pnl": null,
     "sourceTx": "0x4ed790a705420f33f1bf4587e443f9955ef135af671e696140494e2d7d4b3612",
     "reason": "trader bet $1 vs usual $2 (0.6x)"
+  },
+  {
+    "id": "0x8ad993dc4a78a604e6280de98487f5ef94ae77228094fc7a8e508ae4bdad98c3:60627611922741067460925016602165487743117047836226934701962220609565073390497:BUY",
+    "time": 1797818592720,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will any state enact a data center moratorium by December 31?",
+    "slug": "will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282",
+    "outcome": "Yes",
+    "asset": "60627611922741067460925016602165487743117047836226934701962220609565073390497",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8ad993dc4a78a604e6280de98487f5ef94ae77228094fc7a8e508ae4bdad98c3",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
