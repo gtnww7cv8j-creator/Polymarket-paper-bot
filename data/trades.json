@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0641ddf75da01e9b7521fcc59d095abe1c4bbc94dfcb7a38d4a51833859fdc19:31738099065041602846395457914687966800750672721955490346585577297897297928059:BUY",
-    "time": 1797850880364,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jean Lassalle be on the ballot for the 2027 French presidential election?",
-    "slug": "will-jean-lassalle-be-on-the-ballot-for-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "31738099065041602846395457914687966800750672721955490346585577297897297928059",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0641ddf75da01e9b7521fcc59d095abe1c4bbc94dfcb7a38d4a51833859fdc19",
-    "reason": "settles 2027-04-18, more than 2 days out"
-  },
-  {
     "id": "0xa92919cd80fabb94a567a51c12bb2c600198aef07155af53cc3a28e30664ce70:470637836580233222024515028801761815872020973426398704883808113875581140993:BUY",
     "time": 1797850915296,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x1fdce484bd903bd45c425a4942b71b8b4d70cc9defb0393d5af6cc4c563055be",
     "reason": "settles 2027-07-26, more than 2 days out"
+  },
+  {
+    "id": "0xd3d7ef590b2cd30d9b839fa21f10a14e611b07b38661990fe5587df4dca2ec8e:850106549274408716006586727483368926234893949742696890500005279570033901569:BUY",
+    "time": 1797862194910,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 120th Congress confirm a federal judge by January 3, 2029?",
+    "slug": "will-the-120th-congress-confirm-a-federal-judge-by-january-3-2029",
+    "outcome": "No",
+    "asset": "850106549274408716006586727483368926234893949742696890500005279570033901569",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd3d7ef590b2cd30d9b839fa21f10a14e611b07b38661990fe5587df4dca2ec8e",
+    "reason": "settles 2029-01-03, more than 2 days out"
   }
 ]
