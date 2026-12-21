@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfc4ef0ce8b863d85deecae7b693927841851859db48550c657d50944d017c2c6:454501724097943704661005411811101783754320467618131118786466071018574184448:SELL",
-    "time": 1797873702365,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 21, 12:20PM-12:25PM ET",
-    "slug": "btc-updown-5m-1797873600",
-    "outcome": "Up",
-    "asset": "454501724097943704661005411811101783754320467618131118786466071018574184448",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfc4ef0ce8b863d85deecae7b693927841851859db48550c657d50944d017c2c6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8d73c4c5e12166092b87352397a6e1569a831392bbec013c520ff170f504db57:24369125726132868716499236856097471909865271018489448691632673449774203060255:BUY",
     "time": 1797873736011,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xa01327807eb23e7522688d2352a4c1f5e321e64b474042f879a95d426fc8a3bb",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0x872364fb060b9e218bf046d945b83d04bba8dff3124e6fdc9ecea114f2942885:1067683657463150906864166844818182751732463425864911263721194303859466438144:BUY",
+    "time": 1797880273640,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Seattle be between 40°F and 41°F on December 21?",
+    "slug": "highest-temperature-in-seattle-on-december-21-2026-40f-41f",
+    "outcome": "Yes",
+    "asset": "1067683657463150906864166844818182751732463425864911263721194303859466438144",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x872364fb060b9e218bf046d945b83d04bba8dff3124e6fdc9ecea114f2942885",
+    "reason": "not enough cash ($0.39) for $2.82"
   }
 ]
