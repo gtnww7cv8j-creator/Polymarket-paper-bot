@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xdbcd2373265a1ce700990e259351d726b267d2be72e49e87518049d4fe57e09e:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797851055609,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdbcd2373265a1ce700990e259351d726b267d2be72e49e87518049d4fe57e09e",
-    "reason": "not enough cash ($0.39) for $3.31"
-  },
-  {
     "id": "0x87fd100d29e719a9edc6822a0de48f923d88fcfbb15caead5e231555b5a09c1b:612589000979503285589640905697620239153905450303014289854339086136322818049:BUY",
     "time": 1797851124989,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x25f1bce9b6fd943d640ed1dd42763abe8ed0ca78747f0ae5fcfbd73e58c73e21",
     "reason": "settles 2027-03-17, more than 2 days out"
+  },
+  {
+    "id": "0xbe2217f7f4b0b5a63f1d6288f93a9e00796deca3e046a4c86cff14d3f282490d:67400798435060536368818384095471789206371566561095055604525070037128034146673:BUY",
+    "time": 1797862339400,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Alibaba Qwen Plus (3.8+) released by December 31, 2026?",
+    "slug": "next-alibaba-qwen-plus-3pt8-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "67400798435060536368818384095471789206371566561095055604525070037128034146673",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbe2217f7f4b0b5a63f1d6288f93a9e00796deca3e046a4c86cff14d3f282490d",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
