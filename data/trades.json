@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x597d32fbd85b18cc5533ba90a1cb8627498215b1a3f9a1b5126627b828ddf0e1:115052014925568785881906032285212099136334455590232600273071915894858868111472:BUY",
-    "time": 1797830137178,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will John Ratcliffe leave the Trump administration before 2028?",
-    "slug": "will-john-ratcliffe-leave-the-trump-administration-before-2028",
-    "outcome": "No",
-    "asset": "115052014925568785881906032285212099136334455590232600273071915894858868111472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x597d32fbd85b18cc5533ba90a1cb8627498215b1a3f9a1b5126627b828ddf0e1",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa619ea1f3543d78ecefccc207d2a228a8ff36c8f4d4b516f76c0ef3d6d1956a3:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
     "time": 1797830170051,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xba37d60aad5aca2e7b49dd8af09925691beea5334b71afa7fb7c54544d2d20b6",
     "reason": "not enough cash ($0.39) for $6.57"
+  },
+  {
+    "id": "0x0f65a3addb6e3d0647a5af8788a4c3f208d4e1e57838cad0f46ca7363a67bb89:86560392400613304833861312064102931788466635678444294731001218644578125922370:BUY",
+    "time": 1797844974885,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Israel x Iran ceasefire continues through December 28?",
+    "slug": "israel-x-iran-ceasefire-continues-through-december-28",
+    "outcome": "No",
+    "asset": "86560392400613304833861312064102931788466635678444294731001218644578125922370",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0f65a3addb6e3d0647a5af8788a4c3f208d4e1e57838cad0f46ca7363a67bb89",
+    "reason": "settles 2026-12-29, more than 2 days out"
   }
 ]
