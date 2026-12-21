@@ -35,7 +35,7 @@ function stakeFor(s: State, t: Trade, typicalUsd: number): { usd: number; note: 
   const conviction = typicalUsd > 0 ? t.usdcSize / typicalUsd : 1;
   const equity = s.cash + Object.values(s.positions).reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
   const cap = Math.min(config.maxStakeUsd, equity * config.maxStakePct);
-  const usd = Math.round(Math.max(config.minStakeUsd, Math.min(cap, config.tradeUsd * conviction)) * 100) / 100;
+  const usd = Math.round(Math.min(cap, config.tradeUsd * conviction) * 100) / 100;
   return { usd, note: `trader bet $${t.usdcSize.toFixed(0)} vs usual $${typicalUsd.toFixed(0)} (${conviction.toFixed(1)}x)` };
 }
 
@@ -48,6 +48,8 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   if (t.price < config.minPrice || t.price > config.maxPrice)
     return appendTrade(entry(t, who, { reason: `price ${t.price} outside ${config.minPrice}-${config.maxPrice}` }));
   const sized = stakeFor(s, t, typicalUsd);
+  if (sized.usd < config.minStakeUsd)
+    return appendTrade(entry(t, who, { reason: `too small: would be $${sized.usd.toFixed(2)}, minimum is $${config.minStakeUsd}` }));
   // Hard limit per game: count every open bet on the same game (any market, any trader, every add).
   let onGame = 0;
   for (const p of Object.values(s.positions)) {
@@ -55,12 +57,15 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
     if (p.game === game) onGame += p.cost;
   }
   const longShot = t.price < config.longShotPrice;
-  const cap = longShot ? config.maxLongShotPerGameUsd : config.maxPerGameUsd;
+  const equity = s.cash + Object.values(s.positions).reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
+  let cap = Math.round(equity * config.maxPerGamePct * 100) / 100;
+  if (config.maxPerGameUsd > 0) cap = Math.min(cap, config.maxPerGameUsd);
+  if (longShot) cap = Math.min(cap, config.maxLongShotPerGameUsd);
   const room = Math.round((cap - onGame) * 100) / 100;
   if (room < config.minStakeUsd)
-    return appendTrade(entry(t, who, { reason: `game limit: already $${onGame.toFixed(2)} on this game (max $${cap}${longShot ? " for a long shot" : ""})` }));
+    return appendTrade(entry(t, who, { reason: `game limit: already $${onGame.toFixed(2)} on this game (max $${cap.toFixed(2)} = ${config.maxPerGamePct * 100}% of the account${longShot ? ", long shot" : ""})` }));
   const stake = Math.min(sized.usd, room);
-  const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap} game limit` : "");
+  const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} game limit` : "");
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
   const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price

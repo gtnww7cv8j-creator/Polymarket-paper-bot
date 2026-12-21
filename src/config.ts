@@ -10,14 +10,15 @@ export const config = {
   topTraders: num("TOP_TRADERS", 20),        // follow the top N traders
   leaderboardPeriod: process.env.LEADERBOARD_PERIOD ?? "WEEK", // DAY | WEEK | MONTH | ALL
   tradeUsd: num("TRADE_USD", 5),              // base stake for a trader's typical-size bet
-  minStakeUsd: num("MIN_STAKE_USD", 1),       // Polymarket's practical minimum order
+  minStakeUsd: num("MIN_STAKE_USD", 5),       // skip any copy that would be smaller than this (no tiny bets)
   maxStakeUsd: num("MAX_STAKE_USD", 25),      // never bet more than this on one copy
   maxStakePct: num("MAX_STAKE_PCT", 0.1),     // ...or more than this share of our equity
   startingCash: num("STARTING_CASH", 165),    // paper bankroll
   pollMs: num("POLL_MS", 30_000),             // how often to check traders
   maxTradeAgeSec: num("MAX_TRADE_AGE_SEC", 600), // ignore trades older than this when first seen
   maxDaysToSettle: num("MAX_DAYS_TO_SETTLE", 2), // only copy bets on markets that settle within this many days
-  maxPerGameUsd: num("MAX_PER_GAME_USD", 15),        // total we can have on one game/event, all markets and adds combined
+  maxPerGamePct: num("MAX_PER_GAME_PCT", 0.25),      // most of the account (cash + open bets) on one game, all markets and adds combined
+  maxPerGameUsd: num("MAX_PER_GAME_USD", 0),         // optional fixed $ cap per game on top of that (0 = off)
   longShotPrice: num("LONG_SHOT_PRICE", 0),           // optional: picks priced below this get a smaller game cap (0 = off)
   maxLongShotPerGameUsd: num("MAX_LONG_SHOT_PER_GAME_USD", 5), // ...and then the game cap is this instead
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes

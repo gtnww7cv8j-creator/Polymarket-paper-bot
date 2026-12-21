@@ -42,13 +42,14 @@ npm run reset        # wipe the paper account and start over
 | `TOP_TRADERS` | 20 | How many leaders to follow |
 | `LEADERBOARD_PERIOD` | WEEK | DAY, WEEK, MONTH or ALL (ALL counts realized P&L only) |
 | `TRADE_USD` | 5 | Base stake for a trader's typical-size bet |
-| `MIN_STAKE_USD` / `MAX_STAKE_USD` | 1 / 25 | Stake limits per copy |
+| `MIN_STAKE_USD` / `MAX_STAKE_USD` | 5 / 25 | Copies under $5 are skipped; no single copy over $25 |
 | `MAX_STAKE_PCT` | 0.1 | Max share of equity per copy |
 | `STARTING_CASH` | 165 | Paper bankroll (applies after `npm run reset`) |
 | `POLL_MS` | 30000 | Poll interval |
 | `MAX_TRADE_AGE_SEC` | 600 | Ignore trades older than this |
 | `MAX_DAYS_TO_SETTLE` | 2 | Only copy bets on markets that settle within this many days |
-| `MAX_PER_GAME_USD` | 15 | Most we can have on one game (spread, total and winner markets combined, every add counted) |
+| `MAX_PER_GAME_PCT` | 0.25 | Most of the account (cash + open bets) on one game: spread, total and winner markets combined, every add counted |
+| `MAX_PER_GAME_USD` | 0 (off) | Optional fixed $ cap per game |
 | `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0 (off) / 5 | Optional smaller game cap for long shots |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
 
