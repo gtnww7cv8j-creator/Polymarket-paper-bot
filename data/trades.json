@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb168f4c7e4bb6ad8f15610e2f9e51bdaaa5abfee01de33512173202930f74c47:1264460988182393384903363811184838157678846225477975642139947432578606171392:BUY",
-    "time": 1797882955983,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marine Le Pen finish second in the first round of the 2027 French presidential election by less than 5%?",
-    "slug": "will-marine-le-pen-finish-second-in-the-first-round-of-the-2027-french-presidential-election-less-than-5",
-    "outcome": "Yes",
-    "asset": "1264460988182393384903363811184838157678846225477975642139947432578606171392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb168f4c7e4bb6ad8f15610e2f9e51bdaaa5abfee01de33512173202930f74c47",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x151469f5e34467a13cad762a8444510d45a55e2c8bda298658dff5d009964914:1264460988182393384903363811184838157678846225477975642139947432578606170368:BUY",
     "time": 1797882955988,
     "status": "SKIPPED",
@@ -7335,6 +7317,42 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x5dd1155ba2caea7902bfddd2d7ac6e7edd17032abec3ed400ecd3de49965c223",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb870505c60f915e46f9ac93c26584d06e7079201e70c256784c3d021b4e7c894:1099108265211421532189759131225358155744879467176918687115654105668368991488:BUY",
+    "time": 1797887236841,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Beijing be -10°C on December 22?",
+    "slug": "lowest-temperature-in-beijing-on-december-22-2026-neg-10c",
+    "outcome": "Yes",
+    "asset": "1099108265211421532189759131225358155744879467176918687115654105668368991488",
+    "price": 0.28,
+    "shares": 3.5714,
+    "usd": 1,
+    "pnl": null,
+    "sourceTx": "0xb870505c60f915e46f9ac93c26584d06e7079201e70c256784c3d021b4e7c894",
+    "reason": "trader bet $0 vs usual $4 (0.0x)"
+  },
+  {
+    "id": "0xa85d2bbb7e3688c9bdd050b82f2a7a1a8a70e2d7d562269661d034161b29f972:91347242536105459969213788769929618447748782724898414007495579710952664644740:BUY",
+    "time": 1797887236856,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US strike on Cuba by December 31?",
+    "slug": "us-strike-on-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "91347242536105459969213788769929618447748782724898414007495579710952664644740",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa85d2bbb7e3688c9bdd050b82f2a7a1a8a70e2d7d562269661d034161b29f972",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
