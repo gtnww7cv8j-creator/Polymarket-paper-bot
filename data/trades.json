@@ -2064,24 +2064,6 @@
     "reason": "trader bet $3 vs usual $156 (0.0x)"
   },
   {
-    "id": "0xc592c2c7df1b0690c50f6b3d842990968f8c69d63cf046c8a07bce5807a0de20:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
-    "time": 1797889036876,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
-    "slug": "epl-che-ast-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "687233474737081715581853403567423919559874936402299510981163627261814898689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc592c2c7df1b0690c50f6b3d842990968f8c69d63cf046c8a07bce5807a0de20",
-    "reason": "not enough cash ($0.28) for $11.79"
-  },
-  {
     "id": "0xc1bd828962d01eb81897b6648a05a08ad9ef5e8aae03c755550494e1b906c9c0:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
     "time": 1797889036882,
     "status": "SKIPPED",
@@ -7822,5 +7804,23 @@
     "pnl": null,
     "sourceTx": "0xfae1d75d1cfb6390628af49262497e5a0a125c51b51963c97dcf23781e991147",
     "reason": "not enough cash ($0.59) for $15.97"
+  },
+  {
+    "id": "0x127aecc29aa177c92fe1c145b2d72af6a887aeae275dd0d03ab279574854ae76:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
+    "time": 1797889937773,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Patriots vs. Chiefs: O/U 36.5",
+    "slug": "nfl-ne-kc-2026-12-22-total-36pt5",
+    "outcome": "Under",
+    "asset": "825041731333956682985217933265133435397085192355010434076789799160425480193",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x127aecc29aa177c92fe1c145b2d72af6a887aeae275dd0d03ab279574854ae76",
+    "reason": "not enough cash ($0.59) for $3.39"
   }
 ]
