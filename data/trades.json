@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6c05d9bdbe78fb7a2932d859161bc8f48ec8a661effc6ca150c1ece24e3e07c7:638715582229853057435216850541453486696484528849411729603513817532748267520:BUY",
-    "time": 1797847036408,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Beijing Royal Fighters (-8.5)",
-    "slug": "bkcba-bei2-zhe-2026-12-21-spread-home-8pt5",
-    "outcome": "Beijing Royal Fighters",
-    "asset": "638715582229853057435216850541453486696484528849411729603513817532748267520",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c05d9bdbe78fb7a2932d859161bc8f48ec8a661effc6ca150c1ece24e3e07c7",
-    "reason": "not enough cash ($0.39) for $8.24"
-  },
-  {
     "id": "0x3620987a7a426efeae6745cd211f47c128c4bd346f28716016f700b1c44d81c7:805752973800418109754959929817422373659432389113426335176071569114621018112:BUY",
     "time": 1797847141339,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x870c34631f0d05133d8efc313974a1468c3c0bef7679e45c8008951b6b0c6d1f",
     "reason": "not enough cash ($0.39) for $1.72"
+  },
+  {
+    "id": "0x3117f7f906aad6449ce3676dda4f06b7a724fdf3d5adc6f3dfa10dd1a63de797:1188798982240256167316615911513322384572489881331520905506605811080810726145:BUY",
+    "time": 1797858930044,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 375m and 385m?",
+    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-375m-and-385m-tighter-brackets",
+    "outcome": "No",
+    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810726145",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3117f7f906aad6449ce3676dda4f06b7a724fdf3d5adc6f3dfa10dd1a63de797",
+    "reason": "not enough cash ($0.39) for $2.07"
   }
 ]
