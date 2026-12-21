@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x9587b9417b608568f9e6233a2dafd6e0a614be59f0399c779f437d4ebab3b8a9:535967826406625195795625381886900422293339232685195580531300890414994685952:BUY",
-    "time": 1797815237579,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "10.0 or above earthquake before 2028?",
-    "slug": "10pt0-or-above-earthquake-before-2028",
-    "outcome": "Yes",
-    "asset": "535967826406625195795625381886900422293339232685195580531300890414994685952",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9587b9417b608568f9e6233a2dafd6e0a614be59f0399c779f437d4ebab3b8a9",
-    "reason": "settles 2028-01-31, more than 2 days out"
-  },
-  {
     "id": "0xe9b5dad1895208016b17f14129d753b950d6268078a41d06d23f597d58d1c7a3:535967826406625195795625381886900422293339232685195580531300890414994685952:BUY",
     "time": 1797815237582,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x9d3516fbabc9748aa8aeee4abe9785f44e9febbc4e3286a14b68cd96c202571a",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x1c517ace5e334a443333d686c85ad59ea1ea71644a5923c3f51b5b565b04447f:765404529331407746863135634313541721378639205722472985394045313727690964993:BUY",
+    "time": 1797821767994,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Trump declassifies new UFO files by January 8, 2027?",
+    "slug": "trump-declassifies-new-ufo-files-by-january-8-2027-20261212",
+    "outcome": "No",
+    "asset": "765404529331407746863135634313541721378639205722472985394045313727690964993",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1c517ace5e334a443333d686c85ad59ea1ea71644a5923c3f51b5b565b04447f",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
