@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 10:03:14 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 10:04:16 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $84.45 | **-$80.55** | $0.39 | -$90.49 | 12 | 11 / 10 |
+| $84.36 | **-$80.64** | $0.39 | -$90.49 | 12 | 11 / 10 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Mon, 21 Dec 2026 10:03:14 GMT · paper money only_
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.19 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.38 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.55 | xtxpleasecallme |
+| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.46 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.66 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.70 | xtxpleasecallme |
 | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 | $1.89 | xtxpleasecallme |
