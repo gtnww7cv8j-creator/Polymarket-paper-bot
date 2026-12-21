@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf9b51f2850ed79e6b8889a98a347cb7f82f46ad66c1dd069da885735ee42692f:25267324349891679927199711281424838305201472005262081094150590894312720016859:BUY",
-    "time": 1797863945468,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Export-control chip security become law this year?",
-    "slug": "will-export-control-chip-security-become-law-this-year",
-    "outcome": "No",
-    "asset": "25267324349891679927199711281424838305201472005262081094150590894312720016859",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf9b51f2850ed79e6b8889a98a347cb7f82f46ad66c1dd069da885735ee42692f",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x72c53cc80a21f304fb01911945e69aec2680e503da14a8c87b9264549e529dbc:774046564303860928559852752784536334172560497075075368998311931813992333313:SELL",
     "time": 1797863947047,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x2310d088990ac60b7d35747ee9cfa5674321a291539a49f6a2e07da392f7ad1e",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0xb5eeadc9ba06cee6174eaeef6f9135d79a1d853fd874fd317761ac39746fe6bc:58442307756839191199378229988220899897985293114785450542144170199125058321635:BUY",
+    "time": 1797869661817,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+    "slug": "will-the-median-home-value-in-the-us-be-between-403000-and-407000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "58442307756839191199378229988220899897985293114785450542144170199125058321635",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb5eeadc9ba06cee6174eaeef6f9135d79a1d853fd874fd317761ac39746fe6bc",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
