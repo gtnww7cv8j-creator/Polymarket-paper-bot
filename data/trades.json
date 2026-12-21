@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0xa619ea1f3543d78ecefccc207d2a228a8ff36c8f4d4b516f76c0ef3d6d1956a3:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
-    "time": 1797830170051,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 21, 2026?",
-    "slug": "next-claude-opus-released-by-december-21-2026",
-    "outcome": "Yes",
-    "asset": "94355286248909293051399009113315228391686951831832441798518695774966937819889",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa619ea1f3543d78ecefccc207d2a228a8ff36c8f4d4b516f76c0ef3d6d1956a3",
-    "reason": "not enough cash ($1.00) for $4.86"
-  },
-  {
     "id": "0xdc9e9751fd8d65d15f1953291e9355a450cfde18b93a815b8e3fd447fc6386c7:808541673714306179584691828819361921548374410123494642977770893781000781824:BUY",
     "time": 1797830237342,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x0f65a3addb6e3d0647a5af8788a4c3f208d4e1e57838cad0f46ca7363a67bb89",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x8eee6a18906f451b49a87c3522b2f66981d1e66dd7d8ccc9fe6c53cd87706f84:667032027569507696340214294602340194878343997512005662538805722941728227328:BUY",
+    "time": 1797845010074,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Safa vs. Qarabag FK: O/U 2.5",
+    "slug": "aze1-saf-qar-2026-12-21-total-2pt5",
+    "outcome": "Over",
+    "asset": "667032027569507696340214294602340194878343997512005662538805722941728227328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8eee6a18906f451b49a87c3522b2f66981d1e66dd7d8ccc9fe6c53cd87706f84",
+    "reason": "not enough cash ($0.39) for $1.04"
   }
 ]
