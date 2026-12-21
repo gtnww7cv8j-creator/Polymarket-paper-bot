@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x3ca6f04002b20fda854350e1fdc4c2b9f3633dd1cace525103059d0ef06a9770:63381591235494537623258790932710157721801789229889991300886296388111348251312:BUY",
-    "time": 1797830036128,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 22+ on December 31?",
-    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-be-22-on-december-31",
-    "outcome": "Yes",
-    "asset": "63381591235494537623258790932710157721801789229889991300886296388111348251312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3ca6f04002b20fda854350e1fdc4c2b9f3633dd1cace525103059d0ef06a9770",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x597d32fbd85b18cc5533ba90a1cb8627498215b1a3f9a1b5126627b828ddf0e1:115052014925568785881906032285212099136334455590232600273071915894858868111472:BUY",
     "time": 1797830137178,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x82159234fea4e6d9f76126ed198b45767bb5d63896e7d875289219b440e2078b",
     "reason": "not enough cash ($0.39) for $2.44"
+  },
+  {
+    "id": "0xba37d60aad5aca2e7b49dd8af09925691beea5334b71afa7fb7c54544d2d20b6:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
+    "time": 1797844835408,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Patriots vs. Chiefs",
+    "slug": "nfl-ne-kc-2026-12-22",
+    "outcome": "Chiefs",
+    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xba37d60aad5aca2e7b49dd8af09925691beea5334b71afa7fb7c54544d2d20b6",
+    "reason": "not enough cash ($0.39) for $6.57"
   }
 ]
