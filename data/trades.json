@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x3729670c2d5fdb86a3cb4426be6a961a4f15cb0eba8abce0ec6baf05a30ff2b2:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815549727,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3729670c2d5fdb86a3cb4426be6a961a4f15cb0eba8abce0ec6baf05a30ff2b2",
-    "reason": "not enough cash ($0.01) for $5"
-  },
-  {
     "id": "0xc407ef4f03bbf387a9b7821390b8ecaef32e73e44ff41f73a110eb828a88e7a2:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815549731,
     "status": "SKIPPED",
@@ -7071,6 +7053,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xbc02f154ed9b7b3d065a5ad49d66183bd5a5d1601ee314acb4b06b839d4569bc",
+    "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x9c88a12c4b74d0c9eed6259e25abd78d7daf3962979bb7fe8e651da88987fe29:30802855756297297813578744893726093712307617071301513407662078900633014071772:BUY",
+    "time": 1797825517211,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn H200 rental price in June 2027 be above $8.00?",
+    "slug": "h200-average-rental-price-in-june-2027-above-8pt00",
+    "outcome": "No",
+    "asset": "30802855756297297813578744893726093712307617071301513407662078900633014071772",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9c88a12c4b74d0c9eed6259e25abd78d7daf3962979bb7fe8e651da88987fe29",
     "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
