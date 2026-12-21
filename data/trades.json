@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xf6466656a7549ca60bd8fd85bfe0c7902893783c1e59ed994b678834fed08592:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815376306,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf6466656a7549ca60bd8fd85bfe0c7902893783c1e59ed994b678834fed08592",
-    "reason": "not enough cash ($0.01) for $4.7"
-  },
-  {
     "id": "0xa020a399c2bee39538bf46262a395cdb82d5e2d8eac5890279d2d503f14254ab:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815376309,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x21c4496b818e11c0cfbd840bea97c23751151ee7208383e29ed08dcdb02a232a",
     "reason": "not enough cash ($0.41) for $1.18"
+  },
+  {
+    "id": "0xbf5124a7e4bd86505169fb5dc8b1eb9d184692444ba19852ee5bab0d18cbcf52:55404192439775628931124671719520886657525387168536821457706619003199189099864:BUY",
+    "time": 1797824114800,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Will David Lisnard win the 2027 French presidential election?",
+    "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "55404192439775628931124671719520886657525387168536821457706619003199189099864",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf5124a7e4bd86505169fb5dc8b1eb9d184692444ba19852ee5bab0d18cbcf52",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
