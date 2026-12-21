@@ -1870,24 +1870,6 @@
     "reason": "trader bet $3 vs usual $9 (0.4x)"
   },
   {
-    "id": "0x8ca676da84fdd1cd6eda2cb2c4c42e88f9e37988806031c680f11fd4264a19a9:1078062713282885891698374100679194626463552497596976434682094373180907979776:BUY",
-    "time": 1797832876432,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Argentina's monthly inflation in December 2026 be between 1.7% and 1.9%?",
-    "slug": "will-argentinas-monthly-inflation-in-december-2026-be-between-1pt7-and-1pt9",
-    "outcome": "Yes",
-    "asset": "1078062713282885891698374100679194626463552497596976434682094373180907979776",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8ca676da84fdd1cd6eda2cb2c4c42e88f9e37988806031c680f11fd4264a19a9",
-    "reason": "settles 2027-01-14, more than 2 days out"
-  },
-  {
     "id": "redeem:867723859006581699770820094813981298413251670332241146592883579986609438721",
     "time": 1797832879249,
     "status": "REDEEMED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xd20dceb0acde877c0d29e4c29380d639b64500d559ea81ffae844b370aec6195",
     "reason": "settles 2028-04-26, more than 2 days out"
+  },
+  {
+    "id": "0xc6fc8fe6c6791f9440fe707076cdb046edd71ddfeb7e58751c1e9f0beb91e672:42847969753867547804519679754137950132663614134512610993642532160741152031807:BUY",
+    "time": 1797848016909,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Raphael Warnock announce a Presidential run before 2028?",
+    "slug": "will-raphael-warnock-announce-a-presidential-run-before-2028-20260803143241617",
+    "outcome": "No",
+    "asset": "42847969753867547804519679754137950132663614134512610993642532160741152031807",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc6fc8fe6c6791f9440fe707076cdb046edd71ddfeb7e58751c1e9f0beb91e672",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
