@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe0b14c90315ae528df7b9a96a9ae81ea974fb8d7ed83e0fe6efee36e1fea515d:1291798723920260379757934190142560013044171037257643284148478424819695616257:BUY",
-    "time": 1797847876442,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Republicans win the Tennessee Senate race in 2028?",
-    "slug": "will-the-republicans-win-the-tennessee-senate-race-in-2028",
-    "outcome": "No",
-    "asset": "1291798723920260379757934190142560013044171037257643284148478424819695616257",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe0b14c90315ae528df7b9a96a9ae81ea974fb8d7ed83e0fe6efee36e1fea515d",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x8765401d0e30510dd941402261a8956838cae48e35a855ff32ad1fa899e65015:667032027569507696340214294602340194878343997512005662538805722941728227328:BUY",
     "time": 1797847911990,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x6df1e36999e42dcac240bef16c07ad60ebe18f052fa5bd021ff21749a0d4e18b",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4d7f9b3ffaa73856b52098858a0bc00ac87542f71710216ff758ed1bfd5ef6ed:74690223030553516172994131411972971784173090617380770090660503048202633722166:BUY",
+    "time": 1797860048969,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Russia make no change to the key rate at the February meeting?",
+    "slug": "will-the-bank-of-russia-make-no-change-to-the-key-rate-at-the-february-2027-meeting",
+    "outcome": "Yes",
+    "asset": "74690223030553516172994131411972971784173090617380770090660503048202633722166",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4d7f9b3ffaa73856b52098858a0bc00ac87542f71710216ff758ed1bfd5ef6ed",
+    "reason": "settles 2027-02-12, more than 2 days out"
   }
 ]
