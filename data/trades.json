@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x22c0abeb99b809d2908a6fcdb6aa493d86ef89344e3626cf41a58dc86e876f12:594585962942917960928100309945027605680866505100829798049159241821335846912:BUY",
-    "time": 1797830237348,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 7+ ships transit the Strait of Hormuz on any day week of December 14?",
-    "slug": "will-7-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-14",
-    "outcome": "Yes",
-    "asset": "594585962942917960928100309945027605680866505100829798049159241821335846912",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x22c0abeb99b809d2908a6fcdb6aa493d86ef89344e3626cf41a58dc86e876f12",
-    "reason": "not enough cash ($1.00) for $1.11"
-  },
-  {
     "id": "0xc9c2adc1813884c1683fa3a41541a536c41ba7e66c0d77f0fbf6c3cb790a59ea:1051831794099681891775782931218741168541275250261848158344054726994367088128:BUY",
     "time": 1797830304226,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x226d1ffb6a0c43a338fe48a269244a0fe58a5a04399c0d77b2f738041361fe41",
     "reason": "not enough cash ($0.39) for $1.07"
+  },
+  {
+    "id": "0xe863177064b5b656bee32ca097bac1f87c3c9b12142b4cea4e0760f390970ba4:67486562792953876274515206363848418642673398777742288609797513289002439530673:BUY",
+    "time": 1797845254705,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will China GDP growth in Q4 2026 be between 4.6% and 4.9%?",
+    "slug": "will-china-gdp-growth-in-q4-2026-be-between-4pt6-and-4pt9-20261019",
+    "outcome": "Yes",
+    "asset": "67486562792953876274515206363848418642673398777742288609797513289002439530673",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe863177064b5b656bee32ca097bac1f87c3c9b12142b4cea4e0760f390970ba4",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
