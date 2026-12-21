@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6da6ad2e37ae77f61e90f969d3ac3db21631babd9135bed76a73d8e64104cde3:1350831742604159887194516244105933867205454248819578559287461601560703795968:BUY",
-    "time": 1797838375338,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 80% and 85% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-80-85",
-    "outcome": "Yes",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703795968",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6da6ad2e37ae77f61e90f969d3ac3db21631babd9135bed76a73d8e64104cde3",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x881830bc5422ad43898cb6ef9fa383de587059e2a342f5fa8d44ef3be3e45e53:1350831742604159887194516244105933867205454248819578559287461601560703795968:BUY",
     "time": 1797838375344,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x5b59ea1ebe34df7fa2aeee004ac4b3eadb1cae3fdebc0a38988b41d92da150cc",
     "reason": "not enough cash ($0.39) for $7.91"
+  },
+  {
+    "id": "0x756c2bf01adeb84441567e44b776dd23717c5f63977d6e8229fcdc6f1736bb73:15301502318715923427508847365148280695746761587712072900386182122414217587339:BUY",
+    "time": 1797851404679,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) be released on December 23, 2026?",
+    "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-23-2026",
+    "outcome": "No",
+    "asset": "15301502318715923427508847365148280695746761587712072900386182122414217587339",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x756c2bf01adeb84441567e44b776dd23717c5f63977d6e8229fcdc6f1736bb73",
+    "reason": "settles 2026-12-24, more than 2 days out"
   }
 ]
