@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x751b080de730c23bcaf7f30947f99c25693e4e71e4c5b5a67bf2531c6b8045a5:853166364279096934395719535452795641619536574981623724322587385922903343104:BUY",
-    "time": 1797814197603,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Warriors vs. Bucks: O/U 235.5",
-    "slug": "nba-gsw-mil-2026-12-20-total-235pt5",
-    "outcome": "Over",
-    "asset": "853166364279096934395719535452795641619536574981623724322587385922903343104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x751b080de730c23bcaf7f30947f99c25693e4e71e4c5b5a67bf2531c6b8045a5",
-    "reason": "not enough cash ($0.01) for $4.98"
-  },
-  {
     "id": "0xa69f09441dedcb26544069752136d0e5880d21e6444dd7aa60757cf60e782a86:853166364279096934395719535452795641619536574981623724322587385922903343104:BUY",
     "time": 1797814197607,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x99d746181285904e0ee6756b2416abb7931be5b3300c364ac9589366f15c33ae",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0xe8c07e0eeaac5cc93c10903220380d9fd258b34288e162d3e562e59eab077b9d:24698434794058782690589756181909892133645951440823601881848419308969690308128:BUY",
+    "time": 1797817349179,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in NYC be less than $445,000 on December 31?",
+    "slug": "will-the-median-home-value-in-nyc-be-less-than-445000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "24698434794058782690589756181909892133645951440823601881848419308969690308128",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe8c07e0eeaac5cc93c10903220380d9fd258b34288e162d3e562e59eab077b9d",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
