@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 05:26:54 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 05:27:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $73.42 | **-$91.58** | $1.00 | -$83.29 | 12 | 10 / 9 |
+| $73.40 | **-$91.60** | $1.00 | -$83.29 | 12 | 10 / 9 |
 
 ## Open bets
 
@@ -21,7 +21,7 @@ _Updated Mon, 21 Dec 2026 05:26:54 GMT · paper money only_
 | Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $4.12 | 0x6ac5bb06 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.86 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.79 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.78 | xtxpleasecallme |
 
 ## Latest trades
 
