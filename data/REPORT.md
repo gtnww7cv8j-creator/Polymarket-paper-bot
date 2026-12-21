@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 06:03:59 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 06:05:00 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $78.74 | **-$86.26** | $0.39 | -$90.49 | 12 | 11 / 10 |
+| $80.52 | **-$84.48** | $0.39 | -$90.49 | 12 | 11 / 10 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.32 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $24.33 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $27.25 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.19 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.46 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.76 | xtxpleasecallme |
+| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $1.48 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.64 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
 | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 | $1.78 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.88 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.84 | xtxpleasecallme |
 
 ## Latest trades
 
