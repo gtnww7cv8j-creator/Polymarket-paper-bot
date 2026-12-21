@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4a4fe7a088a10f644b1e4b4d50abaa6e503fe5593ea682a583f0415eae705463:98176280345277564586932106133064917460230271027295381946223092110193307496556:BUY",
-    "time": 1797832909887,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Bank of Korea increase the base rate by 25 bps at the February meeting?",
-    "slug": "will-the-bank-of-korea-increase-the-base-rate-by-25-bps-at-the-february-2027-meeting",
-    "outcome": "No",
-    "asset": "98176280345277564586932106133064917460230271027295381946223092110193307496556",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a4fe7a088a10f644b1e4b4d50abaa6e503fe5593ea682a583f0415eae705463",
-    "reason": "settles 2027-02-25, more than 2 days out"
-  },
-  {
     "id": "0x1a6c7d5a416dc80696d682c02bc5ed53f22ce0a5bed134aecf681faba3122e5d:68981444222265260402582116962631196181704134238616582049357731706167162041165:BUY",
     "time": 1797833043385,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x70bdc4b59a30a212ed22d93e6015f3c4387cb23cf32101f256f09e0d64c1be60",
     "reason": "not enough cash ($0.39) for $5"
+  },
+  {
+    "id": "0x0e39ed8ff28bd18e9b79cd3746b2708ebe54ca3856f0de388c6d94966bd75d1a:565316593449998738498471879970902162957704935008601046065765899109002117120:BUY",
+    "time": 1797848156207,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 24+ ships transit the Strait of Hormuz week of December 14?",
+    "slug": "will-24-ships-transit-the-strait-of-hormuz-week-of-december-14",
+    "outcome": "Yes",
+    "asset": "565316593449998738498471879970902162957704935008601046065765899109002117120",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0e39ed8ff28bd18e9b79cd3746b2708ebe54ca3856f0de388c6d94966bd75d1a",
+    "reason": "not enough cash ($0.39) for $8.11"
   }
 ]
