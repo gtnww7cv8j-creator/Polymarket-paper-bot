@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xc9a85a534b9347070919051b36fdbac15bdfb769d71460567fc790d7b1657bdd:477973341169040697669102931293226041908595216718451468485065224470990422017:BUY",
-    "time": 1797824048246,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 180+ ships transit the Bab el-Mandeb Strait week of December 14?",
-    "slug": "will-180-ships-transit-the-bab-el-mandeb-strait-week-of-december-14",
-    "outcome": "No",
-    "asset": "477973341169040697669102931293226041908595216718451468485065224470990422017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc9a85a534b9347070919051b36fdbac15bdfb769d71460567fc790d7b1657bdd",
-    "reason": "not enough cash ($0.41) for $5.78"
-  },
-  {
     "id": "0xc5caf80880c66ebcb5c5f675401b7628cb7a6879b06271f1abd30517975a40c5:21527446005162722668702146847806837944786417986794925592709069062391666573103:BUY",
     "time": 1797824048276,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xbdea4673ab0dbdee5682c5b55d73a64f2ab700b3269689837a646c562ddd78e2",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x3fa6e56a26587d5316fc455fba46ae98ba3118a1096292d14cb1b9cc2eeebd9e:26982065803903800033457341583586452059225174765951597079232073980980850955660:BUY",
+    "time": 1797837508601,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+    "slug": "will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party",
+    "outcome": "Yes",
+    "asset": "26982065803903800033457341583586452059225174765951597079232073980980850955660",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3fa6e56a26587d5316fc455fba46ae98ba3118a1096292d14cb1b9cc2eeebd9e",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
