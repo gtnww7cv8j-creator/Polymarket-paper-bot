@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2cb762717c42de267794a7b5a9876939f59d4bbd6fa2c526b8aa17746ef006d8:1093386628953904600208537856824154539959363763366618550953937070417539760384:BUY",
-    "time": 1797850007183,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will December 2026 Core CPI MoM be 0.1%?",
-    "slug": "will-december-2026-core-cpi-mom-be-0pt1",
-    "outcome": "Yes",
-    "asset": "1093386628953904600208537856824154539959363763366618550953937070417539760384",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2cb762717c42de267794a7b5a9876939f59d4bbd6fa2c526b8aa17746ef006d8",
-    "reason": "settles 2027-01-13, more than 2 days out"
-  },
-  {
     "id": "0xa03ead2e1f8bb77d65f4985c3748283be0a7e7b0f558085fc6506147261764e6:899439129629285281333809123130756675415094904685751226365404965292505825280:BUY",
     "time": 1797850041850,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x8a5f41afe171e3f1ce14f422067a988f4c9885ac760035d47e9bdd06d4f67fde",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4d7b19acc32e32c80d49dc883005828c536cc928ba974578e45aba2682d49fe9:709573361230517555477266149759258938467652292122889913289580892254034198529:BUY",
+    "time": 1797861419599,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Pacers vs. Lakers: 1H Moneyline",
+    "slug": "nba-ind-lal-2026-12-21-1h-moneyline",
+    "outcome": "Lakers",
+    "asset": "709573361230517555477266149759258938467652292122889913289580892254034198529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4d7b19acc32e32c80d49dc883005828c536cc928ba974578e45aba2682d49fe9",
+    "reason": "not enough cash ($0.39) for $8.39"
   }
 ]
