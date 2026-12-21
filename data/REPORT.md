@@ -1,21 +1,19 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 01:57:40 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 01:58:42 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $83.97 | **-$81.03** | $34.16 | -$94.68 | 9 | 8 / 8 |
+| $84.38 | **-$80.62** | $34.14 | -$93.94 | 7 | 9 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $32.11 | xtxpleasecallme |
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $6.86 | $6.91 | xtxpleasecallme |
-| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.46 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $32.60 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $10.73 | $10.73 | xtxpleasecallme |
+| Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.44 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
-| Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $3.84 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $0.00 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.02 | xtxpleasecallme |
@@ -24,6 +22,9 @@ _Updated Mon, 21 Dec 2026 01:57:40 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 01:58 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.87 |  | trader bet $2 vs usual $2 (0.8x) |
+| 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 239.5 | Over | $0.00 | -$1.11 | market resolved: lost |
+| 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 237.5 | Under | $3.85 | $1.85 | market resolved: won |
 | 12-21 01:53 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
 | 12-21 01:52 | BUY | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 |  | trader bet $0 vs usual $2 (0.2x) |
 | 12-21 01:49 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.31 |  | trader bet $2 vs usual $3 (0.7x) |
@@ -61,6 +62,3 @@ _Updated Mon, 21 Dec 2026 01:57:40 GMT · paper money only_
 | 12-20 01:56 | BUY | Spread: Bears (-1.5) | Bears | $5.00 |  | trader bet $43 vs usual $43 (1.0x) |
 | 12-20 01:54 | BUY | Bears vs. Bills | Bears | $25.00 |  | trader bet $50665 vs usual $539 (94.0x) |
 | 12-20 01:54 | BUY | Bears vs. Bills | Bears | $25.00 |  | trader bet $78903 vs usual $539 (146.4x) |
-| 12-20 01:51 | SETTLED | Lamar Cardinals vs. Texas A&M-Corpus Christi Islanders: O/U 151.5 | Over | $3.27 | $1.08 | market resolved: won |
-| 12-20 01:45 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $1.00 |  | trader bet $1 vs usual $5 (0.2x) |
-| 12-20 01:43 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.25 |  | trader bet $3 vs usual $4 (0.8x) |
