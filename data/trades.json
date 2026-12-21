@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0xd2b21b6d7b2e6f2fd67c51ac04f135ab2b38af38229d9a14264bdd94aeece721:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
-    "time": 1797827927828,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Pacers vs. Clippers",
-    "slug": "nba-ind-lac-2026-12-20",
-    "outcome": "Clippers",
-    "asset": "867723859006581699770820094813981298413251670332241146592883579986609438721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd2b21b6d7b2e6f2fd67c51ac04f135ab2b38af38229d9a14264bdd94aeece721",
-    "reason": "not enough cash ($1.00) for $1"
-  },
-  {
     "id": "0x6332b34309387605896bd4a6cfd8efa7490703c5f455fb5d299abe6f199b1dd4:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
     "time": 1797827927833,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x27ae8d196c19721f6187a34a5943b53ae5234473faf72823792fe41601d475e2",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
+    "time": 1797842359766,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
+    "outcome": "Yes",
+    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388675840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb",
+    "reason": "not enough cash ($0.39) for $1"
   }
 ]
