@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xa21c23ec95264954accc8d45359159157512f5eb82b324d2af0d530cd087570f:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
-    "time": 1797814646562,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Vikings",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa21c23ec95264954accc8d45359159157512f5eb82b324d2af0d530cd087570f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xab4e26aa05bb3d2db7a6f2ff171db911f317e88a8dfbad7bbc780cb177e4182a:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814646567,
     "status": "SKIPPED",
@@ -6964,5 +6946,23 @@
     "pnl": null,
     "sourceTx": "0x1f5880202608b46915723b565d3e08f510626ac52e9f345d45f1de669ffbce63",
     "reason": "trader bet $2 vs usual $2 (0.7x)"
+  },
+  {
+    "id": "0x556fb18e52b2594e12741353432a39dcd38fc9989469b3c50fbc7f4b94e68794:107228401968223794128501685873493208039643302250437924071255299817740507111147:BUY",
+    "time": 1797818971248,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Pittsburgh Steelers win the 2026 AFC North?",
+    "slug": "will-pittsburgh-steelers-win-the-2026-afc-north",
+    "outcome": "No",
+    "asset": "107228401968223794128501685873493208039643302250437924071255299817740507111147",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x556fb18e52b2594e12741353432a39dcd38fc9989469b3c50fbc7f4b94e68794",
+    "reason": "settles 2027-01-18, more than 2 days out"
   }
 ]
