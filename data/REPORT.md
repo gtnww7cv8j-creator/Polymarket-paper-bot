@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:09:28 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:10:29 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $116.70 | **-$48.30** | $18.10 | -$80.16 | 12 | 12 / 12 |
+| $116.61 | **-$48.39** | $14.97 | -$80.16 | 13 | 12 / 12 |
 
 ## Open bets
 
@@ -15,6 +15,7 @@ _Updated Mon, 21 Dec 2026 21:09:28 GMT · paper money only_
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.86 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.86 | xtxpleasecallme |
@@ -27,6 +28,7 @@ _Updated Mon, 21 Dec 2026 21:09:28 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 21:09 | BUY | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 |  | trader bet $4 vs usual $6 (0.6x) |
 | 12-21 21:08 | BUY | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 |  | trader bet $10720 vs usual $18 (581.5x) |
 | 12-21 21:08 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 |  | trader bet $6 vs usual $6 (1.0x) |
 | 12-21 21:07 | BUY | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 |  | trader bet $0 vs usual $4 (0.0x) |
@@ -66,4 +68,3 @@ _Updated Mon, 21 Dec 2026 21:09:28 GMT · paper money only_
 | 12-20 22:58 | SETTLED | Wizards vs. Nets | Nets | $2.52 | $0.52 | market resolved: won |
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $7 vs usual $327 (0.0x) |
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $11 vs usual $327 (0.0x) |
-| 12-20 22:08 | SETTLED | Ravens vs. Steelers: O/U 38.5 | Under | $2.11 | $1.11 | market resolved: won |
