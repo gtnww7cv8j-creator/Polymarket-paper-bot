@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x001e8ef91a8fea50ebc10f6404cde521bc546e39941f96216059ac28cbff46a9:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
-    "time": 1797847210836,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Patriots vs. Chiefs",
-    "slug": "nfl-ne-kc-2026-12-22",
-    "outcome": "Chiefs",
-    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x001e8ef91a8fea50ebc10f6404cde521bc546e39941f96216059ac28cbff46a9",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0xda477a2539353a1ba3fbb9e0c5644749b2880853b0d8473cb050f55d5e3e1675:979220163182478889591402274105895001490712224637486378324257589050803749120:BUY",
     "time": 1797847211443,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x0fa7323c0cb97ebbcc395acfbbc5fe5a17192bfc088ab59aa2a8b6909738b2f9",
     "reason": "not enough cash ($0.39) for $2.19"
+  },
+  {
+    "id": "0x67cc48993ca588b3ad3d1872d0a7d58d0ba429dac5664bb7c31a5dafd6f803a0:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
+    "time": 1797859139335,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Washington Capitals vs. Toronto Maple Leafs",
+    "slug": "nhl-wsh-tor-2026-12-21",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "590802862080013207856427252079495452534960692553735905375140570836676640769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x67cc48993ca588b3ad3d1872d0a7d58d0ba429dac5664bb7c31a5dafd6f803a0",
+    "reason": "not enough cash ($0.39) for $1"
   }
 ]
