@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x078b2842cf8ec354b2d7b2733846c42741e68c92644b4cf8ae05c0b2b0647f9f:968104065152540872806347371783285672975310343975104498943384274806664857856:BUY",
-    "time": 1797816553125,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marine Le Pen win the fifth-most votes in the first round of the 2027 French presidential election?",
-    "slug": "will-marine-le-pen-win-the-fifth-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "968104065152540872806347371783285672975310343975104498943384274806664857856",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x078b2842cf8ec354b2d7b2733846c42741e68c92644b4cf8ae05c0b2b0647f9f",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x4483024cbb232d12ebe4a4fe85d9c59e9a965e79a3224a4281e5962ad7c573c6:968104065152540872806347371783285672975310343975104498943384274806664857088:BUY",
     "time": 1797816553129,
     "status": "SKIPPED",
@@ -7125,5 +7107,23 @@
     "pnl": null,
     "sourceTx": "0x984779281d6eebe66f87ab4678acfce137710d26e5aae39f204b364125a6e873",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0xd8da070bb61f9514361a437352b8dd0cae0c3bf940ddfdb61341891a2014b6e0:773100745389192865794508231842269915510857152749030971644183283708622536705:BUY",
+    "time": 1797827726176,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Minneapolis, MN by December 31, 2027?",
+    "slug": "will-waymo-launch-in-minneapolis-mn-by-december-31-2027",
+    "outcome": "No",
+    "asset": "773100745389192865794508231842269915510857152749030971644183283708622536705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd8da070bb61f9514361a437352b8dd0cae0c3bf940ddfdb61341891a2014b6e0",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
