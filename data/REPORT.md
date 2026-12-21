@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 22:57:50 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 22:58:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $159.78 | **-$5.22** | $0.62 | -$79.49 | 15 | 20 / 12 |
+| $159.89 | **-$5.11** | $0.62 | -$79.49 | 15 | 20 / 12 |
 
 ## Open bets
 
@@ -12,11 +12,11 @@ _Updated Mon, 21 Dec 2026 22:57:50 GMT · paper money only_
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $96.97 | xtxpleasecallme |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.67 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.16 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.06 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $10.90 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.12 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.19 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.18 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $0.01 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $0.01 | xtxpleasecallme |
