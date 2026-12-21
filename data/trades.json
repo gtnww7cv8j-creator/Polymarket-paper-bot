@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x70bdc4b59a30a212ed22d93e6015f3c4387cb23cf32101f256f09e0d64c1be60:805752973800418109754959929817422373659432389113426335176071569114621018113:BUY",
-    "time": 1797848121383,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Universitatea Craiova CS vs. ASC Oțelul Galați: Both Teams to Score",
-    "slug": "rou1-ucc-aog-2026-12-21-btts",
-    "outcome": "No",
-    "asset": "805752973800418109754959929817422373659432389113426335176071569114621018113",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x70bdc4b59a30a212ed22d93e6015f3c4387cb23cf32101f256f09e0d64c1be60",
-    "reason": "not enough cash ($0.39) for $5"
-  },
-  {
     "id": "0x0e39ed8ff28bd18e9b79cd3746b2708ebe54ca3856f0de388c6d94966bd75d1a:565316593449998738498471879970902162957704935008601046065765899109002117120:BUY",
     "time": 1797848156207,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xa3f79e336274c09c1f2a4daad1bc504429d5f8ff2f01ac5520607ef6cf259b24",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xc0da63f71759ef59413249be62e843cecdd4d656c47eeb9738805abfcc6847bc:528825712288361958902488068873634211886594175795165297613476996447576522752:BUY",
+    "time": 1797860328620,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic (ANT) Q1 revenue be above $25B?",
+    "slug": "will-anthropic-ant-q1-revenue-be-above-25b",
+    "outcome": "Yes",
+    "asset": "528825712288361958902488068873634211886594175795165297613476996447576522752",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc0da63f71759ef59413249be62e843cecdd4d656c47eeb9738805abfcc6847bc",
+    "reason": "settles 2027-05-14, more than 2 days out"
   }
 ]
