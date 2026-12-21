@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb84eb24c689719cad03b682191f2de07b45cac302054f57a897140a9cdf5301c:667032027569507696340214294602340194878343997512005662538805722941728227328:BUY",
-    "time": 1797853114980,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Safa vs. Qarabag FK: O/U 2.5",
-    "slug": "aze1-saf-qar-2026-12-21-total-2pt5",
-    "outcome": "Over",
-    "asset": "667032027569507696340214294602340194878343997512005662538805722941728227328",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb84eb24c689719cad03b682191f2de07b45cac302054f57a897140a9cdf5301c",
-    "reason": "not enough cash ($0.39) for $7.87"
-  },
-  {
     "id": "0x6074cce4389664cd0e695fd14b0f7b94c70e11a5c12fc13c9bd747b6fba658b0:972792493146699442487371405818227500927048553674222202381281272930844541440:BUY",
     "time": 1797853184482,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x00b3d6fdaf6451835afbf7ae3ba6e31ac4edf18868dd7e7d701954ca30e3a8eb",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x70d796e9d68b92fa445046406041f2e915f888117508d76c4857812deca02c3a:510581801425225225785260369244394689759139634456909073388993046498353610753:BUY",
+    "time": 1797863517474,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Washington (-9.5)",
+    "slug": "cfb-arzst-wash-2026-12-22-spread-home-9pt5",
+    "outcome": "Arizona State",
+    "asset": "510581801425225225785260369244394689759139634456909073388993046498353610753",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x70d796e9d68b92fa445046406041f2e915f888117508d76c4857812deca02c3a",
+    "reason": "not enough cash ($0.39) for $2.47"
   }
 ]
