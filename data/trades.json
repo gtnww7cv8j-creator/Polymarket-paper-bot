@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xbaeebe4b101bbfb0165b40e328b61d4c5ece03674ee8c5de9233429b2b174265:42388848369802840584856844962284116700712561249657933751539481632094448755289:BUY",
-    "time": 1797815306943,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Claude Opus (5.6+) released by December 24, 2026?",
-    "slug": "next-claude-opus-released-by-december-24-2026",
-    "outcome": "No",
-    "asset": "42388848369802840584856844962284116700712561249657933751539481632094448755289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbaeebe4b101bbfb0165b40e328b61d4c5ece03674ee8c5de9233429b2b174265",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0xf66463a4e5d83b195c6d59eb07acafc1f75cccd53313994a67fb7fe457fa0bb6:518321528127807583553815738105070446233320037731409067614181020121132171265:BUY",
     "time": 1797815306947,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x2fde31885c0edb5d8adc88beba2f5a9a66bd4162484d0bf115a7e5a360cf9744",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x92afb697162ce7652a44b11ed26837ed6db4c9015cd212750ac231d29e270d36:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
+    "time": 1797823776546,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Claude Opus (5.6+) released by December 21, 2026?",
+    "slug": "next-claude-opus-released-by-december-21-2026",
+    "outcome": "Yes",
+    "asset": "94355286248909293051399009113315228391686951831832441798518695774966937819889",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92afb697162ce7652a44b11ed26837ed6db4c9015cd212750ac231d29e270d36",
+    "reason": "not enough cash ($0.41) for $3.15"
   }
 ]
