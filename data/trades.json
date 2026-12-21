@@ -1691,24 +1691,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xaddae1480589d27773a8e1c4c18e5abc6b1830404f648a71262274078286c051:1303601261053955234486980030352813831123112129914146808437711828467314589952:BUY",
-    "time": 1797827559652,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will MrBeast Gaming's next video get between 35 and 40 million views in week 1?",
-    "slug": "will-mrbeast-gamings-next-video-get-between-35-and-40-million-views-in-week-1-20261218",
-    "outcome": "Yes",
-    "asset": "1303601261053955234486980030352813831123112129914146808437711828467314589952",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaddae1480589d27773a8e1c4c18e5abc6b1830404f648a71262274078286c051",
-    "reason": "settles 2026-12-29, more than 2 days out"
-  },
-  {
     "id": "0x6313caacfd9dc42b8092618db0f25dbcc4f7dc4d764fb2cae84d489560e81ab7:501770051138955965690091599161691810874746230803733434343258327147805147137:BUY",
     "time": 1797827559786,
     "status": "FILLED",
@@ -7284,6 +7266,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x132267ddfe509be85d5e33ed0c1da93c5cb53e9cc4ebcedbba4104e84dafb93b",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7c157ed866da45888c02564ea6f2c6e46760a6b76270f43595fee6ce8b731924:48984150134030983887701883728445942697450441772371074418852045411052045374879:BUY",
+    "time": 1797842045886,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will a coin launched in 2026 end the year above $20B FDV?",
+    "slug": "will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398",
+    "outcome": "No",
+    "asset": "48984150134030983887701883728445942697450441772371074418852045411052045374879",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c157ed866da45888c02564ea6f2c6e46760a6b76270f43595fee6ce8b731924",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
