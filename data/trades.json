@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x5e36aec638a37d9f7683a24fa4a524d02bac8033df0f5d2e7aec32612c7f00e5:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815306282,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5e36aec638a37d9f7683a24fa4a524d02bac8033df0f5d2e7aec32612c7f00e5",
-    "reason": "not enough cash ($0.01) for $1.54"
-  },
-  {
     "id": "0x726ef59963dc2a8c6e3d069a9a7ffa4a398b45000245dbc8589ce75250ba7f4d:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815306285,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x396f0770bb7a72f7791b6fee6b02cbf2c37d8121d7c02738a4180263fde36a58",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xd776f2f3a824117b7d75e0f1a72986b83aa1f4f555b793d55a9a4edfeaa80b68:567501761043031434327015090337215480715860843101976559538294950294875799552:BUY",
+    "time": 1797823309127,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "FC Famalicão vs. FC Porto: O/U 0.5",
+    "slug": "por-fam-por-2026-12-21-total-0pt5",
+    "outcome": "Over",
+    "asset": "567501761043031434327015090337215480715860843101976559538294950294875799552",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd776f2f3a824117b7d75e0f1a72986b83aa1f4f555b793d55a9a4edfeaa80b68",
+    "reason": "not enough cash ($0.41) for $9.35"
   }
 ]
