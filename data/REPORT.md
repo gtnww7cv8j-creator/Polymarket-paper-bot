@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 00:53:48 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 00:54:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $75.10 | **-$89.90** | $0.01 | -$111.69 | 8 | 7 / 8 |
+| $73.99 | **-$91.01** | $0.01 | -$111.69 | 8 | 7 / 8 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Heat (-10.5) | Heat | $25.00 | $33.82 | xtxpleasecallme |
+| Spread: Heat (-10.5) | Heat | $25.00 | $32.56 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $31.14 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.50 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $1.72 | xtxpleasecallme |
-| Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $1.75 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $1.11 | Robloxlegend2008 |
+| Jazz vs. Cavaliers: O/U 237.5 | Under | $2.00 | $2.06 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $0.95 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.03 | xtxpleasecallme |
 
