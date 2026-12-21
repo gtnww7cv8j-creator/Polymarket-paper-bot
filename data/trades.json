@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x28e92db8c15834a177f303a3b5b8058b7e19c6efeea5243a241735318f31edd0:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815410844,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x28e92db8c15834a177f303a3b5b8058b7e19c6efeea5243a241735318f31edd0",
-    "reason": "not enough cash ($0.01) for $1.52"
-  },
-  {
     "id": "0xb42c146f47c531a9810791f829451277f7907cfba7aa720e118ff0d6061d5f70:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815410849,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xbb5bbea76332f12daa4ff028d370b091e3483d754338c02fd7baa22a84e54174",
     "reason": "not enough cash ($0.41) for $9.84"
+  },
+  {
+    "id": "0x74d23ce33669a8079f1b9f3b166c7dbaaf85750194a452f100b6fc571bdc3530:1655115646154503887957466609598443586364187977980001209550178721601943502849:BUY",
+    "time": 1797824816723,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "W15 Antalya: Yaroslava Sribna vs Natalie Tsomaia AND M15 Bali: Ryotaro Taguchi vs Niklas Grunewald AND M15 Bali: Azuma Visaya vs Denis Vishenchuk Vishenko AND W15 Antalya: Ginevra De Angelis vs Ulyana Romanova AND M15 Antalya: Alexander Gschiel vs Samuele Tondelli AND M15 Antalya: Jannik Soetebier vs GIAMPAOLO PESCUCCI",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1655115646154503887957466609598443586364187977980001209550178721601943502849",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x74d23ce33669a8079f1b9f3b166c7dbaaf85750194a452f100b6fc571bdc3530",
+    "reason": "no settle date"
   }
 ]
