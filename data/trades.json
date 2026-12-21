@@ -2064,24 +2064,6 @@
     "reason": "trader bet $3 vs usual $156 (0.0x)"
   },
   {
-    "id": "0x69b14c762f98ff09ef5e5d35e181448bd0276c0b18a2aa1fd2476e4915c6934c:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
-    "time": 1797889070949,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
-    "slug": "epl-che-ast-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "687233474737081715581853403567423919559874936402299510981163627261814898689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x69b14c762f98ff09ef5e5d35e181448bd0276c0b18a2aa1fd2476e4915c6934c",
-    "reason": "not enough cash ($0.28) for $1.12"
-  },
-  {
     "id": "0x0c6dd6696d81c7965f6b5a84d47df6de3c469cc447e8adbe29ebf0f7368758f1:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
     "time": 1797889070955,
     "status": "SKIPPED",
@@ -7821,6 +7803,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x297dcd12675a77e1f8e46c75cebf287bedc153c7457b5294291a7936e5dd987f",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x595fbabcb26c13372a4bb36d43ec8bcfb005d715ce371d55e99f69943c0377e2:881704190074679639513035902497870136197217636679174491723277037676307415040:SELL",
+    "time": 1797890554382,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+    "title": "Bitcoin Up or Down - December 21, 5:00PM-5:05PM ET",
+    "slug": "btc-updown-5m-1797890400",
+    "outcome": "Up",
+    "asset": "881704190074679639513035902497870136197217636679174491723277037676307415040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x595fbabcb26c13372a4bb36d43ec8bcfb005d715ce371d55e99f69943c0377e2",
     "reason": "no matching position to sell"
   }
 ]
