@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x5202b8672b8c521dc899602d42a2d0ceed20dd02c1742d7ac74b41afa8c6c3b9:1237642317791880549541914921550339306389827901797441799676810567661154994944:BUY",
-    "time": 1797829666679,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ghali win the Sanremo 2027 Cover Night?",
-    "slug": "will-ghali-win-the-sanremo-2027-cover-night",
-    "outcome": "Yes",
-    "asset": "1237642317791880549541914921550339306389827901797441799676810567661154994944",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5202b8672b8c521dc899602d42a2d0ceed20dd02c1742d7ac74b41afa8c6c3b9",
-    "reason": "settles 2027-02-19, more than 2 days out"
-  },
-  {
     "id": "0xf8c95e0c974ef0499b41ff783150cf932cf4afa4d102cf27b9437868ceafe366:34166537544584980835945387048987899679455576969076155852420765507546755821151:BUY",
     "time": 1797829700291,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x46fd913756e6517b9492a599f85f04b181497f3aa083fe2b896d9c8f27231a20",
     "reason": "not enough cash ($0.39) for $2.28"
+  },
+  {
+    "id": "0x20cd19dd2df0fa7af257a23763d8ed42822da16f5e4448019fd81275122ef68f:1051831794099681891775782931218741168541275250261848158344054726994367087104:BUY",
+    "time": 1797844416952,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.8% and -0.6%?",
+    "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt8-and-negative-0pt6",
+    "outcome": "Yes",
+    "asset": "1051831794099681891775782931218741168541275250261848158344054726994367087104",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x20cd19dd2df0fa7af257a23763d8ed42822da16f5e4448019fd81275122ef68f",
+    "reason": "settles 2027-03-02, more than 2 days out"
   }
 ]
