@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2f7626ba85400ce1961354898dc73f00d403eec2c8719e083f2e9fbcc3d1e46c:57542065893072061480406985779987122416172018028067191692434583942155290701949:BUY",
-    "time": 1797871666889,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tucker Carlson announce a presidential run before 2028?",
-    "slug": "will-tucker-carlson-announce-a-presidential-run-before-2028-20260803143241666",
-    "outcome": "No",
-    "asset": "57542065893072061480406985779987122416172018028067191692434583942155290701949",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2f7626ba85400ce1961354898dc73f00d403eec2c8719e083f2e9fbcc3d1e46c",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x7f2154fe63183444a0c188c9b8ae52edb5993c6860b7743ce4d2f74f729d029d:838559579457027381949481228867461836838507075986540403607077248271260844032:BUY",
     "time": 1797871666894,
     "status": "SKIPPED",
@@ -7318,6 +7300,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x17c65456878df5542532636da0d503547a7b9c2d0e9bfb1958c9f771eecddaba",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd0dbb2ecf2c414b187c29c62344c3ce6e6589379819bfa0ff05c117c6b02a670:674217801302928228955377658172650101401823440847453895158680470170919501825:SELL",
+    "time": 1797877434574,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
+    "traderName": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
+    "title": "Bitcoin Up or Down - December 21, 1:20PM-1:25PM ET",
+    "slug": "btc-updown-5m-1797877200",
+    "outcome": "Down",
+    "asset": "674217801302928228955377658172650101401823440847453895158680470170919501825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd0dbb2ecf2c414b187c29c62344c3ce6e6589379819bfa0ff05c117c6b02a670",
     "reason": "no matching position to sell"
   }
 ]
