@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x6332b34309387605896bd4a6cfd8efa7490703c5f455fb5d299abe6f199b1dd4:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
-    "time": 1797827927833,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Pacers vs. Clippers",
-    "slug": "nba-ind-lac-2026-12-20",
-    "outcome": "Clippers",
-    "asset": "867723859006581699770820094813981298413251670332241146592883579986609438721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6332b34309387605896bd4a6cfd8efa7490703c5f455fb5d299abe6f199b1dd4",
-    "reason": "not enough cash ($1.00) for $1"
-  },
-  {
     "id": "0x17783a795be068bda172421f1cb461648556ddea8da75063ecbaedf4ff618ab6:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
     "time": 1797827927839,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb",
     "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0xeeccfa9b1c5dd9f16343a1ed052b896a0143445f294f1c1a59e691b59b3adc01:107101976316282638521518111879007768156008442567318752364790740975814461379085:BUY",
+    "time": 1797842464060,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest score achieved on Humanity’s Last Exam in 2026 be 90% or higher?",
+    "slug": "will-the-highest-score-achieved-on-humanitys-last-exam-in-2026-be-90-or-higher-20260723190142929",
+    "outcome": "No",
+    "asset": "107101976316282638521518111879007768156008442567318752364790740975814461379085",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeeccfa9b1c5dd9f16343a1ed052b896a0143445f294f1c1a59e691b59b3adc01",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
