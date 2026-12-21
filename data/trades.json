@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
-    "time": 1797842359766,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?",
-    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
-    "outcome": "Yes",
-    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388675840",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0xeeccfa9b1c5dd9f16343a1ed052b896a0143445f294f1c1a59e691b59b3adc01:107101976316282638521518111879007768156008442567318752364790740975814461379085:BUY",
     "time": 1797842464060,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xb2699bf6a9e276798ce3d6f4bb7efcffea78b249ae5f452e34ba3fe7764fb8b4",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x6760f3d25c7664b6b681d894d1ac5a61022ae7c3a706ed7496e002ccf111a84e:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
+    "time": 1797854958715,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 18, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6760f3d25c7664b6b681d894d1ac5a61022ae7c3a706ed7496e002ccf111a84e",
+    "reason": "not enough cash ($0.39) for $5.59"
   }
 ]
