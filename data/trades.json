@@ -1870,24 +1870,6 @@
     "reason": "trader bet $3 vs usual $9 (0.4x)"
   },
   {
-    "id": "0x36bb8ade04614b477d88f42091c88f23ad714395aa9213570aa9303de4e14c46:34239394021326037283012949208790466330925114288058050753618205309710867582168:BUY",
-    "time": 1797832676237,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-    "outcome": "Yes",
-    "asset": "34239394021326037283012949208790466330925114288058050753618205309710867582168",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x36bb8ade04614b477d88f42091c88f23ad714395aa9213570aa9303de4e14c46",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4aed4d28497e6873443a5af9c3b915cdfd96d288ece5f3ddb1b5530d63c7b583:34239394021326037283012949208790466330925114288058050753618205309710867582168:BUY",
     "time": 1797832676244,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x5d4f1d977a62c547d0da6e1b6e4f107013ae0bda214ab4faa2f0366622ae18f3",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7ad63fdc2af4c45545a445443e333876148e759344d92e8fbb4651fe1bb510ee:805752973800418109754959929817422373659432389113426335176071569114621018113:BUY",
+    "time": 1797847736732,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Universitatea Craiova CS vs. ASC Oțelul Galați: Both Teams to Score",
+    "slug": "rou1-ucc-aog-2026-12-21-btts",
+    "outcome": "No",
+    "asset": "805752973800418109754959929817422373659432389113426335176071569114621018113",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7ad63fdc2af4c45545a445443e333876148e759344d92e8fbb4651fe1bb510ee",
+    "reason": "not enough cash ($0.39) for $7.95"
   }
 ]
