@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xdc1339f1fbd035b17c49f3fabe87c5bbf4e3e9d1d7f52211daee5a6a5e99d3f4:996350276649542654506973469580737102266718798757317692971219193674913023488:BUY",
-    "time": 1797883738791,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Seattle be between 38°F and 39°F on December 22?",
-    "slug": "highest-temperature-in-seattle-on-december-22-2026-38f-39f",
-    "outcome": "Yes",
-    "asset": "996350276649542654506973469580737102266718798757317692971219193674913023488",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdc1339f1fbd035b17c49f3fabe87c5bbf4e3e9d1d7f52211daee5a6a5e99d3f4",
-    "reason": "not enough cash ($0.39) for $3.64"
-  },
-  {
     "id": "0x2ce03ab6e78d7eddf91132bfdb5698d5425255b950d9014c567e3b85845eab49:996350276649542654506973469580737102266718798757317692971219193674913023488:BUY",
     "time": 1797883738798,
     "status": "SKIPPED",
@@ -7426,5 +7408,23 @@
     "pnl": null,
     "sourceTx": "0xe4297ec3f49caa0ffa7da833d9c30efa0066bb99678cd5e5bb795d8a570b9f03",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x0b767cc74d7ece6c71a3d9830cc0dc13e1e82035d9a333807b9f9acc55fe880d:4256522825362342543371063476142552403196115291421054264104177360117497890955:BUY",
+    "time": 1797888081860,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Claude 6 released by June 30, 2027?",
+    "slug": "claude-6-released-by-june-30-2027",
+    "outcome": "No",
+    "asset": "4256522825362342543371063476142552403196115291421054264104177360117497890955",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b767cc74d7ece6c71a3d9830cc0dc13e1e82035d9a333807b9f9acc55fe880d",
+    "reason": "settles 2027-06-30, more than 2 days out"
   }
 ]
