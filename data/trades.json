@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xe1d50c33406c6632281fac1fada01e7d338ab7266f447c9a60f85f35a2d93538:30802855756297297813578744893726093712307617071301513407662078900633014071772:BUY",
-    "time": 1797825484149,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in June 2027 be above $8.00?",
-    "slug": "h200-average-rental-price-in-june-2027-above-8pt00",
-    "outcome": "No",
-    "asset": "30802855756297297813578744893726093712307617071301513407662078900633014071772",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe1d50c33406c6632281fac1fada01e7d338ab7266f447c9a60f85f35a2d93538",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xbc02f154ed9b7b3d065a5ad49d66183bd5a5d1601ee314acb4b06b839d4569bc:30802855756297297813578744893726093712307617071301513407662078900633014071772:BUY",
     "time": 1797825484155,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xfe37758ddf32222587ca6e3c8d4d299e251df8f4523372c752fe688c737ec57a",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xb301442458f9691f2fea928a3b3c409c5174b16c53884c635111e7f983f588f7:924096075114990859426103487739402164315734955279922039946337759574274081280:BUY",
+    "time": 1797838576520,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be 8 earthquakes of 5.5 or above magnitude worldwide?",
+    "slug": "will-there-be-8-earthquakes-of-5pt5-or-above-magnitude-worldwide-december-21-december-27",
+    "outcome": "Yes",
+    "asset": "924096075114990859426103487739402164315734955279922039946337759574274081280",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb301442458f9691f2fea928a3b3c409c5174b16c53884c635111e7f983f588f7",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
