@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xb9841489d8e65b9ba40e419206d53eb16a081d6ae7f92781417c8db1c0b925cd:853166364279096934395719535452795641619536574981623724322587385922903343104:BUY",
-    "time": 1797813678550,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Warriors vs. Bucks: O/U 235.5",
-    "slug": "nba-gsw-mil-2026-12-20-total-235pt5",
-    "outcome": "Over",
-    "asset": "853166364279096934395719535452795641619536574981623724322587385922903343104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb9841489d8e65b9ba40e419206d53eb16a081d6ae7f92781417c8db1c0b925cd",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0xd9e7db73bc8d364772fd3104731d965e6dda0845de17922eb39e406637aadf16:708854338444120929302125306636199269966179365981801268625762715248512466945:BUY",
     "time": 1797813747231,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x39ae4ce37b27c1788b4085eb58ab02e97d1a309e427cf1e6d30528ed855ea5c9",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0xbec2a2d739ef9400c8695c7f30250f9212a63533a07e5a00089d18b7bd629cc3:508933745473330287002877018615109454170116478374100205504217801716525957121:BUY",
+    "time": 1797816380398,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA close above its Jensen-return close by January 29, 2027?",
+    "slug": "will-nvidia-close-above-its-jensen-return-close-by-january-29",
+    "outcome": "No",
+    "asset": "508933745473330287002877018615109454170116478374100205504217801716525957121",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbec2a2d739ef9400c8695c7f30250f9212a63533a07e5a00089d18b7bd629cc3",
+    "reason": "settles 2027-01-30, more than 2 days out"
   }
 ]
