@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:38:20 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:39:21 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $118.26 | **-$46.74** | $0.28 | -$80.16 | 16 | 12 / 12 |
+| $118.17 | **-$46.83** | $0.28 | -$80.16 | 16 | 12 / 12 |
 
 ## Open bets
 
@@ -15,8 +15,8 @@ _Updated Mon, 21 Dec 2026 21:38:20 GMT · paper money only_
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.67 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.70 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.42 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.91 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.13 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.78 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.84 | xtxpleasecallme |
@@ -24,8 +24,8 @@ _Updated Mon, 21 Dec 2026 21:38:20 GMT · paper money only_
 | Patriots vs. Chiefs: O/U 36.5 | Under | $2.04 | $2.04 | VirIntrepidus |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.16 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.11 | xtxpleasecallme |
-| Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $1.00 | $1.13 | skk1ch |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.07 | xtxpleasecallme |
+| Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $1.00 | $1.16 | skk1ch |
 
 ## Latest trades
 
