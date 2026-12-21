@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 05:54:43 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 05:55:45 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $78.03 | **-$86.97** | $0.39 | -$81.17 | 13 | 11 / 9 |
+| $78.01 | **-$86.99** | $0.39 | -$81.17 | 13 | 11 / 9 |
 
 ## Open bets
 
@@ -22,7 +22,7 @@ _Updated Mon, 21 Dec 2026 05:54:43 GMT · paper money only_
 | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 | $1.78 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.86 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.79 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.78 | xtxpleasecallme |
 
 ## Latest trades
 
