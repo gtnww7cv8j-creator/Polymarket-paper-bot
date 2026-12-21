@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x3306589f164c735330a8e37174871698cc219f907df98dc58bacd444100bc46d:682625759533916985223314399140454714649708443788077078739249230224801398784:SELL",
-    "time": 1797878037205,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
-    "traderName": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
-    "title": "Bitcoin Up or Down - December 21, 1:30PM-1:35PM ET",
-    "slug": "btc-updown-5m-1797877800",
-    "outcome": "Up",
-    "asset": "682625759533916985223314399140454714649708443788077078739249230224801398784",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3306589f164c735330a8e37174871698cc219f907df98dc58bacd444100bc46d",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x98e56e836e16fbe2e1f694fe1d1ee086009845e09990b8bb4a2e42a1bfe88737:752632017536091430378495879286973344635131706023293199890958099414603792384:SELL",
     "time": 1797878178182,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xe7215685014596bf3331ad679b616a6e71f1259ddb0c94c2899b2eefaf496191",
     "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0xca6dac559d2de420984bc016b4cc176f6a422be3522caa3d0eb546c030f8eb9d:688841668771661062210421910932171193576861680664695581414685429979058012160:BUY",
+    "time": 1797882551523,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Eastern Kentucky Colonels vs. Air Force Falcons: O/U 167.5",
+    "slug": "cbb-ekent-airf-2026-12-21-total-167pt5",
+    "outcome": "Over",
+    "asset": "688841668771661062210421910932171193576861680664695581414685429979058012160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xca6dac559d2de420984bc016b4cc176f6a422be3522caa3d0eb546c030f8eb9d",
+    "reason": "not enough cash ($0.39) for $2.8"
   }
 ]
