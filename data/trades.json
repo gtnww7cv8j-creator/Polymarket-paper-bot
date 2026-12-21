@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd3baa37f52a7caac238617c497e33cdcf71b440281719e2fbf3f22d35943df2f:109558356727944383741403744422711361382477837633386324196152831543882051397092:BUY",
-    "time": 1797853219335,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Zack Polanski out as Green Party Leader by March 31?",
-    "slug": "zack-polanski-out-as-green-party-leader-by-march-31",
-    "outcome": "Yes",
-    "asset": "109558356727944383741403744422711361382477837633386324196152831543882051397092",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd3baa37f52a7caac238617c497e33cdcf71b440281719e2fbf3f22d35943df2f",
-    "reason": "settles 2027-03-31, more than 2 days out"
-  },
-  {
     "id": "0xe31403f819364eda11625c46dfed65734a2ccbed123adc30f7b921977596873e:1286474509310594914551934069588122668181796270146336335507374736850219434753:BUY",
     "time": 1797853219466,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x77130bfac45cec2314ba21ab9421556be0c455f710bfc3ab93c8cdf401909079",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4adf77ba7515300887f6df4d206ad7ab912f8d6183329f94dd2e25368d39cd38:913660516323141048120074668934506387447570483754894847996657354532305502721:BUY",
+    "time": 1797863660836,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Reserve Bank of New Zealand make no change to the official cash rate at the May meeting?",
+    "slug": "will-the-reserve-bank-of-new-zealand-make-no-change-to-the-official-cash-rate-at-the-may-2027-meeting",
+    "outcome": "No",
+    "asset": "913660516323141048120074668934506387447570483754894847996657354532305502721",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4adf77ba7515300887f6df4d206ad7ab912f8d6183329f94dd2e25368d39cd38",
+    "reason": "settles 2027-05-05, more than 2 days out"
   }
 ]
