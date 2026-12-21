@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x966efb86e5914b01308e2a6513d7cdc521ad64123849b2b2f381b438bbd671cc:16693576880267933712050388318561397344007811001763329960902802186048073148639:BUY",
-    "time": 1797834580477,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
-    "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
-    "outcome": "No",
-    "asset": "16693576880267933712050388318561397344007811001763329960902802186048073148639",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x966efb86e5914b01308e2a6513d7cdc521ad64123849b2b2f381b438bbd671cc",
-    "reason": "settles 2027-01-05, more than 2 days out"
-  },
-  {
     "id": "0x604f990806402195cb4151c0d57bbe8d2cd5ba72d1348fbb1c1c71b0bd5219b4:808541673714306179584691828819361921548374410123494642977770893781000781824:BUY",
     "time": 1797834680542,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xf9cca7e8323a55a16e5b9c9d820ea14248398a386ec24eb83bcfd3f87f7d4d02",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x8e034df94e2f172f493aae03a7c42f76393e1ea37a2d71ea47ad9b54bdfdbbdc:1303402656218343868204147403613490084742094574536156096892842745107882967041:BUY",
+    "time": 1797848750225,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Japan’s November 2026 unemployment rate be ≤2.3%?",
+    "slug": "will-japans-november-2026-unemployment-rate-be-2pt3",
+    "outcome": "No",
+    "asset": "1303402656218343868204147403613490084742094574536156096892842745107882967041",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8e034df94e2f172f493aae03a7c42f76393e1ea37a2d71ea47ad9b54bdfdbbdc",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
