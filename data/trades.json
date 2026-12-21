@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x27ae8d196c19721f6187a34a5943b53ae5234473faf72823792fe41601d475e2:59531468775932911383022966150366413192474221362618345748535383654908488083005:BUY",
-    "time": 1797842290277,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by December 31, 2026?",
-    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "59531468775932911383022966150366413192474221362618345748535383654908488083005",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x27ae8d196c19721f6187a34a5943b53ae5234473faf72823792fe41601d475e2",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xf8a92000be445d4daa32b16ec8a7ab3e8219ff6ba98072b2ff7083a350560aeb:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
     "time": 1797842359766,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x7f03a4eee61fdcbb0cca5ed7bb5ebb8257404ba5341102792cf1ca0f34719f68",
     "reason": "not enough cash ($0.39) for $3"
+  },
+  {
+    "id": "0xb2699bf6a9e276798ce3d6f4bb7efcffea78b249ae5f452e34ba3fe7764fb8b4:579917203427385724355651589924153699859692270388818791878968722045844586496:BUY",
+    "time": 1797854715405,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jimmy Kimmel be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-jimmy-kimmel-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "579917203427385724355651589924153699859692270388818791878968722045844586496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb2699bf6a9e276798ce3d6f4bb7efcffea78b249ae5f452e34ba3fe7764fb8b4",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
