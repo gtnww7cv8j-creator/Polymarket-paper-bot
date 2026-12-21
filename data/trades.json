@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4adf77ba7515300887f6df4d206ad7ab912f8d6183329f94dd2e25368d39cd38:913660516323141048120074668934506387447570483754894847996657354532305502721:BUY",
-    "time": 1797863660836,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Reserve Bank of New Zealand make no change to the official cash rate at the May meeting?",
-    "slug": "will-the-reserve-bank-of-new-zealand-make-no-change-to-the-official-cash-rate-at-the-may-2027-meeting",
-    "outcome": "No",
-    "asset": "913660516323141048120074668934506387447570483754894847996657354532305502721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4adf77ba7515300887f6df4d206ad7ab912f8d6183329f94dd2e25368d39cd38",
-    "reason": "settles 2027-05-05, more than 2 days out"
-  },
-  {
     "id": "0x60351c0c31d67fd4f91d1e7f79a7e3696711b4db318ec5c632b9ffd97fe27a82:1123621014865155575962698643751014141688751622429588472850392457273810092032:BUY",
     "time": 1797863731598,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xb85f4e5d46099287383a2e77ec1fe459d58115125e77e75dc95fc22b4949f78f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2b15bd5d9d62ea4fdf17daa48a14ac588f7210ddff82a9814ef5be0d0f0d5d54:33546855602512379825043319557457535301797208882691965908836409364509518974873:BUY",
+    "time": 1797869483616,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
+    "slug": "b300-average-rental-price-in-march-2027-above-13pt00",
+    "outcome": "No",
+    "asset": "33546855602512379825043319557457535301797208882691965908836409364509518974873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b15bd5d9d62ea4fdf17daa48a14ac588f7210ddff82a9814ef5be0d0f0d5d54",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
