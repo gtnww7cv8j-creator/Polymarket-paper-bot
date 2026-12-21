@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 11:30:48 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 11:31:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $76.80 | **-$88.20** | $0.39 | -$90.49 | 12 | 11 / 10 |
+| $77.12 | **-$87.88** | $0.39 | -$92.27 | 11 | 11 / 11 |
 
 ## Open bets
 
@@ -15,10 +15,9 @@ _Updated Mon, 21 Dec 2026 11:30:48 GMT · paper money only_
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.10 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.40 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.22 | xtxpleasecallme |
+| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.55 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.88 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
-| Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 | $0.00 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.78 | xtxpleasecallme |
@@ -27,6 +26,7 @@ _Updated Mon, 21 Dec 2026 11:30:48 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 11:31 | SETTLED | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $0.00 | -$1.78 | market resolved: lost |
 | 12-21 06:01 | SETTLED | Pacers vs. Clippers | Clippers | $0.00 | -$9.32 | market resolved: lost |
 | 12-21 05:50 | BUY | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $1.95 |  | trader bet $3 vs usual $9 (0.4x) |
 | 12-21 05:41 | BUY | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $1.00 |  | trader bet $2 vs usual $9 (0.2x) |
@@ -66,4 +66,3 @@ _Updated Mon, 21 Dec 2026 11:30:48 GMT · paper money only_
 | 12-20 16:44 | BUY | Spread: Buccaneers (-6.5) | Buccaneers | $1.00 |  | trader bet $3 vs usual $84 (0.0x) |
 | 12-20 16:43 | SETTLED | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.89 | $0.89 | market resolved: won |
 | 12-20 08:01 | SETTLED | Spread: Miami (FL) (-7.5) | Miami (FL) | $0.00 | -$91.90 | market resolved: lost |
-| 12-20 05:04 | SETTLED | Lakers vs. Nuggets: O/U 233.5 | Over | $0.00 | -$25.00 | market resolved: lost |
