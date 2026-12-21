@@ -2064,24 +2064,6 @@
     "reason": "trader bet $3 vs usual $156 (0.0x)"
   },
   {
-    "id": "0x7fe3279418d91225a84ea746cc7873ae991dcd5abc976c70b3ea026f099b169b:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
-    "time": 1797889036868,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
-    "slug": "epl-che-ast-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "687233474737081715581853403567423919559874936402299510981163627261814898689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7fe3279418d91225a84ea746cc7873ae991dcd5abc976c70b3ea026f099b169b",
-    "reason": "not enough cash ($0.28) for $11.79"
-  },
-  {
     "id": "0xc592c2c7df1b0690c50f6b3d842990968f8c69d63cf046c8a07bce5807a0de20:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
     "time": 1797889036876,
     "status": "SKIPPED",
@@ -7822,5 +7804,23 @@
     "pnl": null,
     "sourceTx": "0xd05d9603f22b2bf95bce9a915084d94ee48768849cd09e6ca9dc449490a6d700",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0xfae1d75d1cfb6390628af49262497e5a0a125c51b51963c97dcf23781e991147:531870771451681241518242900660025851498231349691324278265729423722187587584:BUY",
+    "time": 1797889869566,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Alabama Crimson Tide (-1.5)",
+    "slug": "cbb-iowa-ala-2026-12-21-spread-home-1pt5",
+    "outcome": "Alabama Crimson Tide",
+    "asset": "531870771451681241518242900660025851498231349691324278265729423722187587584",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfae1d75d1cfb6390628af49262497e5a0a125c51b51963c97dcf23781e991147",
+    "reason": "not enough cash ($0.59) for $15.97"
   }
 ]
