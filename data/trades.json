@@ -1336,24 +1336,6 @@
     "reason": "trader bet $7 vs usual $327 (0.0x)"
   },
   {
-    "id": "0x4d50434547148ec7a13b816e0e2ea5b37c5d5e77fb6235c347368930767b8cd2:533359171818083204610329188259618181859736423399345499237523281574365233152:BUY",
-    "time": 1797807108880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Jazz vs. Cavaliers: O/U 239.5",
-    "slug": "nba-uta-cle-2026-12-20-total-239pt5",
-    "outcome": "Over",
-    "asset": "533359171818083204610329188259618181859736423399345499237523281574365233152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4d50434547148ec7a13b816e0e2ea5b37c5d5e77fb6235c347368930767b8cd2",
-    "reason": "not enough cash ($0.60) for $1.29"
-  },
-  {
     "id": "0x25dee3666027a1a06a88b8955bfc120c29990854d63997a3375c429bc3831ca4:804097198264168328869344314099652567703831165694495401655565943839823757312:BUY",
     "time": 1797807108885,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x29143c7b72447322ad8d6c4cc6f92a1835762d7afce3daf85771dac5c897eff3",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0xe59e9624dc356de793b6315586df420a294ed7641e8fe7b1821cd302d8359fee:481672295577098152555240746132055973122742254624000438646698363742637260800:BUY",
+    "time": 1797811425467,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Warriors vs. Bucks: O/U 232.5",
+    "slug": "nba-gsw-mil-2026-12-20-total-232pt5",
+    "outcome": "Over",
+    "asset": "481672295577098152555240746132055973122742254624000438646698363742637260800",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe59e9624dc356de793b6315586df420a294ed7641e8fe7b1821cd302d8359fee",
+    "reason": "not enough cash ($0.01) for $2.98"
   }
 ]
