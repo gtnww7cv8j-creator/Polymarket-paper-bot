@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 22:23:41 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 22:24:43 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $163.99 | **-$1.01** | $9.48 | -$79.49 | 15 | 20 / 12 |
+| $164.35 | **-$0.65** | $9.48 | -$79.49 | 15 | 20 / 12 |
 
 ## Open bets
 
@@ -15,15 +15,15 @@ _Updated Mon, 21 Dec 2026 22:23:41 GMT · paper money only_
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.91 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.74 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.99 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $4.43 | xtxpleasecallme |
+| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $4.52 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $0.02 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $2.04 | $2.04 | VirIntrepidus |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.10 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.21 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.25 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $1.00 | $0.01 | xtxpleasecallme |
 
 ## Latest trades
