@@ -1,18 +1,20 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:07:24 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:08:26 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $116.70 | **-$48.30** | $34.82 | -$80.16 | 10 | 12 / 12 |
+| $116.70 | **-$48.30** | $18.10 | -$80.16 | 12 | 12 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $48.17 | xtxpleasecallme |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.67 | chubbytoro |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.86 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.86 | xtxpleasecallme |
@@ -25,6 +27,8 @@ _Updated Mon, 21 Dec 2026 21:07:24 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 21:08 | BUY | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 |  | trader bet $10720 vs usual $18 (581.5x) |
+| 12-21 21:08 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 |  | trader bet $6 vs usual $6 (1.0x) |
 | 12-21 21:07 | BUY | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 |  | trader bet $0 vs usual $4 (0.0x) |
 | 12-21 21:03 | SETTLED | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $35.43 | $13.11 | market resolved: won |
 | 12-21 17:02 | SETTLED | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $0.00 | -$1.00 | market resolved: lost |
@@ -63,5 +67,3 @@ _Updated Mon, 21 Dec 2026 21:07:24 GMT · paper money only_
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $7 vs usual $327 (0.0x) |
 | 12-20 22:18 | BUY | Wizards vs. Nets | Nets | $1.00 |  | trader bet $11 vs usual $327 (0.0x) |
 | 12-20 22:08 | SETTLED | Ravens vs. Steelers: O/U 38.5 | Under | $2.11 | $1.11 | market resolved: won |
-| 12-20 21:47 | SETTLED | Spread: Buccaneers (-6.5) | Buccaneers | $0.00 | -$1.00 | market resolved: lost |
-| 12-20 16:49 | BUY | Ravens vs. Steelers: O/U 38.5 | Under | $1.00 |  | trader bet $2 vs usual $47 (0.0x) |
