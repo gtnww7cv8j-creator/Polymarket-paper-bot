@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x155cc6b86fa290c7a1b4e1b4e6787990db56e628620aefbdb8c4e88cc937ff2a:106034707747306733464887846315642550866456283371123601239740365250623776320607:BUY",
-    "time": 1797843684778,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
-    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
-    "outcome": "No",
-    "asset": "106034707747306733464887846315642550866456283371123601239740365250623776320607",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x155cc6b86fa290c7a1b4e1b4e6787990db56e628620aefbdb8c4e88cc937ff2a",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xfd13ee1f304aeb319c8b37cccf3d5d32a0963398d29fe2789c0bd7fc1d6ce980:94355286248909293051399009113315228391686951831832441798518695774966937819889:BUY",
     "time": 1797843684784,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x0a6ba9733858e8b827fff4dd298396aa968e17ff4371a0924b1a93383dd22921",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x629a193cfaa1fa4eee561ebb03b4e4a4833d40bdb0b48ffa7f25b8c919536623:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
+    "time": 1797855898775,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Washington Capitals vs. Toronto Maple Leafs",
+    "slug": "nhl-wsh-tor-2026-12-21",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "590802862080013207856427252079495452534960692553735905375140570836676640769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x629a193cfaa1fa4eee561ebb03b4e4a4833d40bdb0b48ffa7f25b8c919536623",
+    "reason": "not enough cash ($0.39) for $4.71"
   }
 ]
