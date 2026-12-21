@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x20ef42e0529095aa9abc6dc38e0a26333a99ba764bf4d7d5af874d5725db8826:873357034064000483945585812207942309221168851522263193636759808280857935873:SELL",
-    "time": 1797863483451,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x3798bde457978af9aaf95a52de99853fafef9fb1",
-    "traderName": "0x72d15794cef9DD3171442A1CDa3084EB58e85a60-1779887246239",
-    "title": "Bitcoin Up or Down - December 21, 9:30AM-9:35AM ET",
-    "slug": "btc-updown-5m-1797863400",
-    "outcome": "Down",
-    "asset": "873357034064000483945585812207942309221168851522263193636759808280857935873",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x20ef42e0529095aa9abc6dc38e0a26333a99ba764bf4d7d5af874d5725db8826",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x00b3d6fdaf6451835afbf7ae3ba6e31ac4edf18868dd7e7d701954ca30e3a8eb:873357034064000483945585812207942309221168851522263193636759808280857935873:SELL",
     "time": 1797863483456,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xec4143b98a01e3bdba95b42fd633e29c59cd7c98d32f44ec2d220725b0bbc85b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x894f6f6c0fa5c362169314a6db7a6e4176abfb9fba34dc2650e8acdd4f788a5d:29669356779555519551751769848693300758933505172898398572872313589548046649387:BUY",
+    "time": 1797869304882,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Israel military action against Greater Beirut by December 31?",
+    "slug": "israel-military-action-against-greater-beirut-by-december-31",
+    "outcome": "No",
+    "asset": "29669356779555519551751769848693300758933505172898398572872313589548046649387",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x894f6f6c0fa5c362169314a6db7a6e4176abfb9fba34dc2650e8acdd4f788a5d",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
