@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xfe297204bcadf0313779da3a0fe67035ef4ae0a4106b8a91d2fa170341741c1f:569404649230226209840169903281720100920419665892779734054990645781074018305:BUY",
-    "time": 1797822941166,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
-    "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office",
-    "outcome": "No",
-    "asset": "569404649230226209840169903281720100920419665892779734054990645781074018305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfe297204bcadf0313779da3a0fe67035ef4ae0a4106b8a91d2fa170341741c1f",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x56f952ab936b5472ee1906ffe598a7085257698b7297c32fcd094544c25f317a:84825101307866823374740574803931144915348006771108049146856757366461145452320:BUY",
     "time": 1797823008441,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xa8fe9f902a2a79cab9f1a0b6fd8e827945879d5814e8dc259e3376605c54884d",
     "reason": "settles 2026-12-26, more than 2 days out"
+  },
+  {
+    "id": "0x9652a550825377f98a136ee0facad756babf8f6b4017abb32826b18fcd7e4a4a:1059479438603677077894230125683543887045583014377858360844577619011824521984:BUY",
+    "time": 1797836975927,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) be released on December 22, 2026?",
+    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-22-2026",
+    "outcome": "Yes",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824521984",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9652a550825377f98a136ee0facad756babf8f6b4017abb32826b18fcd7e4a4a",
+    "reason": "price 0.006 outside 0.02-0.98"
   }
 ]
