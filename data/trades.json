@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x5173c975d4c40ed63696fefb8423a6aa8ddcb56407830446de5251a957036d1f:803696337071904901436839317674057216828961530955243397294976157193743630336:BUY",
-    "time": 1797814578556,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Warriors vs. Bucks: O/U 237.5",
-    "slug": "nba-gsw-mil-2026-12-20-total-237pt5",
-    "outcome": "Over",
-    "asset": "803696337071904901436839317674057216828961530955243397294976157193743630336",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5173c975d4c40ed63696fefb8423a6aa8ddcb56407830446de5251a957036d1f",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0x8aba5c0caa69323806044173de2eb3f7f8b748ae814f13005664dbf18cfd7d43:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814612022,
     "status": "SKIPPED",
@@ -6876,5 +6858,23 @@
     "pnl": null,
     "sourceTx": "0x5d73f21e1f25b9d43112519e2ce83d0c8ebfc75e5988187c73752b546aca1234",
     "reason": "trader bet $2 vs usual $2 (0.7x)"
+  },
+  {
+    "id": "0x3e1413d7b536b4266e25d6a54314286950ed735ac2aaa5378fb1a4ec59dc7dbd:56155960807369379010130457256881408915351410759560642917927639401088108875796:BUY",
+    "time": 1797818108371,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump sign a bill from the new Congress by January 31?",
+    "slug": "trump-signs-a-bill-from-the-new-congress-by-january-31-2027",
+    "outcome": "No",
+    "asset": "56155960807369379010130457256881408915351410759560642917927639401088108875796",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3e1413d7b536b4266e25d6a54314286950ed735ac2aaa5378fb1a4ec59dc7dbd",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]

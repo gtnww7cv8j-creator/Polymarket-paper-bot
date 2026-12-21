@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 01:54:35 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 01:55:36 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $83.94 | **-$81.06** | $34.16 | -$94.68 | 9 | 8 / 8 |
+| $83.91 | **-$81.09** | $34.16 | -$94.68 | 9 | 8 / 8 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Mon, 21 Dec 2026 01:54:35 GMT · paper money only_
 | Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 | $0.00 | Robloxlegend2008 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.04 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 
 ## Latest trades
 
