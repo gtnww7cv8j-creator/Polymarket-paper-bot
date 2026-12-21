@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xf868bbeb62b0e564b4f018fbcaec8c94b007301431030c2052aab6b3ca895f39:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
-    "time": 1797808225947,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Lions",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf868bbeb62b0e564b4f018fbcaec8c94b007301431030c2052aab6b3ca895f39",
-    "reason": "not enough cash ($0.01) for $6.3"
-  },
-  {
     "id": "0x7eb607c50c3704e5bf0ee7e4150c3658188de8b9c6c2364c81f427d8f0d08d2c:1113624002629125612171346195982885414679489718594607275479465838861747078799:BUY",
     "time": 1797808226640,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0xa28e70abbfb970e8b92fcff34dc8e6eed9343b1359dced1e1f64b3c06f933ad5",
     "reason": "settles 2027-04-19, more than 2 days out"
+  },
+  {
+    "id": "0xb88cf02dab821699cb2522f184d247c19bae2b063be3cd7c26987bce63edb137:454235169357506260487420299954366122976042608635413007696566884811814207489:BUY",
+    "time": 1797813195522,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "UC Irvine Anteaters vs. Hawaii Rainbow Warriors: O/U 140.5",
+    "slug": "cbb-ucirv-hawaii-2026-12-20-total-140pt5",
+    "outcome": "Under",
+    "asset": "454235169357506260487420299954366122976042608635413007696566884811814207489",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb88cf02dab821699cb2522f184d247c19bae2b063be3cd7c26987bce63edb137",
+    "reason": "not enough cash ($0.01) for $3.9"
   }
 ]
