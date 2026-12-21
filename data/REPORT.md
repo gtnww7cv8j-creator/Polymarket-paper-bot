@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 16:59:01 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 17:00:03 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $116.10 | **-$48.90** | $0.39 | -$92.27 | 11 | 11 / 11 |
+| $116.13 | **-$48.87** | $0.39 | -$92.27 | 11 | 11 / 11 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Mon, 21 Dec 2026 16:59:01 GMT · paper money only_
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $60.82 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.81 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.38 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.04 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $1.72 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.38 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
