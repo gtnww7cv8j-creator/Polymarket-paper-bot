@@ -5297,7 +5297,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887236841,
-      "lastPrice": 0.74,
+      "lastPrice": 0.73,
       "game": "lowest-temperature-in-beijing-on-december-22-2026"
     },
     "1288366857907505631324058216249038073152871393446942299746346942348564366080": {
@@ -5349,7 +5349,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.675,
+      "lastPrice": 0.68,
       "game": "lowest-temperature-in-moscow-on-december-22-2026"
     },
     "825041731333956682985217933265133435397085192355010434076789799160425480193": {
@@ -5379,6 +5379,6 @@
       "game": "avengers-doomsday-opening-weekend-box-office-tighter-brackets"
     }
   },
-  "updatedAt": 1797895969246,
+  "updatedAt": 1797896004579,
   "startedAt": 1797715349284
 }
