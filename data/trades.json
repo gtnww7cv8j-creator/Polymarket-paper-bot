@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x7f2154fe63183444a0c188c9b8ae52edb5993c6860b7743ce4d2f74f729d029d:838559579457027381949481228867461836838507075986540403607077248271260844032:BUY",
-    "time": 1797871666894,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: Troll Division vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
-    "slug": "dota2-trolld-v2-2026-12-21",
-    "outcome": "Troll Division",
-    "asset": "838559579457027381949481228867461836838507075986540403607077248271260844032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7f2154fe63183444a0c188c9b8ae52edb5993c6860b7743ce4d2f74f729d029d",
-    "reason": "not enough cash ($0.39) for $5.76"
-  },
-  {
     "id": "0xe3df8890fd6b8173168febc435cf44b96e6b48f96eee1d5fe3ccc07b8d5989b7:885608668801443415567766137497478030870902977922566776650199178414196260864:BUY",
     "time": 1797871666898,
     "status": "SKIPPED",
@@ -7318,6 +7300,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xd0dbb2ecf2c414b187c29c62344c3ce6e6589379819bfa0ff05c117c6b02a670",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x95bafc34aa0656dfd5bd979869e6dcd0fe8982bf8777ac62e29b2c3a0907294d:691772300839083825166230026773304041298936852938280235144800554344559673344:SELL",
+    "time": 1797877646254,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 21, 1:25PM-1:30PM ET",
+    "slug": "btc-updown-5m-1797877500",
+    "outcome": "Up",
+    "asset": "691772300839083825166230026773304041298936852938280235144800554344559673344",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x95bafc34aa0656dfd5bd979869e6dcd0fe8982bf8777ac62e29b2c3a0907294d",
     "reason": "no matching position to sell"
   }
 ]
