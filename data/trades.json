@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x56344b4164ea9c5154345d4acb1e1ba256580d9708b51aa882929ebc5033b45e:1969623005279729400581896148583919051894980121656781022283005896564300796306:BUY",
-    "time": 1797870843881,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 5 Jensen Huang affairs be reported by December 31?",
-    "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "outcome": "No",
-    "asset": "1969623005279729400581896148583919051894980121656781022283005896564300796306",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x56344b4164ea9c5154345d4acb1e1ba256580d9708b51aa882929ebc5033b45e",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb1c0c69f31d95f18d48c5e1367afa24794a3d8965344c292c8faecf06965d7ad:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
     "time": 1797870879457,
     "status": "SKIPPED",
@@ -7318,6 +7300,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x02f1ba741c7442dd2ce1ab871e35d4e2791ee808df52fc9531aec361adfb15b6",
+    "reason": "not enough cash ($0.39) for $11.11"
+  },
+  {
+    "id": "0x3322af6d7c2313229b7fc3326203161a7606bc73efa41d9b503377dffb084330:877817713695422938138416243935677759034343736606425427190600352538510229505:BUY",
+    "time": 1797876615003,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Spread: Washington Capitals (-1.5)",
+    "slug": "nhl-wsh-tor-2026-12-21-spread-away-1pt5",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "877817713695422938138416243935677759034343736606425427190600352538510229505",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3322af6d7c2313229b7fc3326203161a7606bc73efa41d9b503377dffb084330",
     "reason": "not enough cash ($0.39) for $11.11"
   }
 ]
