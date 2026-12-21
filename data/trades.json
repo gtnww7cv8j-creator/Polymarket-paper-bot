@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0f5f9246a0a1bf00796e0ab9afdff8ba1e78dd69b488791e02a18d6beb9188bf:69065879054353757496923997408256136209436140129332190327309486334169127204262:BUY",
-    "time": 1797863159786,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
-    "slug": "will-the-fear-greed-index-be-35-44-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "69065879054353757496923997408256136209436140129332190327309486334169127204262",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f5f9246a0a1bf00796e0ab9afdff8ba1e78dd69b488791e02a18d6beb9188bf",
-    "reason": "not enough cash ($0.39) for $8.37"
-  },
-  {
     "id": "0xf0df0e59e50652503cbb26ad4527e31b8540092ba1a407a1bed836ffac65ea3c:69065879054353757496923997408256136209436140129332190327309486334169127204262:BUY",
     "time": 1797863195048,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x3bd8abce274cafe6384df2d56a6e86eefbd9627ebf1dfbb17a7489e94d3be5fb",
     "reason": "not enough cash ($0.39) for $7.08"
+  },
+  {
+    "id": "0x5560d928dce88f0486ba0afe2d86479b477080faa48f14d9d92601c319745f75:838559579457027381949481228867461836838507075986540403607077248271260844032:BUY",
+    "time": 1797868733058,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Troll Division vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
+    "slug": "dota2-trolld-v2-2026-12-21",
+    "outcome": "Troll Division",
+    "asset": "838559579457027381949481228867461836838507075986540403607077248271260844032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5560d928dce88f0486ba0afe2d86479b477080faa48f14d9d92601c319745f75",
+    "reason": "not enough cash ($0.39) for $5.69"
   }
 ]
