@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x210a95c2f41cd713f31bd976ab3eb95bc920e87c4fce83a12c36a1ca5d6d74da:84312856407329594836436151809192845651813375786398950876721792131503855190980:BUY",
-    "time": 1797835044947,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Malaysian House of Representatives be dissolved by June 30, 2027?",
-    "slug": "will-the-malaysian-house-of-representatives-be-dissolved-by-june-30-2027-20260604155615148",
-    "outcome": "No",
-    "asset": "84312856407329594836436151809192845651813375786398950876721792131503855190980",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x210a95c2f41cd713f31bd976ab3eb95bc920e87c4fce83a12c36a1ca5d6d74da",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x9c7bafcc59f1c9c745e773a1af225b8feac26afe3857a1f2fef23350228dcd20:16096297454647175326850221697580414486264022733482225694446843896338237212296:BUY",
     "time": 1797835143887,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xf714642f4a78a86e093005240866e518e4af395ffdcf3167f10ae40347379a27",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5b1ff22ead4b243d5c6e1308b71e117cca7ccbba318287211d0a150e24d07656:611237819770212220855610119733231690334411079380286789177913864415768215552:BUY",
+    "time": 1797849274805,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Nuggets vs. Clippers: O/U 229.5",
+    "slug": "nba-den-lac-2026-12-21-total-229pt5",
+    "outcome": "Over",
+    "asset": "611237819770212220855610119733231690334411079380286789177913864415768215552",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5b1ff22ead4b243d5c6e1308b71e117cca7ccbba318287211d0a150e24d07656",
+    "reason": "not enough cash ($0.39) for $6.16"
   }
 ]
