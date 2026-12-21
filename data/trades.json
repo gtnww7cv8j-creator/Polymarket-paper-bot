@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xcf1097a357d3bd22e6f38022859e5c0a1fd9ea90a5cd9ec6c54d5d23823293fb:800196745440294971826197134581536122656077727817702229586473661384550776833:BUY",
-    "time": 1797825820059,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Howard Lutnick be named in newly released Epstein files by March 31, 2027?",
-    "slug": "will-howard-lutnick-be-named-in-newly-released-epstein-files-by-march-31-2027",
-    "outcome": "No",
-    "asset": "800196745440294971826197134581536122656077727817702229586473661384550776833",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcf1097a357d3bd22e6f38022859e5c0a1fd9ea90a5cd9ec6c54d5d23823293fb",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xce423fc95385792dc066e47e59bffd032edf1faace05f3ce19134a82b1aadff6:800196745440294971826197134581536122656077727817702229586473661384550776833:BUY",
     "time": 1797825886995,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xc26b2e678844910c615c2be50db05c6d595580173247025a52f80fe629ac5f26",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xc56df460d4d38e6c7888c0c6c3a08abb15f5f8bfa6f25de9ef4512dadd5c2112:73974782970494875282191001810422688059127937053345526731158431616463580222181:BUY",
+    "time": 1797838942626,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 45 and 55 on December 18?",
+    "slug": "will-the-fear-greed-index-be-45-55-on-december-18-2026",
+    "outcome": "No",
+    "asset": "73974782970494875282191001810422688059127937053345526731158431616463580222181",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc56df460d4d38e6c7888c0c6c3a08abb15f5f8bfa6f25de9ef4512dadd5c2112",
+    "reason": "not enough cash ($0.39) for $8.29"
   }
 ]
