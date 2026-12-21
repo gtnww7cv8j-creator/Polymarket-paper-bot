@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x2c9fbd9538645829c35b2566ed36455ff7a7958a8f0c4e891bfc7630f43416fd:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
-    "time": 1797817177119,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
-    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
-    "outcome": "Over",
-    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2c9fbd9538645829c35b2566ed36455ff7a7958a8f0c4e891bfc7630f43416fd",
-    "reason": "not enough cash ($0.01) for $1.85"
-  },
-  {
     "id": "0x1040d2db5511e66ace109a34294d4bc485238d1ad2160c415f7919b3dad50fdd:16057618710673648083178705996041238273142752996641592281266242358450304232527:BUY",
     "time": 1797817177260,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x95e42d2ad10882b38d51698feada63be3bcffddfa2ef6690290dd4d4cd769872",
     "reason": "not enough cash ($1.00) for $9.37"
+  },
+  {
+    "id": "0xabc9bf7f72d314dd5065b2088e59e606ac29b937c13489e3493a924c957a475e:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
+    "time": 1797828061037,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
+    "outcome": "Yes",
+    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388675840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xabc9bf7f72d314dd5065b2088e59e606ac29b937c13489e3493a924c957a475e",
+    "reason": "not enough cash ($1.00) for $1"
   }
 ]
