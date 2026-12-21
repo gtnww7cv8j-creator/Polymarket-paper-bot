@@ -1638,24 +1638,6 @@
     "reason": "trader bet $2 vs usual $2 (0.9x)"
   },
   {
-    "id": "0xd71fa85f41ceaba22ec8277624173e9108388bf1d8cd92085ae10a881aefb98b:976809566641174477187271404996284095751067345880044820667522897125742477312:BUY",
-    "time": 1797819319503,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Gadi Eisenkot be Israel's next Leader of the Opposition before 2028?",
-    "slug": "will-gadi-eisenkot-be-israels-next-leader-of-the-opposition-before-2028",
-    "outcome": "Yes",
-    "asset": "976809566641174477187271404996284095751067345880044820667522897125742477312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd71fa85f41ceaba22ec8277624173e9108388bf1d8cd92085ae10a881aefb98b",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x71e5e812ed56fcf9ae969ad696535079fcf26fd821defe56efd1e588e3ff3301:976809566641174477187271404996284095751067345880044820667522897125742477568:BUY",
     "time": 1797819319643,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x9ee0c746a0293230f7db30db7159e850df3ff750d4bf3b8853f8e3dcb72c7c00",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x3ca6f04002b20fda854350e1fdc4c2b9f3633dd1cace525103059d0ef06a9770:63381591235494537623258790932710157721801789229889991300886296388111348251312:BUY",
+    "time": 1797830036128,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 22+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-be-22-on-december-31",
+    "outcome": "Yes",
+    "asset": "63381591235494537623258790932710157721801789229889991300886296388111348251312",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3ca6f04002b20fda854350e1fdc4c2b9f3633dd1cace525103059d0ef06a9770",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
