@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x53b98379aa91655647c07438f95ec9a81341c367c780f8a9c2a55cf1ec84b955:696877468381554593522624399436102997681571666231619744242279131688179073025:BUY",
-    "time": 1797858371654,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the White House move up post-quantum deadlines by June 30, 2027?",
-    "slug": "will-the-white-house-move-up-post-quantum-deadlines-by-june-30-2027",
-    "outcome": "No",
-    "asset": "696877468381554593522624399436102997681571666231619744242279131688179073025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x53b98379aa91655647c07438f95ec9a81341c367c780f8a9c2a55cf1ec84b955",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xf9c810bdc4aab6131985da6ffae4692a24af50decc49892cf3007390af6c235a:101279550571365667656767728470309628240264264886703290113638477298166909570146:BUY",
     "time": 1797858371659,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x9cb29ada3f83844f993e6177ade2b622da486adf864554ba55bdbb3b976cbfac",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x419f0aa899d3e39aee7b8bf25569e1bce49d2b9f92cccd77457cecc2cec456a6:603933783254762569305837615903042963059463335290656315067558206416015589377:SELL",
+    "time": 1797865592223,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
+    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
+    "title": "Bitcoin Up or Down - December 21, 10:05AM-10:10AM ET",
+    "slug": "btc-updown-5m-1797865500",
+    "outcome": "Down",
+    "asset": "603933783254762569305837615903042963059463335290656315067558206416015589377",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x419f0aa899d3e39aee7b8bf25569e1bce49d2b9f92cccd77457cecc2cec456a6",
+    "reason": "no matching position to sell"
   }
 ]
