@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x6aeea2c121a2d0808223703cc6eb94fe9b0b580d9f51b57cd4ee2c34ac91624c:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815515185,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6aeea2c121a2d0808223703cc6eb94fe9b0b580d9f51b57cd4ee2c34ac91624c",
-    "reason": "not enough cash ($0.01) for $7.45"
-  },
-  {
     "id": "0xc64d935a30e79962911f93241c50cb722bdfcf8d81880b4b7c3355fdf69ece8a:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815515189,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xcbe9b0b488df53e8d1bda8b638f55495854cf59d787a6850fb382a0d19a57956",
     "reason": "settles 2026-12-23, more than 2 days out"
+  },
+  {
+    "id": "0x169df56bb22c71315a9b2ad78f361eed43f808168fcafa147def8ad6de48f3ff:486431787148976902445765076212956323941692388092414234323062125600555663360:BUY",
+    "time": 1797825350371,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Texans (-7.5)",
+    "slug": "nfl-hou-phi-2026-12-25-spread-away-7pt5",
+    "outcome": "Texans",
+    "asset": "486431787148976902445765076212956323941692388092414234323062125600555663360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x169df56bb22c71315a9b2ad78f361eed43f808168fcafa147def8ad6de48f3ff",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
