@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x1c05b4912123298c2046e6b979eedd0a47ef6950657b24dd8b957001329adbd1:803696337071904901436839317674057216828961530955243397294976157193743630336:BUY",
-    "time": 1797814786884,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Warriors vs. Bucks: O/U 237.5",
-    "slug": "nba-gsw-mil-2026-12-20-total-237pt5",
-    "outcome": "Over",
-    "asset": "803696337071904901436839317674057216828961530955243397294976157193743630336",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1c05b4912123298c2046e6b979eedd0a47ef6950657b24dd8b957001329adbd1",
-    "reason": "not enough cash ($0.01) for $1"
-  },
-  {
     "id": "0xbb058ee219dca9cfe490920e70c5adc949f0ab6e7fd45373a45a7b9011683559:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814855792,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x7ac1b92f79dd5071266c57ce3464f03527ca625de470762e9cb9492fee720137",
     "reason": "not enough cash ($0.41) for $8.53"
+  },
+  {
+    "id": "0x5bfcca122d2b50d909477ee6e6c27501cfa23817704a3979f902b867ec220d30:17145772970155534292361119294361327854815463253910054833411588868182255113499:BUY",
+    "time": 1797820428675,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 4 Jensen Huang affairs be reported by December 31?",
+    "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+    "outcome": "Yes",
+    "asset": "17145772970155534292361119294361327854815463253910054833411588868182255113499",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5bfcca122d2b50d909477ee6e6c27501cfa23817704a3979f902b867ec220d30",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
