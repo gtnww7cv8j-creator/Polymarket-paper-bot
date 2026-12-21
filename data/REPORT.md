@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:43:28 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:44:30 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $118.30 | **-$46.70** | $0.65 | -$80.07 | 16 | 15 / 12 |
+| $118.07 | **-$46.93** | $1.48 | -$79.88 | 16 | 18 / 12 |
 
 ## Open bets
 
@@ -15,22 +15,34 @@ _Updated Mon, 21 Dec 2026 21:43:28 GMT · paper money only_
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.77 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.23 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.70 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.99 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.94 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.84 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $2.04 | $2.04 | VirIntrepidus |
-| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.16 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.09 | xtxpleasecallme |
-| Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.71 | $0.90 | skk1ch |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.12 | xtxpleasecallme |
+| Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.08 | $0.10 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.13 | $0.03 | sold 56% (mirrors trader) |
+| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.19 | $0.05 | sold 45% (mirrors trader) |
+| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.02 | $0.01 | sold 5% (mirrors trader) |
+| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 3% (mirrors trader) |
+| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 2% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.04 | $0.01 | sold 8% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.02 | $0.01 | sold 5% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 5% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 2% (mirrors trader) |
+| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.31 | $0.07 | sold 34% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 1% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.19 | $0.05 | sold 17% (mirrors trader) |
 | 12-21 21:42 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.08 | $0.02 | sold 7% (mirrors trader) |
@@ -59,15 +71,3 @@ _Updated Mon, 21 Dec 2026 21:43:28 GMT · paper money only_
 | 12-21 04:32 | BUY | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 |  | trader bet $50 vs usual $9 (5.5x) |
 | 12-21 04:32 | SETTLED | Pacers vs. Clippers: 1H O/U 116.5 | Over | $19.19 | $10.65 | market resolved: won |
 | 12-21 02:24 | BUY | Pacers vs. Clippers: O/U 226.5 | Over | $1.00 |  | trader bet $5 vs usual $38 (0.1x) |
-| 12-21 02:24 | BUY | Pacers vs. Clippers: O/U 226.5 | Over | $1.00 |  | trader bet $5 vs usual $38 (0.1x) |
-| 12-21 02:14 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $4.49 |  | trader bet $2 vs usual $2 (0.9x) |
-| 12-21 02:13 | BUY | Pacers vs. Clippers: 1H O/U 116.5 | Over | $8.54 |  | trader bet $50 vs usual $2 (20.7x) |
-| 12-21 02:11 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
-| 12-21 02:10 | BUY | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 |  | trader bet $50 vs usual $3 (19.4x) |
-| 12-21 02:08 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
-| 12-21 02:02 | BUY | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 |  | trader bet $1 vs usual $2 (0.6x) |
-| 12-21 01:58 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.87 |  | trader bet $2 vs usual $2 (0.8x) |
-| 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 239.5 | Over | $0.00 | -$1.11 | market resolved: lost |
-| 12-21 01:58 | SETTLED | Jazz vs. Cavaliers: O/U 237.5 | Under | $3.85 | $1.85 | market resolved: won |
-| 12-21 01:53 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
-| 12-21 01:52 | BUY | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 |  | trader bet $0 vs usual $2 (0.2x) |
