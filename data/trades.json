@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x14040f8a2286ddff487ad7b54baf4d1629a4f7667671958acb8294878ae9a488:788249388331821618570755320574645098313491813324156689278954130683054784513:BUY",
-    "time": 1797838441645,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
-    "slug": "cho-jung-tai-announced-resignation-or-removal-by-december-31-2027",
-    "outcome": "No",
-    "asset": "788249388331821618570755320574645098313491813324156689278954130683054784513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x14040f8a2286ddff487ad7b54baf4d1629a4f7667671958acb8294878ae9a488",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x07fc6697acb3fd0314fc199f11f396295c5be4b5abd80cad44d1f1fbaf4ad46d:60707031149574892181525001387065751362654343192945067944156081862708194648988:BUY",
     "time": 1797838509371,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x7e863e6564f827c62919daeb665c02bc242f6f6cc65599639deee9044d654c1a",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x1408d56f8df08c31d8bcd5be7bb1138a4f4a7dad190a5d2eda3c2fadcf9ed285:67879441932768236201610250931369242209784241099607238501856834749634224235524:BUY",
+    "time": 1797851684350,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sam Darnold have 23.5+ passing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "sam-darnold-23pt5-passing-touchdowns-2026-27",
+    "outcome": "No",
+    "asset": "67879441932768236201610250931369242209784241099607238501856834749634224235524",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1408d56f8df08c31d8bcd5be7bb1138a4f4a7dad190a5d2eda3c2fadcf9ed285",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
