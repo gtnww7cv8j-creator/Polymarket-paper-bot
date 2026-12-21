@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0def9d0ee0339c44221d92367dc7d2bec5aa037c3537c4ecf4ae79e73c860e4b:496168285663123924929744922994017500961065488540916690317582526028781191168:BUY",
-    "time": 1797852242563,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Loretta Lynch be arrested before 2028?",
-    "slug": "will-loretta-lynch-be-arrested-before-2028",
-    "outcome": "Yes",
-    "asset": "496168285663123924929744922994017500961065488540916690317582526028781191168",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0def9d0ee0339c44221d92367dc7d2bec5aa037c3537c4ecf4ae79e73c860e4b",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x04b1a0a792bc8ebd1f237a060b01fcf07ebe1860228aaa73b05f5f4e8f263d1e:1292052270642266409113259475320277629054096086705240293575434208342567813632:BUY",
     "time": 1797852242693,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xaf1a9b159e59e7927ce6d969db288580c10c46b3b372714ae1a7d5e06690f867",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf2b80a4ba2d0b367108704594c754a87aebe0c4088994fff8bd887cbf56cf8b8:69065879054353757496923997408256136209436140129332190327309486334169127204262:BUY",
+    "time": 1797863124110,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
+    "slug": "will-the-fear-greed-index-be-35-44-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "69065879054353757496923997408256136209436140129332190327309486334169127204262",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf2b80a4ba2d0b367108704594c754a87aebe0c4088994fff8bd887cbf56cf8b8",
+    "reason": "not enough cash ($0.39) for $8.38"
   }
 ]
