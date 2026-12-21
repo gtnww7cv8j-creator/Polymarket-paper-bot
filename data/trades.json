@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd68ba673bd38fa98e82e5a0ddbfde947e70ac5ad24954f88f5fbb7f4c493e946:570235114106317028032078229484104964059048024332552144745593206291241631744:BUY",
-    "time": 1797838742947,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Tasmania JackJumpers (-2.5)",
-    "slug": "bknbl-tas-ade-2026-12-21-spread-home-2pt5",
-    "outcome": "Tasmania JackJumpers",
-    "asset": "570235114106317028032078229484104964059048024332552144745593206291241631744",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd68ba673bd38fa98e82e5a0ddbfde947e70ac5ad24954f88f5fbb7f4c493e946",
-    "reason": "not enough cash ($0.39) for $3.35"
-  },
-  {
     "id": "0x7212cdea2981209573ec00b9d2323bb13eb529813c29644fc080e71018f530cc:3413519127535001052916661090245482216488485084154812276111220288208573662220:BUY",
     "time": 1797838876404,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x31a5dea2bd7ba0bbe07a0cc876eda2df8c6884cd816384f46b466b051324b480",
     "reason": "not enough cash ($0.39) for $4.55"
+  },
+  {
+    "id": "0x53eda6e9df47c76fe36def2b8ba464bbde4dd70cb4229fd7bc4fa749c7731b1f:106034707747306733464887846315642550866456283371123601239740365250623776320607:BUY",
+    "time": 1797852138050,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
+    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
+    "outcome": "No",
+    "asset": "106034707747306733464887846315642550866456283371123601239740365250623776320607",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x53eda6e9df47c76fe36def2b8ba464bbde4dd70cb4229fd7bc4fa749c7731b1f",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
