@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x83a6def9b377ec974becc67a3d44552bdcfb6632a8ce36ee5d0c7b7ef1cf7d10:877865976029482222660697580386349249416626708810629458498676985958397640704:SELL",
-    "time": 1797870739479,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
-    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
-    "title": "Bitcoin Up or Down - December 21, 11:30AM-11:35AM ET",
-    "slug": "btc-updown-5m-1797870600",
-    "outcome": "Up",
-    "asset": "877865976029482222660697580386349249416626708810629458498676985958397640704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x83a6def9b377ec974becc67a3d44552bdcfb6632a8ce36ee5d0c7b7ef1cf7d10",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe78f88e8633238c09ed8bb42d66175edbcbdb343d79830811d9fbc02ff63c6a5:877865976029482222660697580386349249416626708810629458498676985958397640704:SELL",
     "time": 1797870739483,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xd19e4cc9d7b83193d3f977f40ddd73576088970e96b18eeee7b4b200b1eb123a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x268355a6669adf2d3751a65d2027e995e43a35c72f09cd8b1ee15eedd01aed6c:572247767699601502731318092271289067231806694023794876228804454338518843393:BUY",
+    "time": 1797876401702,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Maccabi Tel Aviv FC (-1.5)",
+    "slug": "isr-mah-mta-2026-12-21-spread-away-1pt5",
+    "outcome": "Maccabi Haifa FC",
+    "asset": "572247767699601502731318092271289067231806694023794876228804454338518843393",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x268355a6669adf2d3751a65d2027e995e43a35c72f09cd8b1ee15eedd01aed6c",
+    "reason": "not enough cash ($0.39) for $11.13"
   }
 ]
