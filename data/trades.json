@@ -1638,24 +1638,6 @@
     "reason": "trader bet $2 vs usual $2 (0.9x)"
   },
   {
-    "id": "0x560c843d9ba7ca6240e0425a4bd57ffaa1af75884d5afb703abc19844ed789e3:84312856407329594836436151809192845651813375786398950876721792131503855190980:BUY",
-    "time": 1797819389243,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Malaysian House of Representatives be dissolved by June 30, 2027?",
-    "slug": "will-the-malaysian-house-of-representatives-be-dissolved-by-june-30-2027-20260604155615148",
-    "outcome": "No",
-    "asset": "84312856407329594836436151809192845651813375786398950876721792131503855190980",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x560c843d9ba7ca6240e0425a4bd57ffaa1af75884d5afb703abc19844ed789e3",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x711856a61509ef615390d5369074095d4e4fb1130a05d616c05887e6f52eae04:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797819424210,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x22c0abeb99b809d2908a6fcdb6aa493d86ef89344e3626cf41a58dc86e876f12",
     "reason": "not enough cash ($1.00) for $1.11"
+  },
+  {
+    "id": "0xc9c2adc1813884c1683fa3a41541a536c41ba7e66c0d77f0fbf6c3cb790a59ea:1051831794099681891775782931218741168541275250261848158344054726994367088128:BUY",
+    "time": 1797830304226,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be at least 0.4%?",
+    "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-at-least-0pt4",
+    "outcome": "Yes",
+    "asset": "1051831794099681891775782931218741168541275250261848158344054726994367088128",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc9c2adc1813884c1683fa3a41541a536c41ba7e66c0d77f0fbf6c3cb790a59ea",
+    "reason": "settles 2027-03-02, more than 2 days out"
   }
 ]
