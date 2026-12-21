@@ -1834,24 +1834,6 @@
     "reason": "trader bet $3 vs usual $8 (0.4x)"
   },
   {
-    "id": "0x8fab9df62047b24505467bfe70802fa3484cdd0602871ce4e0775cfdc58ad574:591841087873476684144797838627398832998303154095220668458840641874243354624:BUY",
-    "time": 1797831670429,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 19, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-19-2026",
-    "outcome": "Yes",
-    "asset": "591841087873476684144797838627398832998303154095220668458840641874243354624",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8fab9df62047b24505467bfe70802fa3484cdd0602871ce4e0775cfdc58ad574",
-    "reason": "not enough cash ($3.34) for $5.17"
-  },
-  {
     "id": "0xd3c5b658a238879cacf5043f7d80d67e1be434d2bb847494b87127aa04c7eb14:914756202548700290418290781750771274552205414534799491757620010436916150785:BUY",
     "time": 1797831670435,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x48e18fbd1f44b5e2ac662f7849242b8cc0938039642701bb454402e3bc6ed75b",
     "reason": "not enough cash ($0.39) for $2.36"
+  },
+  {
+    "id": "0x6c05d9bdbe78fb7a2932d859161bc8f48ec8a661effc6ca150c1ece24e3e07c7:638715582229853057435216850541453486696484528849411729603513817532748267520:BUY",
+    "time": 1797847036408,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Beijing Royal Fighters (-8.5)",
+    "slug": "bkcba-bei2-zhe-2026-12-21-spread-home-8pt5",
+    "outcome": "Beijing Royal Fighters",
+    "asset": "638715582229853057435216850541453486696484528849411729603513817532748267520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c05d9bdbe78fb7a2932d859161bc8f48ec8a661effc6ca150c1ece24e3e07c7",
+    "reason": "not enough cash ($0.39) for $8.24"
   }
 ]
