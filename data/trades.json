@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x104966649c58e02dda6299d000da6739da3aee428d9bb5b31ba1d0829be9d4b5:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797852452892,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x104966649c58e02dda6299d000da6739da3aee428d9bb5b31ba1d0829be9d4b5",
-    "reason": "not enough cash ($0.39) for $1.92"
-  },
-  {
     "id": "0x3c047176409d0937ee52de11d0387dba12d1bcc7ac381d1c7abd0b6ba73652a8:638715582229853057435216850541453486696484528849411729603513817532748267520:BUY",
     "time": 1797852452896,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x518f54d19f4fb680dbf072c20a9063e189369f6a6abf7c8b119017beb82f97de",
     "reason": "not enough cash ($0.39) for $8.32"
+  },
+  {
+    "id": "0x787084d90fb95641f56326f6f9c289797209618500cd47d365cbba7d4740600b:69065879054353757496923997408256136209436140129332190327309486334169127204262:BUY",
+    "time": 1797863303590,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
+    "slug": "will-the-fear-greed-index-be-35-44-on-december-18-2026",
+    "outcome": "Yes",
+    "asset": "69065879054353757496923997408256136209436140129332190327309486334169127204262",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x787084d90fb95641f56326f6f9c289797209618500cd47d365cbba7d4740600b",
+    "reason": "not enough cash ($0.39) for $8.31"
   }
 ]
