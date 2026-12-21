@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x008e172cd62127401b4b83cf6a39229602af0a6695442c7a77d41f410587d073:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
-    "time": 1797817623524,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
-    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
-    "outcome": "Over",
-    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x008e172cd62127401b4b83cf6a39229602af0a6695442c7a77d41f410587d073",
-    "reason": "not enough cash ($0.01) for $3.16"
-  },
-  {
     "id": "0xebb38312f9f26bf0332f0d4466e592caaca8daf5b3911e7eb3f7c9a758fb3a30:95480641107600120617572230484158744495362854056359196028254566331898574101426:BUY",
     "time": 1797817623703,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x50eac7a117eeb4bb8b7737c0345254d2820927b5a6a7d4e6636b7af787f57ca2",
     "reason": "not enough cash ($1.00) for $1.99"
+  },
+  {
+    "id": "0x3bf740908af8c08a13a62a62e9285a6c417ab98fea11e91f961a226ce8ff1494:96550004478429618309537590282888854552572637452902657773574719581195904431936:BUY",
+    "time": 1797828730802,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
+    "outcome": "No",
+    "asset": "96550004478429618309537590282888854552572637452902657773574719581195904431936",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3bf740908af8c08a13a62a62e9285a6c417ab98fea11e91f961a226ce8ff1494",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
