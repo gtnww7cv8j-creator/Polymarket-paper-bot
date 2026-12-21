@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 05:22:47 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 05:23:49 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $73.07 | **-$91.93** | $1.00 | -$83.29 | 12 | 10 / 9 |
+| $73.04 | **-$91.96** | $1.00 | -$83.29 | 12 | 10 / 9 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Mon, 21 Dec 2026 05:22:47 GMT · paper money only_
 |---|---|---|---|---|
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $22.14 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $18.00 | xtxpleasecallme |
-| Pacers vs. Clippers | Clippers | $9.32 | $0.06 | Sassy-Bucket |
+| Pacers vs. Clippers | Clippers | $9.32 | $0.04 | Sassy-Bucket |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $9.19 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.39 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
@@ -21,7 +21,7 @@ _Updated Mon, 21 Dec 2026 05:22:47 GMT · paper money only_
 | Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $4.12 | 0x6ac5bb06 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.82 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.81 | xtxpleasecallme |
 
 ## Latest trades
 
