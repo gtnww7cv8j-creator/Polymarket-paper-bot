@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xe5d16bd7f50df3aa11086e98cb7ba2edd3f7efc132b9255021f8ae63887af1b0:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
-    "time": 1797808190403,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Lions",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe5d16bd7f50df3aa11086e98cb7ba2edd3f7efc132b9255021f8ae63887af1b0",
-    "reason": "not enough cash ($0.01) for $6.3"
-  },
-  {
     "id": "0x2e89c553414d52127220525080236a48cd168005555e079dc546730c3b85b078:506090638533744620459563677093521355761960845281102300500811063471535816705:BUY",
     "time": 1797808190407,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0xe7918a4694c7bc850679699bedc21f5150e867c00fe5d1506d7c580f3dac3cc7",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xea901edebf18728d49efa32d53d7c1d5af6dc356a06b286a9229048f2e3360bb:804097198264168328869344314099652567703831165694495401655565943839823757313:BUY",
+    "time": 1797812954546,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Jazz vs. Cavaliers",
+    "slug": "nba-uta-cle-2026-12-20",
+    "outcome": "Cavaliers",
+    "asset": "804097198264168328869344314099652567703831165694495401655565943839823757313",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xea901edebf18728d49efa32d53d7c1d5af6dc356a06b286a9229048f2e3360bb",
+    "reason": "not enough cash ($0.01) for $2.23"
   }
 ]
