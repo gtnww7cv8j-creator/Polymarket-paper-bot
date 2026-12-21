@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xef101de64912b59c27619172832c97f6c5e70b823e1c52bbe411787d19007b92:1022780076959565655812855234740234423069990513582520907692112063629772194049:BUY",
-    "time": 1797861278408,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will KC Crosbie win the RNC Chair election?",
-    "slug": "will-kc-crosbie-win-the-rnc-chair-election",
-    "outcome": "No",
-    "asset": "1022780076959565655812855234740234423069990513582520907692112063629772194049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xef101de64912b59c27619172832c97f6c5e70b823e1c52bbe411787d19007b92",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xc2eeb37c9c006257d04768cb494143d5c7750f3009e9c0efec68199f82216188:84886237517568832257919168491443972782816287990756528773404418514172345716148:BUY",
     "time": 1797861313341,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x24d3024b82b23a24629df87103bd0a0ab0be3ee1cf58a5204f6b3590a96f9b32",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x6e5e0ed5afa55f59e86f8c8d1fba0da4fb8a8ea5d6b144d5d4c1a742ff79761b:1131275181390020274720414660600434356644531074749331839871268848315794456832:BUY",
+    "time": 1797867124802,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Achille Lauro represent Italy at Eurovision 2027?",
+    "slug": "will-achille-lauro-represent-italy-at-eurovision-2027",
+    "outcome": "Yes",
+    "asset": "1131275181390020274720414660600434356644531074749331839871268848315794456832",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6e5e0ed5afa55f59e86f8c8d1fba0da4fb8a8ea5d6b144d5d4c1a742ff79761b",
+    "reason": "settles 2027-02-20, more than 2 days out"
   }
 ]
