@@ -64,15 +64,19 @@ export async function getMidpoint(asset: string): Promise<number | null> {
   } catch { return null; }
 }
 
-const endCache = new Map<string, number | null>();
-// When the market is scheduled to settle (ms since epoch), or null if unknown.
-export async function getEndDate(conditionId: string): Promise<number | null> {
-  if (!endCache.has(conditionId)) {
-    const m = rows(await getJson(`${config.gammaApi}/markets?condition_ids=${conditionId}`))[0];
-    endCache.set(conditionId, m?.endDate ? Date.parse(m.endDate) : null);
+const metaCache = new Map<string, { end: number | null; game: string }>();
+// When the market settles (ms since epoch) and which game/event it belongs to. The spread, total
+// and winner markets of one game share the same event, so caps can be applied per game.
+export async function getMarketMeta(conditionId: string): Promise<{ end: number | null; game: string }> {
+  if (!metaCache.has(conditionId)) {
+    const m = rows(await getJson(`${config.gammaApi}/markets?condition_ids=${conditionId}`))[0]
+      ?? rows(await getJson(`${config.gammaApi}/markets?condition_ids=${conditionId}&closed=true`))[0];
+    const ev = (m?.events ?? [])[0];
+    metaCache.set(conditionId, { end: m?.endDate ? Date.parse(m.endDate) : null, game: String(ev?.slug ?? ev?.id ?? conditionId) });
   }
-  return endCache.get(conditionId) ?? null;
+  return metaCache.get(conditionId)!;
 }
+export const getEndDate = async (conditionId: string) => (await getMarketMeta(conditionId)).end;
 
 // Resolution info: is the market closed, and what is this outcome token worth (0..1)?
 export async function getResolution(conditionId: string, asset: string): Promise<{ closed: boolean; value: number | null }> {

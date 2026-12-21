@@ -1,7 +1,7 @@
 // Copy-trading bot (paper mode): follows the top Polymarket traders by P&L and
 // mirrors their trades with a fixed stake, the way the tutorial video does.
 import { config } from "./config.ts";
-import { getEndDate, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
+import { getMarketMeta, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
 import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
 
 if (config.mode !== "paper") {
@@ -42,18 +42,31 @@ function stakeFor(s: State, t: Trade, typicalUsd: number): { usd: number; note: 
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
-  const end = await getEndDate(t.conditionId);
+  const { end, game } = await getMarketMeta(t.conditionId);
   if (!end || end - Date.now() > config.maxDaysToSettle * 864e5)
     return appendTrade(entry(t, who, { reason: end ? `settles ${new Date(end).toISOString().slice(0, 10)}, more than ${config.maxDaysToSettle} days out` : "no settle date" }));
   if (t.price < config.minPrice || t.price > config.maxPrice)
     return appendTrade(entry(t, who, { reason: `price ${t.price} outside ${config.minPrice}-${config.maxPrice}` }));
-  const { usd: stake, note } = stakeFor(s, t, typicalUsd);
+  const sized = stakeFor(s, t, typicalUsd);
+  // Hard limit per game: count every open bet on the same game (any market, any trader, every add).
+  let onGame = 0;
+  for (const p of Object.values(s.positions)) {
+    if (!p.game) p.game = (await getMarketMeta(p.conditionId).catch(() => ({ game: p.conditionId }))).game;
+    if (p.game === game) onGame += p.cost;
+  }
+  const longShot = t.price < config.longShotPrice;
+  const cap = longShot ? config.maxLongShotPerGameUsd : config.maxPerGameUsd;
+  const room = Math.round((cap - onGame) * 100) / 100;
+  if (room < config.minStakeUsd)
+    return appendTrade(entry(t, who, { reason: `game limit: already $${onGame.toFixed(2)} on this game (max $${cap}${longShot ? " for a long shot" : ""})` }));
+  const stake = Math.min(sized.usd, room);
+  const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap} game limit` : "");
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
   const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
-    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price };
+    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game };
   pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + stake); pos.lastPrice = price;
   s.positions[t.asset] = pos;
   s.cash = r4(s.cash - stake);

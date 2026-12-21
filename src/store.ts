@@ -11,7 +11,7 @@ export const TRADES_FILE = join(DATA_DIR, "trades.json");
 
 export type Position = {
   asset: string; conditionId: string; title: string; slug: string; outcome: string;
-  shares: number; cost: number; copiedFrom: string; openedAt: number; lastPrice: number | null;
+  shares: number; cost: number; copiedFrom: string; openedAt: number; lastPrice: number | null; game?: string;
 };
 export type State = {
   mode: string; startingCash: number; cash: number; realizedPnl: number;
