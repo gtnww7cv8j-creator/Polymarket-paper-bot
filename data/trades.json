@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xc3e77b468e776aad323a06aaa9ba5eeee0994dd42009babab5484eb08a536768:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815306260,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc3e77b468e776aad323a06aaa9ba5eeee0994dd42009babab5484eb08a536768",
-    "reason": "not enough cash ($0.01) for $1.1"
-  },
-  {
     "id": "0x9746b760744d1ba62278914106de6316b3d7911a7b078b91f8114d921f374cb5:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815306264,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x37c84591a9f6d085ee91e672b78604005ca5de17de85185ad08b4931afa6186d",
     "reason": "not enough cash ($0.41) for $2.99"
+  },
+  {
+    "id": "0xfe297204bcadf0313779da3a0fe67035ef4ae0a4106b8a91d2fa170341741c1f:569404649230226209840169903281720100920419665892779734054990645781074018305:BUY",
+    "time": 1797822941166,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
+    "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office",
+    "outcome": "No",
+    "asset": "569404649230226209840169903281720100920419665892779734054990645781074018305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfe297204bcadf0313779da3a0fe67035ef4ae0a4106b8a91d2fa170341741c1f",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
