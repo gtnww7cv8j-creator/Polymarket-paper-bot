@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xda477a2539353a1ba3fbb9e0c5644749b2880853b0d8473cb050f55d5e3e1675:979220163182478889591402274105895001490712224637486378324257589050803749120:BUY",
-    "time": 1797847211443,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Raphael Warnock run but lose the 2028 Democratic nomination?",
-    "slug": "will-raphael-warnock-run-but-lose-the-2028-democratic-nomination",
-    "outcome": "Yes",
-    "asset": "979220163182478889591402274105895001490712224637486378324257589050803749120",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xda477a2539353a1ba3fbb9e0c5644749b2880853b0d8473cb050f55d5e3e1675",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0xd4c2efdcd2c3e6ad4850571b58a823be274be9063e52ed9551065411e532ad2e:94999651858763638686598744783759704729343332931907392759622870270666021947955:BUY",
     "time": 1797847211669,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x67cc48993ca588b3ad3d1872d0a7d58d0ba429dac5664bb7c31a5dafd6f803a0",
     "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0x5d92beef76373c8c1bbb749621b9515756756866e27d31d1308b930e53050571:1188798982240256167316615911513322384572489881331520905506605811080810725632:BUY",
+    "time": 1797859244166,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-355m-and-365m-tighter-brackets",
+    "outcome": "Yes",
+    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725632",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5d92beef76373c8c1bbb749621b9515756756866e27d31d1308b930e53050571",
+    "reason": "not enough cash ($0.39) for $8.17"
   }
 ]
