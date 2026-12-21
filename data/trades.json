@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xb0b47167729008a0bf52b7563547e9c35eda0ce6e85b669b13e427dc8dd64b41:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815549759,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb0b47167729008a0bf52b7563547e9c35eda0ce6e85b669b13e427dc8dd64b41",
-    "reason": "not enough cash ($0.01) for $7.23"
-  },
-  {
     "id": "0x29cfe75b03e3e6ea82c68b3002e5805e44327f01856c38a8cad88a9167b650f2:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815549763,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x4182a4f4c61ae4d062608c5be2634c94b3055e258caab2df009bd75c57799dce",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0xcf1097a357d3bd22e6f38022859e5c0a1fd9ea90a5cd9ec6c54d5d23823293fb:800196745440294971826197134581536122656077727817702229586473661384550776833:BUY",
+    "time": 1797825820059,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Howard Lutnick be named in newly released Epstein files by March 31, 2027?",
+    "slug": "will-howard-lutnick-be-named-in-newly-released-epstein-files-by-march-31-2027",
+    "outcome": "No",
+    "asset": "800196745440294971826197134581536122656077727817702229586473661384550776833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf1097a357d3bd22e6f38022859e5c0a1fd9ea90a5cd9ec6c54d5d23823293fb",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
