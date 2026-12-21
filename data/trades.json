@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1a6c7d5a416dc80696d682c02bc5ed53f22ce0a5bed134aecf681faba3122e5d:68981444222265260402582116962631196181704134238616582049357731706167162041165:BUY",
-    "time": 1797833043385,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Mexico GDP growth in Q4 2026 be between 2.5% and 3.0%?",
-    "slug": "will-mexico-gdp-growth-in-q4-2026-be-between-2pt5-and-3pt0",
-    "outcome": "Yes",
-    "asset": "68981444222265260402582116962631196181704134238616582049357731706167162041165",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1a6c7d5a416dc80696d682c02bc5ed53f22ce0a5bed134aecf681faba3122e5d",
-    "reason": "settles 2027-01-29, more than 2 days out"
-  },
-  {
     "id": "0xe8d25cf36a584ad88b89877dfd68f4c180c3f79e0450c269a5d1f4f5480aaff5:591841087873476684144797838627398832998303154095220668458840641874243354624:BUY",
     "time": 1797833043391,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x0e39ed8ff28bd18e9b79cd3746b2708ebe54ca3856f0de388c6d94966bd75d1a",
     "reason": "not enough cash ($0.39) for $8.11"
+  },
+  {
+    "id": "0x17b951113f92078aff90237fbc5e2dfef688b2af8b4ffaa4b92fd7ef35c7fd2d:1265448065047321756201624147444526862090085487592730278852791042746368393217:BUY",
+    "time": 1797848226387,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Suzanne LaFrance win the 2027 Anchorage mayoral election?",
+    "slug": "will-suzanne-lafrance-win-the-2027-anchorage-mayoral-election",
+    "outcome": "No",
+    "asset": "1265448065047321756201624147444526862090085487592730278852791042746368393217",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x17b951113f92078aff90237fbc5e2dfef688b2af8b4ffaa4b92fd7ef35c7fd2d",
+    "reason": "settles 2027-04-07, more than 2 days out"
   }
 ]
