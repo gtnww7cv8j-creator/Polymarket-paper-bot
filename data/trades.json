@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfca40c94ff775f0c014de1a0628d4f810af6b3200a157f77bea1a5ac71ffb9eb:70080508359770846624642049464435286329681004521391993349042943302144621636896:BUY",
-    "time": 1797845673546,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Breece Hall have 699.5+ rushing yards in the 2026-27 NFL regular season?",
-    "slug": "breece-hall-699pt5-rushing-yards-2026-27",
-    "outcome": "Yes",
-    "asset": "70080508359770846624642049464435286329681004521391993349042943302144621636896",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfca40c94ff775f0c014de1a0628d4f810af6b3200a157f77bea1a5ac71ffb9eb",
-    "reason": "settles 2027-01-27, more than 2 days out"
-  },
-  {
     "id": "0x4d86739926cd2e66e83c1dc6b9fd6c5c0481cf08844ec9d612e9ef0ba77b45c9:8399490146598826523728993978205877851272961778930621974798636533558285891229:BUY",
     "time": 1797845673672,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x2217f5bd90ee6263bd11370058afeeb67e4aa650242eb8c7b67641494a287205",
     "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0x21bc44fea7a3f84fec78f4c3e0e65a7c22e4df6e28f4e32acb34f486aa6e5af7:60627611922741067460925016602165487743117047836226934701962220609565073390497:BUY",
+    "time": 1797857813741,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will any state enact a data center moratorium by December 31?",
+    "slug": "will-any-state-enact-a-data-center-moratorium-by-december-31-20260707003733282",
+    "outcome": "Yes",
+    "asset": "60627611922741067460925016602165487743117047836226934701962220609565073390497",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x21bc44fea7a3f84fec78f4c3e0e65a7c22e4df6e28f4e32acb34f486aa6e5af7",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
