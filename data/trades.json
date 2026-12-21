@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5c65fdfab47373bd3bb2dcce9c026c9845d609b3bc87ecb8d8722beac0f745d5:1188798982240256167316615911513322384572489881331520905506605811080810725888:BUY",
-    "time": 1797882013937,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 365m and 375m?",
-    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-365m-and-375m-tighter-brackets",
-    "outcome": "Yes",
-    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725888",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5c65fdfab47373bd3bb2dcce9c026c9845d609b3bc87ecb8d8722beac0f745d5",
-    "reason": "not enough cash ($0.39) for $10.52"
-  },
-  {
     "id": "0x14a2c5c0514866649fe676a2df2664fbf6aa92c7e88b3b789cda0f9000365290:1188798982240256167316615911513322384572489881331520905506605811080810725888:BUY",
     "time": 1797882013942,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x0fdbeea606d3aef9771dcea8dfd532c3c60ac5fba485b1b89b2041d88b3a20c1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5893f5f0b2d2da74f535f5358bfc2edeeb54df3134e6553248767585ba86b991:21194348812501572397828575546593127506395095702616050527692525502930568718132:BUY",
+    "time": 1797885357914,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Suez Canal be 42+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-suez-canal-be-42-on-december-31",
+    "outcome": "No",
+    "asset": "21194348812501572397828575546593127506395095702616050527692525502930568718132",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5893f5f0b2d2da74f535f5358bfc2edeeb54df3134e6553248767585ba86b991",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
