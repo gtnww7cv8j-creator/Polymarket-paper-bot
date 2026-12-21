@@ -48,7 +48,7 @@ npm run reset        # wipe the paper account and start over
 | `POLL_MS` | 30000 | Poll interval |
 | `MAX_TRADE_AGE_SEC` | 600 | Ignore trades older than this |
 | `MAX_DAYS_TO_SETTLE` | 2 | Only copy bets on markets that settle within this many days |
-| `MAX_PER_GAME_PCT` | 0.25 | Most of the account (cash + open bets) on one game: spread, total and winner markets combined, every add counted |
+| `MAX_PER_GAME_PCT` | 0.25 | Most of the account (cash + open bets) on one bet. Every add, trader and live buy on that bet counts; a different bet on the same game (e.g. winner vs over/under) has its own limit |
 | `MAX_PER_GAME_USD` | 0 (off) | Optional fixed $ cap per game |
 | `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0 (off) / 5 | Optional smaller game cap for long shots |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
