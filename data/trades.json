@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x72c53cc80a21f304fb01911945e69aec2680e503da14a8c87b9264549e529dbc:774046564303860928559852752784536334172560497075075368998311931813992333313:SELL",
-    "time": 1797863947047,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x3798bde457978af9aaf95a52de99853fafef9fb1",
-    "traderName": "0x72d15794cef9DD3171442A1CDa3084EB58e85a60-1779887246239",
-    "title": "Bitcoin Up or Down - December 21, 9:35AM-9:40AM ET",
-    "slug": "btc-updown-5m-1797863700",
-    "outcome": "Down",
-    "asset": "774046564303860928559852752784536334172560497075075368998311931813992333313",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x72c53cc80a21f304fb01911945e69aec2680e503da14a8c87b9264549e529dbc",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x5783dd01ad3c97dfdfcc822e367eaa166f069fba30e9b2448969a99cc79e262f:774046564303860928559852752784536334172560497075075368998311931813992333313:SELL",
     "time": 1797863947052,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xb5eeadc9ba06cee6174eaeef6f9135d79a1d853fd874fd317761ac39746fe6bc",
     "reason": "settles 2027-01-11, more than 2 days out"
+  },
+  {
+    "id": "0x447b8f6d32cdc8a9ef2650a3e1aca2ebe10621447f58bf5f88ce5b746d089d57:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
+    "time": 1797869699017,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Washington Capitals vs. Toronto Maple Leafs",
+    "slug": "nhl-wsh-tor-2026-12-21",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "590802862080013207856427252079495452534960692553735905375140570836676640769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x447b8f6d32cdc8a9ef2650a3e1aca2ebe10621447f58bf5f88ce5b746d089d57",
+    "reason": "not enough cash ($0.39) for $1"
   }
 ]
