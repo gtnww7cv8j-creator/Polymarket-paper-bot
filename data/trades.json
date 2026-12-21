@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x2b4dbdb106c76e71c307bca392fcd396cb1db06d93ca9e1c421d9a3780898982:1027426998759950753893163489222528022778560206638128488000316169196109038592:BUY",
-    "time": 1797827459080,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "760-779 votes for Ilse Aigner for President of Germany?",
-    "slug": "760-779-votes-for-ilse-aigner-for-president-of-germany",
-    "outcome": "Yes",
-    "asset": "1027426998759950753893163489222528022778560206638128488000316169196109038592",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2b4dbdb106c76e71c307bca392fcd396cb1db06d93ca9e1c421d9a3780898982",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0xe3a9f76be4d0bd607cd26eb20cedf2a1db6b7e72ce9ad321ec5cef9cd8533670:1027426998759950753893163489222528022778560206638128488000316169196109039104:BUY",
     "time": 1797827459112,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x55b3c8cb5437570564b8ccf1caacbc52cef4f67526e0fa54f19afe84555f64c8",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0xef78d503a73d884626a0db6115558430907d566c3c27b7b5453973803d7f57e5:869959452236416357118982774997726544799091532613011060224874479070757257216:BUY",
+    "time": 1797841385249,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ukraine target Moscow on December 19, 2026?",
+    "slug": "will-ukraine-target-moscow-on-december-19-2026",
+    "outcome": "Yes",
+    "asset": "869959452236416357118982774997726544799091532613011060224874479070757257216",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xef78d503a73d884626a0db6115558430907d566c3c27b7b5453973803d7f57e5",
+    "reason": "not enough cash ($0.39) for $1"
   }
 ]
