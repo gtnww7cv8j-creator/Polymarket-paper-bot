@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xedec46890ff000dc240a27b8c220a6185127cbe09a5703c0aa0b22e3465311f1:514530701651257567818434579466167127067817691816302548538772731847742849025:BUY",
-    "time": 1797813504124,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 32+ ships transit the Bab el-Mandeb Strait on any day week of December 21?",
-    "slug": "will-32-ships-transit-the-bab-el-mandeb-strait-on-any-day-week-of-december-21",
-    "outcome": "No",
-    "asset": "514530701651257567818434579466167127067817691816302548538772731847742849025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xedec46890ff000dc240a27b8c220a6185127cbe09a5703c0aa0b22e3465311f1",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xddf16864f88315f5e068e245bbdf9401410cc587df425b595933a5f9fab7b373:514530701651257567818434579466167127067817691816302548538772731847742849025:BUY",
     "time": 1797813538735,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x23393cdc84e22a8cc7bc03c89e4c880c123d687f03d9e86e69067f5f5838fccf",
     "reason": "not enough cash ($0.01) for $1.2"
+  },
+  {
+    "id": "0x4157feea13de2715d6b6350495249449457e086a820c4ad317ef1842cf669c74:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
+    "time": 1797815860889,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Spread: Vikings (-2.5)",
+    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
+    "outcome": "Lions",
+    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4157feea13de2715d6b6350495249449457e086a820c4ad317ef1842cf669c74",
+    "reason": "not enough cash ($0.01) for $6.1"
   }
 ]
