@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa01c6b35cd6f994f011da627c8029b7d063a97bfff3d0331bdd39ec729f2f5a2:1350831742604159887194516244105933867205454248819578559287461601560703795456:BUY",
-    "time": 1797838375355,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-70-75",
-    "outcome": "Yes",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703795456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa01c6b35cd6f994f011da627c8029b7d063a97bfff3d0331bdd39ec729f2f5a2",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xd83d46224933248ffb9a4c422c9460e68dc1bda8195eb02988562167e9f0da2b:766889739633799016905094068447993288891752940814056073732495040855316365312:BUY",
     "time": 1797838408371,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x452a886908af1e73d60e2c9e0996125e7eca57e5d80c897a99c1cc2ddfe8189e",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x017c5656bcb8034fb9c7fe1714161c02c74651d28837fb7b022a4fad3e19de72:41119311224991932210806735752569565461089830465239208410685896644327926413825:BUY",
+    "time": 1797851509707,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Christopher Nolan win Best Director at the 32nd Critics Choice Awards?",
+    "slug": "will-christopher-nolan-win-best-director-at-the-32nd-critics-choice-awards",
+    "outcome": "No",
+    "asset": "41119311224991932210806735752569565461089830465239208410685896644327926413825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x017c5656bcb8034fb9c7fe1714161c02c74651d28837fb7b022a4fad3e19de72",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
