@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xe4688a4864855fc8fa4498ce573fd2ef059927bfd458c6aba11949e00ddb7f8e:769500042546346667606535423587805888919154818056089935233442443377323802625:BUY",
-    "time": 1797842638474,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Moscow air traffic suspended by December 31, 2026?",
-    "slug": "moscow-air-traffic-suspended-by-december-31-2026-20261212",
-    "outcome": "No",
-    "asset": "769500042546346667606535423587805888919154818056089935233442443377323802625",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4688a4864855fc8fa4498ce573fd2ef059927bfd458c6aba11949e00ddb7f8e",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x89c9e87454e10f674bc2986bdd6f5be05179384ef4888aa35d2aaa4819a87fce:554605118241815893901556054795895568840693514577661726262638969359391784961:BUY",
     "time": 1797842673309,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xea335cbcdb4085d55189ea6c22570deb9b88c379a28fa0be0ea129f27544358b",
     "reason": "not enough cash ($0.39) for $5.4"
+  },
+  {
+    "id": "0xff4d80cda7a4be521dfa491c7601de24959f90c77e53ca5c943b75e136eec7ad:1350872689672624382538271015587981317346952424452627638269789914731370250752:BUY",
+    "time": 1797855062762,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Canada's GDP growth rate MoM in October 2026 be between 0.2% and 0.3%?",
+    "slug": "will-canadas-gdp-growth-rate-mom-in-october-2026-be-between-0pt2-and-0pt3",
+    "outcome": "Yes",
+    "asset": "1350872689672624382538271015587981317346952424452627638269789914731370250752",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xff4d80cda7a4be521dfa491c7601de24959f90c77e53ca5c943b75e136eec7ad",
+    "reason": "settles 2026-12-23, more than 2 days out"
   }
 ]
