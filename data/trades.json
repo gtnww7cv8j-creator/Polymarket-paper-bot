@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x2aa6c5dc9e245e1f1aae26c1c314e281ebafe4b28724fe91950e9ce832d43f0e:52833793216659629987091317352950095009058096430593160831827879731180903924887:BUY",
-    "time": 1797820761255,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Matt Damon be nominated for Best Actor at the 99th Academy Awards?",
-    "slug": "will-matt-damon-be-nominated-for-best-actor-at-the-99th-academy-awards",
-    "outcome": "Yes",
-    "asset": "52833793216659629987091317352950095009058096430593160831827879731180903924887",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2aa6c5dc9e245e1f1aae26c1c314e281ebafe4b28724fe91950e9ce832d43f0e",
-    "reason": "settles 2027-01-21, more than 2 days out"
-  },
-  {
     "id": "0x28c36db825f681fe4de1badbbe2c13c0af8c721eb25fd632fe1ca64256b338d9:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797820827263,
     "status": "SKIPPED",
@@ -7250,5 +7232,41 @@
     "pnl": null,
     "sourceTx": "0x7edfcf21e25166a1a0380daab87531eb46f0fc16252f52ef62546de598ea348f",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe0cff55c25faf2e8914fc5d88d7e6723a0460eb1796b7a97cf0507de8c235d01:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
+    "time": 1797832205732,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
+    "outcome": "Yes",
+    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388675840",
+    "price": 0.185,
+    "shares": 10.5405,
+    "usd": 1.95,
+    "pnl": null,
+    "sourceTx": "0xe0cff55c25faf2e8914fc5d88d7e6723a0460eb1796b7a97cf0507de8c235d01",
+    "reason": "trader bet $3 vs usual $9 (0.4x)"
+  },
+  {
+    "id": "0x4a71b8bf32ba63603cd1fc523c6e4e90ef3e7099017c859a84b4696d63368a47:84013251575036609625714153358046472810975905524622446351980249299481842671853:BUY",
+    "time": 1797832205783,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+    "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4a71b8bf32ba63603cd1fc523c6e4e90ef3e7099017c859a84b4696d63368a47",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
