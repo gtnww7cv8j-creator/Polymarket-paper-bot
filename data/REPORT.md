@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 21:34:12 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 21:35:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $118.81 | **-$46.19** | $1.28 | -$80.16 | 15 | 12 / 12 |
+| $118.25 | **-$46.75** | $0.28 | -$80.16 | 16 | 12 / 12 |
 
 ## Open bets
 
@@ -12,11 +12,11 @@ _Updated Mon, 21 Dec 2026 21:34:12 GMT · paper money only_
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $48.66 | xtxpleasecallme |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.67 | chubbytoro |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.90 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
 | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.89 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.70 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.84 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.33 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.99 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.78 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $1.84 | xtxpleasecallme |
@@ -25,11 +25,13 @@ _Updated Mon, 21 Dec 2026 21:34:12 GMT · paper money only_
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.21 | xtxpleasecallme |
 | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.09 | xtxpleasecallme |
+| Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $1.00 | $1.00 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 21:35 | BUY | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $1.00 |  | trader bet $3 vs usual $156 (0.0x) |
 | 12-21 21:25 | BUY | Patriots vs. Chiefs: O/U 36.5 | Under | $2.04 |  | trader bet $4 vs usual $11 (0.4x) |
 | 12-21 21:14 | BUY | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 |  | trader bet $9 vs usual $1 (6.3x) |
 | 12-21 21:09 | BUY | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 |  | trader bet $4 vs usual $6 (0.6x) |
@@ -69,4 +71,3 @@ _Updated Mon, 21 Dec 2026 21:34:12 GMT · paper money only_
 | 12-20 23:00 | BUY | Jazz vs. Cavaliers: O/U 237.5 | Under | $1.00 |  | trader bet $3 vs usual $5025 (0.0x) |
 | 12-20 22:59 | BUY | Jazz vs. Cavaliers: O/U 239.5 | Over | $1.11 |  | trader bet $1 vs usual $4 (0.2x) |
 | 12-20 22:59 | BUY | Jazz vs. Cavaliers: O/U 237.5 | Under | $1.00 |  | trader bet $1048 vs usual $6515 (0.2x) |
-| 12-20 22:58 | SETTLED | Wizards vs. Nets | Nets | $2.52 | $0.52 | market resolved: won |
