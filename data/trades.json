@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x16ca6d5facc670c00a442fe175832bf5c5e8d87136089a7f833210c164f2dbf9:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
-    "time": 1797815687792,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Vikings",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x16ca6d5facc670c00a442fe175832bf5c5e8d87136089a7f833210c164f2dbf9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x13ca923f25d16d22aeedc94787edf6700f8868fce045c965ea7f785ef4b3ab12:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797815688316,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x9214eb40c38ed3eeb430f2aebc2a09c9f5643247df8be404d4f63f657f4c4de1",
     "reason": "not enough cash ($0.41) for $2.41"
+  },
+  {
+    "id": "0xe1ae68aa2a438be822b752c893337125651d28f4540b48a2d608a4a5f0272d03:29140331168386099326770568331905076099150043553668106763816347544871972404905:BUY",
+    "time": 1797826556425,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be 24 or below on January 8?",
+    "slug": "will-the-fear-greed-index-be-0-24-on-january-8-2027",
+    "outcome": "Yes",
+    "asset": "29140331168386099326770568331905076099150043553668106763816347544871972404905",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe1ae68aa2a438be822b752c893337125651d28f4540b48a2d608a4a5f0272d03",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
