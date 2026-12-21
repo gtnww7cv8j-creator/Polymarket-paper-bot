@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xc034a89a6a8bb38fdc57003f05b82e21bc5f0d900fa523582ce2218c3d5fefa0:887864980839555062004357753250477926025370201775713178405673929208468865025:BUY",
-    "time": 1797826119327,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 320+ ships transit the Suez Canal week of December 21?",
-    "slug": "will-320-ships-transit-the-suez-canal-week-of-december-21",
-    "outcome": "No",
-    "asset": "887864980839555062004357753250477926025370201775713178405673929208468865025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc034a89a6a8bb38fdc57003f05b82e21bc5f0d900fa523582ce2218c3d5fefa0",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x87c793d35b2f5dffd2c8b2d397c0602eb5369adf83f7eb666a51b93c9e3b7a51:39837385690303579870717217200412085690608514752076614686048080531386540862921:BUY",
     "time": 1797826152516,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x4b45c78a71c3ad91b3f30c562ac35cc353b05e9ac25e0bd2d49f70146ff4a9ed",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x031162809bec9f6a98d412bffe78c643de0a5269d04d64d942dba413bffb40cf:84013251575036609625714153358046472810975905524622446351980249299481842671853:BUY",
+    "time": 1797839242888,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+    "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
+    "outcome": "Yes",
+    "asset": "84013251575036609625714153358046472810975905524622446351980249299481842671853",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x031162809bec9f6a98d412bffe78c643de0a5269d04d64d942dba413bffb40cf",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
