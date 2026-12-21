@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xf7feb131c9a0f7e58026bf6a3adedf8ffa599d534a15ac2976c8427e8a49915c:597081084731325922861787944334746171307407052182705776879470810299623276545:BUY",
-    "time": 1797816103469,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Pacers vs. Clippers: O/U 224.5",
-    "slug": "nba-ind-lac-2026-12-20-total-224pt5",
-    "outcome": "Under",
-    "asset": "597081084731325922861787944334746171307407052182705776879470810299623276545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf7feb131c9a0f7e58026bf6a3adedf8ffa599d534a15ac2976c8427e8a49915c",
-    "reason": "not enough cash ($0.01) for $6.54"
-  },
-  {
     "id": "0xb0b37d098818da5a7ede54026be4eb03c0a1a70a6101b674b36c6158368c5e57:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797816137788,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0xb314fee3f7c3109a5baafd2607cfcf4eada7e1ad155b5ec546426e78c3042510",
     "reason": "not enough cash ($0.41) for $1"
+  },
+  {
+    "id": "0xe09f05290a819d2db4d834e09a0ba16e824203dbcc3c5de9cee7b2712181b1ac:687730315685955045758552210567093616471601251797790840744533452372146388992:BUY",
+    "time": 1797827324749,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Magic (-12.5)",
+    "slug": "nba-sac-orl-2026-12-21-spread-home-12pt5",
+    "outcome": "Magic",
+    "asset": "687730315685955045758552210567093616471601251797790840744533452372146388992",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe09f05290a819d2db4d834e09a0ba16e824203dbcc3c5de9cee7b2712181b1ac",
+    "reason": "not enough cash ($0.41) for $9.27"
   }
 ]
