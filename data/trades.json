@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xc5caf80880c66ebcb5c5f675401b7628cb7a6879b06271f1abd30517975a40c5:21527446005162722668702146847806837944786417986794925592709069062391666573103:BUY",
-    "time": 1797824048276,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
-    "slug": "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
-    "outcome": "No",
-    "asset": "21527446005162722668702146847806837944786417986794925592709069062391666573103",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc5caf80880c66ebcb5c5f675401b7628cb7a6879b06271f1abd30517975a40c5",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x21c4496b818e11c0cfbd840bea97c23751151ee7208383e29ed08dcdb02a232a:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
     "time": 1797824081474,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x3fa6e56a26587d5316fc455fba46ae98ba3118a1096292d14cb1b9cc2eeebd9e",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd88da526ae593b85239a0dc898e442ec7f82ef58465ef3cc8461765a4d0e5ba1:1164610593436308034614497721331562430519554681281329420419475880576668401664:BUY",
+    "time": 1797837575628,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Grand Theft Auto V\" win Hall of Fame at the 2026 Steam Awards?",
+    "slug": "will-grand-theft-auto-v-win-hall-of-fame-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "1164610593436308034614497721331562430519554681281329420419475880576668401664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd88da526ae593b85239a0dc898e442ec7f82ef58465ef3cc8461765a4d0e5ba1",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
