@@ -1870,24 +1870,6 @@
     "reason": "trader bet $3 vs usual $9 (0.4x)"
   },
   {
-    "id": "0x1909808640bbe0c1cc98334401ea35d009045f9948efe6e92df8b05f4fe3508e:18146951508434162834986559868169145042419465081062110914456325949613735010703:BUY",
-    "time": 1797832876404,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Patrick Mahomes win the 2026 NFL Comeback Player of the Year award for the 2026-27 NFL season?",
-    "slug": "will-patrick-mahomes-win-the-2026-nfl-comeback-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005217471",
-    "outcome": "No",
-    "asset": "18146951508434162834986559868169145042419465081062110914456325949613735010703",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1909808640bbe0c1cc98334401ea35d009045f9948efe6e92df8b05f4fe3508e",
-    "reason": "settles 2027-02-11, more than 2 days out"
-  },
-  {
     "id": "0x8ca676da84fdd1cd6eda2cb2c4c42e88f9e37988806031c680f11fd4264a19a9:1078062713282885891698374100679194626463552497596976434682094373180907979776:BUY",
     "time": 1797832876432,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x18d28a593c56488b448990c43b69541dfe6ed0c2ce90173deb4bae2bb6e8d0c6",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd20dceb0acde877c0d29e4c29380d639b64500d559ea81ffae844b370aec6195:1342259074050923629821017879754278453245604228069042497668252451864332730624:BUY",
+    "time": 1797847981914,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dan Meuser be the 2028 Republican nominee for Senate in Pennsylvania?",
+    "slug": "will-dan-meuser-be-the-2028-republican-nominee-for-senate-in-pennsylvania",
+    "outcome": "Yes",
+    "asset": "1342259074050923629821017879754278453245604228069042497668252451864332730624",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd20dceb0acde877c0d29e4c29380d639b64500d559ea81ffae844b370aec6195",
+    "reason": "settles 2028-04-26, more than 2 days out"
   }
 ]
