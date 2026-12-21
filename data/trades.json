@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0xdc9e9751fd8d65d15f1953291e9355a450cfde18b93a815b8e3fd447fc6386c7:808541673714306179584691828819361921548374410123494642977770893781000781824:BUY",
-    "time": 1797830237342,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Knicks vs. Cavaliers: O/U 219.5",
-    "slug": "nba-nyk-cle-2026-12-21-total-219pt5",
-    "outcome": "Over",
-    "asset": "808541673714306179584691828819361921548374410123494642977770893781000781824",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdc9e9751fd8d65d15f1953291e9355a450cfde18b93a815b8e3fd447fc6386c7",
-    "reason": "not enough cash ($1.00) for $1"
-  },
-  {
     "id": "0x22c0abeb99b809d2908a6fcdb6aa493d86ef89344e3626cf41a58dc86e876f12:594585962942917960928100309945027605680866505100829798049159241821335846912:BUY",
     "time": 1797830237348,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x8eee6a18906f451b49a87c3522b2f66981d1e66dd7d8ccc9fe6c53cd87706f84",
     "reason": "not enough cash ($0.39) for $1.04"
+  },
+  {
+    "id": "0x226d1ffb6a0c43a338fe48a269244a0fe58a5a04399c0d77b2f738041361fe41:667032027569507696340214294602340194878343997512005662538805722941728227328:BUY",
+    "time": 1797845185087,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Safa vs. Qarabag FK: O/U 2.5",
+    "slug": "aze1-saf-qar-2026-12-21-total-2pt5",
+    "outcome": "Over",
+    "asset": "667032027569507696340214294602340194878343997512005662538805722941728227328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x226d1ffb6a0c43a338fe48a269244a0fe58a5a04399c0d77b2f738041361fe41",
+    "reason": "not enough cash ($0.39) for $1.07"
   }
 ]
