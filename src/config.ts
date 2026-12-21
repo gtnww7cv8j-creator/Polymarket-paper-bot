@@ -18,7 +18,7 @@ export const config = {
   maxTradeAgeSec: num("MAX_TRADE_AGE_SEC", 600), // ignore trades older than this when first seen
   maxDaysToSettle: num("MAX_DAYS_TO_SETTLE", 2), // only copy bets on markets that settle within this many days
   maxPerGameUsd: num("MAX_PER_GAME_USD", 15),        // total we can have on one game/event, all markets and adds combined
-  longShotPrice: num("LONG_SHOT_PRICE", 0.35),        // a pick priced below this counts as a long shot
+  longShotPrice: num("LONG_SHOT_PRICE", 0),           // optional: picks priced below this get a smaller game cap (0 = off)
   maxLongShotPerGameUsd: num("MAX_LONG_SHOT_PER_GAME_USD", 5), // ...and then the game cap is this instead
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),

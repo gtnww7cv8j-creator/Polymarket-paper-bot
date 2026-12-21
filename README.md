@@ -49,7 +49,7 @@ npm run reset        # wipe the paper account and start over
 | `MAX_TRADE_AGE_SEC` | 600 | Ignore trades older than this |
 | `MAX_DAYS_TO_SETTLE` | 2 | Only copy bets on markets that settle within this many days |
 | `MAX_PER_GAME_USD` | 15 | Most we can have on one game (spread, total and winner markets combined, every add counted) |
-| `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0.35 / 5 | Picks priced under 35¢ are long shots: at most $5 on that game |
+| `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0 (off) / 5 | Optional smaller game cap for long shots |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
 
 Example: `TRADE_USD=10 TOP_TRADERS=5 npm run bot`
