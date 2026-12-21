@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x62606b68bfe92ea8d18c48aa90618efa764dc0abe13297475a0792ca7ee7aaa8:1327228541884875583982273522139469501407327669835220590188565814506183196672:BUY",
-    "time": 1797870700824,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will SPD win the most seats in the 2027 Saarland parliamentary elections?",
-    "slug": "will-spd-win-the-most-seats-in-the-2027-saarland-parliamentary-elections",
-    "outcome": "Yes",
-    "asset": "1327228541884875583982273522139469501407327669835220590188565814506183196672",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x62606b68bfe92ea8d18c48aa90618efa764dc0abe13297475a0792ca7ee7aaa8",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x56c856ff671f4b382ee818b5738e52c8c6f8af38c7cd8414edab5fe4722bef29:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
     "time": 1797870700828,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xa92473b8405661c3d7c14730edfcb1050933687b2431774b7dcdbc6f66c61638",
     "reason": "not enough cash ($0.39) for $11.5"
+  },
+  {
+    "id": "0x9820991adad4736ebd644e71c62d9798720742a26fb8f745d4a75cd8d892275e:57337894787567442213144631217358509278681208791984725614537487640402851135205:BUY",
+    "time": 1797876117854,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Spider-Man die in Avengers: Doomsday?",
+    "slug": "will-spider-man-die-in-avengers-doomsday-20260701214259199",
+    "outcome": "No",
+    "asset": "57337894787567442213144631217358509278681208791984725614537487640402851135205",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9820991adad4736ebd644e71c62d9798720742a26fb8f745d4a75cd8d892275e",
+    "reason": "not enough cash ($0.39) for $11.22"
   }
 ]
