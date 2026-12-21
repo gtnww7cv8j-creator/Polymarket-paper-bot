@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd3de1c3cd0acbc90037169b110e68cb2e2a49ced9cf3c93bb0567bbf8fb1e8b5:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
-    "time": 1797845708699,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Patriots vs. Chiefs",
-    "slug": "nfl-ne-kc-2026-12-22",
-    "outcome": "Chiefs",
-    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd3de1c3cd0acbc90037169b110e68cb2e2a49ced9cf3c93bb0567bbf8fb1e8b5",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0x83179f2eb4e0e607e276417dcaf0a82dd4bff926b2cb001eba1f285c30eae49b:109751916871670718536087652664134824639964661006655464041748735563665538893937:BUY",
     "time": 1797845709260,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x18eef3cd5d6b5ac11f3903bfd063868a06138382bf1f5bc8a8e2c2d21033c9a5",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xcce1bc5b3e4634c7ffad9c15d5026a79d8d6aa67428a8a5492025890d215441a:730358925696316560450373020801527069882666706523450018806720592063047401473:BUY",
+    "time": 1797857917551,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 310+ ships transit the Suez Canal week of December 21?",
+    "slug": "will-310-ships-transit-the-suez-canal-week-of-december-21",
+    "outcome": "No",
+    "asset": "730358925696316560450373020801527069882666706523450018806720592063047401473",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcce1bc5b3e4634c7ffad9c15d5026a79d8d6aa67428a8a5492025890d215441a",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
