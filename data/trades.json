@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xab4e26aa05bb3d2db7a6f2ff171db911f317e88a8dfbad7bbc780cb177e4182a:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
-    "time": 1797814646567,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-3.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-3pt5",
-    "outcome": "Vikings",
-    "asset": "506090638533744620459563677093521355761960845281102300500811063471535816704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xab4e26aa05bb3d2db7a6f2ff171db911f317e88a8dfbad7bbc780cb177e4182a",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x12e021b97668f53998ebe11b57da009e0f36c7dfed05e2bce00129cc684b39dc:506090638533744620459563677093521355761960845281102300500811063471535816704:SELL",
     "time": 1797814646570,
     "status": "SKIPPED",
@@ -6982,5 +6964,41 @@
     "pnl": null,
     "sourceTx": "0x1dbb497655b4d7d73336bb96bc8c455f783234b73c38063eec1eea187ef663b1",
     "reason": "trader bet $50 vs usual $3 (19.4x)"
+  },
+  {
+    "id": "0x9873d89fa824bde0a6587d1b60cefd61837a8123dfb71224047a46e50fda0a25:84825101307866823374740574803931144915348006771108049146856757366461145452320:BUY",
+    "time": 1797819074770,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+    "slug": "will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
+    "outcome": "Yes",
+    "asset": "84825101307866823374740574803931144915348006771108049146856757366461145452320",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9873d89fa824bde0a6587d1b60cefd61837a8123dfb71224047a46e50fda0a25",
+    "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0xbbb1c5e374f079895de52dc86a5d0833508c1b2d2f77452a67a4c45caf998f6b:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
+    "time": 1797819109827,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
+    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
+    "outcome": "Over",
+    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
+    "price": 0.63,
+    "shares": 5.6349,
+    "usd": 3.55,
+    "pnl": null,
+    "sourceTx": "0xbbb1c5e374f079895de52dc86a5d0833508c1b2d2f77452a67a4c45caf998f6b",
+    "reason": "trader bet $2 vs usual $2 (0.7x)"
   }
 ]

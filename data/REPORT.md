@@ -1,29 +1,30 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 02:11:03 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 02:12:05 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $85.39 | **-$79.61** | $18.99 | -$93.94 | 9 | 9 / 9 |
+| $85.29 | **-$79.71** | $15.44 | -$93.94 | 9 | 9 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $33.57 | xtxpleasecallme |
-| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $14.28 | $14.39 | xtxpleasecallme |
-| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.53 | xtxpleasecallme |
+| Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $17.83 | $17.83 | xtxpleasecallme |
+| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.50 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.41 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.52 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.86 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.00 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $1.04 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-21 02:11 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
 | 12-21 02:10 | BUY | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 |  | trader bet $50 vs usual $3 (19.4x) |
 | 12-21 02:08 | BUY | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $3.55 |  | trader bet $2 vs usual $2 (0.7x) |
 | 12-21 02:02 | BUY | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 |  | trader bet $1 vs usual $2 (0.6x) |
@@ -63,4 +64,3 @@ _Updated Mon, 21 Dec 2026 02:11:03 GMT · paper money only_
 | 12-20 03:09 | BUY | GNK Dinamo Zagreb vs. HNK Hajduk Split: Both Teams to Score | Yes | $1.00 |  | trader bet $1 vs usual $9 (0.1x) |
 | 12-20 02:57 | SETTLED | Magic vs. Hawks | Hawks | $20.12 | $4.93 | market resolved: won |
 | 12-20 02:29 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $4.32 |  | trader bet $2 vs usual $2 (0.9x) |
-| 12-20 02:03 | BUY | Spread: Bears (-1.5) | Bears | $1.00 |  | trader bet $3 vs usual $43 (0.1x) |
