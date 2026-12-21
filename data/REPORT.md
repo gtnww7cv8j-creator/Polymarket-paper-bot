@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 09:17:53 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 09:18:55 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $85.07 | **-$79.93** | $0.39 | -$90.49 | 12 | 11 / 10 |
+| $85.04 | **-$79.96** | $0.39 | -$90.49 | 12 | 11 / 10 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Mon, 21 Dec 2026 09:17:53 GMT · paper money only_
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $2.05 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.59 | xtxpleasecallme |
-| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.70 | xtxpleasecallme |
+| Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.67 | xtxpleasecallme |
 | Isenmulang Kalteng FC vs. PSM Makassar: O/U 2.5 | Under | $1.78 | $2.03 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
