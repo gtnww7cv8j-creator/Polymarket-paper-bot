@@ -1442,24 +1442,6 @@
     "reason": "trader bet $2 vs usual $3 (0.7x)"
   },
   {
-    "id": "0x329530a965ec35aca9de47b98e975f7077bb238e1e1134ce773814d5ffd3cce3:86898259308091719491113439459802582219012500976549031861986824875598790380810:BUY",
-    "time": 1797817934698,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will NVIDIA resume China AI chip shipments by December 31, 2027?",
-    "slug": "nvidia-resumes-china-ai-chip-shipments-by-december-31-2027",
-    "outcome": "Yes",
-    "asset": "86898259308091719491113439459802582219012500976549031861986824875598790380810",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x329530a965ec35aca9de47b98e975f7077bb238e1e1134ce773814d5ffd3cce3",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x65ed373edd8479cfffbbc48e7d2ab9809dc21dd91b2aa4367a209aef7185e77e:68646449042265979666675291833063372814472742199156957174376845247643481932679:BUY",
     "time": 1797817934853,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x57fb6ed0fe9bb474685164d5eeae069542f96652ade4348290b196e132185824",
     "reason": "not enough cash ($1.00) for $9.14"
+  },
+  {
+    "id": "0x2d15a372d4066bed867bbf9ded4d28c9f90a859dd888afa032a9ebd37a1c44e2:28863703079031685244358111932748918841111492902621489485267546622726008577433:BUY",
+    "time": 1797829130958,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ron DeSantis not announce a run for the Republican nomination before 2028?",
+    "slug": "will-ron-desantis-not-announce-a-run-for-the-republican-nomination-before-2028",
+    "outcome": "No",
+    "asset": "28863703079031685244358111932748918841111492902621489485267546622726008577433",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2d15a372d4066bed867bbf9ded4d28c9f90a859dd888afa032a9ebd37a1c44e2",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
