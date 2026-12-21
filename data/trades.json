@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x0cf0507f23b638cf8bfa76fa9d8a677eaba1f8b0bc5fab4d4e054f8c0090b437:857494453408461885859749988661604734879114953427732091980901145923924525056:BUY",
-    "time": 1797814370674,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Pistons vs. Celtics: O/U 218.5",
-    "slug": "nba-det-bos-2026-12-20-total-218pt5",
-    "outcome": "Over",
-    "asset": "857494453408461885859749988661604734879114953427732091980901145923924525056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0cf0507f23b638cf8bfa76fa9d8a677eaba1f8b0bc5fab4d4e054f8c0090b437",
-    "reason": "not enough cash ($0.01) for $5.16"
-  },
-  {
     "id": "0xcab1738465799eec9b7ac289416a6e4bdd12e09b6ce2df4d4b3d04eca681e4d3:752671597835484935858905673382219653696133922967873106631543085048275140609:BUY",
     "time": 1797814405544,
     "status": "SKIPPED",
@@ -6822,5 +6804,23 @@
     "usd": 42.0168,
     "pnl": 17.0168,
     "reason": "market resolved: won"
+  },
+  {
+    "id": "0xb37af1fae49f71bb4b9b85e3f44b26ceb022dc8da4794f85b87502199420b98a:545674363065126345735755394791484126373118448941639232666019486005129641984:BUY",
+    "time": 1797817658525,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Packers vs. Bears: O/U 48.5",
+    "slug": "nfl-gb-chi-2026-12-25-total-48pt5",
+    "outcome": "Over",
+    "asset": "545674363065126345735755394791484126373118448941639232666019486005129641984",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb37af1fae49f71bb4b9b85e3f44b26ceb022dc8da4794f85b87502199420b98a",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
