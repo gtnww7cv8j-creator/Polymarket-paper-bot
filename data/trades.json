@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1255d3f3fb1720eea65a8ea748df556df6ec1ab717ac4226808d01189370b4ea:1265870665288696472316819779990707301542903664442550826142367373207554490369:BUY",
-    "time": 1797844068222,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will India’s Unemployment Rate increase in December?",
-    "slug": "will-indias-unemployment-rate-increase-in-december",
-    "outcome": "No",
-    "asset": "1265870665288696472316819779990707301542903664442550826142367373207554490369",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1255d3f3fb1720eea65a8ea748df556df6ec1ab717ac4226808d01189370b4ea",
-    "reason": "settles 2027-01-15, more than 2 days out"
-  },
-  {
     "id": "0x0bca7506c40bac03d966bdeea7200b9592ad9a914be9f5a639cfab98e63cadf5:657571867258677046919450736143882943091426789169545331688045469698336227328:BUY",
     "time": 1797844102602,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x4eb4dd8bb7fa1d204b5452d58cffca8a4614c4075721db3cf94d70e7bcb0bcf8",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x72d149d8a4f28af7eedb92691836011a435aa7679aff6135fc699fde373bcaa7:1285298413122936994132689397631341085525925907197333084754221729250996650496:BUY",
+    "time": 1797856210638,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Canada's annual inflation increase by 2.4% in December?",
+    "slug": "will-canadas-annual-inflation-increase-by-2pt4-in-december-20270118",
+    "outcome": "Yes",
+    "asset": "1285298413122936994132689397631341085525925907197333084754221729250996650496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x72d149d8a4f28af7eedb92691836011a435aa7679aff6135fc699fde373bcaa7",
+    "reason": "settles 2027-01-19, more than 2 days out"
   }
 ]
