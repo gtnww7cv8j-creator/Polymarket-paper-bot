@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfc922cc4b7c3f3bc3e0e30850ea0d10db3b6399a6a653bd9435d74ebccba4a9c:61371441917995783761706990607573951646880237796683453244719301289670873215471:BUY",
-    "time": 1797880380224,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
-    "outcome": "No",
-    "asset": "61371441917995783761706990607573951646880237796683453244719301289670873215471",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfc922cc4b7c3f3bc3e0e30850ea0d10db3b6399a6a653bd9435d74ebccba4a9c",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x02ffd8b88705ccdfdf347998feef63c7366f28f78c0b5ed1269d560f2fb0c024:1098037582330265861374705289454357706196801617632394348893845881927669647361:BUY",
     "time": 1797880415939,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x4bfd7c85b83ddc6e2d8905b3ed9a92fe8df4adc647dc7ff44ef5e355621acbab",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0x5ff18b898c556993e39287978e785d9f1156ee8c5adb51c95cac78a65a26fb16:476171916144987962311820822783907205753816851048476306836678409015112237057:BUY",
+    "time": 1797883469804,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will It's The Most Wonderful Time Of The Year - Andy Williams be in the Billboard Top 10 for the week of January 2, 2027?",
+    "slug": "will-its-the-most-wonderful-time-of-the-year-andy-williams-be-in-the-billboard-top-10-for-the-week-of-january-2-2027-02",
+    "outcome": "No",
+    "asset": "476171916144987962311820822783907205753816851048476306836678409015112237057",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5ff18b898c556993e39287978e785d9f1156ee8c5adb51c95cac78a65a26fb16",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
