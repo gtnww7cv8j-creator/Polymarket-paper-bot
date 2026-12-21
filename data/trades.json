@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x2031e61e85fe628e5e270bc02b07a745cd2d24370edf28a0518f77641d445d9b:49139506407928695690240050373470562155192402759447842869979651434151249717018:BUY",
-    "time": 1797841419914,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Core PCE MoM be 0.2% in November?",
-    "slug": "will-core-pce-mom-be-0pt2-in-november",
-    "outcome": "Yes",
-    "asset": "49139506407928695690240050373470562155192402759447842869979651434151249717018",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2031e61e85fe628e5e270bc02b07a745cd2d24370edf28a0518f77641d445d9b",
-    "reason": "settles 2026-12-23, more than 2 days out"
-  },
-  {
     "id": "0x1ba3c63860a7912c39a248fd4552101ad0e48833464ab7b56b55ac34d9bea82b:49139506407928695690240050373470562155192402759447842869979651434151249717018:BUY",
     "time": 1797841419917,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xdbdbcdbb363d396581407136b8201e9d51cbe4dc17cb619cff6d83a61d33b56a",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xec034ff26e38457a6276a4014a9c9bdba2e10af9bedb7a4830f7976888cd8a88:1969623005279729400581896148583919051894980121656781022283005896564300796306:BUY",
+    "time": 1797853637217,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 5 Jensen Huang affairs be reported by December 31?",
+    "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
+    "outcome": "No",
+    "asset": "1969623005279729400581896148583919051894980121656781022283005896564300796306",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xec034ff26e38457a6276a4014a9c9bdba2e10af9bedb7a4830f7976888cd8a88",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
