@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xb47351e46dadc3f929be7e279627f9bebb5a4a92032bee54a14b5363b4370c47:33273167705718001130608124647465919290198484900091074697910990485236380780740:BUY",
-    "time": 1797820761226,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will John Malkovich be nominated for Best Actor at the 99th Academy Awards?",
-    "slug": "will-john-malkovich-be-nominated-for-best-actor-at-the-99th-academy-awards",
-    "outcome": "Yes",
-    "asset": "33273167705718001130608124647465919290198484900091074697910990485236380780740",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb47351e46dadc3f929be7e279627f9bebb5a4a92032bee54a14b5363b4370c47",
-    "reason": "settles 2027-01-21, more than 2 days out"
-  },
-  {
     "id": "0x2aa6c5dc9e245e1f1aae26c1c314e281ebafe4b28724fe91950e9ce832d43f0e:52833793216659629987091317352950095009058096430593160831827879731180903924887:BUY",
     "time": 1797820761255,
     "status": "SKIPPED",
@@ -7249,6 +7231,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x713db20445b80a4198cdc4147b32ce8daef184fb252ca9c5c1929eb27680585b",
+    "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7edfcf21e25166a1a0380daab87531eb46f0fc16252f52ef62546de598ea348f:83402067134301533994907695002498659785355916873399829306177219802891121930345:BUY",
+    "time": 1797832038901,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "slug": "will-satoshi-move-any-bitcoin-by-december-31-2027",
+    "outcome": "No",
+    "asset": "83402067134301533994907695002498659785355916873399829306177219802891121930345",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7edfcf21e25166a1a0380daab87531eb46f0fc16252f52ef62546de598ea348f",
     "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
