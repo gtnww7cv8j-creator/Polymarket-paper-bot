@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x60dd5fe8a6dc231841e342ee9f3dd29373822a54d1c0e67f8120006dce867609:38500013893209204374529268917445139116115122381300627914404914354886340423282:BUY",
-    "time": 1797882854614,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Marine Le Pen French presidential odds leader on December 31?",
-    "slug": "marine-le-pen-french-presidential-odds-leader-on-december-31",
-    "outcome": "No",
-    "asset": "38500013893209204374529268917445139116115122381300627914404914354886340423282",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x60dd5fe8a6dc231841e342ee9f3dd29373822a54d1c0e67f8120006dce867609",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x1632adb6eb55610859dca76b983459a6d5453c0ca5830b3ebda18e1175633caa:1243596016281077341075231010628725202106849935740360368898871238496947798017:BUY",
     "time": 1797882854621,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xda97e5d8888b03eae5b709e11eba7d4c9324aea65dff0ea5a5788e50dc72d0ff",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1689024103ee9c048ac0f6b461a60ddffdc49490294931b17542038c1c8ccabb:603567152052715925339241824857824537163431476445499270439152611209110355969:BUY",
+    "time": 1797886903418,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "St. Louis Blues vs. Florida Panthers",
+    "slug": "nhl-stl-fla-2026-12-21",
+    "outcome": "Florida Panthers",
+    "asset": "603567152052715925339241824857824537163431476445499270439152611209110355969",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1689024103ee9c048ac0f6b461a60ddffdc49490294931b17542038c1c8ccabb",
+    "reason": "not enough cash ($0.39) for $1.17"
   }
 ]
