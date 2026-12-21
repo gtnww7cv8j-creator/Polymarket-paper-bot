@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xff1f90f53441ea6e4705deccf0e6880e28a96c4294d8cf8564aa849aa8772535:800908125810202806622104233689993156072138161143665606046106590848485425152:BUY",
-    "time": 1797840675270,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 1650+ ships transit the Malacca Strait week of December 14?",
-    "slug": "will-1650-ships-transit-the-malacca-strait-week-of-december-14",
-    "outcome": "Yes",
-    "asset": "800908125810202806622104233689993156072138161143665606046106590848485425152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xff1f90f53441ea6e4705deccf0e6880e28a96c4294d8cf8564aa849aa8772535",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0x108aac5a60577ad98fc04259bff2a91bd8132ee0d4b9be019ce60bb9b4b3bf2a:870492671883248686562934530296116740050050625431447654594722931325781671937:BUY",
     "time": 1797840741366,
     "status": "SKIPPED",
@@ -7301,6 +7283,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x81f8681175903098c9efed5ca1c6df04b7361023877dda1b77c992b088f3a64d",
+    "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0x112d45af4324476c8cdd1abf9c40a22b1d531863285fa5a60224e0a973faadf0:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
+    "time": 1797852836647,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Washington Capitals vs. Toronto Maple Leafs",
+    "slug": "nhl-wsh-tor-2026-12-21",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "590802862080013207856427252079495452534960692553735905375140570836676640769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x112d45af4324476c8cdd1abf9c40a22b1d531863285fa5a60224e0a973faadf0",
     "reason": "not enough cash ($0.39) for $1"
   }
 ]
