@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x675133b529f5503178a1c27471d3ad1b5f31c28cfc41defc6ccff497978b13df:51625654255524340271739121310681035223772565295016924772808982660872812136749:BUY",
-    "time": 1797835806145,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Pete Hegseth leave the Trump administration before 2027?",
-    "slug": "will-pete-hegseth-leave-the-trump-administration-before-2027",
-    "outcome": "Yes",
-    "asset": "51625654255524340271739121310681035223772565295016924772808982660872812136749",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x675133b529f5503178a1c27471d3ad1b5f31c28cfc41defc6ccff497978b13df",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x0b1bdcbac007b2306c869a29bd8ff7bf64541e090c61de3b33297776cfe7ec39:1162603461070510822781034598050248453079893401822400987863450821073160897536:BUY",
     "time": 1797835873717,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xb87e92864c36b4cb237e1a5a540393aa292453fb81b74ae48b3d9fe4a7388296",
     "reason": "settles 2026-12-26, more than 2 days out"
+  },
+  {
+    "id": "0xd7a06e7ce5e7091eebe9a7f8a5794e69b78dcb08b914627b1d41867e170140be:638715582229853057435216850541453486696484528849411729603513817532748267520:BUY",
+    "time": 1797849798536,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Beijing Royal Fighters (-8.5)",
+    "slug": "bkcba-bei2-zhe-2026-12-21-spread-home-8pt5",
+    "outcome": "Beijing Royal Fighters",
+    "asset": "638715582229853057435216850541453486696484528849411729603513817532748267520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd7a06e7ce5e7091eebe9a7f8a5794e69b78dcb08b914627b1d41867e170140be",
+    "reason": "not enough cash ($0.39) for $4.83"
   }
 ]
