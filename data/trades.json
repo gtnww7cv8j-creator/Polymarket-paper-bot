@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0x4aa62c05ae647fcef16a431770c567c50ef8b58b89c0abd4968dd5fcf28deb79:568931851152137236948576901026446456643638812051782661406398126604926582784:BUY",
-    "time": 1797821263150,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Lions vs. Vikings",
-    "slug": "nfl-det-min-2026-12-21",
-    "outcome": "Lions",
-    "asset": "568931851152137236948576901026446456643638812051782661406398126604926582784",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4aa62c05ae647fcef16a431770c567c50ef8b58b89c0abd4968dd5fcf28deb79",
-    "reason": "not enough cash ($0.41) for $10.49"
-  },
-  {
     "id": "0x5dca2023964e089fbc85f55aa248b6c377a12a365f117df1805a98f73a738ea3:761255537642995539394455881959849886606493496143141163769482542067453263872:BUY",
     "time": 1797821263695,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x4c198fd729faacedd65fd62b4b4c7f80f15dc5d726c91d9ba44e95c5ce23af0b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xbd88cce55c5bc1f8ca528fb257232439fc49077e71dfd79c913ed7bcc1e176a3:1312708046720920341871413078871138475554385834683750540494455534222540013825:BUY",
+    "time": 1797833476564,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?",
+    "slug": "elon-musk-of-tweets-december-19-december-21-2026-40-64",
+    "outcome": "No",
+    "asset": "1312708046720920341871413078871138475554385834683750540494455534222540013825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd88cce55c5bc1f8ca528fb257232439fc49077e71dfd79c913ed7bcc1e176a3",
+    "reason": "not enough cash ($0.39) for $8.13"
   }
 ]
