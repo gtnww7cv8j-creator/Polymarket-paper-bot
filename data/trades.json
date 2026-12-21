@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xdb919fe026d2be9f328a940860e693b4dbd8132a3353e0a68afa51b02c5dedb0:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797863410738,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdb919fe026d2be9f328a940860e693b4dbd8132a3353e0a68afa51b02c5dedb0",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0x5401218bccdc4a49f0b459997647bcbd4d6b4fe8298d015c442caaa76f2c3418:69065879054353757496923997408256136209436140129332190327309486334169127204262:BUY",
     "time": 1797863410742,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x86d11edd4a186b43969e1641aa93acf06dac4c928c06c4cab34400526094dcf3",
     "reason": "not enough cash ($0.39) for $1"
+  },
+  {
+    "id": "0x47f831ef6850163eea5e9576d5c09ab9806e6309e00158705e2ad3b4e3d2d320:590802862080013207856427252079495452534960692553735905375140570836676640769:BUY",
+    "time": 1797868984095,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+    "traderName": "chubbytoro",
+    "title": "Washington Capitals vs. Toronto Maple Leafs",
+    "slug": "nhl-wsh-tor-2026-12-21",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "590802862080013207856427252079495452534960692553735905375140570836676640769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x47f831ef6850163eea5e9576d5c09ab9806e6309e00158705e2ad3b4e3d2d320",
+    "reason": "not enough cash ($0.39) for $1.68"
   }
 ]
