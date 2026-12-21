@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8d53efce6f016e363373ae0ef005655583d866cbc676cc8e8cdd5dfb5cd47ecc:10471753661199303097986865609925038406176459426689220572102725956558171419677:BUY",
-    "time": 1797859767194,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Another NVIDIA board member announced resignation or removal by June 30, 2027?",
-    "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-june-30-2027",
-    "outcome": "No",
-    "asset": "10471753661199303097986865609925038406176459426689220572102725956558171419677",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8d53efce6f016e363373ae0ef005655583d866cbc676cc8e8cdd5dfb5cd47ecc",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x6216015ae09c82f102128fefea956285433ce1444106c941384b613cdbc6dee0:85497076524642383629534976200435443780684864932219506535413178556172263076592:BUY",
     "time": 1797859874274,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x4cf276ebf5d1afcc9912eece669f64f8e9bd93aafef5ef7f35f51c0c23bc31a2",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xac0f1e698475363ce200e205e8a6803543cf4e2ae63ec5440988d96d4b8ec802:779432174451007970130845002383040634610011599185817776530941951853727842305:BUY",
+    "time": 1797865802557,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic (ANT) report FY2027 revenue guidance in Q4/FY2026 earnings?",
+    "slug": "will-anthropic-ant-report-fy2027-revenue-guidance-in-q4fy2026-earnings",
+    "outcome": "No",
+    "asset": "779432174451007970130845002383040634610011599185817776530941951853727842305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xac0f1e698475363ce200e205e8a6803543cf4e2ae63ec5440988d96d4b8ec802",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
