@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x3d2ff442d469afb6d7fa2278fd5a5aa0e09478ca11c8ded7d169c45855b2980e:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815410837,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3d2ff442d469afb6d7fa2278fd5a5aa0e09478ca11c8ded7d169c45855b2980e",
-    "reason": "not enough cash ($0.01) for $7.31"
-  },
-  {
     "id": "0x28e92db8c15834a177f303a3b5b8058b7e19c6efeea5243a241735318f31edd0:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815410844,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x53f958ce2af84fff7d23ae593b7695b5365a3b8ec8f979e73ca1d1abe104afea",
     "reason": "not enough cash ($0.41) for $2.01"
+  },
+  {
+    "id": "0xbb5bbea76332f12daa4ff028d370b091e3483d754338c02fd7baa22a84e54174:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
+    "time": 1797824547858,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Patriots vs. Chiefs",
+    "slug": "nfl-ne-kc-2026-12-22",
+    "outcome": "Chiefs",
+    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb5bbea76332f12daa4ff028d370b091e3483d754338c02fd7baa22a84e54174",
+    "reason": "not enough cash ($0.41) for $9.84"
   }
 ]
