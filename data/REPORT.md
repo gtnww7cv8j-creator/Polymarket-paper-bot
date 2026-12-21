@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 20:46:45 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 20:47:47 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $104.52 | **-$60.48** | $0.39 | -$93.27 | 10 | 11 / 12 |
+| $104.90 | **-$60.10** | $0.39 | -$93.27 | 10 | 11 / 12 |
 
 ## Open bets
 
@@ -13,9 +13,9 @@ _Updated Mon, 21 Dec 2026 20:46:45 GMT · paper money only_
 | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $22.32 | $35.41 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $18.19 | $36.98 | xtxpleasecallme |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.93 | xtxpleasecallme |
-| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.07 | xtxpleasecallme |
+| 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.53 | $8.37 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.20 | xtxpleasecallme |
+| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $3.28 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.28 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
