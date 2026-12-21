@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x9b3cefeb375d68d367da55b839c95e2082ba244587ed4c5cdfb7e197007b2d73:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
-    "time": 1797881730665,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Chelsea FC vs. Aston Villa FC: O/U 2.5",
-    "slug": "epl-che-ast-2026-12-21-total-2pt5",
-    "outcome": "Under",
-    "asset": "687233474737081715581853403567423919559874936402299510981163627261814898689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b3cefeb375d68d367da55b839c95e2082ba244587ed4c5cdfb7e197007b2d73",
-    "reason": "not enough cash ($0.39) for $12.71"
-  },
-  {
     "id": "0x1bf3c8ed6cfd8c6ba4250ff1b3edbdcb0eb74857faf9cf9eb384a9eaff5dfc02:687233474737081715581853403567423919559874936402299510981163627261814898689:BUY",
     "time": 1797881730669,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0xadc9c951630b1285009de6ae82b02e65c7032fea1a63658d4318addc5308f5a8",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0xd506baa41e5054f68087aa9a3f10d9b2283e5d1b9509ae9a597b32a4c6479b80:600276290157089020896113510334251520886071661954527330347065454231644274689:SELL",
+    "time": 1797884787280,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 21, 3:25PM-3:30PM ET",
+    "slug": "btc-updown-5m-1797884700",
+    "outcome": "Down",
+    "asset": "600276290157089020896113510334251520886071661954527330347065454231644274689",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd506baa41e5054f68087aa9a3f10d9b2283e5d1b9509ae9a597b32a4c6479b80",
+    "reason": "no matching position to sell"
   }
 ]
