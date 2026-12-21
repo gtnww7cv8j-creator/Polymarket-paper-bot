@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xbb3b6d1a7086aab2d4506f3ddad275e5a6c4c0bc15f150d977b5e7353403d167:99413804993477088848690706462025735138132416870223588592582829465594898778922:BUY",
-    "time": 1797832909857,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Pakistan military action against Yemen by December 31, 2026?",
-    "slug": "pakistan-military-action-against-yemen-by-december-31-2026-20260909",
-    "outcome": "Yes",
-    "asset": "99413804993477088848690706462025735138132416870223588592582829465594898778922",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbb3b6d1a7086aab2d4506f3ddad275e5a6c4c0bc15f150d977b5e7353403d167",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0x4a4fe7a088a10f644b1e4b4d50abaa6e503fe5593ea682a583f0415eae705463:98176280345277564586932106133064917460230271027295381946223092110193307496556:BUY",
     "time": 1797832909887,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xc6fc8fe6c6791f9440fe707076cdb046edd71ddfeb7e58751c1e9f0beb91e672",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x70bdc4b59a30a212ed22d93e6015f3c4387cb23cf32101f256f09e0d64c1be60:805752973800418109754959929817422373659432389113426335176071569114621018113:BUY",
+    "time": 1797848121383,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Universitatea Craiova CS vs. ASC Oțelul Galați: Both Teams to Score",
+    "slug": "rou1-ucc-aog-2026-12-21-btts",
+    "outcome": "No",
+    "asset": "805752973800418109754959929817422373659432389113426335176071569114621018113",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x70bdc4b59a30a212ed22d93e6015f3c4387cb23cf32101f256f09e0d64c1be60",
+    "reason": "not enough cash ($0.39) for $5"
   }
 ]
