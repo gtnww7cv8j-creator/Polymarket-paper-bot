@@ -1674,24 +1674,6 @@
     "reason": "trader bet $5 vs usual $38 (0.1x)"
   },
   {
-    "id": "0xe8e72b1895271cccccc364ef3a724d882ea4754f1abc148463ebef56673a1e5f:54101259437164796466918325438018628515499968085799853551892407543473138372474:BUY",
-    "time": 1797820728000,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will The Odyssey win Best Film Editing at the 99th Academy Awards?",
-    "slug": "will-the-odyssey-win-best-film-editing-at-the-99th-academy-awards-20261013180153422",
-    "outcome": "No",
-    "asset": "54101259437164796466918325438018628515499968085799853551892407543473138372474",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe8e72b1895271cccccc364ef3a724d882ea4754f1abc148463ebef56673a1e5f",
-    "reason": "settles 2027-03-14, more than 2 days out"
-  },
-  {
     "id": "0xb47351e46dadc3f929be7e279627f9bebb5a4a92032bee54a14b5363b4370c47:33273167705718001130608124647465919290198484900091074697910990485236380780740:BUY",
     "time": 1797820761226,
     "status": "SKIPPED",
@@ -7250,5 +7232,23 @@
     "pnl": null,
     "sourceTx": "0xf877db2dab777b09d42db6ceb8f8c0a8688ebd72735787f755c5d3ee4b0ac4a4",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x713db20445b80a4198cdc4147b32ce8daef184fb252ca9c5c1929eb27680585b:115052014925568785881906032285212099136334455590232600273071915894858868111472:BUY",
+    "time": 1797831937515,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Ratcliffe leave the Trump administration before 2028?",
+    "slug": "will-john-ratcliffe-leave-the-trump-administration-before-2028",
+    "outcome": "No",
+    "asset": "115052014925568785881906032285212099136334455590232600273071915894858868111472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x713db20445b80a4198cdc4147b32ce8daef184fb252ca9c5c1929eb27680585b",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
