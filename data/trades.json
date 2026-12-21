@@ -1921,24 +1921,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xaaf79ac27de5871241209532b11e0d9a68fc0d860775aa03497828f862d9e073:1098037582330265861374705289454357706196801617632394348893845881927669647104:BUY",
-    "time": 1797882119924,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Denver be between 64°F and 65°F on December 21?",
-    "slug": "highest-temperature-in-denver-on-december-21-2026-64f-65f",
-    "outcome": "Yes",
-    "asset": "1098037582330265861374705289454357706196801617632394348893845881927669647104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaaf79ac27de5871241209532b11e0d9a68fc0d860775aa03497828f862d9e073",
-    "reason": "not enough cash ($0.39) for $1"
-  },
-  {
     "id": "0x89e177ec194c75f4e3367249acb809d4cd62d6cf5d1777da7df784ee3c265849:594585962942917960928100309945027605680866505100829798049159241821335846912:BUY",
     "time": 1797882155189,
     "status": "SKIPPED",
@@ -7319,5 +7301,23 @@
     "pnl": null,
     "sourceTx": "0x800eb03daa59bda0610e84386e3bed269dc3b5eb66c635a0635d1b6f58dab9dc",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc74e2e8f5c64a2a62590221e670f615f0ee73d107ecdeac1dbcecfcfa9fe3ce4:769544024284321911523689635788651697027932865103961004394852673208339922944:BUY",
+    "time": 1797885592883,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Nuggets vs. Clippers: O/U 230.5",
+    "slug": "nba-den-lac-2026-12-21-total-230pt5",
+    "outcome": "Over",
+    "asset": "769544024284321911523689635788651697027932865103961004394852673208339922944",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc74e2e8f5c64a2a62590221e670f615f0ee73d107ecdeac1dbcecfcfa9fe3ce4",
+    "reason": "not enough cash ($0.39) for $10.49"
   }
 ]
