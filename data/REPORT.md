@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 12:43:59 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 12:45:01 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $80.63 | **-$84.37** | $0.39 | -$92.27 | 11 | 11 / 11 |
+| $80.57 | **-$84.43** | $0.39 | -$92.27 | 11 | 11 / 11 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Mon, 21 Dec 2026 12:43:59 GMT · paper money only_
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $2.88 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
-| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.70 | xtxpleasecallme |
+| Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.64 | xtxpleasecallme |
 
 ## Latest trades
 
