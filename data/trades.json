@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x95e42d2ad10882b38d51698feada63be3bcffddfa2ef6690290dd4d4cd769872:867723859006581699770820094813981298413251670332241146592883579986609438721:BUY",
-    "time": 1797827961631,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Pacers vs. Clippers",
-    "slug": "nba-ind-lac-2026-12-20",
-    "outcome": "Clippers",
-    "asset": "867723859006581699770820094813981298413251670332241146592883579986609438721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x95e42d2ad10882b38d51698feada63be3bcffddfa2ef6690290dd4d4cd769872",
-    "reason": "not enough cash ($1.00) for $9.37"
-  },
-  {
     "id": "0xabc9bf7f72d314dd5065b2088e59e606ac29b937c13489e3493a924c957a475e:1346345577809079142993411305141053857513640961275533987856291984449388675840:BUY",
     "time": 1797828061037,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0x20c664cddeef9cc8fbe392e86fb8ce20ab9fefd5b870e0a3d85339043e587b30",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x675d26981dd6e6316a6abc8f20162e51381e4e4552b82c787264d3ed4b3429e3:727337184497536076897646256967654536314802127224893293527429152940000018433:BUY",
+    "time": 1797843231314,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+    "slug": "russia-x-ukraine-prisoner-exchange-by-december-31-2026-20261216",
+    "outcome": "No",
+    "asset": "727337184497536076897646256967654536314802127224893293527429152940000018433",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x675d26981dd6e6316a6abc8f20162e51381e4e4552b82c787264d3ed4b3429e3",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
