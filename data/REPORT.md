@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 21 Dec 2026 04:27:13 GMT · paper money only_
+_Updated Mon, 21 Dec 2026 04:28:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $92.81 | **-$72.19** | $0.41 | -$93.94 | 11 | 9 / 9 |
+| $92.69 | **-$72.31** | $0.41 | -$93.94 | 11 | 9 / 9 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Mon, 21 Dec 2026 04:27:13 GMT · paper money only_
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $2.70 | $2.57 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.35 | xtxpleasecallme |
-| Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $3.98 | 0x6ac5bb06 |
+| Pacers vs. Clippers: O/U 226.5 | Over | $2.00 | $3.86 | 0x6ac5bb06 |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.97 | xtxpleasecallme |
 | Will "Dune: Part Three" score at least 90 on the Rotten Tomatoes Popcornmeter? | Yes | $1.00 | $0.91 | xtxpleasecallme |
