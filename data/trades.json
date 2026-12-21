@@ -6858,5 +6858,23 @@
     "pnl": null,
     "sourceTx": "0xfe155c6833727bf9df52ae267d8eea8e5dd2d535d7d2a249d2a874287d002983",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x5d73f21e1f25b9d43112519e2ce83d0c8ebfc75e5988187c73752b546aca1234:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
+    "time": 1797818039009,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
+    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
+    "outcome": "Over",
+    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
+    "price": 0.63,
+    "shares": 5.6349,
+    "usd": 3.55,
+    "pnl": null,
+    "sourceTx": "0x5d73f21e1f25b9d43112519e2ce83d0c8ebfc75e5988187c73752b546aca1234",
+    "reason": "trader bet $2 vs usual $2 (0.7x)"
   }
 ]
