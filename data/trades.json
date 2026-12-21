@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa89020c8ce34638fdece83a5e65b68be2e7136dad202db4182c634d9fcbeacb8:812870917514799366184997142137624016907884158248948596704892094827657691136:SELL",
-    "time": 1797863054034,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 21, 9:20AM-9:25AM ET",
-    "slug": "btc-updown-5m-1797862800",
-    "outcome": "Up",
-    "asset": "812870917514799366184997142137624016907884158248948596704892094827657691136",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa89020c8ce34638fdece83a5e65b68be2e7136dad202db4182c634d9fcbeacb8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xaf1a9b159e59e7927ce6d969db288580c10c46b3b372714ae1a7d5e06690f867:812870917514799366184997142137624016907884158248948596704892094827657691136:SELL",
     "time": 1797863054040,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x565087f336f5c6007b669eb1d496025c8e335e56439ba5810ddb54ff04b73cc8",
     "reason": "not enough cash ($0.39) for $8.02"
+  },
+  {
+    "id": "0x0b1a72ef82d8a7273019be81129ba40163837b628d55fea5e2a00a5749cafb72:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
+    "time": 1797868624507,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Patriots vs. Chiefs",
+    "slug": "nfl-ne-kc-2026-12-22",
+    "outcome": "Chiefs",
+    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b1a72ef82d8a7273019be81129ba40163837b628d55fea5e2a00a5749cafb72",
+    "reason": "not enough cash ($0.39) for $8.35"
   }
 ]
