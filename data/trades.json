@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x96ef4a8b0e09652d79f1504b6d5d67167d278689715598c447c72d308f1db800:790545915870548815474054042893322494245783719989504026593409140163640033280:BUY",
-    "time": 1797871844751,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 24+ ships transit the Strait of Hormuz week of December 21?",
-    "slug": "will-24-ships-transit-the-strait-of-hormuz-week-of-december-21",
-    "outcome": "Yes",
-    "asset": "790545915870548815474054042893322494245783719989504026593409140163640033280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x96ef4a8b0e09652d79f1504b6d5d67167d278689715598c447c72d308f1db800",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x612f0768303ebecac04ac85ae0bda4a60ef65301b56530e19a0ae2ecce359db1:26940757376952645003144585969755113269292204123456279749981156807900937464779:BUY",
     "time": 1797871844774,
     "status": "SKIPPED",
@@ -7318,6 +7300,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xae7431ebf5fdf6b5f3450b5210a791c002beb1f5d125fd23ac0a3a16d7702a0f",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc17786d9654efbc92e24ec7173b8242cf5c6c835baacb2b741d62abaef07e994:682625759533916985223314399140454714649708443788077078739249230224801398784:SELL",
+    "time": 1797877966752,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
+    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
+    "title": "Bitcoin Up or Down - December 21, 1:30PM-1:35PM ET",
+    "slug": "btc-updown-5m-1797877800",
+    "outcome": "Up",
+    "asset": "682625759533916985223314399140454714649708443788077078739249230224801398784",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc17786d9654efbc92e24ec7173b8242cf5c6c835baacb2b741d62abaef07e994",
     "reason": "no matching position to sell"
   }
 ]
