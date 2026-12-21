@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x0ca7f75f14589ead087dbea659ead00ada977bbd2ca3a58257af0e9f6a40ba23:37454371648135271822797369063459657892610029378025814496387218675567018092453:BUY",
-    "time": 1797813503852,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI lab announces Hodge Conjecture solution in 2026?",
-    "slug": "will-ai-solve-the-hodge-conjecture-in-2026",
-    "outcome": "Yes",
-    "asset": "37454371648135271822797369063459657892610029378025814496387218675567018092453",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0ca7f75f14589ead087dbea659ead00ada977bbd2ca3a58257af0e9f6a40ba23",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xedec46890ff000dc240a27b8c220a6185127cbe09a5703c0aa0b22e3465311f1:514530701651257567818434579466167127067817691816302548538772731847742849025:BUY",
     "time": 1797813504124,
     "status": "SKIPPED",
@@ -6805,5 +6787,23 @@
     "pnl": null,
     "sourceTx": "0x69973f1f99544f920673bfda5f322297d6e1b8c18155190c2fa9f61fbe0ed59b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x23393cdc84e22a8cc7bc03c89e4c880c123d687f03d9e86e69067f5f5838fccf:65745624146305273941033860209244902709130227782247078008247930907611825468171:BUY",
+    "time": 1797815827065,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5",
+    "slug": "spl-ith-sha-2026-10-16-total-2pt5",
+    "outcome": "Over",
+    "asset": "65745624146305273941033860209244902709130227782247078008247930907611825468171",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23393cdc84e22a8cc7bc03c89e4c880c123d687f03d9e86e69067f5f5838fccf",
+    "reason": "not enough cash ($0.01) for $1.2"
   }
 ]
