@@ -1799,24 +1799,6 @@
     "reason": "trader bet $2 vs usual $2267 (0.0x)"
   },
   {
-    "id": "0x81f1ca2ff4bdb03f7ae93eb2fb686173cb8768eb1cde3c38175fc5e945b1cab4:1346345577809079142993411305141053857513640961275533987856291984449388676353:BUY",
-    "time": 1797829163647,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump post 100-119 Truth Social posts from December 15 to December 22, 2026?",
-    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-100-119",
-    "outcome": "No",
-    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388676353",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x81f1ca2ff4bdb03f7ae93eb2fb686173cb8768eb1cde3c38175fc5e945b1cab4",
-    "reason": "not enough cash ($1.00) for $5.55"
-  },
-  {
     "id": "0xebbf596f4cdbc52c1276193ccfa4b4196220843d4fcede732cce92039bc18877:1346345577809079142993411305141053857513640961275533987856291984449388676353:BUY",
     "time": 1797829196626,
     "status": "SKIPPED",
@@ -7285,5 +7267,23 @@
     "pnl": null,
     "sourceTx": "0xe28a644df8b850532f1af02426c454319834f0df315eaa30b3a441f14039a08d",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb66de0ab8b6828267d1d82a4766d3e9491bc1a6076fbc5f55f15b185d06dd227:34457905124038305345097050875565264853097923587529600242075537694783205432837:BUY",
+    "time": 1797844033384,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Caleb Williams have 21.5+ passing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "caleb-williams-21pt5-passing-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "34457905124038305345097050875565264853097923587529600242075537694783205432837",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb66de0ab8b6828267d1d82a4766d3e9491bc1a6076fbc5f55f15b185d06dd227",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
