@@ -1887,24 +1887,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8765401d0e30510dd941402261a8956838cae48e35a855ff32ad1fa899e65015:667032027569507696340214294602340194878343997512005662538805722941728227328:BUY",
-    "time": 1797847911990,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Safa vs. Qarabag FK: O/U 2.5",
-    "slug": "aze1-saf-qar-2026-12-21-total-2pt5",
-    "outcome": "Over",
-    "asset": "667032027569507696340214294602340194878343997512005662538805722941728227328",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8765401d0e30510dd941402261a8956838cae48e35a855ff32ad1fa899e65015",
-    "reason": "not enough cash ($0.39) for $1.76"
-  },
-  {
     "id": "0x18d28a593c56488b448990c43b69541dfe6ed0c2ce90173deb4bae2bb6e8d0c6:42520493435848593414662786694009380377668097092495921675788230596451547397040:BUY",
     "time": 1797847912154,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x4d7f9b3ffaa73856b52098858a0bc00ac87542f71710216ff758ed1bfd5ef6ed",
     "reason": "settles 2027-02-12, more than 2 days out"
+  },
+  {
+    "id": "0x0824cb9462b7e9f078ae215238fd9d058b708d64f2e560cd4ad2c592f482d5f0:1044119133839464942234767427070510707148611546634213869162558131736040965121:BUY",
+    "time": 1797860118570,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Trinity: Season 1\" be the #2 global Netflix show this week?",
+    "slug": "will-trinity-season-1-be-the-2-global-netflix-show-this-week-20261222",
+    "outcome": "No",
+    "asset": "1044119133839464942234767427070510707148611546634213869162558131736040965121",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0824cb9462b7e9f078ae215238fd9d058b708d64f2e560cd4ad2c592f482d5f0",
+    "reason": "not enough cash ($0.39) for $4.45"
   }
 ]
