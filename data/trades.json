@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xa028479fd59b8c059cb14bbf4c608918adbae6588d940277bfe2ebf64805890c:568931851152137236948576901026446456643638812051782661406398126604926582785:BUY",
-    "time": 1797815551006,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x6ac5bb06a9eb05641fd5e82640268b92f3ab4b6e",
-    "traderName": "Robloxlegend2008",
-    "title": "Lions vs. Vikings",
-    "slug": "nfl-det-min-2026-12-21",
-    "outcome": "Vikings",
-    "asset": "568931851152137236948576901026446456643638812051782661406398126604926582785",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa028479fd59b8c059cb14bbf4c608918adbae6588d940277bfe2ebf64805890c",
-    "reason": "not enough cash ($0.01) for $7.23"
-  },
-  {
     "id": "0x24aaf306b68dcba585f027e1023a49f7f7cb571323a91e33f2262542af4dd970:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815618667,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x87c793d35b2f5dffd2c8b2d397c0602eb5369adf83f7eb666a51b93c9e3b7a51",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xe86f5e0404580bf858d4af02a98865f3ddba67c810bd7effd23346e699fc7f2f:83402067134301533994907695002498659785355916873399829306177219802891121930345:BUY",
+    "time": 1797826219623,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Satoshi move any Bitcoin by December 31, 2027?",
+    "slug": "will-satoshi-move-any-bitcoin-by-december-31-2027",
+    "outcome": "No",
+    "asset": "83402067134301533994907695002498659785355916873399829306177219802891121930345",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe86f5e0404580bf858d4af02a98865f3ddba67c810bd7effd23346e699fc7f2f",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
