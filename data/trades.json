@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0xc64d935a30e79962911f93241c50cb722bdfcf8d81880b4b7c3355fdf69ece8a:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
-    "time": 1797815515189,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Spread: Vikings (-2.5)",
-    "slug": "nfl-det-min-2026-12-21-spread-home-2pt5",
-    "outcome": "Lions",
-    "asset": "879047579135383662153505609654581197997073670673951328017083583706355990529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc64d935a30e79962911f93241c50cb722bdfcf8d81880b4b7c3355fdf69ece8a",
-    "reason": "not enough cash ($0.01) for $4.7"
-  },
-  {
     "id": "0xea2fe909d4aabb1642154bf509e30f4ed2a50bce57f0ba780210484024f9e1b2:879047579135383662153505609654581197997073670673951328017083583706355990529:BUY",
     "time": 1797815515193,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x169df56bb22c71315a9b2ad78f361eed43f808168fcafa147def8ad6de48f3ff",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x09c40d7005aa71aecbc758c5cfd77969fdfc38a28007c26b4e59eb38ce32bdc1:924096075114990859426103487739402164315734955279922039946337759574274080769:BUY",
+    "time": 1797825384280,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?",
+    "slug": "will-there-be-6-or-fewer-earthquakes-of-5pt5-or-above-magnitude-worldwide-december-21-december-27",
+    "outcome": "No",
+    "asset": "924096075114990859426103487739402164315734955279922039946337759574274080769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x09c40d7005aa71aecbc758c5cfd77969fdfc38a28007c26b4e59eb38ce32bdc1",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
