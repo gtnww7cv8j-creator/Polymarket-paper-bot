@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6760f3d25c7664b6b681d894d1ac5a61022ae7c3a706ed7496e002ccf111a84e:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
-    "time": 1797854958715,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Shipping targeted in Hormuz on December 18, 2026?",
-    "slug": "shipping-targeted-in-hormuz-on-december-18-2026",
-    "outcome": "Yes",
-    "asset": "596369551439578500951547301802814904802758880974051392304032043765589868544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6760f3d25c7664b6b681d894d1ac5a61022ae7c3a706ed7496e002ccf111a84e",
-    "reason": "not enough cash ($0.39) for $5.59"
-  },
-  {
     "id": "0xea335cbcdb4085d55189ea6c22570deb9b88c379a28fa0be0ea129f27544358b:596369551439578500951547301802814904802758880974051392304032043765589868544:BUY",
     "time": 1797855027912,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0x0d4a98efdc1b5c17a4d2d2e419d97bb2d4c18bcc564555a191bad4e7d524a3fe",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1dc710c68e0cb8b8e84378164eb72196b4e922a568286c69f5ae63831806fe4c:46221272080989436125206358581553777292204797161965783382739562375712178673470:BUY",
+    "time": 1797863981294,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Al Hilal Saudi Club leading at halftime?",
+    "slug": "spl-riy-hil-2026-10-16-halftime-result-away",
+    "outcome": "Yes",
+    "asset": "46221272080989436125206358581553777292204797161965783382739562375712178673470",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1dc710c68e0cb8b8e84378164eb72196b4e922a568286c69f5ae63831806fe4c",
+    "reason": "not enough cash ($0.39) for $8.3"
   }
 ]
