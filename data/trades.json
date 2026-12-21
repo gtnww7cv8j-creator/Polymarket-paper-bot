@@ -1904,24 +1904,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5feb87f9795a9e87374cfdfcf90908b96481e05c1b158eb4b8a066fe5e48756d:1303601261053955234486980030352813831123112129914146808437711828467314590720:BUY",
-    "time": 1797867408639,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will MrBeast Gaming's next video get between 50 and 55 million views in week 1?",
-    "slug": "will-mrbeast-gamings-next-video-get-between-50-and-55-million-views-in-week-1-20261218",
-    "outcome": "Yes",
-    "asset": "1303601261053955234486980030352813831123112129914146808437711828467314590720",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5feb87f9795a9e87374cfdfcf90908b96481e05c1b158eb4b8a066fe5e48756d",
-    "reason": "settles 2026-12-29, more than 2 days out"
-  },
-  {
     "id": "0x2d0780be03c3bee149d62cd8c9bae908b8e34d8ff381dd8e1ea1d80e8272692b:1303601261053955234486980030352813831123112129914146808437711828467314590720:BUY",
     "time": 1797867408644,
     "status": "SKIPPED",
@@ -7302,5 +7284,23 @@
     "pnl": null,
     "sourceTx": "0xb62745ccce8e9050d1dbcc140f167ff71d552f1f10f650c55057b1f9b8a32500",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x7d8ca4eee41c23b4d76915fdaea85aa15be316ad165c0bdb3e5284a326555a55:682724333428481346277824391562971330259482375154032167548570378090829578241:BUY",
+    "time": 1797872525690,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Trail Blazers vs. Nets: O/U 220.5",
+    "slug": "nba-por-bkn-2026-12-21-total-220pt5",
+    "outcome": "Under",
+    "asset": "682724333428481346277824391562971330259482375154032167548570378090829578241",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7d8ca4eee41c23b4d76915fdaea85aa15be316ad165c0bdb3e5284a326555a55",
+    "reason": "not enough cash ($0.39) for $2.15"
   }
 ]
