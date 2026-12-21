@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x907a715439eb00b018d0dc3f5e18571053f8d6ef675cb69968a9b7b609a24055:1188798982240256167316615911513322384572489881331520905506605811080810725632:BUY",
-    "time": 1797816102634,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
-    "slug": "will-avengers-doomsday-opening-weekend-box-office-be-between-355m-and-365m-tighter-brackets",
-    "outcome": "Yes",
-    "asset": "1188798982240256167316615911513322384572489881331520905506605811080810725632",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x907a715439eb00b018d0dc3f5e18571053f8d6ef675cb69968a9b7b609a24055",
-    "reason": "not enough cash ($0.01) for $6.54"
-  },
-  {
     "id": "0x919cdea78b01bbcd85fcbbfa25079a19178c51c72c740acd0ba99041176d6dd7:1188798982240256167316615911513322384572489881331520905506605811080810725632:BUY",
     "time": 1797816102637,
     "status": "SKIPPED",
@@ -7072,5 +7054,23 @@
     "pnl": null,
     "sourceTx": "0x991099306eb7ec2d148b2c5a60eb59def09e34d1dc45ba62003a5a0af1620111",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0x882fdb3445fda370851bfad570a80994815f0140c137ed55bb4e00b7ecdd40ec:43446093046869889237052416001170161972213805707446752070843635488215970355420:BUY",
+    "time": 1797827192109,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-40-to-50",
+    "outcome": "Yes",
+    "asset": "43446093046869889237052416001170161972213805707446752070843635488215970355420",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x882fdb3445fda370851bfad570a80994815f0140c137ed55bb4e00b7ecdd40ec",
+    "reason": "settles 2027-12-31, more than 2 days out"
   }
 ]
