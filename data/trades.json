@@ -1407,24 +1407,6 @@
     "reason": "trader bet $3 vs usual $5025 (0.0x)"
   },
   {
-    "id": "0x4602fc0b8c5718f0dfc668051606728635fb3cfcfe4d6566b9770c42ab1534fd:9475255039085709629849774412780532884290575022852406220691783926616321194891:BUY",
-    "time": 1797817417938,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Claude Opus's output price be at or below $15 in 2026?",
-    "slug": "will-claude-opus-output-price-be-15-or-below-in-2026",
-    "outcome": "No",
-    "asset": "9475255039085709629849774412780532884290575022852406220691783926616321194891",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4602fc0b8c5718f0dfc668051606728635fb3cfcfe4d6566b9770c42ab1534fd",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x356f6ec71caf0f3b08d72d4f00f008e2827e63ca54ecb9a00fff194197905e84:763785774235203283812913996133137675775870043818714653128679471584378880000:BUY",
     "time": 1797817452414,
     "status": "SKIPPED",
@@ -7197,5 +7179,23 @@
     "pnl": null,
     "sourceTx": "0x6481a14c0307ea09f368bba7200f9b40348a823467f0a17e240dc397092882ca",
     "reason": "settles 2027-01-31, more than 2 days out"
+  },
+  {
+    "id": "0x61752508be1f7e50520248c5a1646c67e447dab96aaa1dc6c54a49d0e668fd2c:505504655479496855828171926550980457497023565838091716604646898119280164865:BUY",
+    "time": 1797828496456,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: 76ers (-1.5)",
+    "slug": "nba-phi-cha-2026-12-21-spread-away-1pt5",
+    "outcome": "Hornets",
+    "asset": "505504655479496855828171926550980457497023565838091716604646898119280164865",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x61752508be1f7e50520248c5a1646c67e447dab96aaa1dc6c54a49d0e668fd2c",
+    "reason": "not enough cash ($1.00) for $9.68"
   }
 ]
