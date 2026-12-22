@@ -36,8 +36,8 @@
 "2026-12-21 21:08","Will the highest temperature in Denver be between 32°F and 33°F on December 22?","Yes","Weather","xtxpleasecallme",5.05,13.84,5.05,-0.00,"Open"
 "2026-12-21 21:08","St. Louis Blues vs. Florida Panthers","Florida Panthers","NHL","chubbytoro",11.67,17.29,0.00,-11.67,"Lost"
 "2026-12-21 21:09","Will the highest temperature in Denver be between 30°F and 31°F on December 22?","Yes","Weather","xtxpleasecallme",3.13,9.63,2.70,-0.43,"Open"
-"2026-12-21 21:14","Will the lowest temperature in Moscow be 0°C on December 22?","No","Weather","xtxpleasecallme",11.65,20.44,12.06,0.41,"Open"
-"2026-12-21 21:25","Patriots vs. Chiefs: O/U 36.5","Under","NFL","VirIntrepidus",10.90,22.02,4.51,-6.39,"Open"
+"2026-12-21 21:14","Will the lowest temperature in Moscow be 0°C on December 22?","No","Weather","xtxpleasecallme",11.65,20.44,10.83,-0.82,"Open"
+"2026-12-21 21:25","Patriots vs. Chiefs: O/U 36.5","Under","NFL","VirIntrepidus",10.90,22.02,4.73,-6.17,"Open"
 "2026-12-21 21:35","Chelsea FC vs. Aston Villa FC: O/U 2.5","Under","Soccer","skk1ch",1.00,2.60,1.31,0.31,"Sold"
 "2026-12-21 21:46","Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 355m and 365m?","Yes","Entertainment","xtxpleasecallme",1.00,2.60,0.00,-1.00,"Lost"
 "2026-12-21 23:58","Patriots vs. Chiefs","Chiefs","NFL","VirIntrepidus",16.12,19.31,16.70,0.58,"Open"
@@ -46,13 +46,13 @@
 "2026-12-21 23:59","Spread: Magic (-11.5)","Kings","NBA","VirIntrepidus",16.34,33.69,0.00,-16.34,"Lost"
 "2026-12-21 23:59","Spread: Magic (-11.5)","Magic","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",16.34,31.73,31.73,15.39,"Won"
 "2026-12-22 02:56","Bulls vs. Heat","Heat","NBA","Multicoloured-Serf",28.61,44.70,44.68,16.07,"Open"
-"2026-12-22 02:57","Pacers vs. Lakers: O/U 230.5","Under","NBA","Multicoloured-Serf",21.37,43.17,23.74,2.37,"Open"
-"2026-12-22 02:57","Pacers vs. Lakers","Lakers","NBA","surfandturf",39.77,51.65,46.74,6.97,"Open"
-"2026-12-22 02:58","Pacers vs. Lakers: O/U 231.5","Under","NBA","Multicoloured-Serf",7.29,14.16,8.14,0.85,"Open"
+"2026-12-22 02:57","Pacers vs. Lakers: O/U 230.5","Under","NBA","Multicoloured-Serf",21.37,43.17,22.02,0.65,"Open"
+"2026-12-22 02:57","Pacers vs. Lakers","Lakers","NBA","surfandturf",39.77,51.65,47.26,7.49,"Open"
+"2026-12-22 02:58","Pacers vs. Lakers: O/U 231.5","Under","NBA","Multicoloured-Serf",7.29,14.16,7.64,0.35,"Open"
 "2026-12-22 02:59","Bulls vs. Heat","Bulls","NBA","Multicoloured-Serf",19.53,73.98,0.04,-19.49,"Open"
 "2026-12-22 03:19","Will the price of Ethereum be above $1,500 on December 22?","No","Crypto","cornboy",5.46,13.00,5.46,0.00,"Open"
 
-"TOTAL (all bets)",,,,,693.34,,736.22,42.88,
+"TOTAL (all bets)",,,,,693.34,,733.50,40.16,
 "Cash on hand",,,,,,,0.20,,
-"Account value",,,,,165.00,,207.88,42.88,"P&L vs $165 start"
-"Updated 2026-12-22 03:33 UTC · paper money only"
+"Account value",,,,,165.00,,205.16,40.16,"P&L vs $165 start"
+"Updated 2026-12-22 03:34 UTC · paper money only"

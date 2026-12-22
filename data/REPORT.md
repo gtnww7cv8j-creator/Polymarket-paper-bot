@@ -1,24 +1,24 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:33:03 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:34:04 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $207.88 | **$42.88** | $0.20 | $24.98 | 17 | 23 / 18 |
+| $205.16 | **$40.16** | $0.20 | $24.98 | 17 | 23 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $46.74 | surfandturf |
+| Pacers vs. Lakers | Lakers | $39.77 | $47.26 | surfandturf |
 | Bulls vs. Heat | Heat | $28.61 | $44.68 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $23.74 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $22.02 | Multicoloured-Serf |
 | Bulls vs. Heat | Bulls | $19.53 | $0.04 | Multicoloured-Serf |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $16.70 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.06 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $4.51 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $10.83 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $4.73 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.67 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $8.14 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $7.64 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.46 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
