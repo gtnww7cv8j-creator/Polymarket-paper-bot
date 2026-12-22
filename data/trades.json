@@ -3781,24 +3781,6 @@
     "reason": "trader bet $50 vs usual $4 (11.9x)"
   },
   {
-    "id": "0x0febc9c923206b89e94788b30ce2b9fbb5ec7c6bde24ad2ad445ec95c8677c38:779432174451007970130845002383040634610011599185817776530941951853727842305:BUY",
-    "time": 1797934903447,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anthropic (ANT) report FY2027 revenue guidance in Q4/FY2026 earnings?",
-    "slug": "will-anthropic-ant-report-fy2027-revenue-guidance-in-q4fy2026-earnings",
-    "outcome": "No",
-    "asset": "779432174451007970130845002383040634610011599185817776530941951853727842305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0febc9c923206b89e94788b30ce2b9fbb5ec7c6bde24ad2ad445ec95c8677c38",
-    "reason": "settles 2027-05-01, more than 2 days out"
-  },
-  {
     "id": "0x34fa34c7b614d876b837131fa671fd18f69fa3d1e1c6335ab1b729adca716292:494925398672002588448732289053365657377477782532952122364400540814084669441:SELL",
     "time": 1797934976507,
     "status": "SKIPPED",
@@ -9231,5 +9213,23 @@
     "pnl": null,
     "sourceTx": "0xb4af9a69ad01a6871fc583c57958f32485a50cc34c12290b46e961ebb51f3dde",
     "reason": "crypto limit: 2 crypto bets already open (max 2)"
+  },
+  {
+    "id": "0x2373423d66f56d515df7164ddc6d2850c605c1ac0497ad626f453ef02dc9de1c:804258628536423059353835416605074083775298068466359368335659642723269345280:BUY",
+    "time": 1797938532202,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Team chopper vs Team Aunkere - Map 1 Winner",
+    "slug": "cs2-cho2-aunk-2026-12-22-game1",
+    "outcome": "Team chopper",
+    "asset": "804258628536423059353835416605074083775298068466359368335659642723269345280",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2373423d66f56d515df7164ddc6d2850c605c1ac0497ad626f453ef02dc9de1c",
+    "reason": "too small: would be $1.62, minimum is $5"
   }
 ]
