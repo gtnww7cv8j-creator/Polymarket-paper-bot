@@ -12,6 +12,7 @@ export const TRADES_FILE = join(DATA_DIR, "trades.json");
 export type Position = {
   asset: string; conditionId: string; title: string; slug: string; outcome: string;
   shares: number; cost: number; copiedFrom: string; openedAt: number; lastPrice: number | null; game?: string; crypto?: boolean; question?: string; coin?: string;
+  usSlug?: string; usLong?: boolean; fees?: number; // Polymarket US market/side we hold, and fees paid so far
 };
 export type State = {
   mode: string; startingCash: number; cash: number; realizedPnl: number;
@@ -22,7 +23,7 @@ export type LogEntry = {
   id: string; time: number; status: "FILLED" | "SKIPPED" | "FAILED" | "REDEEMED";
   side: "BUY" | "SELL" | "REDEEM"; trader: string; traderName: string;
   title: string; slug: string; outcome: string; asset: string;
-  price: number | null; shares: number; usd: number; pnl: number | null; reason?: string; sourceTx?: string;
+  price: number | null; shares: number; usd: number; pnl: number | null; reason?: string; sourceTx?: string; fee?: number;
 };
 
 function readJson<T>(file: string, fallback: T): T {
