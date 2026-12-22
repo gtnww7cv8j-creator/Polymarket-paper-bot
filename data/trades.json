@@ -4360,24 +4360,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xeeb19419f64136b7ab426195baa0a4d127fdd6c56afabfd77a543d6d38abff1e:507204050863220626885197587997887437068741947444355394047362479392416595968:BUY",
-    "time": 1797964899705,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: Spirit Academy vs Pandilo Brothers - Game 1 Winner",
-    "slug": "dota2-spirit1-pandil-2026-12-22-game1",
-    "outcome": "Spirit Academy",
-    "asset": "507204050863220626885197587997887437068741947444355394047362479392416595968",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeeb19419f64136b7ab426195baa0a4d127fdd6c56afabfd77a543d6d38abff1e",
-    "reason": "not enough cash ($1.24) for $5.67"
-  },
-  {
     "id": "0x1561facbe86cef26190364bc8ae1eab20630c3aa91546986e2c350fe132b5f7d:783968148173086061795271065650205236573888221041961619246153871601694670848:SELL",
     "time": 1797964900606,
     "status": "SKIPPED",
@@ -9775,5 +9757,23 @@
     "pnl": null,
     "sourceTx": "0xb07b1fe44428fe11959d9043a62ce8633f20fdfdb2cb30b9cfa4c7a6fe6e79d4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x26c2518809729520f9f4d87719ba6acca7805824cf1b270ee156bfd989ee5a0c:777992553145652210154106221874553774827815676283529862748354545608042741761:BUY",
+    "time": 1797968651784,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "National Bank of Egypt Club vs. El Qanah SC: O/U 2.5",
+    "slug": "egy1-nbo-elq-2026-12-22-total-2pt5",
+    "outcome": "Under",
+    "asset": "777992553145652210154106221874553774827815676283529862748354545608042741761",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x26c2518809729520f9f4d87719ba6acca7805824cf1b270ee156bfd989ee5a0c",
+    "reason": "not enough cash ($1.24) for $25"
   }
 ]
