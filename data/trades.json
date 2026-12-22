@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x66ab221d158f3f9dbce1343a7803689610b89ec7c4a83a4fe4f24858eda49b02:955348278060210464647298392377653122994498740685134472855239014145855587841:BUY",
-    "time": 1797929885265,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be between $46,000 and $48,000 on December 22?",
-    "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-december-22-2026",
-    "outcome": "No",
-    "asset": "955348278060210464647298392377653122994498740685134472855239014145855587841",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x66ab221d158f3f9dbce1343a7803689610b89ec7c4a83a4fe4f24858eda49b02",
-    "reason": "crypto limit: 9 crypto bets already open (max 2)"
-  },
-  {
     "id": "0x8fcb8b6e8995e3aa6aaaa387117a0b286843b2b604bf83ae56a7d1c8561ade4e:955348278060210464647298392377653122994498740685134472855239014145855587841:BUY",
     "time": 1797929885282,
     "status": "SKIPPED",
@@ -9107,5 +9089,23 @@
     "pnl": null,
     "sourceTx": "0x019d787400861f46df658eb7785b4435479c6fa53bac43f02c83e4793f9fdf53",
     "reason": "price 0.983 outside 0.02-0.98"
+  },
+  {
+    "id": "0xb6172f00171f89728f8c5892dc92d43bbeb6ef71d2d8c9095d8a7df86690b27e:64878024075602183699156662219369658987528318242892742621033559221343264826784:BUY",
+    "time": 1797933631500,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US economy be overheating at the end of 2026?",
+    "slug": "will-the-us-economy-be-overheating-at-the-end-of-2026",
+    "outcome": "No",
+    "asset": "64878024075602183699156662219369658987528318242892742621033559221343264826784",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb6172f00171f89728f8c5892dc92d43bbeb6ef71d2d8c9095d8a7df86690b27e",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
