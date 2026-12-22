@@ -3565,24 +3565,6 @@
     "reason": "trader bet $16 vs usual $26 (0.6x)"
   },
   {
-    "id": "0xfa715096c8e497d8fac6b1b24198738faf851831b5fc4aca10e543579dcb72d7:1299003921906239881858388575257781642991780826385307173176126225008579052544:BUY",
-    "time": 1797930915726,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be between $40 and $50 on December 24?",
-    "slug": "will-the-price-of-solana-be-between-40-50-on-december-24-2026",
-    "outcome": "Yes",
-    "asset": "1299003921906239881858388575257781642991780826385307173176126225008579052544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfa715096c8e497d8fac6b1b24198738faf851831b5fc4aca10e543579dcb72d7",
-    "reason": "settles 2026-12-24, more than 2 days out"
-  },
-  {
     "id": "0x07bb2a695a036b5a43affd1c9b337d34efaab35a36e4a81659d9f7a734823423:460094332415816883236308717248840021943760281591933289334302016412307161088:BUY",
     "time": 1797930949942,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0x1c219928c66044dd05c14ed2a2e353ba34550037f280f6e688bc7bbf01db46dd",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x7871d63232acba1ccd673cb599309ceddb98eca1e261e76dfd375762e8653f61:890008566212079924118757294345606257294419262426992997920672389418014736384:BUY",
+    "time": 1797934691992,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Nice Try vs GLITCH - Map 1 Winner",
+    "slug": "cs2-nicetr-glt-2026-12-22-game1",
+    "outcome": "Nice Try",
+    "asset": "890008566212079924118757294345606257294419262426992997920672389418014736384",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7871d63232acba1ccd673cb599309ceddb98eca1e261e76dfd375762e8653f61",
+    "reason": "we already hold the other side (GLITCH)"
   }
 ]
