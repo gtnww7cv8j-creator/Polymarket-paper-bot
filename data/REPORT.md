@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 04:46:09 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 04:47:11 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $208.90 | **$43.90** | $1.22 | $29.94 | 18 | 25 / 19 |
+| $208.98 | **$43.98** | $1.22 | $29.94 | 18 | 25 / 19 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $45.19 | surfandturf |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $24.88 | cornboy |
+| Pacers vs. Lakers | Lakers | $39.77 | $45.71 | 0x9f2fe025 |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $24.68 | cornboy |
 | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $29.62 | Multicoloured-Serf |
 | Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $29.79 | Multicoloured-Serf |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $0.01 | VirIntrepidus |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $11.77 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $0.01 | VirIntrepidus |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $10.26 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $10.19 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $6.96 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.35 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $6.89 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.25 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.19 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.23 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
