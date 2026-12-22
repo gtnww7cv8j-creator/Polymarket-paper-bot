@@ -1,28 +1,27 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:48:29 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:49:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $226.64 | **$61.64** | $6.40 | $21.54 | 18 | 24 / 19 |
+| $230.59 | **$65.59** | $24.08 | $29.94 | 17 | 25 / 19 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $45.19 | surfandturf |
-| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $25.73 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $26.55 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $17.66 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.92 | xtxpleasecallme |
+| Pacers vs. Lakers | Lakers | $39.77 | $45.71 | surfandturf |
+| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $26.81 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $27.63 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $17.47 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.53 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $12.09 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $12.00 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.67 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $9.13 | Multicoloured-Serf |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $12.66 | VirIntrepidus |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $9.27 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.52 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.73 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.12 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.69 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.19 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.89 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
@@ -33,6 +32,7 @@ _Updated Tue, 22 Dec 2026 03:48:29 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 03:49 | SETTLED | Grizzlies vs. Pelicans: O/U 228.5 | Under | $17.68 | $8.40 | market resolved: won |
 | 12-22 03:43 | BUY | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 |  | trader bet $3 vs usual $3 (1.0x) |
 | 12-22 03:40 | BUY | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 |  | trader bet $6 vs usual $3 (2.3x) |
 | 12-22 03:40 | BUY | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 |  | trader bet $3007 vs usual $56 (53.3x) |
@@ -72,4 +72,3 @@ _Updated Tue, 22 Dec 2026 03:48:29 GMT · paper money only_
 | 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.13 | $0.03 | sold 56% (mirrors trader) |
 | 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.19 | $0.05 | sold 45% (mirrors trader) |
 | 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.02 | $0.01 | sold 5% (mirrors trader) |
-| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 3% (mirrors trader) |
