@@ -4360,24 +4360,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1ac89b24fafc38d29595e8c71b912b55364a9f4ee272e412d8b2acc9dc668cdc:1350831742604159887194516244105933867205454248819578559287461601560703796481:BUY",
-    "time": 1797966516248,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-90-95",
-    "outcome": "No",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703796481",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1ac89b24fafc38d29595e8c71b912b55364a9f4ee272e412d8b2acc9dc668cdc",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xefe68a14b81348c55ca0d1ba449e26676c611bb63e72afc8db4c2c6f64b15400:667553836847824944495648365982118011208380737914347492879845329366914433025:BUY",
     "time": 1797966553347,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xc02d0c6acf382bbf29cf24c95516bdcf859fb376a31e1b2e1c5752beb002cc82",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x575fc29168beb527be42af50dd5cb04060c338a786bd28adec4a5a86fcdc1866:569404649230226209840169903281720100920419665892779734054990645781074018304:BUY",
+    "time": 1797970075390,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
+    "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office",
+    "outcome": "Yes",
+    "asset": "569404649230226209840169903281720100920419665892779734054990645781074018304",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x575fc29168beb527be42af50dd5cb04060c338a786bd28adec4a5a86fcdc1866",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
