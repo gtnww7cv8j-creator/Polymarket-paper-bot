@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797948801,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797948885,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797948741,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -183,14 +183,11 @@
     "0x9f2fe025f84839ca81dd8e0338892605702d2ca8": 1797914894,
     "0xa1637e689a20a163ff07daab425c610c5ea44dd3": 1797947309,
     "0x07e023d91aca79aa56773cf0422f570549693101": 1797937631,
-    "0xc920d35b433df3f758277fcdd77c562b027cc181": 1797947619,
+    "0xc920d35b433df3f758277fcdd77c562b027cc181": 1797948834,
     "0x43da63e18095f542158bf2abefb4b06fd22411d5": 1797926729,
     "0x9508bf54d325809dc4f6f70565d410a5a22de81a": 1797948336
   },
   "seenTx": [
-    "0x7dd75ef9551b1f228c1e19ec9aa4321cf8637f3e215accabbbe6e21b5a9f66c1:1350181286190391627027045518385124410596711503560655588791103658547195413504:BUY",
-    "0x14f4dc4193295b0a4963e956f8aff36069938724b0349354ddb00ca9d0f2a389:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
-    "0x77083c83b5212e0bdc07de390c9fb358c66297a8ba89676c9c04eead81520367:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
     "0x163e3226b31dcce4af951bb2293983f7c76de7b07c97f1bef89ad9b8b7fbaa29:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
     "0xaca175a67a9825369e2aaa0b1b21788eadf56cc3ebb82245165a745b6bd1d97e:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
     "0x74bad9abf7728efa79a5493edb622c2d2751f95fb612b2012a5b969cd9fbc21c:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
@@ -5187,7 +5184,10 @@
     "0x4ecc181d1aa58727e09200b66f5bda3435c9bdbafa690539819ef88b61e967de:723150553283579769441378796491965681082534990982544952587541029280993509376:BUY",
     "0xaacb23961626d9b63e28f1d650387caf3c35aeac6fbb195166ae4fb33110c28a:1020327638066862699460771438302361250801077989288497977699301991217297883904:BUY",
     "0x18e60127bf13c58093a4e9fc2d6a45a95cd723fab9d624a7eb07426995ad06b5:686728462108133656490173062227212319046960912489602456950908767614068064257:SELL",
-    "0xbb1c041d25777ce066324db464bf8305e703682341d042dcb6d487b765a2a469:686728462108133656490173062227212319046960912489602456950908767614068064257:SELL"
+    "0xbb1c041d25777ce066324db464bf8305e703682341d042dcb6d487b765a2a469:686728462108133656490173062227212319046960912489602456950908767614068064257:SELL",
+    "0x498f4f2a1da44354ca20e2591ea7ef380cdaf2688af83d660491e625333730a1:88651277988987150744356982552597721449275211218185652965300304347984318473142:BUY",
+    "0xb0ca8db9bb816e14ef3468cd86899d32ffc10957bff7a9697841136be4ab4c65:686728462108133656490173062227212319046960912489602456950908767614068064257:SELL",
+    "0x61bf6f1dab48191e4ad50fdd642b38681c572559e7e957e50bc2b0031b7ce53c:69178802358315281116585880798121785806944483212655941729140882923499753788758:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5200,7 +5200,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797736197236,
-      "lastPrice": 0.39,
+      "lastPrice": 0.38,
       "game": "ship-traffic-through-the-malacca-strait-week-of-december-14",
       "crypto": false,
       "question": "ship-traffic-through-the-malacca-strait-week-of-december-14"
@@ -5260,7 +5260,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.082,
+      "lastPrice": 0.0875,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5275,7 +5275,7 @@
       "cost": 3.13,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887371055,
-      "lastPrice": 0.285,
+      "lastPrice": 0.28,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5290,7 +5290,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.755,
+      "lastPrice": 0.8,
       "game": "lowest-temperature-in-moscow-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-moscow-on-december-22-2026"
@@ -5365,7 +5365,7 @@
       "cost": 4.54,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930462640,
-      "lastPrice": 0.84,
+      "lastPrice": 0.835,
       "game": "ethereum-above-on-december-22-2026",
       "crypto": true,
       "question": "ethereum-above-on-december-22-2026",
@@ -5381,7 +5381,7 @@
       "cost": 3.12,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930775193,
-      "lastPrice": 0.405,
+      "lastPrice": 0.395,
       "game": "what-price-will-bitcoin-hit-on-december-22-2026",
       "crypto": true,
       "question": "what-price-will-bitcoin-hit-on-december-22-2026",
@@ -5442,7 +5442,7 @@
       "cost": 6.41,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933701463,
-      "lastPrice": 0.47,
+      "lastPrice": 0.395,
       "game": "highest-temperature-in-panama-city-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-panama-city-on-december-22-2026"
@@ -5472,7 +5472,7 @@
       "cost": 11.29,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934373504,
-      "lastPrice": 0.71,
+      "lastPrice": 0.715,
       "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
       "crypto": false,
       "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14"
@@ -5517,7 +5517,7 @@
       "cost": 6.62,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797938922312,
-      "lastPrice": 0.595,
+      "lastPrice": 0.605,
       "game": "cs2-overdrive-shad-2026-12-22",
       "crypto": false,
       "question": "cs2-overdrive-shad-2026-12-22:moneyline"
@@ -5607,12 +5607,12 @@
       "cost": 6.44,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797947548310,
-      "lastPrice": 0.9975,
+      "lastPrice": 0.9995,
       "game": "dota2-ecp-v2-2026-12-22",
       "crypto": false,
       "question": "dota2-ecp-v2-2026-12-22:child_moneyline"
     }
   },
-  "updatedAt": 1797948833752,
+  "updatedAt": 1797948908237,
   "startedAt": 1797715349284
 }
