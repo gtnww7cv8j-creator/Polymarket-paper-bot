@@ -3975,24 +3975,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x56e677cc73934b8df3eab1b1c918f63776844471dfd99294ccdecf78ec3411ef:790787524594656254743587086253762268701332710595375421164885559198124867585:BUY",
-    "time": 1797946893342,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be above $50 on December 22?",
-    "slug": "solana-above-50-on-december-22-2026",
-    "outcome": "No",
-    "asset": "790787524594656254743587086253762268701332710595375421164885559198124867585",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x56e677cc73934b8df3eab1b1c918f63776844471dfd99294ccdecf78ec3411ef",
-    "reason": "price 0.001 outside 0.02-0.98"
-  },
-  {
     "id": "0xa13fba7579a9b05b748c18521b0839da980301707339feb7eff9c3ea3381360e:790787524594656254743587086253762268701332710595375421164885559198124867585:BUY",
     "time": 1797946893349,
     "status": "SKIPPED",
@@ -9514,5 +9496,23 @@
     "pnl": null,
     "sourceTx": "0x74d098b0dfe06c547721ae7c60f13d370ceed5c8030125058ce821bb5c4a3cd1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe74db957eed88a09cfb8f0817a5e50212906fc628fc6548261d945aa26b36e81:48189202904268416407436506254697887947406678246122131481061068435082166215368:BUY",
+    "time": 1797951135778,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Criminal charges in Pfizer building structural failure by December 31?",
+    "slug": "criminal-charges-in-pfizer-building-structural-failure-by-december-31-20260713154109326",
+    "outcome": "Yes",
+    "asset": "48189202904268416407436506254697887947406678246122131481061068435082166215368",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe74db957eed88a09cfb8f0817a5e50212906fc628fc6548261d945aa26b36e81",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
