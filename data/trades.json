@@ -3958,24 +3958,6 @@
     "reason": "trader bet $44 vs usual $7 (6.3x)"
   },
   {
-    "id": "0xe0d2ec7725765f682c3cf76ed2227b446ded3e217c52e86677aa7a2ab6a173e2:773539070042770728732474203033288198057369529418938572551454000490032922624:SELL",
-    "time": 1797943705465,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
-    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
-    "title": "Bitcoin Up or Down - December 22, 7:45AM-7:50AM ET",
-    "slug": "btc-updown-5m-1797943500",
-    "outcome": "Up",
-    "asset": "773539070042770728732474203033288198057369529418938572551454000490032922624",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe0d2ec7725765f682c3cf76ed2227b446ded3e217c52e86677aa7a2ab6a173e2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x6485e8607ffcfdde54d9f84e14e68f89ebe67975efcbde9a895fc82292180744:1165698642870200034198314304540872423660773067996994486505745563526021252096:BUY",
     "time": 1797943775801,
     "status": "SKIPPED",
@@ -9409,5 +9391,23 @@
     "pnl": null,
     "sourceTx": "0x014e5900812ca3880e574d92613ceace201eaf17e48c696a089c91a29bbc1906",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb3db42fee5304eb152f7aeaa9a60db6f20e9a3d21a6a34a60895190133567f37:43152064068504863135456224874653716023748814105925012835698312158360615156056:BUY",
+    "time": 1797948535575,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will AI-chip export licensing become law this year?",
+    "slug": "will-ai-chip-export-licensing-become-law-this-year",
+    "outcome": "No",
+    "asset": "43152064068504863135456224874653716023748814105925012835698312158360615156056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb3db42fee5304eb152f7aeaa9a60db6f20e9a3d21a6a34a60895190133567f37",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
