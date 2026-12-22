@@ -4343,24 +4343,6 @@
     "reason": "trader paid 0.45 · trader bet $11 vs usual $7 (1.7x)"
   },
   {
-    "id": "0x352300a154da784263710956f158eb10489401945c069d93accdb36035bccf96:873961496794066460390458833217686600767646083005293152952117540150008872960:SELL",
-    "time": 1797963544883,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 22, 1:15PM-1:20PM ET",
-    "slug": "btc-updown-5m-1797963300",
-    "outcome": "Up",
-    "asset": "873961496794066460390458833217686600767646083005293152952117540150008872960",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x352300a154da784263710956f158eb10489401945c069d93accdb36035bccf96",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe22d781c5bef4cb36b3404ea83f98059eea22fd46bb0742793bb3cf656b298cb:873961496794066460390458833217686600767646083005293152952117540150008872960:SELL",
     "time": 1797963544911,
     "status": "SKIPPED",
@@ -9757,6 +9739,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xc2917af23fe9e485d9154d5d03a7df553050be463428abf30e542314238b2876",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf4c918874a5016442ace75b0c7823b2a161553a0105bdaa9df178c671ea17cc6:969554425460390927439429230034328069695237695178499631206953451436617237504:BUY",
+    "time": 1797967566203,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Elon Musk’s net worth be between $900B and $1.00T on December 31, 2026?",
+    "slug": "will-elon-musks-net-worth-be-between-900b-and-1pt00t-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "969554425460390927439429230034328069695237695178499631206953451436617237504",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf4c918874a5016442ace75b0c7823b2a161553a0105bdaa9df178c671ea17cc6",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
