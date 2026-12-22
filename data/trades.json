@@ -3565,24 +3565,6 @@
     "reason": "trader bet $16 vs usual $26 (0.6x)"
   },
   {
-    "id": "0x1658f5fbf79c02610107274542fdb94e3037be1c83000d2a1c173eb36a70b6e9:559961224973666679180637889330713318415468670016604456386108874634362355712:SELL",
-    "time": 1797930950701,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x07e023d91aca79aa56773cf0422f570549693101",
-    "traderName": "0xe834F0f5a4dC9f8f8059beD2BF26F216797e85d4-1779887570696",
-    "title": "Bitcoin Up or Down - December 22, 4:15AM-4:20AM ET",
-    "slug": "btc-updown-5m-1797930900",
-    "outcome": "Up",
-    "asset": "559961224973666679180637889330713318415468670016604456386108874634362355712",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1658f5fbf79c02610107274542fdb94e3037be1c83000d2a1c173eb36a70b6e9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb2df926789e95aaec19eee5898e4c54aba1bf674d2f4e17eaf5905fd6de0ba18:559961224973666679180637889330713318415468670016604456386108874634362355712:SELL",
     "time": 1797930950707,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0xb3999cbc88bb050b963ea184ee442d8e258f305a507d16ffb43dde27f8aa006e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x0febc9c923206b89e94788b30ce2b9fbb5ec7c6bde24ad2ad445ec95c8677c38:779432174451007970130845002383040634610011599185817776530941951853727842305:BUY",
+    "time": 1797934903447,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic (ANT) report FY2027 revenue guidance in Q4/FY2026 earnings?",
+    "slug": "will-anthropic-ant-report-fy2027-revenue-guidance-in-q4fy2026-earnings",
+    "outcome": "No",
+    "asset": "779432174451007970130845002383040634610011599185817776530941951853727842305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0febc9c923206b89e94788b30ce2b9fbb5ec7c6bde24ad2ad445ec95c8677c38",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
