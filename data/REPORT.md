@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 16:41:55 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 16:42:57 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $276.76 | **$111.76** | $21.24 | $124.64 | 25 | 31 / 26 / 9 |
+| $275.73 | **$110.73** | $14.82 | $124.64 | 26 | 31 / 26 / 9 |
 
 ## Open bets
 
@@ -18,21 +18,22 @@ _Updated Tue, 22 Dec 2026 16:41:55 GMT · paper money only_
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $15.18 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.07 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $4.46 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.74 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $4.32 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.53 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $5.36 | xtxpleasecallme |
 | Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 | $6.87 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $6.70 | xtxpleasecallme |
-| Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $7.70 | xtxpleasecallme |
-| Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $4.84 | xtxpleasecallme |
+| Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $7.34 | xtxpleasecallme |
+| Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $6.38 | xtxpleasecallme |
+| Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $4.77 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.19 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $6.12 | 0xa1637e68 |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.00 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $5.93 | 0xa1637e68 |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $5.81 | 0xa1637e68 |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.87 | xtxpleasecallme |
 
@@ -40,6 +41,7 @@ _Updated Tue, 22 Dec 2026 16:41:55 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 16:42 | BUY | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 |  | trader paid 0.85 · trader bet $13 vs usual $10 (1.3x) |
 | 12-22 16:37 | SETTLED | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $0.00 | -$1.00 | market resolved: lost |
 | 12-22 16:36 | SETTLED | Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $0.00 | -$5.00 | market resolved: lost |
 | 12-22 16:36 | SETTLED | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $16.60 | $5.31 | market resolved: won |
@@ -79,4 +81,3 @@ _Updated Tue, 22 Dec 2026 16:41:55 GMT · paper money only_
 | 12-22 09:42 | BUY | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $7.11 |  | trader bet $12 vs usual $8 (1.4x) |
 | 12-22 09:33 | BUY | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 |  | trader bet $3 vs usual $3 (1.1x) |
 | 12-22 09:31 | BUY | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $21.98 |  | trader bet $12 vs usual $3 (4.4x) |
-| 12-22 09:19 | BUY | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 |  | trader bet $10 vs usual $4 (2.6x) |
