@@ -4570,24 +4570,6 @@
     "reason": "sold 6% (mirrors trader)"
   },
   {
-    "id": "0x746c8ec84ce983908e05bf564bd956c97eaada7a5c0808a342907b81bd73c07e:746528127422632174283810118312823953811976857168203833736217070800432267264:BUY",
-    "time": 1797976490275,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Amal Movement calls on supporters to join Hezbollah protests by January 31, 2027?",
-    "slug": "amal-movement-calls-on-supporters-to-join-hezbollah-protests-by-january-31-2027",
-    "outcome": "Yes",
-    "asset": "746528127422632174283810118312823953811976857168203833736217070800432267264",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x746c8ec84ce983908e05bf564bd956c97eaada7a5c0808a342907b81bd73c07e",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xe92294520d6a7eb84674a2c7ca957532bc11148ca6e3a135f0e3e3719599cff0:95614034067800198049765946695028661064925496466051208215659969344884846460490:BUY",
     "time": 1797976490301,
     "status": "SKIPPED",
@@ -10073,5 +10055,23 @@
     "pnl": null,
     "sourceTx": "0x876ba1d8ef5b94789cbc4c1b135ba1d5029f7667ad1c0d2eac4b40153f148757",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x1ea5cf6bd95651b3302b2a27d00b3b98f2f35baf64de9998f705297bfadec3f5:465073287229242981597374725216254784942279607846443712824910135842375204864:BUY",
+    "time": 1797980253942,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Pistons vs. Thunder: O/U 217.5",
+    "slug": "nba-det-okc-2026-12-22-total-217pt5",
+    "outcome": "Over",
+    "asset": "465073287229242981597374725216254784942279607846443712824910135842375204864",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1ea5cf6bd95651b3302b2a27d00b3b98f2f35baf64de9998f705297bfadec3f5",
+    "reason": "overlaps a bet we hold: Pistons vs. Thunder: O/U 219.5 (Under)"
   }
 ]
