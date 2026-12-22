@@ -56,6 +56,15 @@ export async function getTraderPositionSize(wallet: string, conditionId: string,
   } catch { return null; }
 }
 
+// Cheapest price someone is selling at right now (what a real buy would pay). null if no sellers.
+export async function getBestAsk(asset: string): Promise<number | null> {
+  try {
+    const j = await getJson(`${config.clobApi}/book?token_id=${asset}`);
+    const asks = (j?.asks ?? []).map((a: any) => Number(a.price)).filter((x: number) => Number.isFinite(x) && x > 0);
+    return asks.length ? Math.min(...asks) : null;
+  } catch { return null; }
+}
+
 export async function getMidpoint(asset: string): Promise<number | null> {
   try {
     const j = await getJson(`${config.clobApi}/midpoint?token_id=${asset}`);

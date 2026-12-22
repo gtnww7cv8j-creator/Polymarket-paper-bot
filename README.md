@@ -16,9 +16,10 @@ https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one
 
 ## Differences from the video
 - The video uses the sponsor's **Bullpen CLI** with a real ~$99 account. This version reads Polymarket's own public APIs
-  directly (no sign-up), and simulates fills at the current midpoint price.
+  directly (no sign-up), and simulates buys at the real asking price (sells at the midpoint).
 - Paper bankroll starts at **$100**. Change it with `STARTING_CASH`.
 - Skips trades older than 10 minutes when first seen, and outcomes priced below 2¢ or above 98¢.
+- Skips a buy when the asking price is more than 10% away from what the trader paid, either way (MAX_SLIPPAGE_PCT), or when no one is selling.
 - **Live trading is not wired up.** `MODE=live` refuses to run.
 
 ## Running on GitHub (Mac can be off)

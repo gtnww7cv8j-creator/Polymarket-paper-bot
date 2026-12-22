@@ -1,7 +1,7 @@
 // Copy-trading bot (paper mode): follows the top Polymarket traders by P&L and
 // mirrors their trades with a fixed stake, the way the tutorial video does.
 import { config } from "./config.ts";
-import { getMarketMeta, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
+import { getMarketMeta, getBestAsk, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
 import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
 
 if (config.mode !== "paper") {
@@ -96,10 +96,15 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} bet limit` : "");
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
-  const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
+  // Paper buys fill at the real asking price (cheapest seller), like a real order would.
+  const price = await getBestAsk(t.asset);
+  if (price === null) return appendTrade(entry(t, who, { reason: "no one selling right now (no asking price)" }));
   // The 2c-98c rule applies to the price WE pay, not just the trader's (thin markets can be far apart).
   if (price < config.minPrice || price > config.maxPrice)
-    return appendTrade(entry(t, who, { reason: `market price now ${price} outside ${config.minPrice}-${config.maxPrice} (trader paid ${t.price})` }));
+    return appendTrade(entry(t, who, { reason: `asking price ${price} outside ${config.minPrice}-${config.maxPrice} (trader paid ${t.price})` }));
+  const gap = Math.abs(price - t.price) / t.price;
+  if (gap > config.maxSlippagePct)
+    return appendTrade(entry(t, who, { reason: `price moved: asking ${price} vs trader's ${t.price} (${Math.round(gap * 100)}% apart, max ${Math.round(config.maxSlippagePct * 100)}%)` }));
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
     outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin };
