@@ -4343,24 +4343,6 @@
     "reason": "trader paid 0.45 · trader bet $11 vs usual $7 (1.7x)"
   },
   {
-    "id": "0x6df560d052cf41925fcc49f0910aa84f47fedb88bef66485472beeaef39440f1:525146913389951903678806712122045852602366013466913712316982737718097215488:BUY",
-    "time": 1797962902850,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Interim UN Secretary-General appointed by December 24?",
-    "slug": "interim-un-secretary-general-appointed-by-december-24",
-    "outcome": "Yes",
-    "asset": "525146913389951903678806712122045852602366013466913712316982737718097215488",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6df560d052cf41925fcc49f0910aa84f47fedb88bef66485472beeaef39440f1",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0xccb50ffe78a5394a643018b48600d955660b1897e41ec651fad5c71c8cdaa679:715796251205662723481592048004464585514023195887598822138687453961125888000:SELL",
     "time": 1797962903724,
     "status": "SKIPPED",
@@ -9758,5 +9740,23 @@
     "pnl": null,
     "sourceTx": "0x0184616ea64ea6e0cd21a262aaa9481eb7c57a87e8663ca911cf026ed9e675c2",
     "reason": "too small: would be $4.78, minimum is $5"
+  },
+  {
+    "id": "0xf8562848e27afa990e705c5bdaf95bf90fd7a8572d89e6f3d0fb1fd9088322b0:86381529980930664571042504276871649050048054145737221084982920502828348423034:BUY",
+    "time": 1797966891588,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Project Hail Mary\" be nominated for Best Cinematography at the 99th Academy Awards?",
+    "slug": "will-project-hail-mary-be-nominated-for-best-cinematography-at-the-99th-academy-awards-20261013180153422",
+    "outcome": "Yes",
+    "asset": "86381529980930664571042504276871649050048054145737221084982920502828348423034",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8562848e27afa990e705c5bdaf95bf90fd7a8572d89e6f3d0fb1fd9088322b0",
+    "reason": "settles 2027-03-15, more than 2 days out"
   }
 ]
