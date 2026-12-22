@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x0a6f34296e3bd4bbab57d4bdbdad55a6689bc050d9de724b132a00eea2e28ff3:690151599549656145671790900803577210085460533850919549161753654089597583360:SELL",
-    "time": 1797922560100,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 22, 1:55AM-2:00AM ET",
-    "slug": "btc-updown-5m-1797922500",
-    "outcome": "Up",
-    "asset": "690151599549656145671790900803577210085460533850919549161753654089597583360",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0a6f34296e3bd4bbab57d4bdbdad55a6689bc050d9de724b132a00eea2e28ff3",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc7500cb3e9a3676665fab2b449812410a4aaf07e5cb9fe5e3593641ea24a9990:690151599549656145671790900803577210085460533850919549161753654089597583360:SELL",
     "time": 1797922560106,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0xb171a5361b90329d2b08b1e98bbc3b65bd082a195a9e16e6af428fe27d9a7025",
     "reason": "too small: would be $3.71, minimum is $5"
+  },
+  {
+    "id": "0x9267591e3cd39e43ede410f06ce52956429ed27271fa656ed5010aa2fce79d25:634871344631922632287287585127452067755443940285951360802813575091261014017:BUY",
+    "time": 1797927007569,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Interim UN Secretary-General appointed by December 31?",
+    "slug": "interim-un-secretary-general-appointed-by-december-31",
+    "outcome": "No",
+    "asset": "634871344631922632287287585127452067755443940285951360802813575091261014017",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9267591e3cd39e43ede410f06ce52956429ed27271fa656ed5010aa2fce79d25",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
