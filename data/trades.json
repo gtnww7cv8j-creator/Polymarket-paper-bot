@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0xaf2c0d9067f7a5b192783a50fade4adf776b7feae102f5fea41489d551a2f709:697906086152277391487630007510538943284606425993964227693432837411172253697:SELL",
-    "time": 1797923336835,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 22, 2:05AM-2:10AM ET",
-    "slug": "btc-updown-5m-1797923100",
-    "outcome": "Down",
-    "asset": "697906086152277391487630007510538943284606425993964227693432837411172253697",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf2c0d9067f7a5b192783a50fade4adf776b7feae102f5fea41489d551a2f709",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xaea335281f51529a396b4d6e395f4d0a25e13eb65b00df5ac72e1e10b9f90ee3:697906086152277391487630007510538943284606425993964227693432837411172253697:SELL",
     "time": 1797923337479,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0xeed2376cecc0df52898b006b94d8150229f614aa5f16f1a4972459cd6a26b041",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x873f44e1cd5782dc89b988fc4bacd3ba3aaea3e6701430bd417074bf5d01d121:537597117059106990858372598933461436505767451960553958254909492229864161280:BUY",
+    "time": 1797927507568,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+    "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31",
+    "outcome": "Yes",
+    "asset": "537597117059106990858372598933461436505767451960553958254909492229864161280",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x873f44e1cd5782dc89b988fc4bacd3ba3aaea3e6701430bd417074bf5d01d121",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
