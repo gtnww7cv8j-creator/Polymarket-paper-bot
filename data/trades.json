@@ -4204,24 +4204,6 @@
     "reason": "trader bet $50 vs usual $16 (3.1x)"
   },
   {
-    "id": "0x28fdaa2d9bb9b1951267e7be8dd53c67394f87b280e89b6a05a7e88a12b82711:515329933713946876413430179887186886796902601753631457998548290837143355392:SELL",
-    "time": 1797954777864,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 22, 10:50AM-10:55AM ET",
-    "slug": "btc-updown-5m-1797954600",
-    "outcome": "Up",
-    "asset": "515329933713946876413430179887186886796902601753631457998548290837143355392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x28fdaa2d9bb9b1951267e7be8dd53c67394f87b280e89b6a05a7e88a12b82711",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x7cb461c00d15ecca50aaac37637ed85fd7533c7652d195a6ad0b59fd0b37d6ae:515329933713946876413430179887186886796902601753631457998548290837143355393:SELL",
     "time": 1797954779372,
     "status": "SKIPPED",
@@ -9723,5 +9705,23 @@
     "pnl": null,
     "sourceTx": "0x5ee80fdec69d8777628a3978fbf8842a1eb0b5d6bc6eeb980d9eb9453bd9194c",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x99a0ab9a9148ff5d23c8ec91c34631fbc55356c61628305fd7ab8e6da43e5024:107704097068272041230049642226759732211823132964153131408366824575944954726240:BUY",
+    "time": 1797959978263,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Encore\" be played at the 2027 Big Game halftime show?",
+    "slug": "will-encore-be-played-at-the-2027-big-game-halftime-show",
+    "outcome": "No",
+    "asset": "107704097068272041230049642226759732211823132964153131408366824575944954726240",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99a0ab9a9148ff5d23c8ec91c34631fbc55356c61628305fd7ab8e6da43e5024",
+    "reason": "settles 2027-02-15, more than 2 days out"
   }
 ]
