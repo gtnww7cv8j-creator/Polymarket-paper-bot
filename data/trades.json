@@ -4046,24 +4046,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xeb5b4fd13bab33d031fefdb1e95709658a82ceedeb174be4c2f75cf4e4eff03a:764631188514713466199407889261801861931699705832752055309082671802281361408:SELL",
-    "time": 1797950301528,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x901991a5a8446b0c66b68d7f4b04389b311787ed",
-    "traderName": "0x5FF27f099FF25798c2f4eB98EA254f6Dc4b04F31-1779887560362",
-    "title": "Bitcoin Up or Down - December 22, 9:35AM-9:40AM ET",
-    "slug": "btc-updown-5m-1797950100",
-    "outcome": "Up",
-    "asset": "764631188514713466199407889261801861931699705832752055309082671802281361408",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeb5b4fd13bab33d031fefdb1e95709658a82ceedeb174be4c2f75cf4e4eff03a",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xbae9c2428d21b70ed22e07457920be9fbbcba39490007c7df6e8ced6f8ec60c5:43985336800512141267749016894319607685834657309864641752128853278646535430120:BUY",
     "time": 1797950372146,
     "status": "SKIPPED",
@@ -9602,5 +9584,23 @@
     "pnl": null,
     "sourceTx": "0x35b64f28f36a55dd5487168ea60f3908d3d8a95cb9eec26b7493013dee84d589",
     "reason": "too small: would be $1.96, minimum is $5"
+  },
+  {
+    "id": "0xa8c7b99982e1d5f6a03dc9bb6b62026a76c8e80429a97839f79a68214274012d:84528318869543923793938860025896716886024193525789630677884580005489497151896:BUY",
+    "time": 1797955235741,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index be between $5.00 and $5.50 on December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-be-between-5pt00-and-5pt50-on-december-31-2026-20260709164949066",
+    "outcome": "Yes",
+    "asset": "84528318869543923793938860025896716886024193525789630677884580005489497151896",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa8c7b99982e1d5f6a03dc9bb6b62026a76c8e80429a97839f79a68214274012d",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
