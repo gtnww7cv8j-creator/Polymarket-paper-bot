@@ -181,15 +181,13 @@
     "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3": 1797893576,
     "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826": 1797944859,
     "0x9f2fe025f84839ca81dd8e0338892605702d2ca8": 1797914894,
-    "0xa1637e689a20a163ff07daab425c610c5ea44dd3": 1797946124,
+    "0xa1637e689a20a163ff07daab425c610c5ea44dd3": 1797946278,
     "0x07e023d91aca79aa56773cf0422f570549693101": 1797937631,
     "0xc920d35b433df3f758277fcdd77c562b027cc181": 1797940601,
     "0x43da63e18095f542158bf2abefb4b06fd22411d5": 1797926729,
     "0x9508bf54d325809dc4f6f70565d410a5a22de81a": 1797943673
   },
   "seenTx": [
-    "0x925dd4fef7eb7a0353b8bd3f26664f4146070faf1885b524c6b9945b955452cd:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
-    "0x7b29ec29dceee6d0a464435d51a3fed39aae81bba2e0df2d723dcc7084b1bc0a:599334158830644428628885803640072335579708715802184066697837215048315961345:BUY",
     "0xe214d340642555b726299f55ea8a1cd8f67cebadc926dda86bd8d53428651f51:1323472100164575177011060515558930487089814153950881349046113883356380792320:BUY",
     "0x068935e69f91c2940d1b95d356e0f9d7d7d282cbdc16e9dee35026ab08517691:609943360171081005342705918793694533636561664653454920697901269947101741057:BUY",
     "0x2a61715413f681628a6d2d8b315b1e9205c42148e5bdbc041cc4078f1a12dddd:1222713847576033882521499870331075016278932627423216094473000243825452515329:BUY",
@@ -5187,7 +5185,9 @@
     "0x815809278ae046ceecca19ebdbaf80d863ef28991bc73b3743d04ae426686a53:693536948769821326309771100819217242083464697813368858450768804828862742528:BUY",
     "0x012d901a6a395dcb402ddf120f9309260c6a6a4bfb5de201eff450c0be3106f9:59546859156572854582523556687317003102604353319495620174826452573169216713934:BUY",
     "0x20b5fa8a9d6a1d1883e971c1ede80a3b3db7b46c6db64684a3eec55ba251f1be:60627611922741067460925016602165487743117047836226934701962220609565073390497:BUY",
-    "0x65bd145829cf5de8f33f6a50486275f2df88d297edf3970bf9eaf0ab02588e82:960918973082407903493565657355595499908357981692173236732037774417873560206:BUY"
+    "0x65bd145829cf5de8f33f6a50486275f2df88d297edf3970bf9eaf0ab02588e82:960918973082407903493565657355595499908357981692173236732037774417873560206:BUY",
+    "0xcc8a603712160acc3ce4ff1db3b7f7a77e95b77c13cf713564d685693bb39a3a:835280571667702809976528835428178234687776153267183163075504538110010589185:BUY",
+    "0x2294cbc02a0f68df2efe85149a0b5d28af01833671f2be18e67cf67d9901cac4:626238821956364243977794617543945462311968126809054285179084053216487276545:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5260,7 +5260,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.0405,
+      "lastPrice": 0.0365,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5290,7 +5290,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.58,
+      "lastPrice": 0.585,
       "game": "lowest-temperature-in-moscow-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-moscow-on-december-22-2026"
@@ -5335,7 +5335,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797919617608,
-      "lastPrice": 0.9675,
+      "lastPrice": 0.9715,
       "game": "highest-temperature-in-cape-town-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-cape-town-on-december-22-2026"
@@ -5472,7 +5472,7 @@
       "cost": 11.29,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934373504,
-      "lastPrice": 0.675,
+      "lastPrice": 0.725,
       "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
       "crypto": false,
       "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14"
@@ -5502,7 +5502,7 @@
       "cost": 17.15,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797938036090,
-      "lastPrice": 0.145,
+      "lastPrice": 0.125,
       "game": "tha1-bgk-chi-2026-12-22-more-markets",
       "crypto": false,
       "question": "tha1-bgk-chi-2026-12-22-more-markets:totals"
@@ -5532,7 +5532,7 @@
       "cost": 6.7,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797939279001,
-      "lastPrice": 0.805,
+      "lastPrice": 0.82,
       "game": "dota2-yes-spirit1-2026-12-22",
       "crypto": false,
       "question": "dota2-yes-spirit1-2026-12-22:child_moneyline"
@@ -5547,7 +5547,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940488580,
-      "lastPrice": 0.225,
+      "lastPrice": 0.515,
       "game": "idn1-ps-pke-2026-12-22-more-markets",
       "crypto": false,
       "question": "idn1-ps-pke-2026-12-22-more-markets:totals"
@@ -5577,12 +5577,12 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.961,
+      "lastPrice": 0.963,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
     }
   },
-  "updatedAt": 1797946282927,
+  "updatedAt": 1797946355220,
   "startedAt": 1797715349284
 }
