@@ -10073,5 +10073,23 @@
     "pnl": null,
     "sourceTx": "0x9a0f8ac3abc79e04c8f27cd48ef20cffa77d6c25e74e657fcc6deffee88d2ee4",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe9e5df069299d4360c15f0f8e46995d0498b280a421fc26633fcb17032985c94:858820325475369848194316304270566293164566780753951226613420440753027416064:BUY",
+    "time": 1797980549847,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: BYU Cougars (-27.5)",
+    "slug": "cbb-lasal-byu-2026-12-22-spread-home-27pt5",
+    "outcome": "BYU Cougars",
+    "asset": "858820325475369848194316304270566293164566780753951226613420440753027416064",
+    "price": 0.5,
+    "shares": 31.32,
+    "usd": 15.66,
+    "pnl": null,
+    "sourceTx": "0xe9e5df069299d4360c15f0f8e46995d0498b280a421fc26633fcb17032985c94",
+    "reason": "trader paid 0.51 · trader bet $23 vs usual $7 (3.1x)"
   }
 ]
