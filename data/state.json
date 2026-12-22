@@ -1,7 +1,7 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 12.6025,
+  "cash": 6.1625,
   "realizedPnl": 134.5125,
   "followed": [
     {
@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797947460,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797947538,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797944982,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -188,9 +188,6 @@
     "0x9508bf54d325809dc4f6f70565d410a5a22de81a": 1797946986
   },
   "seenTx": [
-    "0xe8d7ddbfc3ad2363257fa8e8dcb1ecebe80fe14875fcf441b49975d706db6afd:1020327638066862699460771438302361250801077989288497977699301991217297884161:BUY",
-    "0x036de8195f0239f098e6314d2ddf7075b554f9934d6b88138fc9ba8be7a3a2cd:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
-    "0x80e3eb8e6b58a3f7f368c43ae326589fa13c1fae7f8455e10ce94eb29bc5e9a2:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
     "0x9d82bfb9ebf95769582a8fd589b88e725417877c8ae2b3049b5900c03df732bd:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
     "0xe4d647ddae564488172b8e47781444d034225f21cf1d13a6c284662b3f5162a9:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
     "0xd438bfafc3d809270b0ad358b85c628eaee77b098f812d9e4a719f325a4ec955:1138899483236999765124587741063066410607682553366337790602343594559673468929:BUY",
@@ -5187,7 +5184,10 @@
     "0xc8c0b1e81df726187817c94d6469a35f0990d5969dffcb564fc63ee1d0947dfd:1020327638066862699460771438302361250801077989288497977699301991217297884160:BUY",
     "0xa8878da2916c207d751c44058c2688775f7de05d021a85b53cafc636937f456d:1020327638066862699460771438302361250801077989288497977699301991217297883904:BUY",
     "0x3812def5ce66d9e443124c0abf7d772903b0e1401be1260fd96ce3e0852259af:771950553761105787309111685492804239248043047637510401855601477280864403457:BUY",
-    "0x57f273ef026afa41d327a0ee4a462d10546f75e6899a0690c7dc3557a4bcde21:832162387346484635919818815242871402921082683368669778114123476671490162688:BUY"
+    "0x57f273ef026afa41d327a0ee4a462d10546f75e6899a0690c7dc3557a4bcde21:832162387346484635919818815242871402921082683368669778114123476671490162688:BUY",
+    "0xeca15eabe22296bc9b3dbacd62e01c139e79c0d8845e6d43983760f97a136f19:45896884386464767775087511074146109408305492568739390246441132072885973243374:BUY",
+    "0x64ef70ea0db63c1e98976631822aa969ecd0cc054d8756325f9de3f9b21717a3:496497146873221248735843108559014627976532695071710172258016037283794255873:BUY",
+    "0x6bfe2a79835c26135739bdc6cab8e6457428c5103ac8e70bd1b0a825acb0f47c:71846233902172681901846287275376009133850829781738089023127805672280571313154:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5290,7 +5290,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.81,
+      "lastPrice": 0.825,
       "game": "lowest-temperature-in-moscow-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-moscow-on-december-22-2026"
@@ -5335,7 +5335,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797919617608,
-      "lastPrice": 0.97,
+      "lastPrice": 0.9805,
       "game": "highest-temperature-in-cape-town-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-cape-town-on-december-22-2026"
@@ -5427,7 +5427,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.715,
+      "lastPrice": 0.71,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5472,7 +5472,7 @@
       "cost": 11.29,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934373504,
-      "lastPrice": 0.65,
+      "lastPrice": 0.745,
       "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
       "crypto": false,
       "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14"
@@ -5502,7 +5502,7 @@
       "cost": 17.15,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797938036090,
-      "lastPrice": 0.0795,
+      "lastPrice": 0.0005,
       "game": "tha1-bgk-chi-2026-12-22-more-markets",
       "crypto": false,
       "question": "tha1-bgk-chi-2026-12-22-more-markets:totals"
@@ -5532,7 +5532,7 @@
       "cost": 6.7,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797939279001,
-      "lastPrice": 0.885,
+      "lastPrice": 0.85,
       "game": "dota2-yes-spirit1-2026-12-22",
       "crypto": false,
       "question": "dota2-yes-spirit1-2026-12-22:child_moneyline"
@@ -5547,7 +5547,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940488580,
-      "lastPrice": 0.19,
+      "lastPrice": 0.24,
       "game": "idn1-ps-pke-2026-12-22-more-markets",
       "crypto": false,
       "question": "idn1-ps-pke-2026-12-22-more-markets:totals"
@@ -5596,8 +5596,23 @@
       "game": "cbb-merc-tentch-2026-12-22",
       "crypto": false,
       "question": "cbb-merc-tentch-2026-12-22:spreads"
+    },
+    "496497146873221248735843108559014627976532695071710172258016037283794255873": {
+      "asset": "496497146873221248735843108559014627976532695071710172258016037283794255873",
+      "conditionId": "0x011901e6b5b60c4d26cfdb0a6ed5dc7ac7000000000000000000000000000000",
+      "title": "Dota 2: Eclipse vs V - Game 2 Winner",
+      "slug": "dota2-ecp-v2-2026-12-22-game2",
+      "outcome": "V",
+      "shares": 13.7021,
+      "cost": 6.44,
+      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+      "openedAt": 1797947548310,
+      "lastPrice": 0.49,
+      "game": "dota2-ecp-v2-2026-12-22",
+      "crypto": false,
+      "question": "dota2-ecp-v2-2026-12-22:child_moneyline"
     }
   },
-  "updatedAt": 1797947517435,
+  "updatedAt": 1797947591051,
   "startedAt": 1797715349284
 }

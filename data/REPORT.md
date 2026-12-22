@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 13:52:23 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 13:53:25 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $278.96 | **$113.96** | $12.60 | $134.51 | 27 | 39 / 25 |
+| $281.60 | **$116.60** | $6.16 | $134.51 | 28 | 39 / 25 |
 
 ## Open bets
 
@@ -12,24 +12,25 @@ _Updated Tue, 22 Dec 2026 13:52:23 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $25.88 | xtxpleasecallme |
 | Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 | $46.27 | xtxpleasecallme |
-| Persebaya Surabaya vs. Persik Kediri: O/U 2.5 | Over | $25.00 | $9.41 | xtxpleasecallme |
+| Persebaya Surabaya vs. Persik Kediri: O/U 2.5 | Over | $25.00 | $11.88 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $24.94 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.81 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
-| Bangkok United FC vs. Chiangrai United: O/U 1.5 | Over | $17.15 | $1.73 | xtxpleasecallme |
+| Bangkok United FC vs. Chiangrai United: O/U 1.5 | Over | $17.15 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.07 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.63 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.56 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.86 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $10.79 | xtxpleasecallme |
+| Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $12.37 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.87 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $8.62 | xtxpleasecallme |
-| Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $6.70 | $7.55 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $8.56 | xtxpleasecallme |
+| Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $6.70 | $7.25 | xtxpleasecallme |
 | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $6.16 | xtxpleasecallme |
+| Dota 2: Eclipse vs V - Game 2 Winner | V | $6.44 | $6.71 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $6.41 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.66 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.40 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.48 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.52 | 0xa1637e68 |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.41 | xtxpleasecallme |
 | Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $6.30 | 0xa1637e68 |
@@ -42,6 +43,7 @@ _Updated Tue, 22 Dec 2026 13:52:23 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 13:52 | BUY | Dota 2: Eclipse vs V - Game 2 Winner | V | $6.44 |  | trader bet $12 vs usual $9 (1.3x) |
 | 12-22 13:42 | BUY | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 |  | trader bet $14 vs usual $7 (2.0x) |
 | 12-22 13:30 | SETTLED | Counter-Strike: Team chopper vs Team Aunkere - Map 1 Winner | Team Aunkere | $19.73 | $9.37 | market resolved: won |
 | 12-22 12:09 | BUY | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 |  | trader bet $44 vs usual $7 (6.3x) |
@@ -81,4 +83,3 @@ _Updated Tue, 22 Dec 2026 13:52:23 GMT · paper money only_
 | 12-22 06:41 | BUY | Will the price of Ethereum be above $1,500 on December 23? | No | $5.00 |  | trader bet $15 vs usual $15 (1.0x) |
 | 12-22 06:20 | BUY | Will the price of Ethereum be above $1,400 on December 22? | No | $16.69 |  | trader bet $43 vs usual $13 (3.3x) |
 | 12-22 06:18 | BUY | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 |  | trader bet $50 vs usual $14 (3.5x) |
-| 12-22 06:16 | BUY | Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $6.42 |  | trader bet $17 vs usual $13 (1.3x) |
