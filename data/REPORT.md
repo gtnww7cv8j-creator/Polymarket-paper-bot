@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 12:28:43 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 12:29:45 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $289.15 | **$124.15** | $2.74 | $125.14 | 27 | 38 / 25 |
+| $289.56 | **$124.56** | $2.74 | $125.14 | 27 | 38 / 25 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Tue, 22 Dec 2026 12:28:43 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $24.78 | xtxpleasecallme |
 | Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 | $46.27 | xtxpleasecallme |
-| Persebaya Surabaya vs. Persik Kediri: O/U 2.5 | Over | $25.00 | $15.59 | xtxpleasecallme |
+| Persebaya Surabaya vs. Persik Kediri: O/U 2.5 | Over | $25.00 | $16.09 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $24.92 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.99 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
@@ -28,9 +28,9 @@ _Updated Tue, 22 Dec 2026 12:28:43 GMT · paper money only_
 | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $6.57 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $6.68 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.56 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.40 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.00 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.49 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.42 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.97 | cornboy |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.46 | xtxpleasecallme |
 | Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $3.98 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.04 | xtxpleasecallme |

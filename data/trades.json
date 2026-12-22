@@ -3833,24 +3833,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6d981c58713bd4841a41fdc8e09061522397d67723b9bfef3023ea90a36a3d14:727398301378446797549064578736956015710401708315320849572132371308472172544:BUY",
-    "time": 1797938779880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: Eclipse vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
-    "slug": "dota2-ecp-v2-2026-12-22",
-    "outcome": "Eclipse",
-    "asset": "727398301378446797549064578736956015710401708315320849572132371308472172544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d981c58713bd4841a41fdc8e09061522397d67723b9bfef3023ea90a36a3d14",
-    "reason": "too small: would be $0.98, minimum is $5"
-  },
-  {
     "id": "0x7a171aa30a9c4bfda96b33a469cecfa11d915352609397eeb505cd2d9c004525:108700126062269986267762508627088567328941550060712159963514151789905624370413:BUY",
     "time": 1797938780033,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0xe612985c45fa64842f6d4557ac3d2eed3f77762036442d3af88afc0103d95355",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0xd09ccaf20b130a5ed68a998f1893cd105fe5ad6b9655ac72f0ab08a3afb25e97:24223586533699306304244466466910431925997987656584852746861253571927180184778:BUY",
+    "time": 1797942583552,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Skin cancer vaccine FDA approved by September 30, 2027?",
+    "slug": "skin-cancer-vaccine-fda-approved-by-september-30-2027",
+    "outcome": "No",
+    "asset": "24223586533699306304244466466910431925997987656584852746861253571927180184778",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd09ccaf20b130a5ed68a998f1893cd105fe5ad6b9655ac72f0ab08a3afb25e97",
+    "reason": "settles 2027-10-01, more than 2 days out"
   }
 ]
