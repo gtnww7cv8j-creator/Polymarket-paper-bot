@@ -1,30 +1,30 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 05:24:16 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 05:25:18 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $216.88 | **$51.88** | $4.89 | $8.15 | 15 | 26 / 21 |
+| $235.19 | **$70.19** | $4.89 | $8.15 | 15 | 26 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $35.38 | 0x9f2fe025 |
+| Pacers vs. Lakers | Lakers | $39.77 | $51.39 | 0x9f2fe025 |
 | Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $30.14 | cornboy |
-| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $42.40 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $22.67 | Multicoloured-Serf |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $11.54 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.84 | xtxpleasecallme |
+| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $42.38 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $26.12 | Multicoloured-Serf |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $11.02 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.64 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $13.24 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $13.66 | Multicoloured-Serf |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $9.04 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.56 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.52 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $13.87 | Multicoloured-Serf |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $8.91 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.37 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.85 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.98 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.04 | xtxpleasecallme |
 
 ## Latest trades
 
