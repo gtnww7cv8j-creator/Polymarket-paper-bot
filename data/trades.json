@@ -3163,24 +3163,6 @@
     "reason": "trader bet $72 vs usual $2 (43.3x)"
   },
   {
-    "id": "0x9b88b1b28c16e0936eaa09230c3f208011491189cab20e086b434ad3d97fd2a9:1273477772412762560128543742974804920380457968038581138121396015187665881088:BUY",
-    "time": 1797918463060,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Cape Town be 23°C on December 22?",
-    "slug": "highest-temperature-in-cape-town-on-december-22-2026-23c",
-    "outcome": "Yes",
-    "asset": "1273477772412762560128543742974804920380457968038581138121396015187665881088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b88b1b28c16e0936eaa09230c3f208011491189cab20e086b434ad3d97fd2a9",
-    "reason": "too small: would be $1.15, minimum is $5"
-  },
-  {
     "id": "0x1dada70c77521e7559235f8c1cd9055326d64c0e6963eb2f4fd4cef4472e4b0b:1119587609358818976621052523925718120574844948367660864621233395682213101569:BUY",
     "time": 1797918463179,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0x5e72f150a4a6627cd01a50c4ce90f1d151fc02a8a93a99913c232eb90c9ce988",
     "reason": "not enough cash ($1.64) for $11.15"
+  },
+  {
+    "id": "0x408db088af0c443aed8f25a539d50e6d27e17ca770fef88cf366d2fc574f4672:1043927615202538544339792822484544598538214951787784769387131653178016138753:BUY",
+    "time": 1797922341808,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 22?",
+    "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-22-2026",
+    "outcome": "No",
+    "asset": "1043927615202538544339792822484544598538214951787784769387131653178016138753",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x408db088af0c443aed8f25a539d50e6d27e17ca770fef88cf366d2fc574f4672",
+    "reason": "too small: would be $0.39, minimum is $5"
   }
 ]
