@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 15:58:01 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 15:59:07 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $276.84 | **$111.84** | $1.07 | $122.76 | 29 | 42 / 27 |
+| $273.75 | **$108.75** | $1.07 | $122.76 | 29 | 42 / 27 |
 
 ## Open bets
 
@@ -18,12 +18,12 @@ _Updated Tue, 22 Dec 2026 15:58:01 GMT · paper money only_
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $15.18 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.49 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.20 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.74 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.19 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.29 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $16.59 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.53 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $7.59 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $7.77 | xtxpleasecallme |
 | Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 | $6.87 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $6.70 | xtxpleasecallme |
 | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $6.72 | xtxpleasecallme |
@@ -32,12 +32,12 @@ _Updated Tue, 22 Dec 2026 15:58:01 GMT · paper money only_
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.49 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.62 | xtxpleasecallme |
 | Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $5.00 | $0.50 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.96 | 0xa1637e68 |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.94 | 0xa1637e68 |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.71 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.96 | 0xa1637e68 |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.22 | 0xa1637e68 |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $3.10 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $3.05 | xtxpleasecallme |
 | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.56 | xtxpleasecallme |
 
 ## Latest trades
