@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:29:04 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:30:06 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $257.38 | **$92.38** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
+| $256.89 | **$91.89** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $23.03 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.18 | xtxpleasecallme |
+| Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $22.59 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.13 | xtxpleasecallme |
 | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $21.75 | $39.53 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.92 | xtxpleasecallme |
 | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $31.45 | xtxpleasecallme |
