@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xedaead0a209051d2b000da6ec503256f847933b035d868398e43e31e470f3674:685872648918069441493689263163369095024223786717210833538591948638301192193:BUY",
-    "time": 1797969478103,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs",
-    "slug": "cs2-solo-aunk-2026-12-22",
-    "outcome": "Team Aunkere",
-    "asset": "685872648918069441493689263163369095024223786717210833538591948638301192193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xedaead0a209051d2b000da6ec503256f847933b035d868398e43e31e470f3674",
-    "reason": "too small: would be $1.26, minimum is $5"
-  },
-  {
     "id": "0xbd6daded974e7e9f0b71e6214d1365983043b16bd472436f0bc36b882e0f85db:603569579859158214280281419477804442042067548602343132323428687496479768577:BUY",
     "time": 1797969478108,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x18509626dce58671248dbd4be5b7bfb29568495498f5c2e90401343220f86bae",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x558b4f983e3f924b62957b29b1fcaa5c7c817f645ea846bc0fb394542c7bf4ce:105294664227070418711096265220025292912656694569943649110689614051180302609493:BUY",
+    "time": 1797972565571,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Muse Spark (1.4+) released by December 31, 2026?",
+    "slug": "next-muse-spark-1pt4-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "105294664227070418711096265220025292912656694569943649110689614051180302609493",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x558b4f983e3f924b62957b29b1fcaa5c7c817f645ea846bc0fb394542c7bf4ce",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
