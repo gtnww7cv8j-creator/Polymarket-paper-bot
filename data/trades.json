@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0xe21184ce37f59f9105c740ba8034429b66c4d1573032463a46ff316990d7dea6:955348278060210464647298392377653122994498740685134472855239014145855587328:BUY",
-    "time": 1797917771625,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
-    "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "955348278060210464647298392377653122994498740685134472855239014145855587328",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe21184ce37f59f9105c740ba8034429b66c4d1573032463a46ff316990d7dea6",
-    "reason": "not enough cash ($4.89) for $5.94"
-  },
-  {
     "id": "0x3047a1ecb6a1848c0869a299fbdae3a40bd86915a6af75ca53ae2c91c1344dc1:1299003921906239881858388575257781642991780826385307173176126225008579052800:BUY",
     "time": 1797917771750,
     "status": "SKIPPED",
@@ -8738,5 +8720,23 @@
     "pnl": null,
     "sourceTx": "0x9f04f922b2cb991ac077204348ec3341c99eec2d37b62997c347bf774feceeea",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf3f4f10979215dbf0a093efd0a2bb47f4d7f2469d69f8ab49672e2ca275d8f9d:720830702644056472637122032461226799967078187840385998912084151434471276544:BUY",
+    "time": 1797921027794,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be above $42,000 on December 23?",
+    "slug": "bitcoin-above-42k-on-december-23-2026",
+    "outcome": "Yes",
+    "asset": "720830702644056472637122032461226799967078187840385998912084151434471276544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3f4f10979215dbf0a093efd0a2bb47f4d7f2469d69f8ab49672e2ca275d8f9d",
+    "reason": "not enough cash ($6.64) for $24.21"
   }
 ]
