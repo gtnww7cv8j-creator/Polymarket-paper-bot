@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5205dd3045e9a3b3a5536beed08b2215eb9f0b29b264f5d9612dceb07f2b1f3d:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
-    "time": 1797970149675,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Inter Milano vs. Lazio Rome: O/U 2.5",
-    "slug": "isc-int-laz-2026-12-22-total-2pt5",
-    "outcome": "Over",
-    "asset": "500014501805993658837551632564771173933332514435499678416009412063654838272",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5205dd3045e9a3b3a5536beed08b2215eb9f0b29b264f5d9612dceb07f2b1f3d",
-    "reason": "too small: would be $1.34, minimum is $5"
-  },
-  {
     "id": "0xf97d27b30e2895e4224d2bc6149721622b035063b9a590f8ad178fa09045ec33:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
     "time": 1797970149679,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x44dcd0b970070ded56c0898aff32447a9e32505f4ebdd40cd5a36d6f9a66aa6b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x886762573ce3a5ff97eb40e7bf7bb24d478b819b2f054351ec3865030f59a338:2218200058451425797420751740423937753586062660731875865052433825867698813952:BUY",
+    "time": 1797973713231,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $150M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-60",
+    "outcome": "Yes",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698813952",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x886762573ce3a5ff97eb40e7bf7bb24d478b819b2f054351ec3865030f59a338",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
