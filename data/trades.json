@@ -3041,24 +3041,6 @@
     "reason": "trader bet $1087 vs usual $14 (75.5x)"
   },
   {
-    "id": "0x99c8ec7377b726d3d274947d0eedb701befe47b1bea459d58c18cbb6b4b23576:11455866417864211221523019612479908563564482073029471277098247743468395893170:BUY",
-    "time": 1797912021961,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Starship for SpaceX Starship Flight Test 16 achieve a successful splashdown?",
-    "slug": "will-the-starship-for-spacex-starship-flight-test-16-achieve-a-successful-splashdown",
-    "outcome": "Yes",
-    "asset": "11455866417864211221523019612479908563564482073029471277098247743468395893170",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x99c8ec7377b726d3d274947d0eedb701befe47b1bea459d58c18cbb6b4b23576",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x389e3ebc429bdded8cd6c62a93cb3911236abc9b21aa4e7624e6531f0f966b5e:996350276649542654506973469580737102266718798757317692971219193674913023488:BUY",
     "time": 1797912021965,
     "status": "SKIPPED",
@@ -8507,6 +8489,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x57313f80508c13d3c1b3e67786624a9e6d1260bdb26f9325c236ca95cd1a13c0",
+    "reason": "settles 2028-05-17, more than 2 days out"
+  },
+  {
+    "id": "0x763ce574838c490b1383621c25b995f2993b4a1a915ccd662ac8fa8d3fd1e87f:922015697005483154049546518919866924986712317123821974917633674708864991233:BUY",
+    "time": 1797916671451,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Rand Paul be the 2028 Republican nominee for Senate in Kentucky?",
+    "slug": "will-rand-paul-be-the-2028-republican-nominee-for-senate-in-kentucky",
+    "outcome": "No",
+    "asset": "922015697005483154049546518919866924986712317123821974917633674708864991233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x763ce574838c490b1383621c25b995f2993b4a1a915ccd662ac8fa8d3fd1e87f",
     "reason": "settles 2028-05-17, more than 2 days out"
   }
 ]
