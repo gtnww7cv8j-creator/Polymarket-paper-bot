@@ -2900,24 +2900,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa6743daa8a4a797ac674408dd93477cf6fa74425ccdda0eb644ced395196bb1e:562102553660471789169550407655723328798656327818349394321309393676849381376:SELL",
-    "time": 1797909335783,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 21, 10:15PM-10:20PM ET",
-    "slug": "btc-updown-5m-1797909300",
-    "outcome": "Up",
-    "asset": "562102553660471789169550407655723328798656327818349394321309393676849381376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6743daa8a4a797ac674408dd93477cf6fa74425ccdda0eb644ced395196bb1e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb02ff591354c3c6486cbb90093730bffd124f8346b7b10ba66d051b7280d1f76:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
     "time": 1797909369360,
     "status": "SKIPPED",
@@ -8439,5 +8421,23 @@
     "pnl": null,
     "sourceTx": "0x875ff06250f49d68e0e3e668f87603f510029a742aecda37212f4630e327a6da",
     "reason": "not enough cash ($1.22) for $6.62"
+  },
+  {
+    "id": "0xba76d1770cfced6c158fc9082c980d290791d9671139f49e3453b752eed5b693:591841087873476684144797838627398832998303154095220668458840641874243354625:BUY",
+    "time": 1797912705897,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 19, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-19-2026",
+    "outcome": "No",
+    "asset": "591841087873476684144797838627398832998303154095220668458840641874243354625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xba76d1770cfced6c158fc9082c980d290791d9671139f49e3453b752eed5b693",
+    "reason": "too small: would be $0.35, minimum is $5"
   }
 ]
