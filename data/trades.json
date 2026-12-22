@@ -4534,24 +4534,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xb05ebf08b791b94e368990ea60940a5ee1e7d4b88490e3be6fb163499c5dcb24:480037963020277812786048836838364703811215170992661811275539122929610522624:BUY",
-    "time": 1797976157779,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Toledo vs. Georgia Southern",
-    "slug": "cfb-toledo-gas-2026-12-22",
-    "outcome": "Toledo",
-    "asset": "480037963020277812786048836838364703811215170992661811275539122929610522624",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb05ebf08b791b94e368990ea60940a5ee1e7d4b88490e3be6fb163499c5dcb24",
-    "reason": "too small: would be $0.83, minimum is $5"
-  },
-  {
     "id": "0x2313c6eeaf111738546ac01e6a3f5d3538199a9b859773ff014175d064988632:480037963020277812786048836838364703811215170992661811275539122929610522624:BUY",
     "time": 1797976157784,
     "status": "SKIPPED",
@@ -10020,5 +10002,23 @@
     "pnl": null,
     "sourceTx": "0x8e91ee6c2f9c30cd50acd8a47322d87e6f8e39c9b8d6f0e5613afa7ad6ad76ad",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x815cfc795f645b2801972f52f88cf678ea4424037b7f589c98b377c7a2b3f960:76570445466124314449181440844518756205891996572442960446378008306918869829465:BUY",
+    "time": 1797979483243,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the South African Reserve Bank increase the repo rate by 25 bps at the January meeting?",
+    "slug": "will-the-south-african-reserve-bank-increase-the-repo-rate-by-25-bps-at-the-january-2027-meeting",
+    "outcome": "No",
+    "asset": "76570445466124314449181440844518756205891996572442960446378008306918869829465",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x815cfc795f645b2801972f52f88cf678ea4424037b7f589c98b377c7a2b3f960",
+    "reason": "settles 2027-01-28, more than 2 days out"
   }
 ]
