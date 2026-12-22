@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 09:11:25 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 09:12:27 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $226.24 | **$61.24** | $156.64 | $75.21 | 13 | 36 / 24 |
+| $226.94 | **$61.94** | $156.64 | $75.21 | 13 | 36 / 24 |
 
 ## Open bets
 
@@ -12,17 +12,17 @@ _Updated Tue, 22 Dec 2026 09:11:25 GMT · paper money only_
 |---|---|---|---|---|
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.76 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.12 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.31 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $4.47 | xtxpleasecallme |
+| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $5.80 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.09 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.36 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.51 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.32 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.34 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.45 | cornboy |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.56 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.22 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.98 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.02 | xtxpleasecallme |
 
 ## Latest trades
 
