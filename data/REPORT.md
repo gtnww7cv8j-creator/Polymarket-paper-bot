@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 08:13:46 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 08:14:47 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $253.16 | **$88.16** | $1.64 | $70.10 | 20 | 30 / 21 |
+| $253.42 | **$88.42** | $1.64 | $70.10 | 20 | 30 / 21 |
 
 ## Open bets
 
@@ -15,21 +15,21 @@ _Updated Tue, 22 Dec 2026 08:13:46 GMT · paper money only_
 | Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $23.12 | cornboy |
 | Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $35.00 | cornboy |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,400 on December 22? | No | $16.69 | $27.95 | cornboy |
+| Will the price of Ethereum be above $1,400 on December 22? | No | $16.69 | $27.55 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $4.65 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.12 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.84 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $6.42 | $6.24 | cornboy |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $11.63 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.88 | xtxpleasecallme |
-| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $3.55 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.95 | xtxpleasecallme |
+| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $3.60 | cornboy |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.18 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 23? | No | $5.00 | $5.19 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.09 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.00 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.38 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.71 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.62 | xtxpleasecallme |
 
 ## Latest trades
 
