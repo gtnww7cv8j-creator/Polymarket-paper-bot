@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0xc3717a39a153fffe99f577139b371622e973234f3955566f04463060c3daf9d9:986621427018971582065326867016371091096257911980520221412551950518603220480:BUY",
-    "time": 1797918054810,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of XRP be between $0.80 and $0.90 on December 22?",
-    "slug": "will-the-price-of-xrp-be-between-0pt80-0pt90-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "986621427018971582065326867016371091096257911980520221412551950518603220480",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc3717a39a153fffe99f577139b371622e973234f3955566f04463060c3daf9d9",
-    "reason": "price 0.001 outside 0.02-0.98"
-  },
-  {
     "id": "0x8c4b852878ee40137e9dfd8c2e3089368b585eb10ffd23356f2db6803ac6cb1f:986621427018971582065326867016371091096257911980520221412551950518603220480:BUY",
     "time": 1797918054814,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0x45f722bb374cef60f817a383e1a90ce7599fa7f134ac3ea477bcda87a168f45e",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0x28585ea9e0ba9b00d4a07b333c3fbab2fbd2a05ab4a055adf4ccea27e2029f23:1285952660969759392113829513004542693306185312815335159445585694023516947712:BUY",
+    "time": 1797921809656,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 25?",
+    "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-december-25-2026",
+    "outcome": "Yes",
+    "asset": "1285952660969759392113829513004542693306185312815335159445585694023516947712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x28585ea9e0ba9b00d4a07b333c3fbab2fbd2a05ab4a055adf4ccea27e2029f23",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
