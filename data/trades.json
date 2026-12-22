@@ -3958,24 +3958,6 @@
     "reason": "trader bet $44 vs usual $7 (6.3x)"
   },
   {
-    "id": "0xe1b1c5bd8b2348c6ad148cd8c5fe275a9e0f31369a538d4032a2a62b72249d34:569404649230226209840169903281720100920419665892779734054990645781074018305:BUY",
-    "time": 1797941681686,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
-    "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office",
-    "outcome": "No",
-    "asset": "569404649230226209840169903281720100920419665892779734054990645781074018305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe1b1c5bd8b2348c6ad148cd8c5fe275a9e0f31369a538d4032a2a62b72249d34",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x7161159b2b29cc888adb9bc3ef855958d42d1d81e61a863ea22a3d53949acbf5:83842677111566694296768351062691753071184594242530747523486799407211237768313:BUY",
     "time": 1797941681698,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0x379168f6caa9a58add1a0bfa5b3c5d7d81fe6c76f794bc8a932bc001447facdb",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x3696132507a15db18805fc70c216ae40df9fa1655c5fd2d51743bb6aa98c4c9a:475033311843365527285653976454291548353885035710043463683227859854295040001:BUY",
+    "time": 1797945514983,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be above $46,000 on December 25?",
+    "slug": "bitcoin-above-46k-on-december-25-2026",
+    "outcome": "No",
+    "asset": "475033311843365527285653976454291548353885035710043463683227859854295040001",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3696132507a15db18805fc70c216ae40df9fa1655c5fd2d51743bb6aa98c4c9a",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
