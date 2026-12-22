@@ -4360,24 +4360,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8be5405b60fa0674cb6bc9d44f0381533654fdabb005bd83e053fe95df682e28:1267015454783125770354525319865961139296440084536572814869283711900582938369:BUY",
-    "time": 1797966288684,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in New York City be between 64°F and 65°F on December 23?",
-    "slug": "highest-temperature-in-nyc-on-december-23-2026-64f-65f",
-    "outcome": "No",
-    "asset": "1267015454783125770354525319865961139296440084536572814869283711900582938369",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8be5405b60fa0674cb6bc9d44f0381533654fdabb005bd83e053fe95df682e28",
-    "reason": "not enough cash ($1.24) for $23.32"
-  },
-  {
     "id": "0xd0f457583926fe19cdc557ea13d966ab88993958b88ac027d8041c93922d92f7:1267015454783125770354525319865961139296440084536572814869283711900582938625:BUY",
     "time": 1797966288812,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xf8a665cfe15921113aad33f7c875a3ac55187b906d20d04231bf7b289188a906",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x3d2e91d6d1713ef1e9b9950daea7a11c6d6effc3007fc274144aadb1e953f2df:1049894680209294203271837422753648723613316906452839778033262617244509143553:BUY",
+    "time": 1797969852103,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
+    "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102",
+    "outcome": "No",
+    "asset": "1049894680209294203271837422753648723613316906452839778033262617244509143553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3d2e91d6d1713ef1e9b9950daea7a11c6d6effc3007fc274144aadb1e953f2df",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
