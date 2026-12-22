@@ -3886,24 +3886,6 @@
     "reason": "trader bet $19 vs usual $14 (1.3x)"
   },
   {
-    "id": "0x8da694214502ac790cd69bf30a5b17e5f064fcaccede46531f80e70def518d3d:1035000128076140573463199953896051627427798250339495139050052406269249062144:BUY",
-    "time": 1797939882940,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 55m and 60m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-55m-and-60m",
-    "outcome": "Yes",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062144",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8da694214502ac790cd69bf30a5b17e5f064fcaccede46531f80e70def518d3d",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x1c49aede51794c1d6abe5c035582b42495ecd63441a60824324126224193332a:868315522266139831829574809443023440648923314495284160035371940050123096065:BUY",
     "time": 1797939883524,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0xba4532bff6e7d158ff04fcf5adf4d044c58711738a0ec80f5550615e682a1069",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xda1e9b3b86765eb31d231f4c4f9fa9fe3cf8ec95d3d58433030f417ad0502f0b:1336506066362664081736624071178469961535112947936537325604956614611441811713:BUY",
+    "time": 1797943485237,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+    "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december",
+    "outcome": "No",
+    "asset": "1336506066362664081736624071178469961535112947936537325604956614611441811713",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xda1e9b3b86765eb31d231f4c4f9fa9fe3cf8ec95d3d58433030f417ad0502f0b",
+    "reason": "settles 2027-01-20, more than 2 days out"
   }
 ]
