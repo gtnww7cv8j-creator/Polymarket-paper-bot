@@ -4377,24 +4377,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0862e4c7bf137811a465c3de4c4aa0b0fb0afe05eb0cbdfd8fbc8711960ef41f:530007231357067272043897119985533660884112826374584367644950640914623102976:BUY",
-    "time": 1797969028538,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: SC Braga (-1.5)",
-    "slug": "por-scb-acv-2026-12-22-spread-home-1pt5",
-    "outcome": "SC Braga",
-    "asset": "530007231357067272043897119985533660884112826374584367644950640914623102976",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0862e4c7bf137811a465c3de4c4aa0b0fb0afe05eb0cbdfd8fbc8711960ef41f",
-    "reason": "we already hold the other side (Académico de Viseu FC)"
-  },
-  {
     "id": "0xb491aa60ddb78e00f3194c9094644a6db240063085a24a32a12a69685d7e751d:603569579859158214280281419477804442042067548602343132323428687496479768577:BUY",
     "time": 1797969028542,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0x80d623375ec4a9ef98cb7ccb5564d1a88d9fc715fd3f946a24b27f337497fe1e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x0b69ceec78787acc1e8ab6c7eea588f19d4065476e8eb9a01f1215755f125ddc:924096075114990859426103487739402164315734955279922039946337759574274080768:BUY",
+    "time": 1797971560720,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?",
+    "slug": "will-there-be-6-or-fewer-earthquakes-of-5pt5-or-above-magnitude-worldwide-december-21-december-27",
+    "outcome": "Yes",
+    "asset": "924096075114990859426103487739402164315734955279922039946337759574274080768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b69ceec78787acc1e8ab6c7eea588f19d4065476e8eb9a01f1215755f125ddc",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
