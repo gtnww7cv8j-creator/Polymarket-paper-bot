@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 02:32:13 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 02:33:15 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $207.02 | **$42.02** | $2.80 | -$9.32 | 15 | 21 / 16 |
+| $206.37 | **$41.37** | $2.80 | -$9.32 | 15 | 21 / 16 |
 
 ## Open bets
 
@@ -13,12 +13,12 @@ _Updated Tue, 22 Dec 2026 02:32:13 GMT · paper money only_
 | 76ers vs. Hornets | Hornets | $40.78 | $87.66 | VirIntrepidus |
 | Spread: Magic (-11.5) | Kings | $16.34 | $0.02 | VirIntrepidus |
 | Spread: Magic (-11.5) | Magic | $16.34 | $31.71 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $15.15 | VirIntrepidus |
-| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $10.11 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.97 | VirIntrepidus |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $14.38 | VirIntrepidus |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $9.94 | 0xe4a57385 |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.88 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.31 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.46 | xtxpleasecallme |
-| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $8.89 | xtxpleasecallme |
+| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.54 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.84 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.23 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
