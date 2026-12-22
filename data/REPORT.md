@@ -1,36 +1,38 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 06:06:49 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 06:07:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $245.97 | **$80.97** | $8.86 | $48.69 | 16 | 29 / 21 |
+| $246.34 | **$81.34** | $3.86 | $48.69 | 17 | 29 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the price of Bitcoin be above $42,000 on December 22? | Yes | $50.00 | $50.14 | cornboy |
-| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.04 | cornboy |
-| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $24.14 | cornboy |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $34.59 | cornboy |
+| Will the price of Bitcoin be above $42,000 on December 22? | Yes | $50.00 | $50.27 | cornboy |
+| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.06 | cornboy |
+| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $24.66 | cornboy |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $34.19 | cornboy |
 | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $43.23 | Multicoloured-Serf |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $9.30 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $8.96 | xtxpleasecallme |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.84 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.72 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.32 | xtxpleasecallme |
-| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $5.22 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $5.44 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.53 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.39 | xtxpleasecallme |
+| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $5.54 | cornboy |
+| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $5.08 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $5.30 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.12 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.45 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 06:06 | BUY | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 |  | trader bet $10 vs usual $10 (1.0x) |
 | 12-22 06:02 | BUY | Will Ethereum reach $1,500 on December 22? | Yes | $5.00 |  | trader bet $2 vs usual $2 (1.0x) |
 | 12-22 05:51 | BUY | Will the price of Bitcoin be above $42,000 on December 22? | Yes | $25.00 |  | trader bet $367 vs usual $4 (83.3x) |
 | 12-22 05:50 | BUY | Will the price of Bitcoin be above $42,000 on December 22? | Yes | $25.00 |  | trader bet $1922 vs usual $2 (1162.8x) |
@@ -70,4 +72,3 @@ _Updated Tue, 22 Dec 2026 06:06:49 GMT · paper money only_
 | 12-21 23:59 | BUY | Spread: Magic (-11.5) | Magic | $16.34 |  | trader bet $63126 vs usual $10701 (5.9x) |
 | 12-21 23:59 | BUY | 76ers vs. Hornets | Hornets | $14.82 |  | trader bet $128 vs usual $43 (3.0x) |
 | 12-21 23:59 | BUY | Spread: Magic (-11.5) | Kings | $16.34 |  | trader bet $56893 vs usual $43 (1319.4x) |
-| 12-21 23:58 | BUY | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 |  | trader bet $6 vs usual $5 (1.1x) |
