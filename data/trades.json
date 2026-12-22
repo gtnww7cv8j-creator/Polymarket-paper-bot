@@ -3993,24 +3993,6 @@
     "reason": "trader bet $14 vs usual $7 (2.0x)"
   },
   {
-    "id": "0x4accab9cf55d8c09076b87af1ee71e1212f8a0d855f886eb52a88042ba4beb77:746000669571064292302461773168377966089550221620756643201658899303009091584:BUY",
-    "time": 1797947220958,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be above $46,000 on December 22?",
-    "slug": "bitcoin-above-46k-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "746000669571064292302461773168377966089550221620756643201658899303009091584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4accab9cf55d8c09076b87af1ee71e1212f8a0d855f886eb52a88042ba4beb77",
-    "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
-  },
-  {
     "id": "0xdab33d4f35dce783050da44ad6af1fa4d38d502276a14efc2682b7887f020bf6:1084040593278939181392550452411685620675080495818663685048594740755417794048:BUY",
     "time": 1797947330178,
     "status": "SKIPPED",
@@ -9531,6 +9513,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xf9e96bb1f6a46b8757b80efad32e26081091b76b2542a734a8fa2e418cc1e155",
+    "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x876d7dc5236c441dde1de2cacd4c68347a179c739962556f180642e529cbbb2f:106592822561077063653307331821855112704867799460241987897586171152855956552674:BUY",
+    "time": 1797951555595,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+    "slug": "howard-lutnick-out-as-secretary-of-commerce-by-january-31-2027",
+    "outcome": "No",
+    "asset": "106592822561077063653307331821855112704867799460241987897586171152855956552674",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x876d7dc5236c441dde1de2cacd4c68347a179c739962556f180642e529cbbb2f",
     "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
