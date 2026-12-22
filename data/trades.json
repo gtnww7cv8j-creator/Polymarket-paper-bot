@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x8546d80168bfac371d2506325c00a30d3b464d68e42ac28a36674233815dd229:861672970818843198759699622764686809588380067087907482241451940301298991104:BUY",
-    "time": 1797970297714,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Delaware vs. Miami (OH)",
-    "slug": "cfb-del-miaoh-2026-12-22",
-    "outcome": "Delaware",
-    "asset": "861672970818843198759699622764686809588380067087907482241451940301298991104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8546d80168bfac371d2506325c00a30d3b464d68e42ac28a36674233815dd229",
-    "reason": "not enough cash ($1.24) for $25"
-  },
-  {
     "id": "0x47ae589b28824e6843ee8eca7ebabc496585919c83db364228f814938aa34c18:806232199711372865589592696902323864621703791804087261359147464541861838849:BUY",
     "time": 1797970334303,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x3412e53ed48ddf6017b3381b58ca4c998ab949eef217d635e6b05c05be5aff8e",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xccce2ffdb71774e501f0d68b8d7a21670994af2c015e616a5ded09456b82f218:480037963020277812786048836838364703811215170992661811275539122929610522624:BUY",
+    "time": 1797974229528,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Toledo vs. Georgia Southern",
+    "slug": "cfb-toledo-gas-2026-12-22",
+    "outcome": "Toledo",
+    "asset": "480037963020277812786048836838364703811215170992661811275539122929610522624",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xccce2ffdb71774e501f0d68b8d7a21670994af2c015e616a5ded09456b82f218",
+    "reason": "too small: would be $2.04, minimum is $5"
   }
 ]
