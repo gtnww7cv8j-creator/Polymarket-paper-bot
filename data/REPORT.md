@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 23:57:39 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 23:58:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $228.29 | **$63.29** | $0.71 | $118.76 | 24 | 37 / 32 / 9 |
+| $228.47 | **$63.47** | $0.71 | $118.76 | 24 | 37 / 32 / 9 |
 
 ## Open bets
 
@@ -19,15 +19,15 @@ _Updated Tue, 22 Dec 2026 23:57:39 GMT · paper money only_
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $15.82 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $14.66 | xtxpleasecallme |
 | Raptors vs. Wizards | Raptors | $15.00 | $14.57 | surfandturf |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.65 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $4.66 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.34 | xtxpleasecallme |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.60 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.63 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.01 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.45 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.51 | xtxpleasecallme |
 | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $0.00 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
-| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $2.61 | xtxpleasecallme |
+| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $2.38 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $5.46 | justwins |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.61 | xtxpleasecallme |
 | Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $4.86 | xtxpleasecallme |
