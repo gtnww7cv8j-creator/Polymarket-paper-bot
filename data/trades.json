@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfe84d2170d95b3e04cd22dd3dc4e5a7dae77186e86a8c0b6467dfedd1b5227f7:1148652594708203945824273484835218871110865054191227077761673781503269537281:BUY",
-    "time": 1797969552825,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"All I Want For Christmas Is You - Mariah Carey\" be the #2 US song this week?",
-    "slug": "will-all-i-want-for-christmas-is-you-mariah-carey-be-the-2-us-song-this-week-20261225",
-    "outcome": "No",
-    "asset": "1148652594708203945824273484835218871110865054191227077761673781503269537281",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfe84d2170d95b3e04cd22dd3dc4e5a7dae77186e86a8c0b6467dfedd1b5227f7",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0x1945d1c9cf752fd6d01576508f2368c183f623acddda1e3439a1ac847f9b139a:98922296016284199400402215550705131021734697161205387794543275859961156550153:BUY",
     "time": 1797969552857,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x39ef02e60c91cb5c8e99f03f5fd8d08ebf5390c1c0fed3bdca2a4a4474eeaeab",
     "reason": "too small: would be $0.82, minimum is $5"
+  },
+  {
+    "id": "0xb9df2f2f671b2bdef63e9908ea97698390742f7035f5e5c69c28d31465d5dba1:550682273718443729871343053491131537311027511146729529868239818861452460032:SELL",
+    "time": 1797972935238,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 22, 3:55PM-4:00PM ET",
+    "slug": "btc-updown-5m-1797972900",
+    "outcome": "Up",
+    "asset": "550682273718443729871343053491131537311027511146729529868239818861452460032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb9df2f2f671b2bdef63e9908ea97698390742f7035f5e5c69c28d31465d5dba1",
+    "reason": "no matching position to sell"
   }
 ]
