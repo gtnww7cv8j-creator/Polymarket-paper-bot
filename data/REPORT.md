@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:52:50 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:53:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $250.99 | **$85.99** | $40.04 | $113.75 | 21 | 36 / 32 / 9 |
+| $251.84 | **$86.84** | $40.04 | $113.75 | 21 | 36 / 32 / 9 |
 
 ## Open bets
 
@@ -20,9 +20,9 @@ _Updated Tue, 22 Dec 2026 22:52:50 GMT · paper money only_
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $9.62 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.45 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.30 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.54 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.53 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $2.41 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.01 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $11.64 | xtxpleasecallme |
 | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $0.00 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
