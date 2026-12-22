@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797951198,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797951264,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797948741,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -188,7 +188,6 @@
     "0x9508bf54d325809dc4f6f70565d410a5a22de81a": 1797951195
   },
   "seenTx": [
-    "0x0880dc64515cd634ad62a246e38238258e94b4cedbc13b6d9c38fcb8de08092d:595234287846373029452231463384153329345214381635289545455414025566206033921:BUY",
     "0xb1aefa16ead66ecb30942f9ed1b0dc950ad125618b3a6ddc4ed7ece1c2c30f44:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
     "0x8ceb0fcdcdb24af9d3faad04e795929887dad44841ff6d43e3981ded5541a9dd:595234287846373029452231463384153329345214381635289545455414025566206033920:BUY",
     "0x3d412429cea3ce6785b6d856a4df427699cbcca8a9c96c9c15cffe8318c8b91d:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
@@ -5187,7 +5186,8 @@
     "0x3cef71665349ebdf8bafec3294592d0d1a51edfcebff48a20450b4dc825b6eee:500829250342866698139298222411051177581378886100169697471752219629415563265:BUY",
     "0x57b0751ba84a5a3a2b92a1b800bdc953039241f2a179beecf65c333a7993ff9f:566700162862884005879370943752632180290291564208425624543547460108836405249:SELL",
     "0x7fad82ef71ad9fcfab5f9c461dda6f2fbad73ca731dae364cdfe20f83db003c3:566700162862884005879370943752632180290291564208425624543547460108836405249:SELL",
-    "0x37117cc27de55eeb7d16f86438fae13a387b7c883e0d8b76b605f1f21124958d:566700162862884005879370943752632180290291564208425624543547460108836405249:SELL"
+    "0x37117cc27de55eeb7d16f86438fae13a387b7c883e0d8b76b605f1f21124958d:566700162862884005879370943752632180290291564208425624543547460108836405249:SELL",
+    "0x5452ad2438e50ea83ef6a085ad8a31b1c2c269abd5c8bc5d111bf0254615e275:74076568846866714142503847026760702713555643778038790220454009063912340064073:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5260,7 +5260,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.0705,
+      "lastPrice": 0.072,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5275,7 +5275,7 @@
       "cost": 3.13,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887371055,
-      "lastPrice": 0.365,
+      "lastPrice": 0.485,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5365,7 +5365,7 @@
       "cost": 4.54,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930462640,
-      "lastPrice": 0.885,
+      "lastPrice": 0.89,
       "game": "ethereum-above-on-december-22-2026",
       "crypto": true,
       "question": "ethereum-above-on-december-22-2026",
@@ -5381,7 +5381,7 @@
       "cost": 3.12,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930775193,
-      "lastPrice": 0.415,
+      "lastPrice": 0.435,
       "game": "what-price-will-bitcoin-hit-on-december-22-2026",
       "crypto": true,
       "question": "what-price-will-bitcoin-hit-on-december-22-2026",
@@ -5427,7 +5427,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.56,
+      "lastPrice": 0.575,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5562,7 +5562,7 @@
       "cost": 6.44,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797947548310,
-      "lastPrice": 0.855,
+      "lastPrice": 0.945,
       "game": "dota2-ecp-v2-2026-12-22",
       "crypto": false,
       "question": "dota2-ecp-v2-2026-12-22:child_moneyline"
@@ -5628,6 +5628,6 @@
       "question": "cbb-ucrvs-ucla-2026-12-22:totals"
     }
   },
-  "updatedAt": 1797951220064,
+  "updatedAt": 1797951288562,
   "startedAt": 1797715349284
 }

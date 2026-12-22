@@ -3993,24 +3993,6 @@
     "reason": "trader bet $14 vs usual $7 (2.0x)"
   },
   {
-    "id": "0xb53a8fc6f86b18be5debc373891599a79616098c013f0d0f58918052b04985fa:790787524594656254743587086253762268701332710595375421164885559198124867585:BUY",
-    "time": 1797946929764,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be above $50 on December 22?",
-    "slug": "solana-above-50-on-december-22-2026",
-    "outcome": "No",
-    "asset": "790787524594656254743587086253762268701332710595375421164885559198124867585",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb53a8fc6f86b18be5debc373891599a79616098c013f0d0f58918052b04985fa",
-    "reason": "price 0.001 outside 0.02-0.98"
-  },
-  {
     "id": "0x23587848425eb98c2f6a7264e03911c108f4f60624fc1740fdc6e7d3a2b0b1bf:790787524594656254743587086253762268701332710595375421164885559198124867585:BUY",
     "time": 1797946929771,
     "status": "SKIPPED",
@@ -9532,5 +9514,23 @@
     "pnl": null,
     "sourceTx": "0x37117cc27de55eeb7d16f86438fae13a387b7c883e0d8b76b605f1f21124958d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5452ad2438e50ea83ef6a085ad8a31b1c2c269abd5c8bc5d111bf0254615e275:74076568846866714142503847026760702713555643778038790220454009063912340064073:BUY",
+    "time": 1797951288559,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine ceasefire by December 31, 2026?",
+    "slug": "russia-x-ukraine-ceasefire-by-december-31-2026",
+    "outcome": "No",
+    "asset": "74076568846866714142503847026760702713555643778038790220454009063912340064073",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5452ad2438e50ea83ef6a085ad8a31b1c2c269abd5c8bc5d111bf0254615e275",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
