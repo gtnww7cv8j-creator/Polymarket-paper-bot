@@ -4588,24 +4588,6 @@
     "reason": "trader paid 0.5400000027 · trader bet $12 vs usual $10 (1.2x)"
   },
   {
-    "id": "0x0cceb1951d511b896d2861b0e9bc38c59226a6d4af2db105ef7f7c8f290d0d86:1007894261246532763906572427312299815086848454468562892736951475143031391745:BUY",
-    "time": 1797976784963,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Shanghai be 14°C on December 23?",
-    "slug": "highest-temperature-in-shanghai-on-december-23-2026-14c",
-    "outcome": "No",
-    "asset": "1007894261246532763906572427312299815086848454468562892736951475143031391745",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0cceb1951d511b896d2861b0e9bc38c59226a6d4af2db105ef7f7c8f290d0d86",
-    "reason": "too small: would be $3.89, minimum is $5"
-  },
-  {
     "id": "0x1efb3fe43c1973bf2bbbc618a12bd438b045a4f8b6cfa567edf3f497face30c1:1035000128076140573463199953896051627427798250339495139050052406269249061632:BUY",
     "time": 1797976784968,
     "status": "SKIPPED",
@@ -10091,5 +10073,23 @@
     "pnl": null,
     "sourceTx": "0x6c84a80f4b3a8becb8e7bfc0cc86c3e5ccd31717c61d13244f67c527ecbebd41",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfdf43b7afd19eac859aedf44ec16595b620c2c0b033d226c8c3579f2a2b84e8e:672061393911508492384418364414428279009443591377680532154373852291231907840:BUY",
+    "time": 1797980848824,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Raptors vs. Wizards",
+    "slug": "nba-tor-was-2026-12-22",
+    "outcome": "Raptors",
+    "asset": "672061393911508492384418364414428279009443591377680532154373852291231907840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfdf43b7afd19eac859aedf44ec16595b620c2c0b033d226c8c3579f2a2b84e8e",
+    "reason": "not enough cash ($14.77) for $25"
   }
 ]
