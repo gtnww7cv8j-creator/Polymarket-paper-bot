@@ -1,36 +1,38 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 06:16:05 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 06:17:07 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $243.21 | **$78.21** | $47.11 | $70.10 | 16 | 30 / 21 |
+| $243.69 | **$78.69** | $40.69 | $70.10 | 17 | 30 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the price of Bitcoin be above $42,000 on December 22? | Yes | $50.00 | $50.25 | cornboy |
+| Will the price of Bitcoin be above $42,000 on December 22? | Yes | $50.00 | $50.59 | cornboy |
 | Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.12 | cornboy |
 | Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $25.51 | cornboy |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $33.38 | cornboy |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $5.86 | xtxpleasecallme |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $32.57 | cornboy |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $6.20 | xtxpleasecallme |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.84 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.34 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.19 | xtxpleasecallme |
-| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $5.65 | cornboy |
-| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $4.77 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $5.54 | xtxpleasecallme |
+| Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $6.42 | $6.42 | cornboy |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.27 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.32 | xtxpleasecallme |
+| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $5.86 | cornboy |
+| Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $4.81 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $5.87 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.68 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.62 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 06:16 | BUY | Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $6.42 |  | trader bet $17 vs usual $13 (1.3x) |
 | 12-22 06:13 | SETTLED | Nuggets vs. Clippers: O/U 231.5 | Under | $43.25 | $21.41 | market resolved: won |
 | 12-22 06:06 | BUY | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 |  | trader bet $10 vs usual $10 (1.0x) |
 | 12-22 06:02 | BUY | Will Ethereum reach $1,500 on December 22? | Yes | $5.00 |  | trader bet $2 vs usual $2 (1.0x) |
@@ -70,4 +72,3 @@ _Updated Tue, 22 Dec 2026 06:16:05 GMT · paper money only_
 | 12-22 00:36 | SETTLED | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $0.00 | -$2.95 | market resolved: lost |
 | 12-22 00:00 | BUY | 76ers vs. Hornets | Hornets | $9.84 |  | trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit |
 | 12-21 23:59 | BUY | Spread: Magic (-11.5) | Magic | $16.34 |  | trader bet $63126 vs usual $10701 (5.9x) |
-| 12-21 23:59 | BUY | 76ers vs. Hornets | Hornets | $14.82 |  | trader bet $128 vs usual $43 (3.0x) |
