@@ -3673,24 +3673,6 @@
     "reason": "trader bet $13 vs usual $5 (2.4x)"
   },
   {
-    "id": "0x3deb453012bc81e2495c9d372c503da0c77b09256999388ad3e7ce4441f8941d:640343938812387675276420023223795517978227821611300035181453270754724413441:SELL",
-    "time": 1797932934423,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2",
-    "traderName": "0xB01126aFfC7191607479d542C3F953A4C18115Fb-1779887208441",
-    "title": "Bitcoin Up or Down - December 22, 4:45AM-4:50AM ET",
-    "slug": "btc-updown-5m-1797932700",
-    "outcome": "Down",
-    "asset": "640343938812387675276420023223795517978227821611300035181453270754724413441",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3deb453012bc81e2495c9d372c503da0c77b09256999388ad3e7ce4441f8941d",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc523265c124e55b7215257a2b66dcd56972470edab669d33f572cd32968a543e:890008566212079924118757294345606257294419262426992997920672389418014736384:BUY",
     "time": 1797933002035,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0x4af6943858c76c1427db868ced765ae1c50ac6ef781a0b3fc8220981fe6ee4ff",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x1cf849ab91b6bf9928cb4af0ec3b217ccb528358043d99c2f1446d6984b82696:1128984597380553025415273975466082404590291278783779891017116815834918946049:BUY",
+    "time": 1797936613091,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Solana be between $50 and $60 on December 22?",
+    "slug": "will-the-price-of-solana-be-between-50-60-on-december-22-2026",
+    "outcome": "No",
+    "asset": "1128984597380553025415273975466082404590291278783779891017116815834918946049",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1cf849ab91b6bf9928cb4af0ec3b217ccb528358043d99c2f1446d6984b82696",
+    "reason": "crypto limit: 2 crypto bets already open (max 2)"
   }
 ]
