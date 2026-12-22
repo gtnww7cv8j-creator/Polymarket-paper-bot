@@ -4204,24 +4204,6 @@
     "reason": "trader bet $50 vs usual $16 (3.1x)"
   },
   {
-    "id": "0x68af8228c6596bf80cd60068b45ff6070a6cd4c02978c81d8a7a2680e77153d6:895903287733525948766914766678978003171355220270136596976378025911557029889:SELL",
-    "time": 1797955121939,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 22, 10:55AM-11:00AM ET",
-    "slug": "btc-updown-5m-1797954900",
-    "outcome": "Down",
-    "asset": "895903287733525948766914766678978003171355220270136596976378025911557029889",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x68af8228c6596bf80cd60068b45ff6070a6cd4c02978c81d8a7a2680e77153d6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xcffd20a513f33fed96bf5626ce84934b16bcba111ff4f7378296b4ea65fa986a:895903287733525948766914766678978003171355220270136596976378025911557029889:SELL",
     "time": 1797955121944,
     "status": "SKIPPED",
@@ -9723,5 +9705,23 @@
     "pnl": null,
     "sourceTx": "0x7b31b6fb75ed846d669cd01f93e3b1566c2ecd060243a198b5620f07535e50f3",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x18ff5fcf9dafb42f62a025a9813423681455a5d98c2a77f0b03320c2bd458c9f:578227668008058111641166049058596522445503197343777555470140211506402295808:BUY",
+    "time": 1797960294292,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs",
+    "slug": "cs2-overdrive-shad-2026-12-22",
+    "outcome": "Team OverDrive",
+    "asset": "578227668008058111641166049058596522445503197343777555470140211506402295808",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x18ff5fcf9dafb42f62a025a9813423681455a5d98c2a77f0b03320c2bd458c9f",
+    "reason": "too small: would be $3.19, minimum is $5"
   }
 ]
