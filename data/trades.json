@@ -3781,24 +3781,6 @@
     "reason": "trader bet $50 vs usual $4 (11.9x)"
   },
   {
-    "id": "0x258f6f8749d8d1f985683de396b2cfa2d0543140aa04c0f644d03d845b882b00:823228122593064978861737259286064657611662282699899772891845099638111600640:BUY",
-    "time": 1797935829311,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Solana reach $60 on December 22?",
-    "slug": "will-solana-reach-60-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "823228122593064978861737259286064657611662282699899772891845099638111600640",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x258f6f8749d8d1f985683de396b2cfa2d0543140aa04c0f644d03d845b882b00",
-    "reason": "crypto limit: 2 crypto bets already open (max 2)"
-  },
-  {
     "id": "0x9dfbc5a6da42130bad401566736a7336992f5ef7d365e68f6b25ea9e5c87bd6e:849365201970430687771849763921072018116711510277181705283163846888470347777:BUY",
     "time": 1797935829318,
     "status": "SKIPPED",
@@ -9284,5 +9266,23 @@
     "pnl": null,
     "sourceTx": "0xfa4a6e974a666d12101102b799d21bfd642ced8fbac91641bb18d7cba8b08f5a",
     "reason": "price 0.988 outside 0.02-0.98"
+  },
+  {
+    "id": "0x925da42feb700f0275214075900f335e6b454b0e238ba7ba122a2cff3c27ba15:16134750845460545212560226601776746952415523572048452902099863959122815102518:BUY",
+    "time": 1797939954130,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Skin cancer vaccine BLA submitted by June 30, 2027?",
+    "slug": "skin-cancer-vaccine-bla-submitted-by-june-30-2027",
+    "outcome": "No",
+    "asset": "16134750845460545212560226601776746952415523572048452902099863959122815102518",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x925da42feb700f0275214075900f335e6b454b0e238ba7ba122a2cff3c27ba15",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
