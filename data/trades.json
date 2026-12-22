@@ -2459,24 +2459,6 @@
     "reason": "trader bet $19 vs usual $11 (1.8x)"
   },
   {
-    "id": "0xaf655f0ca6fad9613d095b7e87c4982f1446cea464acbfa1dddde5e51c35e076:707574445235240909489266161639972039343191103187051119533785406992992436224:SELL",
-    "time": 1797896236241,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 21, 6:35PM-6:40PM ET",
-    "slug": "btc-updown-5m-1797896100",
-    "outcome": "Up",
-    "asset": "707574445235240909489266161639972039343191103187051119533785406992992436224",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf655f0ca6fad9613d095b7e87c4982f1446cea464acbfa1dddde5e51c35e076",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9c083f650414dc5fc5adceecc6f782179ff1e0fe5daf759b403ef2126bbec32c:595234287846373029452231463384153329345214381635289545455414025566206033921:BUY",
     "time": 1797896268909,
     "status": "SKIPPED",
@@ -8034,5 +8016,23 @@
     "pnl": null,
     "sourceTx": "0xb3dfcdf9eadbc64ef71e166c9150e9daef090f173439c180cea2e45b1b09ae6e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfbf98b14dbb199d60a45258e4a005cc7c316b15d830f49ed49ec43ff4ccd8358:38500013893209204374529268917445139116115122381300627914404914354886340423282:BUY",
+    "time": 1797898723131,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Marine Le Pen French presidential odds leader on December 31?",
+    "slug": "marine-le-pen-french-presidential-odds-leader-on-december-31",
+    "outcome": "No",
+    "asset": "38500013893209204374529268917445139116115122381300627914404914354886340423282",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfbf98b14dbb199d60a45258e4a005cc7c316b15d830f49ed49ec43ff4ccd8358",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
