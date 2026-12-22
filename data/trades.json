@@ -3269,24 +3269,6 @@
     "reason": "trader bet $10 vs usual $10 (1.0x)"
   },
   {
-    "id": "0xc006ed8f36d8eaea6b2d8b76a1a79aa68a2f919a6250854abf81f57fdedc6069:87570027626982324300430248198774127929921052557564574417688302930549908152080:BUY",
-    "time": 1797919793216,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-    "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
-    "outcome": "No",
-    "asset": "87570027626982324300430248198774127929921052557564574417688302930549908152080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc006ed8f36d8eaea6b2d8b76a1a79aa68a2f919a6250854abf81f57fdedc6069",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x0315a692c20d14dc5861bf14d0cbaca58bfbcd9fbf6852d18a1e0f5ca06679ae:465464483666656688481770857970008089769145789411669578837347003557352570881:SELL",
     "time": 1797919829286,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0x7ac038727fb05d348f5e8efca8625388498bc4e5b94426e1a9cda7ae2b750fa8",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xfde21796216b99c48528b214a55e1dbaab1648f1f7675907fd271a922e3fe2a7:1288366857907505631324058216249038073152871393446942299746346942348564366080:BUY",
+    "time": 1797923230198,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Denver be between 32°F and 33°F on December 22?",
+    "slug": "highest-temperature-in-denver-on-december-22-2026-32f-33f",
+    "outcome": "Yes",
+    "asset": "1288366857907505631324058216249038073152871393446942299746346942348564366080",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfde21796216b99c48528b214a55e1dbaab1648f1f7675907fd271a922e3fe2a7",
+    "reason": "too small: would be $2.05, minimum is $5"
   }
 ]
