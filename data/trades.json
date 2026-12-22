@@ -3565,24 +3565,6 @@
     "reason": "trader bet $16 vs usual $26 (0.6x)"
   },
   {
-    "id": "0x07bb2a695a036b5a43affd1c9b337d34efaab35a36e4a81659d9f7a734823423:460094332415816883236308717248840021943760281591933289334302016412307161088:BUY",
-    "time": 1797930949942,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be above $60 on December 24?",
-    "slug": "solana-above-60-on-december-24-2026",
-    "outcome": "Yes",
-    "asset": "460094332415816883236308717248840021943760281591933289334302016412307161088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x07bb2a695a036b5a43affd1c9b337d34efaab35a36e4a81659d9f7a734823423",
-    "reason": "settles 2026-12-24, more than 2 days out"
-  },
-  {
     "id": "0x36c0ba9f360bed4b6d08c24039cd4a6849ac4a284c91816da048f3fd697de196:530926015952449544776050621986897677709308862701420995474594162944757465089:BUY",
     "time": 1797930949949,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0x7871d63232acba1ccd673cb599309ceddb98eca1e261e76dfd375762e8653f61",
     "reason": "we already hold the other side (GLITCH)"
+  },
+  {
+    "id": "0x547ca2406366cbce64ba29a8d33a7bdf02c68a88b798d1eb8da3dbbef122f1d5:796583854865055451011483809145603139154716451660077884664933572760727191553:BUY",
+    "time": 1797934763288,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be above $44,000 on December 22?",
+    "slug": "bitcoin-above-44k-on-december-22-2026",
+    "outcome": "No",
+    "asset": "796583854865055451011483809145603139154716451660077884664933572760727191553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x547ca2406366cbce64ba29a8d33a7bdf02c68a88b798d1eb8da3dbbef122f1d5",
+    "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
   }
 ]
