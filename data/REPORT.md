@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:21:42 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:22:44 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $204.31 | **$39.31** | $0.20 | $24.98 | 17 | 23 / 18 |
+| $202.00 | **$37.00** | $0.20 | $24.98 | 17 | 23 / 18 |
 
 ## Open bets
 
@@ -12,21 +12,21 @@ _Updated Tue, 22 Dec 2026 03:21:42 GMT · paper money only_
 |---|---|---|---|---|
 | Pacers vs. Lakers | Lakers | $39.77 | $46.23 | surfandturf |
 | Bulls vs. Heat | Heat | $28.61 | $44.68 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $19.64 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $19.00 | Multicoloured-Serf |
 | Bulls vs. Heat | Bulls | $19.53 | $0.04 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $17.47 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.72 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.19 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.53 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $6.87 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $17.09 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.08 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.85 | VirIntrepidus |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.54 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $6.58 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.59 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.99 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.94 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.20 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.04 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.05 | xtxpleasecallme |
 
 ## Latest trades
 
