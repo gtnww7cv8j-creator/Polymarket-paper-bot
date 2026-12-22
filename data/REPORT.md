@@ -1,43 +1,44 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 21:46:43 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 21:47:45 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $262.36 | **$97.36** | $3.01 | $110.58 | 23 | 34 / 30 / 9 |
+| $260.61 | **$95.61** | $5.16 | $104.87 | 22 | 34 / 31 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $23.90 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.21 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.23 | xtxpleasecallme |
 | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $21.75 | $39.53 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $22.11 | xtxpleasecallme |
-| Toledo vs. Georgia Southern | Toledo | $18.97 | $18.50 | Sassy-Bucket |
-| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $29.77 | xtxpleasecallme |
+| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $29.27 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
+| Toledo vs. Georgia Southern | Toledo | $16.77 | $16.35 | Sassy-Bucket |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $14.92 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.97 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.86 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.36 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $8.84 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.87 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $11.64 | xtxpleasecallme |
-| Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $2.27 | xtxpleasecallme |
-| Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $3.30 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
+| Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $1.85 | xtxpleasecallme |
+| Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $3.29 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.71 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.93 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.20 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.45 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.52 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.51 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 21:47 | SETTLED | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $0.00 | -$5.66 | market resolved: lost |
+| 12-22 21:46 | SELL | Toledo vs. Georgia Southern | Toledo | $2.15 | -$0.06 | sold 12% (mirrors trader) |
 | 12-22 21:31 | BUY | Toledo vs. Georgia Southern | Toledo | $11.64 |  | trader paid 0.2 · trader bet $7457 vs usual $3203 (2.3x) |
 | 12-22 21:30 | BUY | Toledo vs. Georgia Southern | Toledo | $7.33 |  | trader paid 0.2 · trader bet $7528 vs usual $5134 (1.5x) |
 | 12-22 21:30 | SETTLED | Will the lowest temperature in Moscow be 0°C on December 22? | No | $20.44 | $8.79 | market resolved: won |
@@ -76,5 +77,3 @@ _Updated Tue, 22 Dec 2026 21:46:43 GMT · paper money only_
 | 12-22 11:34 | BUY | Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $6.70 |  | trader bet $19 vs usual $14 (1.3x) |
 | 12-22 11:31 | SETTLED | Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $13.33 | $6.33 | market resolved: won |
 | 12-22 11:28 | BUY | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 |  | trader bet $16 vs usual $12 (1.3x) |
-| 12-22 11:16 | SETTLED | Counter-Strike: VOIT vs Passion Academy - Map 1 Winner | VOIT | $0.00 | -$5.00 | market resolved: lost |
-| 12-22 11:13 | BUY | Bangkok United FC vs. Chiangrai United: O/U 1.5 | Over | $17.15 |  | trader bet $50 vs usual $15 (3.4x) |
