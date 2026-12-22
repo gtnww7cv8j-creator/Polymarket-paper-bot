@@ -5202,7 +5202,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797736662637,
-      "lastPrice": 0.1685,
+      "lastPrice": 0.1675,
       "game": "next-grok-model-4pt8-released-onptptpt-20261201",
       "crypto": false,
       "question": "next-grok-model-4pt8-released-onptptpt-20261201"
@@ -5367,7 +5367,7 @@
       "cost": 6.41,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933701463,
-      "lastPrice": 0.249,
+      "lastPrice": 0.246,
       "game": "highest-temperature-in-panama-city-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-panama-city-on-december-22-2026"
@@ -5412,7 +5412,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.9775,
+      "lastPrice": 0.976,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5457,7 +5457,7 @@
       "cost": 17.73,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797951211828,
-      "lastPrice": 0.72,
+      "lastPrice": 0.815,
       "game": "cbb-ucrvs-ucla-2026-12-22",
       "crypto": false,
       "question": "cbb-ucrvs-ucla-2026-12-22:totals"
@@ -5502,7 +5502,7 @@
       "cost": 6.42,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797957724677,
-      "lastPrice": 0.47,
+      "lastPrice": 0.475,
       "game": "cfb-del-miaoh-2026-12-22",
       "crypto": false,
       "question": "cfb-del-miaoh-2026-12-22:totals"
@@ -5538,6 +5538,6 @@
       "question": "cfb-toledo-gas-2026-12-22:moneyline"
     }
   },
-  "updatedAt": 1797975721052,
+  "updatedAt": 1797975794133,
   "startedAt": 1797715349284
 }
