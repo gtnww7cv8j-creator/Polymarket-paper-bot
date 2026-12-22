@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xd9964ae8faec5cbe646aa6607a922249562c55e535ed9969dfb1b873fe23b32f:515189869863131481280546621072597614063075869059649675180599449841458741248:SELL",
-    "time": 1797971152698,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 22, 3:25PM-3:30PM ET",
-    "slug": "btc-updown-5m-1797971100",
-    "outcome": "Up",
-    "asset": "515189869863131481280546621072597614063075869059649675180599449841458741248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd9964ae8faec5cbe646aa6607a922249562c55e535ed9969dfb1b873fe23b32f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x78011780dac7963200958cd8fbd5aa6269e6d6ea2e61e03973463508f0fd7773:515189869863131481280546621072597614063075869059649675180599449841458741248:SELL",
     "time": 1797971152702,
     "status": "SKIPPED",
@@ -9844,5 +9826,23 @@
     "pnl": null,
     "sourceTx": "0x15fa7d4f20253055b94aacff0a814c3caaa9023f74ae72bab8a1a0ffa7d2fdf4",
     "reason": "not enough cash ($1.54) for $5.37"
+  },
+  {
+    "id": "0x8d135e0ac7592c9a307e6120501e1dc773f48d99130cb7bde7c044493e46b1dd:480037963020277812786048836838364703811215170992661811275539122929610522624:BUY",
+    "time": 1797974858540,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Toledo vs. Georgia Southern",
+    "slug": "cfb-toledo-gas-2026-12-22",
+    "outcome": "Toledo",
+    "asset": "480037963020277812786048836838364703811215170992661811275539122929610522624",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8d135e0ac7592c9a307e6120501e1dc773f48d99130cb7bde7c044493e46b1dd",
+    "reason": "too small: would be $1.28, minimum is $5"
   }
 ]
