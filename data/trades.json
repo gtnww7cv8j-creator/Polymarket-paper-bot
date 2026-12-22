@@ -2900,24 +2900,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x76ca49124a28185c09678492108532690eca8b110a14c4fa2f7d4f30ad1b9067:562102553660471789169550407655723328798656327818349394321309393676849381376:SELL",
-    "time": 1797909334924,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 21, 10:15PM-10:20PM ET",
-    "slug": "btc-updown-5m-1797909300",
-    "outcome": "Up",
-    "asset": "562102553660471789169550407655723328798656327818349394321309393676849381376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x76ca49124a28185c09678492108532690eca8b110a14c4fa2f7d4f30ad1b9067",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xa6743daa8a4a797ac674408dd93477cf6fa74425ccdda0eb644ced395196bb1e:562102553660471789169550407655723328798656327818349394321309393676849381376:SELL",
     "time": 1797909335783,
     "status": "SKIPPED",
@@ -8439,5 +8421,23 @@
     "pnl": null,
     "sourceTx": "0x7d2a10aad2d2a7ab5ef035e1669864bb45b29d38bd4536f8ccc1646d9473840b",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x875ff06250f49d68e0e3e668f87603f510029a742aecda37212f4630e327a6da:537650605356599322188098640102185739626125594499315070281689938644000833536:BUY",
+    "time": 1797912633967,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Persija Jakarta (-1.5)",
+    "slug": "idn1-pje-pej-2026-12-22-spread-away-1pt5",
+    "outcome": "Persija Jakarta",
+    "asset": "537650605356599322188098640102185739626125594499315070281689938644000833536",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x875ff06250f49d68e0e3e668f87603f510029a742aecda37212f4630e327a6da",
+    "reason": "not enough cash ($1.22) for $6.62"
   }
 ]
