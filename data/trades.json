@@ -8034,5 +8034,22 @@
     "pnl": null,
     "sourceTx": "0xb9473a90ab11dbce861c1214a9c31ce2f745a39db648903df83ac83143611ae9",
     "reason": "too small: would be $2.40, minimum is $5"
+  },
+  {
+    "id": "redeem:1346345577809079142993411305141053857513640961275533987856291984449388675840",
+    "time": 1797899812742,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79",
+    "outcome": "Yes",
+    "asset": "1346345577809079142993411305141053857513640961275533987856291984449388675840",
+    "price": 0,
+    "shares": 16.4229,
+    "usd": 0,
+    "pnl": -2.95,
+    "reason": "market resolved: lost"
   }
 ]

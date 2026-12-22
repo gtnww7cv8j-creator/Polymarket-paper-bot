@@ -1,37 +1,37 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 00:36:50 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 00:37:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $154.13 | **-$10.87** | $2.80 | -$4.07 | 17 | 21 / 14 |
+| $153.81 | **-$11.19** | $2.80 | -$7.02 | 16 | 21 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| 76ers vs. Hornets | Hornets | $40.78 | $36.40 | VirIntrepidus |
+| 76ers vs. Hornets | Hornets | $40.78 | $35.52 | VirIntrepidus |
 | Spread: Magic (-11.5) | Kings | $16.34 | $8.93 | VirIntrepidus |
 | Spread: Magic (-11.5) | Magic | $16.34 | $23.32 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $16.12 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $11.50 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.59 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.90 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $10.68 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.57 | xtxpleasecallme |
-| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $5.07 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.84 | xtxpleasecallme |
+| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $5.28 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.79 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
-| Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $2.95 | $0.01 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.03 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $3.25 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.80 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $1.96 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 00:36 | SETTLED | Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? | Yes | $0.00 | -$2.95 | market resolved: lost |
 | 12-22 00:00 | BUY | 76ers vs. Hornets | Hornets | $9.84 |  | trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit |
 | 12-21 23:59 | BUY | Spread: Magic (-11.5) | Magic | $16.34 |  | trader bet $63126 vs usual $10701 (5.9x) |
 | 12-21 23:59 | BUY | 76ers vs. Hornets | Hornets | $14.82 |  | trader bet $128 vs usual $43 (3.0x) |
@@ -71,4 +71,3 @@ _Updated Tue, 22 Dec 2026 00:36:50 GMT · paper money only_
 | 12-21 21:08 | BUY | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 |  | trader bet $10720 vs usual $18 (581.5x) |
 | 12-21 21:08 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 |  | trader bet $6 vs usual $6 (1.0x) |
 | 12-21 21:07 | BUY | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 |  | trader bet $0 vs usual $4 (0.0x) |
-| 12-21 21:03 | SETTLED | Al Ittihad Saudi Club vs. Al Shabab Saudi Club: O/U 2.5 | Over | $35.43 | $13.11 | market resolved: won |
