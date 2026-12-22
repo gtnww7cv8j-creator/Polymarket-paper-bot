@@ -3958,24 +3958,6 @@
     "reason": "trader bet $44 vs usual $7 (6.3x)"
   },
   {
-    "id": "0xb7f75ccf6a6908ca03938cbda7beee76671fea417c5c26d89ea0d2acd1fb46f0:102169813509968642590579783451537362802652382409731220450133836364096661827519:BUY",
-    "time": 1797942007112,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Magdalena Andersson announced resignation or removal by March 31, 2027?",
-    "slug": "magdalena-andersson-announced-resignation-or-removal-by-march-31-2027",
-    "outcome": "No",
-    "asset": "102169813509968642590579783451537362802652382409731220450133836364096661827519",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb7f75ccf6a6908ca03938cbda7beee76671fea417c5c26d89ea0d2acd1fb46f0",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x4b3388e1f8eeb505c343aa9411503d25e8070175fc4d707ef282b3260737dc7a:26982065803903800033457341583586452059225174765951597079232073980980850955660:BUY",
     "time": 1797942007236,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0x736f1e967e3517b71ef2550f57f8bc43771fe00e9840fa694d54b5cbf6ce0fab",
     "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
+  },
+  {
+    "id": "0x814ae450edf420c108c9009993ea424611aed895681d4fd3e6147e371f71b62c:887229412861208846728919760692303881691970966826767997184193111935477088257:BUY",
+    "time": 1797946022079,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner",
+    "slug": "dota2-yes-spirit1-2026-12-22-game1",
+    "outcome": "Spirit Academy",
+    "asset": "887229412861208846728919760692303881691970966826767997184193111935477088257",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x814ae450edf420c108c9009993ea424611aed895681d4fd3e6147e371f71b62c",
+    "reason": "we already hold the other side (Yellow Submarine)"
   }
 ]
