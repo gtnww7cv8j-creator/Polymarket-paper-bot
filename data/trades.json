@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0x7df4a21cd3ae8a28cedb301686173f7948a321c0ee6db60f739d2f19ebf9820b:626238821956364243977794617543945462311968126809054285179084053216487276544:BUY",
-    "time": 1797917309352,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Ethereum reach $1,500 on December 22?",
-    "slug": "will-ethereum-reach-1500-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "626238821956364243977794617543945462311968126809054285179084053216487276544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7df4a21cd3ae8a28cedb301686173f7948a321c0ee6db60f739d2f19ebf9820b",
-    "reason": "not enough cash ($4.89) for $25"
-  },
-  {
     "id": "0xdc18b9e986a9b8fa0f58b2705154d16ee731907416e131b7d9203bbf222ce9f5:746260300030402452784274946643656018292904204739180647427793784861500637185:BUY",
     "time": 1797917309490,
     "status": "SKIPPED",
@@ -8631,5 +8613,23 @@
     "pnl": null,
     "sourceTx": "0xf75eed3c10fbe0a27c370e2128b82fe916b89027a78d7896a2489e6937e1dd19",
     "reason": "settles 2026-12-24, more than 2 days out"
+  },
+  {
+    "id": "0x06b4070155f04a04e1f77fcfac53b5901b9702984f585e2781912f1eb45effb2:103083677838353635984563406297993608169269142910782843207303040441931703784096:BUY",
+    "time": 1797919128172,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Alofoke forms party in DR by June 30, 2027?",
+    "slug": "alofoke-forms-party-in-dr-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "103083677838353635984563406297993608169269142910782843207303040441931703784096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x06b4070155f04a04e1f77fcfac53b5901b9702984f585e2781912f1eb45effb2",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
