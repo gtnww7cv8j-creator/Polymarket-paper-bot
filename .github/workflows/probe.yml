@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node tools/probe-us.mjs
+      - run: node tools/probe-us.mjs && ls probe
       - run: |
           git config user.name "paper-bot"; git config user.email "paper-bot@users.noreply.github.com"
           git checkout -q -b probe && git add -f probe && git commit -qm "probe output" && git push -q -f origin probe
