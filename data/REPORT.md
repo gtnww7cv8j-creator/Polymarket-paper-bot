@@ -1,36 +1,36 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 05:47:14 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 05:48:16 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $259.60 | **$94.60** | $6.54 | $20.03 | 16 | 27 / 21 |
+| $259.25 | **$94.25** | $49.71 | $41.83 | 15 | 28 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.06 | cornboy |
-| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $24.83 | cornboy |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $33.38 | cornboy |
+| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.00 | cornboy |
+| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $24.49 | cornboy |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $33.78 | cornboy |
 | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $43.23 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $43.15 | Multicoloured-Serf |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $10.68 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.56 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $13.24 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.74 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $13.40 | xtxpleasecallme |
 | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $14.15 | Multicoloured-Serf |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.40 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.19 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.53 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.32 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.14 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.85 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.02 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.05 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 05:47 | SETTLED | Pacers vs. Lakers: O/U 230.5 | Under | $43.17 | $21.80 | market resolved: won |
 | 12-22 05:47 | BUY | Will Ethereum dip to $1,400 on December 22? | No | $25.00 |  | trader bet $72 vs usual $2 (43.3x) |
 | 12-22 05:47 | BUY | Will Ethereum dip to $1,300 on December 22? | No | $25.00 |  | trader bet $294 vs usual $2 (178.1x) |
 | 12-22 05:46 | SETTLED | Pacers vs. Lakers | Lakers | $51.65 | $11.88 | market resolved: won |
@@ -70,4 +70,3 @@ _Updated Tue, 22 Dec 2026 05:47:14 GMT · paper money only_
 | 12-21 23:58 | BUY | Patriots vs. Chiefs | Chiefs | $16.12 |  | trader bet $684 vs usual $47 (14.6x) |
 | 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $0.00 | -$2.70 | market resolved: lost |
 | 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $97.31 | $79.12 | market resolved: won |
-| 12-21 23:56 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $0.00 | -$1.00 | market resolved: lost |
