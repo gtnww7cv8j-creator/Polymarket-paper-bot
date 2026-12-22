@@ -36,7 +36,7 @@
 "2026-12-21 21:08","Will the highest temperature in Denver be between 32°F and 33°F on December 22?","Yes","Weather","xtxpleasecallme",12.16,34.44,3.27,-8.89,"Open"
 "2026-12-21 21:08","St. Louis Blues vs. Florida Panthers","Florida Panthers","NHL","chubbytoro",11.67,17.29,0.00,-11.67,"Lost"
 "2026-12-21 21:09","Will the highest temperature in Denver be between 30°F and 31°F on December 22?","Yes","Weather","xtxpleasecallme",3.13,9.63,3.80,0.67,"Open"
-"2026-12-21 21:14","Will the lowest temperature in Moscow be 0°C on December 22?","No","Weather","xtxpleasecallme",11.65,20.44,13.59,1.94,"Open"
+"2026-12-21 21:14","Will the lowest temperature in Moscow be 0°C on December 22?","No","Weather","xtxpleasecallme",11.65,20.44,13.69,2.04,"Open"
 "2026-12-21 21:25","Patriots vs. Chiefs: O/U 36.5","Under","NFL","VirIntrepidus",10.90,22.02,0.00,-10.90,"Lost"
 "2026-12-21 21:35","Chelsea FC vs. Aston Villa FC: O/U 2.5","Under","Soccer","skk1ch",1.00,2.60,1.31,0.31,"Sold"
 "2026-12-21 21:46","Will ""Avengers: Doomsday"" Opening Weekend Box Office be between 355m and 365m?","Yes","Entertainment","xtxpleasecallme",1.00,2.60,0.00,-1.00,"Lost"
@@ -58,14 +58,14 @@
 "2026-12-22 05:47","Will Ethereum dip to $1,300 on December 22?","No","Crypto","cornboy",25.00,25.64,25.36,0.36,"Open"
 "2026-12-22 05:47","Will Ethereum dip to $1,400 on December 22?","No","Crypto","cornboy",25.00,34.25,29.28,4.28,"Open"
 "2026-12-22 05:50","Will the price of Bitcoin be above $42,000 on December 22?","Yes","Crypto","cornboy",50.00,52.12,51.50,1.50,"Open"
-"2026-12-22 06:02","Will Ethereum reach $1,500 on December 22?","Yes","Crypto","cornboy",5.00,10.75,6.61,1.61,"Open"
+"2026-12-22 06:02","Will Ethereum reach $1,500 on December 22?","Yes","Crypto","cornboy",5.00,10.75,6.83,1.83,"Open"
 "2026-12-22 06:06","Will the highest temperature in Cape Town be 23°C on December 22?","No","Weather","xtxpleasecallme",5.00,7.63,7.25,2.25,"Open"
-"2026-12-22 06:16","Will the price of Bitcoin be between $42,000 and $44,000 on December 22?","Yes","Crypto","cornboy",6.42,36.69,2.75,-3.67,"Open"
+"2026-12-22 06:16","Will the price of Bitcoin be between $42,000 and $44,000 on December 22?","Yes","Crypto","cornboy",6.42,36.69,2.93,-3.49,"Open"
 "2026-12-22 06:18","Mavericks vs. Warriors: O/U 231.5","Over","NBA","xtxpleasecallme",17.36,43.40,17.58,0.22,"Open"
-"2026-12-22 06:20","Will the price of Ethereum be above $1,400 on December 22?","No","Crypto","cornboy",16.69,264.92,10.20,-6.49,"Open"
+"2026-12-22 06:20","Will the price of Ethereum be above $1,400 on December 22?","No","Crypto","cornboy",16.69,264.92,10.33,-6.36,"Open"
 "2026-12-22 06:41","Will the price of Ethereum be above $1,500 on December 23?","No","Crypto","cornboy",5.00,6.49,4.35,-0.65,"Open"
 
-"TOTAL (all bets)",,,,,917.28,,980.53,63.25,
+"TOTAL (all bets)",,,,,917.28,,981.17,63.89,
 "Cash on hand",,,,,,,1.64,,
-"Account value",,,,,165.00,,228.25,63.25,"P&L vs $165 start"
-"Updated 2026-12-22 08:58 UTC · paper money only"
+"Account value",,,,,165.00,,228.89,63.89,"P&L vs $165 start"
+"Updated 2026-12-22 08:59 UTC · paper money only"
