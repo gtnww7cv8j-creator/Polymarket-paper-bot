@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797946388,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797946493,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797944982,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -181,17 +181,13 @@
     "0x8eeaccd25b7c0368d04bf207cb4b990107a55bc3": 1797893576,
     "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826": 1797944859,
     "0x9f2fe025f84839ca81dd8e0338892605702d2ca8": 1797914894,
-    "0xa1637e689a20a163ff07daab425c610c5ea44dd3": 1797946350,
+    "0xa1637e689a20a163ff07daab425c610c5ea44dd3": 1797946473,
     "0x07e023d91aca79aa56773cf0422f570549693101": 1797937631,
     "0xc920d35b433df3f758277fcdd77c562b027cc181": 1797940601,
     "0x43da63e18095f542158bf2abefb4b06fd22411d5": 1797926729,
     "0x9508bf54d325809dc4f6f70565d410a5a22de81a": 1797943673
   },
   "seenTx": [
-    "0xb029014a0fcdbdb7f9533f4151bd3a95f33d52d9360031b8da0da56c7c2578fc:1272180810555132498625611718607646793822148727190101191191054699039417173761:BUY",
-    "0xd719a2ef4f058f9ab0c6a49f3359323b3e7e7115b4355a099a9b8a9f56ee3358:86898259308091719491113439459802582219012500976549031861986824875598790380810:BUY",
-    "0xa1b78105deccc8a244e2c01058c653acd91fafb7245a0423f134afe51deea52a:86898259308091719491113439459802582219012500976549031861986824875598790380810:BUY",
-    "0x241a11b8254a519230a1617f0c82cf965657cc8beb42d666d456d430c7dd1b06:86898259308091719491113439459802582219012500976549031861986824875598790380810:BUY",
     "0x25e9741e6e28fb6ff9f9322163668717fa94bf15a2201fdded40c59c5a350778:759588217563820672367648015647938122835081865500782241736233670981353209857:SELL",
     "0x5cf84c129da5d2ef5f72602bee9abe1c7b88782690a1c5f954c3cc2c5c58c32b:759588217563820672367648015647938122835081865500782241736233670981353209857:SELL",
     "0x37ba860d4c1e21561ef3261c0eb987ec2a61c8490b08fc3a6c4c982a99ea2238:1264460988182393384903363811184838157678846225477975642139947432578606170112:BUY",
@@ -5187,7 +5183,11 @@
     "0x91af358ca74e37d9ee1530161fcde73e6d7ecdfa8e2a31a56ea4dda22c799c29:882608267295161461605703635543610369243581761098901531223849740732586786817:SELL",
     "0xe160b78b1bd6327896795cc41f68b77580f3f5b3dc888a744fe41716550fa174:882608267295161461605703635543610369243581761098901531223849740732586786817:SELL",
     "0xae8106ab2d7ced7b8976989ba03561dd26f6c44bc4d8f34c0727b8f9aa723345:882608267295161461605703635543610369243581761098901531223849740732586786817:SELL",
-    "0xdd0ced560696de13c1ae347d7b2cabcfe4cbdc42e317acbe0f0a0c6b0b5dc43c:100151600005149247839344232080850520152548591649542912717674176042866337220937:BUY"
+    "0xdd0ced560696de13c1ae347d7b2cabcfe4cbdc42e317acbe0f0a0c6b0b5dc43c:100151600005149247839344232080850520152548591649542912717674176042866337220937:BUY",
+    "0x26283f6e8def03eb779e17264abbd315b6bad540f4469b056407e3d23b30fef7:19588231796729111438739485478033462720265088610223699024792322203674405109937:BUY",
+    "0x5c0ac1dbae77d0efd6a78cc08bc921fb867481c908030721d1f010d3396a1820:759750860791303253409109583809813156748132482307850391387977595801250562049:BUY",
+    "0xb75a9abbdd2d0c76b277edd97b60cb09ee77405bfa597045e83fe693671277cc:19588231796729111438739485478033462720265088610223699024792322203674405109937:BUY",
+    "0x12cc6d68d00bc77d8f167fcb49d9d16249a163a4087213d3d1979920b1d8c70f:19588231796729111438739485478033462720265088610223699024792322203674405109937:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5245,7 +5245,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887236841,
-      "lastPrice": 0.85,
+      "lastPrice": 0.86,
       "game": "lowest-temperature-in-beijing-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-beijing-on-december-22-2026"
@@ -5260,7 +5260,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.0375,
+      "lastPrice": 0.0395,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5290,7 +5290,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.7,
+      "lastPrice": 0.81,
       "game": "lowest-temperature-in-moscow-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-moscow-on-december-22-2026"
@@ -5335,7 +5335,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797919617608,
-      "lastPrice": 0.984,
+      "lastPrice": 0.986,
       "game": "highest-temperature-in-cape-town-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-cape-town-on-december-22-2026"
@@ -5365,7 +5365,7 @@
       "cost": 4.54,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930462640,
-      "lastPrice": 0.88,
+      "lastPrice": 0.875,
       "game": "ethereum-above-on-december-22-2026",
       "crypto": true,
       "question": "ethereum-above-on-december-22-2026",
@@ -5457,7 +5457,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934196013,
-      "lastPrice": 0.6,
+      "lastPrice": 0.585,
       "game": "cbb-oak-mst-2026-12-22",
       "crypto": false,
       "question": "cbb-oak-mst-2026-12-22:spreads"
@@ -5472,7 +5472,7 @@
       "cost": 11.29,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934373504,
-      "lastPrice": 0.715,
+      "lastPrice": 0.725,
       "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
       "crypto": false,
       "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14"
@@ -5502,7 +5502,7 @@
       "cost": 17.15,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797938036090,
-      "lastPrice": 0.11,
+      "lastPrice": 0.105,
       "game": "tha1-bgk-chi-2026-12-22-more-markets",
       "crypto": false,
       "question": "tha1-bgk-chi-2026-12-22-more-markets:totals"
@@ -5532,7 +5532,7 @@
       "cost": 6.7,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797939279001,
-      "lastPrice": 0.845,
+      "lastPrice": 0.84,
       "game": "dota2-yes-spirit1-2026-12-22",
       "crypto": false,
       "question": "dota2-yes-spirit1-2026-12-22:child_moneyline"
@@ -5547,7 +5547,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940488580,
-      "lastPrice": 0.55,
+      "lastPrice": 0.555,
       "game": "idn1-ps-pke-2026-12-22-more-markets",
       "crypto": false,
       "question": "idn1-ps-pke-2026-12-22-more-markets:totals"
@@ -5577,12 +5577,12 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.963,
+      "lastPrice": 0.964,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
     }
   },
-  "updatedAt": 1797946463309,
+  "updatedAt": 1797946536313,
   "startedAt": 1797715349284
 }
