@@ -1,26 +1,27 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 05:46:12 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 05:47:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $259.32 | **$94.32** | $4.89 | $8.15 | 15 | 26 / 21 |
+| $259.60 | **$94.60** | $6.54 | $20.03 | 16 | 27 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $51.63 | surfandturf |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $32.98 | cornboy |
+| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.06 | cornboy |
+| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $24.83 | cornboy |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $33.38 | cornboy |
 | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $43.23 | Multicoloured-Serf |
 | Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $43.15 | Multicoloured-Serf |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $10.68 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.94 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $13.40 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.56 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $13.24 | xtxpleasecallme |
 | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $14.15 | Multicoloured-Serf |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.27 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.49 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.48 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $10.40 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.19 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.85 | xtxpleasecallme |
@@ -30,6 +31,9 @@ _Updated Tue, 22 Dec 2026 05:46:12 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 05:47 | BUY | Will Ethereum dip to $1,400 on December 22? | No | $25.00 |  | trader bet $72 vs usual $2 (43.3x) |
+| 12-22 05:47 | BUY | Will Ethereum dip to $1,300 on December 22? | No | $25.00 |  | trader bet $294 vs usual $2 (178.1x) |
+| 12-22 05:46 | SETTLED | Pacers vs. Lakers | Lakers | $51.65 | $11.88 | market resolved: won |
 | 12-22 05:12 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $7.11 |  | trader bet $5 vs usual $4 (1.4x) |
 | 12-22 05:05 | SETTLED | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $10.78 | $5.23 | market resolved: won |
 | 12-22 04:48 | SETTLED | Patriots vs. Chiefs: O/U 36.5 | Under | $0.00 | -$10.90 | market resolved: lost |
@@ -67,6 +71,3 @@ _Updated Tue, 22 Dec 2026 05:46:12 GMT · paper money only_
 | 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | No | $0.00 | -$2.70 | market resolved: lost |
 | 12-21 23:57 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 365m and 375m? | Yes | $97.31 | $79.12 | market resolved: won |
 | 12-21 23:56 | SETTLED | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $0.00 | -$1.00 | market resolved: lost |
-| 12-21 22:24 | BUY | Patriots vs. Chiefs: O/U 36.5 | Under | $8.86 |  | trader bet $19 vs usual $11 (1.8x) |
-| 12-21 22:23 | SETTLED | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.89 | $0.36 | market resolved: won |
-| 12-21 21:47 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 100% (mirrors trader) |
