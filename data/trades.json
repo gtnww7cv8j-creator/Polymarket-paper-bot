@@ -2883,24 +2883,6 @@
     "reason": "trader bet $139 vs usual $86 (1.6x)"
   },
   {
-    "id": "0x5ae00b4c42fe6217dbd8e5a3965ae0e61063dfb747c97cd02192707e6b720336:57493500131501699030351222823601024876445458792949863573851775201701016493302:BUY",
-    "time": 1797908971891,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will AI-chip export licensing become law this year?",
-    "slug": "will-ai-chip-export-licensing-become-law-this-year",
-    "outcome": "Yes",
-    "asset": "57493500131501699030351222823601024876445458792949863573851775201701016493302",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5ae00b4c42fe6217dbd8e5a3965ae0e61063dfb747c97cd02192707e6b720336",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xd8e21f0662cb3ac7f3638863cde3b05ccf38f9ece94463dd0bc73b4c2cdea23b:472011178198072984425233197551465673266352815391345449137939454525647618048:BUY",
     "time": 1797909008267,
     "status": "SKIPPED",
@@ -8439,5 +8421,23 @@
     "pnl": null,
     "sourceTx": "0xa2f5271091ab5570bf2b0f094f08a2346b62934bff54aca5e45c6b631b122ec1",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x6394acaff9838149fa6b903035028d1be99126455de0c9271c093846d7cf8bb6:694771065118233605006451517383223710660366468189842084134416466097377116160:BUY",
+    "time": 1797911986054,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anglo American guide 2027 De Beers production above 26M carats?",
+    "slug": "de-beers-2027-production-guidance-above-26m-carats",
+    "outcome": "Yes",
+    "asset": "694771065118233605006451517383223710660366468189842084134416466097377116160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6394acaff9838149fa6b903035028d1be99126455de0c9271c093846d7cf8bb6",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
