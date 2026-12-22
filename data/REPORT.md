@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:07:16 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:08:18 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $197.06 | **$32.06** | $5.66 | $36.65 | 17 | 23 / 17 |
+| $199.28 | **$34.28** | $5.66 | $36.65 | 17 | 23 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Pacers vs. Lakers | Lakers | $39.77 | $39.51 | surfandturf |
-| Bulls vs. Heat | Heat | $28.61 | $41.53 | Multicoloured-Serf |
+| Bulls vs. Heat | Heat | $28.61 | $39.45 | Multicoloured-Serf |
 | Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $20.51 | Multicoloured-Serf |
-| Bulls vs. Heat | Bulls | $19.53 | $5.29 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $15.93 | VirIntrepidus |
+| Bulls vs. Heat | Bulls | $19.53 | $9.14 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $16.31 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.01 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.16 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.30 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.77 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.75 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.62 | xtxpleasecallme |
 | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $7.15 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
