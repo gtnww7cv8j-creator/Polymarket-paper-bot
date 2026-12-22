@@ -4290,24 +4290,6 @@
     "reason": "trader paid 0.85 · trader bet $13 vs usual $10 (1.3x)"
   },
   {
-    "id": "0xe21799e787a2760a8337f78aff6869b6e7740ff81af549f151bd99d90a7e841d:110114238565191672778541014341764035309969160372620354068935417439644922491205:BUY",
-    "time": 1797958570594,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Claude 6 released by March 31, 2027?",
-    "slug": "claude-6-released-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "110114238565191672778541014341764035309969160372620354068935417439644922491205",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe21799e787a2760a8337f78aff6869b6e7740ff81af549f151bd99d90a7e841d",
-    "reason": "settles 2027-03-31, more than 2 days out"
-  },
-  {
     "id": "0x3fc2d32c2c33224b0b9b4bdace42e6e61fe681011ce068e2d4a013a2b85f04d0:62743110869739819031505344322381922026187219304782656800450365449205543303313:BUY",
     "time": 1797958570610,
     "status": "SKIPPED",
@@ -9741,5 +9723,23 @@
     "pnl": null,
     "sourceTx": "0x2f5bcad03390d980b97690b57c787d7af5e3bf82661adf44c0b3bd2dd714ee8e",
     "reason": "too small: would be $3.53, minimum is $5"
+  },
+  {
+    "id": "0xcf3f962ade2366b19d912ab4064c649d3a3cf2b95fc9ff916595651c5253e952:479998663305175849090014156701439490206893657730337089808374828730243088385:BUY",
+    "time": 1797962752760,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: NS Club vs Rostik999 Club - Game 2 Winner",
+    "slug": "dota2-nsclub-rostik1-2026-12-22-game2",
+    "outcome": "Rostik999 Club",
+    "asset": "479998663305175849090014156701439490206893657730337089808374828730243088385",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf3f962ade2366b19d912ab4064c649d3a3cf2b95fc9ff916595651c5253e952",
+    "reason": "not enough cash ($1.24) for $13.02"
   }
 ]
