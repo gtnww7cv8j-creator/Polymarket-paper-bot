@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:04:17 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:05:19 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $256.01 | **$91.01** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
+| $256.10 | **$91.10** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
 
 ## Open bets
 
@@ -23,7 +23,7 @@ _Updated Tue, 22 Dec 2026 22:04:17 GMT · paper money only_
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $8.84 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.75 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.87 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $11.64 | xtxpleasecallme |
 | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $0.00 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.06 | xtxpleasecallme |
@@ -31,7 +31,7 @@ _Updated Tue, 22 Dec 2026 22:04:17 GMT · paper money only_
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.71 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.63 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.56 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.53 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.38 | xtxpleasecallme |
 
 ## Latest trades
