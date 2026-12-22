@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 09:55:55 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 09:56:57 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $270.96 | **$105.96** | $80.04 | $75.21 | 18 | 36 / 24 |
+| $270.47 | **$105.47** | $70.52 | $75.21 | 19 | 36 / 24 |
 
 ## Open bets
 
@@ -13,26 +13,28 @@ _Updated Tue, 22 Dec 2026 09:55:55 GMT · paper money only_
 | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $50.00 | $96.13 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.10 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.74 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.93 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.94 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $9.52 | xtxpleasecallme |
 | Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $6.93 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $4.92 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $4.43 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.37 | xtxpleasecallme |
 | Counter-Strike: VOIT vs Passion Academy - Map 1 Winner | VOIT | $5.00 | $0.02 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.97 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.32 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.16 | cornboy |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.18 | xtxpleasecallme |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.34 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.75 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.25 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.18 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 09:56 | BUY | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 |  | trader bet $8 vs usual $4 (1.9x) |
 | 12-22 09:51 | BUY | Counter-Strike: VOIT vs Passion Academy - Map 1 Winner | VOIT | $5.00 |  | trader bet $6 vs usual $6 (1.0x) |
 | 12-22 09:48 | BUY | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $11.95 |  | trader bet $13 vs usual $5 (2.4x) |
 | 12-22 09:45 | BUY | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $8.96 |  | trader bet $10 vs usual $5 (1.8x) |
@@ -72,4 +74,3 @@ _Updated Tue, 22 Dec 2026 09:55:55 GMT · paper money only_
 | 12-22 04:47 | SETTLED | Patriots vs. Chiefs | Chiefs | $0.00 | -$16.12 | market resolved: lost |
 | 12-22 03:50 | BUY | Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 |  | trader bet $1087 vs usual $14 (75.5x) |
 | 12-22 03:49 | SETTLED | Grizzlies vs. Pelicans: O/U 228.5 | Under | $17.68 | $8.40 | market resolved: won |
-| 12-22 03:43 | BUY | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 |  | trader bet $3 vs usual $3 (1.0x) |

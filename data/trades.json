@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0xa6fadd381e1da75595643456874b864b8ea9e2ab604c0cf42c9ae20e3f3ac6cd:717449325692212967295700437180382875633476114256067364947637059243045027840:BUY",
-    "time": 1797929747956,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be above $46,000 on December 28?",
-    "slug": "bitcoin-above-46k-on-december-28-2026",
-    "outcome": "Yes",
-    "asset": "717449325692212967295700437180382875633476114256067364947637059243045027840",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6fadd381e1da75595643456874b864b8ea9e2ab604c0cf42c9ae20e3f3ac6cd",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xaac437ca3ba69165e4a0ee6790007f60c1ad7e35b0cb017bb894c93ff0e75d6c:884015914122850166470651053192712241721051802447117239968167007664570630144:BUY",
     "time": 1797929747961,
     "status": "SKIPPED",
@@ -9089,5 +9071,41 @@
     "pnl": null,
     "sourceTx": "0x30a7da6b3cfef88a2bb492e4a855319695b07f73c4b0b53049d5832d65a3b7ab",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf2b4b7cc092528998d1996f5b63da9727b8e877c0efbc3a5c6cf34b66f817848:996350276649542654506973469580737102266718798757317692971219193674913023233:BUY",
+    "time": 1797933385753,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Seattle be between 36°F and 37°F on December 22?",
+    "slug": "highest-temperature-in-seattle-on-december-22-2026-36f-37f",
+    "outcome": "No",
+    "asset": "996350276649542654506973469580737102266718798757317692971219193674913023233",
+    "price": 0.79,
+    "shares": 12.0506,
+    "usd": 9.52,
+    "pnl": null,
+    "sourceTx": "0xf2b4b7cc092528998d1996f5b63da9727b8e877c0efbc3a5c6cf34b66f817848",
+    "reason": "trader bet $8 vs usual $4 (1.9x)"
+  },
+  {
+    "id": "0x21e144194798d4b6a8ee8159e94f37d0112f2551d3458bab10e4e6d96739b03c:40561684257120785659897753418153767483654462595241077226177182970623516121885:BUY",
+    "time": 1797933385882,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will US gas hit $3.40 (High) in December?",
+    "slug": "will-gas-hit-3pt40-high-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "40561684257120785659897753418153767483654462595241077226177182970623516121885",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x21e144194798d4b6a8ee8159e94f37d0112f2551d3458bab10e4e6d96739b03c",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
