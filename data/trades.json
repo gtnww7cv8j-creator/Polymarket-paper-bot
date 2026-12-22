@@ -2459,24 +2459,6 @@
     "reason": "trader bet $19 vs usual $11 (1.8x)"
   },
   {
-    "id": "0xa2efb538e5d92e321cceef2f252c07173e5821afd75c009a235ad12ada69551a:1969623005279729400581896148583919051894980121656781022283005896564300796306:BUY",
-    "time": 1797896975190,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 5 Jensen Huang affairs be reported by December 31?",
-    "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
-    "outcome": "No",
-    "asset": "1969623005279729400581896148583919051894980121656781022283005896564300796306",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa2efb538e5d92e321cceef2f252c07173e5821afd75c009a235ad12ada69551a",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xfa0239b5c208e7c6799e7b5d923cdf97c279b051237eae960c60457e985c3c96:480786974773646213943500184542572554708062557018380179874845423214996226049:BUY",
     "time": 1797897007712,
     "status": "SKIPPED",
@@ -8034,5 +8016,23 @@
     "pnl": null,
     "sourceTx": "0x3136c00f6262282a95a51ba0c80064eca9772f55cfe6eb0377b747b9bc9a9af7",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb9473a90ab11dbce861c1214a9c31ce2f745a39db648903df83ac83143611ae9:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
+    "time": 1797899807445,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Patriots vs. Chiefs",
+    "slug": "nfl-ne-kc-2026-12-22",
+    "outcome": "Chiefs",
+    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb9473a90ab11dbce861c1214a9c31ce2f745a39db648903df83ac83143611ae9",
+    "reason": "too small: would be $2.40, minimum is $5"
   }
 ]
