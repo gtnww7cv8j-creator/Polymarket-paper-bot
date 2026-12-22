@@ -4151,24 +4151,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xc0c2177d9c3058ae88f8da4426b6509355e3dfd706b0a4c40bb3d50671477028:1019750656572130285480096021151935421496887135333220645982115116892167340289:BUY",
-    "time": 1797952695687,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 10m and 14m?",
-    "slug": "will-the-angry-birds-movie-3-5-day-opening-weekend-box-office-be-between-10m-and-14m",
-    "outcome": "No",
-    "asset": "1019750656572130285480096021151935421496887135333220645982115116892167340289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc0c2177d9c3058ae88f8da4426b6509355e3dfd706b0a4c40bb3d50671477028",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x3d11cac74a2ef3df7a70a83966cf93792141273d40dbe336c5f98ca0cd00b3a1:782067703235303775300052807929520965002058930669159438508595531039142576128:SELL",
     "time": 1797952696516,
     "status": "SKIPPED",
@@ -9670,5 +9652,23 @@
     "pnl": null,
     "sourceTx": "0x32dc346ed5e1ac90f00bc060167a0cd27dad2be5d10baea11118f2cc3c0c8571",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x7849c6af533f91f3dae4bee08f5c94aef7bbcc64bdae188640eb30bb2e292f54:96922135508627982531640272433530153669186986156718570496721846418704922055157:BUY",
+    "time": 1797957655124,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" score at least 50 on the Rotten Tomatoes Tomatometer?",
+    "slug": "will-jumanji-open-world-score-at-least-50-on-the-rotten-tomatoes-tomatometer-20261228",
+    "outcome": "Yes",
+    "asset": "96922135508627982531640272433530153669186986156718570496721846418704922055157",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7849c6af533f91f3dae4bee08f5c94aef7bbcc64bdae188640eb30bb2e292f54",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
