@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x78011780dac7963200958cd8fbd5aa6269e6d6ea2e61e03973463508f0fd7773:515189869863131481280546621072597614063075869059649675180599449841458741248:SELL",
-    "time": 1797971152702,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 22, 3:25PM-3:30PM ET",
-    "slug": "btc-updown-5m-1797971100",
-    "outcome": "Up",
-    "asset": "515189869863131481280546621072597614063075869059649675180599449841458741248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x78011780dac7963200958cd8fbd5aa6269e6d6ea2e61e03973463508f0fd7773",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9247fb00d2c1b8659fd9290042c7591cf67e794be8978339f93f22e5a6f0e5cd:515189869863131481280546621072597614063075869059649675180599449841458741248:SELL",
     "time": 1797971153719,
     "status": "SKIPPED",
@@ -9844,5 +9826,23 @@
     "pnl": null,
     "sourceTx": "0x8d135e0ac7592c9a307e6120501e1dc773f48d99130cb7bde7c044493e46b1dd",
     "reason": "too small: would be $1.28, minimum is $5"
+  },
+  {
+    "id": "0x57c72dd6b4d6a5c631b68d00e067848a1c4e75fe2d9094dcda66e7cda8a457c4:86898259308091719491113439459802582219012500976549031861986824875598790380810:BUY",
+    "time": 1797974931814,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA resume China AI chip shipments by December 31, 2027?",
+    "slug": "nvidia-resumes-china-ai-chip-shipments-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "86898259308091719491113439459802582219012500976549031861986824875598790380810",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x57c72dd6b4d6a5c631b68d00e067848a1c4e75fe2d9094dcda66e7cda8a457c4",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
