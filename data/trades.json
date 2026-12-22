@@ -4377,24 +4377,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x71c25d43b205fcb01e28c34c6026c7fd40e4cdc2fb2a20de2f611adc3c567d46:46508465619230760395335700566651654313096644633443986702289522319972488765637:BUY",
-    "time": 1797967940949,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut in the top 10 of the Text Arena leaderboard by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-in-the-top-10-of-the-text-arena-leaderboard-by-june-30-2027",
-    "outcome": "No",
-    "asset": "46508465619230760395335700566651654313096644633443986702289522319972488765637",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x71c25d43b205fcb01e28c34c6026c7fd40e4cdc2fb2a20de2f611adc3c567d46",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xa6a88a876d694918d8f766587734727a1fe13abc83a63f77ce3efb01238f309e:594110946462171627108116376609267237541536282117445722542734065179968929793:BUY",
     "time": 1797967977772,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xe16f5de9d12513758e1cc6c8bf2cc6b8222755309f68398cb0a6ec10dcc1bc04",
     "reason": "not enough cash ($1.24) for $5.61"
+  },
+  {
+    "id": "0x45852999ae00d11cbb8ee2ad7566271f64ca71b6e4d5607e0b7f3c81e688a33f:914756202548700290418290781750771274552205414534799491757620010436916151297:BUY",
+    "time": 1797970482384,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-18-december-25-2026-80-99",
+    "outcome": "No",
+    "asset": "914756202548700290418290781750771274552205414534799491757620010436916151297",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x45852999ae00d11cbb8ee2ad7566271f64ca71b6e4d5607e0b7f3c81e688a33f",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
