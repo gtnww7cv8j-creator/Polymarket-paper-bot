@@ -33,6 +33,13 @@ export async function findUsEvent(intlEventSlug: string, title: string, startIso
   const hit = eventCache.get(intlEventSlug);
   if (hit && Date.now() - hit.at < 10 * 60_000) return hit.ev;
   let ev: UsEvent | null = (await usGet(`/events/slug/${intlEventSlug}`))?.event ?? null;
+  // US sometimes dates a game a day earlier/later (local vs UTC date).
+  const dm = intlEventSlug.match(/^(.*)-(\d{4}-\d{2}-\d{2})$/);
+  for (const shift of [-1, 1]) {
+    if (ev || !dm) break;
+    const d = new Date(Date.parse(dm[2] + "T12:00:00Z") + shift * 864e5).toISOString().slice(0, 10);
+    ev = (await usGet(`/events/slug/${dm[1]}-${d}`))?.event ?? null;
+  }
   if (!ev && title) {
     const league = intlEventSlug.split("-")[0];
     const start = startIso ? Date.parse(startIso) : NaN;

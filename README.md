@@ -21,6 +21,14 @@ https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one
 - Skips trades older than 10 minutes when first seen, and outcomes priced below 2¢ or above 98¢.
 - Skips a buy when the asking price is more than 3% above what the trader paid (MAX_SLIPPAGE_UP_PCT), more than 10% below it (MAX_SLIPPAGE_PCT), or when no one is selling.
 - Optional budget (BUDGET_USD, off by default; set only on Michael's word): max total paid into open bets; buys that would exceed it are skipped.
+## Polymarket US mode (on by default since Dec 22, 2026)
+Copies only bets that **Polymarket US** also offers (same game, same kind of bet, same line), and simulates them
+there: buys at its asking price, sells at its bid, marks open bets at what they could be sold for, and takes its
+API taker fee out of every buy and sell (0.0695 x contracts x price x (1 - price), with the 70% rebate only until
+Dec 31, 2026). Settles from Polymarket US. Sports only for now (winner, full-game spread, full-game total); esports
+maps, weather, crypto and politics are skipped as "not offered on Polymarket US". Turn off with `US_ONLY=0`.
+Bets opened before the switch keep using international prices until they settle.
+
 - **Live trading is not wired up.** `MODE=live` refuses to run.
 
 ## Running on GitHub (Mac can be off)
