@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 02:54:54 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 02:55:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $199.92 | **$34.92** | $34.53 | -$10.27 | 13 | 22 / 17 |
+| $199.41 | **$34.41** | $34.53 | -$10.27 | 13 | 22 / 17 |
 
 ## Open bets
 
@@ -13,8 +13,8 @@ _Updated Tue, 22 Dec 2026 02:54:54 GMT · paper money only_
 | 76ers vs. Hornets | Hornets | $40.78 | $87.66 | VirIntrepidus |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $14.77 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.01 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.00 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.97 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.59 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.86 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.62 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.66 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
