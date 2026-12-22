@@ -3709,24 +3709,6 @@
     "reason": "trader bet $8 vs usual $4 (1.9x)"
   },
   {
-    "id": "0x88083e3d7eb1951887e80ac7020e07dca93248f65d8f1bcc808f8908754a1055:766901527597882067888661556951657048662514760420232059819734419327103795200:BUY",
-    "time": 1797933422645,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Bitcoin dip to $44,000 on December 22?",
-    "slug": "will-bitcoin-dip-to-44k-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "766901527597882067888661556951657048662514760420232059819734419327103795200",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x88083e3d7eb1951887e80ac7020e07dca93248f65d8f1bcc808f8908754a1055",
-    "reason": "overlaps a bet we hold: Will Bitcoin reach $46,000 on December 22? (No)"
-  },
-  {
     "id": "0x20e43323aeaec09283b8d5fa74c75495a3bb3efa528996b7f1043c12f9039c76:21426319125470979432994739233353557225760759492351164390663081573766593929211:BUY",
     "time": 1797933456799,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0xd0b65b375bd9a22313b1fa6734af777b0bc564b5a41f317309d72d8ba7a9b451",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6fa62e6d29f5a5f89984ddf5e9248ae6b4e733956075be974eb3a919bc30c618:887229412861208846728919760692303881691970966826767997184193111935477088256:BUY",
+    "time": 1797937038305,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner",
+    "slug": "dota2-yes-spirit1-2026-12-22-game1",
+    "outcome": "Yellow Submarine",
+    "asset": "887229412861208846728919760692303881691970966826767997184193111935477088256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6fa62e6d29f5a5f89984ddf5e9248ae6b4e733956075be974eb3a919bc30c618",
+    "reason": "not enough cash ($2.82) for $8.86"
   }
 ]
