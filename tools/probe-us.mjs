@@ -11,7 +11,7 @@ const s = JSON.parse(readFileSync("data/state.json", "utf8"));
 const conds = [...new Set(Object.values(s.positions).map((p) => p.conditionId))].slice(0, 12);
 out.ours = [];
 for (const c of conds) {
-  const g = await get(`https://gamma-api.polymarket.com/markets?condition_ids=${c}&closed=true`);
+  let g = await get(`https://gamma-api.polymarket.com/markets?condition_ids=${c}`); if (!g.body?.length) g = await get(`https://gamma-api.polymarket.com/markets?condition_ids=${c}&closed=true`);
   const m = Array.isArray(g.body) ? g.body[0] : null;
   if (!m) { out.ours.push({ c, g }); continue; }
   const pick = Object.values(s.positions).find((p) => p.conditionId === c);
