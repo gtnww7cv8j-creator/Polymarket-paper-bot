@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 01:30:24 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 01:31:26 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $170.28 | **$5.28** | $2.80 | -$7.02 | 16 | 21 / 15 |
+| $165.11 | **$0.11** | $2.80 | -$7.02 | 16 | 21 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| 76ers vs. Hornets | Hornets | $40.78 | $58.32 | VirIntrepidus |
-| Spread: Magic (-11.5) | Kings | $16.34 | $4.89 | VirIntrepidus |
-| Spread: Magic (-11.5) | Magic | $16.34 | $27.13 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| 76ers vs. Hornets | Hornets | $40.78 | $53.06 | VirIntrepidus |
+| Spread: Magic (-11.5) | Kings | $16.34 | $5.22 | VirIntrepidus |
+| Spread: Magic (-11.5) | Magic | $16.34 | $26.81 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $14.00 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $8.04 | 0xe4a57385 |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.39 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $6.06 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.75 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.11 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.40 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.47 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.18 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.03 | xtxpleasecallme |
