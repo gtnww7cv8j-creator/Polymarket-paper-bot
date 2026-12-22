@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x7aa85264e8e827784a140d85100415e5566d8efaffbd8e93cc7276130b0fdc50:849365201970430687771849763921072018116711510277181705283163846888470347776:BUY",
-    "time": 1797921698970,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Ethereum dip to $1,400 December 21-27?",
-    "slug": "will-ethereum-dip-to-1400-december-21-27-2026",
-    "outcome": "Yes",
-    "asset": "849365201970430687771849763921072018116711510277181705283163846888470347776",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7aa85264e8e827784a140d85100415e5566d8efaffbd8e93cc7276130b0fdc50",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x6c44589cff83ab3394460356b917cb3af60829e85e98a359af2b45f4ffb327ba:569562947153795578057510828229467141708399470328171020799179782966776692737:BUY",
     "time": 1797921698976,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0xebb6451427c28e45d88b7b801809c8fd22d8d9c98104243f38a77601402ec84c",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x42e945cdd82a173f8e5b90965a1258b00711f96778e3ad4a21abd345603e2682:12313697152003878560906547014080252103698305574713028882684973037852010428762:BUY",
+    "time": 1797926083032,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Variational FDV above $1B one day after launch?",
+    "slug": "variational-fdv-above-1b-one-day-after-launch-636-229-681",
+    "outcome": "No",
+    "asset": "12313697152003878560906547014080252103698305574713028882684973037852010428762",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x42e945cdd82a173f8e5b90965a1258b00711f96778e3ad4a21abd345603e2682",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
