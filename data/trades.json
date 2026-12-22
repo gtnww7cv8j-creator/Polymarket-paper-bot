@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x853657b7267565a039200936292f956305534ef455fbcb140f454de8c13d8df7:706425448245077085129065409825821281335657027679105192832609687890112282624:BUY",
-    "time": 1797969402578,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Inter Milano vs. Lazio Rome: O/U 3.5",
-    "slug": "isc-int-laz-2026-12-22-total-3pt5",
-    "outcome": "Over",
-    "asset": "706425448245077085129065409825821281335657027679105192832609687890112282624",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x853657b7267565a039200936292f956305534ef455fbcb140f454de8c13d8df7",
-    "reason": "not enough cash ($1.24) for $25"
-  },
-  {
     "id": "0xdcda7330ed41d0fc5ba5e649a369fbf3280e4b81ec7edeb10d3924803a770447:740858297903816442995859354883049569517416786338143639176784592971153539073:BUY",
     "time": 1797969402713,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x56395d7901fb21cbc2cebd66b0d0cab58fb3bdad4e535b5acb5661177fed2d0b",
     "reason": "not enough cash ($1.24) for $24.59"
+  },
+  {
+    "id": "0xe820ef66d9f6711ec83c45423cb066dfbea2427d20ecb6e7d71d0d4478312954:582618672317009614091897053932053329640373659247912905490484581417904766977:BUY",
+    "time": 1797972381641,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Portland Pilots vs. Long Beach State Beach: O/U 147.5",
+    "slug": "cbb-port-lbst-2026-12-22-total-147pt5",
+    "outcome": "Under",
+    "asset": "582618672317009614091897053932053329640373659247912905490484581417904766977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe820ef66d9f6711ec83c45423cb066dfbea2427d20ecb6e7d71d0d4478312954",
+    "reason": "too small: would be $1.05, minimum is $5"
   }
 ]
