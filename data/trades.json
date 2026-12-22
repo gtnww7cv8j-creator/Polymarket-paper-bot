@@ -4011,24 +4011,6 @@
     "reason": "trader bet $12 vs usual $9 (1.3x)"
   },
   {
-    "id": "0x9b6a3c6d5ada3e212dfb15e41c73eafbfef934130bd953bd4fa06af18da2dd16:772058535662852058593853415665272557963750063100831819839380070817966587905:BUY",
-    "time": 1797947804945,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "La Salle Explorers vs. BYU Cougars: O/U 160.5",
-    "slug": "cbb-lasal-byu-2026-12-22-total-160pt5",
-    "outcome": "Under",
-    "asset": "772058535662852058593853415665272557963750063100831819839380070817966587905",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9b6a3c6d5ada3e212dfb15e41c73eafbfef934130bd953bd4fa06af18da2dd16",
-    "reason": "too small: would be $3.60, minimum is $5"
-  },
-  {
     "id": "0xdc8172f25100ca427c7c848b00e5e3877896b4027a7538e68be8ad8a05e15f0c:611636023587937205432711533235403930143150055864408073937177041835432869888:SELL",
     "time": 1797947805904,
     "status": "SKIPPED",
@@ -9549,5 +9531,23 @@
     "pnl": null,
     "sourceTx": "0x0f246279c6cd540e392af1e40055299349ad288465b5a47ad27fe1232d1506d4",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x6902653f37ffecd772f34307577b3f0595084f052a2e0f937a569117682d7453:1287979914280469407730334786671796565668196497830255983203530326234867171841:BUY",
+    "time": 1797952620591,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the January meeting?",
+    "slug": "will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest-rate-at-the-january-2027-meeting",
+    "outcome": "No",
+    "asset": "1287979914280469407730334786671796565668196497830255983203530326234867171841",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6902653f37ffecd772f34307577b3f0595084f052a2e0f937a569117682d7453",
+    "reason": "settles 2027-01-29, more than 2 days out"
   }
 ]
