@@ -3709,24 +3709,6 @@
     "reason": "trader bet $8 vs usual $4 (1.9x)"
   },
   {
-    "id": "0x019d787400861f46df658eb7785b4435479c6fa53bac43f02c83e4793f9fdf53:880835227710027326872788819427204757283143901647705569686565859508810153985:BUY",
-    "time": 1797933562730,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Bitcoin dip to $41,000 on December 22?",
-    "slug": "will-bitcoin-dip-to-41k-on-december-22-2026",
-    "outcome": "No",
-    "asset": "880835227710027326872788819427204757283143901647705569686565859508810153985",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x019d787400861f46df658eb7785b4435479c6fa53bac43f02c83e4793f9fdf53",
-    "reason": "price 0.983 outside 0.02-0.98"
-  },
-  {
     "id": "0xb6172f00171f89728f8c5892dc92d43bbeb6ef71d2d8c9095d8a7df86690b27e:64878024075602183699156662219369658987528318242892742621033559221343264826784:BUY",
     "time": 1797933631500,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0xb7236f48975b1b22f306e4dd6ffef73199e564ba814c44328f9865121e06c4a4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x25ca462986d8447552df773cf25991c75e2f11e3eec6ed1d3cd7ecddf7dd385f:21662037694052893464293959482122754521461091557277428399190784125074340202768:BUY",
+    "time": 1797937287910,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kenneth Walker III have 1,324.5+ rushing yards in the 2026-27 NFL regular season?",
+    "slug": "kenneth-walker-iii-1324pt5-rushing-yards-2026-27",
+    "outcome": "No",
+    "asset": "21662037694052893464293959482122754521461091557277428399190784125074340202768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x25ca462986d8447552df773cf25991c75e2f11e3eec6ed1d3cd7ecddf7dd385f",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
