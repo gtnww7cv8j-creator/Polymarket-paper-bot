@@ -4360,24 +4360,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x1d5a4b61f6a9e79d7a46592098a38d6cd95a91b8ac46178abe221d953a25f731:1072924933503658003874343925725682488527906809189862711710790394365234642945:BUY",
-    "time": 1797965350913,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Lu Shiow-yen win the KMT nomination to contest the 2028 Taiwanese presidential election?",
-    "slug": "will-lu-shiow-yen-win-the-kmt-nomination-to-contest-the-2028-taiwanese-presidential-election",
-    "outcome": "No",
-    "asset": "1072924933503658003874343925725682488527906809189862711710790394365234642945",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1d5a4b61f6a9e79d7a46592098a38d6cd95a91b8ac46178abe221d953a25f731",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xdb66879ec763270bfe938049ffd14ff4a600b9becfd67d77230e9d47c43c2a9e:806822288205512405080225454605719846157370988895002101940128346160580526081:BUY",
     "time": 1797965351077,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xa7bd8ffe117d91fe23f903176965eed2df6766370ccea6ddf7ca1a7850b142e1",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x88dde74b1faad943866de6be6b8dbde3c02304036af2cc2bb466f8bf36da7e74:685872648918069441493689263163369095024223786717210833538591948638301192193:BUY",
+    "time": 1797969142180,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Team Solo vs Team Aunkere (BO3) - BetBoom Streamers Battle Playoffs",
+    "slug": "cs2-solo-aunk-2026-12-22",
+    "outcome": "Team Aunkere",
+    "asset": "685872648918069441493689263163369095024223786717210833538591948638301192193",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88dde74b1faad943866de6be6b8dbde3c02304036af2cc2bb466f8bf36da7e74",
+    "reason": "too small: would be $2.48, minimum is $5"
   }
 ]
