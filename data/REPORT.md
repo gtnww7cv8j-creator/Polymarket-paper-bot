@@ -1,36 +1,38 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:18:36 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:19:38 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $199.44 | **$34.44** | $5.66 | $24.98 | 16 | 23 / 18 |
+| $203.40 | **$38.40** | $0.20 | $24.98 | 17 | 23 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $44.16 | surfandturf |
+| Pacers vs. Lakers | Lakers | $39.77 | $46.23 | surfandturf |
 | Bulls vs. Heat | Heat | $28.61 | $44.68 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $19.43 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $19.64 | Multicoloured-Serf |
 | Bulls vs. Heat | Bulls | $19.53 | $0.04 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $16.12 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.39 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.85 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.54 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $6.51 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $17.47 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.51 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.75 | VirIntrepidus |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.53 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $6.87 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.52 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.84 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.79 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.25 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.20 | xtxpleasecallme |
 | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.04 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 03:19 | BUY | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 |  | trader bet $12 vs usual $11 (1.1x) |
 | 12-22 03:13 | SETTLED | St. Louis Blues vs. Florida Panthers | Florida Panthers | $0.00 | -$11.67 | market resolved: lost |
 | 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.06 |  | trader bet $139 vs usual $86 (1.6x) |
 | 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.13 |  | trader bet $141 vs usual $86 (1.6x) |
@@ -69,5 +71,4 @@ _Updated Tue, 22 Dec 2026 03:18:36 GMT · paper money only_
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.04 | $0.01 | sold 8% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.02 | $0.01 | sold 5% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 5% (mirrors trader) |
-| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
