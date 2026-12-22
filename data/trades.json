@@ -2883,24 +2883,6 @@
     "reason": "trader bet $139 vs usual $86 (1.6x)"
   },
   {
-    "id": "0x3f1d48d01807ae6fdb3182c957d9cea13f918b1814b02ef99c5d92ab9bdd5cff:57493500131501699030351222823601024876445458792949863573851775201701016493302:BUY",
-    "time": 1797908647882,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will AI-chip export licensing become law this year?",
-    "slug": "will-ai-chip-export-licensing-become-law-this-year",
-    "outcome": "Yes",
-    "asset": "57493500131501699030351222823601024876445458792949863573851775201701016493302",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3f1d48d01807ae6fdb3182c957d9cea13f918b1814b02ef99c5d92ab9bdd5cff",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc1332133d3aa60379096d8530736d0ed5bf572fa3e0f069d56c519514a2672d0:849365201970430687771849763921072018116711510277181705283163846888470347777:BUY",
     "time": 1797908648533,
     "status": "SKIPPED",
@@ -8350,5 +8332,41 @@
     "pnl": null,
     "sourceTx": "0x8947aa561b05f5c75f6cc555c751df8a2491a065af275cbd3fcdc0e84db31423",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0x5582ca08ba0cd9b839bf000ee4ecc2c507730109d22769b0bb65dc569e2ffbea:1059479438603677077894230125683543887045583014377858360844577619011824524544:BUY",
+    "time": 1797910801186,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5582ca08ba0cd9b839bf000ee4ecc2c507730109d22769b0bb65dc569e2ffbea",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x83144742b5b17a329095bbfca5b6a2acd29d0573855f64dd66178206fff56a86:756707154807763427034401117878283897863532575451336871244158490195485786113:BUY",
+    "time": 1797910801522,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Nuggets vs. Clippers: O/U 231.5",
+    "slug": "nba-den-lac-2026-12-21-total-231pt5",
+    "outcome": "Under",
+    "asset": "756707154807763427034401117878283897863532575451336871244158490195485786113",
+    "price": 0.505,
+    "shares": 43.2475,
+    "usd": 21.84,
+    "pnl": null,
+    "sourceTx": "0x83144742b5b17a329095bbfca5b6a2acd29d0573855f64dd66178206fff56a86",
+    "reason": "trader bet $3007 vs usual $56 (53.3x)"
   }
 ]
