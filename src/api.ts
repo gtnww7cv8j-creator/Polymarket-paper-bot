@@ -64,15 +64,16 @@ export async function getMidpoint(asset: string): Promise<number | null> {
   } catch { return null; }
 }
 
-const metaCache = new Map<string, { end: number | null; game: string }>();
+type Meta = { end: number | null; game: string; kind: string };
+const metaCache = new Map<string, Meta>();
 // When the market settles (ms since epoch) and which game/event it belongs to. The spread, total
 // and winner markets of one game share the same event, so caps can be applied per game.
-export async function getMarketMeta(conditionId: string): Promise<{ end: number | null; game: string }> {
+export async function getMarketMeta(conditionId: string): Promise<Meta> {
   if (!metaCache.has(conditionId)) {
     const m = rows(await getJson(`${config.gammaApi}/markets?condition_ids=${conditionId}`))[0]
       ?? rows(await getJson(`${config.gammaApi}/markets?condition_ids=${conditionId}&closed=true`))[0];
     const ev = (m?.events ?? [])[0];
-    metaCache.set(conditionId, { end: m?.endDate ? Date.parse(m.endDate) : null, game: String(ev?.slug ?? ev?.id ?? conditionId) });
+    metaCache.set(conditionId, { end: m?.endDate ? Date.parse(m.endDate) : null, game: String(ev?.slug ?? ev?.id ?? conditionId), kind: String(m?.sportsMarketType ?? "") });
   }
   return metaCache.get(conditionId)!;
 }

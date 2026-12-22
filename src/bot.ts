@@ -40,13 +40,12 @@ function stakeFor(s: State, t: Trade, typicalUsd: number): { usd: number; note: 
 }
 
 // Crypto price markets (Bitcoin/Ethereum above/below/up-or-down etc.).
-const CRYPTO_RE = /\b(bitcoin|btc|ethereum|ether|eth|solana|xrp|ripple|dogecoin|doge|cardano|litecoin|bnb|hyperliquid|crypto|memecoin|stablecoin)\b|\bSOL\b/i;
-export const isCrypto = (title: string, game = "") => CRYPTO_RE.test(title) || /bitcoin|ethereum|solana|xrp|crypto|\bbtc\b|\beth\b/.test(game.replace(/-/g, " "));
+import { isCrypto, coinOf, questionOf } from "./rules.ts";
 
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
-  const { end, game } = await getMarketMeta(t.conditionId);
+  const { end, game, kind } = await getMarketMeta(t.conditionId);
   if (!end || end - Date.now() > config.maxDaysToSettle * 864e5)
     return appendTrade(entry(t, who, { reason: end ? `settles ${new Date(end).toISOString().slice(0, 10)}, more than ${config.maxDaysToSettle} days out` : "no settle date" }));
   if (t.price < config.minPrice || t.price > config.maxPrice)
@@ -54,12 +53,27 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   // Never hold both sides of the same bet (happens when two copied traders disagree).
   const other = Object.values(s.positions).find((p) => p.conditionId === t.conditionId && p.asset !== t.asset && p.shares > 0);
   if (other) return appendTrade(entry(t, who, { reason: `we already hold the other side (${other.outcome})` }));
+  // Fill in what we know about open bets (older positions were saved without it).
+  for (const p of Object.values(s.positions)) {
+    if (p.question === undefined) {
+      const m = await getMarketMeta(p.conditionId).catch(() => ({ game: p.conditionId, kind: "" }));
+      p.game = m.game; p.question = questionOf(m.game, m.kind);
+    }
+    if (p.crypto === undefined) p.crypto = isCrypto(p.title, p.game ?? "");
+    if (p.crypto && !p.coin) p.coin = coinOf(p.title, p.game ?? "");
+  }
+  const question = questionOf(game, kind);
+  // No overlapping bets: if we hold any line/range of this same question, skip the others (either side).
+  const overlap = Object.values(s.positions).find((p) => p.question === question && p.conditionId !== t.conditionId);
+  if (overlap) return appendTrade(entry(t, who, { reason: `overlaps a bet we hold: ${overlap.title} (${overlap.outcome})` }));
   const crypto = isCrypto(t.title, game);
+  const coin = crypto ? coinOf(t.title, game) : undefined;
   if (crypto) {
-    for (const p of Object.values(s.positions)) if (p.crypto === undefined) p.crypto = isCrypto(p.title, p.game ?? "");
     const openCrypto = Object.values(s.positions).filter((p) => p.crypto);
-    const holding = openCrypto.some((p) => p.conditionId === t.conditionId);
-    if (openCrypto.length > config.cryptoMaxOpen || (!holding && openCrypto.length >= config.cryptoMaxOpen))
+    // One bet per coin, no adds: crypto markets on one coin all ride on the same price.
+    const sameCoin = openCrypto.find((p) => p.coin === coin);
+    if (sameCoin) return appendTrade(entry(t, who, { reason: `already have a ${coin} bet open (${sameCoin.title}); one per coin, no adds` }));
+    if (openCrypto.length >= config.cryptoMaxOpen)
       return appendTrade(entry(t, who, { reason: `crypto limit: ${openCrypto.length} crypto bets already open (max ${config.cryptoMaxOpen})` }));
   }
   const minStake = crypto ? config.cryptoMinStakeUsd : config.minStakeUsd;
@@ -85,7 +99,7 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
-    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto };
+    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin };
   pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + stake); pos.lastPrice = price;
   s.positions[t.asset] = pos;
   s.cash = r4(s.cash - stake);
