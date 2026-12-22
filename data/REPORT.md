@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 18:58:07 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 18:59:09 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $243.52 | **$78.52** | $1.24 | $114.85 | 26 | 32 / 27 / 9 |
+| $241.48 | **$76.48** | $1.24 | $114.85 | 26 | 32 / 27 / 9 |
 
 ## Open bets
 
@@ -17,23 +17,23 @@ _Updated Tue, 22 Dec 2026 18:58:07 GMT · paper money only_
 | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $17.23 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.14 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $15.32 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $4.77 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.74 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.07 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $4.20 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.29 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.53 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $5.54 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $5.78 | xtxpleasecallme |
 | Dota 2: gpk Team vs Stray Team - Game 2 Winner | gpk Team | $8.33 | $0.01 | xtxpleasecallme |
-| Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 | $7.11 | xtxpleasecallme |
+| Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 | $6.87 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $6.70 | xtxpleasecallme |
 | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $0.01 | xtxpleasecallme |
-| Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $5.63 | xtxpleasecallme |
+| Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $5.59 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.82 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.85 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $4.82 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $8.01 | 0xa1637e68 |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $5.35 | xtxpleasecallme |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $7.77 | 0xa1637e68 |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.21 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.00 | xtxpleasecallme |
 
