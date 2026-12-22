@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:38:12 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:39:13 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $213.07 | **$48.07** | $44.90 | $21.54 | 15 | 24 / 19 |
+| $216.67 | **$51.67** | $44.90 | $21.54 | 15 | 24 / 19 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $46.23 | surfandturf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $26.33 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $17.66 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $11.45 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $6.50 | VirIntrepidus |
+| Pacers vs. Lakers | Lakers | $39.77 | $46.74 | surfandturf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $27.20 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $17.86 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.98 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $6.72 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.67 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $9.13 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $9.20 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.20 | cornboy |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.33 | cornboy |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.89 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
