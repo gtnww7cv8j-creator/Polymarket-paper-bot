@@ -4360,24 +4360,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4a82abfdda639adc91e09ae57ba25ab0a472edcc000890b14280012ad96788c8:526914845773166218393410306948998922992939051443190553082316243642209009665:SELL",
-    "time": 1797964749046,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 22, 1:35PM-1:40PM ET",
-    "slug": "btc-updown-5m-1797964500",
-    "outcome": "Down",
-    "asset": "526914845773166218393410306948998922992939051443190553082316243642209009665",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a82abfdda639adc91e09ae57ba25ab0a472edcc000890b14280012ad96788c8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x651ae5c8eb742d7beeb22894d1d069245ea46c202f626efcb0ddf4c0ac3991e8:526914845773166218393410306948998922992939051443190553082316243642209009665:SELL",
     "time": 1797964749051,
     "status": "SKIPPED",
@@ -9775,5 +9757,23 @@
     "pnl": null,
     "sourceTx": "0xd8488c5aecd2731128acc5a1383b2c2c82d45d7c24e0bc69c7144bb906b8a044",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf464d8b881ba35cefce1289cfd6ee9ac10ef474662a29fd1beb2a1f80e411d1d:43934248973965697342378690128908227355006175805379667483939884641000974120016:BUY",
+    "time": 1797968464679,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ella Langley win Best New Artist at the 69th Annual GRAMMY Awards?",
+    "slug": "will-ella-langley-win-best-new-artist-at-the-69th-annual-grammy-awards-20260805190947840",
+    "outcome": "No",
+    "asset": "43934248973965697342378690128908227355006175805379667483939884641000974120016",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf464d8b881ba35cefce1289cfd6ee9ac10ef474662a29fd1beb2a1f80e411d1d",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
