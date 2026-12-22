@@ -2653,24 +2653,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x219c43a954d50ababbed94e8bb4058e859b1a792fd04194cd3b21e10514c3857:979220163182478889591402274105895001490712224637486378324257589050803749376:BUY",
-    "time": 1797900958557,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Raphael Warnock win the Democratic nomination but lose the 2028 election?",
-    "slug": "will-raphael-warnock-win-the-democratic-nomination-but-lose-the-2028-election",
-    "outcome": "Yes",
-    "asset": "979220163182478889591402274105895001490712224637486378324257589050803749376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x219c43a954d50ababbed94e8bb4058e859b1a792fd04194cd3b21e10514c3857",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x115a900013d9faab03b9a40eb1c14a836a65201280793922c36e5404b054d6b9:825041731333956682985217933265133435397085192355010434076789799160425480193:BUY",
     "time": 1797900993484,
     "status": "SKIPPED",
@@ -8051,5 +8033,23 @@
     "pnl": null,
     "sourceTx": "0xc25691858c6b68dc7255e2f5703e6e1142852c6a0aecba38e36ae619c865267e",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x1f5410b05f31d9f4bd5dca28e18506399be3fd1ff04e7f3ea8ad7105694f631d:2201874555023080118967707877208408544088545072872195060464454476381980474369:BUY",
+    "time": 1797903911799,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Children of Blood and Bone\" score 60 or higher on the Rotten Tomatoes Tomatometer?",
+    "slug": "children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-60",
+    "outcome": "No",
+    "asset": "2201874555023080118967707877208408544088545072872195060464454476381980474369",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1f5410b05f31d9f4bd5dca28e18506399be3fd1ff04e7f3ea8ad7105694f631d",
+    "reason": "settles 2027-01-18, more than 2 days out"
   }
 ]
