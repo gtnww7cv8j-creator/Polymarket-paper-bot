@@ -3529,24 +3529,6 @@
     "reason": "trader bet $12 vs usual $9 (1.4x)"
   },
   {
-    "id": "0x93773bb4ff4065ae01488f7fa36bc9ca200138fa8105555b259e76a45209ea29:110617986209777139012190218037276559157850104321630100303547582857602155746778:BUY",
-    "time": 1797930427811,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
-    "slug": "will-sheikh-hasina-return-to-bangladesh-by-march-31",
-    "outcome": "Yes",
-    "asset": "110617986209777139012190218037276559157850104321630100303547582857602155746778",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x93773bb4ff4065ae01488f7fa36bc9ca200138fa8105555b259e76a45209ea29",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x4743502029464940c717929460a730f815af68d360b859157ab09bb5dc74a571:671915739620904232588466690312242327305057722976760528693492280440137973761:SELL",
     "time": 1797930429007,
     "status": "SKIPPED",
@@ -9143,5 +9125,23 @@
     "pnl": null,
     "sourceTx": "0x36c2464169ffd9b969061b244cb536e8a4bc955f8a7998f82500930cb716ab9c",
     "reason": "trader bet $50 vs usual $3 (15.0x)"
+  },
+  {
+    "id": "0xbea9a54eb4be4b7ba64bfd22d88020e3dfd1e0cadc706d310e1c5a7aa3b8afd1:796583854865055451011483809145603139154716451660077884664933572760727191553:BUY",
+    "time": 1797934266835,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be above $44,000 on December 22?",
+    "slug": "bitcoin-above-44k-on-december-22-2026",
+    "outcome": "No",
+    "asset": "796583854865055451011483809145603139154716451660077884664933572760727191553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbea9a54eb4be4b7ba64bfd22d88020e3dfd1e0cadc706d310e1c5a7aa3b8afd1",
+    "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
   }
 ]
