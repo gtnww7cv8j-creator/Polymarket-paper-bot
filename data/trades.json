@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0xeab66e6bab01cc86052ffb464b1eb07e2842079fcdf255ad5930716fab001816:1128626348231332610480129482638300592490222480977143434517584084805403805184:BUY",
-    "time": 1797929268396,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Ethereum be between $1,500 and $1,600 on December 24?",
-    "slug": "will-the-price-of-ethereum-be-between-1500-1600-on-december-24-2026",
-    "outcome": "Yes",
-    "asset": "1128626348231332610480129482638300592490222480977143434517584084805403805184",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeab66e6bab01cc86052ffb464b1eb07e2842079fcdf255ad5930716fab001816",
-    "reason": "settles 2026-12-24, more than 2 days out"
-  },
-  {
     "id": "0x74092d0527a6d9bae87e48a8a9cec5392caa38b61853f71b9d8b15541b8db8f4:660505739112517127197365574778063112072288919195671926250624806183191445505:BUY",
     "time": 1797929268401,
     "status": "SKIPPED",
@@ -9053,5 +9035,41 @@
     "pnl": null,
     "sourceTx": "0xff965425518b215a2678e0edab94f3e511e340c693ec67ecec29b8fde1623753",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9041e9c400a024d0615ba981fdb8b30792c7621eeb992876ca9063f8e3dcac5a:640343938812387675276420023223795517978227821611300035181453270754724413441:SELL",
+    "time": 1797932864064,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 22, 4:45AM-4:50AM ET",
+    "slug": "btc-updown-5m-1797932700",
+    "outcome": "Down",
+    "asset": "640343938812387675276420023223795517978227821611300035181453270754724413441",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9041e9c400a024d0615ba981fdb8b30792c7621eeb992876ca9063f8e3dcac5a",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x345a6ed551a9db0cdc99cd65d8f147831588e98c14be32e742aae7b4242c3cb2:753569057427934530943066664236632793190097593777421519822469456899189243904:BUY",
+    "time": 1797932897947,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Monaspa vs 4Pirates - Game 2 Winner",
+    "slug": "dota2-mnsp-4p-2026-12-22-game2",
+    "outcome": "Monaspa",
+    "asset": "753569057427934530943066664236632793190097593777421519822469456899189243904",
+    "price": 0.665,
+    "shares": 17.9699,
+    "usd": 11.95,
+    "pnl": null,
+    "sourceTx": "0x345a6ed551a9db0cdc99cd65d8f147831588e98c14be32e742aae7b4242c3cb2",
+    "reason": "trader bet $13 vs usual $5 (2.4x)"
   }
 ]
