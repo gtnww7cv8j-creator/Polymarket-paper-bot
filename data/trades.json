@@ -4343,24 +4343,6 @@
     "reason": "trader paid 0.45 · trader bet $11 vs usual $7 (1.7x)"
   },
   {
-    "id": "0x9575f06da7480fade7df4b5ced59e6bbd54d58f96f9684446c3a3f8cec0c9223:1350181286190391627027045518385124410596711503560655588791103658547195413249:BUY",
-    "time": 1797963806865,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-40-45",
-    "outcome": "No",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195413249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9575f06da7480fade7df4b5ced59e6bbd54d58f96f9684446c3a3f8cec0c9223",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xbfa000ce83f120c6aebb0de3381e5e203a94ff4d0294df7d5f88ceaa63336cad:582618672317009614091897053932053329640373659247912905490484581417904766977:BUY",
     "time": 1797963806874,
     "status": "SKIPPED",
@@ -9775,5 +9757,23 @@
     "pnl": null,
     "sourceTx": "0xe4850c51a54f4062cc4fb681795dc2ef38e34c20d2d98edfc2f95ad9a0414f4a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2ae8bce73c0d17ecad4b5608e78acc9c5f41df881e0ceba566225edde72367d1:469849963816142359827978858225638359671422657540007341515599585619382108160:BUY",
+    "time": 1797967903648,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Team Solo vs Team Aunkere - Map 2 Winner",
+    "slug": "cs2-solo-aunk-2026-12-22-game2",
+    "outcome": "Team Solo",
+    "asset": "469849963816142359827978858225638359671422657540007341515599585619382108160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2ae8bce73c0d17ecad4b5608e78acc9c5f41df881e0ceba566225edde72367d1",
+    "reason": "too small: would be $0.51, minimum is $5"
   }
 ]
