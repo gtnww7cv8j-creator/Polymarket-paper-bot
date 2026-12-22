@@ -3958,24 +3958,6 @@
     "reason": "trader bet $44 vs usual $7 (6.3x)"
   },
   {
-    "id": "0xc484865542a91669eed1c6321edb58083b568372ed8630adcdeb6b3c4e2b88b5:1027426998759950753893163489222528022778560206638128488000316169196109038848:BUY",
-    "time": 1797941428546,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "780-799 votes for Ilse Aigner for President of Germany?",
-    "slug": "780-799-votes-for-ilse-aigner-for-president-of-germany",
-    "outcome": "Yes",
-    "asset": "1027426998759950753893163489222528022778560206638128488000316169196109038848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc484865542a91669eed1c6321edb58083b568372ed8630adcdeb6b3c4e2b88b5",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0x23aff1841d032d0ce29ae01b3083e5670edd5dfb60b7a678b2ecfe02eb36b408:868315522266139831829574809443023440648923314495284160035371940050123096065:BUY",
     "time": 1797941429252,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0x008b949063149574d28b1766fcb34e815576d243d49f7e6c5c977330c0bb2ce4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2f4842613e34937523e1631bfddadad90a17f21219a2984456bbffdfbc768a14:568576357478298936409927831603076901018629686592538646415652371367997734912:BUY",
+    "time": 1797945151316,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Georgia Southern (-6.5)",
+    "slug": "cfb-toledo-gas-2026-12-22-spread-home-6pt5",
+    "outcome": "Georgia Southern",
+    "asset": "568576357478298936409927831603076901018629686592538646415652371367997734912",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2f4842613e34937523e1631bfddadad90a17f21219a2984456bbffdfbc768a14",
+    "reason": "overlaps a bet we hold: Spread: Georgia Southern (-9.5) (Georgia Southern)"
   }
 ]
