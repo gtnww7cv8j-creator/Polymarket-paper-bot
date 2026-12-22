@@ -2,7 +2,7 @@
 // mirrors their trades with a fixed stake, the way the tutorial video does.
 import { config } from "./config.ts";
 import { getMarketMeta, getBestAsk, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
-import { findUsEvent, matchMarket, usQuote, usSettlement, usFee } from "./us.ts";
+import { findUsEvent, matchMarket, matchShipping, usQuote, usSettlement, usFee } from "./us.ts";
 import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
 
 if (config.mode !== "paper") {
@@ -106,9 +106,10 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
     if (held && !held.usSlug) return appendTrade(entry(t, who, { reason: "bet is from before the Polymarket US switch; no adds" }));
     if (held?.usSlug) us = { slug: held.usSlug, long: !!held.usLong };
     else {
-      const ev = await findUsEvent(game, meta.eventTitle, meta.start);
-      if (!ev) return appendTrade(entry(t, who, { reason: "not offered on Polymarket US (no such game there)" }));
-      const pick = matchMarket(ev, { question: meta.question, kind, line: meta.line, outcome: t.outcome, outcomes: meta.outcomes });
+      const ship = await matchShipping(meta.question, t.outcome, end ? new Date(end).toISOString() : undefined);
+      const ev = ship ? null : await findUsEvent(game, meta.eventTitle, meta.start);
+      if (!ship && !ev) return appendTrade(entry(t, who, { reason: "not offered on Polymarket US (no such game there)" }));
+      const pick = ship ?? matchMarket(ev!, { question: meta.question, kind, line: meta.line, outcome: t.outcome, outcomes: meta.outcomes });
       if (typeof pick === "string") return appendTrade(entry(t, who, { reason: `not offered on Polymarket US: ${pick}` }));
       us = pick;
     }

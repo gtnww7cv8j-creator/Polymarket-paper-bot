@@ -67,6 +67,8 @@ export function sameTeam(intl: string, tm?: { name?: string; abbreviation?: stri
 }
 
 const FULL_GAME = (t = "") => !/(first|second|third|fourth|half|quarter|period|inning|_set|map|team_total|player)/.test(t);
+// Intl "1H O/U" / "1st Half Spread" bets match US first-half markets; everything else full game.
+const periodOk = (q: string, t = "") => /\b(1H|1st Half|First Half)\b/i.test(q) ? /first_half/.test(t) && !/team_total|player/.test(t) : FULL_GAME(t);
 
 export type UsPick = { slug: string; long: boolean; label: string };
 export type IntlMarket = { question: string; kind: string; line?: number; outcome: string; outcomes: string[] };
@@ -88,11 +90,22 @@ export function matchMarket(ev: UsEvent, m: IntlMarket, includeClosed = false): 
     const sd = x && sideOf(x, (sd) => sameTeam(m.outcome, sd.team, sd.description));
     return x && sd ? { slug: x.slug, long: !!sd.long, label: `${x.slug} ${sd.description}` } : "no matching winner market on Polymarket US";
   }
+  if (m.kind === "child_moneyline") { // esports "Map 1 Winner" / "Game 2 Winner": US has a Yes/No market for one team
+    const n = m.question.match(/(Map|Game)\s*(\d+)\s*Winner/i);
+    if (!n) return "this kind of esports bet isn't matched to Polymarket US";
+    const x = mk.find((x) => new RegExp(`esports_(map|game)_winner_${n[2]}$`).test(x.sportsMarketType ?? ""));
+    const team = x?.marketSides?.[0]?.team;
+    if (!x || !team) return `no ${n[1]} ${n[2]} winner market on Polymarket US`;
+    const ours = sameTeam(m.outcome, team);
+    const other = m.outcomes.find((o) => o !== m.outcome) ?? "";
+    if (!ours && !sameTeam(other, team)) return `${n[1]} ${n[2]} market on Polymarket US is for a different team`;
+    return { slug: x.slug, long: ours, label: `${x.slug} ${ours ? "Yes" : "No"} (${team.name})` };
+  }
   if (m.kind === "spreads") {
     const fav = m.question.match(/Spread:\s*(.+?)\s*\(([-+]?[\d.]+)\)/i);
     if (!fav) return "could not read the spread";
     const line = Math.abs(Number(fav[2]));
-    for (const x of mk.filter((x) => x.marketType === "spreads" && FULL_GAME(x.sportsMarketType) && Math.abs(Number(x.line)) === line)) {
+    for (const x of mk.filter((x) => x.marketType === "spreads" && periodOk(m.question, x.sportsMarketType) && Math.abs(Number(x.line)) === line)) {
       const favSide = sideOf(x, (sd) => (sd.description ?? "").trim().startsWith("-"));
       if (!favSide || !sameTeam(fav[1], favSide.team)) continue;
       const sd = sideOf(x, (sd) => sameTeam(m.outcome, sd.team));
@@ -101,11 +114,30 @@ export function matchMarket(ev: UsEvent, m: IntlMarket, includeClosed = false): 
     return `no ${fav[1]} ${fav[2]} spread on Polymarket US`;
   }
   if (m.kind === "totals") {
-    const x = mk.find((x) => x.marketType === "totals" && FULL_GAME(x.sportsMarketType) && Number(x.line) === Number(m.line));
+    const x = mk.find((x) => x.marketType === "totals" && periodOk(m.question, x.sportsMarketType) && Number(x.line) === Number(m.line));
     const sd = x && sideOf(x, (sd) => norm(sd.description) === norm(m.outcome));
     return x && sd ? { slug: x.slug, long: !!sd.long, label: `${x.slug} ${sd.description}` } : `no ${m.line} total on Polymarket US`;
   }
   return "this kind of bet isn't matched to Polymarket US";
+}
+
+// Shipping-traffic bets ("Will 1600+ ships transit the Malacca Strait week of December 14?") are listed on
+// Polymarket US as stsc-<strait>-week|highw-<week end date>-ge<N>.
+const STRAITS: [RegExp, string][] = [[/malacca/i, "malacca"], [/hormuz/i, "hormuz"], [/bab el-mandeb/i, "bab-el-mandeb"]];
+export async function matchShipping(question: string, outcome: string, endIso?: string): Promise<UsPick | string | null> {
+  const strait = STRAITS.find(([re]) => re.test(question))?.[1];
+  const n = question.match(/(\d[\d,]*)\+\s*ships/i)?.[1]?.replace(/,/g, "");
+  const wk = question.match(/week of (\w+ \d{1,2})/i)?.[1];
+  if (!strait || !n || !wk || !/^(yes|no)$/i.test(outcome)) return null;
+  const year = endIso ? new Date(endIso).getUTCFullYear() : new Date().getUTCFullYear();
+  const start = Date.parse(`${wk}, ${year} 12:00 UTC`);
+  if (isNaN(start)) return null;
+  const end = new Date(start + 6 * 864e5).toISOString().slice(0, 10);
+  const kind = /on any day|peak/i.test(question) ? "highw" : "week";
+  const slug = `stsc-${strait}-${kind}-${end}-ge${n}`;
+  const mk = (await usGet(`/market/slug/${slug}`))?.market;
+  if (!mk) return `no ${strait} ${n}+ market for that week on Polymarket US`;
+  return { slug, long: /^yes$/i.test(outcome), label: slug };
 }
 
 // Prices for one side. The book is quoted for the "long" side; the other side is its mirror (1 - price).
