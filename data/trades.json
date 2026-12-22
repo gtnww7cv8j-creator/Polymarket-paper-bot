@@ -4325,24 +4325,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xc8d43281a4b6a4837e7306cdaed4b0401c40026bfbb925cf0080dfbfb9d27151:689290401245849933373424292302415048749189811700462030173651278919872020480:SELL",
-    "time": 1797960489911,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 22, 4:10AM-4:15AM ET",
-    "slug": "btc-updown-5m-1797930600",
-    "outcome": "Up",
-    "asset": "689290401245849933373424292302415048749189811700462030173651278919872020480",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc8d43281a4b6a4837e7306cdaed4b0401c40026bfbb925cf0080dfbfb9d27151",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xaa2ff94e778ef24ba7c25b6b80b8bfd875c9124dff75f4e11d42274683a45bcc:559961224973666679180637889330713318415468670016604456386108874634362355712:SELL",
     "time": 1797960490031,
     "status": "SKIPPED",
@@ -9758,5 +9740,23 @@
     "pnl": null,
     "sourceTx": "0xdd625ed8ec52c21f4ddc221e274d774b2f8d814f821bbc7d8b10622e28a99251",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xddf00e84dec8a80f281d259dc09caf3d7ed09363c66085e2f9b0af34eb4c386d:525244203641751622139474302450927817859970500848643286419344538228169375745:BUY",
+    "time": 1797964673169,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Hapoel Tel Aviv (-6.5)",
+    "slug": "euroleague-aviv-partizan-2026-12-22-spread-home-6pt5",
+    "outcome": "Partizan",
+    "asset": "525244203641751622139474302450927817859970500848643286419344538228169375745",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xddf00e84dec8a80f281d259dc09caf3d7ed09363c66085e2f9b0af34eb4c386d",
+    "reason": "not enough cash ($1.24) for $18.27"
   }
 ]
