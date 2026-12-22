@@ -2918,24 +2918,6 @@
     "reason": "trader bet $12 vs usual $11 (1.1x)"
   },
   {
-    "id": "0xb0d30d79d9ba1e7f736e7cbf90c3e6f3f73d09b7d256fd63c5cd78a2975acbb8:881782369710486026645282939863303825961988450200659600431336853598713675776:BUY",
-    "time": 1797909835406,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Nuggets vs. Clippers",
-    "slug": "nba-den-lac-2026-12-21",
-    "outcome": "Nuggets",
-    "asset": "881782369710486026645282939863303825961988450200659600431336853598713675776",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb0d30d79d9ba1e7f736e7cbf90c3e6f3f73d09b7d256fd63c5cd78a2975acbb8",
-    "reason": "too small: would be $0.26, minimum is $5"
-  },
-  {
     "id": "0x763a39b7aee64e858ca6802ff8731f6d74c6ae9d65cb012129f7ea149e21233f:746819083254758931967047293965416698092232040528903874550639383882539991040:SELL",
     "time": 1797909836517,
     "status": "SKIPPED",
@@ -8439,5 +8421,23 @@
     "pnl": null,
     "sourceTx": "0x4548f8bc5065fe1ce6b496c27069fe8cc8a44fe5ef9889e3414a4d0fdd8e14ba",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xaf3264852e2198277c93fe87596a533779a23b7f63d4fd53ca168968dac04e94:481359286243724952379367245259766077887084733213227983043626369461969223681:BUY",
+    "time": 1797914179979,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Pacers vs. Lakers",
+    "slug": "nba-ind-lal-2026-12-21",
+    "outcome": "Lakers",
+    "asset": "481359286243724952379367245259766077887084733213227983043626369461969223681",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaf3264852e2198277c93fe87596a533779a23b7f63d4fd53ca168968dac04e94",
+    "reason": "not enough cash ($1.22) for $9.83"
   }
 ]
