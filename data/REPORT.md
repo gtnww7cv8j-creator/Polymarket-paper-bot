@@ -1,34 +1,36 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 09:19:44 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 09:20:46 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $226.66 | **$61.66** | $153.52 | $75.21 | 14 | 36 / 24 |
+| $226.68 | **$61.68** | $140.70 | $75.21 | 15 | 36 / 24 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $12.72 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.93 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.12 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $5.27 | xtxpleasecallme |
+| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $5.40 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.09 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.35 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.39 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.94 | xtxpleasecallme |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.45 | cornboy |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.13 | xtxpleasecallme |
 | Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $2.75 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.13 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.11 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.14 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 09:19 | BUY | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 |  | trader bet $10 vs usual $4 (2.6x) |
 | 12-22 09:12 | BUY | Will Bitcoin reach $46,000 on December 22? | No | $3.12 |  | trader bet $16 vs usual $26 (0.6x) |
 | 12-22 09:07 | BUY | Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 |  | trader bet $250 vs usual $25 (9.9x) · trimmed to $4.54 by the $4.54 bet limit |
 | 12-22 09:04 | BUY | Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 |  | trader bet $12 vs usual $9 (1.4x) |
@@ -68,4 +70,3 @@ _Updated Tue, 22 Dec 2026 09:19:44 GMT · paper money only_
 | 12-22 03:37 | SETTLED | Bulls vs. Heat | Heat | $44.70 | $16.09 | market resolved: won |
 | 12-22 03:19 | BUY | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 |  | trader bet $12 vs usual $11 (1.1x) |
 | 12-22 03:13 | SETTLED | St. Louis Blues vs. Florida Panthers | Florida Panthers | $0.00 | -$11.67 | market resolved: lost |
-| 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.06 |  | trader bet $139 vs usual $86 (1.6x) |
