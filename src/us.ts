@@ -30,6 +30,9 @@ const eventCache = new Map<string, { at: number; ev: UsEvent | null }>();
 // Same game on Polymarket US. Slugs usually match the international ones (league-team-team-date);
 // when team codes differ (gsw vs gs) or the date is a day off, search by title and check league, teams and start time.
 export async function findUsEvent(intlEventSlug: string, title: string, startIso?: string): Promise<UsEvent | null> {
+  intlEventSlug = intlEventSlug.replace(/-more-markets$/, ""); // soccer side-markets live under "<game>-more-markets"
+  // "Counter-Strike: Nice Try vs GLITCH (BO3) - Playoffs" -> "Nice Try vs GLITCH"
+  title = title.replace(/^[^:]{2,30}:\s*/, "").replace(/\s*\(BO\d\).*$/i, "").replace(/\s+-\s+.*$/, "");
   const hit = eventCache.get(intlEventSlug);
   if (hit && Date.now() - hit.at < 10 * 60_000) return hit.ev;
   let ev: UsEvent | null = (await usGet(`/events/slug/${intlEventSlug}`))?.event ?? null;
@@ -74,7 +77,9 @@ export type UsPick = { slug: string; long: boolean; label: string };
 export type IntlMarket = { question: string; kind: string; line?: number; outcome: string; outcomes: string[] };
 
 // Find the US market and side that is the same bet as our international pick, or say why not.
-export function matchMarket(ev: UsEvent, m: IntlMarket, includeClosed = false): UsPick | string {
+export function matchMarket(ev: UsEvent, m0: IntlMarket, includeClosed = false): UsPick | string {
+  // Gamma kinds like "first_half_totals" / "first_half_spreads" use the same matching as totals/spreads.
+  const m = { ...m0, kind: /totals$/.test(m0.kind) && !/team|both/.test(m0.kind) ? "totals" : /spreads$/.test(m0.kind) ? "spreads" : m0.kind };
   const mk = (ev.markets ?? []).filter((x) => includeClosed || (!x.closed && x.status !== "MARKET_STATUS_RESOLVED"));
   const sideOf = (x: UsMarket, f: (sd: NonNullable<UsMarket["marketSides"]>[number]) => boolean) => x.marketSides?.find(f);
   if (m.kind === "moneyline") {
