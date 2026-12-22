@@ -3041,24 +3041,6 @@
     "reason": "trader bet $1087 vs usual $14 (75.5x)"
   },
   {
-    "id": "0xa6738ed4fe3714ae87153530a9cedf713a6d497f8a5ded5c770b3608901ff080:756800823439892625936045084233622570724232421379506256173070383391348621313:BUY",
-    "time": 1797911412307,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be above $44,000 on December 23?",
-    "slug": "bitcoin-above-44k-on-december-23-2026",
-    "outcome": "No",
-    "asset": "756800823439892625936045084233622570724232421379506256173070383391348621313",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6738ed4fe3714ae87153530a9cedf713a6d497f8a5ded5c770b3608901ff080",
-    "reason": "not enough cash ($1.22) for $7.6"
-  },
-  {
     "id": "0x349ec4a9444870c8f5eef1345e753c4f36016e6989872e4e34c8f40195340010:530312613539393754653003708253738013109983807738298564434895398460020752385:SELL",
     "time": 1797911412898,
     "status": "SKIPPED",
@@ -8490,5 +8472,23 @@
     "pnl": null,
     "sourceTx": "0x01d24d924f46afe3be5729dc24bb4af2bc92250281def5a26b7d9e9181ca8e00",
     "reason": "price 0.016 outside 0.02-0.98"
+  },
+  {
+    "id": "0xe259b2a03aaad6be59635488fff6b0298cec8051a29e12112103b0c80c41ce8d:855185825466915930344706885580669506889378249398243898823732027273137618945:SELL",
+    "time": 1797916141150,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 22, 12:05AM-12:10AM ET",
+    "slug": "btc-updown-5m-1797915900",
+    "outcome": "Down",
+    "asset": "855185825466915930344706885580669506889378249398243898823732027273137618945",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe259b2a03aaad6be59635488fff6b0298cec8051a29e12112103b0c80c41ce8d",
+    "reason": "no matching position to sell"
   }
 ]
