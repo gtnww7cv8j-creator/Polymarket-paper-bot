@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x491e9787c2de11bca11efd41e056c70077da69f41b912265685046168fa472de:845418790992103690630666832314754979278220030597827708342192482872268423169:BUY",
-    "time": 1797928477464,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Bitcoin reach $50,000 December 21-27?",
-    "slug": "will-bitcoin-reach-50k-december-21-27-2026",
-    "outcome": "No",
-    "asset": "845418790992103690630666832314754979278220030597827708342192482872268423169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x491e9787c2de11bca11efd41e056c70077da69f41b912265685046168fa472de",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x97015a027535941710cbecf09bf3c169d5c6b66943a5478cd4d05cc983f99b89:597383913298882938940670071635683959550369319009832947169521968753313579009:BUY",
     "time": 1797928512220,
     "status": "SKIPPED",
@@ -8981,5 +8963,41 @@
     "pnl": null,
     "sourceTx": "0xbeb1b58b2395f68b2195db3da35031aa465dc0b882b72f4ce6e8d489df4c72d8",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6bc82aec082c3aa532fb23720fb865edd592dc65ceb72957e459a9fb1209f78b:851806776502345321749114619970116824550580226105025958226330111782263193600:BUY",
+    "time": 1797931887294,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Seoul Thunders vs. Mobis Phoebus: O/U 165.5",
+    "slug": "bkkbl-seo2-mob-2026-12-22-total-165pt5",
+    "outcome": "Over",
+    "asset": "851806776502345321749114619970116824550580226105025958226330111782263193600",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6bc82aec082c3aa532fb23720fb865edd592dc65ceb72957e459a9fb1209f78b",
+    "reason": "too small: would be $4.32, minimum is $5"
+  },
+  {
+    "id": "0x539d340807f3033eae52ad91445c4cd29642f4ec88e35ff50b71d455fd78d3f6:753569057427934530943066664236632793190097593777421519822469456899189243904:BUY",
+    "time": 1797931887432,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Monaspa vs 4Pirates - Game 2 Winner",
+    "slug": "dota2-mnsp-4p-2026-12-22-game2",
+    "outcome": "Monaspa",
+    "asset": "753569057427934530943066664236632793190097593777421519822469456899189243904",
+    "price": 0.475,
+    "shares": 46.2737,
+    "usd": 21.98,
+    "pnl": null,
+    "sourceTx": "0x539d340807f3033eae52ad91445c4cd29642f4ec88e35ff50b71d455fd78d3f6",
+    "reason": "trader bet $12 vs usual $3 (4.4x)"
   }
 ]
