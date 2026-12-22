@@ -3958,24 +3958,6 @@
     "reason": "trader bet $44 vs usual $7 (6.3x)"
   },
   {
-    "id": "0x61f15e36daa6fa362c3eefc7562d98f7b6dd3def1decf9b21626ccf8ce4e05b2:1330581400359077100093268275106007235704558528237264604087335634961183014913:BUY",
-    "time": 1797941899339,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Cuca Gamarra be the next Spanish Minister of the Interior?",
-    "slug": "will-cuca-gamarra-be-the-next-spanish-minister-of-the-interior",
-    "outcome": "No",
-    "asset": "1330581400359077100093268275106007235704558528237264604087335634961183014913",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x61f15e36daa6fa362c3eefc7562d98f7b6dd3def1decf9b21626ccf8ce4e05b2",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xbc4f872207cf9c8a8354f2148673cf7fdb7fd5d608fbf7ffb4c07bae7dde2be7:523257403861808742574853408520522137532991057448431812330714868950081994752:SELL",
     "time": 1797941900953,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0xec08b13b3aaa5ea76224a542f8b31c6a761bf656a5c8058517b0e8f201c6cf44",
     "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
+  },
+  {
+    "id": "0x6df6255bec458d18f00c392e5679bcec980f9f9d1128f3473f2a0a50b70cd7e3:20330304252064404845703611605549697945847776093856580433361730062345676434638:BUY",
+    "time": 1797945840517,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 25 and 34 on February 26?",
+    "slug": "will-the-fear-greed-index-be-25-34-on-february-26-2027",
+    "outcome": "Yes",
+    "asset": "20330304252064404845703611605549697945847776093856580433361730062345676434638",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6df6255bec458d18f00c392e5679bcec980f9f9d1128f3473f2a0a50b70cd7e3",
+    "reason": "settles 2027-02-27, more than 2 days out"
   }
 ]
