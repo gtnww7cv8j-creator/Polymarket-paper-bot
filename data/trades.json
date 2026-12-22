@@ -3833,24 +3833,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xdac082f6f3349373151f1c8920ef977d848ba8882b18d73507c4b3e62f168bac:522676940025701335059670461983451539960946363568197938447481930980928281890:BUY",
-    "time": 1797938390561,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Matthew Stafford have 3,999.5+ passing yards in the 2026-27 NFL regular season?",
-    "slug": "matthew-stafford-3999pt5-passing-yards-2026-27",
-    "outcome": "No",
-    "asset": "522676940025701335059670461983451539960946363568197938447481930980928281890",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdac082f6f3349373151f1c8920ef977d848ba8882b18d73507c4b3e62f168bac",
-    "reason": "settles 2027-01-27, more than 2 days out"
-  },
-  {
     "id": "0xcf721816c5b2a1f8d251eee03029138d6f3728026a8ad96dde69e4403c41a218:522676940025701335059670461983451539960946363568197938447481930980928281890:BUY",
     "time": 1797938460830,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0x178611cacd6491bdf708fbda5bc00fa6b5d524f05cd3ee5ab846851a6776f487",
     "reason": "we already hold the other side (No)"
+  },
+  {
+    "id": "0x3f69694f1714d10476bea0aa5422a2c0d2aac0239a02d810923e6b31eb525219:43152064068504863135456224874653716023748814105925012835698312158360615156056:BUY",
+    "time": 1797942187493,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will AI-chip export licensing become law this year?",
+    "slug": "will-ai-chip-export-licensing-become-law-this-year",
+    "outcome": "No",
+    "asset": "43152064068504863135456224874653716023748814105925012835698312158360615156056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3f69694f1714d10476bea0aa5422a2c0d2aac0239a02d810923e6b31eb525219",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
