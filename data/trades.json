@@ -2636,24 +2636,6 @@
     "reason": "trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit"
   },
   {
-    "id": "0xa321372183b84181cd28201dbd614befedef014247fe42677726da16e4825a28:525109511023033501633422784358423959691277991074922762275390686485408645121:SELL",
-    "time": 1797899736817,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 21, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1797899700",
-    "outcome": "Down",
-    "asset": "525109511023033501633422784358423959691277991074922762275390686485408645121",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa321372183b84181cd28201dbd614befedef014247fe42677726da16e4825a28",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x3136c00f6262282a95a51ba0c80064eca9772f55cfe6eb0377b747b9bc9a9af7:525109511023033501633422784358423959691277991074922762275390686485408645121:SELL",
     "time": 1797899738153,
     "status": "SKIPPED",
@@ -8051,5 +8033,23 @@
     "pnl": null,
     "sourceTx": "0x3ce4b281f02e8cfc70f077c26d389ea105b9ba985724bcf35fb12cd85351148d",
     "reason": "not enough cash ($2.80) for $16.17"
+  },
+  {
+    "id": "0xfa3ac15c7e7e011924b13a31405c86f02daf230a05fd21b283f28b37725be8b5:575034623724623671476256766340542417164745551845552458166624436887681499136:BUY",
+    "time": 1797902759624,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Ethereum reach $1,550 on December 21?",
+    "slug": "will-ethereum-reach-1550-on-december-21-2026",
+    "outcome": "Yes",
+    "asset": "575034623724623671476256766340542417164745551845552458166624436887681499136",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfa3ac15c7e7e011924b13a31405c86f02daf230a05fd21b283f28b37725be8b5",
+    "reason": "price 0.003 outside 0.02-0.98"
   }
 ]
