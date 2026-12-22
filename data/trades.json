@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x01ff0a2db1c76b2cda22b03fe7f36d11fd1131796b60993afc77d5946a6de4e1:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
-    "time": 1797970149696,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Inter Milano vs. Lazio Rome: O/U 2.5",
-    "slug": "isc-int-laz-2026-12-22-total-2pt5",
-    "outcome": "Over",
-    "asset": "500014501805993658837551632564771173933332514435499678416009412063654838272",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x01ff0a2db1c76b2cda22b03fe7f36d11fd1131796b60993afc77d5946a6de4e1",
-    "reason": "too small: would be $0.68, minimum is $5"
-  },
-  {
     "id": "0xab6428f7a77c49e36be17dfd9a7c03e7983e45d45ad0e045a4c3ab2804a06c18:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
     "time": 1797970149701,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0xf4b32c5d05122ce98d92db4372947dad453bee3c5adc7586f5472226d9e1bec2",
     "reason": "settles 2026-12-26, more than 2 days out"
+  },
+  {
+    "id": "0x6a443b6a192bfe49217a6af1075f2e05e2f1ef5f53882094ab291f54a6a6a4d6:93438677495902471828405323636856363567313807505638304204133567958800013064901:BUY",
+    "time": 1797973860699,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sanja Fric be the next Prime Minister of Serbia?",
+    "slug": "will-sanja-fric-be-the-next-prime-minister-of-serbia-20260629223938667",
+    "outcome": "No",
+    "asset": "93438677495902471828405323636856363567313807505638304204133567958800013064901",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6a443b6a192bfe49217a6af1075f2e05e2f1ef5f53882094ab291f54a6a6a4d6",
+    "reason": "settles 2028-07-01, more than 2 days out"
   }
 ]
