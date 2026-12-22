@@ -4186,24 +4186,6 @@
     "reason": "trader bet $16 vs usual $12 (1.3x)"
   },
   {
-    "id": "0x3bb3b278d03ad77420099f5e0b1ee3f654ba5c06fc4ed51c6ec0e00e565ff0f5:60506914581865435313121847250516059591225769795311789780002033451341258312145:BUY",
-    "time": 1797953334775,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 3 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-3-more-millennium-prize-problems-in-2026",
-    "outcome": "Yes",
-    "asset": "60506914581865435313121847250516059591225769795311789780002033451341258312145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3bb3b278d03ad77420099f5e0b1ee3f654ba5c06fc4ed51c6ec0e00e565ff0f5",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xedf82acb6f3b5109d60a53c8af33527cb47bdda6de6b585cc0696e4ef61c07c7:514157755896719483351769518600263847708188598012700001068398985939307724801:SELL",
     "time": 1797953335765,
     "status": "SKIPPED",
@@ -9688,5 +9670,23 @@
     "pnl": null,
     "sourceTx": "0x177de6491f20fcd3380a7887a7042fa55acd6755be50c7aa388233508e5a5dde",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6b635c016d35e51ee78a370782aaf7d33a49a13245af944cadbbd42f084d14e6:497179870404827312928059137087512383797774286921333437722343997693084303361:BUY",
+    "time": 1797958675296,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "0 ships transit Hormuz on any date by December 31, 2026?",
+    "slug": "0-ships-transit-hormuz-on-any-date-by-december-31-2026-20261208",
+    "outcome": "No",
+    "asset": "497179870404827312928059137087512383797774286921333437722343997693084303361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b635c016d35e51ee78a370782aaf7d33a49a13245af944cadbbd42f084d14e6",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
