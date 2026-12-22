@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x90dbfbe3a09aab47dd57023cf5820771bdba946b9d3fbb2f1f0bba99cfd1c58f:550005160554667005944439908905632149666527163142153786806080522935032872961:BUY",
-    "time": 1797928339702,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be above $65 on December 23?",
-    "slug": "solana-above-65-on-december-23-2026",
-    "outcome": "No",
-    "asset": "550005160554667005944439908905632149666527163142153786806080522935032872961",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x90dbfbe3a09aab47dd57023cf5820771bdba946b9d3fbb2f1f0bba99cfd1c58f",
-    "reason": "price 0.985 outside 0.02-0.98"
-  },
-  {
     "id": "0x15bb16fed5b912bc90b6f02ae890f26b45b99e8053a8aacc0004a6d5de1d0584:666644966018920516103293883815150640552139380733564516005083520110207959040:BUY",
     "time": 1797928339707,
     "status": "SKIPPED",
@@ -8980,6 +8962,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xc2d057f0a36a046cdd5c8e6c0f12c0d4e686d970db6469331548aad07858fbe7",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x164a2ce365a56a4c2ac5294dac7500970ca34eebc606431a0810d5d0c594f10b:886403875022352549079118273082004315410079542931404419201167354924976046080:SELL",
+    "time": 1797931680366,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x587050c6eae840a145e754ee4a0cd15bd071c95b",
+    "traderName": "0xf7098e5bF060edE0F074B0EF9196761A599Aa7Bf-1779887472295",
+    "title": "Bitcoin Up or Down - December 22, 4:25AM-4:30AM ET",
+    "slug": "btc-updown-5m-1797931500",
+    "outcome": "Up",
+    "asset": "886403875022352549079118273082004315410079542931404419201167354924976046080",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x164a2ce365a56a4c2ac5294dac7500970ca34eebc606431a0810d5d0c594f10b",
     "reason": "no matching position to sell"
   }
 ]
