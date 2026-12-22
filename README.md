@@ -51,6 +51,7 @@ npm run reset        # wipe the paper account and start over
 | `MAX_PER_GAME_PCT` | 0.25 | Most of the account (cash + open bets) on one bet. Every add, trader and live buy on that bet counts; a different bet on the same game (e.g. winner vs over/under) has its own limit |
 | `MAX_PER_GAME_USD` | 0 (off) | Optional fixed $ cap per game |
 | `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0 (off) / 5 | Optional smaller game cap for long shots |
+| `CRYPTO_MAX_PCT` / `CRYPTO_MAX_OPEN` | 0.02 / 2 | Crypto bets: at most 2% of the account each (adds included), at most 2 open at once; exempt from the $5 minimum |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
 
 Example: `TRADE_USD=10 TOP_TRADERS=5 npm run bot`

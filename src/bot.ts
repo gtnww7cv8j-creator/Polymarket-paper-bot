@@ -39,6 +39,10 @@ function stakeFor(s: State, t: Trade, typicalUsd: number): { usd: number; note: 
   return { usd, note: `trader bet $${t.usdcSize.toFixed(0)} vs usual $${typicalUsd.toFixed(0)} (${conviction.toFixed(1)}x)` };
 }
 
+// Crypto price markets (Bitcoin/Ethereum above/below/up-or-down etc.).
+const CRYPTO_RE = /\b(bitcoin|btc|ethereum|ether|eth|solana|xrp|ripple|dogecoin|doge|cardano|litecoin|bnb|hyperliquid|crypto|memecoin|stablecoin)\b|\bSOL\b/i;
+export const isCrypto = (title: string, game = "") => CRYPTO_RE.test(title) || /bitcoin|ethereum|solana|xrp|crypto|\bbtc\b|\beth\b/.test(game.replace(/-/g, " "));
+
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
@@ -50,21 +54,30 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   // Never hold both sides of the same bet (happens when two copied traders disagree).
   const other = Object.values(s.positions).find((p) => p.conditionId === t.conditionId && p.asset !== t.asset && p.shares > 0);
   if (other) return appendTrade(entry(t, who, { reason: `we already hold the other side (${other.outcome})` }));
+  const crypto = isCrypto(t.title, game);
+  if (crypto) {
+    for (const p of Object.values(s.positions)) if (p.crypto === undefined) p.crypto = isCrypto(p.title, p.game ?? "");
+    const openCrypto = Object.values(s.positions).filter((p) => p.crypto);
+    const holding = openCrypto.some((p) => p.conditionId === t.conditionId);
+    if (openCrypto.length > config.cryptoMaxOpen || (!holding && openCrypto.length >= config.cryptoMaxOpen))
+      return appendTrade(entry(t, who, { reason: `crypto limit: ${openCrypto.length} crypto bets already open (max ${config.cryptoMaxOpen})` }));
+  }
+  const minStake = crypto ? config.cryptoMinStakeUsd : config.minStakeUsd;
   const sized = stakeFor(s, t, typicalUsd);
-  if (sized.usd < config.minStakeUsd)
-    return appendTrade(entry(t, who, { reason: `too small: would be $${sized.usd.toFixed(2)}, minimum is $${config.minStakeUsd}` }));
+  if (sized.usd < minStake)
+    return appendTrade(entry(t, who, { reason: `too small: would be $${sized.usd.toFixed(2)}, minimum is $${minStake}` }));
   // Hard limit per bet (market): every add, every trader and live buys on the same bet count together.
   // A different bet on the same game (e.g. the winner vs the over/under) has its own limit.
   let onGame = 0;
   for (const p of Object.values(s.positions)) if (p.conditionId === t.conditionId) onGame += p.cost;
   const longShot = t.price < config.longShotPrice;
   const equity = s.cash + Object.values(s.positions).reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
-  let cap = Math.round(equity * config.maxPerGamePct * 100) / 100;
+  let cap = Math.round(equity * (crypto ? config.cryptoMaxPct : config.maxPerGamePct) * 100) / 100;
   if (config.maxPerGameUsd > 0) cap = Math.min(cap, config.maxPerGameUsd);
   if (longShot) cap = Math.min(cap, config.maxLongShotPerGameUsd);
   const room = Math.round((cap - onGame) * 100) / 100;
-  if (room < config.minStakeUsd)
-    return appendTrade(entry(t, who, { reason: `bet limit: already $${onGame.toFixed(2)} on this bet (max $${cap.toFixed(2)} = ${config.maxPerGamePct * 100}% of the account${longShot ? ", long shot" : ""})` }));
+  if (room < minStake)
+    return appendTrade(entry(t, who, { reason: `bet limit: already $${onGame.toFixed(2)} on this bet (max $${cap.toFixed(2)} = ${(crypto ? config.cryptoMaxPct : config.maxPerGamePct) * 100}% of the account${longShot ? ", long shot" : ""})` }));
   const stake = Math.min(sized.usd, room);
   const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} bet limit` : "");
   if (s.cash < stake)
@@ -72,7 +85,7 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
-    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game };
+    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto };
   pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + stake); pos.lastPrice = price;
   s.positions[t.asset] = pos;
   s.cash = r4(s.cash - stake);

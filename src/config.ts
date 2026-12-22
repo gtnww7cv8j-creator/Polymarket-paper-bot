@@ -21,6 +21,9 @@ export const config = {
   maxPerGameUsd: num("MAX_PER_GAME_USD", 0),         // optional fixed $ cap per bet on top of that (0 = off)
   longShotPrice: num("LONG_SHOT_PRICE", 0),           // optional: picks priced below this get a smaller game cap (0 = off)
   maxLongShotPerGameUsd: num("MAX_LONG_SHOT_PER_GAME_USD", 5), // ...and then the game cap is this instead
+  cryptoMaxPct: num("CRYPTO_MAX_PCT", 0.02),         // a crypto bet: at most this share of the account (adds included)
+  cryptoMaxOpen: num("CRYPTO_MAX_OPEN", 2),           // at most this many crypto bets open at once
+  cryptoMinStakeUsd: num("CRYPTO_MIN_STAKE_USD", 1),  // crypto is exempt from the $5 minimum (2% is under $5)
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),
   dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",
