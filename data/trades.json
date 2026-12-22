@@ -4325,24 +4325,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xa6ddba626db0033b3e03743783cffc3a1a788c1fd788981d82798632c8e9f068:75424064564680973434366247932100316083792844458285439518406030938580742399549:BUY",
-    "time": 1797961427920,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Katie Britt be the 2028 Republican Vice-Presidential nominee?",
-    "slug": "will-katie-britt-be-the-2028-republican-vice-presidential-nominee",
-    "outcome": "No",
-    "asset": "75424064564680973434366247932100316083792844458285439518406030938580742399549",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6ddba626db0033b3e03743783cffc3a1a788c1fd788981d82798632c8e9f068",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x46cc56ce6b0bb3476cd5fea68a1f7904fe2a04b99e8df92df2866fabab73ea39:1035000128076140573463199953896051627427798250339495139050052406269249062656:BUY",
     "time": 1797961427926,
     "status": "SKIPPED",
@@ -9758,5 +9740,23 @@
     "pnl": null,
     "sourceTx": "0x23e71807a1e3fe629138d0841c0e760cc0bb2b584527552d537954946ff62b26",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x449db4ba98db73b0affd3a6c92a6b16c996e71d3527ab4b0cdccb674f955aefc:1350181286190391627027045518385124410596711503560655588791103658547195413504:BUY",
+    "time": 1797965651501,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%?",
+    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-45-50",
+    "outcome": "Yes",
+    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195413504",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x449db4ba98db73b0affd3a6c92a6b16c996e71d3527ab4b0cdccb674f955aefc",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
