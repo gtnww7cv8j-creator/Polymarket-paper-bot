@@ -1,30 +1,21 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 09:02:55 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 09:04:12 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $229.47 | **$64.47** | $1.64 | $70.10 | 20 | 30 / 21 |
+| $229.33 | **$64.33** | $168.18 | $75.21 | 11 | 36 / 24 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will the price of Bitcoin be above $42,000 on December 22? | Yes | $50.00 | $51.55 | cornboy |
-| Will Ethereum dip to $1,300 on December 22? | No | $25.00 | $25.35 | cornboy |
-| Will Ethereum dip to $1,400 on December 22? | No | $25.00 | $28.60 | cornboy |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $26.50 | cornboy |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,400 on December 22? | No | $16.69 | $11.39 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.27 | xtxpleasecallme |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.92 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $6.42 | $2.57 | cornboy |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $9.75 | cornboy |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.09 | xtxpleasecallme |
-| Will Ethereum reach $1,500 on December 22? | Yes | $5.00 | $6.56 | cornboy |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.25 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 23? | No | $5.00 | $4.42 | cornboy |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.66 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
@@ -35,6 +26,15 @@ _Updated Tue, 22 Dec 2026 09:02:55 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 09:04 | SELL | Will the price of Ethereum be above $1,500 on December 23? | No | $4.35 | -$0.65 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will the price of Ethereum be above $1,400 on December 22? | No | $11.39 | -$5.30 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $2.57 | -$3.85 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will Ethereum reach $1,500 on December 22? | Yes | $6.67 | $1.67 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will the price of Bitcoin be above $42,000 on December 22? | Yes | $51.55 | $1.55 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will Ethereum dip to $1,400 on December 22? | No | $28.42 | $3.42 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will Ethereum dip to $1,300 on December 22? | No | $25.40 | $0.40 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will the price of Bitcoin be above $46,000 on December 22? | No | $26.50 | $3.64 | sold: closing all crypto bets (your call) |
+| 12-22 09:04 | SELL | Will the price of Ethereum be above $1,500 on December 22? | No | $9.69 | $4.22 | sold: closing all crypto bets (your call) |
 | 12-22 06:41 | BUY | Will the price of Ethereum be above $1,500 on December 23? | No | $5.00 |  | trader bet $15 vs usual $15 (1.0x) |
 | 12-22 06:20 | BUY | Will the price of Ethereum be above $1,400 on December 22? | No | $16.69 |  | trader bet $43 vs usual $13 (3.3x) |
 | 12-22 06:18 | BUY | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 |  | trader bet $50 vs usual $14 (3.5x) |
@@ -66,12 +66,3 @@ _Updated Tue, 22 Dec 2026 09:02:55 GMT · paper money only_
 | 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.13 |  | trader bet $141 vs usual $86 (1.6x) |
 | 12-22 02:59 | BUY | Bulls vs. Heat | Bulls | $19.53 |  | trader bet $599 vs usual $86 (6.9x) |
 | 12-22 02:59 | BUY | Pacers vs. Lakers | Lakers | $19.86 |  | trader bet $2703 vs usual $11 (241.3x) |
-| 12-22 02:58 | BUY | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 |  | trader bet $126 vs usual $86 (1.5x) |
-| 12-22 02:57 | BUY | Pacers vs. Lakers | Lakers | $19.91 |  | trader bet $3850 vs usual $11 (343.8x) |
-| 12-22 02:57 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $5.18 |  | trader bet $96 vs usual $93 (1.0x) |
-| 12-22 02:56 | SETTLED | 76ers vs. Hornets | Hornets | $87.70 | $46.92 | market resolved: won |
-| 12-22 02:56 | BUY | Bulls vs. Heat | Heat | $8.71 |  | trader bet $151 vs usual $87 (1.7x) |
-| 12-22 02:56 | BUY | Bulls vs. Heat | Heat | $19.90 |  | trader bet $824 vs usual $87 (9.5x) |
-| 12-22 02:52 | SETTLED | Spread: Magic (-11.5) | Magic | $31.73 | $15.39 | market resolved: won |
-| 12-22 02:52 | SETTLED | Spread: Magic (-11.5) | Kings | $0.00 | -$16.34 | market resolved: lost |
-| 12-22 02:13 | SETTLED | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $0.00 | -$2.30 | market resolved: lost |
