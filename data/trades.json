@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0xa716a2ea46f7382c429d37997bea7e0ff37b84018418852e5101977721d9dc84:626238821956364243977794617543945462311968126809054285179084053216487276544:BUY",
-    "time": 1797917309498,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Ethereum reach $1,500 on December 22?",
-    "slug": "will-ethereum-reach-1500-on-december-22-2026",
-    "outcome": "Yes",
-    "asset": "626238821956364243977794617543945462311968126809054285179084053216487276544",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa716a2ea46f7382c429d37997bea7e0ff37b84018418852e5101977721d9dc84",
-    "reason": "too small: would be $2.31, minimum is $5"
-  },
-  {
     "id": "0x5043782c05a6c5f6912dd6ec211bedd0efd32cbdea7820c31b72e0848d124d2b:746260300030402452784274946643656018292904204739180647427793784861500637185:BUY",
     "time": 1797917344975,
     "status": "SKIPPED",
@@ -8649,5 +8631,23 @@
     "pnl": null,
     "sourceTx": "0x4bef21070f04e33dd54cbb2797678c835937c625f1bab0437c51b0cecec98f9c",
     "reason": "trader bet $2 vs usual $2 (1.0x)"
+  },
+  {
+    "id": "0x40df90ed8492a5ad6fa637e802bc0833c654883d67198780f42cb36aee415cb0:475033311843365527285653976454291548353885035710043463683227859854295040000:BUY",
+    "time": 1797919372891,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be above $46,000 on December 25?",
+    "slug": "bitcoin-above-46k-on-december-25-2026",
+    "outcome": "Yes",
+    "asset": "475033311843365527285653976454291548353885035710043463683227859854295040000",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x40df90ed8492a5ad6fa637e802bc0833c654883d67198780f42cb36aee415cb0",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
