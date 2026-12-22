@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:22:52 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:23:54 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $258.33 | **$93.33** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
+| $258.00 | **$93.00** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
 
 ## Open bets
 
@@ -30,8 +30,8 @@ _Updated Tue, 22 Dec 2026 22:22:52 GMT · paper money only_
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $6.00 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.65 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.64 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.21 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.44 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.07 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.33 | xtxpleasecallme |
 
 ## Latest trades
