@@ -4290,24 +4290,6 @@
     "reason": "trader paid 0.85 · trader bet $13 vs usual $10 (1.3x)"
   },
   {
-    "id": "0x91e104115e2897c989d55ca320ade46ba35d049e381ef728aba17a12c5d82326:494905531700016062948419417372859356574736842190324795478765875856561668096:BUY",
-    "time": 1797957724696,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Youlin Chen leaves China by June 30, 2027?",
-    "slug": "youlin-chen-leaves-china-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "494905531700016062948419417372859356574736842190324795478765875856561668096",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x91e104115e2897c989d55ca320ade46ba35d049e381ef728aba17a12c5d82326",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x0737b323206e536fb1ce9dd34b9745c79f56f02cc58c8490955652c05902240f:824147532520626485039793525638168604841818693941040665066690501043294306304:SELL",
     "time": 1797957724948,
     "status": "SKIPPED",
@@ -9741,5 +9723,23 @@
     "pnl": null,
     "sourceTx": "0x8367a0b5cc57078f56731bc27a334b3b42fd761e88a4d87beb431031edf180e3",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x63ed1a9aa81e02600685ae67429e2c39a065702bdada346c192e7d0fea88726e:545674363065126345735755394791484126373118448941639232666019486005129641984:BUY",
+    "time": 1797962374713,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Packers vs. Bears: O/U 48.5",
+    "slug": "nfl-gb-chi-2026-12-25-total-48pt5",
+    "outcome": "Over",
+    "asset": "545674363065126345735755394791484126373118448941639232666019486005129641984",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x63ed1a9aa81e02600685ae67429e2c39a065702bdada346c192e7d0fea88726e",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
