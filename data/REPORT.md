@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 02:44:36 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 02:45:38 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $197.57 | **$32.57** | $2.80 | -$9.32 | 15 | 21 / 16 |
+| $199.67 | **$34.67** | $2.80 | -$9.32 | 15 | 21 / 16 |
 
 ## Open bets
 
@@ -14,13 +14,13 @@ _Updated Tue, 22 Dec 2026 02:44:36 GMT · paper money only_
 | Spread: Magic (-11.5) | Kings | $16.34 | $0.02 | VirIntrepidus |
 | Spread: Magic (-11.5) | Magic | $16.34 | $31.71 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $14.96 | VirIntrepidus |
-| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.26 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.39 | xtxpleasecallme |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.09 | 0xe4a57385 |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.90 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.97 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.60 | xtxpleasecallme |
-| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.05 | xtxpleasecallme |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.62 | xtxpleasecallme |
+| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.45 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.91 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.70 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.47 | xtxpleasecallme |
