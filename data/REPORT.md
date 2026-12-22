@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 15:18:40 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 15:19:42 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $275.68 | **$110.68** | $9.58 | $115.49 | 28 | 41 / 27 |
+| $274.95 | **$109.95** | $23.29 | $122.76 | 27 | 42 / 27 |
 
 ## Open bets
 
@@ -17,23 +17,22 @@ _Updated Tue, 22 Dec 2026 15:18:40 GMT · paper money only_
 | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $17.90 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.70 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.70 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.69 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.72 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $16.59 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.53 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $8.31 | xtxpleasecallme |
 | Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 | $6.99 | xtxpleasecallme |
-| Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $6.98 | xtxpleasecallme |
-| Dota 2: Eclipse vs V - Game 2 Winner | V | $6.44 | $13.70 | xtxpleasecallme |
+| Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $7.03 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $5.11 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.59 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.62 | xtxpleasecallme |
 | Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $5.00 | $0.50 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.83 | 0xa1637e68 |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.90 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.89 | 0xa1637e68 |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.86 | 0xa1637e68 |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.76 | xtxpleasecallme |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.96 | 0xa1637e68 |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $0.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.63 | xtxpleasecallme |
@@ -43,6 +42,7 @@ _Updated Tue, 22 Dec 2026 15:18:40 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 15:19 | SETTLED | Dota 2: Eclipse vs V - Game 2 Winner | V | $13.70 | $7.26 | market resolved: won |
 | 12-22 15:05 | SETTLED | Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $8.54 | $1.83 | market resolved: won |
 | 12-22 14:53 | BUY | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 |  | trader bet $43 vs usual $12 (3.5x) |
 | 12-22 14:44 | BUY | Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 |  | trader bet $17 vs usual $12 (1.4x) |
@@ -82,4 +82,3 @@ _Updated Tue, 22 Dec 2026 15:18:40 GMT · paper money only_
 | 12-22 09:04 | SELL | Will the price of Ethereum be above $1,500 on December 23? | No | $4.35 | -$0.65 | sold: closing all crypto bets (your call) |
 | 12-22 09:04 | SELL | Will the price of Ethereum be above $1,400 on December 22? | No | $11.39 | -$5.30 | sold: closing all crypto bets (your call) |
 | 12-22 09:04 | SELL | Will the price of Bitcoin be between $42,000 and $44,000 on December 22? | Yes | $2.57 | -$3.85 | sold: closing all crypto bets (your call) |
-| 12-22 09:04 | SELL | Will Ethereum reach $1,500 on December 22? | Yes | $6.67 | $1.67 | sold: closing all crypto bets (your call) |
