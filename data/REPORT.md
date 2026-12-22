@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 10:16:36 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 10:17:38 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $282.77 | **$117.77** | $27.82 | $75.21 | 22 | 36 / 24 |
+| $283.11 | **$118.11** | $2.82 | $75.21 | 23 | 36 / 24 |
 
 ## Open bets
 
@@ -12,6 +12,7 @@ _Updated Tue, 22 Dec 2026 10:16:36 GMT · paper money only_
 |---|---|---|---|---|
 | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $50.00 | $98.55 | xtxpleasecallme |
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $25.00 | xtxpleasecallme |
+| Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 | $25.00 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.79 | xtxpleasecallme |
@@ -19,7 +20,7 @@ _Updated Tue, 22 Dec 2026 10:16:36 GMT · paper money only_
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $11.71 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $9.40 | xtxpleasecallme |
-| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $10.60 | xtxpleasecallme |
+| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $11.40 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $7.16 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $6.40 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.25 | xtxpleasecallme |
@@ -30,13 +31,14 @@ _Updated Tue, 22 Dec 2026 10:16:36 GMT · paper money only_
 | Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $4.59 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.55 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.64 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.54 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.20 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 10:17 | BUY | Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 |  | trader bet $50 vs usual $4 (11.9x) |
 | 12-22 10:12 | BUY | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 |  | trader bet $9 vs usual $4 (2.3x) |
 | 12-22 10:09 | BUY | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 |  | trader bet $50 vs usual $3 (15.0x) |
 | 12-22 10:01 | BUY | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 |  | trader bet $6 vs usual $4 (1.3x) |
@@ -76,4 +78,3 @@ _Updated Tue, 22 Dec 2026 10:16:36 GMT · paper money only_
 | 12-22 05:46 | SETTLED | Pacers vs. Lakers | Lakers | $51.65 | $11.88 | market resolved: won |
 | 12-22 05:12 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $7.11 |  | trader bet $5 vs usual $4 (1.4x) |
 | 12-22 05:05 | SETTLED | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $10.78 | $5.23 | market resolved: won |
-| 12-22 04:48 | SETTLED | Patriots vs. Chiefs: O/U 36.5 | Under | $0.00 | -$10.90 | market resolved: lost |
