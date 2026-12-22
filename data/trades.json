@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x539016eba06feb1cb525a578bce0e3f7dadad81c2543e50e525da80d8f86455d:741649335581128755863844558466309613419779421654955314519324867937691500545:SELL",
-    "time": 1797926761382,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 22, 3:05AM-3:10AM ET",
-    "slug": "btc-updown-5m-1797926700",
-    "outcome": "Down",
-    "asset": "741649335581128755863844558466309613419779421654955314519324867937691500545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x539016eba06feb1cb525a578bce0e3f7dadad81c2543e50e525da80d8f86455d",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9fefcbeaeaee78cd817a2829eea0d71fc466e75d24d70abdd5cb042d37f0da28:56474994774559829851462437736234567725783260130778254578352001078848194168934:BUY",
     "time": 1797926794681,
     "status": "SKIPPED",
@@ -8756,5 +8738,23 @@
     "pnl": null,
     "sourceTx": "0x16d60fe8bd12ed0ed86cce2f366eca3226be10cad9b7ae4fabdfef9e92cd8202",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x316bb18cfa2c0fc1f5a0ee13601a415050b11880db1414a01922d88187ad6cc4:773100745389192865794508231842269915510857152749030971644183283708622536704:BUY",
+    "time": 1797929473000,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Minneapolis, MN by December 31, 2027?",
+    "slug": "will-waymo-launch-in-minneapolis-mn-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "773100745389192865794508231842269915510857152749030971644183283708622536704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x316bb18cfa2c0fc1f5a0ee13601a415050b11880db1414a01922d88187ad6cc4",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
