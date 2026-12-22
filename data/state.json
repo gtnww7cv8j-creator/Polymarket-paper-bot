@@ -5212,7 +5212,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797736662637,
-      "lastPrice": 0.2835,
+      "lastPrice": 0.278,
       "game": "next-grok-model-4pt8-released-onptptpt-20261201"
     },
     "853647569736008517604632233656786961576287800367736463273417058295518068736": {
@@ -5238,7 +5238,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887236841,
-      "lastPrice": 0.55,
+      "lastPrice": 0.555,
       "game": "lowest-temperature-in-beijing-on-december-22-2026"
     },
     "1288366857907505631324058216249038073152871393446942299746346942348564366080": {
@@ -5251,7 +5251,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.16,
+      "lastPrice": 0.17,
       "game": "highest-temperature-in-denver-on-december-22-2026"
     },
     "1288366857907505631324058216249038073152871393446942299746346942348564365824": {
@@ -5264,7 +5264,7 @@
       "cost": 3.13,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887371055,
-      "lastPrice": 0.45,
+      "lastPrice": 0.385,
       "game": "highest-temperature-in-denver-on-december-22-2026"
     },
     "1107239889671513538628388980925146934113421617180810819412394449859130689025": {
@@ -5277,7 +5277,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.675,
+      "lastPrice": 0.67,
       "game": "lowest-temperature-in-moscow-on-december-22-2026"
     },
     "857848448348093382770905128990441029858382302396771983451039795105371258881": {
@@ -5290,7 +5290,7 @@
       "cost": 5.46,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797909548349,
-      "lastPrice": 0.875,
+      "lastPrice": 0.885,
       "game": "ethereum-above-on-december-22-2026"
     },
     "1273477772412762560128543742974804920380457968038581138121396015187665880576": {
@@ -5316,7 +5316,7 @@
       "cost": 5.22,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797910981127,
-      "lastPrice": 0.795,
+      "lastPrice": 0.8,
       "game": "highest-temperature-in-seattle-on-december-23-2026"
     },
     "746000669571064292302461773168377966089550221620756643201658899303009091585": {
@@ -5342,7 +5342,7 @@
       "cost": 25,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797918428675,
-      "lastPrice": 0.976,
+      "lastPrice": 0.975,
       "game": "what-price-will-ethereum-hit-on-december-22-2026"
     },
     "752230649237893734982997889575636039640578258103972659367854585713809948673": {
@@ -5381,7 +5381,7 @@
       "cost": 5,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797919337809,
-      "lastPrice": 0.36,
+      "lastPrice": 0.35,
       "game": "what-price-will-ethereum-hit-on-december-22-2026"
     },
     "1273477772412762560128543742974804920380457968038581138121396015187665881089": {
@@ -5394,7 +5394,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797919617608,
-      "lastPrice": 0.755,
+      "lastPrice": 0.76,
       "game": "highest-temperature-in-cape-town-on-december-22-2026"
     },
     "955348278060210464647298392377653122994498740685134472855239014145855587328": {
@@ -5407,7 +5407,7 @@
       "cost": 6.42,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797920216477,
-      "lastPrice": 0.185,
+      "lastPrice": 0.19,
       "game": "bitcoin-price-on-december-22-2026"
     },
     "527439231114004999350591496500799829028721824817506129913050869017996165120": {
@@ -5433,7 +5433,7 @@
       "cost": 16.69,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797920427726,
-      "lastPrice": 0.0985,
+      "lastPrice": 0.1005,
       "game": "ethereum-above-on-december-22-2026"
     },
     "872686502063154171588708779966442738232818174408895525144465139207910719489": {
@@ -5446,10 +5446,10 @@
       "cost": 5,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797921698891,
-      "lastPrice": 0.79,
+      "lastPrice": 0.795,
       "game": "ethereum-above-on-december-23-2026"
     }
   },
-  "updatedAt": 1797924474284,
+  "updatedAt": 1797924543350,
   "startedAt": 1797715349284
 }
