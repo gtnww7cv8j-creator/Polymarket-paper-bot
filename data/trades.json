@@ -4151,24 +4151,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x79b2d2c3be06d887845fd598686091009550c9ff779c72e0b3b0796ff588cffd:782067703235303775300052807929520965002058930669159438508595531039142576129:SELL",
-    "time": 1797952734406,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 22, 10:15AM-10:20AM ET",
-    "slug": "btc-updown-5m-1797952500",
-    "outcome": "Down",
-    "asset": "782067703235303775300052807929520965002058930669159438508595531039142576129",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x79b2d2c3be06d887845fd598686091009550c9ff779c72e0b3b0796ff588cffd",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "redeem:496497146873221248735843108559014627976532695071710172258016037283794255873",
     "time": 1797952740535,
     "status": "REDEEMED",
@@ -9688,5 +9670,23 @@
     "pnl": null,
     "sourceTx": "0x967bb1d12869256223083d9e9e7388858ba48658715dfd89e99e44832410b0f8",
     "reason": "settles 2027-01-21, more than 2 days out"
+  },
+  {
+    "id": "0xc5feeb228dbb5cdd578f4f8d1621a59bce345bf661b33b289848be480f2f22e6:867733415614157966636830060823477459891826102568308674751453734578073632768:SELL",
+    "time": 1797957936445,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 22, 11:45AM-11:50AM ET",
+    "slug": "btc-updown-5m-1797957900",
+    "outcome": "Up",
+    "asset": "867733415614157966636830060823477459891826102568308674751453734578073632768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc5feeb228dbb5cdd578f4f8d1621a59bce345bf661b33b289848be480f2f22e6",
+    "reason": "no matching position to sell"
   }
 ]
