@@ -3922,24 +3922,6 @@
     "reason": "trader bet $30 vs usual $7 (4.2x)"
   },
   {
-    "id": "0xff72a372e6410b6909ee51bb445951686bc8688880ef6c3d114fadaac42e3879:1128984597380553025415273975466082404590291278783779891017116815834918946049:BUY",
-    "time": 1797940632653,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Solana be between $50 and $60 on December 22?",
-    "slug": "will-the-price-of-solana-be-between-50-60-on-december-22-2026",
-    "outcome": "No",
-    "asset": "1128984597380553025415273975466082404590291278783779891017116815834918946049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xff72a372e6410b6909ee51bb445951686bc8688880ef6c3d114fadaac42e3879",
-    "reason": "crypto limit: 2 crypto bets already open (max 2)"
-  },
-  {
     "id": "0xe97e018c3d2ccd1bbbd00981c4978b409edc4d87de9b3615ce82b00d8af6d35d:1128984597380553025415273975466082404590291278783779891017116815834918946304:BUY",
     "time": 1797940632786,
     "status": "SKIPPED",
@@ -9356,5 +9338,23 @@
     "pnl": null,
     "sourceTx": "0x931c8b18d695ee4890a8bb620b04ffa40650e82bdcfca04d92570ffec596cccc",
     "reason": "already have a BTC bet open (Will Bitcoin reach $46,000 on December 22?); one per coin, no adds"
+  },
+  {
+    "id": "0xe8fccc0b44f5230e020e91833913c9881a6a7dd0efb226ee5a6a4302abb59bc9:727398301378446797549064578736956015710401708315320849572132371308472172545:BUY",
+    "time": 1797944101131,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Eclipse vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
+    "slug": "dota2-ecp-v2-2026-12-22",
+    "outcome": "V",
+    "asset": "727398301378446797549064578736956015710401708315320849572132371308472172545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe8fccc0b44f5230e020e91833913c9881a6a7dd0efb226ee5a6a4302abb59bc9",
+    "reason": "not enough cash ($2.74) for $9.78"
   }
 ]
