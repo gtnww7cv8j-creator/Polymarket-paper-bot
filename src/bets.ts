@@ -121,5 +121,6 @@ export async function writeBetsCsv() {
   lines.push([q("Account value"), "", "", "", "", m(s.startingCash), "", m(equity), m(equity - s.startingCash), q("P&L vs $" + s.startingCash + " start")].join(","));
   lines.push([q("Updated " + new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC · paper money only")].join(","));
   writeFileSync(join(DATA_DIR, "bets.csv"), lines.join("\n") + "\n");
-  return { rows: out.length, pnl: equity - s.startingCash };
+  const n = (st: string) => out.filter((r) => r.status === st).length;
+  return { rows: out.length, pnl: equity - s.startingCash, won: n("Won"), lost: n("Lost"), sold: n("Sold") };
 }

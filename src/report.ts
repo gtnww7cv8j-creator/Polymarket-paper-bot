@@ -8,8 +8,9 @@ const usd = (n: number) => (n < 0 ? "-$" : "$") + Math.abs(n).toFixed(2);
 const open = Object.values(s.positions);
 const openValue = open.reduce((a, p) => a + p.shares * (p.lastPrice ?? 0), 0);
 const equity = s.cash + openValue;
-const settled = trades.filter((t) => t.pnl !== null && t.pnl !== undefined);
-const wins = settled.filter((t) => (t.pnl ?? 0) >= 0.01).length, losses = settled.filter((t) => (t.pnl ?? 0) <= -0.01).length; // ignore crumbs
+// Count per bet, the same way the bets list (bets.csv) does.
+import { writeBetsCsv } from "./bets.ts";
+const b = await writeBetsCsv();
 const esc = (x: string) => String(x ?? "").replace(/\|/g, "\\|");
 
 const lines = [
@@ -17,9 +18,9 @@ const lines = [
   ``,
   `_Updated ${new Date().toUTCString()} · paper money only_`,
   ``,
-  `| Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |`,
+  `| Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |`,
   `|---|---|---|---|---|---|`,
-  `| ${usd(equity)} | **${usd(equity - s.startingCash)}** | ${usd(s.cash)} | ${usd(s.realizedPnl)} | ${open.length} | ${wins} / ${losses} |`,
+  `| ${usd(equity)} | **${usd(equity - s.startingCash)}** | ${usd(s.cash)} | ${usd(s.realizedPnl)} | ${open.length} | ${b.won} / ${b.lost} / ${b.sold} |`,
   ``,
   `## Open bets`,
   ``,
@@ -39,7 +40,4 @@ const lines = [
 writeFileSync(join(DATA_DIR, "REPORT.md"), lines.join("\n"));
 console.log(`Report: equity ${usd(equity)}, P&L ${usd(equity - s.startingCash)}`);
 
-// Also refresh the spreadsheet-friendly bets file.
-import { writeBetsCsv } from "./bets.ts";
-const b = await writeBetsCsv();
 console.log(`bets.csv: ${b.rows} bets, P&L $${b.pnl.toFixed(2)}`);

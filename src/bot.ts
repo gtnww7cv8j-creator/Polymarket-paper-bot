@@ -97,6 +97,9 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
   const price = (await getMidpoint(t.asset)) ?? t.price; // fill at current mid, fall back to their price
+  // The 2c-98c rule applies to the price WE pay, not just the trader's (thin markets can be far apart).
+  if (price < config.minPrice || price > config.maxPrice)
+    return appendTrade(entry(t, who, { reason: `market price now ${price} outside ${config.minPrice}-${config.maxPrice} (trader paid ${t.price})` }));
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
     outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin };
