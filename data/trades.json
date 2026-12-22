@@ -4325,24 +4325,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xa19e693c3ce6bab4dfc5c0216cbd3acb6fe72390dd84d7c797e3c2d18ce197b8:550084669811050640172119855666909487017724431009689600297252690744987090945:SELL",
-    "time": 1797960434306,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 22, 12:25PM-12:30PM ET",
-    "slug": "btc-updown-5m-1797960300",
-    "outcome": "Down",
-    "asset": "550084669811050640172119855666909487017724431009689600297252690744987090945",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa19e693c3ce6bab4dfc5c0216cbd3acb6fe72390dd84d7c797e3c2d18ce197b8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc18e2cc16955f21a89a69c8a244c7e9ed2586b1d9dae7ab8951d57236429670d:525146913389951903678806712122045852602366013466913712316982737718097215489:BUY",
     "time": 1797960487474,
     "status": "SKIPPED",
@@ -9758,5 +9740,23 @@
     "usd": 0,
     "pnl": -11.39,
     "reason": "market resolved: lost"
+  },
+  {
+    "id": "0xfc2a5618a3e45e551d29a93a1c3df3fb886c118c7a879db70bf23cf50dde07b0:979220163182478889591402274105895001490712224637486378324257589050803748865:BUY",
+    "time": 1797964221951,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Raphael Warnock not announce a run for the Democratic nomination before 2028?",
+    "slug": "will-raphael-warnock-not-announce-a-run-for-the-democratic-nomination-before-2028",
+    "outcome": "No",
+    "asset": "979220163182478889591402274105895001490712224637486378324257589050803748865",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfc2a5618a3e45e551d29a93a1c3df3fb886c118c7a879db70bf23cf50dde07b0",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
