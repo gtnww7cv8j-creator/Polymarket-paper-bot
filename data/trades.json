@@ -3529,24 +3529,6 @@
     "reason": "trader bet $12 vs usual $9 (1.4x)"
   },
   {
-    "id": "0x0f36d2ebe218dddd684c17b911e740805564b873adc12b126146fa0a16cd8fdb:888479740199683001031026095279804651503136439260356191768723879034213105665:BUY",
-    "time": 1797930256003,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will the price of Bitcoin be above $42,000 on December 22?",
-    "slug": "bitcoin-above-42k-on-december-22-2026",
-    "outcome": "No",
-    "asset": "888479740199683001031026095279804651503136439260356191768723879034213105665",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f36d2ebe218dddd684c17b911e740805564b873adc12b126146fa0a16cd8fdb",
-    "reason": "price 0.01 outside 0.02-0.98"
-  },
-  {
     "id": "0x628722e1175205887a19b334a79cb2e9d78b3c99a91c0d0b2adb58f270d66328:1113224910587543259224565046456592867987312291243005616747033539003423917313:BUY",
     "time": 1797930256042,
     "status": "SKIPPED",
@@ -9125,5 +9107,23 @@
     "pnl": null,
     "sourceTx": "0x883e762e31a831fd6ee59af84c3962cd1cfd04a8f069979b027cd41442f41efe",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xbb4c2ab8db410403d6386f7b3721aeec4c3296fdf789eab417d807829237779a:881516575565405638530874631736816986858757704260167388836426033449635151873:BUY",
+    "time": 1797933878657,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will David Lisnard win the most votes in a department of metropolitan France in the first round of the 2027 French presidential election?",
+    "slug": "france-first-round-david-lisnard-wins-a-metropolitan-department",
+    "outcome": "No",
+    "asset": "881516575565405638530874631736816986858757704260167388836426033449635151873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb4c2ab8db410403d6386f7b3721aeec4c3296fdf789eab417d807829237779a",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
