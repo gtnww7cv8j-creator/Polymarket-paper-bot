@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0xc42fe2956e7d4e9dbc69807638ee7e62296cf22ec8a61c25fb3d5f2933b84b22:1047869400800082148412450186845621952631296914029699975992120327421883842560:BUY",
-    "time": 1797923729260,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will JD Vance and Abdul El-Sayed not shake hands at the Senate swearing-in?",
-    "slug": "vance-el-sayed-swearing-in-handshake-none",
-    "outcome": "Yes",
-    "asset": "1047869400800082148412450186845621952631296914029699975992120327421883842560",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc42fe2956e7d4e9dbc69807638ee7e62296cf22ec8a61c25fb3d5f2933b84b22",
-    "reason": "settles 2027-01-04, more than 2 days out"
-  },
-  {
     "id": "0xce8566c97131b45968a5f745cceade94255d227201e1b761a9ec66c45ce83cad:1296520515668457466403774918730536079940847055809720601108878103203289235457:BUY",
     "time": 1797923729380,
     "status": "SKIPPED",
@@ -8755,6 +8737,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x0885c3e5b3564a61a59e4a14b4db74cc5c89cd9def6eb1ac1fa9b7181eba38b8",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x22fa7b9334f57609930cc1a4f98e37d6dab70109f00fcde3db7724bcbf7ad610:848286576173727946841711147634039038395320664126314891336308714616205082625:SELL",
+    "time": 1797927755791,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 22, 3:20AM-3:25AM ET",
+    "slug": "btc-updown-5m-1797927600",
+    "outcome": "Down",
+    "asset": "848286576173727946841711147634039038395320664126314891336308714616205082625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x22fa7b9334f57609930cc1a4f98e37d6dab70109f00fcde3db7724bcbf7ad610",
     "reason": "no matching position to sell"
   }
 ]
