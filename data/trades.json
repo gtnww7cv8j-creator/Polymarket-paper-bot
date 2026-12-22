@@ -8631,5 +8631,23 @@
     "pnl": null,
     "sourceTx": "0x9c17a0777383557634dff3c6bdf762022a166a9ad81a748a618b75f5b80caa5d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4bef21070f04e33dd54cbb2797678c835937c625f1bab0437c51b0cecec98f9c:626238821956364243977794617543945462311968126809054285179084053216487276544:BUY",
+    "time": 1797919337809,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Ethereum reach $1,500 on December 22?",
+    "slug": "will-ethereum-reach-1500-on-december-22-2026",
+    "outcome": "Yes",
+    "asset": "626238821956364243977794617543945462311968126809054285179084053216487276544",
+    "price": 0.465,
+    "shares": 10.7527,
+    "usd": 5,
+    "pnl": null,
+    "sourceTx": "0x4bef21070f04e33dd54cbb2797678c835937c625f1bab0437c51b0cecec98f9c",
+    "reason": "trader bet $2 vs usual $2 (1.0x)"
   }
 ]
