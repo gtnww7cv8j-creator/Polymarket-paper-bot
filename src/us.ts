@@ -72,8 +72,8 @@ export type UsPick = { slug: string; long: boolean; label: string };
 export type IntlMarket = { question: string; kind: string; line?: number; outcome: string; outcomes: string[] };
 
 // Find the US market and side that is the same bet as our international pick, or say why not.
-export function matchMarket(ev: UsEvent, m: IntlMarket): UsPick | string {
-  const mk = (ev.markets ?? []).filter((x) => !x.closed && x.status !== "MARKET_STATUS_RESOLVED");
+export function matchMarket(ev: UsEvent, m: IntlMarket, includeClosed = false): UsPick | string {
+  const mk = (ev.markets ?? []).filter((x) => includeClosed || (!x.closed && x.status !== "MARKET_STATUS_RESOLVED"));
   const sideOf = (x: UsMarket, f: (sd: NonNullable<UsMarket["marketSides"]>[number]) => boolean) => x.marketSides?.find(f);
   if (m.kind === "moneyline") {
     const yesNo = m.outcomes.length === 2 && /^yes$/i.test(m.outcomes[0]);
