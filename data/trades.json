@@ -4204,24 +4204,6 @@
     "reason": "trader bet $50 vs usual $16 (3.1x)"
   },
   {
-    "id": "0xa77ff5961ebbf0647864dea1c0c954152f5c12ccbd5395beef4d61154cd8d26a:6259181679530407897627398063432057250943267789923032788399921963904367925419:BUY",
-    "time": 1797957083269,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kimi (Moonshot AI) IPO by June 30, 2027?",
-    "slug": "will-kimi-moonshot-ai-ipo-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "6259181679530407897627398063432057250943267789923032788399921963904367925419",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa77ff5961ebbf0647864dea1c0c954152f5c12ccbd5395beef4d61154cd8d26a",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xc8372eae1ab8bf408efcad84cdfd9abf966bd1c360c2dff9b07f9af01e235690:496522340409940515500976620906405262135328084863614419929771155480742199297:BUY",
     "time": 1797957083410,
     "status": "SKIPPED",
@@ -9741,5 +9723,23 @@
     "pnl": null,
     "sourceTx": "0x0fafd2ab312f910e915d236e5734772590e906b27e891cb26247f206d4065b28",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xfcc918f6d29a869f97db02d10b5cf95bf9a248f50d4123526eb42fb394d4a103:591467014843463045814197864719566127534599092974029896013875585340430876672:BUY",
+    "time": 1797961692403,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Trump admin releases or unredacts new Epstein files by March 31, 2027?",
+    "slug": "will-trump-admin-release-any-more-epstein-related-files-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "591467014843463045814197864719566127534599092974029896013875585340430876672",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfcc918f6d29a869f97db02d10b5cf95bf9a248f50d4123526eb42fb394d4a103",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
