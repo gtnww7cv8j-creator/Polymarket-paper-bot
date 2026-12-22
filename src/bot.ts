@@ -47,6 +47,9 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
     return appendTrade(entry(t, who, { reason: end ? `settles ${new Date(end).toISOString().slice(0, 10)}, more than ${config.maxDaysToSettle} days out` : "no settle date" }));
   if (t.price < config.minPrice || t.price > config.maxPrice)
     return appendTrade(entry(t, who, { reason: `price ${t.price} outside ${config.minPrice}-${config.maxPrice}` }));
+  // Never hold both sides of the same bet (happens when two copied traders disagree).
+  const other = Object.values(s.positions).find((p) => p.conditionId === t.conditionId && p.asset !== t.asset && p.shares > 0);
+  if (other) return appendTrade(entry(t, who, { reason: `we already hold the other side (${other.outcome})` }));
   const sized = stakeFor(s, t, typicalUsd);
   if (sized.usd < config.minStakeUsd)
     return appendTrade(entry(t, who, { reason: `too small: would be $${sized.usd.toFixed(2)}, minimum is $${config.minStakeUsd}` }));
