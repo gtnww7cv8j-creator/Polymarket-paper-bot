@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0x77e6997fa436398aa9b6444ff9b429f81f721a373590464ce401afdfe682aa1e:892782187519361017125008402573723389500086417136005170853790220448994164737:BUY",
-    "time": 1797917487282,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Ethereum reach $1,600 in December?",
-    "slug": "will-ethereum-reach-1600-in-december-2026",
-    "outcome": "No",
-    "asset": "892782187519361017125008402573723389500086417136005170853790220448994164737",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x77e6997fa436398aa9b6444ff9b429f81f721a373590464ce401afdfe682aa1e",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x2ffdda7177ca07ca722712c0525f2d007a8b4a422c44692c59b8276dc0db81ee:697739148536815983356297294379065924517304531218507202448827055855756115968:BUY",
     "time": 1797917487286,
     "status": "SKIPPED",
@@ -8684,5 +8666,23 @@
     "pnl": null,
     "sourceTx": "0xfaff1b806f23e0fc5a5abd120f1d7f7627b297891a5a2a6baca41f0b4ef5a2df",
     "reason": "too small: would be $1.55, minimum is $5"
+  },
+  {
+    "id": "0xc672d6b7dc52c3853cac4d1a82487fc6b20c6405e4a0e90a35dd4b5f4162e27f:82662535924441235443132465838061597581586336437822712289087587073301312887388:BUY",
+    "time": 1797920075393,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Variational FDV above $500M one day after launch?",
+    "slug": "variational-fdv-above-500m-one-day-after-launch-547-272",
+    "outcome": "No",
+    "asset": "82662535924441235443132465838061597581586336437822712289087587073301312887388",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc672d6b7dc52c3853cac4d1a82487fc6b20c6405e4a0e90a35dd4b5f4162e27f",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
