@@ -3358,24 +3358,6 @@
     "reason": "trader bet $15 vs usual $15 (1.0x)"
   },
   {
-    "id": "0x91a3df1fadf78b2e6556953eec75a917eecddf2d73377481b67163470b332658:499282695272216290967944618290059803481105731555591869867948166819971334145:BUY",
-    "time": 1797928994848,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Bitcoin dip to $43,000 on December 22?",
-    "slug": "will-bitcoin-dip-to-43k-on-december-22-2026",
-    "outcome": "No",
-    "asset": "499282695272216290967944618290059803481105731555591869867948166819971334145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x91a3df1fadf78b2e6556953eec75a917eecddf2d73377481b67163470b332658",
-    "reason": "crypto limit: 9 crypto bets already open (max 2)"
-  },
-  {
     "id": "0x843344addbfaa30d43a85703cbb89c4aabd91ef75f9b7b0ddadc52550a8ec025:457216817304777256237078585237056199560314090011798345159315964773890260992:SELL",
     "time": 1797928995669,
     "status": "SKIPPED",
@@ -9034,6 +9016,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xf158446d1875c9ce9eb758143ea30172c98c145dc599a2c3853b5876118f0972",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe442f4271dddafa1e07d7ded0055bd9e6805839d6bb1de11d0537eb45b18c320:55764212211467781322980371912612507865974994976253196346176314491480419639168:SELL",
+    "time": 1797932653626,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+    "traderName": "VirIntrepidus",
+    "title": "Will Marine Le Pen win the 2027 French presidential election?",
+    "slug": "will-marine-le-pen-win-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "55764212211467781322980371912612507865974994976253196346176314491480419639168",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe442f4271dddafa1e07d7ded0055bd9e6805839d6bb1de11d0537eb45b18c320",
     "reason": "no matching position to sell"
   }
 ]
