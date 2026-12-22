@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf49ad2f01d401a641cf91ca008d542f7c218b587e8fdb7a037ebbb4ab59155bb:40716269990998375556304785670243786277041426991771774947000640576572897579882:BUY",
-    "time": 1797970297541,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 26+ on December 31?",
-    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-be-26-on-december-31",
-    "outcome": "Yes",
-    "asset": "40716269990998375556304785670243786277041426991771774947000640576572897579882",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf49ad2f01d401a641cf91ca008d542f7c218b587e8fdb7a037ebbb4ab59155bb",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8546d80168bfac371d2506325c00a30d3b464d68e42ac28a36674233815dd229:861672970818843198759699622764686809588380067087907482241451940301298991104:BUY",
     "time": 1797970297714,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x6ae750beb2004475527fda234c8c914b97bd50767785df2301c256f286e9e5a8",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3412e53ed48ddf6017b3381b58ca4c998ab949eef217d635e6b05c05be5aff8e:79740879627228620173175239664708770380067618299849212546408679989118842577318:BUY",
+    "time": 1797974156819,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Iran leadership change by December 31, 2027?",
+    "slug": "iran-leadership-change-by-december-31-2027",
+    "outcome": "No",
+    "asset": "79740879627228620173175239664708770380067618299849212546408679989118842577318",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3412e53ed48ddf6017b3381b58ca4c998ab949eef217d635e6b05c05be5aff8e",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
