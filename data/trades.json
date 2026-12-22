@@ -2636,24 +2636,6 @@
     "reason": "trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit"
   },
   {
-    "id": "0xc612fe0bd73fc8604ca1fc73fe40f57aa1175d9f64428d20defabd7d3245fc46:532656557178854064083083965871792416714022642603410728784550178178635661313:BUY",
-    "time": 1797899628228,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Marco Rubio visit Cuba by June 30, 2027?",
-    "slug": "will-marco-rubio-visit-cuba-by-june-30-2027",
-    "outcome": "No",
-    "asset": "532656557178854064083083965871792416714022642603410728784550178178635661313",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc612fe0bd73fc8604ca1fc73fe40f57aa1175d9f64428d20defabd7d3245fc46",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x60ada9e8800d9a5301d420d1ff519c871f81a18cc989f3a19c8932371b77e7a9:814004520588766016190605030487236573396926907940953679410369937110128918529:BUY",
     "time": 1797899663252,
     "status": "SKIPPED",
@@ -8051,5 +8033,23 @@
     "pnl": null,
     "sourceTx": "0x1181f1ae9f24f16268b14c7d9730604c190b76a7907c48df4f9c27112f393101",
     "reason": "price 0.012 outside 0.02-0.98"
+  },
+  {
+    "id": "0xdec9e0b8d75766fec7994d598138d3cf2f1337437fe0724f051a6448d0f10d6a:471765863762511030739576139796825266334304398780703304904112966646596894720:BUY",
+    "time": 1797902579328,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Haze vs DNK (BO3) - CCT Europe Contenders #12 Playoffs",
+    "slug": "cs2-haze-dnk2-2026-12-21",
+    "outcome": "Haze",
+    "asset": "471765863762511030739576139796825266334304398780703304904112966646596894720",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdec9e0b8d75766fec7994d598138d3cf2f1337437fe0724f051a6448d0f10d6a",
+    "reason": "not enough cash ($2.80) for $13.7"
   }
 ]
