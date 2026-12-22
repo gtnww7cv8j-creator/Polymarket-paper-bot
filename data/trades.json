@@ -4290,24 +4290,6 @@
     "reason": "trader paid 0.85 · trader bet $13 vs usual $10 (1.3x)"
   },
   {
-    "id": "0xdcca50e7c85493a51742631b217c2a4c48d3749708ec183f238508e605cd43fb:92348480979482213356367490635195422959035162403379992026892871174527396127238:BUY",
-    "time": 1797958887425,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tuyo launch a token by September 30, 2027?",
-    "slug": "will-tuyo-launch-a-token-by-september-30-2027",
-    "outcome": "Yes",
-    "asset": "92348480979482213356367490635195422959035162403379992026892871174527396127238",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdcca50e7c85493a51742631b217c2a4c48d3749708ec183f238508e605cd43fb",
-    "reason": "settles 2027-10-01, more than 2 days out"
-  },
-  {
     "id": "0xc3c86b829a35c2364b279f45c653cfa0a7b261c47b2408ea84c87c4b4b7a15c0:462337808318694804932576917095329954390296109348615084258015367521191854080:SELL",
     "time": 1797958887890,
     "status": "SKIPPED",
@@ -9741,5 +9723,23 @@
     "pnl": null,
     "sourceTx": "0x3a602bcab2699ac4d0afd52398fc8baa2bbe1f14b726c83549b6f6cb0dead7f9",
     "reason": "not enough cash ($1.24) for $10.51"
+  },
+  {
+    "id": "0xee7b1ddf43e5f3d0c03e56650723ae78ca240f48229920372eefa8e2fa5adb6b:677543267624019413112931607718454883818303599467773299349239000591992094721:BUY",
+    "time": 1797963129243,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: gpk Team vs Stray Team - Game 2 Winner",
+    "slug": "dota2-gpktea-st1-2026-12-22-game2",
+    "outcome": "Stray Team",
+    "asset": "677543267624019413112931607718454883818303599467773299349239000591992094721",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xee7b1ddf43e5f3d0c03e56650723ae78ca240f48229920372eefa8e2fa5adb6b",
+    "reason": "we already hold the other side (gpk Team)"
   }
 ]
