@@ -93,7 +93,7 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   if (room < minStake)
     return appendTrade(entry(t, who, { reason: `bet limit: already $${onGame.toFixed(2)} on this bet (max $${cap.toFixed(2)} = ${(crypto ? config.cryptoMaxPct : config.maxPerGamePct) * 100}% of the account${longShot ? ", long shot" : ""})` }));
   const stake = Math.min(sized.usd, room);
-  const note = sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} bet limit` : "");
+  const note = `trader paid ${t.price} · ` + sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} bet limit` : "");
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
   // Paper buys fill at the real asking price (cheapest seller), like a real order would.
@@ -102,9 +102,16 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   // The 2c-98c rule applies to the price WE pay, not just the trader's (thin markets can be far apart).
   if (price < config.minPrice || price > config.maxPrice)
     return appendTrade(entry(t, who, { reason: `asking price ${price} outside ${config.minPrice}-${config.maxPrice} (trader paid ${t.price})` }));
-  const gap = Math.abs(price - t.price) / t.price;
-  if (gap > config.maxSlippagePct)
-    return appendTrade(entry(t, who, { reason: `price moved: asking ${price} vs trader's ${t.price} (${Math.round(gap * 100)}% apart, max ${Math.round(config.maxSlippagePct * 100)}%)` }));
+  const gap = (price - t.price) / t.price, pct = (x: number) => `${Math.round(x * 1000) / 10}%`;
+  if (gap > config.maxSlippageUpPct)
+    return appendTrade(entry(t, who, { reason: `slippage: asking ${price} vs trader's ${t.price} (${pct(gap)} higher, max ${pct(config.maxSlippageUpPct)})` }));
+  if (-gap > config.maxSlippagePct)
+    return appendTrade(entry(t, who, { reason: `price moved: asking ${price} vs trader's ${t.price} (${pct(-gap)} lower, max ${pct(config.maxSlippagePct)})` }));
+  if (config.budgetUsd > 0) {
+    const inPlay = Object.values(s.positions).reduce((a, p) => a + p.cost, 0);
+    if (inPlay + stake > config.budgetUsd + 1e-9)
+      return appendTrade(entry(t, who, { reason: `over budget: $${inPlay.toFixed(2)} already in open bets + $${stake} > $${config.budgetUsd} budget` }));
+  }
   const shares = r4(stake / price);
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
     outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin };

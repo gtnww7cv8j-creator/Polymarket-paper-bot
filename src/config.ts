@@ -24,7 +24,9 @@ export const config = {
   cryptoMaxPct: num("CRYPTO_MAX_PCT", 0.02),         // a crypto bet: at most this share of the account (adds included)
   cryptoMaxOpen: num("CRYPTO_MAX_OPEN", 2),           // at most this many crypto bets open at once
   cryptoMinStakeUsd: num("CRYPTO_MIN_STAKE_USD", 1),  // crypto is exempt from the $5 minimum (2% is under $5)
-  maxSlippagePct: num("MAX_SLIPPAGE_PCT", 0.10), // skip if our buy price is more than this far from the trader's, either way
+  maxSlippageUpPct: num("MAX_SLIPPAGE_UP_PCT", 0.015), // skip if the asking price is more than this ABOVE what the trader paid (Michael: 1.5%)
+  maxSlippagePct: num("MAX_SLIPPAGE_PCT", 0.10),        // skip if it is more than this BELOW what they paid (price moved against the bet)
+  budgetUsd: num("BUDGET_USD", 0),                       // Michael's budget: max total paid into open bets. 0 = off. Only change on his word.
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),
   dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",

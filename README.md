@@ -19,7 +19,8 @@ https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one
   directly (no sign-up), and simulates buys at the real asking price (sells at the midpoint).
 - Paper bankroll starts at **$100**. Change it with `STARTING_CASH`.
 - Skips trades older than 10 minutes when first seen, and outcomes priced below 2¢ or above 98¢.
-- Skips a buy when the asking price is more than 10% away from what the trader paid, either way (MAX_SLIPPAGE_PCT), or when no one is selling.
+- Skips a buy when the asking price is more than 1.5% above what the trader paid (MAX_SLIPPAGE_UP_PCT), more than 10% below it (MAX_SLIPPAGE_PCT), or when no one is selling.
+- Optional budget (BUDGET_USD, off by default; set only on Michael's word): max total paid into open bets; buys that would exceed it are skipped.
 - **Live trading is not wired up.** `MODE=live` refuses to run.
 
 ## Running on GitHub (Mac can be off)
