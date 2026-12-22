@@ -4411,24 +4411,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x7203d88036eadb20dc333295d0690fe69b55b28aadadc13d3144d65d722648cc:1086374733976542659154780196148440708626762794269073265316558715977813983744:BUY",
-    "time": 1797973268561,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Israel fail to pass a national budget by May 9, 2027?",
-    "slug": "will-israel-fail-to-pass-a-national-budget-by-may-9-2027",
-    "outcome": "Yes",
-    "asset": "1086374733976542659154780196148440708626762794269073265316558715977813983744",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7203d88036eadb20dc333295d0690fe69b55b28aadadc13d3144d65d722648cc",
-    "reason": "settles 2027-05-10, more than 2 days out"
-  },
-  {
     "id": "0x43cf7bd5b8a1ee0a422f027672c934e6ca382b791970d2d4ddfbff05b19a8740:643640192262261026248363257610967102668431491400290961065543015121069015040:SELL",
     "time": 1797973269533,
     "status": "SKIPPED",
@@ -9897,5 +9879,23 @@
     "pnl": null,
     "sourceTx": "0x934cf0eda6cccf7ebc9c07ea3a96684d67e039777896e85feaa382155f3555f3",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xf9d7c63bd76792d7f8df4387c3ed603d2d436fc647637f63aaab28e9fff695d7:480037963020277812786048836838364703811215170992661811275539122929610522624:BUY",
+    "time": 1797975971760,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Toledo vs. Georgia Southern",
+    "slug": "cfb-toledo-gas-2026-12-22",
+    "outcome": "Toledo",
+    "asset": "480037963020277812786048836838364703811215170992661811275539122929610522624",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf9d7c63bd76792d7f8df4387c3ed603d2d436fc647637f63aaab28e9fff695d7",
+    "reason": "too small: would be $0.38, minimum is $5"
   }
 ]
