@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:43:32 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:44:34 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $247.99 | **$82.99** | $10.81 | $95.95 | 21 | 35 / 32 / 9 |
+| $249.43 | **$84.43** | $10.81 | $95.95 | 21 | 35 / 32 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $22.15 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.21 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.25 | xtxpleasecallme |
 | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $21.75 | $39.53 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.74 | xtxpleasecallme |
-| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $27.77 | xtxpleasecallme |
+| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $29.27 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $14.92 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.97 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.86 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $9.62 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.36 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
