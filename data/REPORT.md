@@ -1,18 +1,19 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:02:07 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:03:09 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $197.59 | **$32.59** | $21.85 | $36.65 | 17 | 23 / 17 |
+| $197.27 | **$32.27** | $5.66 | $36.65 | 17 | 23 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Pacers vs. Lakers | Lakers | $39.77 | $39.51 | surfandturf |
-| Bulls vs. Heat | Heat | $28.61 | $43.50 | Multicoloured-Serf |
-| Bulls vs. Heat | Bulls | $19.53 | $2.55 | Multicoloured-Serf |
+| Bulls vs. Heat | Heat | $28.61 | $43.14 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $21.37 | Multicoloured-Serf |
+| Bulls vs. Heat | Bulls | $19.53 | $2.59 | Multicoloured-Serf |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $15.73 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.01 | 0xe4a57385 |
 | Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.47 | xtxpleasecallme |
@@ -20,7 +21,6 @@ _Updated Tue, 22 Dec 2026 03:02:07 GMT · paper money only_
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.62 | xtxpleasecallme |
 | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $7.29 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 230.5 | Under | $5.18 | $5.18 | Multicoloured-Serf |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.05 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
@@ -32,6 +32,8 @@ _Updated Tue, 22 Dec 2026 03:02:07 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.06 |  | trader bet $139 vs usual $86 (1.6x) |
+| 12-22 03:02 | BUY | Pacers vs. Lakers: O/U 230.5 | Under | $8.13 |  | trader bet $141 vs usual $86 (1.6x) |
 | 12-22 02:59 | BUY | Bulls vs. Heat | Bulls | $19.53 |  | trader bet $599 vs usual $86 (6.9x) |
 | 12-22 02:59 | BUY | Pacers vs. Lakers | Lakers | $19.86 |  | trader bet $2703 vs usual $11 (241.3x) |
 | 12-22 02:58 | BUY | Pacers vs. Lakers: O/U 231.5 | Under | $7.29 |  | trader bet $126 vs usual $86 (1.5x) |
@@ -70,5 +72,3 @@ _Updated Tue, 22 Dec 2026 03:02:07 GMT · paper money only_
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 4% (mirrors trader) |
 | 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 2% (mirrors trader) |
-| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.31 | $0.07 | sold 34% (mirrors trader) |
-| 12-21 21:43 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.01 | $0.00 | sold 1% (mirrors trader) |

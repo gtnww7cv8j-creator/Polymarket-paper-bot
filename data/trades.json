@@ -8245,5 +8245,41 @@
     "pnl": null,
     "sourceTx": "0xaba026fbe6daa553ad5f9594cfed2a4156b929e12e9aa5e418b288b70fbdb351",
     "reason": "too small: would be $0.23, minimum is $5"
+  },
+  {
+    "id": "0x47e56abfb7580b1d399d84b86c1f17861f23584c68a384c0db6f72a27e71e082:474687499372152101259748894744327951782501004531799740779868575429856067585:BUY",
+    "time": 1797908537804,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pacers vs. Lakers: O/U 230.5",
+    "slug": "nba-ind-lal-2026-12-21-total-230pt5",
+    "outcome": "Under",
+    "asset": "474687499372152101259748894744327951782501004531799740779868575429856067585",
+    "price": 0.495,
+    "shares": 16.4242,
+    "usd": 8.13,
+    "pnl": null,
+    "sourceTx": "0x47e56abfb7580b1d399d84b86c1f17861f23584c68a384c0db6f72a27e71e082",
+    "reason": "trader bet $141 vs usual $86 (1.6x)"
+  },
+  {
+    "id": "0x2613c6ae47d111c628151eb639040a4cf9e643954dcf571685c53dd2bd292722:474687499372152101259748894744327951782501004531799740779868575429856067585:BUY",
+    "time": 1797908537961,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pacers vs. Lakers: O/U 230.5",
+    "slug": "nba-ind-lal-2026-12-21-total-230pt5",
+    "outcome": "Under",
+    "asset": "474687499372152101259748894744327951782501004531799740779868575429856067585",
+    "price": 0.495,
+    "shares": 16.2828,
+    "usd": 8.06,
+    "pnl": null,
+    "sourceTx": "0x2613c6ae47d111c628151eb639040a4cf9e643954dcf571685c53dd2bd292722",
+    "reason": "trader bet $139 vs usual $86 (1.6x)"
   }
 ]
