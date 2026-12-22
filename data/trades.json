@@ -4377,24 +4377,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa8bb485dcc535d080c4b8ba849a430e96802781f5a1b2a11c14b131abfe85ec2:82255947800251865686030791004895474527889511995064252649325575483840278890258:BUY",
-    "time": 1797968239929,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Fernando Mendoza win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?",
-    "slug": "will-fernando-mendoza-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217962",
-    "outcome": "No",
-    "asset": "82255947800251865686030791004895474527889511995064252649325575483840278890258",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa8bb485dcc535d080c4b8ba849a430e96802781f5a1b2a11c14b131abfe85ec2",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0x55ffd591f53204811c66d7462a0648034b5106f9861634e2e0898e905e15d351:603569579859158214280281419477804442042067548602343132323428687496479768576:BUY",
     "time": 1797968239947,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xed9c2a046c26e3517ff2b19702cf3a2bf453b0960046df8ebf8428ea944353a4",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x79f77f5d82cf2ff718e66ad357d04b2cbaeb540bb5d936b1f2c989c01e1bd59a:636437252784703720102557348705618674066019612395862272708361380796422946817:SELL",
+    "time": 1797970817479,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 22, 3:20PM-3:25PM ET",
+    "slug": "btc-updown-5m-1797970800",
+    "outcome": "Down",
+    "asset": "636437252784703720102557348705618674066019612395862272708361380796422946817",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x79f77f5d82cf2ff718e66ad357d04b2cbaeb540bb5d936b1f2c989c01e1bd59a",
+    "reason": "no matching position to sell"
   }
 ]
