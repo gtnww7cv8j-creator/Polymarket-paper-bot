@@ -2670,24 +2670,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfdda3818ad0061e17f23392d5f5d9202ff6a9a27140bdbda1e2273ad326f0d32:1161297403051423488981722242737552176255246701156341893708792157761131519232:BUY",
-    "time": 1797905745318,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Meta Muse Spark model release by December 31, 2026?",
-    "slug": "will-there-be-no-next-meta-muse-spark-model-release-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "1161297403051423488981722242737552176255246701156341893708792157761131519232",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfdda3818ad0061e17f23392d5f5d9202ff6a9a27140bdbda1e2273ad326f0d32",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8143f03f53c80e87e2912ccbb8b8cfaeceda1c022f39a5d7308d3c170a754393:22386174019133666900094967553669265613719119928706366321417005378800704492949:BUY",
     "time": 1797905817182,
     "status": "SKIPPED",
@@ -8245,5 +8227,23 @@
     "pnl": null,
     "sourceTx": "0xa45ce7bc7c87acc021b73ef46517a4151c7bf7f4e31f747a6e0bf059581dc972",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xaba026fbe6daa553ad5f9594cfed2a4156b929e12e9aa5e418b288b70fbdb351:881782369710486026645282939863303825961988450200659600431336853598713675776:BUY",
+    "time": 1797908501250,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Nuggets vs. Clippers",
+    "slug": "nba-den-lac-2026-12-21",
+    "outcome": "Nuggets",
+    "asset": "881782369710486026645282939863303825961988450200659600431336853598713675776",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaba026fbe6daa553ad5f9594cfed2a4156b929e12e9aa5e418b288b70fbdb351",
+    "reason": "too small: would be $0.23, minimum is $5"
   }
 ]
