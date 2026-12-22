@@ -4011,24 +4011,6 @@
     "reason": "trader bet $12 vs usual $9 (1.3x)"
   },
   {
-    "id": "0x2aec1bac25fc219a86b665444b3c907bdb06d5e798ef693c9481b9833de956d8:769835368987398281345897289898491396714199562149927769532318789871060647936:BUY",
-    "time": 1797947988031,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "SC Braga vs. Académico de Viseu FC: Both Teams to Score",
-    "slug": "por-scb-acv-2026-12-22-btts",
-    "outcome": "Yes",
-    "asset": "769835368987398281345897289898491396714199562149927769532318789871060647936",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2aec1bac25fc219a86b665444b3c907bdb06d5e798ef693c9481b9833de956d8",
-    "reason": "too small: would be $2.70, minimum is $5"
-  },
-  {
     "id": "0xb885b5a28923072633c928f740203edd1abbddf5bdd252215843eb453918f271:44442174423255410949283280038699708627678172869731971445934228685080227158529:BUY",
     "time": 1797948024044,
     "status": "SKIPPED",
@@ -9566,5 +9548,23 @@
     "pnl": null,
     "sourceTx": "0x547184296712fff2e3d79cc6fea5f9d66ab33af0d5181743457fc3e151ea9572",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcba19fe446bead45578f4a6fd8d9d7cb23995aefe838099e4de943c7b926c28a:71058448775653964768416406582226564962768503266915557620468379780319118587762:BUY",
+    "time": 1797952884647,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kamala Harris run but lose the 2028 Democratic nomination?",
+    "slug": "will-kamala-harris-run-but-lose-the-2028-democratic-nomination",
+    "outcome": "No",
+    "asset": "71058448775653964768416406582226564962768503266915557620468379780319118587762",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcba19fe446bead45578f4a6fd8d9d7cb23995aefe838099e4de943c7b926c28a",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
