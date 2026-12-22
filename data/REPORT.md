@@ -1,33 +1,33 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 11:25:45 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 11:26:47 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $281.68 | **$116.68** | $84.27 | $118.81 | 22 | 37 / 25 |
+| $280.74 | **$115.74** | $84.27 | $118.81 | 22 | 37 / 25 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $25.00 | xtxpleasecallme |
-| Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 | $29.86 | xtxpleasecallme |
+| Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $25.00 | $28.94 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Bangkok United FC vs. Chiangrai United: O/U 1.5 | Over | $17.15 | $17.04 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.38 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.10 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.76 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.17 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.27 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.86 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $12.04 | xtxpleasecallme |
+| Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $11.79 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $9.22 | xtxpleasecallme |
 | Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $13.33 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $6.68 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.32 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.41 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.66 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.84 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $3.61 | cornboy |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.72 | cornboy |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.89 | xtxpleasecallme |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $3.67 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.10 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.43 | xtxpleasecallme |
