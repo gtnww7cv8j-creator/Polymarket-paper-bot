@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 01:32:27 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 01:33:29 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $168.10 | **$3.10** | $2.80 | -$7.02 | 16 | 21 / 15 |
+| $166.49 | **$1.49** | $2.80 | -$7.02 | 16 | 21 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| 76ers vs. Hornets | Hornets | $40.78 | $56.57 | VirIntrepidus |
-| Spread: Magic (-11.5) | Kings | $16.34 | $4.55 | VirIntrepidus |
-| Spread: Magic (-11.5) | Magic | $16.34 | $27.44 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $13.22 | VirIntrepidus |
-| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $8.21 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.39 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $6.50 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.75 | xtxpleasecallme |
+| 76ers vs. Hornets | Hornets | $40.78 | $55.69 | VirIntrepidus |
+| Spread: Magic (-11.5) | Kings | $16.34 | $6.74 | VirIntrepidus |
+| Spread: Magic (-11.5) | Magic | $16.34 | $25.38 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $11.87 | VirIntrepidus |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $7.87 | 0xe4a57385 |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.77 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $7.82 | VirIntrepidus |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.48 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.16 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.19 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.08 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.40 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.27 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.03 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
