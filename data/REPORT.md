@@ -1,27 +1,28 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 09:33:10 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 09:34:12 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $225.55 | **$60.55** | $118.72 | $75.21 | 16 | 36 / 24 |
+| $225.95 | **$60.95** | $113.06 | $75.21 | 17 | 36 / 24 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $21.98 | $20.13 | xtxpleasecallme |
+| Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $21.98 | $19.20 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.93 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.64 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $3.10 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.49 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
-| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $4.87 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.09 | xtxpleasecallme |
+| Counter-Strike: Nice Try vs GLITCH - Map 1 Winner | GLITCH | $7.00 | $7.27 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $5.66 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.05 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.27 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.54 | cornboy |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.32 | xtxpleasecallme |
-| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $3.06 | cornboy |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $4.85 | cornboy |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
+| Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $3.98 | cornboy |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.82 | xtxpleasecallme |
@@ -31,6 +32,7 @@ _Updated Tue, 22 Dec 2026 09:33:10 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 09:33 | BUY | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 |  | trader bet $3 vs usual $3 (1.1x) |
 | 12-22 09:31 | BUY | Dota 2: Monaspa vs 4Pirates - Game 2 Winner | Monaspa | $21.98 |  | trader bet $12 vs usual $3 (4.4x) |
 | 12-22 09:19 | BUY | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 |  | trader bet $10 vs usual $4 (2.6x) |
 | 12-22 09:12 | BUY | Will Bitcoin reach $46,000 on December 22? | No | $3.12 |  | trader bet $16 vs usual $26 (0.6x) |
@@ -70,4 +72,3 @@ _Updated Tue, 22 Dec 2026 09:33:10 GMT · paper money only_
 | 12-22 03:40 | BUY | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 |  | trader bet $3007 vs usual $56 (53.3x) |
 | 12-22 03:37 | SETTLED | Bulls vs. Heat | Bulls | $0.00 | -$19.53 | market resolved: lost |
 | 12-22 03:37 | SETTLED | Bulls vs. Heat | Heat | $44.70 | $16.09 | market resolved: won |
-| 12-22 03:19 | BUY | Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 |  | trader bet $12 vs usual $11 (1.1x) |
