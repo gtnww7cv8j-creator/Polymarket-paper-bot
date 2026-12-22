@@ -1,37 +1,37 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 04:48:13 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 04:49:15 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $210.33 | **$45.33** | $1.22 | $13.82 | 17 | 25 / 20 |
+| $214.20 | **$49.20** | $1.22 | $2.92 | 16 | 25 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $46.23 | 0x9f2fe025 |
-| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $24.68 | cornboy |
+| Pacers vs. Lakers | Lakers | $39.77 | $45.19 | 0x9f2fe025 |
+| Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $24.88 | cornboy |
 | Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $29.62 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $30.22 | Multicoloured-Serf |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $11.77 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $0.01 | VirIntrepidus |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $10.47 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $33.46 | Multicoloured-Serf |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.53 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $11.93 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $11.47 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $6.96 | cornboy |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $7.09 | cornboy |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.32 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $5.19 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.23 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.27 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.93 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.11 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $3.14 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 04:48 | SETTLED | Patriots vs. Chiefs: O/U 36.5 | Under | $0.00 | -$10.90 | market resolved: lost |
 | 12-22 04:47 | SETTLED | Patriots vs. Chiefs | Chiefs | $0.00 | -$16.12 | market resolved: lost |
 | 12-22 03:50 | BUY | Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 |  | trader bet $1087 vs usual $14 (75.5x) |
 | 12-22 03:49 | SETTLED | Grizzlies vs. Pelicans: O/U 228.5 | Under | $17.68 | $8.40 | market resolved: won |
@@ -71,4 +71,3 @@ _Updated Tue, 22 Dec 2026 04:48:13 GMT · paper money only_
 | 12-21 21:47 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 100% (mirrors trader) |
 | 12-21 21:46 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.09 | $0.03 | sold 75% (mirrors trader) |
 | 12-21 21:46 | BUY | Will "Avengers: Doomsday" Opening Weekend Box Office be between 355m and 365m? | Yes | $1.00 |  | trader bet $0 vs usual $4 (0.1x) |
-| 12-21 21:44 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.13 | $0.03 | sold 56% (mirrors trader) |
