@@ -2636,24 +2636,6 @@
     "reason": "trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit"
   },
   {
-    "id": "0x3136c00f6262282a95a51ba0c80064eca9772f55cfe6eb0377b747b9bc9a9af7:525109511023033501633422784358423959691277991074922762275390686485408645121:SELL",
-    "time": 1797899738153,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x587050c6eae840a145e754ee4a0cd15bd071c95b",
-    "traderName": "0xf7098e5bF060edE0F074B0EF9196761A599Aa7Bf-1779887472295",
-    "title": "Bitcoin Up or Down - December 21, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1797899700",
-    "outcome": "Down",
-    "asset": "525109511023033501633422784358423959691277991074922762275390686485408645121",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3136c00f6262282a95a51ba0c80064eca9772f55cfe6eb0377b747b9bc9a9af7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb9473a90ab11dbce861c1214a9c31ce2f745a39db648903df83ac83143611ae9:786704852076552463504022955028188397020925997174550111174972217858910584833:BUY",
     "time": 1797899807445,
     "status": "SKIPPED",
@@ -8051,5 +8033,23 @@
     "pnl": null,
     "sourceTx": "0xfa3ac15c7e7e011924b13a31405c86f02daf230a05fd21b283f28b37725be8b5",
     "reason": "price 0.003 outside 0.02-0.98"
+  },
+  {
+    "id": "0xc400daaadd93c3b4f7a15c4b3aa7a06d0e8f464a0fc3cb5fd2bbaef0430e5c06:786704852076552463504022955028188397020925997174550111174972217858910584832:SELL",
+    "time": 1797902832196,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Patriots vs. Chiefs",
+    "slug": "nfl-ne-kc-2026-12-22",
+    "outcome": "Patriots",
+    "asset": "786704852076552463504022955028188397020925997174550111174972217858910584832",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc400daaadd93c3b4f7a15c4b3aa7a06d0e8f464a0fc3cb5fd2bbaef0430e5c06",
+    "reason": "no matching position to sell"
   }
 ]
