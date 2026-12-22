@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x25395d1ac43d7c0831fe1069faf2a0ba5c93eb8dda30b1f357395a0411fa0328:1047247827532012738305486724073965155547656411293337418122206342467410726144:BUY",
-    "time": 1797969627372,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Potato Please\" win Sit Back and Relax at the 2026 Steam Awards?",
-    "slug": "will-potato-please-win-sit-back-and-relax-at-the-2026-steam-awards",
-    "outcome": "Yes",
-    "asset": "1047247827532012738305486724073965155547656411293337418122206342467410726144",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x25395d1ac43d7c0831fe1069faf2a0ba5c93eb8dda30b1f357395a0411fa0328",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0x48022899016beb9132b8caf2113c22dbcbd161c41b82855286625f39b6f77803:48685326767817339488899457033160144381775048374630961915522577056515033087026:BUY",
     "time": 1797969627519,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0xda1c7aec2f47c81f8a9423c8d60ef13c4dcadcdcad9833c1fcb27f7591f6a3fd",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6b7d4f2d55dd2e1a0961b102280093e65c4e24869f204342d4ec21f615ce4c56:50453087429596358565626113131569878621860637040344870433169497200881325783691:BUY",
+    "time": 1797973119444,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Raphinha (Barcelona) be the top goalscorer of the 2026-27 La Liga season?",
+    "slug": "will-raphinha-barcelona-be-the-top-goalscorer-of-the-2026-27-la-liga-season",
+    "outcome": "Yes",
+    "asset": "50453087429596358565626113131569878621860637040344870433169497200881325783691",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b7d4f2d55dd2e1a0961b102280093e65c4e24869f204342d4ec21f615ce4c56",
+    "reason": "settles 2027-06-15, more than 2 days out"
   }
 ]
