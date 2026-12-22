@@ -2,6 +2,7 @@
 // mirrors their trades with a fixed stake, the way the tutorial video does.
 import { config } from "./config.ts";
 import { getMarketMeta, getBestAsk, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
+import { findUsEvent, matchMarket, usQuote, usSettlement, usFee } from "./us.ts";
 import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
 
 if (config.mode !== "paper") {
@@ -45,7 +46,8 @@ import { isCrypto, coinOf, questionOf } from "./rules.ts";
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
-  const { end, game, kind } = await getMarketMeta(t.conditionId);
+  const meta = await getMarketMeta(t.conditionId);
+  const { end, game, kind } = meta;
   if (!end || end - Date.now() > config.maxDaysToSettle * 864e5)
     return appendTrade(entry(t, who, { reason: end ? `settles ${new Date(end).toISOString().slice(0, 10)}, more than ${config.maxDaysToSettle} days out` : "no settle date" }));
   if (t.price < config.minPrice || t.price > config.maxPrice)
@@ -96,8 +98,24 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   const note = `trader paid ${t.price} · ` + sized.note + (stake < sized.usd ? ` · trimmed to $${stake} by the $${cap.toFixed(2)} bet limit` : "");
   if (s.cash < stake)
     return appendTrade(entry(t, who, { reason: `not enough cash ($${s.cash.toFixed(2)}) for $${stake}` }));
-  // Paper buys fill at the real asking price (cheapest seller), like a real order would.
-  const price = await getBestAsk(t.asset);
+  // Polymarket US: only bets it also offers, bought at its asking price, with its taker fee.
+  let us: { slug: string; long: boolean } | undefined;
+  let price: number | null;
+  if (config.usOnly) {
+    const held = s.positions[t.asset];
+    if (held && !held.usSlug) return appendTrade(entry(t, who, { reason: "bet is from before the Polymarket US switch; no adds" }));
+    if (held?.usSlug) us = { slug: held.usSlug, long: !!held.usLong };
+    else {
+      const ev = await findUsEvent(game, meta.eventTitle, meta.start);
+      if (!ev) return appendTrade(entry(t, who, { reason: "not offered on Polymarket US (no such game there)" }));
+      const pick = matchMarket(ev, { question: meta.question, kind, line: meta.line, outcome: t.outcome, outcomes: meta.outcomes });
+      if (typeof pick === "string") return appendTrade(entry(t, who, { reason: `not offered on Polymarket US: ${pick}` }));
+      us = pick;
+    }
+    const q = await usQuote(us.slug, us.long);
+    if (q.state && q.state !== "MARKET_STATE_OPEN") return appendTrade(entry(t, who, { reason: `Polymarket US market not open (${q.state})` }));
+    price = q.buy;
+  } else price = await getBestAsk(t.asset); // international order book
   if (price === null) return appendTrade(entry(t, who, { reason: "no one selling right now (no asking price)" }));
   // The 2c-98c rule applies to the price WE pay, not just the trader's (thin markets can be far apart).
   if (price < config.minPrice || price > config.maxPrice)
@@ -112,13 +130,19 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
     if (inPlay + stake > config.budgetUsd + 1e-9)
       return appendTrade(entry(t, who, { reason: `over budget: $${inPlay.toFixed(2)} already in open bets + $${stake} > $${config.budgetUsd} budget` }));
   }
-  const shares = r4(stake / price);
+  // The fee comes out of the stake, so the total we pay stays at the stake.
+  let fee = us ? usFee(stake / price, price) : 0;
+  let shares = r4((stake - fee) / price);
+  if (us) { fee = usFee(shares, price); shares = r4((stake - fee) / price); }
   const pos = s.positions[t.asset] ?? { asset: t.asset, conditionId: t.conditionId, title: t.title, slug: t.slug,
-    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin };
+    outcome: t.outcome, shares: 0, cost: 0, copiedFrom: t.wallet, openedAt: Date.now(), lastPrice: price, game, crypto, question, coin,
+    ...(us ? { usSlug: us.slug, usLong: us.long, fees: 0 } : {}) };
   pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + stake); pos.lastPrice = price;
+  if (us) pos.fees = r4((pos.fees ?? 0) + fee);
   s.positions[t.asset] = pos;
   s.cash = r4(s.cash - stake);
-  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: stake, reason: note }));
+  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: stake, fee: us ? fee : undefined,
+    reason: note + (us ? ` · Polymarket US ${us.slug} · fee $${fee.toFixed(2)}` : "") }));
 }
 
 async function copySell(s: State, t: Trade, who?: Leader) {
@@ -129,19 +153,43 @@ async function copySell(s: State, t: Trade, who?: Leader) {
   const fraction = remaining === null ? 1 : Math.min(1, t.size / (t.size + remaining));
   const shares = r4(pos.shares * fraction);
   if (shares < 0.01) return appendTrade(entry(t, who, { reason: "trader sold a tiny slice; nothing to mirror" }));
-  const price = (await getMidpoint(t.asset)) ?? t.price;
-  const proceeds = r4(shares * price);
+  let price: number, fee = 0;
+  if (pos.usSlug) {
+    const q = await usQuote(pos.usSlug, !!pos.usLong);
+    if (q.sell === null) return appendTrade(entry(t, who, { reason: "no buyers on Polymarket US right now; holding" }));
+    price = q.sell; fee = usFee(shares, price);
+  } else price = (await getMidpoint(t.asset)) ?? t.price;
+  const proceeds = r4(shares * price - fee);
   const costOut = r4(pos.cost * (shares / pos.shares));
   const pnl = r4(proceeds - costOut);
   pos.shares = r4(pos.shares - shares); pos.cost = r4(pos.cost - costOut); pos.lastPrice = price;
   if (pos.shares <= 1e-6) delete s.positions[t.asset];
   s.cash = r4(s.cash + proceeds); s.realizedPnl = r4(s.realizedPnl + pnl);
-  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: proceeds, pnl, reason: `sold ${(fraction * 100).toFixed(0)}% (mirrors trader)` }));
+  appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: proceeds, pnl, fee: pos.usSlug ? fee : undefined,
+    reason: `sold ${(fraction * 100).toFixed(0)}% (mirrors trader)` + (pos.usSlug ? ` · Polymarket US bid ${price} · fee $${fee.toFixed(2)}` : "") }));
 }
 
 // Mark positions to market and auto-redeem any that have resolved.
 async function markAndRedeem(s: State) {
   for (const pos of Object.values(s.positions)) {
+    if (pos.usSlug) {
+      // Worth what we could sell it for right now on Polymarket US; check settlement once trading stops.
+      const q = await usQuote(pos.usSlug, !!pos.usLong);
+      if (q.sell !== null) pos.lastPrice = q.sell;
+      if (q.state === "MARKET_STATE_OPEN" || q.state === "MARKET_STATE_PREOPEN") continue;
+      const v = await usSettlement(pos.usSlug, !!pos.usLong);
+      if (v !== null) {
+        const payout = r4(pos.shares * v), pnl = r4(payout - pos.cost);
+        s.cash = r4(s.cash + payout); s.realizedPnl = r4(s.realizedPnl + pnl);
+        delete s.positions[pos.asset];
+        appendTrade({ id: `redeem:${pos.asset}`, time: Date.now(), status: "REDEEMED", side: "REDEEM", trader: pos.copiedFrom,
+          traderName: s.followed.find((l) => l.wallet === pos.copiedFrom)?.name ?? "", title: pos.title, slug: pos.slug,
+          outcome: pos.outcome, asset: pos.asset, price: v, shares: pos.shares, usd: payout, pnl,
+          reason: (v >= 0.99 ? "market resolved: won" : v <= 0.01 ? "market resolved: lost" : `market settled at ${v}`) + " (Polymarket US)" });
+        continue;
+      }
+      continue;
+    }
     const res = await getResolution(pos.conditionId, pos.asset);
     if (res.closed && res.value !== null && (res.value === 0 || res.value === 1)) {
       const payout = r4(pos.shares * res.value), pnl = r4(payout - pos.cost);

@@ -27,6 +27,13 @@ export const config = {
   maxSlippageUpPct: num("MAX_SLIPPAGE_UP_PCT", 0.03),  // skip if the asking price is more than this ABOVE what the trader paid (Michael: 3%, Dec 22)
   maxSlippagePct: num("MAX_SLIPPAGE_PCT", 0.10),        // skip if it is more than this BELOW what they paid (price moved against the bet)
   budgetUsd: num("BUDGET_USD", 0),                       // Michael's budget: max total paid into open bets. 0 = off. Only change on his word.
+  // Polymarket US (Michael, Dec 22): copy only bets Polymarket US also offers, at its real prices, fees taken out.
+  usOnly: (process.env.US_ONLY ?? "1") !== "0",
+  usApi: process.env.US_API ?? "https://gateway.polymarket.us/v1",
+  usMinGapMs: num("US_MIN_GAP_MS", 350),          // space out calls; the gateway rate-limits bursts
+  usTakerTheta: num("US_TAKER_THETA", 0.0695),    // API taker fee coefficient (docs.polymarket.us/fees)
+  usRebatePct: num("US_REBATE_PCT", 0.7),         // 70% API taker rebate...
+  usRebateUntil: process.env.US_REBATE_UNTIL ?? "2027-01-01T04:59:00Z", // ...only through Dec 31 2026, 11:59 PM ET
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),
   dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",
