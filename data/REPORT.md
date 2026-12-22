@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 02:42:33 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 02:43:34 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $202.44 | **$37.44** | $2.80 | -$9.32 | 15 | 21 / 16 |
+| $199.55 | **$34.55** | $2.80 | -$9.32 | 15 | 21 / 16 |
 
 ## Open bets
 
@@ -14,8 +14,8 @@ _Updated Tue, 22 Dec 2026 02:42:33 GMT · paper money only_
 | Spread: Magic (-11.5) | Kings | $16.34 | $0.02 | VirIntrepidus |
 | Spread: Magic (-11.5) | Magic | $16.34 | $31.71 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $14.96 | VirIntrepidus |
-| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $2.51 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.82 | xtxpleasecallme |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.43 | 0xe4a57385 |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.00 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $2.97 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.62 | xtxpleasecallme |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.81 | xtxpleasecallme |
