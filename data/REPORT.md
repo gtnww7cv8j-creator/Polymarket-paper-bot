@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:37:21 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:38:23 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $252.06 | **$87.06** | $10.81 | $95.95 | 21 | 35 / 32 / 9 |
+| $250.70 | **$85.70** | $10.81 | $95.95 | 21 | 35 / 32 / 9 |
 
 ## Open bets
 
@@ -18,11 +18,11 @@ _Updated Tue, 22 Dec 2026 22:37:21 GMT · paper money only_
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $14.92 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.76 | xtxpleasecallme |
-| Toledo vs. Georgia Southern | Toledo | $12.41 | $12.72 | Sassy-Bucket |
+| Toledo vs. Georgia Southern | Toledo | $12.41 | $11.48 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.36 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.01 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $2.05 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.93 | xtxpleasecallme |
 | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 | $11.64 | xtxpleasecallme |
 | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $0.00 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
