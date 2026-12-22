@@ -3673,24 +3673,6 @@
     "reason": "trader bet $13 vs usual $5 (2.4x)"
   },
   {
-    "id": "0xc523265c124e55b7215257a2b66dcd56972470edab669d33f572cd32968a543e:890008566212079924118757294345606257294419262426992997920672389418014736384:BUY",
-    "time": 1797933002035,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: Nice Try vs GLITCH - Map 1 Winner",
-    "slug": "cs2-nicetr-glt-2026-12-22-game1",
-    "outcome": "Nice Try",
-    "asset": "890008566212079924118757294345606257294419262426992997920672389418014736384",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc523265c124e55b7215257a2b66dcd56972470edab669d33f572cd32968a543e",
-    "reason": "we already hold the other side (GLITCH)"
-  },
-  {
     "id": "0x9e77f7886828a794522ab82ad9f4aea47309dae5ddb767fe68c1917aa1be3e23:1307897373634515459183716712271328747723125494563097412160470284966157091328:BUY",
     "time": 1797933036721,
     "status": "SKIPPED",
@@ -9179,5 +9161,23 @@
     "pnl": null,
     "sourceTx": "0x1cf849ab91b6bf9928cb4af0ec3b217ccb528358043d99c2f1446d6984b82696",
     "reason": "crypto limit: 2 crypto bets already open (max 2)"
+  },
+  {
+    "id": "0xae610af19b38852d59bdba3d892d529d733f524b540e604d4d5e2d88874db473:87438304259895587493981580592176912934328065519154119090867322492269498250335:BUY",
+    "time": 1797936683113,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump meet with Volodymyr Zelenskyy by December 31, 2026?",
+    "slug": "will-trump-meet-with-volodymyr-zelenskyy-by-december-31-2026",
+    "outcome": "No",
+    "asset": "87438304259895587493981580592176912934328065519154119090867322492269498250335",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xae610af19b38852d59bdba3d892d529d733f524b540e604d4d5e2d88874db473",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
