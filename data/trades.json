@@ -4377,24 +4377,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x6e9efd193ed75b232c48cda4e30bc7ad7481025b350faef6ac886ee18e0b55c9:1312432812521093973412118556942336430222401540923463361774116499601989042689:BUY",
-    "time": 1797968841738,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will El Mokawloon El Arab SC win on 2026-12-22?",
-    "slug": "egy1-gem-eme-2026-12-22-eme",
-    "outcome": "No",
-    "asset": "1312432812521093973412118556942336430222401540923463361774116499601989042689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6e9efd193ed75b232c48cda4e30bc7ad7481025b350faef6ac886ee18e0b55c9",
-    "reason": "not enough cash ($1.24) for $25"
-  },
-  {
     "id": "0x5eacf3966fa468f1fec1b69c949060a492b65201a142929a9c042c4d3682a6fc:1047247827532012738305486724073965155547656411293337418122206342467410726144:BUY",
     "time": 1797968841766,
     "status": "SKIPPED",
@@ -9792,5 +9774,23 @@
     "pnl": null,
     "sourceTx": "0xe4bdd5de5cf9c339820fe10b5f303da312f4f9cc56ecff4efc3aa43f0bdc37f6",
     "reason": "too small: would be $1.50, minimum is $5"
+  },
+  {
+    "id": "0xb51dbb8198598afbf28c84d7286df3f14a59b7d788c1e52f728e18d7df322760:803784535598420318444309554468678704154296509771643360467345987486684807169:BUY",
+    "time": 1797971336318,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Stariy Bog Club vs Stray Club - Game 1 Winner",
+    "slug": "dota2-stariy-strayc-2026-12-22-game1",
+    "outcome": "Stray Club",
+    "asset": "803784535598420318444309554468678704154296509771643360467345987486684807169",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb51dbb8198598afbf28c84d7286df3f14a59b7d788c1e52f728e18d7df322760",
+    "reason": "not enough cash ($1.24) for $7.05"
   }
 ]
