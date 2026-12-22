@@ -4151,24 +4151,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xcba506d4d85c378bbc9bf54d7ceb3a0398d39a022f4fb9efbb78cc41a257330d:28636673747270303006465383171974479488688244338008652862436609689581438460354:BUY",
-    "time": 1797952733287,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Democrats win Vermont in the 2028 Presidential Election?",
-    "slug": "will-the-democrats-win-vermont-in-the-2028-presidential-election",
-    "outcome": "Yes",
-    "asset": "28636673747270303006465383171974479488688244338008652862436609689581438460354",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcba506d4d85c378bbc9bf54d7ceb3a0398d39a022f4fb9efbb78cc41a257330d",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x79b2d2c3be06d887845fd598686091009550c9ff779c72e0b3b0796ff588cffd:782067703235303775300052807929520965002058930669159438508595531039142576129:SELL",
     "time": 1797952734406,
     "status": "SKIPPED",
@@ -9688,5 +9670,23 @@
     "pnl": null,
     "sourceTx": "0x0737b323206e536fb1ce9dd34b9745c79f56f02cc58c8490955652c05902240f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x967bb1d12869256223083d9e9e7388858ba48658715dfd89e99e44832410b0f8:50337778917490885509783924629662635770642580968707445173887589641222004875172:BUY",
+    "time": 1797957829859,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will South African inflation be greater than 5.0% in 2026?",
+    "slug": "will-south-african-inflation-be-greater-than-5pt0-in-2026",
+    "outcome": "No",
+    "asset": "50337778917490885509783924629662635770642580968707445173887589641222004875172",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x967bb1d12869256223083d9e9e7388858ba48658715dfd89e99e44832410b0f8",
+    "reason": "settles 2027-01-21, more than 2 days out"
   }
 ]
