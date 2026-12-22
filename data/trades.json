@@ -3110,24 +3110,6 @@
     "reason": "trader bet $5 vs usual $4 (1.4x)"
   },
   {
-    "id": "0x7d902ef4accaa16acb434b7c115acf0ceb69a8875d3197a7d8140ad3877f806f:478785835917123216876138303752788381188959590712025286747239352172455919616:BUY",
-    "time": 1797917523002,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
-    "traderName": "cornboy",
-    "title": "Will Ethereum dip to $1,400 in December?",
-    "slug": "will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-    "outcome": "Yes",
-    "asset": "478785835917123216876138303752788381188959590712025286747239352172455919616",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7d902ef4accaa16acb434b7c115acf0ceb69a8875d3197a7d8140ad3877f806f",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4f66a1aeb54181cd9e81a2f125794a7025d54c49db17711c1ae05e9eb718adf5:491497088876077079149997091609903352862582207988467931981690015448928616449:BUY",
     "time": 1797917523007,
     "status": "SKIPPED",
@@ -8702,5 +8684,23 @@
     "pnl": null,
     "sourceTx": "0x2b5fa99fb14ee6ca09b357cc2f04f63ac0ec90a60920397ef84086ad499fcdf5",
     "reason": "trader bet $17 vs usual $13 (1.3x)"
+  },
+  {
+    "id": "0x46019ae0fec6876d16ce066f48dbf8477ccaae77b14921454640ef1b07879799:955348278060210464647298392377653122994498740685134472855239014145855587328:BUY",
+    "time": 1797920286997,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
+    "slug": "will-the-price-of-bitcoin-be-between-42000-44000-on-december-22-2026",
+    "outcome": "Yes",
+    "asset": "955348278060210464647298392377653122994498740685134472855239014145855587328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x46019ae0fec6876d16ce066f48dbf8477ccaae77b14921454640ef1b07879799",
+    "reason": "too small: would be $1.39, minimum is $5"
   }
 ]
