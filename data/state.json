@@ -1,7 +1,7 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 64.1082,
+  "cash": 39.1082,
   "realizedPnl": 75.2082,
   "followed": [
     {
@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797934053,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797934169,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797932780,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -187,7 +187,6 @@
     "0x43da63e18095f542158bf2abefb4b06fd22411d5": 1797926729
   },
   "seenTx": [
-    "0x71ae3e95ffdf05f505891c167120c93b05d20c919b2224801e745db82e2ebf26:894443344213415418157235594176047589548314100360890083657578437104061382657:BUY",
     "0x1869b44a09c7f7e5d9ea45d73436452cb656d10a78aa26ffc82128df31065ff8:579449322840808410990916587030507867537261790029408020209110118411267997697:BUY",
     "0x1013d7b4ef16c3276e07d96f8a08cccb3b2a534236830aa2666d5b3ab002a3bf:31114907225757006148824160807305950924564085979698724182923417782561889308962:BUY",
     "0x8cb3629c04ef535f9ddb8770fd0d22cd356f0d9929b462f5aab4793c1df67303:857139758478279988542702851529992837130253576941290605233910437659889631233:BUY",
@@ -5186,7 +5185,8 @@
     "0xc2d321596a042027916b963dd1a0b40d19e58dd2faacf94c95efe10761b928a2:113350136226119499231544764342649225590439937823617038057297468844410886123328:BUY",
     "0x2b404bd57a7be1736f34573683ad163132739495b7103d983fa2a80815d4e637:27009828131226961984270464935109579094943094734484465062113393728407151490708:BUY",
     "0xa4bf5bfc8aa997071c7fa5d3bb1fd1bc57de913a36df8a6e0680af1617b71db2:796583854865055451011483809145603139154716451660077884664933572760727191553:BUY",
-    "0x8ba8fb048566b23e4d383b321cf3ef86a099b816e6ed58bb4612e9d4dc4ae27d:478825988928819884072849298818527073776588902245013659264905591511826038784:SELL"
+    "0x8ba8fb048566b23e4d383b321cf3ef86a099b816e6ed58bb4612e9d4dc4ae27d:478825988928819884072849298818527073776588902245013659264905591511826038784:SELL",
+    "0x36c2464169ffd9b969061b244cb536e8a4bc955f8a7998f82500930cb716ab9c:900564107010109919800239034166442141724349022559156703468061769341058678785:BUY"
   ],
   "positions": {
     "734933993646793938524777942471016130863377938367536823933687081852873998336": {
@@ -5244,7 +5244,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887236841,
-      "lastPrice": 0.735,
+      "lastPrice": 0.675,
       "game": "lowest-temperature-in-beijing-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-beijing-on-december-22-2026"
@@ -5259,7 +5259,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.095,
+      "lastPrice": 0.09,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5319,7 +5319,7 @@
       "cost": 5.22,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797910981127,
-      "lastPrice": 0.765,
+      "lastPrice": 0.785,
       "game": "highest-temperature-in-seattle-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-23-2026"
@@ -5334,7 +5334,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797919617608,
-      "lastPrice": 0.9755,
+      "lastPrice": 0.976,
       "game": "highest-temperature-in-cape-town-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-cape-town-on-december-22-2026"
@@ -5364,7 +5364,7 @@
       "cost": 7,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797930255213,
-      "lastPrice": 0.545,
+      "lastPrice": 0.395,
       "game": "cs2-nicetr-glt-2026-12-22",
       "crypto": false,
       "question": "cs2-nicetr-glt-2026-12-22:child_moneyline"
@@ -5379,7 +5379,7 @@
       "cost": 4.54,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930462640,
-      "lastPrice": 0.8,
+      "lastPrice": 0.81,
       "game": "ethereum-above-on-december-22-2026",
       "crypto": true,
       "question": "ethereum-above-on-december-22-2026",
@@ -5411,7 +5411,7 @@
       "cost": 12.82,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797931189941,
-      "lastPrice": 0.63,
+      "lastPrice": 0.635,
       "game": "highest-temperature-in-istanbul-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-istanbul-on-december-23-2026"
@@ -5441,7 +5441,7 @@
       "cost": 5.66,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797931991582,
-      "lastPrice": 0.205,
+      "lastPrice": 0.22,
       "game": "highest-temperature-in-istanbul-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-istanbul-on-december-22-2026"
@@ -5471,7 +5471,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.785,
+      "lastPrice": 0.78,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5486,12 +5486,27 @@
       "cost": 6.41,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933701463,
-      "lastPrice": 0.535,
+      "lastPrice": 0.53,
       "game": "highest-temperature-in-panama-city-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-panama-city-on-december-22-2026"
+    },
+    "900564107010109919800239034166442141724349022559156703468061769341058678785": {
+      "asset": "900564107010109919800239034166442141724349022559156703468061769341058678785",
+      "conditionId": "0x01fdb3833f83a10380fce5736201047ab7000000000000000000000000000000",
+      "title": "Spread: Michigan State Spartans (-28.5)",
+      "slug": "cbb-oak-mst-2026-12-22-spread-home-28pt5",
+      "outcome": "Oakland Golden Grizzlies",
+      "shares": 43.8596,
+      "cost": 25,
+      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+      "openedAt": 1797934196013,
+      "lastPrice": 0.57,
+      "game": "cbb-oak-mst-2026-12-22",
+      "crypto": false,
+      "question": "cbb-oak-mst-2026-12-22:spreads"
     }
   },
-  "updatedAt": 1797934130187,
+  "updatedAt": 1797934200640,
   "startedAt": 1797715349284
 }

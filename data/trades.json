@@ -9125,5 +9125,23 @@
     "pnl": null,
     "sourceTx": "0x8ba8fb048566b23e4d383b321cf3ef86a099b816e6ed58bb4612e9d4dc4ae27d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x36c2464169ffd9b969061b244cb536e8a4bc955f8a7998f82500930cb716ab9c:900564107010109919800239034166442141724349022559156703468061769341058678785:BUY",
+    "time": 1797934196013,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Michigan State Spartans (-28.5)",
+    "slug": "cbb-oak-mst-2026-12-22-spread-home-28pt5",
+    "outcome": "Oakland Golden Grizzlies",
+    "asset": "900564107010109919800239034166442141724349022559156703468061769341058678785",
+    "price": 0.57,
+    "shares": 43.8596,
+    "usd": 25,
+    "pnl": null,
+    "sourceTx": "0x36c2464169ffd9b969061b244cb536e8a4bc955f8a7998f82500930cb716ab9c",
+    "reason": "trader bet $50 vs usual $3 (15.0x)"
   }
 ]
