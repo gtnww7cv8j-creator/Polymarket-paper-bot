@@ -1,35 +1,36 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 05:11:54 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 05:12:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $214.49 | **$49.49** | $12.00 | $8.15 | 15 | 26 / 21 |
+| $217.69 | **$52.69** | $4.89 | $8.15 | 15 | 26 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $37.45 | 0x9f2fe025 |
+| Pacers vs. Lakers | Lakers | $39.77 | $39.51 | 0x9f2fe025 |
 | Will the price of Bitcoin be above $46,000 on December 22? | No | $22.86 | $25.69 | cornboy |
-| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $41.99 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $30.87 | Multicoloured-Serf |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.43 | xtxpleasecallme |
-| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $10.46 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $10.62 | Multicoloured-Serf |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $7.47 | cornboy |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.42 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
+| Nuggets vs. Clippers: O/U 231.5 | Under | $21.84 | $42.25 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $30.44 | Multicoloured-Serf |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $11.88 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $15.23 | xtxpleasecallme |
+| Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $12.42 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $10.47 | Multicoloured-Serf |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $7.28 | cornboy |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.39 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.18 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.92 | xtxpleasecallme |
-| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.84 | xtxpleasecallme |
+| Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $1.00 | $2.96 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 05:12 | BUY | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $7.11 |  | trader bet $5 vs usual $4 (1.4x) |
 | 12-22 05:05 | SETTLED | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $10.78 | $5.23 | market resolved: won |
 | 12-22 04:48 | SETTLED | Patriots vs. Chiefs: O/U 36.5 | Under | $0.00 | -$10.90 | market resolved: lost |
 | 12-22 04:47 | SETTLED | Patriots vs. Chiefs | Chiefs | $0.00 | -$16.12 | market resolved: lost |
@@ -69,4 +70,3 @@ _Updated Tue, 22 Dec 2026 05:11:54 GMT · paper money only_
 | 12-21 22:24 | BUY | Patriots vs. Chiefs: O/U 36.5 | Under | $8.86 |  | trader bet $19 vs usual $11 (1.8x) |
 | 12-21 22:23 | SETTLED | 1st Half Spread: Real Betis Balompié (-1.5) | Athletic Club | $8.89 | $0.36 | market resolved: won |
 | 12-21 21:47 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.03 | $0.01 | sold 100% (mirrors trader) |
-| 12-21 21:46 | SELL | Chelsea FC vs. Aston Villa FC: O/U 2.5 | Under | $0.09 | $0.03 | sold 75% (mirrors trader) |
