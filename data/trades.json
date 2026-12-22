@@ -4394,24 +4394,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x87430e49f1e9e17c43b48a7601990cac3a09989b4e8ebff77ce8f5bb9165cbf9:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
-    "time": 1797970149626,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Inter Milano vs. Lazio Rome: O/U 2.5",
-    "slug": "isc-int-laz-2026-12-22-total-2pt5",
-    "outcome": "Over",
-    "asset": "500014501805993658837551632564771173933332514435499678416009412063654838272",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x87430e49f1e9e17c43b48a7601990cac3a09989b4e8ebff77ce8f5bb9165cbf9",
-    "reason": "not enough cash ($1.24) for $11.04"
-  },
-  {
     "id": "0xac5bb07715ddef0755a8e5dc94db261fe8427a869ed76beba48bb13f664db1a2:500014501805993658837551632564771173933332514435499678416009412063654838272:BUY",
     "time": 1797970149630,
     "status": "SKIPPED",
@@ -9809,5 +9791,23 @@
     "pnl": null,
     "sourceTx": "0x4ea5d9bd3fa14a4a37e395d0f35c360e354513ae10d1d25a2535d1f015248481",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf3f99d318c2c1e9b467469144fd28b4c8fd95715bb8f79eecb146df2be345624:582618672317009614091897053932053329640373659247912905490484581417904766977:BUY",
+    "time": 1797973489660,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Portland Pilots vs. Long Beach State Beach: O/U 147.5",
+    "slug": "cbb-port-lbst-2026-12-22-total-147pt5",
+    "outcome": "Under",
+    "asset": "582618672317009614091897053932053329640373659247912905490484581417904766977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3f99d318c2c1e9b467469144fd28b4c8fd95715bb8f79eecb146df2be345624",
+    "reason": "too small: would be $0.58, minimum is $5"
   }
 ]
