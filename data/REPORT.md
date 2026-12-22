@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 01:34:31 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 01:35:33 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $167.17 | **$2.17** | $2.80 | -$7.02 | 16 | 21 / 15 |
+| $167.15 | **$2.15** | $2.80 | -$7.02 | 16 | 21 / 15 |
 
 ## Open bets
 
@@ -14,13 +14,13 @@ _Updated Tue, 22 Dec 2026 01:34:31 GMT · paper money only_
 | Spread: Magic (-11.5) | Kings | $16.34 | $6.57 | VirIntrepidus |
 | Spread: Magic (-11.5) | Magic | $16.34 | $25.54 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $12.07 | VirIntrepidus |
-| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $9.34 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $11.24 | xtxpleasecallme |
+| St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $8.90 | 0xe4a57385 |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $11.75 | xtxpleasecallme |
 | Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $7.82 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.84 | xtxpleasecallme |
-| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.16 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.91 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.08 | xtxpleasecallme |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $8.66 | xtxpleasecallme |
+| Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $9.27 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.99 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
 | Will there be 9 earthquakes of 5.5 or above magnitude worldwide? | Yes | $2.30 | $0.03 | xtxpleasecallme |
 | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $1.00 | $1.02 | xtxpleasecallme |
