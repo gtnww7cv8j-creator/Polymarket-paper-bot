@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 14:21:29 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 14:22:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $639.12 | **$474.12** | $1.16 | $134.51 | 29 | 39 / 25 |
+| $645.04 | **$480.04** | $1.16 | $134.51 | 29 | 39 / 25 |
 
 ## Open bets
 
@@ -18,12 +18,12 @@ _Updated Tue, 22 Dec 2026 14:21:29 GMT · paper money only_
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $17.58 | xtxpleasecallme |
 | Bangkok United FC vs. Chiangrai United: O/U 1.5 | Over | $17.15 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $14.07 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.65 | xtxpleasecallme |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.25 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $2.62 | xtxpleasecallme |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $16.76 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 21°C on December 22? | Yes | $11.44 | $0.02 | xtxpleasecallme |
 | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $11.29 | $16.51 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.87 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $8.68 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $8.62 | xtxpleasecallme |
 | Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $6.70 | $8.53 | xtxpleasecallme |
 | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $6.62 | $6.62 | xtxpleasecallme |
 | Dota 2: Eclipse vs V - Game 2 Winner | V | $6.44 | $13.70 | xtxpleasecallme |
@@ -31,7 +31,7 @@ _Updated Tue, 22 Dec 2026 14:21:29 GMT · paper money only_
 | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $5.66 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.79 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.62 | xtxpleasecallme |
-| Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $5.00 | $365.00 | xtxpleasecallme |
+| Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $5.00 | $370.50 | xtxpleasecallme |
 | Will the price of Ethereum be above $1,500 on December 22? | No | $4.54 | $5.28 | 0xa1637e68 |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.31 | xtxpleasecallme |
 | Will Bitcoin reach $46,000 on December 22? | No | $3.12 | $5.32 | 0xa1637e68 |
