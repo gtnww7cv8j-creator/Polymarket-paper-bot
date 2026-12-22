@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:11:23 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:12:25 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $196.01 | **$31.01** | $5.66 | $36.65 | 17 | 23 / 17 |
+| $197.57 | **$32.57** | $5.66 | $36.65 | 17 | 23 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Lakers | Lakers | $39.77 | $40.03 | surfandturf |
-| Bulls vs. Heat | Heat | $28.61 | $44.52 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $19.21 | Multicoloured-Serf |
-| Bulls vs. Heat | Bulls | $19.53 | $0.30 | Multicoloured-Serf |
-| Patriots vs. Chiefs | Chiefs | $16.12 | $16.31 | VirIntrepidus |
+| Pacers vs. Lakers | Lakers | $39.77 | $40.55 | surfandturf |
+| Bulls vs. Heat | Heat | $28.61 | $44.68 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $20.29 | Multicoloured-Serf |
+| Bulls vs. Heat | Bulls | $19.53 | $0.04 | Multicoloured-Serf |
+| Patriots vs. Chiefs | Chiefs | $16.12 | $15.93 | VirIntrepidus |
 | St. Louis Blues vs. Florida Panthers | Florida Panthers | $11.67 | $0.01 | 0xe4a57385 |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $14.10 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.41 | VirIntrepidus |
-| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.48 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $6.65 | Multicoloured-Serf |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $13.49 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $4.07 | VirIntrepidus |
+| Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.53 | xtxpleasecallme |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $7.01 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $3.03 | xtxpleasecallme |
