@@ -4290,24 +4290,6 @@
     "reason": "trader paid 0.85 · trader bet $13 vs usual $10 (1.3x)"
   },
   {
-    "id": "0x0b132f6bb72f050c7b5fc22013f4eb552d47d45df1ddcd46f8005205d6f61767:49139506407928695690240050373470562155192402759447842869979651434151249717018:BUY",
-    "time": 1797958816085,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Core PCE MoM be 0.2% in November?",
-    "slug": "will-core-pce-mom-be-0pt2-in-november",
-    "outcome": "Yes",
-    "asset": "49139506407928695690240050373470562155192402759447842869979651434151249717018",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b132f6bb72f050c7b5fc22013f4eb552d47d45df1ddcd46f8005205d6f61767",
-    "reason": "too small: would be $1.77, minimum is $5"
-  },
-  {
     "id": "0x8768ed746893a96e9234af72ef87d74e30d59b0054fa68ab15d3e506ba03a725:462337808318694804932576917095329954390296109348615084258015367521191854081:SELL",
     "time": 1797958852894,
     "status": "SKIPPED",
@@ -9741,5 +9723,23 @@
     "pnl": null,
     "sourceTx": "0xccb50ffe78a5394a643018b48600d955660b1897e41ec651fad5c71c8cdaa679",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5a0e098151df0c30b6a680a7855098c4e1047f03119e54976369120bdc285673:479998663305175849090014156701439490206893657730337089808374828730243088385:BUY",
+    "time": 1797962940613,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: NS Club vs Rostik999 Club - Game 2 Winner",
+    "slug": "dota2-nsclub-rostik1-2026-12-22-game2",
+    "outcome": "Rostik999 Club",
+    "asset": "479998663305175849090014156701439490206893657730337089808374828730243088385",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5a0e098151df0c30b6a680a7855098c4e1047f03119e54976369120bdc285673",
+    "reason": "not enough cash ($1.24) for $16.23"
   }
 ]
