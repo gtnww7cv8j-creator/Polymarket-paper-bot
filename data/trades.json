@@ -2653,24 +2653,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x384abb3d5fc12da8c006587e6d343001261d8eea958282f95cee455470f26e02:816099424111027655397953761948967502399078747703725234673402537909877211137:BUY",
-    "time": 1797905134929,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Bulls vs. Heat",
-    "slug": "nba-chi-mia-2026-12-21",
-    "outcome": "Heat",
-    "asset": "816099424111027655397953761948967502399078747703725234673402537909877211137",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x384abb3d5fc12da8c006587e6d343001261d8eea958282f95cee455470f26e02",
-    "reason": "not enough cash ($2.80) for $11.78"
-  },
-  {
     "id": "0x99d41698d172b438b78208d6e213cf73ec0ad4e98b9a46e30b9105be559c9096:816099424111027655397953761948967502399078747703725234673402537909877211137:BUY",
     "time": 1797905134933,
     "status": "SKIPPED",
@@ -8068,5 +8050,23 @@
     "pnl": null,
     "sourceTx": "0x27b293c9057bacc6c6471b9551d7e7fec4bfc068c9b2e58f6bdc09b08ca84e98",
     "reason": "not enough cash ($2.80) for $19.85"
+  },
+  {
+    "id": "0x1ac034468c256c6e4a0b62ce05b8dc19c8ef6193fc0932b866c55c76faa636f1:12916221742014310012732619965216316870142729001285781797359115346549142141025:BUY",
+    "time": 1797907751358,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+    "slug": "will-john-lee-be-the-next-chief-executive-of-hong-kong",
+    "outcome": "Yes",
+    "asset": "12916221742014310012732619965216316870142729001285781797359115346549142141025",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1ac034468c256c6e4a0b62ce05b8dc19c8ef6193fc0932b866c55c76faa636f1",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
