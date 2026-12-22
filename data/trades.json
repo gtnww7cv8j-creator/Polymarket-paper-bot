@@ -4011,24 +4011,6 @@
     "reason": "trader bet $12 vs usual $9 (1.3x)"
   },
   {
-    "id": "0x4a9490aa5a6b2e0483b396fd6e890256d3590a8c33b2417bf5c53ba4d1a29c5d:63879489166046957692346720939009344711512041723828787343540512553823171263625:BUY",
-    "time": 1797948755325,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Waymo launch in Las Vegas, NV by December 31 2026?",
-    "slug": "will-waymo-launch-in-london-by-december-31-2026-20260626202855281",
-    "outcome": "Yes",
-    "asset": "63879489166046957692346720939009344711512041723828787343540512553823171263625",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a9490aa5a6b2e0483b396fd6e890256d3590a8c33b2417bf5c53ba4d1a29c5d",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa867a7ce526159facb55928ae334a101b1f84d5d0452b1b752156fc6a66f0a50:55404192439775628931124671719520886657525387168536821457706619003199189099864:BUY",
     "time": 1797948755714,
     "status": "SKIPPED",
@@ -9584,5 +9566,41 @@
     "pnl": null,
     "sourceTx": "0x764a44229c411f0f933a8ea8738ae91918ce5653f6244b32c9ec12db45aa530e",
     "reason": "settles 2027-04-28, more than 2 days out"
+  },
+  {
+    "id": "0x2428919743988d5c8e57c79a6b4662169c35d1f486a45cf33723c062d03e4060:537059854365190299409086811193393144689513075375215149493562534712800444417:BUY",
+    "time": 1797953448574,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Drexel Dragons (-8.5)",
+    "slug": "cbb-norfst-drexel-2026-12-22-spread-home-8pt5",
+    "outcome": "Norfolk State Spartans",
+    "asset": "537059854365190299409086811193393144689513075375215149493562534712800444417",
+    "price": 0.59,
+    "shares": 26.4068,
+    "usd": 15.58,
+    "pnl": null,
+    "sourceTx": "0x2428919743988d5c8e57c79a6b4662169c35d1f486a45cf33723c062d03e4060",
+    "reason": "trader bet $50 vs usual $16 (3.1x)"
+  },
+  {
+    "id": "0xcc017844b1a64c769d0f3846a2afeedecdaae4608c6eb0fa1499153f49c26b91:532266597484286579038061699664868368186683648384995679374356132379792244737:BUY",
+    "time": 1797953448579,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Rice Owls (-14.5)",
+    "slug": "cbb-txs-rice-2026-12-22-spread-home-14pt5",
+    "outcome": "Texas Southern Tigers",
+    "asset": "532266597484286579038061699664868368186683648384995679374356132379792244737",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcc017844b1a64c769d0f3846a2afeedecdaae4608c6eb0fa1499153f49c26b91",
+    "reason": "not enough cash ($1.07) for $10.75"
   }
 ]
