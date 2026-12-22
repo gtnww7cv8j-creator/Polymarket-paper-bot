@@ -1,43 +1,45 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 23:45:18 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 23:46:20 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $236.32 | **$71.32** | $15.71 | $118.76 | 23 | 37 / 32 / 9 |
+| $234.27 | **$69.27** | $5.71 | $118.76 | 23 | 37 / 32 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $10.96 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.23 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.25 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $21.45 | justwins |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.74 | xtxpleasecallme |
 | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $33.44 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $15.82 | xtxpleasecallme |
-| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $15.05 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.65 | xtxpleasecallme |
+| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $13.47 | xtxpleasecallme |
+| Raptors vs. Wizards | Raptors | $15.00 | $14.85 | surfandturf |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.45 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $4.66 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.34 | xtxpleasecallme |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.67 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.60 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.08 | xtxpleasecallme |
 | Delaware vs. Miami (OH): O/U 41.5 | Over | $6.42 | $0.00 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
-| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $4.59 | xtxpleasecallme |
+| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $4.36 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $5.46 | justwins |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.58 | xtxpleasecallme |
-| Raptors vs. Wizards | Raptors | $5.00 | $4.86 | surfandturf |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.11 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $4.52 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $4.55 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-22 23:46 | BUY | Raptors vs. Wizards | Raptors | $5.00 |  | trader paid 0.52 · trader bet $20 vs usual $20 (1.0x) · Polymarket US aec-nba-tor-was-2026-12-22 · fee $0.05 |
+| 12-22 23:45 | BUY | Raptors vs. Wizards | Raptors | $5.00 |  | trader paid 0.52 · trader bet $19 vs usual $19 (1.0x) · Polymarket US aec-nba-tor-was-2026-12-22 · fee $0.05 |
 | 12-22 23:45 | SETTLED | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $11.65 | $5.01 | market resolved: won |
 | 12-22 23:15 | BUY | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 |  | trader paid 0.34 · trader bet $30 vs usual $26 (1.1x) · Polymarket US aec-nhl-la-min-2026-12-22 · fee $0.08 |
 | 12-22 23:14 | BUY | Raptors vs. Wizards | Raptors | $5.00 |  | trader paid 0.5200001536 · trader bet $1 vs usual $1 (1.0x) · Polymarket US aec-nba-tor-was-2026-12-22 · fee $0.05 |
@@ -76,5 +78,3 @@ _Updated Tue, 22 Dec 2026 23:45:18 GMT · paper money only_
 | 12-22 14:53 | BUY | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 |  | trader bet $43 vs usual $12 (3.5x) |
 | 12-22 14:44 | BUY | Spread: SC Braga (-1.5) | Académico de Viseu FC | $6.93 |  | trader bet $17 vs usual $12 (1.4x) |
 | 12-22 14:41 | SETTLED | Persebaya Surabaya vs. Persik Kediri: O/U 2.5 | Over | $0.00 | -$25.00 | market resolved: lost |
-| 12-22 14:40 | BUY | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $21.75 |  | trader bet $50 vs usual $11 (4.3x) |
-| 12-22 14:39 | SETTLED | Rayong FC vs. Sisaket United FC: O/U 2.5 | Over | $46.30 | $21.30 | market resolved: won |
