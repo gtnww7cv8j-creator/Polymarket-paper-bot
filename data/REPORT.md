@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 03:25:49 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 03:26:51 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Wins / losses |
 |---|---|---|---|---|---|
-| $209.46 | **$44.46** | $0.20 | $24.98 | 17 | 23 / 18 |
+| $211.97 | **$46.97** | $0.20 | $24.98 | 17 | 23 / 18 |
 
 ## Open bets
 
@@ -12,15 +12,15 @@ _Updated Tue, 22 Dec 2026 03:25:49 GMT · paper money only_
 |---|---|---|---|---|
 | Pacers vs. Lakers | Lakers | $39.77 | $45.71 | surfandturf |
 | Bulls vs. Heat | Heat | $28.61 | $44.68 | Multicoloured-Serf |
-| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $25.26 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 230.5 | Under | $21.37 | $27.63 | Multicoloured-Serf |
 | Bulls vs. Heat | Bulls | $19.53 | $0.04 | Multicoloured-Serf |
 | Patriots vs. Chiefs | Chiefs | $16.12 | $17.28 | VirIntrepidus |
-| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.57 | xtxpleasecallme |
-| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.74 | VirIntrepidus |
+| Will the lowest temperature in Moscow be 0°C on December 22? | No | $11.65 | $12.37 | xtxpleasecallme |
+| Patriots vs. Chiefs: O/U 36.5 | Under | $10.90 | $3.30 | VirIntrepidus |
 | Grizzlies vs. Pelicans: O/U 228.5 | Under | $9.28 | $17.67 | xtxpleasecallme |
-| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $8.49 | Multicoloured-Serf |
+| Pacers vs. Lakers: O/U 231.5 | Under | $7.29 | $9.34 | Multicoloured-Serf |
 | Lamar Cardinals vs. Texas-Rio Grande Valley Vaqueros: O/U 155.5 | Under | $5.55 | $10.77 | xtxpleasecallme |
-| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.72 | cornboy |
+| Will the price of Ethereum be above $1,500 on December 22? | No | $5.46 | $5.66 | cornboy |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $5.05 | $4.98 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $2.94 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.16 | xtxpleasecallme |
