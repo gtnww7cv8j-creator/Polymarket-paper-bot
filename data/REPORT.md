@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 22 Dec 2026 22:21:49 GMT · paper money only_
+_Updated Tue, 22 Dec 2026 22:22:52 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $259.20 | **$94.20** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
+| $258.33 | **$93.33** | $3.17 | $104.76 | 23 | 34 / 31 / 9 |
 
 ## Open bets
 
@@ -14,10 +14,10 @@ _Updated Tue, 22 Dec 2026 22:21:49 GMT · paper money only_
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.16 | xtxpleasecallme |
 | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $21.75 | $39.53 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $22.11 | xtxpleasecallme |
-| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $31.61 | xtxpleasecallme |
+| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $31.11 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $14.92 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.76 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.55 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $13.97 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.36 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 | $11.53 | justwins |
@@ -30,8 +30,8 @@ _Updated Tue, 22 Dec 2026 22:21:49 GMT · paper money only_
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $6.00 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.65 | xtxpleasecallme |
 | Will the highest temperature in Cape Town be 23°C on December 22? | No | $5.00 | $7.63 | xtxpleasecallme |
-| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.73 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.27 | xtxpleasecallme |
+| Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $1.64 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $3.21 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.33 | xtxpleasecallme |
 
 ## Latest trades
