@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797889620,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797914160,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797901299,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797967265,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797967316,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797962951,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -190,9 +190,6 @@
     "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24": 1797955524
   },
   "seenTx": [
-    "0x786b2ebfe3ff9cf318526fe79899547bf51a22c541c50f0c2faea10dd16c873d:690461967594237786214494693583528883019145809272497736426046182241819688960:BUY",
-    "0x23c11c9908f6bf1762519c43751f3a230ca018db078b8a629d364249a084b70d:796583854865055451011483809145603139154716451660077884664933572760727191552:BUY",
-    "0x7af98f198c3f2c64835ad08ff61decc932bdcc039087dad70b163d3c37253f9e:849365201970430687771849763921072018116711510277181705283163846888470347777:BUY",
     "0x7217fb587e37ec546e0db43bbe46e7feef7f6e5e91e497ca4748a5f03f027f43:95337057021009826388719216666098257123165103139224460852423377727961031069045:BUY",
     "0x810d3713938b01b933dbb8dd1e59e2c4b40b7d0f09cbc7174be2382ca70a74cf:63220946580881637803517671712398131547231615332716743917624178777164675997901:BUY",
     "0x5e402d12de231b6abc131532ebf6be2174a8046f73ea6fa5a6edc30d7378617f:1155362186283897135689079451180616733273813706165350594867544241726082253569:BUY",
@@ -5189,7 +5186,10 @@
     "0x661a6e3a888fe15aabca37158010e088da6b4da1440c71b444c4395d5f14f205:12593225613213728857655056474500352029428773643943105368858024737890858585352:BUY",
     "0x0117e478b461e596873cb82c56f1c259f8dda0704c4d814267f30ff294142067:558216822918975356705359581024796994218001323570671053909218377789262004225:BUY",
     "0x9a3d54d90f1fa69b30ee07978466da650c34006d6dace245bad7116c9dc425b0:1035000128076140573463199953896051627427798250339495139050052406269249061120:BUY",
-    "0x50e328e336611f03fb3a232d5d18ebc13b8b2c2476dc389f82519b23b483aec8:106035758668175884556440325061521947980864038890438584829989893100496536994623:BUY"
+    "0x50e328e336611f03fb3a232d5d18ebc13b8b2c2476dc389f82519b23b483aec8:106035758668175884556440325061521947980864038890438584829989893100496536994623:BUY",
+    "0x649bdcc940309bec2185ddb257860f243c571eb857fd38e3c685b1b3d8bf23ae:815070867234908237490676743108092497780002673736832345840402070843246510081:BUY",
+    "0x3b54ec997277470b46ba60f096bf6dc74e112930f95235ba47509a0895ef92f3:60965857655149956656326991439413824739259026422437395987835563823130639144347:BUY",
+    "0x6c5f78c91b50d9165808ec14106c5cac632ccb3e9fdd68107a24ae4905a68811:927070902796272359576938712259430912218049058141488696458708369703790706944:BUY"
   ],
   "positions": {
     "1059479438603677077894230125683543887045583014377858360844577619011824520704": {
@@ -5232,7 +5232,7 @@
       "cost": 12.16,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887302789,
-      "lastPrice": 0.094,
+      "lastPrice": 0.092,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5247,7 +5247,7 @@
       "cost": 3.13,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887371055,
-      "lastPrice": 0.525,
+      "lastPrice": 0.505,
       "game": "highest-temperature-in-denver-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-denver-on-december-22-2026"
@@ -5262,7 +5262,7 @@
       "cost": 11.65,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797887640539,
-      "lastPrice": 0.77,
+      "lastPrice": 0.76,
       "game": "lowest-temperature-in-moscow-on-december-22-2026",
       "crypto": false,
       "question": "lowest-temperature-in-moscow-on-december-22-2026"
@@ -5322,7 +5322,7 @@
       "cost": 17.36,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797920321296,
-      "lastPrice": 0.4,
+      "lastPrice": 0.395,
       "game": "nba-dal-gsw-2026-12-22",
       "crypto": false,
       "question": "nba-dal-gsw-2026-12-22:totals"
@@ -5337,7 +5337,7 @@
       "cost": 3.12,
       "copiedFrom": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
       "openedAt": 1797930775193,
-      "lastPrice": 0.685,
+      "lastPrice": 0.665,
       "game": "what-price-will-bitcoin-hit-on-december-22-2026",
       "crypto": true,
       "question": "what-price-will-bitcoin-hit-on-december-22-2026",
@@ -5383,7 +5383,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.445,
+      "lastPrice": 0.435,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5413,7 +5413,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934196013,
-      "lastPrice": 0.55,
+      "lastPrice": 0.555,
       "game": "cbb-oak-mst-2026-12-22",
       "crypto": false,
       "question": "cbb-oak-mst-2026-12-22:spreads"
@@ -5443,7 +5443,7 @@
       "cost": 21.18,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940631955,
-      "lastPrice": 0.56,
+      "lastPrice": 0.57,
       "game": "core-pce-mom-november-2026",
       "crypto": false,
       "question": "core-pce-mom-november-2026"
@@ -5488,7 +5488,7 @@
       "cost": 21.75,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797950408144,
-      "lastPrice": 0.81,
+      "lastPrice": 0.83,
       "game": "euroleague-munchen-olympiac-2026-12-22",
       "crypto": false,
       "question": "euroleague-munchen-olympiac-2026-12-22:spreads"
@@ -5503,7 +5503,7 @@
       "cost": 6.93,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797950663478,
-      "lastPrice": 0.62,
+      "lastPrice": 0.695,
       "game": "por-scb-acv-2026-12-22-more-markets",
       "crypto": false,
       "question": "por-scb-acv-2026-12-22-more-markets:spreads"
@@ -5563,7 +5563,7 @@
       "cost": 6.42,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797957724677,
-      "lastPrice": 0.475,
+      "lastPrice": 0.46,
       "game": "cfb-del-miaoh-2026-12-22",
       "crypto": false,
       "question": "cfb-del-miaoh-2026-12-22:totals"
@@ -5584,6 +5584,6 @@
       "question": "dota2-gpktea-st1-2026-12-22:child_moneyline"
     }
   },
-  "updatedAt": 1797967309515,
+  "updatedAt": 1797967346605,
   "startedAt": 1797715349284
 }
