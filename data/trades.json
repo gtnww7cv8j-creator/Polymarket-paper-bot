@@ -2636,24 +2636,6 @@
     "reason": "trader bet $122 vs usual $37 (3.3x) · trimmed to $9.84 by the $40.78 bet limit"
   },
   {
-    "id": "0x585afd8f0ae635b569ddebb47c0eccc40d0324b9c373905a88986d928bd18ffa:37972389024867525004930391854912844054842703499120570564961540989025984698962:BUY",
-    "time": 1797899628200,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Core PCE YoY be 3.4% in November?",
-    "slug": "will-core-pce-yoy-be-3pt4-in-november",
-    "outcome": "Yes",
-    "asset": "37972389024867525004930391854912844054842703499120570564961540989025984698962",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x585afd8f0ae635b569ddebb47c0eccc40d0324b9c373905a88986d928bd18ffa",
-    "reason": "too small: would be $3.22, minimum is $5"
-  },
-  {
     "id": "0xc612fe0bd73fc8604ca1fc73fe40f57aa1175d9f64428d20defabd7d3245fc46:532656557178854064083083965871792416714022642603410728784550178178635661313:BUY",
     "time": 1797899628228,
     "status": "SKIPPED",
@@ -8051,5 +8033,23 @@
     "pnl": null,
     "sourceTx": "0x81a3637b0292c9b7e0e828442532a8cd463f51a0d85bc9567fde7e29855bfc3a",
     "reason": "not enough cash ($2.80) for $16.86"
+  },
+  {
+    "id": "0x1181f1ae9f24f16268b14c7d9730604c190b76a7907c48df4f9c27112f393101:575034623724623671476256766340542417164745551845552458166624436887681499136:BUY",
+    "time": 1797902471842,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Ethereum reach $1,550 on December 21?",
+    "slug": "will-ethereum-reach-1550-on-december-21-2026",
+    "outcome": "Yes",
+    "asset": "575034623724623671476256766340542417164745551845552458166624436887681499136",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1181f1ae9f24f16268b14c7d9730604c190b76a7907c48df4f9c27112f393101",
+    "reason": "price 0.012 outside 0.02-0.98"
   }
 ]
