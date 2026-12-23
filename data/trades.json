@@ -4965,24 +4965,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x62d4ba208b7a79fe966fdd89f0e9e01b95b3333edccb4769f07ea15ff45038fe:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797995530595,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x62d4ba208b7a79fe966fdd89f0e9e01b95b3333edccb4769f07ea15ff45038fe",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x0a2438cf7c7b55238369bf45969350d68aa97461836a6d880a5f35ad244cd8a7:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797995530598,
     "status": "SKIPPED",
@@ -10501,5 +10483,23 @@
     "pnl": null,
     "sourceTx": "0x68355767c376b83d89fb33cffb58322f794bcc5087611c6563db2e439ea95eea",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf8276872b82d62bdcdc5124db58e337343e85d5169525f247e1a9bd6bfcdc125:2201874555023080118967707877208408544088545072872195060464454476381980471809:BUY",
+    "time": 1798001677068,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Children of Blood and Bone\" score 50 or higher on the Rotten Tomatoes Tomatometer?",
+    "slug": "children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-50",
+    "outcome": "No",
+    "asset": "2201874555023080118967707877208408544088545072872195060464454476381980471809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8276872b82d62bdcdc5124db58e337343e85d5169525f247e1a9bd6bfcdc125",
+    "reason": "settles 2027-01-18, more than 2 days out"
   }
 ]
