@@ -2628,5 +2628,23 @@
     "pnl": null,
     "sourceTx": "0xc486af860023e4cde981ddae0f0c7d04959cac527699f69505538c4ed61d351c",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x73c54fea2b44bdd7275a33f2c48873e7af0bc7dc3f1352224f6657c7250ac653:37027231454941165317172522996319476388743025950321828848112513978279034665967:BUY",
+    "time": 1798027985994,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
+    "outcome": "No",
+    "asset": "37027231454941165317172522996319476388743025950321828848112513978279034665967",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x73c54fea2b44bdd7275a33f2c48873e7af0bc7dc3f1352224f6657c7250ac653",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
