@@ -882,5 +882,41 @@
     "pnl": null,
     "sourceTx": "0x9fde01e86146f6a40b46726ad650243fcc5a35fa6baffb4fb2a63d134078e871",
     "reason": "too small: would be $4.19, minimum is $5"
+  },
+  {
+    "id": "0xb771b32780296818b17343917333776227f33cd2adfa952d4c86723d9d12263c:56490216689928867904061006596647863590571313177777303019096794985636881104014:BUY",
+    "time": 1798026340751,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?",
+    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt4-and-2pt6",
+    "outcome": "Yes",
+    "asset": "56490216689928867904061006596647863590571313177777303019096794985636881104014",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb771b32780296818b17343917333776227f33cd2adfa952d4c86723d9d12263c",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x14c51c9d1c2185f9439b284661a518fea1a9020828bbd97ea04c7bfd6e4ac674:56490216689928867904061006596647863590571313177777303019096794985636881104014:BUY",
+    "time": 1798026340753,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%?",
+    "slug": "will-south-koreas-2026-annual-inflation-be-between-2pt4-and-2pt6",
+    "outcome": "Yes",
+    "asset": "56490216689928867904061006596647863590571313177777303019096794985636881104014",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x14c51c9d1c2185f9439b284661a518fea1a9020828bbd97ea04c7bfd6e4ac674",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
