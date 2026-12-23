@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x862f98cb8d569d37165d2ab73795efdd0662ce0da5d4befe7d3f4fa0ad2645d9:21953748921647436526136272816697179464486064560418454841290592449309008911700:BUY",
-    "time": 1798062924197,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 3 people leave the Trump Cabinet by December 31, 2026?",
-    "slug": "will-3-people-leave-the-trump-cabinet-by-december-31-2026",
-    "outcome": "No",
-    "asset": "21953748921647436526136272816697179464486064560418454841290592449309008911700",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x862f98cb8d569d37165d2ab73795efdd0662ce0da5d4befe7d3f4fa0ad2645d9",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x18b3025cdb0f40c764e031cafe1c44e2ee52b76cfbee19117f68b5a5dc7ed1dc:524424085251398442156725820464015112461149515247187134410667873574301204480:SELL",
     "time": 1798062924602,
     "status": "SKIPPED",
@@ -5755,5 +5737,23 @@
     "pnl": null,
     "sourceTx": "0x2fe490263b6119f22bd830ccd0704022e8c59020700704407cda5992e5ec95b9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5f40b6a8c80c3ce4cf824c6f6fc0d2ed37753c06e201fdf064d34a8be36c60da:27146083849083810987583696014889945682360226905464103771359661934514506568845:BUY",
+    "time": 1798067383932,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will CoreWeave announce bankruptcy by December 31, 2027?",
+    "slug": "will-coreweave-announce-bankruptcy-by-december-31-2027",
+    "outcome": "No",
+    "asset": "27146083849083810987583696014889945682360226905464103771359661934514506568845",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f40b6a8c80c3ce4cf824c6f6fc0d2ed37753c06e201fdf064d34a8be36c60da",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
