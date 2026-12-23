@@ -1,24 +1,25 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 18:07:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 18:08:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.79 | **$9.79** | $118.75 | $10.05 | $0.63 | 4 | 1 / 0 / 0 |
+| $174.21 | **$9.21** | $101.27 | $10.05 | $0.79 | 4 | 1 / 0 / 0 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Thunder vs. Pelicans | Thunder | $17.53 | $16.89 | surfandturf |
-| Spread: Air Force (-7.5) | Air Force | $16.45 | $16.00 | xtxpleasecallme |
+| Thunder vs. Pelicans | Thunder | $35.01 | $33.73 | surfandturf |
+| Spread: Air Force (-7.5) | Air Force | $16.45 | $16.15 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $15.26 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.88 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.80 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 18:07 | BUY | Thunder vs. Pelicans | Thunder | $17.48 |  | trader paid 0.55 · trader bet $611 vs usual $107 (5.7x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.49 contracts avg 0.55 · fee $0.16 |
 | 12-23 18:00 | BUY | Thunder vs. Pelicans | Thunder | $17.53 |  | trader paid 0.55 · trader bet $20135 vs usual $82 (245.1x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.58 contracts avg 0.55 · fee $0.16 |
 | 12-23 13:57 | SETTLED | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $19.52 | $10.05 | market resolved: won (Polymarket US) |
 | 12-23 13:16 | BUY | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 |  | trader paid 0.47 · trader bet $12 vs usual $6 (1.9x) · Polymarket US astatc-dota2-icxi-modus-2026-12-23-game1 · 19.52 contracts avg 0.48 · fee $0.10 |
