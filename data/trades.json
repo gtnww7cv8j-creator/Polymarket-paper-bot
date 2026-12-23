@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0xffee91b067cadfea998e37573179f96a119b3b7897bd3b3f772d4e541c00bea9:504892754926710688219735803747412405644787001379883793969349552161452720129:SELL",
-    "time": 1798062819801,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 23, 4:50PM-4:55PM ET",
-    "slug": "btc-updown-5m-1798062600",
-    "outcome": "Down",
-    "asset": "504892754926710688219735803747412405644787001379883793969349552161452720129",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xffee91b067cadfea998e37573179f96a119b3b7897bd3b3f772d4e541c00bea9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x89ed21534d149370e79cbd95cd155709da9a0cf38471042c3f166baf2fa1f09a:504892754926710688219735803747412405644787001379883793969349552161452720128:SELL",
     "time": 1798062819953,
     "status": "SKIPPED",
@@ -5755,5 +5737,23 @@
     "pnl": null,
     "sourceTx": "0x02b4e8fd2cf10806d8364f4079143091110fd8d380db437355adccd5401d312e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4d74de6e8df5b0ce44f0b47dbd70cceca87c749cd2d6fd1d1ac7d78fa8254b46:106034707747306733464887846315642550866456283371123601239740365250623776320607:BUY",
+    "time": 1798066987306,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
+    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
+    "outcome": "No",
+    "asset": "106034707747306733464887846315642550866456283371123601239740365250623776320607",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4d74de6e8df5b0ce44f0b47dbd70cceca87c749cd2d6fd1d1ac7d78fa8254b46",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
