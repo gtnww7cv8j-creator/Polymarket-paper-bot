@@ -38,6 +38,13 @@ jobs:
             node src/sell-crypto.ts && git rm -q data/sell-crypto.flag && node src/report.ts >/dev/null \
               && git add data && git commit -qm "paper bot: sold all crypto bets" && git push -q
           fi
+          if [ -f data/reset.flag ]; then
+            # Archive the current run (all of its data) and start a fresh paper account.
+            DEST="data/archive/$(head -n1 data/reset.flag | tr -cd 'a-z0-9-')"; mkdir -p "$DEST"
+            for f in state.json trades.json bets.csv REPORT.md carried.json; do if [ -f data/$f ]; then git mv -k data/$f "$DEST/$f"; fi; done
+            node src/reset.ts && git rm -q data/reset.flag && node src/report.ts >/dev/null \
+              && git add data && git commit -qm "paper bot: archived run to $DEST, fresh start" && git push -q
+          fi
           # The bot runs for the whole shift; it stops cleanly (saving state) when the time is up.
           timeout --signal=TERM 345m node src/bot.ts > bot.log 2>&1 &
           BOT=$!

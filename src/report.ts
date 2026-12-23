@@ -11,16 +11,17 @@ const equity = s.cash + openValue;
 // Count per bet, the same way the bets list (bets.csv) does.
 import { writeBetsCsv } from "./bets.ts";
 const b = await writeBetsCsv();
+const feesPaid = trades.reduce((a, t) => a + (t.status === "FILLED" ? t.fee ?? 0 : 0), 0);
 const esc = (x: string) => String(x ?? "").replace(/\|/g, "\\|");
 
 const lines = [
   `# Paper bot report`,
   ``,
-  `_Updated ${new Date().toUTCString()} · paper money only_`,
+  `_Updated ${new Date().toUTCString()} · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_`,
   ``,
-  `| Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |`,
-  `|---|---|---|---|---|---|`,
-  `| ${usd(equity)} | **${usd(equity - s.startingCash)}** | ${usd(s.cash)} | ${usd(s.realizedPnl)} | ${open.length} | ${b.won} / ${b.lost} / ${b.sold} |`,
+  `| Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |`,
+  `|---|---|---|---|---|---|---|`,
+  `| ${usd(equity)} | **${usd(equity - s.startingCash)}** | ${usd(s.cash)} | ${usd(s.realizedPnl)} | ${usd(feesPaid)} | ${open.length} | ${b.won} / ${b.lost} / ${b.sold} |`,
   ``,
   `## Open bets`,
   ``,

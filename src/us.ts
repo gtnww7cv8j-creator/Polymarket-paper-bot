@@ -157,6 +157,64 @@ export async function usQuote(slug: string, long: boolean): Promise<{ buy: numbe
     : { buy: okB ? r(1 - bid) : null, sell: okA ? r(1 - ask) : null, state: d.state };
 }
 
+// A real taker order walks the order book: the bet fills level by level until it's done or the book runs out.
+// The book is quoted for the long side. Buying the short side = selling long into the bids at (1 - bid);
+// selling short = buying long from the offers at (1 - offer) (docs.polymarket.us orders data model).
+export type UsFill = { contracts: number; notional: number; avgPx: number; fee: number; levels: number; partial: boolean };
+const minQtyCache = new Map<string, number>();
+async function minQty(slug: string): Promise<number> {
+  if (!minQtyCache.has(slug)) {
+    const m = (await usGet(`/market/slug/${slug}`))?.market;
+    minQtyCache.set(slug, Number(m?.minimumTradeQty) > 0 ? Number(m.minimumTradeQty) : 0.01);
+  }
+  return minQtyCache.get(slug)!;
+}
+async function levelsFor(slug: string, long: boolean, side: "buy" | "sell"): Promise<{ px: number; qty: number }[] | null> {
+  const d = (await usGet(`/markets/${slug}/book`))?.marketData;
+  if (!d) return null;
+  const parse = (xs: any[]) => (xs ?? []).map((l) => ({ px: Number(l.px?.value), qty: Number(l.qty) })).filter((l) => l.px > 0 && l.px < 1 && l.qty > 0);
+  const offers = parse(d.offers ?? d.asks).sort((a, b) => a.px - b.px), bids = parse(d.bids).sort((a, b) => b.px - a.px);
+  const flip = (xs: { px: number; qty: number }[]) => xs.map((l) => ({ px: Math.round((1 - l.px) * 1e4) / 1e4, qty: l.qty }));
+  if (side === "buy") return long ? offers : flip(bids);
+  return long ? bids : flip(offers);
+}
+const exactFee = (q: number, p: number) => config.usTakerTheta * q * p * (1 - p);
+const floor2 = (n: number) => Math.floor(n * 100 + 1e-9) / 100; // contracts trade in hundredths
+
+// Buy with a fixed budget (fee included), or sell a number of contracts. null = no book / nothing fillable.
+export async function usFill(slug: string, long: boolean, side: "buy" | "sell", amount: { usd?: number; contracts?: number }, when = Date.now()): Promise<UsFill | null> {
+  const lv = await levelsFor(slug, long, side);
+  if (!lv || !lv.length) return null;
+  const rebate = when < Date.parse(config.usRebateUntil) ? config.usRebatePct : 0;
+  const walk = (wantQty: number) => {
+    let q = 0, notional = 0, exact = 0, used = 0;
+    for (const l of lv) {
+      if (q >= wantQty - 1e-9) break;
+      const take = Math.min(l.qty, wantQty - q);
+      q += take; notional += take * l.px; exact += exactFee(take, l.px); used++;
+    }
+    return { q, notional, fee: bankers(exact * (1 - rebate)), used };
+  };
+  let want: number;
+  if (side === "sell") want = floor2(amount.contracts ?? 0);
+  else {
+    // Largest contract count whose cost plus fee fits the budget.
+    const budget = amount.usd ?? 0;
+    let lo = 0, hi = floor2(budget / lv[0].px) + 0.01;
+    for (let i = 0; i < 40; i++) { const mid = floor2((lo + hi) / 2); const w = walk(mid); if (w.notional + w.fee <= budget + 1e-9 && w.q >= mid - 1e-9) lo = mid; else hi = mid; if (hi - lo <= 0.011) break; }
+    want = lo;
+  }
+  const w = walk(want);
+  const contracts = floor2(w.q);
+  if (contracts < (await minQty(slug))) return null;
+  const f = walk(contracts);
+  return { contracts, notional: Math.round(f.notional * 1e4) / 1e4, avgPx: Math.round((f.notional / contracts) * 1e4) / 1e4, fee: f.fee, levels: f.used, partial: contracts < want - 1e-9 };
+}
+function bankers(x: number): number {
+  const c = x * 100, f = Math.floor(c), diff = c - f;
+  return (Math.abs(diff - 0.5) < 1e-9 ? (f % 2 === 0 ? f : f + 1) : Math.round(c)) / 100;
+}
+
 // Settled value of one share of our side (1 or 0), or null if not settled yet.
 export async function usSettlement(slug: string, long: boolean): Promise<number | null> {
   const d = await usGet(`/markets/${slug}/settlement`);

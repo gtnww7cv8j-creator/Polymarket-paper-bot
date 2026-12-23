@@ -117,6 +117,8 @@ export async function writeBetsCsv() {
   const equity = s.cash + openValue;
   lines.push("");
   lines.push([q("TOTAL (all bets)"), "", "", "", "", m(tc), "", m(tv), m(tv - tc), ""].join(","));
+  const fees = loadTrades().reduce((a, t) => a + (t.status === "FILLED" ? t.fee ?? 0 : 0), 0);
+  lines.push([q("Fees paid (already in P&L)"), "", "", "", "", "", "", m(fees), "", ""].join(","));
   lines.push([q("Cash on hand"), "", "", "", "", "", "", m(s.cash), "", ""].join(","));
   lines.push([q("Account value"), "", "", "", "", m(s.startingCash), "", m(equity), m(equity - s.startingCash), q("P&L vs $" + s.startingCash + " start")].join(","));
   lines.push([q("Updated " + new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC · paper money only")].join(","));

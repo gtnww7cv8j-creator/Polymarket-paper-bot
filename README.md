@@ -23,9 +23,10 @@ https://www.youtube.com/watch?v=-F0dZ2GxSuA). Same design as the video, with one
 - Optional budget (BUDGET_USD, off by default; set only on Michael's word): max total paid into open bets; buys that would exceed it are skipped.
 ## Polymarket US mode (on by default since Dec 22, 2026)
 Copies only bets that **Polymarket US** also offers (same game, same kind of bet, same line), and simulates them
-there: buys at its asking price, sells at its bid, marks open bets at what they could be sold for, and takes its
+there: every buy and sell walks the real order book for the full size (hundredths of a contract, market minimum
+respected, partial fill if the book runs out), open bets are valued at what selling all of them would net, and it takes its
 API taker fee out of every buy and sell (0.0695 x contracts x price x (1 - price), with the 70% rebate only until
-Dec 31, 2026). Settles from Polymarket US. Sports only for now (winner, full-game spread, full-game total); esports
+Dec 31, 2026; banker's rounding to the cent per order). Settles from Polymarket US. The 3% slippage rule uses the average fill price. Sports only for now (winner, full-game spread, full-game total); esports
 maps, weather, crypto and politics are skipped as "not offered on Polymarket US". Turn off with `US_ONLY=0`.
 Bets opened before the switch keep using international prices until they settle.
 
