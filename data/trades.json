@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x982d41f1a6cd69c340af9bd3744206f4765085c0a181b6edc825f9ed6de39081:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797984953784,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x982d41f1a6cd69c340af9bd3744206f4765085c0a181b6edc825f9ed6de39081",
-    "reason": "not enough cash ($0.71) for $5.46"
-  },
-  {
     "id": "0x73ce561230032f31e57272bc37ff6699fc7841cb3cb7a9924a1eb53072d3ea85:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797984953788,
     "status": "SKIPPED",
@@ -10237,6 +10219,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x1da19bdd8a95c17ce49e31a901f708ff8149d0daac839d127db259cfe74eb41c",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x559d9990a0bd63ec6392ac38ccda9cb5767957b326c98ccba5d987251262e150:479283288749026434970844031829333843709557767978725583541911673991499612160:SELL",
+    "time": 1797987786121,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
+    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
+    "title": "Bitcoin Up or Down - December 22, 8:00PM-8:05PM ET",
+    "slug": "btc-updown-5m-1797987600",
+    "outcome": "Up",
+    "asset": "479283288749026434970844031829333843709557767978725583541911673991499612160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x559d9990a0bd63ec6392ac38ccda9cb5767957b326c98ccba5d987251262e150",
     "reason": "no matching position to sell"
   }
 ]
