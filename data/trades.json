@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x126260e976fee3914293d826706c9ccf4fc1c148861d0977fc114aa3f3612168:554888408622629806303415639872465201079594407922599737045563406622828527617:BUY",
-    "time": 1797986177529,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spurs vs. Nets: O/U 218.5",
-    "slug": "nba-sas-bkn-2026-12-23-total-218pt5",
-    "outcome": "Under",
-    "asset": "554888408622629806303415639872465201079594407922599737045563406622828527617",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x126260e976fee3914293d826706c9ccf4fc1c148861d0977fc114aa3f3612168",
-    "reason": "not enough cash ($0.71) for $20.78"
-  },
-  {
     "id": "0xbcbfb51100e9f7d4d4bb8a17e5daf07202f7a713d3d39bc3e277cf8a8dfd1ab6:602330813710985592195737874395872497370620430632247404861416172367080587265:SELL",
     "time": 1797986179838,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0xddd93068dd909595ad1e41405a3509cd4c68c1819b89b0022d7945483d52cce6",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc6418924a58678b40d2c05bb5b6d43c3298fa47dd4e9fa6a14e611df6da59b96:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
+    "time": 1797990397066,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Buccaneers (-2.5)",
+    "slug": "nfl-tb-atl-2026-12-27-spread-away-2pt5",
+    "outcome": "Buccaneers",
+    "asset": "595925986854881267792441237096270519702995483233531444844005277643629920256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc6418924a58678b40d2c05bb5b6d43c3298fa47dd4e9fa6a14e611df6da59b96",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
