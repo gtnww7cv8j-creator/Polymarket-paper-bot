@@ -4948,24 +4948,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x29587504fc01de6b2036307c01fc8e94f8b777069edd44683248349d721a2a3b:864006305618674811855305786531482530666943732631059669557542503285140750337:SELL",
-    "time": 1797994224544,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 9:50PM-9:55PM ET",
-    "slug": "btc-updown-5m-1797994200",
-    "outcome": "Down",
-    "asset": "864006305618674811855305786531482530666943732631059669557542503285140750337",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x29587504fc01de6b2036307c01fc8e94f8b777069edd44683248349d721a2a3b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe9ac0b2fb0342ca680d4beccc746aca7fc4da90885271a71f47e2972333ad6df:864006305618674811855305786531482530666943732631059669557542503285140750336:SELL",
     "time": 1797994225745,
     "status": "SKIPPED",
@@ -10465,5 +10447,23 @@
     "pnl": null,
     "sourceTx": "0xecb24c67418cf897361b4be7b6767e4d994af16947cf1ab4f9249c5f546ff8b2",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0x989879dbcb22356b018208ff5a4a9972f39cdca3ccedb4434d3ffca16cac30b9:627896241702214856622648216585971244917605095439627581026175405484373180416:BUY",
+    "time": 1797999606187,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Maghreb AS de Fès (-1.5)",
+    "slug": "mar1-mad-mat-2026-12-23-spread-home-1pt5",
+    "outcome": "Maghreb AS de Fès",
+    "asset": "627896241702214856622648216585971244917605095439627581026175405484373180416",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x989879dbcb22356b018208ff5a4a9972f39cdca3ccedb4434d3ffca16cac30b9",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
