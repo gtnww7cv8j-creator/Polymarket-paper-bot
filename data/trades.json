@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4664451d138b355a00added042d1c0a283e5401d5b4ff05638eaa8fea4ec6e67:66333961507318913179306831195745903568764809539782842812044490126936676257357:BUY",
-    "time": 1798034586889,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
-    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
-    "outcome": "No",
-    "asset": "66333961507318913179306831195745903568764809539782842812044490126936676257357",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4664451d138b355a00added042d1c0a283e5401d5b4ff05638eaa8fea4ec6e67",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x7a2285e77f028d3f85f8bc2fc0a154ebc70690517669cdfa653907b83c525180:21691367400190412426346871632267702206280742457622066969160920755358747779822:BUY",
     "time": 1798034586934,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x9e740ec208f08e054e42cbe0c0f3a2034a9a8b6aa86f62e33720ceace653cdf2",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb7285ea471e3ca9dfce4923485cf62b56c569047d5de8f4b74b0fe9a6d6ed2ee:26866909181398172943498464848395970419894283621025178268717544424022978925540:BUY",
+    "time": 1798038775126,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kylian Mbappé (Real Madrid) be the top goalscorer of the 2026-27 La Liga season?",
+    "slug": "will-kylian-mbappe-real-madrid-be-the-top-goalscorer-of-the-2026-27-la-liga-season",
+    "outcome": "No",
+    "asset": "26866909181398172943498464848395970419894283621025178268717544424022978925540",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb7285ea471e3ca9dfce4923485cf62b56c569047d5de8f4b74b0fe9a6d6ed2ee",
+    "reason": "settles 2027-06-15, more than 2 days out"
   }
 ]
