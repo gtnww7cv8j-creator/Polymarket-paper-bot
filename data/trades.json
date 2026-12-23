@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0x9e0303a1e1ecc74539e5d940983e601b1cd0b41401ad44913ae5255f97dbb992:680281025947401748716646551331296872556022473690415207561226095331702210561:SELL",
-    "time": 1798051061973,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 23, 1:35PM-1:40PM ET",
-    "slug": "btc-updown-5m-1798050900",
-    "outcome": "Down",
-    "asset": "680281025947401748716646551331296872556022473690415207561226095331702210561",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9e0303a1e1ecc74539e5d940983e601b1cd0b41401ad44913ae5255f97dbb992",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xeaddfd0af0349eac7b0e0458eac1ba906904d6aa35e9ef185a013715e01b415e:714310529498011454816203344078245243746543956834698574069027994085420433409:BUY",
     "time": 1798051154242,
     "status": "SKIPPED",
@@ -5642,6 +5624,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xcb3a6010bede9bf0e39b563b9fe7675695488ce23446381a1d2ee60b2da4c936",
+    "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x46ff562767f40d95dbaf8dfe8d8e044ef973a3d70bbdcbd79ecea1d9f4ff0e4d:108128239471278920078183291851344716754867847803168992872266604508496425196224:BUY",
+    "time": 1798054348037,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US-China-Russia Nuclear Deal by June 30, 2027?",
+    "slug": "us-china-russia-nuclear-deal-by-june-30-2027",
+    "outcome": "No",
+    "asset": "108128239471278920078183291851344716754867847803168992872266604508496425196224",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x46ff562767f40d95dbaf8dfe8d8e044ef973a3d70bbdcbd79ecea1d9f4ff0e4d",
     "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
