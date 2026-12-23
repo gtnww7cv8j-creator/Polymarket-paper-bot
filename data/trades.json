@@ -305,5 +305,23 @@
     "pnl": null,
     "sourceTx": "0xd4496e20730cfc14dcf9c73b3d9a448e9310c8278bbc960c3db41df3aebcc6fb",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x3127cc63955585dc5a28a130055fb3c5336256e4c6c0420736dab33ac060a613:1155362186283897135689079451180616733273813706165350594867544241726082253569:BUY",
+    "time": 1798025708058,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Democratic 2028 presidential odds 66-68% on December 25?",
+    "slug": "democratic-2028-presidential-odds-66-68-on-december-25",
+    "outcome": "No",
+    "asset": "1155362186283897135689079451180616733273813706165350594867544241726082253569",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3127cc63955585dc5a28a130055fb3c5336256e4c6c0420736dab33ac060a613",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
