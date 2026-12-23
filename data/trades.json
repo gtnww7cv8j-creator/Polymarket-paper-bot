@@ -5173,24 +5173,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xe4853939f2d363d1b854b4ca7b8e5fd33b778a5fcaac0e3652ac8648ff3a1c55:780805318036576528931370240065301032112615852401322499806236100052207534080:SELL",
-    "time": 1798006132580,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 23, 1:05AM-1:10AM ET",
-    "slug": "btc-updown-5m-1798005900",
-    "outcome": "Up",
-    "asset": "780805318036576528931370240065301032112615852401322499806236100052207534080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4853939f2d363d1b854b4ca7b8e5fd33b778a5fcaac0e3652ac8648ff3a1c55",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x6d8cf084cf072c66c18a6bdddd77d8f553ef5fbd9f933f5507d2e9b3d1ac567a:780805318036576528931370240065301032112615852401322499806236100052207534080:SELL",
     "time": 1798006132594,
     "status": "SKIPPED",
@@ -10662,5 +10644,23 @@
     "pnl": null,
     "sourceTx": "0x99eb90bc571c490ec1b0a414205d5abcf11afab2dcd6ad7cab5e723c8b54fb8f",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x36ca4aba516545bf26056759aa62c632a4d679ccd6af6c06c8cbd7e594c3eb2a:27073008986812057078641108912226498330294086518861605221145273880787864916724:BUY",
+    "time": 1798011612970,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dilution of Iranian Uranium be in a US-Iran deal before 2028?",
+    "slug": "will-dilution-of-iranian-uranium-be-in-a-us-iran-deal-before-2028",
+    "outcome": "No",
+    "asset": "27073008986812057078641108912226498330294086518861605221145273880787864916724",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x36ca4aba516545bf26056759aa62c632a4d679ccd6af6c06c8cbd7e594c3eb2a",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
