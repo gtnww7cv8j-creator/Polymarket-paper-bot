@@ -2772,5 +2772,23 @@
     "pnl": null,
     "sourceTx": "0x69b8c9d041d525953411fcdeff35df68b716495eb1e1cb4b0c83c6c99d2cf4c8",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x2b2679ec4be0a2bd3643214fe018b02871e62f390c591f6e2daf4775123df8b0:812132727922069678365896162122908351098203089281275385044250520900736122880:BUY",
+    "time": 1798028175014,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+    "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-31-2026-20261215",
+    "outcome": "Yes",
+    "asset": "812132727922069678365896162122908351098203089281275385044250520900736122880",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b2679ec4be0a2bd3643214fe018b02871e62f390c591f6e2daf4775123df8b0",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
