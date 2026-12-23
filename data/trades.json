@@ -5334,24 +5334,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x77f3847251c237abdfb67660022011783d0e2ce48c7eeec22305f94b936610c0:108394066946015525703264256561640121975756834719382438101019543923786242815328:BUY",
-    "time": 1798018501586,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $4.50 and $5.00 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-4pt50-and-5pt00-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "108394066946015525703264256561640121975756834719382438101019543923786242815328",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x77f3847251c237abdfb67660022011783d0e2ce48c7eeec22305f94b936610c0",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x92efeb68baae8fe9cf3ec3c1e8c9ef16bf268f2f6cb63535807f10e5d6fb136b:1272180810555132498625611718607646793822148727190101191191054699039417174016:BUY",
     "time": 1798018534990,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0xe753ae981f2a3a719c18f6a8b40f8a21bf8008343a27f43af8067d36c738102c",
     "reason": "settles 2027-01-31, more than 2 days out"
+  },
+  {
+    "id": "0x2b1d32bbaf3588fe609aff6dd90e1b32d59557c2cf0fe833e401ae755e1c00bc:1272180810555132498625611718607646793822148727190101191191054699039417174272:BUY",
+    "time": 1798022261945,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Istanbul be 17°C on December 23?",
+    "slug": "highest-temperature-in-istanbul-on-december-23-2026-17c",
+    "outcome": "Yes",
+    "asset": "1272180810555132498625611718607646793822148727190101191191054699039417174272",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b1d32bbaf3588fe609aff6dd90e1b32d59557c2cf0fe833e401ae755e1c00bc",
+    "reason": "overlaps a bet we hold: Will the highest temperature in Istanbul be 15°C on December 23? (No)"
   }
 ]
