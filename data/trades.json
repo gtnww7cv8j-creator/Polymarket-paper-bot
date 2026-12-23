@@ -5334,24 +5334,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xef76e0c2ce0a7022d755ede7dbba0638d9daa5f7ee565e8ac9c56abee7943698:104101999091714110918418301860741222338351657434166098945505725710445384567280:BUY",
-    "time": 1798017922143,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Connor Hellebuyck win the 2026-27 Vezina Trophy?",
-    "slug": "will-connor-hellebuyck-win-the-2026-27-vezina-trophy",
-    "outcome": "No",
-    "asset": "104101999091714110918418301860741222338351657434166098945505725710445384567280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xef76e0c2ce0a7022d755ede7dbba0638d9daa5f7ee565e8ac9c56abee7943698",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xa29cc92bb12dc6fd8f08419fd74a0f18c06295742f88ce2bf0a89133ae8d638d:104101999091714110918418301860741222338351657434166098945505725710445384567280:BUY",
     "time": 1798017922149,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0x0be319f0d0219344f34506d804c6cfe84998f482348a742aec2ad6684db6303b",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xed6d69dfad69fc3f2ce7bb2d6a67e64ed0f1d58875ba948c9c99d6134c9b466b:480366771041891112306565482921189865218162949300955219083060545503497289728:BUY",
+    "time": 1798021747891,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: NS Club vs Daxak Club - Game 1 Winner",
+    "slug": "dota2-nsclub-daxakc-2026-12-23-game1",
+    "outcome": "NS Club",
+    "asset": "480366771041891112306565482921189865218162949300955219083060545503497289728",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xed6d69dfad69fc3f2ce7bb2d6a67e64ed0f1d58875ba948c9c99d6134c9b466b",
+    "reason": "not enough cash ($1.72) for $5.37"
   }
 ]
