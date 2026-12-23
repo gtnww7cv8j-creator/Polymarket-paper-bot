@@ -5264,24 +5264,6 @@
     "reason": "trader paid 0.52 · trader bet $50 vs usual $8 (6.0x) · Polymarket US asc-cbb-ohio-robms-2026-12-23-neg-5pt5 · fee $0.22"
   },
   {
-    "id": "0x4b6c4f419173d8664fb82b5c46e80f168be184164bd60bd0f53402ac14a6f927:84336616400235381015102575232591083778930791693720699258555436160160640216625:BUY",
-    "time": 1798012775331,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Marco Rubio out as Secretary of State by June 30, 2027?",
-    "slug": "marco-rubio-out-as-secretary-of-state-by-june-30-2027",
-    "outcome": "No",
-    "asset": "84336616400235381015102575232591083778930791693720699258555436160160640216625",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4b6c4f419173d8664fb82b5c46e80f168be184164bd60bd0f53402ac14a6f927",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xf92d42eae80acafa1171383c0c11ca3a08abbbe72aed5c5e45c8a01a549d9f64:17145772970155534292361119294361327854815463253910054833411588868182255113499:BUY",
     "time": 1798012809581,
     "status": "SKIPPED",
@@ -10715,5 +10697,40 @@
     "pnl": null,
     "sourceTx": "0x6f48daec0896b5fae097e690b4ef9a0f524868367239a15b6f25cf40c3f4d799",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd15cbe793dc5fad6fc093dc8ef019f26eb7e87c128813bd95bb59c0f73b08b0e:1272180810555132498625611718607646793822148727190101191191054699039417173504:BUY",
+    "time": 1798017513495,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Istanbul be 14°C on December 23?",
+    "slug": "highest-temperature-in-istanbul-on-december-23-2026-14c",
+    "outcome": "Yes",
+    "asset": "1272180810555132498625611718607646793822148727190101191191054699039417173504",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd15cbe793dc5fad6fc093dc8ef019f26eb7e87c128813bd95bb59c0f73b08b0e",
+    "reason": "overlaps a bet we hold: Will the highest temperature in Istanbul be 15°C on December 23? (No)"
+  },
+  {
+    "id": "redeem:996350276649542654506973469580737102266718798757317692971219193674913023233",
+    "time": 1798017515934,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Seattle be between 36°F and 37°F on December 22?",
+    "slug": "highest-temperature-in-seattle-on-december-22-2026-36f-37f",
+    "outcome": "No",
+    "asset": "996350276649542654506973469580737102266718798757317692971219193674913023233",
+    "price": 1,
+    "shares": 12.0506,
+    "usd": 12.0506,
+    "pnl": 2.5306,
+    "reason": "market resolved: won"
   }
 ]

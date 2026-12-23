@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 09:18:02 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 09:19:04 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $220.27 | **$55.27** | $1.09 | $61.67 | 12 | 43 / 45 / 9 |
+| $220.93 | **$55.93** | $13.14 | $64.20 | 11 | 44 / 45 / 9 |
 
 ## Open bets
 
@@ -17,16 +17,16 @@ _Updated Wed, 23 Dec 2026 09:18:02 GMT · paper money only_
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $10.11 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $10.74 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.52 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.85 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.88 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.17 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 09:18 | SETTLED | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $12.05 | $2.53 | market resolved: won |
 | 12-23 08:22 | SETTLED | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $0.00 | -$3.13 | market resolved: lost |
 | 12-23 08:21 | SETTLED | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $0.00 | -$12.16 | market resolved: lost |
 | 12-23 08:00 | BUY | Spread: Celtics (-8.5) | Celtics | $22.14 |  | trader paid 0.56 · trader bet $50 vs usual $11 (4.7x) · Polymarket US asc-nba-por-bos-2026-12-23-pos-8pt5 · fee $0.20 |
@@ -66,4 +66,3 @@ _Updated Wed, 23 Dec 2026 09:18:02 GMT · paper money only_
 | 12-22 22:53 | BUY | Pistons vs. Thunder: O/U 219.5 | Under | $9.61 |  | trader paid 0.5300000056 · trader bet $23 vs usual $12 (1.9x) |
 | 12-22 22:52 | BUY | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 |  | trader paid 0.928 · trader bet $15 vs usual $7 (2.1x) |
 | 12-22 22:51 | SETTLED | Spread: Olympiacos B.C. (-5.5) | Olympiacos B.C. | $39.55 | $17.80 | market resolved: won |
-| 12-22 22:31 | SETTLED | Will the highest temperature in Cape Town be 23°C on December 22? | No | $7.63 | $2.63 | market resolved: won |
