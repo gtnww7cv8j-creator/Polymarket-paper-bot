@@ -4965,24 +4965,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xff6004caf16aa84dfc1ce91a38cdb2723e1c82dab32d58f63458250689d179c3:1228036693051145075362767360146313854759598495929267294596340900170196583168:BUY",
-    "time": 1797995604390,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the lowest temperature in Austin be between 56°F and 57°F on December 22?",
-    "slug": "lowest-temperature-in-austin-on-december-22-2026-56f-57f",
-    "outcome": "Yes",
-    "asset": "1228036693051145075362767360146313854759598495929267294596340900170196583168",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xff6004caf16aa84dfc1ce91a38cdb2723e1c82dab32d58f63458250689d179c3",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xdd0e242029a59f0f991a66d41893be3057d0c55ab105af2274bc79245b8d28b7:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
     "time": 1797995604396,
     "status": "SKIPPED",
@@ -10520,5 +10502,23 @@
     "pnl": null,
     "sourceTx": "0x9e21fecd2975669a60c5af34aab4431447ca4a4f6e69370086edbf36914b8333",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x3f0cd71b8f7b696a4754675c2e87bcbc108bbae3d47e20b532baa81ddc3f1bc3:79402468117150049985541869481803337023372823866628213782593630232147374951131:BUY",
+    "time": 1798002395920,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%?",
+    "slug": "will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
+    "outcome": "Yes",
+    "asset": "79402468117150049985541869481803337023372823866628213782593630232147374951131",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3f0cd71b8f7b696a4754675c2e87bcbc108bbae3d47e20b532baa81ddc3f1bc3",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
