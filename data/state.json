@@ -5266,7 +5266,7 @@
       "cost": 17.36,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797920321296,
-      "lastPrice": 0.996,
+      "lastPrice": 0.993,
       "game": "nba-dal-gsw-2026-12-22",
       "crypto": false,
       "question": "nba-dal-gsw-2026-12-22:totals"
@@ -5341,7 +5341,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.972,
+      "lastPrice": 0.97,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5413,6 +5413,6 @@
       "fees": 0.34
     }
   },
-  "updatedAt": 1798004550386,
+  "updatedAt": 1798004617628,
   "startedAt": 1797715349284
 }
