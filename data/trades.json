@@ -5149,5 +5149,41 @@
     "pnl": null,
     "sourceTx": "0xb3ae14ea8eb7ee02d16571d37d39dc54cbf846e39bf175c6dd0ffce899386528",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6d55aff9a52d1d8f54e4fc2bd087f3b0da8234295335818caa10dc18982d8205:531763878616038274068169622325224117024775878079558311798283015584632274944:BUY",
+    "time": 1798030053087,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Team Lynx vs Legends Gaming - Game 1 Winner",
+    "slug": "dota2-lynx-legend1-2026-12-23-game1",
+    "outcome": "Team Lynx",
+    "asset": "531763878616038274068169622325224117024775878079558311798283015584632274944",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6d55aff9a52d1d8f54e4fc2bd087f3b0da8234295335818caa10dc18982d8205",
+    "reason": "not offered on Polymarket US: no Game 1 winner market on Polymarket US"
+  },
+  {
+    "id": "0xc7841b0bcf7e9e7aad8234cea52ab2afa985791fff73ab6c2af7244b2f496b0a:503267016336191424897847155616275779090581093595388297922420138534313656321:BUY",
+    "time": 1798030054313,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: DNK vs Elimai Esports (BO3) - LG UltraGear Cup Group A",
+    "slug": "cs2-dnk2-eli3-2026-12-23",
+    "outcome": "Elimai Esports",
+    "asset": "503267016336191424897847155616275779090581093595388297922420138534313656321",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc7841b0bcf7e9e7aad8234cea52ab2afa985791fff73ab6c2af7244b2f496b0a",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
