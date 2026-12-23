@@ -5185,5 +5185,23 @@
     "pnl": null,
     "sourceTx": "0xc7841b0bcf7e9e7aad8234cea52ab2afa985791fff73ab6c2af7244b2f496b0a",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xbd4c8d5db458b1ad123fcdd6d7f9d35732f0992833a7a350aa6c608aafedae4d:756568192968018427063742317070056376400903391664599346537644031977115877376:SELL",
+    "time": 1798030102378,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
+    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
+    "title": "Bitcoin Up or Down - December 23, 7:45AM-7:50AM ET",
+    "slug": "btc-updown-5m-1798029900",
+    "outcome": "Up",
+    "asset": "756568192968018427063742317070056376400903391664599346537644031977115877376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd4c8d5db458b1ad123fcdd6d7f9d35732f0992833a7a350aa6c608aafedae4d",
+    "reason": "no matching position to sell"
   }
 ]
