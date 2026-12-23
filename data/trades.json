@@ -4857,24 +4857,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xea7a220c88c38c3a5e056b9fb08b220aba06dd053df47744a3764020e171f9b7:702738191982669583429253884232044464061407975961772376945698968440695422977:SELL",
-    "time": 1797988243642,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 22, 8:10PM-8:15PM ET",
-    "slug": "btc-updown-5m-1797988200",
-    "outcome": "Down",
-    "asset": "702738191982669583429253884232044464061407975961772376945698968440695422977",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xea7a220c88c38c3a5e056b9fb08b220aba06dd053df47744a3764020e171f9b7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x1eee8c0d2ceb44edead58afc43b27b8b88ca7b505916506dd17caf30c3497380:702738191982669583429253884232044464061407975961772376945698968440695422977:SELL",
     "time": 1797988243647,
     "status": "SKIPPED",
@@ -10292,6 +10274,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x18813676dd0f7f8d3707135149972298ac94cd1b9f0da8df2327621436a6260b",
+    "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x788b308d7f8ea1c7b4b61b7d3bbe9f254473c38130c1a090a4577cce71e391bf:86208333404883110423778131805418630364218791953182752525644384743861088636536:BUY",
+    "time": 1797991791984,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenAI’s valuation be between $850B and $1.00T at the end of December 2026?",
+    "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
+    "outcome": "Yes",
+    "asset": "86208333404883110423778131805418630364218791953182752525644384743861088636536",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x788b308d7f8ea1c7b4b61b7d3bbe9f254473c38130c1a090a4577cce71e391bf",
     "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
