@@ -467,5 +467,41 @@
     "pnl": null,
     "sourceTx": "0xcde39c892dfb20706bd15d577f623193a2d5b9aae099944abf8713d65da58633",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf646ef27312c343dd40dad7244bc0f9e65f9753495e362b5702983e05e5277ef:108575195641642223372823895926575400070857162378893231389202602385992685880359:BUY",
+    "time": 1798025878282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sergio Massa win the 2027 Argentina presidential election?",
+    "slug": "will-sergio-massa-win-the-2027-argentina-presidential-election",
+    "outcome": "No",
+    "asset": "108575195641642223372823895926575400070857162378893231389202602385992685880359",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf646ef27312c343dd40dad7244bc0f9e65f9753495e362b5702983e05e5277ef",
+    "reason": "settles 2027-10-25, more than 2 days out"
+  },
+  {
+    "id": "0x98c1e4819efe81d42eeff9ed7263c8f5d54ce02157e5995b0d1384d1108248fc:552332549262952803267418226527323979738616394775301432463215479185414815745:SELL",
+    "time": 1798025914418,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
+    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
+    "title": "Bitcoin Up or Down - December 23, 6:35AM-6:40AM ET",
+    "slug": "btc-updown-5m-1798025700",
+    "outcome": "Down",
+    "asset": "552332549262952803267418226527323979738616394775301432463215479185414815745",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x98c1e4819efe81d42eeff9ed7263c8f5d54ce02157e5995b0d1384d1108248fc",
+    "reason": "no matching position to sell"
   }
 ]
