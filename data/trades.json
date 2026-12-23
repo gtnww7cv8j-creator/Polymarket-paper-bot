@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x4e985565d39333c38a6b6ad7175a22ebb1251b8d3eb759af3833783109476fc5:35324840354847852013361985623104273260201639752282565025338982773997365766792:BUY",
-    "time": 1798055023921,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Major airlines suspend Ben Gurion flights by January 31, 2027?",
-    "slug": "major-airlines-suspend-ben-gurion-flights-by-january-31-2027",
-    "outcome": "No",
-    "asset": "35324840354847852013361985623104273260201639752282565025338982773997365766792",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e985565d39333c38a6b6ad7175a22ebb1251b8d3eb759af3833783109476fc5",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x955cf70f5a1641995646d5d6d3fb6359718c35583f65bec6a0ddc756acfbe33d:812078162692046806263085830684706540904785183123316579293071389808004169728:SELL",
     "time": 1798055024497,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x18d1f44c20c6e2b346f819a8ff0b49b854407970cc233edac65aae054326fee5",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0x004b2b07a966a150a3ec40e3db2c6a031df39ecf39027a784111b3b84420955b:1265870665288696472316819779990707301542903664442550826142367373207554490368:BUY",
+    "time": 1798059114433,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will India’s Unemployment Rate increase in December?",
+    "slug": "will-indias-unemployment-rate-increase-in-december",
+    "outcome": "Yes",
+    "asset": "1265870665288696472316819779990707301542903664442550826142367373207554490368",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x004b2b07a966a150a3ec40e3db2c6a031df39ecf39027a784111b3b84420955b",
+    "reason": "settles 2027-01-15, more than 2 days out"
   }
 ]
