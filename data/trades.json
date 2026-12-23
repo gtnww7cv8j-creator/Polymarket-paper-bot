@@ -4105,5 +4105,23 @@
     "pnl": null,
     "sourceTx": "0xd3fc908d4e1b15199bfb704e799e3fe0dfac2cff0e38b9971999f67a52f7e2bc",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x08ab7cd11781b094c2a6fa57efc833cad81a376dc68c8abce43cd371db1ccac2:1002503526892802108019434349608756305665026824101426057527761389349849010944:BUY",
+    "time": 1798029293321,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vivek Ramaswamy win the Michigan Republican primary?",
+    "slug": "will-vivek-ramaswamy-win-the-michigan-republican-presidential-primary-2028",
+    "outcome": "Yes",
+    "asset": "1002503526892802108019434349608756305665026824101426057527761389349849010944",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x08ab7cd11781b094c2a6fa57efc833cad81a376dc68c8abce43cd371db1ccac2",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
