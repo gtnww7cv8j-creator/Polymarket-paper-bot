@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 06:09:22 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 06:10:23 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $226.11 | **$61.11** | $47.24 | $50.92 | 12 | 42 / 43 / 9 |
+| $225.64 | **$60.64** | $47.24 | $50.92 | 12 | 42 / 43 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $32.17 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.17 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.14 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $43.38 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.69 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.03 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.48 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.29 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.05 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $0.33 | xtxpleasecallme |
 
