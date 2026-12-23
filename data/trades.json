@@ -5317,24 +5317,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x405b563d621b5c990dbeac4dc9b192bec6f891deab4743785691a6abf1196e0f:30427839327173782637571134955297128419333001719717779861997594654052082107642:BUY",
-    "time": 1798015357172,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will it snow in Cleveland on Christmas 2026?",
-    "slug": "will-it-snow-in-cleveland-on-christmas-2026",
-    "outcome": "Yes",
-    "asset": "30427839327173782637571134955297128419333001719717779861997594654052082107642",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x405b563d621b5c990dbeac4dc9b192bec6f891deab4743785691a6abf1196e0f",
-    "reason": "settles 2026-12-25, more than 2 days out"
-  },
-  {
     "id": "0xd19a4fbdff17d922882234ad59808e5df5894a41a235ef8975fb682b2ec0a75f:1272180810555132498625611718607646793822148727190101191191054699039417173505:BUY",
     "time": 1798015391692,
     "status": "SKIPPED",
@@ -10732,5 +10714,42 @@
     "pnl": null,
     "sourceTx": "0xc4388114ef3180e682fa6fdbf534243d152a662621e92e0a57d6cafe923e0c40",
     "reason": "price 0.0110000099 outside 0.02-0.98"
+  },
+  {
+    "id": "0x14d53354a75bcb52472e408c8eea4a71d8d4ef2f74a47d1f9802f8ada1c9c0bf:688554173392766456770722007951184764484436107691338294910818432268099387392:BUY",
+    "time": 1798019795668,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Spirit Academy vs Legends Gaming - Game 2 Winner",
+    "slug": "dota2-spirit1-legend1-2026-12-23-game2",
+    "outcome": "Spirit Academy",
+    "asset": "688554173392766456770722007951184764484436107691338294910818432268099387392",
+    "price": 0.59,
+    "shares": 19.1864,
+    "usd": 11.42,
+    "pnl": null,
+    "sourceTx": "0x14d53354a75bcb52472e408c8eea4a71d8d4ef2f74a47d1f9802f8ada1c9c0bf",
+    "fee": 0.1,
+    "reason": "trader paid 0.6100000102 · trader bet $12 vs usual $5 (2.3x) · Polymarket US astatc-dota2-tsa-lge-2026-12-23-game2 · fee $0.10"
+  },
+  {
+    "id": "0x2c5da1981359ff712b0dfa8683b6aa861693c919538648bf057d8878bbadcc68:83999789555344683621222190862318611016282261321916392229344612731937447892798:BUY",
+    "time": 1798019795706,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Pedro Sánchez out as PM of Spain by January 15, 2027?",
+    "slug": "pedro-snchez-out-as-pm-of-spain-by-january-15-2027",
+    "outcome": "No",
+    "asset": "83999789555344683621222190862318611016282261321916392229344612731937447892798",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c5da1981359ff712b0dfa8683b6aa861693c919538648bf057d8878bbadcc68",
+    "reason": "settles 2027-01-16, more than 2 days out"
   }
 ]
