@@ -1,21 +1,22 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 04:43:33 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 04:44:35 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $215.24 | **$50.24** | $50.36 | $73.44 | 16 | 41 / 39 / 9 |
+| $213.23 | **$48.23** | $37.12 | $73.44 | 17 | 41 / 39 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.12 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.14 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
-| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $24.74 | xtxpleasecallme |
+| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $22.79 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $31.30 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $1.19 | Sassy-Bucket |
+| Arizona State vs. Washington | Arizona State | $14.56 | $1.49 | Sassy-Bucket |
+| Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 | $12.86 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.42 | xtxpleasecallme |
@@ -31,6 +32,7 @@ _Updated Wed, 23 Dec 2026 04:43:33 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 04:44 | BUY | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 |  | trader paid 0.5300000063 · trader bet $27 vs usual $10 (2.6x) · Polymarket US asc-cbb-idaho-arzst-2026-12-23-pos-21pt5 · fee $0.13 |
 | 12-23 03:50 | SETTLED | Toledo vs. Georgia Southern | Toledo | $0.00 | -$10.35 | market resolved: lost |
 | 12-23 03:50 | SETTLED | Spread: Georgia Southern (-9.5) | Georgia Southern | $0.00 | -$3.07 | market resolved: lost |
 | 12-23 03:48 | SETTLED | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $16.56 | $10.85 | market resolved: won (Polymarket US) |
@@ -70,4 +72,3 @@ _Updated Wed, 23 Dec 2026 04:43:33 GMT · paper money only_
 | 12-22 21:18 | SETTLED | Spread: SC Braga (-1.5) | Académico de Viseu FC | $11.95 | $5.02 | market resolved: won |
 | 12-22 20:44 | SETTLED | Will Bitcoin reach $46,000 on December 22? | No | $0.00 | -$3.12 | market resolved: lost |
 | 12-22 19:51 | SETTLED | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $0.00 | -$6.62 | market resolved: lost |
-| 12-22 19:29 | SETTLED | Dota 2: gpk Team vs Stray Team - Game 2 Winner | gpk Team | $0.00 | -$8.33 | market resolved: lost |
