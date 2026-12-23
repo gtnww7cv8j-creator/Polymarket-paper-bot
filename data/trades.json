@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x14e0c8555edef9147e1b4bd3498cdf11099ca0d7de0e7b34d7ed0ba4fa46d40e:732477819192306653863797335581713892877369202621440195115904620267856461824:BUY",
-    "time": 1798042682498,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "OFI vs. AGS Astéras Trípolis: O/U 3.5",
-    "slug": "grc-ofi-ast-2026-12-23-total-3pt5",
-    "outcome": "Over",
-    "asset": "732477819192306653863797335581713892877369202621440195115904620267856461824",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x14e0c8555edef9147e1b4bd3498cdf11099ca0d7de0e7b34d7ed0ba4fa46d40e",
-    "reason": "too small: would be $4.99, minimum is $5"
-  },
-  {
     "id": "0x6a52739b3ff902639c016d8201e10274a1214c0931737b953293ecc24852bf7c:732477819192306653863797335581713892877369202621440195115904620267856461824:BUY",
     "time": 1798042682500,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0xa59692a2e05c1153c85ae366648c3e381724304fd0347c64d56ce865741e9133",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x4fbc7a4eeca53e9f658091a971f6382e68b2d5e97dbb680dab073be4acdf754e:60188373038353898709529520652204126733763398221158776809265605785852986936138:BUY",
+    "time": 1798046492576,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Manchester City qualify for the 2027-28 UEFA Champions League?",
+    "slug": "will-manchester-city-qualify-for-the-2027-28-uefa-champions-league",
+    "outcome": "No",
+    "asset": "60188373038353898709529520652204126733763398221158776809265605785852986936138",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4fbc7a4eeca53e9f658091a971f6382e68b2d5e97dbb680dab073be4acdf754e",
+    "reason": "settles 2027-09-01, more than 2 days out"
   }
 ]
