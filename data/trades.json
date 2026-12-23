@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0xd7d98bfa28b7666cb2efe097d8e18d470222effee18e37d1a80eccfd60de0af8:504892754926710688219735803747412405644787001379883793969349552161452720128:SELL",
-    "time": 1798062714557,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 23, 4:50PM-4:55PM ET",
-    "slug": "btc-updown-5m-1798062600",
-    "outcome": "Up",
-    "asset": "504892754926710688219735803747412405644787001379883793969349552161452720128",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd7d98bfa28b7666cb2efe097d8e18d470222effee18e37d1a80eccfd60de0af8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xde91cbdadb540d3202e551f4e93b8d3fa5f8f12c6da21adf26f24b372339b0d9:504892754926710688219735803747412405644787001379883793969349552161452720128:SELL",
     "time": 1798062715383,
     "status": "SKIPPED",
@@ -5755,5 +5737,23 @@
     "pnl": null,
     "sourceTx": "0x437f033d1596c6ddb1eeeb881f88bfb97d9858ba853ecac7c722a668665b972e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5c97554fd8153afabd7d71492d2b26ee38767e26c7e792b14bc18677b11d9687:729524293044428084734881037316852360490087478425181785068434103676405022720:BUY",
+    "time": 1798066683997,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will The Democrats leave the next Israeli government within 60 days of its formation?",
+    "slug": "will-the-democrats-leave-the-next-israeli-government-within-60-days-of-its-formation",
+    "outcome": "Yes",
+    "asset": "729524293044428084734881037316852360490087478425181785068434103676405022720",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5c97554fd8153afabd7d71492d2b26ee38767e26c7e792b14bc18677b11d9687",
+    "reason": "settles 2027-05-31, more than 2 days out"
   }
 ]
