@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x99418a211f7df1810774596c550069e85702cfad411a7deb3a6acc2e1af625ee:480245077618144008869157381028471679793896544382991925267147652379587903488:SELL",
-    "time": 1798054441973,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 2:30PM-2:35PM ET",
-    "slug": "btc-updown-5m-1798054200",
-    "outcome": "Up",
-    "asset": "480245077618144008869157381028471679793896544382991925267147652379587903488",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x99418a211f7df1810774596c550069e85702cfad411a7deb3a6acc2e1af625ee",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb148eae82ac8563d34b4081bd7a5f334dba99230649bbdfbfe19e3cc224079ca:480245077618144008869157381028471679793896544382991925267147652379587903488:SELL",
     "time": 1798054441977,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0xdc89970aa1d64082d8ad438c9bc2d744a0740140fe07aa24f1c97c61d909135c",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x8044a52e539b743e114d4fb9c0321c1062b08776c485b79941e21d073bdb2539:97117323558336049268228090988347485389320441442532377813344822194690331851966:BUY",
+    "time": 1798058414273,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the January meeting?",
+    "slug": "will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+    "outcome": "No",
+    "asset": "97117323558336049268228090988347485389320441442532377813344822194690331851966",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8044a52e539b743e114d4fb9c0321c1062b08776c485b79941e21d073bdb2539",
+    "reason": "settles 2027-01-26, more than 2 days out"
   }
 ]
