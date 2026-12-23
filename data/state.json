@@ -4503,7 +4503,7 @@
       "cost": 16.4455,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798026084464,
-      "lastPrice": 0.8205,
+      "lastPrice": 0.8056,
       "game": "cfb-utsa-airf-2026-12-23",
       "crypto": false,
       "question": "cfb-utsa-airf-2026-12-23:spreads",
@@ -4557,7 +4557,7 @@
       "cost": 45.7225,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798063654328,
-      "lastPrice": 0.74,
+      "lastPrice": 0.7359,
       "game": "nba-uta-nyk-2026-12-23",
       "crypto": false,
       "question": "nba-uta-nyk-2026-12-23:moneyline",
@@ -4566,6 +4566,6 @@
       "fees": 0.24
     }
   },
-  "updatedAt": 1798067306950,
+  "updatedAt": 1798067353340,
   "startedAt": 1798025360029
 }
