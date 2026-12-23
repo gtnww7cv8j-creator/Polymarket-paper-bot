@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbdb1b22ffb591a1b82472c572ef9024690d238dc87f2ff76b49b2e189fd7c146:859903082131935597650211542307991683128282207538549187915056468509901979649:SELL",
-    "time": 1798036974299,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "AS Áris Thessaloníkis vs. GS Níki Vólou: O/U 3.5",
-    "slug": "grc-ari-gnv-2026-12-23-total-3pt5",
-    "outcome": "Under",
-    "asset": "859903082131935597650211542307991683128282207538549187915056468509901979649",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbdb1b22ffb591a1b82472c572ef9024690d238dc87f2ff76b49b2e189fd7c146",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9549b19361f905929d70116be6cb179a73a262ea437925a030387c91dcfc49de:859903082131935597650211542307991683128282207538549187915056468509901979649:SELL",
     "time": 1798036974301,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0xd87039e2bf0c5eee21ee6419f3376026107f1fbe97b4b47c8ae221b6abaee18c",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xbae80c8053fdb4bbf3bfad359402e854e51187911fd0ddda29ecd4e33419c251:99924985459174807912905088098188460537077509259191979212811700892664044360760:BUY",
+    "time": 1798040943067,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Democratic 2028 presidential odds hit 70% by December 31?",
+    "slug": "democratic-2028-presidential-odds-hit-70-by-december-31",
+    "outcome": "Yes",
+    "asset": "99924985459174807912905088098188460537077509259191979212811700892664044360760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbae80c8053fdb4bbf3bfad359402e854e51187911fd0ddda29ecd4e33419c251",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
