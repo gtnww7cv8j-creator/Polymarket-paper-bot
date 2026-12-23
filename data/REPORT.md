@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 04:52:48 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 04:53:50 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $212.15 | **$47.15** | $37.12 | $63.57 | 16 | 41 / 40 / 9 |
+| $212.18 | **$47.18** | $37.12 | $63.57 | 16 | 41 / 40 / 9 |
 
 ## Open bets
 
@@ -23,7 +23,7 @@ _Updated Wed, 23 Dec 2026 04:52:48 GMT · paper money only_
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
 | San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $3.33 | Sassy-Bucket |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.19 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.20 | xtxpleasecallme |
 
