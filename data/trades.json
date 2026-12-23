@@ -57,24 +57,6 @@
     "reason": "trader paid 0.5200000072 · trader bet $23 vs usual $14 (1.6x) · Polymarket US tsc-nba-tor-mem-2026-12-23-217pt5 · 15.46 contracts avg 0.52 · fee $0.08"
   },
   {
-    "id": "0x209807f8291a953baa0cee4fd6f9b464466798dc11923384466a8ebcc936d4e9:30329922364684464355834849079657514685759809348162294798960572243861858209516:BUY",
-    "time": 1798029103202,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "US x Iran effective ceasefire continues through December 31, 2026?",
-    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
-    "outcome": "No",
-    "asset": "30329922364684464355834849079657514685759809348162294798960572243861858209516",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x209807f8291a953baa0cee4fd6f9b464466798dc11923384466a8ebcc936d4e9",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x999197d9ed6022d4dfb037318f2e361322ea4a70a3db0409bbbce3c9c4d00fa4:30329922364684464355834849079657514685759809348162294798960572243861858209516:BUY",
     "time": 1798029103205,
     "status": "SKIPPED",
@@ -5474,5 +5456,23 @@
     "pnl": null,
     "sourceTx": "0xdbc78d3b758e9a308cb7bd4e4df354b9cf145062c7b2b56ce4b08cbc69ad6655",
     "reason": "too small: would be $3.29, minimum is $5"
+  },
+  {
+    "id": "0x24ede4e8c1b824f9eb3126247b601005d8340748311a8e66eeb3e9d42d497850:739727146214340404010816690530953433095175334213637529581143175689421193216:SELL",
+    "time": 1798033542857,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 23, 8:45AM-8:50AM ET",
+    "slug": "btc-updown-5m-1798033500",
+    "outcome": "Up",
+    "asset": "739727146214340404010816690530953433095175334213637529581143175689421193216",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x24ede4e8c1b824f9eb3126247b601005d8340748311a8e66eeb3e9d42d497850",
+    "reason": "no matching position to sell"
   }
 ]
