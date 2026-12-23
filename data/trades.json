@@ -38,24 +38,6 @@
     "reason": "trader paid 0.55 · trader bet $50 vs usual $12 (4.1x) · Polymarket US asc-cfb-utsa-airf-2026-12-23-pos-7pt5 · 29.9 contracts avg 0.545 · fee $0.15"
   },
   {
-    "id": "0xf0e1b9c85b68bc73fda0f9ccab10e8c13b9c988b41a1362763d448457cbc5360:708526323076942541032442157370055520464592224157254223095953894231645356033:SELL",
-    "time": 1798026483848,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
-    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
-    "title": "Bitcoin Up or Down - December 23, 6:45AM-6:50AM ET",
-    "slug": "btc-updown-5m-1798026300",
-    "outcome": "Down",
-    "asset": "708526323076942541032442157370055520464592224157254223095953894231645356033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf0e1b9c85b68bc73fda0f9ccab10e8c13b9c988b41a1362763d448457cbc5360",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x34f3afb09673b875a2ac7ca4d1ae973372d4c345391cc0ef31189f0a10170a34:708526323076942541032442157370055520464592224157254223095953894231645356033:SELL",
     "time": 1798026518368,
     "status": "SKIPPED",
@@ -5455,5 +5437,23 @@
     "pnl": null,
     "sourceTx": "0x22bc306d04a4f65a0c933a52a71f680c6f60303e032f428616f191d2547d3074",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xe679470cd6c59dc1f1e5f8d53d442541204fe38e0df02df35efb23e7ddc522ac:777879464755715565218298921109292243040405162766137804517552017818200834049:BUY",
+    "time": 1798031700752,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Team Lynx vs Legends Gaming - Game 2 Winner",
+    "slug": "dota2-lynx-legend1-2026-12-23-game2",
+    "outcome": "Legends Gaming",
+    "asset": "777879464755715565218298921109292243040405162766137804517552017818200834049",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe679470cd6c59dc1f1e5f8d53d442541204fe38e0df02df35efb23e7ddc522ac",
+    "reason": "not offered on Polymarket US: no Game 2 winner market on Polymarket US"
   }
 ]
