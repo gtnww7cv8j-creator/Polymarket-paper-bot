@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf041a5ec278019a8f590ed8ebbfd440e19374ebb17ff238a0ee07821147e6501:687758282074392389072191762535273922546358983211490768619720238790801883137:SELL",
-    "time": 1798036545135,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 23, 9:35AM-9:40AM ET",
-    "slug": "btc-updown-5m-1798036500",
-    "outcome": "Down",
-    "asset": "687758282074392389072191762535273922546358983211490768619720238790801883137",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf041a5ec278019a8f590ed8ebbfd440e19374ebb17ff238a0ee07821147e6501",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x42da21028f110b9303e18a2964937b57d3aa52629a30c556f318bca8e74a6523:25237211145928963445416084966145338591722451173188243199086223507751548285802:BUY",
     "time": 1798036591033,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x9ce630bb0cdff2deb11ee7e1677016ab804ce1c61121c0b159471a51aee3e8da",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x78c0d36a77d4ad3900e88fc59d857db7b14a4279b85dd81b2ffd7edd49a92392:95017150777513897327884836576322201615772066679940944117818955067796968014359:BUY",
+    "time": 1798040575184,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Borussia Mönchengladbach be relegated from the 2026-27 Bundesliga?",
+    "slug": "will-borussia-monchengladbach-be-relegated-from-bundesliga-2026-27",
+    "outcome": "Yes",
+    "asset": "95017150777513897327884836576322201615772066679940944117818955067796968014359",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x78c0d36a77d4ad3900e88fc59d857db7b14a4279b85dd81b2ffd7edd49a92392",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
