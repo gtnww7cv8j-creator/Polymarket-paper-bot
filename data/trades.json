@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xeb5d218b63b4d092c101d2140f6e1da38d58e11e413c441e1146e46c29abb65c:456327499349889756481231663730125641747759640617209953091427495928292966400:SELL",
-    "time": 1797984954173,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 22, 7:15PM-7:20PM ET",
-    "slug": "btc-updown-5m-1797984900",
-    "outcome": "Up",
-    "asset": "456327499349889756481231663730125641747759640617209953091427495928292966400",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeb5d218b63b4d092c101d2140f6e1da38d58e11e413c441e1146e46c29abb65c",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x3265aa6c5c1fb91fa44d635ed62d5a60f361a981030b139ac3234fb464937485:456327499349889756481231663730125641747759640617209953091427495928292966400:SELL",
     "time": 1797984954178,
     "status": "SKIPPED",
@@ -10238,5 +10220,23 @@
     "pnl": null,
     "sourceTx": "0x1d48799f404e98a2de67635af805d0443275ceb1248901bfa4b80b65483a99a5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc5bf34f803920fcc0a762a11ba71eee6d95444ae63d2a5f59f72389e6417917e:1036065951075023850542416484262708253312194371970099002393917208121166530560:BUY",
+    "time": 1797987898688,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Itay Ker represent Israel at Eurovision 2027?",
+    "slug": "will-itay-ker-represent-israel-at-eurovision-2027",
+    "outcome": "Yes",
+    "asset": "1036065951075023850542416484262708253312194371970099002393917208121166530560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc5bf34f803920fcc0a762a11ba71eee6d95444ae63d2a5f59f72389e6417917e",
+    "reason": "settles 2027-02-16, more than 2 days out"
   }
 ]
