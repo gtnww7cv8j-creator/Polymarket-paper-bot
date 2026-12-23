@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 10:10:38 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 10:11:40 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $219.58 | **$54.58** | $1.72 | $64.20 | 12 | 44 / 45 / 9 |
+| $219.84 | **$54.84** | $1.72 | $64.20 | 12 | 44 / 45 / 9 |
 
 ## Open bets
 
@@ -12,12 +12,12 @@ _Updated Wed, 23 Dec 2026 10:10:38 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Ohio Bobcats (-5.5) | Ohio Bobcats | $44.81 | $44.37 | xtxpleasecallme |
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $30.88 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.19 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.14 | xtxpleasecallme |
 | Spread: Air Force (-7.5) | Air Force | $22.60 | $22.19 | xtxpleasecallme |
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $11.47 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $11.78 | xtxpleasecallme |
 | Dota 2: Spirit Academy vs Legends Gaming - Game 2 Winner | Spirit Academy | $11.42 | $8.44 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.46 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.98 | xtxpleasecallme |
