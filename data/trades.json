@@ -4857,24 +4857,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xb39ed908ee67321a2246149cd9e48479d809a2e90f188fe6e649a6ad3d1be1a5:724368578764468145893245236343429441570731321883361405874399728589646856192:SELL",
-    "time": 1797988738383,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 22, 8:15PM-8:20PM ET",
-    "slug": "btc-updown-5m-1797988500",
-    "outcome": "Up",
-    "asset": "724368578764468145893245236343429441570731321883361405874399728589646856192",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb39ed908ee67321a2246149cd9e48479d809a2e90f188fe6e649a6ad3d1be1a5",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9fc77e6bbb39021c12cb1d3ba14cef8dfbeeaf9ee83fc39e6a5d657482daea88:724368578764468145893245236343429441570731321883361405874399728589646856192:SELL",
     "time": 1797988738390,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0xfe6965d0c0970762a2b82f85d5ac61606492abc26b0704c94db23cf1436c7a89",
     "reason": "settles 2027-01-28, more than 2 days out"
+  },
+  {
+    "id": "0x5f48a009495a9297fc6e20862ff82eb7dca2dd7720100ad61ac62cfc41f8215c:12127975650736113116407758794754973741525044713193258995588171654429754588610:BUY",
+    "time": 1797992603003,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+    "slug": "will-ron-desantis-win-the-2028-republican-presidential-nomination",
+    "outcome": "Yes",
+    "asset": "12127975650736113116407758794754973741525044713193258995588171654429754588610",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f48a009495a9297fc6e20862ff82eb7dca2dd7720100ad61ac62cfc41f8215c",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
