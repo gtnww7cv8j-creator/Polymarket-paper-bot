@@ -4375,5 +4375,41 @@
     "pnl": null,
     "sourceTx": "0x806fafb08c1ab3180dcc9fa22dcb7052b729c23379fec290014da8d150248718",
     "reason": "too small: would be $3.82, minimum is $5"
+  },
+  {
+    "id": "0xb82b5b48797293e5d63ff26b474e4c582f43530952e6f1b593ecc8ef7520c935:1035000128076140573463199953896051627427798250339495139050052406269249062656:BUY",
+    "time": 1798029580146,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
+    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m",
+    "outcome": "Yes",
+    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb82b5b48797293e5d63ff26b474e4c582f43530952e6f1b593ecc8ef7520c935",
+    "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0xb7e934ffe0b090d63a0038fd2e8bd7a339e8f210d4e86c5528d1037a5f2f501b:684477014305915148145054077732629784266258215518273771858283682648385650689:BUY",
+    "time": 1798029581782,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: DEPO vs WW Team - Map 1 Winner",
+    "slug": "cs2-dep-ww-2026-12-23-game1",
+    "outcome": "WW Team",
+    "asset": "684477014305915148145054077732629784266258215518273771858283682648385650689",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb7e934ffe0b090d63a0038fd2e8bd7a339e8f210d4e86c5528d1037a5f2f501b",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
