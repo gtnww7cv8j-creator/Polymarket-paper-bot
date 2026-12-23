@@ -16,5 +16,23 @@
     "pnl": null,
     "sourceTx": "0x914e225040a544476afc6ff166164c76be5098046ddecaefb44a0128ac8e1e62",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x257ed774124ee4bfdda34a1df70fdb9d3033bd7a508d5731b45f6fae721fc3c1:654253905075199846314199912000226193390076881357425191139523402053244157953:BUY",
+    "time": 1798025464143,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Cuba diplomatic meeting by January 31, 2027?",
+    "slug": "us-x-cuba-diplomatic-meeting-by-january-31-2027",
+    "outcome": "No",
+    "asset": "654253905075199846314199912000226193390076881357425191139523402053244157953",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x257ed774124ee4bfdda34a1df70fdb9d3033bd7a508d5731b45f6fae721fc3c1",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
