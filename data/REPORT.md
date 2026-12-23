@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 13:28:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 13:29:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $158.05 | **-$6.95** | $116.76 | $0.00 | $0.47 | 4 | 0 / 0 / 0 |
+| $158.24 | **-$6.76** | $116.76 | $0.00 | $0.47 | 4 | 0 / 0 / 0 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Wed, 23 Dec 2026 13:28:42 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $16.00 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $14.72 | xtxpleasecallme |
-| Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 | $2.69 | xtxpleasecallme |
+| Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 | $2.88 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.88 | xtxpleasecallme |
 
 ## Latest trades
