@@ -1,25 +1,26 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 22:47:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 22:48:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.53 | **$16.53** | $95.30 | $15.49 | $2.09 | 5 | 2 / 0 / 1 |
+| $181.84 | **$16.84** | $77.12 | $15.49 | $2.18 | 5 | 2 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Thunder vs. Pelicans | Thunder | $40.01 | $39.99 | surfandturf |
+| Jazz vs. Knicks | Knicks | $24.59 | $24.91 | skk1ch |
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $18.99 | xtxpleasecallme |
-| Spread: Knicks (-8.5) | Jazz | $14.21 | $13.13 | xtxpleasecallme |
+| Spread: Knicks (-8.5) | Jazz | $14.21 | $13.39 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.42 | xtxpleasecallme |
-| Jazz vs. Knicks | Knicks | $6.41 | $6.69 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 22:47 | BUY | Jazz vs. Knicks | Knicks | $18.18 |  | trader paid 0.74 · trader bet $28469 vs usual $12 (2328.4x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 24.12 contracts avg 0.75 · fee $0.09 |
 | 12-23 22:25 | SETTLED | Louisiana vs. Jacksonville State | Louisiana | $24.97 | $7.76 | market resolved: won (Polymarket US) |
 | 12-23 22:07 | BUY | Jazz vs. Knicks | Knicks | $6.41 |  | trader paid 0.69 · trader bet $350 vs usual $273 (1.3x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 9.1 contracts avg 0.7 · fee $0.04 |
 | 12-23 19:04 | BUY | Louisiana vs. Jacksonville State | Louisiana | $17.21 |  | trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11 |
