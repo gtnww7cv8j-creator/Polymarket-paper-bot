@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xcdf4ee54000952e02a3c7a86b6ddcf943a8751601e97d32ef1345324adebc5dd:50337778917490885509783924629662635770642580968707445173887589641222004875172:BUY",
-    "time": 1798000528466,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will South African inflation be greater than 5.0% in 2026?",
-    "slug": "will-south-african-inflation-be-greater-than-5pt0-in-2026",
-    "outcome": "No",
-    "asset": "50337778917490885509783924629662635770642580968707445173887589641222004875172",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcdf4ee54000952e02a3c7a86b6ddcf943a8751601e97d32ef1345324adebc5dd",
-    "reason": "settles 2027-01-21, more than 2 days out"
-  },
-  {
     "id": "0xb6cd89d316a06c30021227aa9008d2fbb24f25e4336ad0408dc367d2197e48f2:461420738478168709880144279872692851884043204702235750012872168503100047361:SELL",
     "time": 1798000529561,
     "status": "SKIPPED",
@@ -10624,5 +10606,23 @@
     "pnl": null,
     "sourceTx": "0x83f94c2e6b4db8940b527d280532bf11de3e818f78a86e86462f574627286a14",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xec8c707cf73b613018aa23dbdcf851dff6bfc69076d5824a07b265439818b736:59898770558538301164281524749298090983443596287632908842778429060491430865780:BUY",
+    "time": 1798007209269,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Lux (Rosalía) win Album of the Year at the 69th Annual GRAMMY Awards?",
+    "slug": "will-lux-rosalia-win-album-of-the-year-at-the-69th-annual-grammy-awards-20260805190947317",
+    "outcome": "Yes",
+    "asset": "59898770558538301164281524749298090983443596287632908842778429060491430865780",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xec8c707cf73b613018aa23dbdcf851dff6bfc69076d5824a07b265439818b736",
+    "reason": "settles 2027-02-07, more than 2 days out"
   }
 ]
