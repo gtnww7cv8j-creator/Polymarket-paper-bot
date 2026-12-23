@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 08:19:12 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 08:20:14 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $222.99 | **$57.99** | $1.09 | $76.96 | 14 | 43 / 43 / 9 |
+| $222.36 | **$57.36** | $1.09 | $76.96 | 14 | 43 / 43 / 9 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 23 Dec 2026 08:19:12 GMT · paper money only_
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $12.19 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $11.57 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.44 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
