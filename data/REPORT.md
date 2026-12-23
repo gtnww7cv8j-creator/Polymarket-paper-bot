@@ -1,29 +1,29 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 03:19:16 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 03:20:18 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $190.17 | **$25.17** | $7.39 | $86.43 | 21 | 39 / 36 / 9 |
+| $191.39 | **$26.39** | $7.39 | $86.43 | 21 | 39 / 36 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.62 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.65 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $0.02 | justwins |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $19.88 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $23.33 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $24.27 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.39 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $1.79 | Sassy-Bucket |
+| Arizona State vs. Washington | Arizona State | $14.56 | $2.09 | Sassy-Bucket |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.13 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $0.03 | Sassy-Bucket |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.58 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.48 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $0.01 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.31 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.37 | xtxpleasecallme |
 | San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $6.96 | Sassy-Bucket |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $16.39 | justwins |
