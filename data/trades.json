@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xeea2dfd7befc23cb52bb06698f5851ec6715e138e6dc53db4b012d7293ec6ab6:461122841276253431469952845720085889377920990761900777988804802628909268992:SELL",
-    "time": 1797997417598,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
-    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
-    "title": "Bitcoin Up or Down - December 22, 10:40PM-10:45PM ET",
-    "slug": "btc-updown-5m-1797997200",
-    "outcome": "Up",
-    "asset": "461122841276253431469952845720085889377920990761900777988804802628909268992",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeea2dfd7befc23cb52bb06698f5851ec6715e138e6dc53db4b012d7293ec6ab6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xdda1e6013f6c1cb352276f75a28dcc2f2915a9e6b3f94f7e36ee7cf41ce367ea:461122841276253431469952845720085889377920990761900777988804802628909268992:SELL",
     "time": 1797997418012,
     "status": "SKIPPED",
@@ -10554,5 +10536,23 @@
     "pnl": null,
     "sourceTx": "0x762805b0b9fe31837fb761b416336e9cd4494b3115678c02d87de4ebc8e870d4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1f7deb55e6a0728b0e4447f5772382a402714ef34282a2bef81bb4c5b1746526:1280760823115521844400791805427572801639512590278722806547817372008761524992:BUY",
+    "time": 1798004682505,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Panama City be 32°C on December 24?",
+    "slug": "highest-temperature-in-panama-city-on-december-24-2026-32c",
+    "outcome": "Yes",
+    "asset": "1280760823115521844400791805427572801639512590278722806547817372008761524992",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1f7deb55e6a0728b0e4447f5772382a402714ef34282a2bef81bb4c5b1746526",
+    "reason": "too small: would be $0.16, minimum is $5"
   }
 ]
