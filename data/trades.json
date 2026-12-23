@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x814980f823a8ce631a87595126fa5ab73ac6cd08bc2d6fa13ec5dd0c7d6ad9a9:1306429303389197965035611076079650813116037126782985868130734223093730903808:BUY",
-    "time": 1798063604932,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Cape Town be 30°C on December 24?",
-    "slug": "highest-temperature-in-cape-town-on-december-24-2026-30c",
-    "outcome": "Yes",
-    "asset": "1306429303389197965035611076079650813116037126782985868130734223093730903808",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x814980f823a8ce631a87595126fa5ab73ac6cd08bc2d6fa13ec5dd0c7d6ad9a9",
-    "reason": "too small: would be $3.25, minimum is $5"
-  },
-  {
     "id": "0x92e16aef74ab9873dcbe0a364f1b5a3cf4d4be6d3eae6b44ef0b02d4962d7c78:1182809247642998244122250927083722036100036321582540751810312437219756870145:BUY",
     "time": 1798063651776,
     "status": "SKIPPED",
@@ -5755,5 +5737,23 @@
     "pnl": null,
     "sourceTx": "0x133c88a7fcdb4e0bd052cdaa69f0ab4489fedf29a485b4e45ff9dc5b690f6a9c",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0xee8ff7c6d53527e4b155d685a0ca8e50c073354262187dca19c08c08b573e669:1164610593436308034614497721331562430519554681281329420419475880576668401664:BUY",
+    "time": 1798068550501,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Grand Theft Auto V\" win Hall of Fame at the 2026 Steam Awards?",
+    "slug": "will-grand-theft-auto-v-win-hall-of-fame-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "1164610593436308034614497721331562430519554681281329420419475880576668401664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xee8ff7c6d53527e4b155d685a0ca8e50c073354262187dca19c08c08b573e669",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
