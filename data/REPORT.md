@@ -1,23 +1,22 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 05:13:46 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 05:14:48 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $224.05 | **$59.05** | $15.92 | $63.57 | 16 | 41 / 40 / 9 |
+| $224.67 | **$59.67** | $15.92 | $49.01 | 15 | 41 / 41 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $32.81 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.10 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.13 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
-| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $39.93 | xtxpleasecallme |
+| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $41.01 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $31.30 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $0.60 | Sassy-Bucket |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.45 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.53 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
@@ -31,6 +30,7 @@ _Updated Wed, 23 Dec 2026 05:13:46 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 05:14 | SETTLED | Arizona State vs. Washington | Arizona State | $0.00 | -$14.56 | market resolved: lost (Polymarket US) |
 | 12-23 04:55 | BUY | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $21.20 |  | trader paid 0.53 · trader bet $50 vs usual $11 (4.4x) · Polymarket US asc-cbb-idaho-arzst-2026-12-23-pos-21pt5 · fee $0.21 |
 | 12-23 04:47 | SETTLED | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $0.00 | -$9.87 | market resolved: lost |
 | 12-23 04:44 | BUY | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 |  | trader paid 0.5300000063 · trader bet $27 vs usual $10 (2.6x) · Polymarket US asc-cbb-idaho-arzst-2026-12-23-pos-21pt5 · fee $0.13 |
@@ -70,4 +70,3 @@ _Updated Wed, 23 Dec 2026 05:13:46 GMT · paper money only_
 | 12-22 21:30 | BUY | Toledo vs. Georgia Southern | Toledo | $7.33 |  | trader paid 0.2 · trader bet $7528 vs usual $5134 (1.5x) |
 | 12-22 21:30 | SETTLED | Will the lowest temperature in Moscow be 0°C on December 22? | No | $20.44 | $8.79 | market resolved: won |
 | 12-22 21:21 | BUY | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 |  | trader paid 0.53 · trader bet $69 vs usual $29 (2.3x) |
-| 12-22 21:18 | SETTLED | Spread: SC Braga (-1.5) | Académico de Viseu FC | $11.95 | $5.02 | market resolved: won |
