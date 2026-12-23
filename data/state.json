@@ -5266,7 +5266,7 @@
       "cost": 5.22,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797910981127,
-      "lastPrice": 0.77,
+      "lastPrice": 0.765,
       "game": "highest-temperature-in-seattle-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-23-2026"
@@ -5281,7 +5281,7 @@
       "cost": 17.36,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797920321296,
-      "lastPrice": 0.305,
+      "lastPrice": 0.3,
       "game": "nba-dal-gsw-2026-12-22",
       "crypto": false,
       "question": "nba-dal-gsw-2026-12-22:totals"
@@ -5311,7 +5311,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.24,
+      "lastPrice": 0.385,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5431,7 +5431,7 @@
       "cost": 15.66,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797980549847,
-      "lastPrice": 0.964,
+      "lastPrice": 0.971,
       "game": "cbb-lasal-byu-2026-12-22",
       "crypto": false,
       "question": "cbb-lasal-byu-2026-12-22:spreads"
@@ -5509,6 +5509,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1797997310716,
+  "updatedAt": 1797997347731,
   "startedAt": 1797715349284
 }
