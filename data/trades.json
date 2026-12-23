@@ -5041,5 +5041,41 @@
     "pnl": null,
     "sourceTx": "0x8ead2a58a3d8fcae76f8ee96fcb2883350230b8601ae3c7edd6d67b4ed3b243d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfd1a8e09f6c7d912e9babaeeb355ee9c09886945dd372d222987408134a3290b:740349305363814563265558864785829915106668312733048017442159571043373547520:BUY",
+    "time": 1798029815261,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Level UP vs ggsel - Game 2 Winner",
+    "slug": "dota2-lvlup1-ggs-2026-12-23-game2",
+    "outcome": "Level UP",
+    "asset": "740349305363814563265558864785829915106668312733048017442159571043373547520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfd1a8e09f6c7d912e9babaeeb355ee9c09886945dd372d222987408134a3290b",
+    "reason": "slippage: average fill 0.2368 vs trader's 0.14 (69.1% higher, max 3%)"
+  },
+  {
+    "id": "0x6f942dc536bb87e9b460eb3af5d2ed13c154abf0053db8864f543076d6fd2260:767712446638686188422935648400391463475129395870582467349382367522911682560:SELL",
+    "time": 1798029863911,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 23, 7:40AM-7:45AM ET",
+    "slug": "btc-updown-5m-1798029600",
+    "outcome": "Up",
+    "asset": "767712446638686188422935648400391463475129395870582467349382367522911682560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6f942dc536bb87e9b460eb3af5d2ed13c154abf0053db8864f543076d6fd2260",
+    "reason": "no matching position to sell"
   }
 ]
