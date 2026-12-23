@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x5b1dc72f7d8458da8cbd4feb928b13515c1351b7ff3bb3fa4301a49d85e57341:809266937302563714211281763023376809326011754110611029738335970190814085120:BUY",
-    "time": 1798038632166,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the US federal government take a stake in Anduril Industries, Inc. by December 31, 2027?",
-    "slug": "will-the-us-federal-government-take-a-stake-in-anduril-industries-incpt-by-december-31-2027",
-    "outcome": "Yes",
-    "asset": "809266937302563714211281763023376809326011754110611029738335970190814085120",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5b1dc72f7d8458da8cbd4feb928b13515c1351b7ff3bb3fa4301a49d85e57341",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xa7e21d236b68c7dc06844ee0f837ef783c075a1991eb2482dd266292e41f49a3:809266937302563714211281763023376809326011754110611029738335970190814085120:BUY",
     "time": 1798038632169,
     "status": "SKIPPED",
@@ -5490,6 +5472,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x36c7739e77b4f5c2fed684f186553481cc08db9405dc236d1f9ccc833b27026b",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe70001001990ebc9704bec149c4e3c566a68e52776bbc3b158b15ed1f2e023b3:857860400939812133116364762411104499597709344495767076432302945232486400001:SELL",
+    "time": 1798042873892,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
+    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
+    "title": "Bitcoin Up or Down - December 23, 11:20AM-11:25AM ET",
+    "slug": "btc-updown-5m-1798042800",
+    "outcome": "Down",
+    "asset": "857860400939812133116364762411104499597709344495767076432302945232486400001",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe70001001990ebc9704bec149c4e3c566a68e52776bbc3b158b15ed1f2e023b3",
     "reason": "no matching position to sell"
   }
 ]
