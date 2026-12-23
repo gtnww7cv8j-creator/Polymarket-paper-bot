@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 09:20:06 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 09:21:08 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $220.83 | **$55.83** | $13.14 | $64.20 | 11 | 44 / 45 / 9 |
+| $220.79 | **$55.79** | $13.14 | $64.20 | 11 | 44 / 45 / 9 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Wed, 23 Dec 2026 09:20:06 GMT · paper money only_
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $10.63 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.52 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.88 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.85 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.17 | xtxpleasecallme |
 
 ## Latest trades
