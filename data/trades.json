@@ -918,5 +918,23 @@
     "pnl": null,
     "sourceTx": "0x14c51c9d1c2185f9439b284661a518fea1a9020828bbd97ea04c7bfd6e4ac674",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xdebd806ba4e87468754ba4817b4ea14c3a8fc97cf502ff492a0ad4cbe21c3e5c:708526323076942541032442157370055520464592224157254223095953894231645356032:SELL",
+    "time": 1798026376461,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 23, 6:45AM-6:50AM ET",
+    "slug": "btc-updown-5m-1798026300",
+    "outcome": "Up",
+    "asset": "708526323076942541032442157370055520464592224157254223095953894231645356032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdebd806ba4e87468754ba4817b4ea14c3a8fc97cf502ff492a0ad4cbe21c3e5c",
+    "reason": "no matching position to sell"
   }
 ]
