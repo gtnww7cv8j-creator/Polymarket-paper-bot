@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0xb413ad4cf55992d1381464e7aedc1b71d4671d1ba3fe34a3979752ea11e0d841:845520081329899019712365991890180835885276419660309229131047557421210796033:SELL",
-    "time": 1798060080314,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 4:05PM-4:10PM ET",
-    "slug": "btc-updown-5m-1798059900",
-    "outcome": "Down",
-    "asset": "845520081329899019712365991890180835885276419660309229131047557421210796033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb413ad4cf55992d1381464e7aedc1b71d4671d1ba3fe34a3979752ea11e0d841",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x069785d2dafe01edda834f42db49a076d217892ca242eee14f5c10a8552b2514:845520081329899019712365991890180835885276419660309229131047557421210796033:SELL",
     "time": 1798060080320,
     "status": "SKIPPED",
@@ -5662,5 +5644,23 @@
     "pnl": null,
     "sourceTx": "0x4663e3e3d06a01ab2c639e5cad6a1aa4d83ae0da728e4e227ffc9349e86b5afd",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd93c1da5879e87d6c37f873377820629d424f9a060f8960cf024214f037cf944:39853422442981671933382212391593676476366305886323263872601981545443428193005:BUY",
+    "time": 1798064391565,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-between-2pt6-and-2pt8",
+    "outcome": "Yes",
+    "asset": "39853422442981671933382212391593676476366305886323263872601981545443428193005",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd93c1da5879e87d6c37f873377820629d424f9a060f8960cf024214f037cf944",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
