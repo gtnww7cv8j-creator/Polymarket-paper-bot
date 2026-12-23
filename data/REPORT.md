@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 13:56:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 13:57:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.91 | **$9.91** | $116.76 | $0.00 | $0.47 | 4 | 0 / 0 / 0 |
+| $175.18 | **$10.18** | $136.28 | $10.05 | $0.47 | 3 | 1 / 0 / 0 |
 
 ## Open bets
 
@@ -12,13 +12,13 @@ _Updated Wed, 23 Dec 2026 13:56:27 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $16.30 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $14.72 | xtxpleasecallme |
-| Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 | $19.32 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.80 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.88 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 13:57 | SETTLED | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $19.52 | $10.05 | market resolved: won (Polymarket US) |
 | 12-23 13:16 | BUY | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 |  | trader paid 0.47 · trader bet $12 vs usual $6 (1.9x) · Polymarket US astatc-dota2-icxi-modus-2026-12-23-game1 · 19.52 contracts avg 0.48 · fee $0.10 |
 | 12-23 12:17 | BUY | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 |  | trader paid 0.5200000072 · trader bet $23 vs usual $14 (1.6x) · Polymarket US tsc-nba-tor-mem-2026-12-23-217pt5 · 15.46 contracts avg 0.52 · fee $0.08 |
 | 12-23 11:41 | BUY | Spread: Air Force (-7.5) | Air Force | $16.45 |  | trader paid 0.55 · trader bet $50 vs usual $12 (4.1x) · Polymarket US asc-cfb-utsa-airf-2026-12-23-pos-7pt5 · 29.9 contracts avg 0.545 · fee $0.15 |
