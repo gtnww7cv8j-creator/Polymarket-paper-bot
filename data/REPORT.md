@@ -1,24 +1,24 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 00:21:19 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 00:22:20 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $222.74 | **$57.74** | $0.71 | $112.34 | 23 | 37 / 33 / 9 |
+| $220.26 | **$55.26** | $0.71 | $112.34 | 23 | 37 / 33 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $3.95 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.26 | xtxpleasecallme |
+| Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $3.29 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.21 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $21.84 | justwins |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.55 | xtxpleasecallme |
 | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $33.44 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $15.82 | xtxpleasecallme |
-| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $7.26 | xtxpleasecallme |
-| Raptors vs. Wizards | Raptors | $15.00 | $11.77 | surfandturf |
+| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $7.53 | xtxpleasecallme |
+| Raptors vs. Wizards | Raptors | $15.00 | $11.21 | surfandturf |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.13 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $12.41 | $14.59 | Sassy-Bucket |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.24 | xtxpleasecallme |
@@ -26,12 +26,12 @@ _Updated Wed, 23 Dec 2026 00:21:19 GMT · paper money only_
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $9.18 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.33 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
-| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $3.51 | xtxpleasecallme |
+| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $2.89 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $5.46 | justwins |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.58 | xtxpleasecallme |
-| Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $3.08 | xtxpleasecallme |
+| Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $2.15 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.11 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $1.97 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $2.06 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.00 | xtxpleasecallme |
 
 ## Latest trades
