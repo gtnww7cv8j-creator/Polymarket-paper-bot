@@ -4965,24 +4965,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xfb901ff6a50e16ce32d07a3935307bf10e872686ee4e674c4df4b383cff17d49:872880818714703969677401329516757085410028057858425746094606977060569088001:BUY",
-    "time": 1797995565907,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "San Jose Sharks vs. Seattle Kraken",
-    "slug": "nhl-sj-sea-2026-12-22",
-    "outcome": "Seattle Kraken",
-    "asset": "872880818714703969677401329516757085410028057858425746094606977060569088001",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfb901ff6a50e16ce32d07a3935307bf10e872686ee4e674c4df4b383cff17d49",
-    "reason": "too small: would be $0.01, minimum is $5"
-  },
-  {
     "id": "0xff6004caf16aa84dfc1ce91a38cdb2723e1c82dab32d58f63458250689d179c3:1228036693051145075362767360146313854759598495929267294596340900170196583168:BUY",
     "time": 1797995604390,
     "status": "SKIPPED",
@@ -10520,5 +10502,23 @@
     "pnl": null,
     "sourceTx": "0xee65bf471aad8699fc60c6bf2c994bad1d9a82069e8fc736d89c153ae4bd0c4d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9e21fecd2975669a60c5af34aab4431447ca4a4f6e69370086edbf36914b8333:45795892197990442667215970590413586538451342942763622142472078679864294372644:BUY",
+    "time": 1798002360761,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ashton Jeanty have 3.5+ rushing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "ashton-jeanty-3pt5-rushing-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "45795892197990442667215970590413586538451342942763622142472078679864294372644",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9e21fecd2975669a60c5af34aab4431447ca4a4f6e69370086edbf36914b8333",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
