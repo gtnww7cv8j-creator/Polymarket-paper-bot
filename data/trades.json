@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x46878f132c6c5f62f6517e7a011b0827510370f1c0d163443f770197be9818c2:1161297403051423488981722242737552176255246701156341893708792157761131519233:BUY",
-    "time": 1798046725101,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Meta Muse Spark model release by December 31, 2026?",
-    "slug": "will-there-be-no-next-meta-muse-spark-model-release-by-december-31-2026",
-    "outcome": "No",
-    "asset": "1161297403051423488981722242737552176255246701156341893708792157761131519233",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x46878f132c6c5f62f6517e7a011b0827510370f1c0d163443f770197be9818c2",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x0d2467665e9a2f1863b7dadb03cdb12ea3b17491d001ab5e4a026da1f9ef760a:1278316001633918411822602365242523624637556183597446913207302012794797294336:BUY",
     "time": 1798046725114,
     "status": "SKIPPED",
@@ -5605,5 +5587,23 @@
     "pnl": null,
     "sourceTx": "0xf10ba6f1cef4a1b2743b0aa90bad4be2c41893d970cee1503dc92700d356825b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x44f6eb655e32f4dd0e8ba63c7e577a89577f06e74d5952e9050a7cc40fa65359:1158764216956713326319911105968929207413183491392390886530821466275585196801:BUY",
+    "time": 1798050874643,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Hudson Williams be named People's Sexiest Man Alive in 2027?",
+    "slug": "will-hudson-williams-be-named-peoples-sexiest-man-alive-in-2027",
+    "outcome": "No",
+    "asset": "1158764216956713326319911105968929207413183491392390886530821466275585196801",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x44f6eb655e32f4dd0e8ba63c7e577a89577f06e74d5952e9050a7cc40fa65359",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
