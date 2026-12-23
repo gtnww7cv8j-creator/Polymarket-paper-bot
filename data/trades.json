@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x492c1ff4db9cef66b7dcec8de9e5ea1dddb1e2b3dac98e60e9cbca2595cb48f0:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797985757838,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x492c1ff4db9cef66b7dcec8de9e5ea1dddb1e2b3dac98e60e9cbca2595cb48f0",
-    "reason": "not enough cash ($0.71) for $8.27"
-  },
-  {
     "id": "0x5d28ea8fac171df9bc1b6df1ced6b886bd2e48b446aff8e2ab320fc73cba4e1a:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797985757843,
     "status": "SKIPPED",
@@ -10274,5 +10256,23 @@
     "pnl": null,
     "sourceTx": "0x8f8fa5925e45c70b7a8462d141b3933ee8d9d36ba7bc6da21e06e46e21b2fdbb",
     "reason": "not enough cash ($19.95) for $21.87"
+  },
+  {
+    "id": "0xd5551557107dc35a2213287421e3b695b37bc0fa0b92712893c28b184f386d74:457491021378975099218574088688453393470653818468731021326052573389948715009:BUY",
+    "time": 1797989391278,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Arizona State vs. Washington",
+    "slug": "cfb-arzst-wash-2026-12-22",
+    "outcome": "Washington",
+    "asset": "457491021378975099218574088688453393470653818468731021326052573389948715009",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd5551557107dc35a2213287421e3b695b37bc0fa0b92712893c28b184f386d74",
+    "reason": "not enough cash ($19.95) for $21.88"
   }
 ]

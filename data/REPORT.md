@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 01:29:15 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 01:30:16 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $218.65 | **$53.65** | $19.95 | $128.32 | 23 | 38 / 33 / 9 |
+| $219.44 | **$54.44** | $19.95 | $128.32 | 23 | 38 / 33 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $0.02 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.62 | xtxpleasecallme |
-| Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $11.61 | 0xa2cced8b |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.66 | xtxpleasecallme |
+| Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $12.20 | 0xa2cced8b |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.55 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $15.79 | xtxpleasecallme |
@@ -27,7 +27,7 @@ _Updated Wed, 23 Dec 2026 01:29:15 GMT · paper money only_
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.69 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $0.01 | xtxpleasecallme |
-| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $8.11 | 0xa2cced8b |
+| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $8.28 | 0xa2cced8b |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.92 | xtxpleasecallme |
 | Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $3.08 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.05 | xtxpleasecallme |
