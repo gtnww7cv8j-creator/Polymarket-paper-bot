@@ -5296,7 +5296,7 @@
       "cost": 12.82,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797931189941,
-      "lastPrice": 0.64,
+      "lastPrice": 0.635,
       "game": "highest-temperature-in-istanbul-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-istanbul-on-december-23-2026"
@@ -5461,7 +5461,7 @@
       "cost": 15.66,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797980549847,
-      "lastPrice": 0.71,
+      "lastPrice": 0.705,
       "game": "cbb-lasal-byu-2026-12-22",
       "crypto": false,
       "question": "cbb-lasal-byu-2026-12-22:spreads"
@@ -5530,7 +5530,7 @@
       "cost": 7.34,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1797993540867,
-      "lastPrice": 0.47,
+      "lastPrice": 0.46,
       "game": "nhl-sj-sea-2026-12-22",
       "crypto": false,
       "question": "nhl-sj-sea-2026-12-22:moneyline",
@@ -5539,6 +5539,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1797995611176,
+  "updatedAt": 1797995687240,
   "startedAt": 1797715349284
 }
