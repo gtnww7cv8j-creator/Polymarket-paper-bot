@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x964298c5e37661307af9c410d897eb656ace6c0b7afb5c949694c8058d0c67aa:545586934960978909982982742712795769305164980539682259317359873837016023040:SELL",
-    "time": 1798057459132,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 23, 3:20PM-3:25PM ET",
-    "slug": "btc-updown-5m-1798057200",
-    "outcome": "Up",
-    "asset": "545586934960978909982982742712795769305164980539682259317359873837016023040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x964298c5e37661307af9c410d897eb656ace6c0b7afb5c949694c8058d0c67aa",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x86ca44a171dbe1706d7a8fcb9ed2c910e528d723b36ec7a9256dd11414ed88dd:545586934960978909982982742712795769305164980539682259317359873837016023040:SELL",
     "time": 1798057459311,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0xdcce28a0c3bd2c24d0460a90bea6d8eb0782b7da5597e8268563efbdfac86fff",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x51ace184385b42600fd947b525ba74e08e04936f2ae8a5b7ba0abccccf576f7c:98423771702300571920156824492624514217962831012981079982827683738165011689032:BUY",
+    "time": 1798062223763,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Howard Lutnick leave the Trump administration before 2028?",
+    "slug": "will-howard-lutnick-leave-the-trump-administration-before-2028",
+    "outcome": "No",
+    "asset": "98423771702300571920156824492624514217962831012981079982827683738165011689032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x51ace184385b42600fd947b525ba74e08e04936f2ae8a5b7ba0abccccf576f7c",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
