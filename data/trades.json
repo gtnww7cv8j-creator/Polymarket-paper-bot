@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x241a20179b1d086e4679a13efcf60006a0654b3854d5f2bcf747590b15545e24:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
-    "time": 1797996624872,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:30PM-10:35PM ET",
-    "slug": "btc-updown-5m-1797996600",
-    "outcome": "Up",
-    "asset": "666105995549164177468661039965235123341023975789571891507328446013642899456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x241a20179b1d086e4679a13efcf60006a0654b3854d5f2bcf747590b15545e24",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9c5ae496459c3bfd3298619a987e48443628f51daa1ececf5f283398b35bc5b1:616360681816711130332359011637967592341640517579383551314748136413428973568:BUY",
     "time": 1797996660892,
     "status": "SKIPPED",
@@ -10554,5 +10536,23 @@
     "pnl": null,
     "sourceTx": "0x2dc3bc9ea4b68571dd255181ea8ab84c268778a9f4a516a4dd9bd87019312e8f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9563fb0772c5db30d91ca1599e209440eac30ae5f26ae2d685d952837304b112:69310750128245581689609997483727531287911527966450026789777094860909082672846:BUY",
+    "time": 1798003939470,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Bijan Robinson have 1,574.5+ rushing yards in the 2026-27 NFL regular season?",
+    "slug": "bijan-robinson-1574pt5-rushing-yards-2026-27",
+    "outcome": "Yes",
+    "asset": "69310750128245581689609997483727531287911527966450026789777094860909082672846",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9563fb0772c5db30d91ca1599e209440eac30ae5f26ae2d685d952837304b112",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
