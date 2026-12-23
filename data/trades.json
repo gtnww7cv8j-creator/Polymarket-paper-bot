@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x9cc401e96c2ded45543b889f125bf15cf9a302fcb463b9ae2f93ff0fb2f3c667:822123304543926046423134728465347971940100991087628102921399917927794212864:SELL",
-    "time": 1798000934218,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 22, 11:40PM-11:45PM ET",
-    "slug": "btc-updown-5m-1798000800",
-    "outcome": "Up",
-    "asset": "822123304543926046423134728465347971940100991087628102921399917927794212864",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9cc401e96c2ded45543b889f125bf15cf9a302fcb463b9ae2f93ff0fb2f3c667",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8ea46b69e9cef24661a6d4d3d0fce4689a9136a772a66f03a5dad410edbcc531:822123304543926046423134728465347971940100991087628102921399917927794212864:SELL",
     "time": 1798000934223,
     "status": "SKIPPED",
@@ -10643,5 +10625,23 @@
     "pnl": null,
     "sourceTx": "0x3a1d334195c4fc28d12fe7d4439ae64fa600511c634f3d9e5aed5ed79c11357b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5f3bfcd403b1f766fddfb41f9fd3ba9632b9f4c2822cfd191f667c7ebaad7e23:892457287826067836419803368228330930953056143460573630690907534599653425152:BUY",
+    "time": 1798007991307,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: WW Team vs Young27 (BO1) - LG UltraGear Cup Group B",
+    "slug": "cs2-ww-young2-2026-12-23",
+    "outcome": "WW Team",
+    "asset": "892457287826067836419803368228330930953056143460573630690907534599653425152",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f3bfcd403b1f766fddfb41f9fd3ba9632b9f4c2822cfd191f667c7ebaad7e23",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
