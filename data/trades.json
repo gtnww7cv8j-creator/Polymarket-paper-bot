@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x858a9d32dfc3a040c9fd10583e5ae0fd969e2cd5b32f783196fc241f465912b5:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
-    "time": 1798041465818,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
-    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
-    "outcome": "Yes",
-    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x858a9d32dfc3a040c9fd10583e5ae0fd969e2cd5b32f783196fc241f465912b5",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0xf47d4b1128b9438dc20ad1b1fc7b9f8a271305eda16522a8bfd7b0ab2e474d0a:1306429303389197965035611076079650813116037126782985868130734223093730903553:BUY",
     "time": 1798041466377,
     "status": "SKIPPED",
@@ -5490,6 +5472,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x54d00203679374c3a92393cf1608af9cd4d18991508adc3ddca6cda2b618178f",
+    "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x3307f537f9f1dc8a6140e6159115562e112644ce1e10454e53011a1392918fe1:1035000128076140573463199953896051627427798250339495139050052406269249062656:BUY",
+    "time": 1798045220094,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
+    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m",
+    "outcome": "Yes",
+    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3307f537f9f1dc8a6140e6159115562e112644ce1e10454e53011a1392918fe1",
     "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
