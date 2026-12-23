@@ -281,24 +281,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9f225224cbdb439d3c433264f1e15435cff987b4a0aade29529b5870d92191f7:36534518892106781642544231473472889903666799503777484880476311676731596586260:BUY",
-    "time": 1798064827963,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the South African Reserve Bank increase the repo rate by 25 bps at the March meeting?",
-    "slug": "will-the-south-african-reserve-bank-increase-the-repo-rate-by-25-bps-at-the-march-2027-meeting",
-    "outcome": "Yes",
-    "asset": "36534518892106781642544231473472889903666799503777484880476311676731596586260",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9f225224cbdb439d3c433264f1e15435cff987b4a0aade29529b5870d92191f7",
-    "reason": "settles 2027-03-18, more than 2 days out"
-  },
-  {
     "id": "0xed0c9eb6cf1d3ff9ede544a94ee8d3eb7d20dfed06f348da6ece4ba510e8527d:86226998917179971123534115895711952938571119424198466867533426774968011268961:BUY",
     "time": 1798064827969,
     "status": "SKIPPED",
@@ -5774,5 +5756,23 @@
     "pnl": null,
     "sourceTx": "0xa8ebc4cbec50083ede3184fc85a3f54516d38d26882656987a6a23d7aefea1d8",
     "reason": "settles 2030-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4dad0f3a4572f8b1cdc624f2dac9c61a66f07e7121ee5fbb028f9db7264f02bb:41538336544424449143911402676586722079277308325442285361512192140677234309659:BUY",
+    "time": 1798070268427,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Wellington César Lima e Silva be the next Brazilian Minister of Justice and Public Security?",
+    "slug": "will-wellington-cesar-lima-e-silva-be-the-next-brazilian-minister-of-justice-and-public-security",
+    "outcome": "Yes",
+    "asset": "41538336544424449143911402676586722079277308325442285361512192140677234309659",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4dad0f3a4572f8b1cdc624f2dac9c61a66f07e7121ee5fbb028f9db7264f02bb",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
