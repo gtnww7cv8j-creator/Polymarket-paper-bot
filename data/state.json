@@ -3542,7 +3542,7 @@
       "cost": 17.2145,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798052667919,
-      "lastPrice": 0.7106,
+      "lastPrice": 0.72,
       "game": "cfb-loulaf-jaxst-2026-12-23",
       "crypto": false,
       "question": "cfb-loulaf-jaxst-2026-12-23:moneyline",
@@ -3551,6 +3551,6 @@
       "fees": 0.11
     }
   },
-  "updatedAt": 1798052821347,
+  "updatedAt": 1798052848552,
   "startedAt": 1798025360029
 }
