@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xc47e97fc792885f332d39be119fedfe17beba71c0934deed8500160f4650b01f:469111289232306041533168327822028564022999187205943337815153418119199850496:BUY",
-    "time": 1797985644070,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Pistons vs. Thunder",
-    "slug": "nba-det-okc-2026-12-22",
-    "outcome": "Pistons",
-    "asset": "469111289232306041533168327822028564022999187205943337815153418119199850496",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc47e97fc792885f332d39be119fedfe17beba71c0934deed8500160f4650b01f",
-    "reason": "too small: would be $0.28, minimum is $5"
-  },
-  {
     "id": "0x0c20fc555d0d93fddef8a03c4dabbfd9d8c535090a19dd0a571b138886d00207:469111289232306041533168327822028564022999187205943337815153418119199850496:BUY",
     "time": 1797985644075,
     "status": "SKIPPED",
@@ -10274,5 +10256,23 @@
     "pnl": null,
     "sourceTx": "0x8c01728acbae3d84d8ef20af845396a825626151e09f04631d0750138d18e2c7",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3313f3ef24c51de5e2ed766928469f3e468dea37825b99ac1f57a03dc4de0db2:739218631420034684727371916384414922481610845693309128954368567044852416512:BUY",
+    "time": 1797988813445,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Reza Pahlavi visit Iran by December 31, 2027?",
+    "slug": "will-reza-pahlavi-visit-iran-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "739218631420034684727371916384414922481610845693309128954368567044852416512",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3313f3ef24c51de5e2ed766928469f3e468dea37825b99ac1f57a03dc4de0db2",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
