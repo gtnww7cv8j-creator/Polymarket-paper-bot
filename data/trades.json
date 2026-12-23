@@ -4857,24 +4857,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x1eee8c0d2ceb44edead58afc43b27b8b88ca7b505916506dd17caf30c3497380:702738191982669583429253884232044464061407975961772376945698968440695422977:SELL",
-    "time": 1797988243647,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 22, 8:10PM-8:15PM ET",
-    "slug": "btc-updown-5m-1797988200",
-    "outcome": "Down",
-    "asset": "702738191982669583429253884232044464061407975961772376945698968440695422977",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1eee8c0d2ceb44edead58afc43b27b8b88ca7b505916506dd17caf30c3497380",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x0bb3caea973fb25430724e91c780c56a2a5ab8cb58577638ccf5edbe809723fd:702738191982669583429253884232044464061407975961772376945698968440695422977:SELL",
     "time": 1797988243651,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0x788b308d7f8ea1c7b4b61b7d3bbe9f254473c38130c1a090a4577cce71e391bf",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x97b59d11bef162aa4e213f22ecfc27be03b455b6fec8da35924769ab7352e5f0:592632867084763319519560587447138504788175715981976808841906267609496551425:BUY",
+    "time": 1797991868623,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Military action against Crimean Bridge by December 31, 2027?",
+    "slug": "military-action-against-crimean-bridge-by-december-31-2027",
+    "outcome": "No",
+    "asset": "592632867084763319519560587447138504788175715981976808841906267609496551425",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x97b59d11bef162aa4e213f22ecfc27be03b455b6fec8da35924769ab7352e5f0",
+    "reason": "settles 2027-12-31, more than 2 days out"
   }
 ]
