@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xccf9c4087f2b8459cdca9f5141e8fbddd6ce719fd4b41225a7f2dc4112612229:108718508781160171652177539729448893185941768597616986507864195687275954943921:BUY",
-    "time": 1798000011919,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the IEA ask Germany to release oil stocks by December 31?",
-    "slug": "will-the-iea-ask-germany-to-release-oil-stocks-by-december-31",
-    "outcome": "No",
-    "asset": "108718508781160171652177539729448893185941768597616986507864195687275954943921",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xccf9c4087f2b8459cdca9f5141e8fbddd6ce719fd4b41225a7f2dc4112612229",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc14926f8eb51c37a49ed2599e5b637283484de18176b6d202fc67462d855452a:783551801799316858268499655284996639340168841563472582729193582907237597184:SELL",
     "time": 1798000012815,
     "status": "SKIPPED",
@@ -10624,5 +10606,23 @@
     "pnl": null,
     "sourceTx": "0xade9caf6e165e290a79513a209cc005ce3fd8a5a68871c33b79cccf93d1aeddd",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x89e54f5d31144e47e12b81249b9c8e719b7f90a487e94e746d50468e79e66332:490424699696922923892194342644840304766074316466621111219402377599186370560:BUY",
+    "time": 1798007006600,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will easyJet file for bankruptcy by December 31, 2027?",
+    "slug": "will-easyjet-file-for-bankruptcy-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "490424699696922923892194342644840304766074316466621111219402377599186370560",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x89e54f5d31144e47e12b81249b9c8e719b7f90a487e94e746d50468e79e66332",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
