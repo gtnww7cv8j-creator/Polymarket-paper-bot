@@ -264,24 +264,6 @@
     "reason": "trader paid 0.69 · trader bet $350 vs usual $273 (1.3x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 9.1 contracts avg 0.7 · fee $0.04"
   },
   {
-    "id": "0x34f1786df8028326941454c0426b647cbadafae966f06ad60b1f91fa8a5fd095:484447636587461860869632812931997082356974607186882915170702317214597382145:SELL",
-    "time": 1798063836535,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 23, 5:10PM-5:15PM ET",
-    "slug": "btc-updown-5m-1798063800",
-    "outcome": "Down",
-    "asset": "484447636587461860869632812931997082356974607186882915170702317214597382145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x34f1786df8028326941454c0426b647cbadafae966f06ad60b1f91fa8a5fd095",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x0aaba668ae89d4542dc901769a9f5c79e8154e79194beb29a6462a71b89eee6e:1057050572422219823477569666247480713057588025929956420946306969536668112384:BUY",
     "time": 1798063894832,
     "status": "SKIPPED",
@@ -5755,5 +5737,42 @@
     "pnl": null,
     "sourceTx": "0xb3a6a7c603058077b023c82f94920925acb2a050e066591c31b1fd8f75f118c2",
     "reason": "settles 2027-02-25, more than 2 days out"
+  },
+  {
+    "id": "0x846b9884851a9166652ac2f0e4033442940eea7e132c6b7c03f83b11eafbf53b:648724892641923375590857545748586162915286375452132601127223331461464588288:BUY",
+    "time": 1798069251494,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Hawks (-2.5)",
+    "slug": "nba-det-atl-2026-12-23-spread-home-2pt5",
+    "outcome": "Hawks",
+    "asset": "648724892641923375590857545748586162915286375452132601127223331461464588288",
+    "price": 0.51,
+    "shares": 36.94,
+    "usd": 19.0294,
+    "pnl": null,
+    "sourceTx": "0x846b9884851a9166652ac2f0e4033442940eea7e132c6b7c03f83b11eafbf53b",
+    "fee": 0.19,
+    "reason": "trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19"
+  },
+  {
+    "id": "0xbd04861d23e0ce9493340f02c9920947f6c813c8e1a62e1557a1ee5ec10ab2ce:1155233276600392698828329385895388586939748807480508658218997630154523541504:BUY",
+    "time": 1798069251599,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anna Eskamani win the 2027 Orlando mayoral election?",
+    "slug": "will-anna-eskamani-win-the-2027-orlando-mayoral-election",
+    "outcome": "Yes",
+    "asset": "1155233276600392698828329385895388586939748807480508658218997630154523541504",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd04861d23e0ce9493340f02c9920947f6c813c8e1a62e1557a1ee5ec10ab2ce",
+    "reason": "settles 2027-11-03, more than 2 days out"
   }
 ]

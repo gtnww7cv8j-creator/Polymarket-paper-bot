@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 23:40:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 23:41:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $190.29 | **$25.29** | $55.99 | $15.49 | $2.29 | 5 | 2 / 0 / 1 |
+| $190.04 | **$25.04** | $36.96 | $15.49 | $2.48 | 6 | 2 / 0 / 1 |
 
 ## Open bets
 
@@ -12,14 +12,16 @@ _Updated Wed, 23 Dec 2026 23:40:33 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Jazz vs. Knicks | Knicks | $45.72 | $45.07 | skk1ch |
 | Thunder vs. Pelicans | Thunder | $40.01 | $39.99 | surfandturf |
-| Spread: Air Force (-7.5) | Air Force | $16.45 | $28.68 | xtxpleasecallme |
+| Spread: Hawks (-2.5) | Hawks | $19.03 | $18.84 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Spread: Air Force (-7.5) | Air Force | $16.45 | $28.70 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $13.13 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.42 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.34 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 23:40 | BUY | Spread: Hawks (-2.5) | Hawks | $19.03 |  | trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19 |
 | 12-23 22:54 | BUY | Jazz vs. Knicks | Knicks | $10.03 |  | trader paid 0.74 · trader bet $576 vs usual $12 (47.1x) · trimmed to $10.03 by the $45.73 bet limit · Polymarket US aec-nba-uta-ny-2026-12-23 · 13.3 contracts avg 0.75 · fee $0.05 |
 | 12-23 22:52 | BUY | Jazz vs. Knicks | Knicks | $5.58 |  | trader paid 0.7400000019 · trader bet $15 vs usual $14 (1.1x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 7.4 contracts avg 0.75 · fee $0.03 |
 | 12-23 22:52 | BUY | Jazz vs. Knicks | Knicks | $5.53 |  | trader paid 0.7400000107 · trader bet $15 vs usual $14 (1.1x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 7.33 contracts avg 0.75 · fee $0.03 |
