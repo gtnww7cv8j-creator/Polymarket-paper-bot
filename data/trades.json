@@ -4948,24 +4948,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe9ac0b2fb0342ca680d4beccc746aca7fc4da90885271a71f47e2972333ad6df:864006305618674811855305786531482530666943732631059669557542503285140750336:SELL",
-    "time": 1797994225745,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
-    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
-    "title": "Bitcoin Up or Down - December 22, 9:50PM-9:55PM ET",
-    "slug": "btc-updown-5m-1797994200",
-    "outcome": "Up",
-    "asset": "864006305618674811855305786531482530666943732631059669557542503285140750336",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe9ac0b2fb0342ca680d4beccc746aca7fc4da90885271a71f47e2972333ad6df",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x26b58774d1e537cf782100e08f938260cfc3c085db7c3ebe380d6b85061cb191:864006305618674811855305786531482530666943732631059669557542503285140750337:SELL",
     "time": 1797994225950,
     "status": "SKIPPED",
@@ -10465,5 +10447,23 @@
     "pnl": null,
     "sourceTx": "0x989879dbcb22356b018208ff5a4a9972f39cdca3ccedb4434d3ffca16cac30b9",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x2d8333c8ac67c48179cdd4191ae0ca8a5d395b4b9d68db0b14ae0476d8010e48:1023868470483876620190914830170412480917907063951267911119409638301681844737:BUY",
+    "time": 1797999716277,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Prachuap FC win on 2026-12-23?",
+    "slug": "tha1-ras-pra-2026-12-23-pra",
+    "outcome": "No",
+    "asset": "1023868470483876620190914830170412480917907063951267911119409638301681844737",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2d8333c8ac67c48179cdd4191ae0ca8a5d395b4b9d68db0b14ae0476d8010e48",
+    "reason": "too small: would be $1.12, minimum is $5"
   }
 ]
