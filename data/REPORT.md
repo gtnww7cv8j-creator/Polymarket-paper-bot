@@ -1,20 +1,20 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 22:45:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 22:47:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.89 | **$16.89** | $95.30 | $15.49 | $2.09 | 5 | 2 / 0 / 1 |
+| $181.53 | **$16.53** | $95.30 | $15.49 | $2.09 | 5 | 2 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Thunder vs. Pelicans | Thunder | $40.01 | $39.99 | surfandturf |
-| Spread: Air Force (-7.5) | Air Force | $16.45 | $19.44 | xtxpleasecallme |
+| Spread: Air Force (-7.5) | Air Force | $16.45 | $18.99 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $13.13 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.42 | xtxpleasecallme |
-| Jazz vs. Knicks | Knicks | $6.41 | $6.60 | skk1ch |
+| Jazz vs. Knicks | Knicks | $6.41 | $6.69 | skk1ch |
 
 ## Latest trades
 
