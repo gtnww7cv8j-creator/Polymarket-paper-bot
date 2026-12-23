@@ -521,5 +521,23 @@
     "pnl": null,
     "sourceTx": "0x19cefdaa11331f5521fc140e749525a34b53b648a67f7e974968ad74e78d156e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xdf8efcfba424aec221b3eae93832f090b6260a0f22662b0e9eb0a56f2282ce18:52414598111746130729417307096451418363212412065280940493895690553121024664161:BUY",
+    "time": 1798026014968,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the January meeting?",
+    "slug": "will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-january-2027-meeting",
+    "outcome": "Yes",
+    "asset": "52414598111746130729417307096451418363212412065280940493895690553121024664161",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdf8efcfba424aec221b3eae93832f090b6260a0f22662b0e9eb0a56f2282ce18",
+    "reason": "settles 2027-01-26, more than 2 days out"
   }
 ]
