@@ -4965,24 +4965,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x3e11fb3b68ee21f8f8acc8f4ba2772cb6d4bfdf284c57156db115d9b6867d0ce:737826530754012342687614951461127390602516471930511285135833163315212713984:SELL",
-    "time": 1797995451601,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 22, 10:10PM-10:15PM ET",
-    "slug": "btc-updown-5m-1797995400",
-    "outcome": "Up",
-    "asset": "737826530754012342687614951461127390602516471930511285135833163315212713984",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3e11fb3b68ee21f8f8acc8f4ba2772cb6d4bfdf284c57156db115d9b6867d0ce",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8a5c93a97ffd8d18828b6f4304af170d860ef706642c94c7fe1c2fb4a1e752c9:737826530754012342687614951461127390602516471930511285135833163315212713984:SELL",
     "time": 1797995451606,
     "status": "SKIPPED",
@@ -10465,5 +10447,23 @@
     "pnl": null,
     "sourceTx": "0xc89d91261988c2cb8c483b33a795ee1e87369a56887efb9200aa06c5b3c67484",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x301df8edd2e1aec4730f636ae32e8e8803f2980e0b464359cc96c07f329dd738:791521742561556253359561778277697288093945052626941285617251630939491008513:BUY",
+    "time": 1798000784356,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will United Airlines file for bankruptcy by December 31, 2027?",
+    "slug": "will-united-airlines-file-for-bankruptcy-by-december-31-2027",
+    "outcome": "No",
+    "asset": "791521742561556253359561778277697288093945052626941285617251630939491008513",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x301df8edd2e1aec4730f636ae32e8e8803f2980e0b464359cc96c07f329dd738",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
