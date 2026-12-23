@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 04:46:39 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 04:47:40 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $213.59 | **$48.59** | $37.12 | $73.44 | 17 | 41 / 39 / 9 |
+| $212.49 | **$47.49** | $37.12 | $63.57 | 16 | 41 / 40 / 9 |
 
 ## Open bets
 
@@ -15,23 +15,23 @@ _Updated Wed, 23 Dec 2026 04:46:39 GMT · paper money only_
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $23.22 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $31.30 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $1.49 | Sassy-Bucket |
+| Arizona State vs. Washington | Arizona State | $14.56 | $0.60 | Sassy-Bucket |
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 | $12.86 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.42 | xtxpleasecallme |
-| Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
-| San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $3.78 | Sassy-Bucket |
+| San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $3.63 | Sassy-Bucket |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.15 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.25 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.20 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 04:47 | SETTLED | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $0.00 | -$9.87 | market resolved: lost |
 | 12-23 04:44 | BUY | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 |  | trader paid 0.5300000063 · trader bet $27 vs usual $10 (2.6x) · Polymarket US asc-cbb-idaho-arzst-2026-12-23-pos-21pt5 · fee $0.13 |
 | 12-23 03:50 | SETTLED | Toledo vs. Georgia Southern | Toledo | $0.00 | -$10.35 | market resolved: lost |
 | 12-23 03:50 | SETTLED | Spread: Georgia Southern (-9.5) | Georgia Southern | $0.00 | -$3.07 | market resolved: lost |
@@ -71,4 +71,3 @@ _Updated Wed, 23 Dec 2026 04:46:39 GMT · paper money only_
 | 12-22 21:21 | BUY | Pistons vs. Thunder: O/U 219.5 | Under | $11.64 |  | trader paid 0.53 · trader bet $69 vs usual $29 (2.3x) |
 | 12-22 21:18 | SETTLED | Spread: SC Braga (-1.5) | Académico de Viseu FC | $11.95 | $5.02 | market resolved: won |
 | 12-22 20:44 | SETTLED | Will Bitcoin reach $46,000 on December 22? | No | $0.00 | -$3.12 | market resolved: lost |
-| 12-22 19:51 | SETTLED | Counter-Strike: Team OverDrive vs Team Shadowkek (BO3) - BetBoom Streamers Battle Playoffs | Team OverDrive | $0.00 | -$6.62 | market resolved: lost |
