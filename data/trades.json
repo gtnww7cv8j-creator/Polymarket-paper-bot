@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xc2e4dfefde448f1f8222e6a7fb3f38bc320e4d14f7e19b4b530da93486806817:893095324544772089522926975364755056856344666775722404254085656970920984577:SELL",
-    "time": 1797996211801,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:20PM-10:25PM ET",
-    "slug": "btc-updown-5m-1797996000",
-    "outcome": "Down",
-    "asset": "893095324544772089522926975364755056856344666775722404254085656970920984577",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc2e4dfefde448f1f8222e6a7fb3f38bc320e4d14f7e19b4b530da93486806817",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x41fbbddf39aeb6141a5b199abaf1277bed499da539800e9170b8e8739a5dbf0a:545230850037087050459987429421742518110446306860738634830833274284222185472:BUY",
     "time": 1797996285314,
     "status": "SKIPPED",
@@ -10537,5 +10519,23 @@
     "pnl": null,
     "sourceTx": "0x6c02786d147c5d845851a129469e2bcf9b5a7f9a42c01115e9693a8502f19979",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfd116ae3773c1423fd91fd25ab1102d500251c41829db75d2df6dcddc1981f01:83655952924456408598406475855758990740676026561682320385483009896736902824544:BUY",
+    "time": 1798003291864,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in the US be less than $403,000 on December 31?",
+    "slug": "will-the-median-home-value-in-the-us-be-less-than-403000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "83655952924456408598406475855758990740676026561682320385483009896736902824544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfd116ae3773c1423fd91fd25ab1102d500251c41829db75d2df6dcddc1981f01",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
