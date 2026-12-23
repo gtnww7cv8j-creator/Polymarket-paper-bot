@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0xd07353e74c37b0a3f82fb5fae48d179e243aa4216c405144c874920f2204c8c2:856979031746619198658359719212732942768007598599015770348839565887866404865:SELL",
-    "time": 1798055165864,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 23, 2:45PM-2:50PM ET",
-    "slug": "btc-updown-5m-1798055100",
-    "outcome": "Down",
-    "asset": "856979031746619198658359719212732942768007598599015770348839565887866404865",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd07353e74c37b0a3f82fb5fae48d179e243aa4216c405144c874920f2204c8c2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x1939ce63ba1144e0f7021389082e496ed0029fc8232038732500677cdd3e0271:79358475953126059185096320578578995575874288599466094920037110232928386404141:BUY",
     "time": 1798055211579,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x693eed66bda79dee7a23e58b7b6e255aa89e61faf47471fbaaed91b34fadb480",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xeeae95bad527ab525a72e34f2fe38a77dba62533890b2f2af2de7cf7b5907bda:1219694008239725765777443486443795426483529753817357486628979244857877857025:BUY",
+    "time": 1798059468151,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Give Me Some Sugah\" be the top global Netflix movie this week?",
+    "slug": "will-give-me-some-sugah-be-the-top-global-netflix-movie-this-week-20261229",
+    "outcome": "No",
+    "asset": "1219694008239725765777443486443795426483529753817357486628979244857877857025",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeeae95bad527ab525a72e34f2fe38a77dba62533890b2f2af2de7cf7b5907bda",
+    "reason": "settles 2026-12-30, more than 2 days out"
   }
 ]
