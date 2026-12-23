@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 10:26:05 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 10:27:06 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $222.47 | **$57.47** | $1.72 | $64.20 | 12 | 44 / 45 / 9 |
+| $221.96 | **$56.96** | $1.72 | $64.20 | 12 | 44 / 45 / 9 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 23 Dec 2026 10:26:05 GMT · paper money only_
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.65 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.13 | xtxpleasecallme |
 | Dota 2: Spirit Academy vs Legends Gaming - Game 2 Winner | Spirit Academy | $11.42 | $9.21 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.47 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.95 | xtxpleasecallme |
