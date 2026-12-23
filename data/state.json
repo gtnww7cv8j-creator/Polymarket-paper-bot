@@ -5206,7 +5206,7 @@
       "cost": 1,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797736662637,
-      "lastPrice": 0.132,
+      "lastPrice": 0.121,
       "game": "next-grok-model-4pt8-released-onptptpt-20261201",
       "crypto": false,
       "question": "next-grok-model-4pt8-released-onptptpt-20261201"
@@ -5356,7 +5356,7 @@
       "cost": 21.18,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940631955,
-      "lastPrice": 0.535,
+      "lastPrice": 0.54,
       "game": "core-pce-mom-november-2026",
       "crypto": false,
       "question": "core-pce-mom-november-2026"
@@ -5371,7 +5371,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.9905,
+      "lastPrice": 0.99,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5527,7 +5527,7 @@
       "cost": 14.56,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1797989505159,
-      "lastPrice": 0.03,
+      "lastPrice": 0.035,
       "game": "cfb-arzst-wash-2026-12-22",
       "crypto": false,
       "question": "cfb-arzst-wash-2026-12-22:moneyline",
@@ -5554,6 +5554,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1797995152609,
+  "updatedAt": 1797995190757,
   "startedAt": 1797715349284
 }

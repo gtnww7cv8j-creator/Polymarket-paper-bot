@@ -1,24 +1,24 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 03:05:54 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 03:06:56 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $187.06 | **$22.06** | $7.39 | $117.66 | 23 | 39 / 34 / 9 |
+| $187.43 | **$22.43** | $7.39 | $117.66 | 23 | 39 / 34 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $0.02 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.65 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.63 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $0.02 | 0xa2cced8b |
-| Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $19.88 | xtxpleasecallme |
+| Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $19.57 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.39 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $1.79 | Sassy-Bucket |
+| Arizona State vs. Washington | Arizona State | $14.56 | $2.09 | Sassy-Bucket |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $0.03 | Sassy-Bucket |
@@ -32,7 +32,7 @@ _Updated Wed, 23 Dec 2026 03:05:54 GMT · paper money only_
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.02 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $0.00 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.20 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.10 | xtxpleasecallme |
 
 ## Latest trades
 
