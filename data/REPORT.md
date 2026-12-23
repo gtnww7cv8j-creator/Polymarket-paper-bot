@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 11:26:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 11:27:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.97 | **$71.97** | $20.90 | $71.96 | $2.03 | 11 | 45 / 45 / 9 |
+| $237.00 | **$72.00** | $20.90 | $71.96 | $2.03 | 11 | 45 / 45 / 9 |
 
 ## Open bets
 
@@ -12,13 +12,13 @@ _Updated Wed, 23 Dec 2026 11:26:27 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Ohio Bobcats (-5.5) | Ohio Bobcats | $44.81 | $43.56 | xtxpleasecallme |
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $30.55 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.48 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.45 | xtxpleasecallme |
 | Spread: Air Force (-7.5) | Air Force | $22.60 | $22.19 | xtxpleasecallme |
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.34 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $18.76 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $15.94 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $20.84 | xtxpleasecallme |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.42 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.47 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.82 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.17 | xtxpleasecallme |
 
