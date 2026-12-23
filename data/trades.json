@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x8e690c25955f4e0f34614ada78498782524ca7c9bfc814fcae740b08722483cb:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
-    "time": 1797996624867,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:30PM-10:35PM ET",
-    "slug": "btc-updown-5m-1797996600",
-    "outcome": "Up",
-    "asset": "666105995549164177468661039965235123341023975789571891507328446013642899456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8e690c25955f4e0f34614ada78498782524ca7c9bfc814fcae740b08722483cb",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x241a20179b1d086e4679a13efcf60006a0654b3854d5f2bcf747590b15545e24:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
     "time": 1797996624872,
     "status": "SKIPPED",
@@ -10554,5 +10536,23 @@
     "usd": 0,
     "pnl": -7.34,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "0x2dc3bc9ea4b68571dd255181ea8ab84c268778a9f4a516a4dd9bd87019312e8f:540366602179621126566634783126428177181576100905495931216399219712732430336:SELL",
+    "time": 1798003905954,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 23, 12:30AM-12:35AM ET",
+    "slug": "btc-updown-5m-1798003800",
+    "outcome": "Up",
+    "asset": "540366602179621126566634783126428177181576100905495931216399219712732430336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2dc3bc9ea4b68571dd255181ea8ab84c268778a9f4a516a4dd9bd87019312e8f",
+    "reason": "no matching position to sell"
   }
 ]
