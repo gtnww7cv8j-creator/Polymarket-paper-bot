@@ -5455,5 +5455,24 @@
     "pnl": null,
     "sourceTx": "0x385f7d7a5a3fc46444a1087e7b794c51d1ef1bf84ef873ea6f5cae0e99e10e73",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x8418883c9951e7332d7f25e6c917455d569ac2a7edd8fd01f4c1cd4832a206ec:725702126600695906611731561129938216810805648339949281753842896395164450817:BUY",
+    "time": 1798031799432,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Inner Circle vs MODUS - Game 1 Winner",
+    "slug": "dota2-ic-modus-2026-12-23-game1",
+    "outcome": "MODUS",
+    "asset": "725702126600695906611731561129938216810805648339949281753842896395164450817",
+    "price": 0.48,
+    "shares": 19.52,
+    "usd": 9.4696,
+    "pnl": null,
+    "sourceTx": "0x8418883c9951e7332d7f25e6c917455d569ac2a7edd8fd01f4c1cd4832a206ec",
+    "fee": 0.1,
+    "reason": "trader paid 0.47 · trader bet $12 vs usual $6 (1.9x) · Polymarket US astatc-dota2-icxi-modus-2026-12-23-game1 · 19.52 contracts avg 0.48 · fee $0.10"
   }
 ]
