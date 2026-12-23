@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0x58f0b30be53494af9ab9deba3b37fff7da5c2e7cdaa7105b302a87a93e423a89:622581048078941288461550665869103322945903461030358863431087710113179369472:SELL",
-    "time": 1798050569500,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa40dbb631aaf979672519db81b6804c7dd76f3b3",
-    "traderName": "0x8A8C167B136D956ECdfE88272a4ceD256468Ea1d-1779887540058",
-    "title": "Bitcoin Up or Down - December 23, 1:25PM-1:30PM ET",
-    "slug": "btc-updown-5m-1798050300",
-    "outcome": "Up",
-    "asset": "622581048078941288461550665869103322945903461030358863431087710113179369472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x58f0b30be53494af9ab9deba3b37fff7da5c2e7cdaa7105b302a87a93e423a89",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x397705cee3a8a5f8fad37104c0ef84a58c11d8f05a06c722e2d7666370aeea3f:622581048078941288461550665869103322945903461030358863431087710113179369472:SELL",
     "time": 1798050569504,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x9f07a4e13c59d1a058dc0949d26f73f17c6f84cc686b2fc72079956fe3bddd15",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1e918a46f217737af87b2b650eed24a65e83ef5e60aa984b238b96cc92bdf6f6:514861382411564909425589641313735173051109701349993873630365199440703127553:BUY",
+    "time": 1798053598853,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Olympiacos Piraeus vs. AEK Athens: O/U 2.5",
+    "slug": "gre1-oly-aek-2026-12-23-total-2pt5",
+    "outcome": "Under",
+    "asset": "514861382411564909425589641313735173051109701349993873630365199440703127553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1e918a46f217737af87b2b650eed24a65e83ef5e60aa984b238b96cc92bdf6f6",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
