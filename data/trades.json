@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x132589485c940969c060f3ebe75587e5abbeb906e1bbba8f6eee9c10e04e9d2e:108666902993460052548356894576792031068019553485832706137527731404107083354939:BUY",
-    "time": 1798055984730,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
-    "slug": "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217",
-    "outcome": "Yes",
-    "asset": "108666902993460052548356894576792031068019553485832706137527731404107083354939",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x132589485c940969c060f3ebe75587e5abbeb906e1bbba8f6eee9c10e04e9d2e",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4e26918fcfb233bfb4e84df71fea88a0da533dd73cdc608c21dc21359a28c5a7:1223244805783939458500058611336103782631433582921724093551537847413006926080:BUY",
     "time": 1798055984832,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0xe1713123adaa0660a718f528153ba50c8a9ca212cec80d4ff50c1febe4efe5ac",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe947e8ebaa31f93bd68d816fff98a5a2f3c55a689e4ff3102cfbe8dc0863e634:46036307473347147486878725188057240439237346445231099615680388314304154599904:BUY",
+    "time": 1798060291482,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the U.S. invade Cuba in 2026?",
+    "slug": "will-the-us-invade-cuba-in-2026",
+    "outcome": "No",
+    "asset": "46036307473347147486878725188057240439237346445231099615680388314304154599904",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe947e8ebaa31f93bd68d816fff98a5a2f3c55a689e4ff3102cfbe8dc0863e634",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
