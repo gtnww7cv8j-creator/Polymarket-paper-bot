@@ -4895,24 +4895,6 @@
     "reason": "trader paid 0.24 · trader bet $1407 vs usual $483 (2.9x) · Polymarket US aec-cfb-arzst-wash-2026-12-22 · fee $0.23"
   },
   {
-    "id": "0x2d093613151fd71e809ee5c9f2d1824ffa5446b4c53cc4b05b3bb1f0c3c68b70:960316397888830869076230507512245121795352535664050962045830576572794409216:BUY",
-    "time": 1797990744658,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Manuela Schwesig be the next Chancellor of Germany?",
-    "slug": "will-manuela-schwesig-be-the-next-chancellor-of-germany-before-2030",
-    "outcome": "Yes",
-    "asset": "960316397888830869076230507512245121795352535664050962045830576572794409216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2d093613151fd71e809ee5c9f2d1824ffa5446b4c53cc4b05b3bb1f0c3c68b70",
-    "reason": "settles 2030-01-01, more than 2 days out"
-  },
-  {
     "id": "0x5ee55d9fbea7c7dc3feff1db75aa58ce0be23bb5453bd822307447b1c910d685:960316397888830869076230507512245121795352535664050962045830576572794409217:BUY",
     "time": 1797990744663,
     "status": "SKIPPED",
@@ -10346,5 +10328,23 @@
     "pnl": null,
     "sourceTx": "0x36edb48f802f8f081991d0e2c0e0530ff51f4f4f20548dfa9dec7b108ffb33ca",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb9fad3202e585ea73eb26fe619b0adabda3e2c9281655641576b89d4db62173e:1303402656218343868204147403613490084742094574536156096892842745107882967297:BUY",
+    "time": 1797994263056,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Japan’s November 2026 unemployment rate be 2.4%?",
+    "slug": "will-japans-november-2026-unemployment-rate-be-2pt4",
+    "outcome": "No",
+    "asset": "1303402656218343868204147403613490084742094574536156096892842745107882967297",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb9fad3202e585ea73eb26fe619b0adabda3e2c9281655641576b89d4db62173e",
+    "reason": "too small: would be $4.17, minimum is $5"
   }
 ]
