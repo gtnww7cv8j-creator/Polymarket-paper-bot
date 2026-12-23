@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0b1171c6a7ea1f8948a82c5a34c318ec34afdcbe094085386a50dc2d8748da95:645074107869096263012291157495099277141329132126566383699646416212088324097:BUY",
-    "time": 1798041323838,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Applied Digital default before 2028?",
-    "slug": "will-applied-digital-default-before-2028-1",
-    "outcome": "No",
-    "asset": "645074107869096263012291157495099277141329132126566383699646416212088324097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b1171c6a7ea1f8948a82c5a34c318ec34afdcbe094085386a50dc2d8748da95",
-    "reason": "settles 2028-01-31, more than 2 days out"
-  },
-  {
     "id": "0x1ddf3ad5e316c51e4dbd042b432296662e04d5f449c59ac196feb49d633543ec:548149584861645948523289700183428038668912315160480748713957714488025153537:SELL",
     "time": 1798041325808,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0xb2f5606d0127f5b2a2a8eb05121c836e08de2e8b6acf4a80293cb52cf126b2a6",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd2a5dffc2785491626dd68fd0803657354dcb17c3e271721cd41cd1a6ec1ab8c:106439249919708764447869522775463016596775357067814577809788518318725493839869:BUY",
+    "time": 1798045029152,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Justin Herbert have 3,349.5+ passing yards in the 2026-27 NFL regular season?",
+    "slug": "justin-herbert-3349pt5-passing-yards-2026-27",
+    "outcome": "Yes",
+    "asset": "106439249919708764447869522775463016596775357067814577809788518318725493839869",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd2a5dffc2785491626dd68fd0803657354dcb17c3e271721cd41cd1a6ec1ab8c",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
