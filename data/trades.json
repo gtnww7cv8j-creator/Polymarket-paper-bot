@@ -5275,5 +5275,41 @@
     "pnl": null,
     "sourceTx": "0xc85ee4bac16f0dac08d5eb11010cddcb9026718771a3af4ea146369a6221cd63",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x99f050c803c4af30bd73812bf485630b9728b72c9a27e0660662fa2942808502:575819965401602908696465122586169908192117944773171593763445868673917517825:BUY",
+    "time": 1798030196583,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 24, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-24-2026",
+    "outcome": "No",
+    "asset": "575819965401602908696465122586169908192117944773171593763445868673917517825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99f050c803c4af30bd73812bf485630b9728b72c9a27e0660662fa2942808502",
+    "reason": "too small: would be $0.90, minimum is $5"
+  },
+  {
+    "id": "0xc1592c54885bfbc27a56dd8e1af0d4c8f082c0a0a42624cee61e4bd28177de24:531763878616038274068169622325224117024775878079558311798283015584632274944:BUY",
+    "time": 1798030232067,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Team Lynx vs Legends Gaming - Game 1 Winner",
+    "slug": "dota2-lynx-legend1-2026-12-23-game1",
+    "outcome": "Team Lynx",
+    "asset": "531763878616038274068169622325224117024775878079558311798283015584632274944",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1592c54885bfbc27a56dd8e1af0d4c8f082c0a0a42624cee61e4bd28177de24",
+    "reason": "not offered on Polymarket US: no Game 1 winner market on Polymarket US"
   }
 ]
