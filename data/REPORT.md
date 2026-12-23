@@ -1,24 +1,26 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 18:09:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 18:10:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.15 | **$9.15** | $101.27 | $10.05 | $0.79 | 4 | 1 / 0 / 0 |
+| $173.97 | **$8.97** | $83.86 | $10.05 | $1.03 | 5 | 1 / 0 / 0 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Thunder vs. Pelicans | Thunder | $35.01 | $33.73 | surfandturf |
-| Spread: Air Force (-7.5) | Air Force | $16.45 | $16.00 | xtxpleasecallme |
+| Louisiana vs. Jacksonville State | Jacksonville State | $17.41 | $17.17 | surfandturf |
+| Spread: Air Force (-7.5) | Air Force | $16.45 | $16.15 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $15.26 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.88 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.80 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 18:09 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.41 |  | trader paid 0.32 · trader bet $2102 vs usual $107 (19.7x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.83 contracts avg 0.325 · fee $0.24 |
 | 12-23 18:07 | BUY | Thunder vs. Pelicans | Thunder | $17.48 |  | trader paid 0.55 · trader bet $611 vs usual $107 (5.7x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.49 contracts avg 0.55 · fee $0.16 |
 | 12-23 18:00 | BUY | Thunder vs. Pelicans | Thunder | $17.53 |  | trader paid 0.55 · trader bet $20135 vs usual $82 (245.1x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.58 contracts avg 0.55 · fee $0.16 |
 | 12-23 13:57 | SETTLED | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $19.52 | $10.05 | market resolved: won (Polymarket US) |
