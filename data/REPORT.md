@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 02:39:11 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $213.79 | **$48.79** | $14.73 | $132.66 | 23 | 39 / 33 / 9 |
+| $204.70 | **$39.70** | $7.39 | $132.66 | 24 | 39 / 33 / 9 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.62 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $21.30 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $20.36 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.39 | xtxpleasecallme |
 | Raptors vs. Wizards | Raptors | $15.00 | $0.28 | surfandturf |
 | Arizona State vs. Washington | Arizona State | $14.56 | $17.32 | Sassy-Bucket |
@@ -24,8 +24,9 @@ _Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $0.03 | Sassy-Bucket |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.48 | xtxpleasecallme |
-| Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $8.15 | xtxpleasecallme |
+| Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $0.09 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.25 | xtxpleasecallme |
+| San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $7.26 | Sassy-Bucket |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $0.01 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $14.90 | 0xa2cced8b |
@@ -38,6 +39,7 @@ _Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 02:39 | BUY | San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 |  | trader paid 0.48 · trader bet $3993 vs usual $2718 (1.5x) · Polymarket US aec-nhl-sj-sea-2026-12-22 · fee $0.08 |
 | 12-23 02:28 | SETTLED | Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $9.34 | $4.34 | market resolved: won (Polymarket US) |
 | 12-23 01:31 | BUY | Arizona State vs. Washington | Arizona State | $14.56 |  | trader paid 0.24 · trader bet $1407 vs usual $483 (2.9x) · Polymarket US aec-cfb-arzst-wash-2026-12-22 · fee $0.23 |
 | 12-23 01:19 | BUY | Spurs vs. Nets: O/U 218.5 | Under | $16.54 |  | trader paid 0.56 · trader bet $41 vs usual $12 (3.3x) · Polymarket US tsc-nba-sa-bkn-2026-12-23-218pt5 · fee $0.15 |
@@ -77,4 +79,3 @@ _Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
 | 12-22 16:37 | SETTLED | Will 1600+ ships transit the Malacca Strait week of December 14? | Yes | $0.00 | -$1.00 | market resolved: lost |
 | 12-22 16:36 | SETTLED | Will 200+ ships transit the Bab el-Mandeb Strait week of December 14? | No | $0.00 | -$5.00 | market resolved: lost |
 | 12-22 16:36 | SETTLED | Will 6+ ships transit the Strait of Hormuz on any day week of December 14? | Yes | $16.60 | $5.31 | market resolved: won |
-| 12-22 16:31 | SETTLED | Will the lowest temperature in Beijing be -10°C on December 22? | Yes | $3.57 | $2.57 | market resolved: won |
