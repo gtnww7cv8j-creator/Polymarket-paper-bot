@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x47a676b0ac1e653398d8ece0e036f3d5e666e86f3d08d73ddafaa2e5433ded3e:700291143936348206232843579976156992648713411927773814083526582596425220096:SELL",
-    "time": 1798043256111,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 11:25AM-11:30AM ET",
-    "slug": "btc-updown-5m-1798043100",
-    "outcome": "Up",
-    "asset": "700291143936348206232843579976156992648713411927773814083526582596425220096",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x47a676b0ac1e653398d8ece0e036f3d5e666e86f3d08d73ddafaa2e5433ded3e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x165d554d867b64c35d93895c1db549923422656e69a449b950f0412c3488c2fe:700291143936348206232843579976156992648713411927773814083526582596425220097:SELL",
     "time": 1798043256335,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x089286fb4f7b53d518162c0428fde4ed20e0b97a1a96f6c2c39eaea9dd686aba",
     "reason": "too small: would be $0.35, minimum is $5"
+  },
+  {
+    "id": "0x03ce2a0628f4bab94b80e6439db412849c4f2702995d208ff3f3014cedeae12c:623032824579911714926620105706864632629244797497910566934874604321489551361:BUY",
+    "time": 1798046862989,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "PAOK vs. AE Lárisas 1964: O/U 3.5",
+    "slug": "grc-paok-ael-2026-12-23-total-3pt5",
+    "outcome": "Under",
+    "asset": "623032824579911714926620105706864632629244797497910566934874604321489551361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x03ce2a0628f4bab94b80e6439db412849c4f2702995d208ff3f3014cedeae12c",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
