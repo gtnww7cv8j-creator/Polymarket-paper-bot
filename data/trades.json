@@ -4857,24 +4857,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xe92bc3b1da54ecd45817e083aaf89a5be86b24e932abfe1c75c06edabdcdb554:724368578764468145893245236343429441570731321883361405874399728589646856193:SELL",
-    "time": 1797988737817,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa40dbb631aaf979672519db81b6804c7dd76f3b3",
-    "traderName": "0x8A8C167B136D956ECdfE88272a4ceD256468Ea1d-1779887540058",
-    "title": "Bitcoin Up or Down - December 22, 8:15PM-8:20PM ET",
-    "slug": "btc-updown-5m-1797988500",
-    "outcome": "Down",
-    "asset": "724368578764468145893245236343429441570731321883361405874399728589646856193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe92bc3b1da54ecd45817e083aaf89a5be86b24e932abfe1c75c06edabdcdb554",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x1590320e1b7dc33beb48e0fd9ad80a9eab1eac618039aa515cb55a90a899d3af:724368578764468145893245236343429441570731321883361405874399728589646856193:SELL",
     "time": 1797988737822,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0x72f341683bedae0fbd4365328dea0081c21c198ec469f03c33f08291a8e6eb90",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x753ebdeac03d2663672cb46361de65608e91c37f4d48adabd39a94a2db0811e2:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
+    "time": 1797992410628,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Buccaneers (-2.5)",
+    "slug": "nfl-tb-atl-2026-12-27-spread-away-2pt5",
+    "outcome": "Buccaneers",
+    "asset": "595925986854881267792441237096270519702995483233531444844005277643629920256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x753ebdeac03d2663672cb46361de65608e91c37f4d48adabd39a94a2db0811e2",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
