@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x416325eeb6f80041b0bdc7bc125d54e533e89b8fd7fa4499bbb126ad8e2e7598:783551801799316858268499655284996639340168841563472582729193582907237597184:SELL",
-    "time": 1797999976365,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 22, 11:25PM-11:30PM ET",
-    "slug": "btc-updown-5m-1797999900",
-    "outcome": "Up",
-    "asset": "783551801799316858268499655284996639340168841563472582729193582907237597184",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x416325eeb6f80041b0bdc7bc125d54e533e89b8fd7fa4499bbb126ad8e2e7598",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xccf9c4087f2b8459cdca9f5141e8fbddd6ce719fd4b41225a7f2dc4112612229:108718508781160171652177539729448893185941768597616986507864195687275954943921:BUY",
     "time": 1798000011919,
     "status": "SKIPPED",
@@ -10624,5 +10606,23 @@
     "pnl": null,
     "sourceTx": "0xc29ec388ff54a2478a1657773a6d36082d3c798d04c5b208980913e4eeb66870",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xade9caf6e165e290a79513a209cc005ce3fd8a5a68871c33b79cccf93d1aeddd:110053647893013498776791931690650212785095320633623218380582435257999374822965:BUY",
+    "time": 1798006905834,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 450000 and 475000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-450k-to-475k",
+    "outcome": "No",
+    "asset": "110053647893013498776791931690650212785095320633623218380582435257999374822965",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xade9caf6e165e290a79513a209cc005ce3fd8a5a68871c33b79cccf93d1aeddd",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
