@@ -1,23 +1,5 @@
 [
   {
-    "id": "0x59d084d60576a143df6cfe67e3374815120880dfcd282c27cc8e0d9922c1bf94:708106633832259455474365381630461083015082573516226887720420604574674452481:BUY",
-    "time": 1798025532756,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Military action against Crimean Bridge by June 30, 2027?",
-    "slug": "military-action-against-crimean-bridge-by-june-30-2027",
-    "outcome": "No",
-    "asset": "708106633832259455474365381630461083015082573516226887720420604574674452481",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x59d084d60576a143df6cfe67e3374815120880dfcd282c27cc8e0d9922c1bf94",
-    "reason": "settles 2027-06-30, more than 2 days out"
-  },
-  {
     "id": "0xb435eea0190e83c61e43b26895d40c863ae015bb2664c2fe57f44f081896bb98:29792156346622043231243959798220379116079643598089921411682971566091617782642:BUY",
     "time": 1798025532915,
     "status": "SKIPPED",
@@ -5455,5 +5437,23 @@
     "pnl": null,
     "sourceTx": "0x57b4315825c8908b9d74dbd52c9af0c906bf740db62e7fe95220e7856fbbbd5b",
     "reason": "settles 2027-01-11, more than 2 days out"
+  },
+  {
+    "id": "0x2e107351d4f9856d50a7dd2ca8c4684e12f6f97c9a74b5ce9c3d70fba6d226f4:96076518431843920442292630367661417212274890671660279177527169049762638545307:BUY",
+    "time": 1798030660951,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "outcome": "Yes",
+    "asset": "96076518431843920442292630367661417212274890671660279177527169049762638545307",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2e107351d4f9856d50a7dd2ca8c4684e12f6f97c9a74b5ce9c3d70fba6d226f4",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
