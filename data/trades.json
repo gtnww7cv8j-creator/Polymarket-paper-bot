@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x61f0db31a9af8797ac52b7d58842f4b51d79738cd12c6ae74b8c4e6dfd75b71a:469111289232306041533168327822028564022999187205943337815153418119199850497:BUY",
-    "time": 1797996135015,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Pistons vs. Thunder",
-    "slug": "nba-det-okc-2026-12-22",
-    "outcome": "Thunder",
-    "asset": "469111289232306041533168327822028564022999187205943337815153418119199850497",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x61f0db31a9af8797ac52b7d58842f4b51d79738cd12c6ae74b8c4e6dfd75b71a",
-    "reason": "too small: would be $0.00, minimum is $5"
-  },
-  {
     "id": "0x20de220174a930a11f29dd6fb00736ab20b574f4d3adcf6470fdfc3021203717:469111289232306041533168327822028564022999187205943337815153418119199850497:BUY",
     "time": 1797996135019,
     "status": "SKIPPED",
@@ -10537,5 +10519,23 @@
     "usd": 0,
     "pnl": -14.56,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "0xbe281461bfd9eca5483dbf031f1f858873ecb131cbd9b3d621e7f278da98b56a:55035946160991775852939022956664364919436973895028160552429818425983044703947:BUY",
+    "time": 1798002951960,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Yaxel Lendeborg win the 2026-27 NBA Rookie of the Year?",
+    "slug": "will-yaxel-lendeborg-win-the-2026-27-nba-rookie-of-the-year-20260624161716890",
+    "outcome": "Yes",
+    "asset": "55035946160991775852939022956664364919436973895028160552429818425983044703947",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbe281461bfd9eca5483dbf031f1f858873ecb131cbd9b3d621e7f278da98b56a",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
