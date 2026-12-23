@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0xc50abbb91899f3f5d5950c9de0fc6409ea751513c7d17db8581be2f483da6a56:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
-    "time": 1797996624863,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:30PM-10:35PM ET",
-    "slug": "btc-updown-5m-1797996600",
-    "outcome": "Up",
-    "asset": "666105995549164177468661039965235123341023975789571891507328446013642899456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc50abbb91899f3f5d5950c9de0fc6409ea751513c7d17db8581be2f483da6a56",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8e690c25955f4e0f34614ada78498782524ca7c9bfc814fcae740b08722483cb:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
     "time": 1797996624867,
     "status": "SKIPPED",
@@ -10537,5 +10519,40 @@
     "pnl": null,
     "sourceTx": "0x8da41af449aacb9b3090b743f197f0e9f007a923e427f5173b83dd1938de794d",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x5ea0f1ada0c9bfe7abc1bd7aa2aac1b1cf9910d57bf66bedc34750c3610a3458:112822188734560499639378597492693236514276419372349816013561830720130890571409:BUY",
+    "time": 1798003769112,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will London have between 70-85mm of precipitation in December?",
+    "slug": "will-london-have-between-70-85mm-of-precipitation-in-december",
+    "outcome": "Yes",
+    "asset": "112822188734560499639378597492693236514276419372349816013561830720130890571409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5ea0f1ada0c9bfe7abc1bd7aa2aac1b1cf9910d57bf66bedc34750c3610a3458",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:872880818714703969677401329516757085410028057858425746094606977060569088001",
+    "time": 1798003772790,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "San Jose Sharks vs. Seattle Kraken",
+    "slug": "nhl-sj-sea-2026-12-22",
+    "outcome": "Seattle Kraken",
+    "asset": "872880818714703969677401329516757085410028057858425746094606977060569088001",
+    "price": 0,
+    "shares": 15.125,
+    "usd": 0,
+    "pnl": -7.34,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
