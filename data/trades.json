@@ -4931,24 +4931,6 @@
     "reason": "trader paid 0.48 · trader bet $3993 vs usual $2718 (1.5x) · Polymarket US aec-nhl-sj-sea-2026-12-22 · fee $0.08"
   },
   {
-    "id": "0x398e81e734f3467d06fb5af167a11fb3a765a2f6becc633a2d0e46683bc21945:872880818714703969677401329516757085410028057858425746094606977060569088001:BUY",
-    "time": 1797993540873,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "San Jose Sharks vs. Seattle Kraken",
-    "slug": "nhl-sj-sea-2026-12-22",
-    "outcome": "Seattle Kraken",
-    "asset": "872880818714703969677401329516757085410028057858425746094606977060569088001",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x398e81e734f3467d06fb5af167a11fb3a765a2f6becc633a2d0e46683bc21945",
-    "reason": "too small: would be $4.25, minimum is $5"
-  },
-  {
     "id": "0x7376d69cdb287c957adba36ab5b18482a19f123dec4d41f51d28e8765dcf1cdd:704936811851295839469757329019954215204153987849328002908348790841425264641:BUY",
     "time": 1797993541402,
     "status": "SKIPPED",
@@ -10464,6 +10446,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x60fa66a9392d274b5e473fe7ee46d32352b4c8e90380fc748487db5ba9b7dfda",
+    "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x60558da81ed62280ec5adb5123cdfa199fbaa5c7173765fc9f14e441b0ce6b58:914756202548700290418290781750771274552205414534799491757620010436916151296:BUY",
+    "time": 1797998387088,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-18-december-25-2026-80-99",
+    "outcome": "Yes",
+    "asset": "914756202548700290418290781750771274552205414534799491757620010436916151296",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x60558da81ed62280ec5adb5123cdfa199fbaa5c7173765fc9f14e441b0ce6b58",
     "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
