@@ -4999,24 +4999,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x518da24fdf43f33363b6c31ab75f34f1fcfd59cec4d5e383cf542494fec070f6:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
-    "time": 1797996624821,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:30PM-10:35PM ET",
-    "slug": "btc-updown-5m-1797996600",
-    "outcome": "Up",
-    "asset": "666105995549164177468661039965235123341023975789571891507328446013642899456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x518da24fdf43f33363b6c31ab75f34f1fcfd59cec4d5e383cf542494fec070f6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe195f1b746e30ea2a5fa976f63aeb652f2ee718545b25db30746723c95ca4e01:666105995549164177468661039965235123341023975789571891507328446013642899456:SELL",
     "time": 1797996624826,
     "status": "SKIPPED",
@@ -10537,5 +10519,23 @@
     "pnl": null,
     "sourceTx": "0x6ed4e64e9e3e708330cfb91c66617fb41ba85196200d486a69f6819361974ea2",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xdf192f6771566761c0b56e4d750cc2818dbaa4124b3205c10fdf50e9d30b3939:25237211145928963445416084966145338591722451173188243199086223507751548285802:BUY",
+    "time": 1798003497056,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1545 by June 30, 2027?",
+    "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1545",
+    "outcome": "Yes",
+    "asset": "25237211145928963445416084966145338591722451173188243199086223507751548285802",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdf192f6771566761c0b56e4d750cc2818dbaa4124b3205c10fdf50e9d30b3939",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
