@@ -5327,7 +5327,7 @@
       "cost": 10.31,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797979961862,
-      "lastPrice": 0.945,
+      "lastPrice": 0.9455,
       "game": "highest-temperature-in-wellington-on-december-24-2026",
       "crypto": false,
       "question": "highest-temperature-in-wellington-on-december-24-2026"
@@ -5405,6 +5405,6 @@
       "fees": 0.44
     }
   },
-  "updatedAt": 1798012401912,
+  "updatedAt": 1798012436518,
   "startedAt": 1797715349284
 }
