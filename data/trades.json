@@ -57,24 +57,6 @@
     "reason": "trader paid 0.5200000072 · trader bet $23 vs usual $14 (1.6x) · Polymarket US tsc-nba-tor-mem-2026-12-23-217pt5 · 15.46 contracts avg 0.52 · fee $0.08"
   },
   {
-    "id": "0x73a75b723238e1cc9a4d7b525e9d4119f305c54e08bd2282a0a21732a6d30de5:831153602471701657741277552388125897206524273409094031121332282214599098369:SELL",
-    "time": 1798029009741,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 7:30AM-7:35AM ET",
-    "slug": "btc-updown-5m-1798029000",
-    "outcome": "Down",
-    "asset": "831153602471701657741277552388125897206524273409094031121332282214599098369",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x73a75b723238e1cc9a4d7b525e9d4119f305c54e08bd2282a0a21732a6d30de5",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x209807f8291a953baa0cee4fd6f9b464466798dc11923384466a8ebcc936d4e9:30329922364684464355834849079657514685759809348162294798960572243861858209516:BUY",
     "time": 1798029103202,
     "status": "SKIPPED",
@@ -5474,5 +5456,23 @@
     "pnl": null,
     "sourceTx": "0xbb7758b75308bb532936344ed90356ec3dde48051854150eaf3e6fc5c6af4331",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xdbc78d3b758e9a308cb7bd4e4df354b9cf145062c7b2b56ce4b08cbc69ad6655:1332336563567149547396567092668525116367452344772214952242627211639216145153:BUY",
+    "time": 1798033493679,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Hong Kong be 18°C on December 24?",
+    "slug": "lowest-temperature-in-hong-kong-on-december-24-2026-18c",
+    "outcome": "No",
+    "asset": "1332336563567149547396567092668525116367452344772214952242627211639216145153",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbc78d3b758e9a308cb7bd4e4df354b9cf145062c7b2b56ce4b08cbc69ad6655",
+    "reason": "too small: would be $3.29, minimum is $5"
   }
 ]
