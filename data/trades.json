@@ -503,5 +503,23 @@
     "pnl": null,
     "sourceTx": "0x98c1e4819efe81d42eeff9ed7263c8f5d54ce02157e5995b0d1384d1108248fc",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x19cefdaa11331f5521fc140e749525a34b53b648a67f7e974968ad74e78d156e:60320775210574023394720055740565254740760539232866853331847776830696348607266:BUY",
+    "time": 1798025946356,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "NATO downs another Russian drone by December 31?",
+    "slug": "nato-downs-another-russian-drone-by-december-31-20261022",
+    "outcome": "No",
+    "asset": "60320775210574023394720055740565254740760539232866853331847776830696348607266",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x19cefdaa11331f5521fc140e749525a34b53b648a67f7e974968ad74e78d156e",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
