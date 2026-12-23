@@ -1668,7 +1668,7 @@
       "cost": 9.4696,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798031799432,
-      "lastPrice": 0.3495,
+      "lastPrice": 0.3554,
       "game": "dota2-ic-modus-2026-12-23",
       "crypto": false,
       "question": "dota2-ic-modus-2026-12-23:child_moneyline",
@@ -1677,6 +1677,6 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798031961327,
+  "updatedAt": 1798032009339,
   "startedAt": 1798025360029
 }
