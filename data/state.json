@@ -5281,7 +5281,7 @@
       "cost": 12.82,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797931189941,
-      "lastPrice": 0.62,
+      "lastPrice": 0.65,
       "game": "highest-temperature-in-istanbul-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-istanbul-on-december-23-2026"
@@ -5413,6 +5413,6 @@
       "fees": 0.34
     }
   },
-  "updatedAt": 1798005459968,
+  "updatedAt": 1798005528210,
   "startedAt": 1797715349284
 }
