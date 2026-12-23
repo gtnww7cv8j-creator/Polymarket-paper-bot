@@ -1732,7 +1732,7 @@
       "cost": 16.4455,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798026084464,
-      "lastPrice": 0.535,
+      "lastPrice": 0.539,
       "game": "cfb-utsa-airf-2026-12-23",
       "crypto": false,
       "question": "cfb-utsa-airf-2026-12-23:spreads",
@@ -1768,7 +1768,7 @@
       "cost": 9.4696,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798031799432,
-      "lastPrice": 0.266,
+      "lastPrice": 0.1869,
       "game": "dota2-ic-modus-2026-12-23",
       "crypto": false,
       "question": "dota2-ic-modus-2026-12-23:child_moneyline",
@@ -1777,6 +1777,6 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798032819768,
+  "updatedAt": 1798032884180,
   "startedAt": 1798025360029
 }
