@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf3f738698fe11ce9e125779d6d5cf81e8b36aa9efaf0c78ec763030c1b3175db:462405774084656225912609079038924836044394256773661239198819535785581084673:SELL",
-    "time": 1798044554485,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 23, 11:45AM-11:50AM ET",
-    "slug": "btc-updown-5m-1798044300",
-    "outcome": "Down",
-    "asset": "462405774084656225912609079038924836044394256773661239198819535785581084673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf3f738698fe11ce9e125779d6d5cf81e8b36aa9efaf0c78ec763030c1b3175db",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x25c315442799cd3ab4e3a94cddd803ef97c3583ce223f46b37edbe59809ac753:462405774084656225912609079038924836044394256773661239198819535785581084673:SELL",
     "time": 1798044554673,
     "status": "SKIPPED",
@@ -5510,5 +5492,23 @@
     "pnl": null,
     "sourceTx": "0xbbbc8cb754b942405ba6f341926726b11b51f378f11ee61e9078cd9726f6d5a2",
     "reason": "too small: would be $0.30, minimum is $5"
+  },
+  {
+    "id": "0x2e41ab233e59608e997fbd3ed24d9cea98e01c7a7760918aa8553a2892d05558:601338483100427131537799960269867837633049380074850692587818767709313695745:BUY",
+    "time": 1798048901861,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "USA500 ETF closes above $730 on December 23?",
+    "slug": "usa500-etf-closes-above-730-on-december-23-2026",
+    "outcome": "No",
+    "asset": "601338483100427131537799960269867837633049380074850692587818767709313695745",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2e41ab233e59608e997fbd3ed24d9cea98e01c7a7760918aa8553a2892d05558",
+    "reason": "too small: would be $1.44, minimum is $5"
   }
 ]
