@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xa2ff4837be1b60500fe00ca4d7a424a7747568c3512968626eec0582664c5c67:80396508601443256666433902236105050696371132767154147812638450957754631829536:BUY",
-    "time": 1798044172179,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Syrian troops enter Yemen by December 31, 2026?",
-    "slug": "syrian-troops-enter-yemen-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "80396508601443256666433902236105050696371132767154147812638450957754631829536",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa2ff4837be1b60500fe00ca4d7a424a7747568c3512968626eec0582664c5c67",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x0df959daad0ed082c9b6e5e70c83edfdc80296c3eec1b12560c3e018eadd1c7f:80396508601443256666433902236105050696371132767154147812638450957754631829536:BUY",
     "time": 1798044172183,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0xe6c87819603cdd01074fbbf6527ed0ddfd5e0fba7053b040aa1ae67e0d05b2e4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9cec1efef4244151604ae560fff16118e4fe4a0edc5141a04eeab4876e5bd80e:60953331900594527342588678000792388561050488042651109447945133897657984403462:BUY",
+    "time": 1798048145676,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "outcome": "No",
+    "asset": "60953331900594527342588678000792388561050488042651109447945133897657984403462",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9cec1efef4244151604ae560fff16118e4fe4a0edc5141a04eeab4876e5bd80e",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
