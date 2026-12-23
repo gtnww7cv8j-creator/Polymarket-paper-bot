@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0xba36fbaf02f434687f448c8511b3bc974cec1dfe7f426316a5ce8b8d2593cb96:714310529498011454816203344078245243746543956834698574069027994085420433409:BUY",
-    "time": 1798051954405,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Louisiana vs. Jacksonville State",
-    "slug": "cfb-loulaf-jaxst-2026-12-23",
-    "outcome": "Jacksonville State",
-    "asset": "714310529498011454816203344078245243746543956834698574069027994085420433409",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xba36fbaf02f434687f448c8511b3bc974cec1dfe7f426316a5ce8b8d2593cb96",
-    "reason": "bet limit: already $39.97 on this bet (max $43.06 = 25% of the account)"
-  },
-  {
     "id": "0x389da6bec117025703e8d99150071c55d7ba9a17814e0a0e77fa7ef12e1f4fb5:734142503537752108460130881237535195443618017428509276693791759597102432256:SELL",
     "time": 1798051955268,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0xa6fdb74e79fe270013460d554ef292527e2cc285c5d96a7e4932b7dcf67c15b9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x670ff65e408e8f6697d9573fb8e8200d7aa7dcd27f342c7e614269e8eb2e2fc5:1245932591280531657347894707389793355495444814344811720916540632507191659008:BUY",
+    "time": 1798055938000,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 200+ Truth Social posts from December 22 to December 29, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-22-december-29-2026-200plus",
+    "outcome": "Yes",
+    "asset": "1245932591280531657347894707389793355495444814344811720916540632507191659008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x670ff65e408e8f6697d9573fb8e8200d7aa7dcd27f342c7e614269e8eb2e2fc5",
+    "reason": "settles 2026-12-29, more than 2 days out"
   }
 ]
