@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 02:23:46 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 02:24:48 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $212.71 | **$47.71** | $5.39 | $128.32 | 24 | 38 / 33 / 9 |
+| $213.15 | **$48.15** | $5.39 | $128.32 | 24 | 38 / 33 / 9 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Wed, 23 Dec 2026 02:23:46 GMT · paper money only_
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.44 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $19.73 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $19.89 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.39 | xtxpleasecallme |
-| Raptors vs. Wizards | Raptors | $15.00 | $7.00 | surfandturf |
+| Raptors vs. Wizards | Raptors | $15.00 | $7.28 | surfandturf |
 | Arizona State vs. Washington | Arizona State | $14.56 | $13.73 | Sassy-Bucket |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.13 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
