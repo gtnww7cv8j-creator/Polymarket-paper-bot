@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x4c1aa276aacfdfe16b3a443ce25f774dd96b851fb88c786d5730d62d9d585871:624659593985562608487407914254241331521151501845737041851516877729144242177:SELL",
-    "time": 1798055446402,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 23, 2:50PM-2:55PM ET",
-    "slug": "btc-updown-5m-1798055400",
-    "outcome": "Down",
-    "asset": "624659593985562608487407914254241331521151501845737041851516877729144242177",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4c1aa276aacfdfe16b3a443ce25f774dd96b851fb88c786d5730d62d9d585871",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb0b3d30fc6c29c38107f8193d30c11601135ab8b5aca8c9f2e9aa64345ec9edd:896757868782416533225515452870118274780683174804592350568258039349338177536:BUY",
     "time": 1798055492217,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x88aad80ed28c6008aafa17315a866665452d28dc76c9ed7485400704c6bd50fc",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x7bf6c958d2682e4b76509012ab4360e12d915ffaa080475d8d5107e16a5a225f:14026850042848352487322195700517900291954035186248710281677438108583799351892:BUY",
+    "time": 1798059971516,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kelly Morrison be the Democratic nominee for the Minnesota Senate special election?",
+    "slug": "will-kelly-morrison-be-the-democratic-nominee-for-the-minnesota-senate-special-election",
+    "outcome": "Yes",
+    "asset": "14026850042848352487322195700517900291954035186248710281677438108583799351892",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7bf6c958d2682e4b76509012ab4360e12d915ffaa080475d8d5107e16a5a225f",
+    "reason": "settles 2027-08-11, more than 2 days out"
   }
 ]
