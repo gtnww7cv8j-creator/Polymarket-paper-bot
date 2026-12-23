@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xae33ba7fa2603e0bf403c214119372f3d6c35f12bb9134f245f19f06e1cf6543:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797985300838,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xae33ba7fa2603e0bf403c214119372f3d6c35f12bb9134f245f19f06e1cf6543",
-    "reason": "too small: would be $2.65, minimum is $5"
-  },
-  {
     "id": "0x1f04ef0f7af736c53994993405c1022bfc913d88d4af0a937b5311af58a3487d:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797985300843,
     "status": "SKIPPED",
@@ -10254,6 +10236,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xee9a734c30b5007201c22d4bffba337b182b913c6812343128295dfd8c1335b5",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x466560bf08ddbf67d93f98d85255f0c2f19677951b4eb5e5e027ecbac75f7195:702738191982669583429253884232044464061407975961772376945698968440695422977:SELL",
+    "time": 1797988282193,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
+    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
+    "title": "Bitcoin Up or Down - December 22, 8:10PM-8:15PM ET",
+    "slug": "btc-updown-5m-1797988200",
+    "outcome": "Down",
+    "asset": "702738191982669583429253884232044464061407975961772376945698968440695422977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x466560bf08ddbf67d93f98d85255f0c2f19677951b4eb5e5e027ecbac75f7195",
     "reason": "no matching position to sell"
   }
 ]
