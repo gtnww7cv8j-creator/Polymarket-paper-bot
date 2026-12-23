@@ -4948,24 +4948,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x194484459bbb98b5a4125e812b90476743f036e342295898d2b7923f45f33474:732021474686324085932322467072888543878886088719052381001557917461731344385:SELL",
-    "time": 1797994838087,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 22, 10:00PM-10:05PM ET",
-    "slug": "btc-updown-5m-1797994800",
-    "outcome": "Down",
-    "asset": "732021474686324085932322467072888543878886088719052381001557917461731344385",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x194484459bbb98b5a4125e812b90476743f036e342295898d2b7923f45f33474",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf239531fd8ec8ca3e7daf4d32f7120a930d9fdc5d1368724a58a07b87011d5fe:3454489996496969435343902902896672288110626602563370231161677985395956241504:BUY",
     "time": 1797994876662,
     "status": "SKIPPED",
@@ -10465,5 +10447,23 @@
     "pnl": null,
     "sourceTx": "0x47f6ab52b95837bc884e47a6d8ec6c3a2473c5695fa1ad0fee5e40ac40a950ba",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x1462f3753438ae9de1b80825ffc8e84158ae8bccd1142623a1f04fced17467f9:58442307756839191199378229988220899897985293114785450542144170199125058321635:BUY",
+    "time": 1798000306754,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in the US be between $403,000 and $407,000 on December 31?",
+    "slug": "will-the-median-home-value-in-the-us-be-between-403000-and-407000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "58442307756839191199378229988220899897985293114785450542144170199125058321635",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1462f3753438ae9de1b80825ffc8e84158ae8bccd1142623a1f04fced17467f9",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
