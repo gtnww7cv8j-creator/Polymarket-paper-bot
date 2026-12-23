@@ -5173,24 +5173,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x972f960093188c80f801c5e36a7e530c598959bd229bd6f4009cfc2032d6b8ea:780805318036576528931370240065301032112615852401322499806236100052207534080:SELL",
-    "time": 1798006065777,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 23, 1:05AM-1:10AM ET",
-    "slug": "btc-updown-5m-1798005900",
-    "outcome": "Up",
-    "asset": "780805318036576528931370240065301032112615852401322499806236100052207534080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x972f960093188c80f801c5e36a7e530c598959bd229bd6f4009cfc2032d6b8ea",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x923bfd7f417648738f711c7dd08ce17c710d2f7ea9153f4acd1b7901b7281792:780805318036576528931370240065301032112615852401322499806236100052207534081:SELL",
     "time": 1798006099027,
     "status": "SKIPPED",
@@ -10662,5 +10644,23 @@
     "pnl": null,
     "sourceTx": "0x29ee756006150f341a2aa937fdf90e7acb0ca5a8d6b6cb551ceddc79b6170b16",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x825d7717619902d9d22c290c4aeba639dde1c44c580228baf071c88883e4a1d4:1004057585653797810305554309740856140776401351028511713669157439160260231168:BUY",
+    "time": 1798011476151,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Democrats win the Colorado Senate race in 2028?",
+    "slug": "will-the-democrats-win-the-colorado-senate-race-in-2028",
+    "outcome": "Yes",
+    "asset": "1004057585653797810305554309740856140776401351028511713669157439160260231168",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x825d7717619902d9d22c290c4aeba639dde1c44c580228baf071c88883e4a1d4",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
