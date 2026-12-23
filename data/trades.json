@@ -4857,24 +4857,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x9f995b0825b9835a6285fea46ba0a420deecf36eb8e2ae8c1963f572df224041:724368578764468145893245236343429441570731321883361405874399728589646856192:SELL",
-    "time": 1797988738418,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 22, 8:15PM-8:20PM ET",
-    "slug": "btc-updown-5m-1797988500",
-    "outcome": "Up",
-    "asset": "724368578764468145893245236343429441570731321883361405874399728589646856192",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9f995b0825b9835a6285fea46ba0a420deecf36eb8e2ae8c1963f572df224041",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8c76c3d9a91d5c20da1191f97df32a649027a40c7209fdcb366c1515b771ae66:724368578764468145893245236343429441570731321883361405874399728589646856192:SELL",
     "time": 1797988738423,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0x6f3cea8acffda67a70e4bfd1e02629b817c7e7d38cdbf584288b673c206bc229",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xeba1f7414e417d18d1fd7166081a6a9682f2c73829388d1e5e27e2c38a48f449:731352209060943409937293129516629554131249180076012900101990847601719640065:BUY",
+    "time": 1797992733326,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SpaceX (SPCX) hit (LOW) $145 Week of December 21 2026?",
+    "slug": "will-spcx-dip-to-145-by-december-21-2026",
+    "outcome": "No",
+    "asset": "731352209060943409937293129516629554131249180076012900101990847601719640065",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeba1f7414e417d18d1fd7166081a6a9682f2c73829388d1e5e27e2c38a48f449",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]

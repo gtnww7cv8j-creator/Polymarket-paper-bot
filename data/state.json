@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797976073,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797990098,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797978800,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797992674,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797992686,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797986059,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -194,7 +194,6 @@
     "0xdf402a8b969d94a4cbb488094095b88f5f03c48b": 1797988303
   },
   "seenTx": [
-    "0x20b5fa8a9d6a1d1883e971c1ede80a3b3db7b46c6db64684a3eec55ba251f1be:60627611922741067460925016602165487743117047836226934701962220609565073390497:BUY",
     "0x65bd145829cf5de8f33f6a50486275f2df88d297edf3970bf9eaf0ab02588e82:960918973082407903493565657355595499908357981692173236732037774417873560206:BUY",
     "0xcc8a603712160acc3ce4ff1db3b7f7a77e95b77c13cf713564d685693bb39a3a:835280571667702809976528835428178234687776153267183163075504538110010589185:BUY",
     "0x2294cbc02a0f68df2efe85149a0b5d28af01833671f2be18e67cf67d9901cac4:626238821956364243977794617543945462311968126809054285179084053216487276545:BUY",
@@ -5193,7 +5192,8 @@
     "0xb5e0ee10b256ef4aeaf2553f0f8e982bd648d93645330a0ff489bf14062f93ef:904144556467508977038623696989915824735558370860522342791000624643774087169:BUY",
     "0x69b36354e0ab61929c919066d2b9c617e989ee83736fbb8185eb1f0600639951:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
     "0x3ae4255cb4055f5c0ee0f2f317f374641a41e4e5ec9d6b5dfcf9a2682e556fa0:994259007560603799071960277538090303454492284181864343201299107629435454721:BUY",
-    "0x6f3cea8acffda67a70e4bfd1e02629b817c7e7d38cdbf584288b673c206bc229:84664172218425329603094437659625733976328636784314046297237490781262837187770:BUY"
+    "0x6f3cea8acffda67a70e4bfd1e02629b817c7e7d38cdbf584288b673c206bc229:84664172218425329603094437659625733976328636784314046297237490781262837187770:BUY",
+    "0xeba1f7414e417d18d1fd7166081a6a9682f2c73829388d1e5e27e2c38a48f449:731352209060943409937293129516629554131249180076012900101990847601719640065:BUY"
   ],
   "positions": {
     "1059479438603677077894230125683543887045583014377858360844577619011824520704": {
@@ -5311,7 +5311,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.235,
+      "lastPrice": 0.255,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5356,7 +5356,7 @@
       "cost": 21.18,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797940631955,
-      "lastPrice": 0.55,
+      "lastPrice": 0.555,
       "game": "core-pce-mom-november-2026",
       "crypto": false,
       "question": "core-pce-mom-november-2026"
@@ -5371,7 +5371,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.9905,
+      "lastPrice": 0.9895,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5386,7 +5386,7 @@
       "cost": 9.87,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797946928783,
-      "lastPrice": 0.49,
+      "lastPrice": 0.615,
       "game": "cbb-merc-tentch-2026-12-22",
       "crypto": false,
       "question": "cbb-merc-tentch-2026-12-22:spreads"
@@ -5476,7 +5476,7 @@
       "cost": 15.66,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797980549847,
-      "lastPrice": 0.635,
+      "lastPrice": 0.65,
       "game": "cbb-lasal-byu-2026-12-22",
       "crypto": false,
       "question": "cbb-lasal-byu-2026-12-22:spreads"
@@ -5491,7 +5491,7 @@
       "cost": 15,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1797981298262,
-      "lastPrice": 0.26,
+      "lastPrice": 0.2,
       "game": "nba-tor-was-2026-12-22",
       "crypto": false,
       "question": "nba-tor-was-2026-12-22:moneyline",
@@ -5563,7 +5563,7 @@
       "cost": 14.56,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1797989505159,
-      "lastPrice": 0.23,
+      "lastPrice": 0.22,
       "game": "cfb-arzst-wash-2026-12-22",
       "crypto": false,
       "question": "cfb-arzst-wash-2026-12-22:moneyline",
@@ -5572,6 +5572,6 @@
       "fees": 0.23
     }
   },
-  "updatedAt": 1797992682177,
+  "updatedAt": 1797992741165,
   "startedAt": 1797715349284
 }
