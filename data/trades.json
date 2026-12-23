@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa60e81f2c022a7d7ae6018ea8d4103200866fee523f5c9736597f31c6f017ff3:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797984915222,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa60e81f2c022a7d7ae6018ea8d4103200866fee523f5c9736597f31c6f017ff3",
-    "reason": "not enough cash ($0.71) for $5"
-  },
-  {
     "id": "0xb7688d2d245e6f858bfcd477925f7ccebb613d241efd6c1442389e55c279c9a4:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797984915227,
     "status": "SKIPPED",
@@ -10219,6 +10201,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x84543120c82d71b901dfe1014d056a42f2824ba29783ca3ce385d78a3def91fa",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xca2f62fb45ac118466812b194022f952ea722da999e55eac266c331257d83530:635361590891368960987078355032449521806036594271115535074508526893565739008:SELL",
+    "time": 1797986945865,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
+    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
+    "title": "Bitcoin Up or Down - December 22, 7:45PM-7:50PM ET",
+    "slug": "btc-updown-5m-1797986700",
+    "outcome": "Up",
+    "asset": "635361590891368960987078355032449521806036594271115535074508526893565739008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xca2f62fb45ac118466812b194022f952ea722da999e55eac266c331257d83530",
     "reason": "no matching position to sell"
   }
 ]
