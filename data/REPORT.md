@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 02:37:08 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 02:38:10 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $210.71 | **$45.71** | $14.73 | $132.66 | 23 | 39 / 33 / 9 |
+| $213.79 | **$48.79** | $14.73 | $132.66 | 23 | 39 / 33 / 9 |
 
 ## Open bets
 
@@ -24,11 +24,11 @@ _Updated Wed, 23 Dec 2026 02:37:08 GMT · paper money only_
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $0.03 | Sassy-Bucket |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.48 | xtxpleasecallme |
-| Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $5.24 | xtxpleasecallme |
+| Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $8.15 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.25 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $0.01 | xtxpleasecallme |
-| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $14.74 | 0xa2cced8b |
+| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $14.90 | 0xa2cced8b |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.02 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $0.00 | xtxpleasecallme |
