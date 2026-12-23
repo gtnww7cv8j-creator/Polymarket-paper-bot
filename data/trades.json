@@ -5264,24 +5264,6 @@
     "reason": "trader paid 0.52 · trader bet $50 vs usual $8 (6.0x) · Polymarket US asc-cbb-ohio-robms-2026-12-23-neg-5pt5 · fee $0.22"
   },
   {
-    "id": "0x9f1b8efc1fcada4e5a99b020ba379d252f97f3b522f34b6066cd0308f618e35b:881021887360990332828584808309750122900634283762889191320940584189502160896:SELL",
-    "time": 1798010485736,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 22, 8:40PM-8:45PM ET",
-    "slug": "btc-updown-5m-1797990000",
-    "outcome": "Up",
-    "asset": "881021887360990332828584808309750122900634283762889191320940584189502160896",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9f1b8efc1fcada4e5a99b020ba379d252f97f3b522f34b6066cd0308f618e35b",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xe28dd12a1e1e4bdf1c18d88d4ce3697425affac4beeaede15da25c76059c0e34:881021887360990332828584808309750122900634283762889191320940584189502160897:SELL",
     "time": 1798010485740,
     "status": "SKIPPED",
@@ -10715,5 +10697,23 @@
     "pnl": null,
     "sourceTx": "0x19387f1387bd7f818ee107c21f2d46e2e72bcae36c1d42260e07e97be3d0bee8",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0xdab9eb4f404e5eadcb48223a79f7ab12010ca2ddeeb36fe9c5df2248fa0d71a1:1273959773617413277969430681982898935955365985834161703703286366328837899264:BUY",
+    "time": 1798014912688,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Austin be between 28°F and 29°F on December 25?",
+    "slug": "lowest-temperature-in-austin-on-december-25-2026-28f-29f",
+    "outcome": "Yes",
+    "asset": "1273959773617413277969430681982898935955365985834161703703286366328837899264",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdab9eb4f404e5eadcb48223a79f7ab12010ca2ddeeb36fe9c5df2248fa0d71a1",
+    "reason": "settles 2026-12-25, more than 2 days out"
   }
 ]
