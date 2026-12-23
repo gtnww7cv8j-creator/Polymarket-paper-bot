@@ -151,7 +151,7 @@
     "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4": 1797976073,
     "0x4bff30af91642dc7d2b19a8664378fe55c45fc26": 1797984344,
     "0x492442eab586f242b53bda933fd5de859c8a3782": 1797978800,
-    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797986173,
+    "0xad5353afe30c2da57709e2704ef3ccdcf67eef24": 1797986233,
     "0x45185b026c729f2caf1b01f6230db5d22e81db24": 1797986059,
     "0xb320a88b354b77e5d6e26580b82105c976141acb": 1797216379,
     "0xeaab5847277e54bac3b3c63d4306f08208fdb786": 1797550189,
@@ -160,7 +160,7 @@
     "0xb14d2301f9efb07805f82c7348c1f38721395b38": 1797649371,
     "0x3798bde457978af9aaf95a52de99853fafef9fb1": 1797900468,
     "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5": 1797986132,
-    "0x976dcfd80d80e2e8359af7d01cc9250867af8b63": 1797986021,
+    "0x976dcfd80d80e2e8359af7d01cc9250867af8b63": 1797986225,
     "0xda4ef96fbd1fccbd0d1f6b658011a3e6ff1d01e2": 1797955263,
     "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b": 1797985277,
     "0xe6771c80481938a411b4abffa213aa7b078630e3": 1797984745,
@@ -194,11 +194,6 @@
     "0xdf402a8b969d94a4cbb488094095b88f5f03c48b": 1797986113
   },
   "seenTx": [
-    "0x5266d031faba30a2807ab61d34f3e2274da4fa7fb872f3bfb7673ce80bc314fa:955348278060210464647298392377653122994498740685134472855239014145855587329:BUY",
-    "0xc018df7228700a8c046fa8f4b51669339306210648624855da96745808d8d97f:761221324627822221280631621781294430476197455918233884918796146507453038593:SELL",
-    "0xf9f3e5f3a86a4dad55cdcdcff4a867f3cfaedcbfcb43ea966eb96051e36e8ffa:761221324627822221280631621781294430476197455918233884918796146507453038593:SELL",
-    "0x95c9058836c688eea646a3d359f6bee48cb2ff559547dfc7dfae1b2b3d1c3bce:761221324627822221280631621781294430476197455918233884918796146507453038592:SELL",
-    "0x2dbd3043ebe6794a03f4e6eef40e1d890ced3a2bc7c588673b5d827a77f7c992:761221324627822221280631621781294430476197455918233884918796146507453038592:SELL",
     "0x3ca2def8c7393d1c5f99b592f5bfd4c309a86804e51bdffe38b8a1dfa7b170e9:761221324627822221280631621781294430476197455918233884918796146507453038592:SELL",
     "0x7d55b4455cc03e723861a33e3a3719d15bffd8a4837c6c53206e5c4cc5923665:761221324627822221280631621781294430476197455918233884918796146507453038592:SELL",
     "0xb26214bcd2ddc1a7e8793b49c1bf5061d3836abf1e994b4d0cf3cb33648be5ba:761221324627822221280631621781294430476197455918233884918796146507453038592:SELL",
@@ -5193,7 +5188,12 @@
     "0xf0baa949a2e95edb0fd88285dcd477d8dfd89d3154cec1af01b38e9f6c5cf816:900398280181214819263045763145958192490045899887025178582191630305346977793:SELL",
     "0xe6f6d18aeb3157fcbdd11aa4a380df2f3b52f323bdfa1840012f1dfa4b53da5e:900398280181214819263045763145958192490045899887025178582191630305346977793:SELL",
     "0x5a7ceea733ab2e44b486a4161ed6366e69baf24384e0e2cd3fee090a089d8eae:877789136034623743069216847618259811787573109495737269768738689769745154049:SELL",
-    "0x46566db31f1b7edc172c8e0a1e668065b54a2a143cc2e8dcbaed61acc56b0865:875922597609586917599371958823320159913734659994548452575937977657589760000:SELL"
+    "0x46566db31f1b7edc172c8e0a1e668065b54a2a143cc2e8dcbaed61acc56b0865:875922597609586917599371958823320159913734659994548452575937977657589760000:SELL",
+    "0x720399abc9eb61e97a5e56d2ed6f0462f49a004a715f0ae93c9bf70483d0ae3e:58296451668628564533853010310044788514636764928742095562241027549043668121368:BUY",
+    "0x78e29380e50a0510344c2a8b8218f8d9c470b787d108c812765a0a47df53ae33:875922597609586917599371958823320159913734659994548452575937977657589760001:SELL",
+    "0x9f314efe01254d18bc46cf4fb620bae65a941e3e08ad805566ff912c544dd08b:875922597609586917599371958823320159913734659994548452575937977657589760001:SELL",
+    "0x0593a5d0fa8ac52b0d4157b54e1de3e66ca47090745ebba965d33a90cd0eaec3:875922597609586917599371958823320159913734659994548452575937977657589760001:SELL",
+    "0xb193238fca41ee71a81230517e8977132179fc2187fcc742a93c6503e2fcda73:875922597609586917599371958823320159913734659994548452575937977657589760001:SELL"
   ],
   "positions": {
     "1059479438603677077894230125683543887045583014377858360844577619011824520704": {
@@ -5221,7 +5221,7 @@
       "cost": 3.07,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797818524246,
-      "lastPrice": 0.235,
+      "lastPrice": 0.185,
       "game": "cfb-toledo-gas-2026-12-22",
       "crypto": false,
       "question": "cfb-toledo-gas-2026-12-22:spreads"
@@ -5296,7 +5296,7 @@
       "cost": 12.82,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797931189941,
-      "lastPrice": 0.63,
+      "lastPrice": 0.64,
       "game": "highest-temperature-in-istanbul-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-istanbul-on-december-23-2026"
@@ -5311,7 +5311,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.12,
+      "lastPrice": 0.105,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5341,7 +5341,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797934196013,
-      "lastPrice": 0.5,
+      "lastPrice": 0.065,
       "game": "cbb-oak-mst-2026-12-22",
       "crypto": false,
       "question": "cbb-oak-mst-2026-12-22:spreads"
@@ -5371,7 +5371,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.9745,
+      "lastPrice": 0.9905,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5386,7 +5386,7 @@
       "cost": 9.87,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797946928783,
-      "lastPrice": 0.325,
+      "lastPrice": 0.4,
       "game": "cbb-merc-tentch-2026-12-22",
       "crypto": false,
       "question": "cbb-merc-tentch-2026-12-22:spreads"
@@ -5416,7 +5416,7 @@
       "cost": 15.58,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797953448574,
-      "lastPrice": 0.255,
+      "lastPrice": 0.205,
       "game": "cbb-norfst-drexel-2026-12-22",
       "crypto": false,
       "question": "cbb-norfst-drexel-2026-12-22:spreads"
@@ -5446,7 +5446,7 @@
       "cost": 12.4144,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1797975043687,
-      "lastPrice": 0.295,
+      "lastPrice": 0.315,
       "game": "cfb-toledo-gas-2026-12-22",
       "crypto": false,
       "question": "cfb-toledo-gas-2026-12-22:moneyline"
@@ -5461,7 +5461,7 @@
       "cost": 6.23,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797976563884,
-      "lastPrice": 0.37,
+      "lastPrice": 0.375,
       "game": "cbb-amercn-penn-2026-12-22",
       "crypto": false,
       "question": "cbb-amercn-penn-2026-12-22:totals"
@@ -5476,7 +5476,7 @@
       "cost": 10.31,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797979961862,
-      "lastPrice": 0.9475,
+      "lastPrice": 0.954,
       "game": "highest-temperature-in-wellington-on-december-24-2026",
       "crypto": false,
       "question": "highest-temperature-in-wellington-on-december-24-2026"
@@ -5506,7 +5506,7 @@
       "cost": 15,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1797981298262,
-      "lastPrice": 0.31,
+      "lastPrice": 0.32,
       "game": "nba-tor-was-2026-12-22",
       "crypto": false,
       "question": "nba-tor-was-2026-12-22:moneyline",
@@ -5542,7 +5542,7 @@
       "cost": 5,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797983252888,
-      "lastPrice": 0.25,
+      "lastPrice": 0.17,
       "game": "cbb-elon-radf-2026-12-22",
       "crypto": false,
       "question": "cbb-elon-radf-2026-12-22:totals",
@@ -5551,6 +5551,6 @@
       "fees": 0.05
     }
   },
-  "updatedAt": 1797986186328,
+  "updatedAt": 1797986262390,
   "startedAt": 1797715349284
 }
