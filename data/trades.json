@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x8482b2f5aa60fbd6fec8fa21bdd19d324887ef6913095ad33c6e2c4b13a9a29b:1295775610768099124709400384850027384949152467236321509469371782003569983744:BUY",
-    "time": 1798053077440,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 5-9 SpaceX Starship launches successfully reach Space in 2027?",
-    "slug": "will-5-9-spacex-starship-launches-successfully-reach-space-in-2027",
-    "outcome": "Yes",
-    "asset": "1295775610768099124709400384850027384949152467236321509469371782003569983744",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8482b2f5aa60fbd6fec8fa21bdd19d324887ef6913095ad33c6e2c4b13a9a29b",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x5b11dc1c92b9c6398c116cd14e11c7aa34f2307204e678e1d3f278f75d8e1032:803631037785519944885020066018716991490814546120113172488713892687880650752:SELL",
     "time": 1798053078580,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x86af88db9246adffbbd5ff096e66a956221bd9673daf90912277159caab53774",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3b8abb172bed11d6fb6241f928317f52dfc86f8db0b267af7cfe7f7cd7c84ed8:2218200058451425797420751740423937753586062660731875865052433825867698811905:BUY",
+    "time": 1798057048491,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-52",
+    "outcome": "No",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698811905",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3b8abb172bed11d6fb6241f928317f52dfc86f8db0b267af7cfe7f7cd7c84ed8",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
