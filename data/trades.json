@@ -4895,24 +4895,6 @@
     "reason": "trader paid 0.24 · trader bet $1407 vs usual $483 (2.9x) · Polymarket US aec-cfb-arzst-wash-2026-12-22 · fee $0.23"
   },
   {
-    "id": "0x377ce10c42e6c0f9d2fcdb6503e54e3c2b1c39fd4ba2dec6bffa662f1b150091:68017119695232920553210210331366023193315516170675718640552308224702990597857:BUY",
-    "time": 1797992023216,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait reach 35+ by December 31?",
-    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-reach-35-by-december-31",
-    "outcome": "Yes",
-    "asset": "68017119695232920553210210331366023193315516170675718640552308224702990597857",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x377ce10c42e6c0f9d2fcdb6503e54e3c2b1c39fd4ba2dec6bffa662f1b150091",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8e02c0f585a90a229be4fd6c3911db6be350908f6c9c51d759cc626b91a08f70:68017119695232920553210210331366023193315516170675718640552308224702990597857:BUY",
     "time": 1797992023222,
     "status": "SKIPPED",
@@ -10397,5 +10379,23 @@
     "pnl": null,
     "sourceTx": "0x41fbbddf39aeb6141a5b199abaf1277bed499da539800e9170b8e8739a5dbf0a",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0xc1c518f59bd5110ff6e99c69912fdaf77bdd0ba8dc62c46ba423ca77b31523d4:663094924839797153654363357775561765625074323219966592597761603860619591681:BUY",
+    "time": 1797996360621,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump veto the chip export bill?",
+    "slug": "will-trump-veto-the-chip-export-bill",
+    "outcome": "No",
+    "asset": "663094924839797153654363357775561765625074323219966592597761603860619591681",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1c518f59bd5110ff6e99c69912fdaf77bdd0ba8dc62c46ba423ca77b31523d4",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
