@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x46e53196606b350b6aa86158cc3feec104c2350477538a78ba8fbb1bc3b8e2f4:3021088379763823357906812356897280942726264762862629214891134985429820968308:BUY",
-    "time": 1798041967265,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Cleveland Browns win the 2026 AFC North?",
-    "slug": "will-cleveland-browns-win-the-2026-afc-north",
-    "outcome": "No",
-    "asset": "3021088379763823357906812356897280942726264762862629214891134985429820968308",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x46e53196606b350b6aa86158cc3feec104c2350477538a78ba8fbb1bc3b8e2f4",
-    "reason": "settles 2027-01-18, more than 2 days out"
-  },
-  {
     "id": "0x018c1dc75a51b3c8efbdd1dfbf1df5cd66b2154904b9f785b2e1749e061f35da:108188463271673212223052446442741752601267727194747781282982830334469837383998:BUY",
     "time": 1798042014578,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x5cdb808e82efa91dfe7118dcf4f80001820a1f9fb4dd46d6d7320949480e4017",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd56a2504046e42506ea728b4f29ef56f969723a08b78e9c02a2084fdc50fc5d3:84345849625536569283314121060018141204693686663956250324368465614019615929112:BUY",
+    "time": 1798045791610,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brock Bowers have 9.5+ receiving touchdowns in the 2026-27 NFL regular season?",
+    "slug": "brock-bowers-9pt5-receiving-touchdowns-2026-27",
+    "outcome": "No",
+    "asset": "84345849625536569283314121060018141204693686663956250324368465614019615929112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd56a2504046e42506ea728b4f29ef56f969723a08b78e9c02a2084fdc50fc5d3",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
