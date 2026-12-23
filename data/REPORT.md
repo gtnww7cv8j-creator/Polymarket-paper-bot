@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 09:32:29 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 09:33:31 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $221.14 | **$56.14** | $13.14 | $64.20 | 11 | 44 / 45 / 9 |
+| $221.80 | **$56.80** | $13.14 | $64.20 | 11 | 44 / 45 / 9 |
 
 ## Open bets
 
@@ -17,9 +17,9 @@ _Updated Wed, 23 Dec 2026 09:32:29 GMT · paper money only_
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.09 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $10.42 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $11.05 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.44 | xtxpleasecallme |
-| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.85 | xtxpleasecallme |
+| Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.88 | xtxpleasecallme |
 | Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $2.17 | xtxpleasecallme |
 
 ## Latest trades
