@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xa776943dafe477234be06d0670f31702acc23b58c94827715bdacd7ff9374f45:1182280720461920584911599659993390667895405366969975253630951426761227764736:BUY",
-    "time": 1797986063249,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Pete Hegseth be the next to leave the Trump Cabinet before 2029?",
-    "slug": "will-pete-hegseth-be-the-next-to-leave-the-trump-cabinet-before-2029-20261207",
-    "outcome": "Yes",
-    "asset": "1182280720461920584911599659993390667895405366969975253630951426761227764736",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa776943dafe477234be06d0670f31702acc23b58c94827715bdacd7ff9374f45",
-    "reason": "settles 2029-01-01, more than 2 days out"
-  },
-  {
     "id": "0xfa4bc586f59ab4781f9228439ff8fb136d9f126ae04563e79f53f930b4134eb6:554888408622629806303415639872465201079594407922599737045563406622828527617:BUY",
     "time": 1797986063286,
     "status": "SKIPPED",
@@ -10293,5 +10275,23 @@
     "pnl": null,
     "sourceTx": "0x505b4987c0af3ffbb09aec268e0c2d28d0ccf848304300df013a302f133aa1d0",
     "reason": "too small: would be $0.32, minimum is $5"
+  },
+  {
+    "id": "0x6b9b3a53689f87d67910b4be8edfbd24140fd8514391e9bd06f920943261b0f3:457491021378975099218574088688453393470653818468731021326052573389948715008:BUY",
+    "time": 1797990009708,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Arizona State vs. Washington",
+    "slug": "cfb-arzst-wash-2026-12-22",
+    "outcome": "Arizona State",
+    "asset": "457491021378975099218574088688453393470653818468731021326052573389948715008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b9b3a53689f87d67910b4be8edfbd24140fd8514391e9bd06f920943261b0f3",
+    "reason": "not enough cash ($5.39) for $8.07"
   }
 ]
