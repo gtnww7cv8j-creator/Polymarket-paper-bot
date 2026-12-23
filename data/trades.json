@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x22271c05c418bc0780c0a4865ec5de4160848ce955b4236f0cfdbd08e29cb368:1123621014865155575962698643751014141688751622429588472850392457273810092288:BUY",
-    "time": 1797998792381,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will NVIDIA be the largest company by market cap end of 2027?",
-    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2027",
-    "outcome": "Yes",
-    "asset": "1123621014865155575962698643751014141688751622429588472850392457273810092288",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x22271c05c418bc0780c0a4865ec5de4160848ce955b4236f0cfdbd08e29cb368",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x28cf633691c1500112f573de625f05f7d4f3b34a5ca762c7aa4f0967eda969a7:808078441301643385684106411444128168990417074010476087251529822232001904640:SELL",
     "time": 1797998793315,
     "status": "SKIPPED",
@@ -10554,5 +10536,23 @@
     "pnl": null,
     "sourceTx": "0x4f26db560191b4ea3494ff551811d7b16bb9ae39a9b64a6e606b9e038b3636a9",
     "reason": "settles 2027-04-07, more than 2 days out"
+  },
+  {
+    "id": "0x6e1eb9dc0d7c1ec67a52b67fc26d4bb3eea3da80e1c81492cbb800888c3e06a5:1280760823115521844400791805427572801639512590278722806547817372008761525504:BUY",
+    "time": 1798005760269,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Panama City be 34°C on December 24?",
+    "slug": "highest-temperature-in-panama-city-on-december-24-2026-34c",
+    "outcome": "Yes",
+    "asset": "1280760823115521844400791805427572801639512590278722806547817372008761525504",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6e1eb9dc0d7c1ec67a52b67fc26d4bb3eea3da80e1c81492cbb800888c3e06a5",
+    "reason": "too small: would be $3.25, minimum is $5"
   }
 ]
