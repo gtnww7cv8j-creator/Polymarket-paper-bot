@@ -4982,24 +4982,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x45489ccdd46b91807ba42a9ef277b7d537ef42f06c30055189942d18f086924f:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
-    "time": 1797995795156,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Spread: Buccaneers (-2.5)",
-    "slug": "nfl-tb-atl-2026-12-27-spread-away-2pt5",
-    "outcome": "Buccaneers",
-    "asset": "595925986854881267792441237096270519702995483233531444844005277643629920256",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x45489ccdd46b91807ba42a9ef277b7d537ef42f06c30055189942d18f086924f",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xb1917e2795aedea0eb66293d01bf92e69d2a46a360ac273c5d0d7051147dee49:542405153318982769551989664473785300449790822056624408677962739986955501569:SELL",
     "time": 1797995872934,
     "status": "SKIPPED",
@@ -10520,5 +10502,23 @@
     "pnl": null,
     "sourceTx": "0x9c907636947730076ebe62391bcdac559c639d8a2d4c6e171156992ef08a3fcf",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x136c0fe7c3a1ae372e62a537e2e6c63102dce60760050fa666321d37bd99c813:112176004670913079984404842379232659886672512991851012080345684404243223909080:BUY",
+    "time": 1798002674936,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 11000 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-11000-measles-cases-in-the-uptspt-in-2026",
+    "outcome": "No",
+    "asset": "112176004670913079984404842379232659886672512991851012080345684404243223909080",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x136c0fe7c3a1ae372e62a537e2e6c63102dce60760050fa666321d37bd99c813",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
