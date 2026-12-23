@@ -5353,24 +5353,6 @@
     "reason": "trader paid 0.6100000102 · trader bet $12 vs usual $5 (2.3x) · Polymarket US astatc-dota2-tsa-lge-2026-12-23-game2 · fee $0.10"
   },
   {
-    "id": "0xc714c4012d2ee22c94b6359fa55cf7b92102e6b971ed7f7d15ea6b9b28046e79:710866272541414939569596608246142191109809502667799884486379894521676693504:SELL",
-    "time": 1798020201998,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 23, 5:00AM-5:05AM ET",
-    "slug": "btc-updown-5m-1798020000",
-    "outcome": "Up",
-    "asset": "710866272541414939569596608246142191109809502667799884486379894521676693504",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc714c4012d2ee22c94b6359fa55cf7b92102e6b971ed7f7d15ea6b9b28046e79",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xd782f2ea1af6c4f826ef2b4fd5c849f4b5eb4f6b95e539a22f144821ad7c3cb1:710866272541414939569596608246142191109809502667799884486379894521676693504:SELL",
     "time": 1798020202004,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0x833fc1cd50fdae1a16ebd0af45cee7574f1abf4f727550f5eca4d30fc99c2708",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb96e574a8da593333c13d7a886072ea9488c11c17048ec5738453fcc71a78fa4:1076732183444726187824782513556870255213533290287833996328017826914200716288:BUY",
+    "time": 1798024364924,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Panama City be 33°C on December 23?",
+    "slug": "highest-temperature-in-panama-city-on-december-23-2026-33c",
+    "outcome": "Yes",
+    "asset": "1076732183444726187824782513556870255213533290287833996328017826914200716288",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb96e574a8da593333c13d7a886072ea9488c11c17048ec5738453fcc71a78fa4",
+    "reason": "not enough cash ($1.72) for $5.21"
   }
 ]
