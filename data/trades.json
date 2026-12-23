@@ -1980,5 +1980,41 @@
     "pnl": null,
     "sourceTx": "0xcd19c8d544b69faec750878f82c11ccf3d6a52349d8fa010aec29de4862d647a",
     "reason": "settles 2027-03-31, more than 2 days out"
+  },
+  {
+    "id": "0x1218d70f6bead3d6d086d0ef298be4f4014db9fdfd2529af84bceb551d614e60:50294214773431709697329275339135022306838330158033469589369493081253795855141:BUY",
+    "time": 1798027428378,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Sheikh Hasina return to Bangladesh by March 31, 2027?",
+    "slug": "will-sheikh-hasina-return-to-bangladesh-by-march-31",
+    "outcome": "No",
+    "asset": "50294214773431709697329275339135022306838330158033469589369493081253795855141",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1218d70f6bead3d6d086d0ef298be4f4014db9fdfd2529af84bceb551d614e60",
+    "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xcd72bbc1342d96acaed4e9eb21075839dce73c84d1ee3777ea08c48a452a0ec7:30364070032392774771135253915595435183358808357301643423458396806979630599750:BUY",
+    "time": 1798027428396,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Club Kid\" be nominated for Best Original Screenplay at the 99th Academy Awards?",
+    "slug": "will-club-kid-be-nominated-for-best-original-screenplay-at-the-99th-academy-awards-20261013180153422",
+    "outcome": "Yes",
+    "asset": "30364070032392774771135253915595435183358808357301643423458396806979630599750",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcd72bbc1342d96acaed4e9eb21075839dce73c84d1ee3777ea08c48a452a0ec7",
+    "reason": "settles 2027-03-15, more than 2 days out"
   }
 ]
