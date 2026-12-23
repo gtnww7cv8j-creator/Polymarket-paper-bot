@@ -4386,7 +4386,7 @@
       "cost": 16.4455,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798026084464,
-      "lastPrice": 0.5225,
+      "lastPrice": 0.5352,
       "game": "cfb-utsa-airf-2026-12-23",
       "crypto": false,
       "question": "cfb-utsa-airf-2026-12-23:spreads",
@@ -4404,7 +4404,7 @@
       "cost": 8.1192,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798028246087,
-      "lastPrice": 0.47,
+      "lastPrice": 0.4736,
       "game": "nba-tor-mem-2026-12-23",
       "crypto": false,
       "question": "nba-tor-mem-2026-12-23:totals",
@@ -4449,6 +4449,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798065389457,
+  "updatedAt": 1798065463803,
   "startedAt": 1798025360029
 }
