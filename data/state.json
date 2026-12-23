@@ -5251,7 +5251,7 @@
       "cost": 5.22,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797910981127,
-      "lastPrice": 0.77,
+      "lastPrice": 0.755,
       "game": "highest-temperature-in-seattle-on-december-23-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-23-2026"
@@ -5266,7 +5266,7 @@
       "cost": 17.36,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797920321296,
-      "lastPrice": 0.405,
+      "lastPrice": 0.4,
       "game": "nba-dal-gsw-2026-12-22",
       "crypto": false,
       "question": "nba-dal-gsw-2026-12-22:totals"
@@ -5296,7 +5296,7 @@
       "cost": 9.52,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797933385753,
-      "lastPrice": 0.52,
+      "lastPrice": 0.515,
       "game": "highest-temperature-in-seattle-on-december-22-2026",
       "crypto": false,
       "question": "highest-temperature-in-seattle-on-december-22-2026"
@@ -5341,7 +5341,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.9855,
+      "lastPrice": 0.9865,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5386,7 +5386,7 @@
       "cost": 15.66,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797980549847,
-      "lastPrice": 0.934,
+      "lastPrice": 0.9345,
       "game": "cbb-lasal-byu-2026-12-22",
       "crypto": false,
       "question": "cbb-lasal-byu-2026-12-22:spreads"
@@ -5446,6 +5446,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1797997986661,
+  "updatedAt": 1797998023708,
   "startedAt": 1797715349284
 }
