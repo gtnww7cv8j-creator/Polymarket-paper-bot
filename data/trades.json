@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0x2509b45616eda4651b1740c543ecb282620699cfeeba7065ba2d690dc67dd408:825789300283194674651833288542506546907634492572922648123681340142081015809:BUY",
-    "time": 1798050768860,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Zalgiris Kaunas vs. Valencia",
-    "slug": "euroleague-kaunas-valencia-2026-12-23",
-    "outcome": "Valencia",
-    "asset": "825789300283194674651833288542506546907634492572922648123681340142081015809",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2509b45616eda4651b1740c543ecb282620699cfeeba7065ba2d690dc67dd408",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x08409e8d341c95216722bd675ebab975c1f092d4e1671177289a9f16e301231f:825789300283194674651833288542506546907634492572922648123681340142081015809:BUY",
     "time": 1798050768864,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x82483b598b8e27bfecb1855f03f559165c2f3cf917e3cd9fdbd88bfb4a343567",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6622a106f33070547e37bce7e60ee5a8a3ae1c4ecfd6a0fb0619b091da806f4a:86788671201294155029927909602120432839058525676769472829069179947055071173159:BUY",
+    "time": 1798053903619,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Natacha Polony be on the ballot for the 2027 French presidential election?",
+    "slug": "will-natacha-polony-be-on-the-ballot-for-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "86788671201294155029927909602120432839058525676769472829069179947055071173159",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6622a106f33070547e37bce7e60ee5a8a3ae1c4ecfd6a0fb0619b091da806f4a",
+    "reason": "settles 2027-04-18, more than 2 days out"
   }
 ]
