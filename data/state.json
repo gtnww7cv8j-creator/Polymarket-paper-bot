@@ -5312,7 +5312,7 @@
       "cost": 25,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1797941354940,
-      "lastPrice": 0.971,
+      "lastPrice": 0.97,
       "game": "russia-x-ukraine-major-prisoner-exchange-by-20261216",
       "crypto": false,
       "question": "russia-x-ukraine-major-prisoner-exchange-by-20261216"
@@ -5405,6 +5405,6 @@
       "fees": 0.44
     }
   },
-  "updatedAt": 1798011958088,
+  "updatedAt": 1798012027362,
   "startedAt": 1797715349284
 }
