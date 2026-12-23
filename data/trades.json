@@ -281,24 +281,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xdf9872b39519eb8cea24f049061bf10f1f46126e71b8d039d85987b6195bd3ab:807216180008682179524109123210545000710742518598021359617830783739139981312:SELL",
-    "time": 1798064782699,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 23, 5:25PM-5:30PM ET",
-    "slug": "btc-updown-5m-1798064700",
-    "outcome": "Up",
-    "asset": "807216180008682179524109123210545000710742518598021359617830783739139981312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdf9872b39519eb8cea24f049061bf10f1f46126e71b8d039d85987b6195bd3ab",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x9f225224cbdb439d3c433264f1e15435cff987b4a0aade29529b5870d92191f7:36534518892106781642544231473472889903666799503777484880476311676731596586260:BUY",
     "time": 1798064827963,
     "status": "SKIPPED",
@@ -5774,5 +5756,23 @@
     "pnl": null,
     "sourceTx": "0x861b6c247108098f2731ae462097ac77c1ad0f70c2c96384307e725758bec833",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xa8ebc4cbec50083ede3184fc85a3f54516d38d26882656987a6a23d7aefea1d8:702164197432918137604741462975994318145012278832564103180081216180275118081:BUY",
+    "time": 1798070208406,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US nationalize AI compute by December 31, 2029?",
+    "slug": "will-the-us-nationalize-ai-compute-by-december-31-2029",
+    "outcome": "No",
+    "asset": "702164197432918137604741462975994318145012278832564103180081216180275118081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa8ebc4cbec50083ede3184fc85a3f54516d38d26882656987a6a23d7aefea1d8",
+    "reason": "settles 2030-01-01, more than 2 days out"
   }
 ]
