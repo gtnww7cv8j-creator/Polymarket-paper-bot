@@ -1870,7 +1870,7 @@
       "cost": 8.1192,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798028246087,
-      "lastPrice": 0.5048,
+      "lastPrice": 0.51,
       "game": "nba-tor-mem-2026-12-23",
       "crypto": false,
       "question": "nba-tor-mem-2026-12-23:totals",
@@ -1879,6 +1879,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1798035232081,
+  "updatedAt": 1798035296259,
   "startedAt": 1798025360029
 }
