@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 08:01:38 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 08:02:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $221.76 | **$56.76** | $1.09 | $76.96 | 14 | 43 / 43 / 9 |
+| $221.77 | **$56.77** | $1.09 | $76.96 | 14 | 43 / 43 / 9 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Wed, 23 Dec 2026 08:01:38 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Ohio Bobcats (-5.5) | Ohio Bobcats | $44.81 | $43.52 | xtxpleasecallme |
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $31.53 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.16 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.17 | xtxpleasecallme |
 | Spread: Air Force (-7.5) | Air Force | $22.60 | $21.98 | xtxpleasecallme |
 | Spread: Celtics (-8.5) | Celtics | $22.14 | $21.55 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
