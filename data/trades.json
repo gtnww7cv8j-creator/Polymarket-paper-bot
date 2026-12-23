@@ -245,24 +245,6 @@
     "reason": "trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11"
   },
   {
-    "id": "0x5212fbdbaf5b3b6261815ff580991f52263a5f019ee43c4117c23da692343ec6:896577573124012992357556834072589807061671497411488824730135808104894300160:BUY",
-    "time": 1798054639003,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. anti-cartel operation outside of the U.S. by January 31, 2027?",
-    "slug": "uptspt-anti-cartel-operation-outside-of-the-uptspt-by-january-31-2027-20261216",
-    "outcome": "Yes",
-    "asset": "896577573124012992357556834072589807061671497411488824730135808104894300160",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5212fbdbaf5b3b6261815ff580991f52263a5f019ee43c4117c23da692343ec6",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x2178a8c7ec691db755256ffda0abbdffa5af2a3381f9fdbf4442c1996c7b1e8c:99924985459174807912905088098188460537077509259191979212811700892664044360760:BUY",
     "time": 1798054639015,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x385f31f49a24535fe395454d6272625289e56adddbb1f0d91811135241bdf8a5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb8c396947840c815662a6c19e96600ac9734c0763d549e22135b32170548b4d7:97129876253539241416543061364669885045660069835554238432525697135276705920007:BUY",
+    "time": 1798058669495,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA resume China AI chip shipments by June 30, 2027?",
+    "slug": "nvidia-resumes-china-ai-chip-shipments-by-june-30-2027",
+    "outcome": "No",
+    "asset": "97129876253539241416543061364669885045660069835554238432525697135276705920007",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb8c396947840c815662a6c19e96600ac9734c0763d549e22135b32170548b4d7",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
