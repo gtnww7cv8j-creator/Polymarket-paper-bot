@@ -5067,24 +5067,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf58322c87dbe38a97ecce14e4e4fddc27767c2b36a0829675a0f289ecdbaedc5:22798612746267732392398646763144529662777077732331577849252250634039237125376:BUY",
-    "time": 1797998054182,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "European country agrees to give Ukraine security guarantee by December 31, 2027?",
-    "slug": "european-country-agrees-to-give-ukraine-security-guarantee-by-december-31-2027",
-    "outcome": "Yes",
-    "asset": "22798612746267732392398646763144529662777077732331577849252250634039237125376",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf58322c87dbe38a97ecce14e4e4fddc27767c2b36a0829675a0f289ecdbaedc5",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x0f632c945095d0652f4df97a7eb5220adb67e4abd4e585fb0263dcef89c5b011:697603165130015707126463833829621362068447861576579503714763377842099060737:SELL",
     "time": 1797998130586,
     "status": "SKIPPED",
@@ -10554,5 +10536,23 @@
     "pnl": null,
     "sourceTx": "0x1a9f1de527128c6aea8fa5f8e2d40a2a284d1b36af0e86420c5914c2e844a680",
     "reason": "settles 2026-12-25, more than 2 days out"
+  },
+  {
+    "id": "0x0b07d5af2f7866730e099237bed9dd3f0f2a47a16c8c48c1ac535c5186bf06f5:1043110203730798272445047717623937052257584196590951750092780934064311895041:BUY",
+    "time": 1798005019172,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Austin be between 28°F and 29°F on December 24?",
+    "slug": "lowest-temperature-in-austin-on-december-24-2026-28f-29f",
+    "outcome": "No",
+    "asset": "1043110203730798272445047717623937052257584196590951750092780934064311895041",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b07d5af2f7866730e099237bed9dd3f0f2a47a16c8c48c1ac535c5186bf06f5",
+    "reason": "too small: would be $1.58, minimum is $5"
   }
 ]
