@@ -1,20 +1,21 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 06:19:40 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 06:20:41 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $225.98 | **$60.98** | $90.64 | $76.96 | 11 | 43 / 43 / 9 |
+| $223.50 | **$58.50** | $68.04 | $76.96 | 12 | 43 / 43 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $32.17 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.14 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.16 | xtxpleasecallme |
+| Spread: Air Force (-7.5) | Air Force | $22.60 | $21.98 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.69 | xtxpleasecallme |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $11.47 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.49 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $12.04 | xtxpleasecallme |
@@ -26,6 +27,7 @@ _Updated Wed, 23 Dec 2026 06:19:40 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 06:20 | BUY | Spread: Air Force (-7.5) | Air Force | $22.60 |  | trader paid 0.55 · trader bet $50 vs usual $11 (4.7x) · Polymarket US asc-cfb-utsa-airf-2026-12-23-pos-7pt5 · fee $0.21 |
 | 12-23 06:19 | SETTLED | Mavericks vs. Warriors: O/U 231.5 | Over | $43.40 | $26.04 | market resolved: won |
 | 12-23 06:08 | SETTLED | Will the highest temperature in Panama City be 33°C on December 22? | No | $0.00 | -$6.41 | market resolved: lost |
 | 12-23 06:06 | SETTLED | Spread: BYU Cougars (-27.5) | BYU Cougars | $31.32 | $15.66 | market resolved: won |
@@ -65,4 +67,3 @@ _Updated Wed, 23 Dec 2026 06:19:40 GMT · paper money only_
 | 12-22 21:54 | SELL | Toledo vs. Georgia Southern | Toledo | $0.79 | -$0.02 | sold 6% (mirrors trader) |
 | 12-22 21:54 | SELL | Toledo vs. Georgia Southern | Toledo | $3.46 | -$0.09 | sold 21% (mirrors trader) |
 | 12-22 21:47 | SETTLED | Will the highest temperature in Istanbul be 14°C on December 22? | Yes | $0.00 | -$5.66 | market resolved: lost |
-| 12-22 21:46 | SELL | Toledo vs. Georgia Southern | Toledo | $2.15 | -$0.06 | sold 12% (mirrors trader) |
