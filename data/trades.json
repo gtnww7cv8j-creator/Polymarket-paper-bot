@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4e7415437085d08961c6c9659a8483f711fb5db83df4753f76154420542917d9:482050293636292837709066291858233974846914261054038046729997803865480626177:SELL",
-    "time": 1798040043770,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa40dbb631aaf979672519db81b6804c7dd76f3b3",
-    "traderName": "0x8A8C167B136D956ECdfE88272a4ceD256468Ea1d-1779887540058",
-    "title": "Bitcoin Up or Down - December 23, 10:30AM-10:35AM ET",
-    "slug": "btc-updown-5m-1798039800",
-    "outcome": "Down",
-    "asset": "482050293636292837709066291858233974846914261054038046729997803865480626177",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e7415437085d08961c6c9659a8483f711fb5db83df4753f76154420542917d9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe0bc18ccba72d1bd0df4ddf803be01d8a2b769729f11185a5da4e7992ae955b1:482050293636292837709066291858233974846914261054038046729997803865480626177:SELL",
     "time": 1798040044503,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x31cd9e69a24a30da1d1ea9cbec0926f5831e50b2614b4634b2f43cc5d877da6e",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x7c1212c175921739041013b04a0e2d5ca0d551de10c203511a5b3972a8a099c0:1303402656218343868204147403613490084742094574536156096892842745107882967040:BUY",
+    "time": 1798043849863,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Japan’s November 2026 unemployment rate be ≤2.3%?",
+    "slug": "will-japans-november-2026-unemployment-rate-be-2pt3",
+    "outcome": "Yes",
+    "asset": "1303402656218343868204147403613490084742094574536156096892842745107882967040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c1212c175921739041013b04a0e2d5ca0d551de10c203511a5b3972a8a099c0",
+    "reason": "too small: would be $2.75, minimum is $5"
   }
 ]
