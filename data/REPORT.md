@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 03:22:21 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 03:23:23 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $191.45 | **$26.45** | $33.80 | $97.25 | 20 | 40 / 36 / 9 |
+| $192.82 | **$27.82** | $33.80 | $97.25 | 20 | 40 / 36 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.65 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.66 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $0.02 | justwins |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $19.88 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $24.12 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $25.37 | xtxpleasecallme |
 | Arizona State vs. Washington | Arizona State | $14.56 | $2.09 | Sassy-Bucket |
-| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
+| Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $0.03 | Sassy-Bucket |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.49 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.48 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $0.01 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $3.31 | xtxpleasecallme |
 | San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $7.11 | Sassy-Bucket |
