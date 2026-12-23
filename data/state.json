@@ -4492,7 +4492,7 @@
       "cost": 16.4455,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798026084464,
-      "lastPrice": 0.7107,
+      "lastPrice": 0.7157,
       "game": "cfb-utsa-airf-2026-12-23",
       "crypto": false,
       "question": "cfb-utsa-airf-2026-12-23:spreads",
@@ -4555,6 +4555,6 @@
       "fees": 0.24
     }
   },
-  "updatedAt": 1798067002949,
+  "updatedAt": 1798067050047,
   "startedAt": 1798025360029
 }
