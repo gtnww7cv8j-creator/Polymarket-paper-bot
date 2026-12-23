@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 02:42:16 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 02:43:18 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $198.38 | **$33.38** | $7.39 | $132.66 | 24 | 39 / 33 / 9 |
+| $198.50 | **$33.50** | $7.39 | $132.66 | 24 | 39 / 33 / 9 |
 
 ## Open bets
 
@@ -12,11 +12,11 @@ _Updated Wed, 23 Dec 2026 02:42:16 GMT · paper money only_
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $0.02 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.65 | xtxpleasecallme |
-| Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $1.77 | 0xa2cced8b |
+| Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $0.79 | 0xa2cced8b |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.62 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.80 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $21.45 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $22.39 | xtxpleasecallme |
 | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.39 | xtxpleasecallme |
 | Raptors vs. Wizards | Raptors | $15.00 | $0.28 | surfandturf |
 | Arizona State vs. Washington | Arizona State | $14.56 | $9.85 | Sassy-Bucket |
@@ -29,7 +29,7 @@ _Updated Wed, 23 Dec 2026 02:42:16 GMT · paper money only_
 | San Jose Sharks vs. Seattle Kraken | Seattle Kraken | $7.34 | $7.11 | Sassy-Bucket |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
 | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $0.01 | xtxpleasecallme |
-| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $15.07 | 0xa2cced8b |
+| Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $15.23 | 0xa2cced8b |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $5.02 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.00 | xtxpleasecallme |
 | Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $0.00 | xtxpleasecallme |
