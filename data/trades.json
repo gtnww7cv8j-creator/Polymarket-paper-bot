@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x51778270e1d0ea62f187a96463e088e08d73593ac350d7261cc6eae351ff5fcc:820573831033428732204055432026292317240009775419797742176873934146957737984:BUY",
-    "time": 1798038263368,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Benjamin Netanyahu announced resignation or removal as Head of the Opposition by March 31, 2027?",
-    "slug": "benjamin-netanyahu-announced-resignation-or-removal-as-head-of-the-opposition-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "820573831033428732204055432026292317240009775419797742176873934146957737984",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x51778270e1d0ea62f187a96463e088e08d73593ac350d7261cc6eae351ff5fcc",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x5ce88cbcd7eef6c6b660bdca7634b13e21582f9aede571979421c281b8f57d22:993048256468502789566536328556105337956403129326650621374913621156555654145:BUY",
     "time": 1798038311033,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x303a22be80f4ccdb3284ffc23a1476922d9c91c54efef11177d80b9bdc5365bd",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x1d9664064e734a30dcce6abcd19856a792471000578298d9b080e1cf0eea0a46:727337184497536076897646256967654536314802127224893293527429152940000018433:BUY",
+    "time": 1798042730598,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+    "slug": "russia-x-ukraine-prisoner-exchange-by-december-31-2026-20261216",
+    "outcome": "No",
+    "asset": "727337184497536076897646256967654536314802127224893293527429152940000018433",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1d9664064e734a30dcce6abcd19856a792471000578298d9b080e1cf0eea0a46",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
