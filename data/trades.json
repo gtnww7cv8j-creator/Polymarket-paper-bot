@@ -5334,24 +5334,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x81b8481fb422ddda05988099f809713fc5a5ab1d3abfd730f2513604a6909918:800181173022101510568912410248274569585441727775263960702381216416579715073:SELL",
-    "time": 1798018468860,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
-    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
-    "title": "Bitcoin Up or Down - December 23, 4:30AM-4:35AM ET",
-    "slug": "btc-updown-5m-1798018200",
-    "outcome": "Down",
-    "asset": "800181173022101510568912410248274569585441727775263960702381216416579715073",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x81b8481fb422ddda05988099f809713fc5a5ab1d3abfd730f2513604a6909918",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x77f3847251c237abdfb67660022011783d0e2ce48c7eeec22305f94b936610c0:108394066946015525703264256561640121975756834719382438101019543923786242815328:BUY",
     "time": 1798018501586,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0xec6cde4ea5e0544db0e8b092bd6785c729a93ae0ff8167f44cd03342aa119374",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe753ae981f2a3a719c18f6a8b40f8a21bf8008343a27f43af8067d36c738102c:1027426998759950753893163489222528022778560206638128488000316169196109039617:BUY",
+    "time": 1798022214525,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "840-859 votes for Ilse Aigner for President of Germany?",
+    "slug": "840-859-votes-for-ilse-aigner-for-president-of-germany",
+    "outcome": "No",
+    "asset": "1027426998759950753893163489222528022778560206638128488000316169196109039617",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe753ae981f2a3a719c18f6a8b40f8a21bf8008343a27f43af8067d36c738102c",
+    "reason": "settles 2027-01-31, more than 2 days out"
   }
 ]
