@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe5e357064008f7d6086a19b73270401abf3704b625bced8e3c974e53248f13db:1303402656218343868204147403613490084742094574536156096892842745107882967040:BUY",
-    "time": 1798036639557,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Japan’s November 2026 unemployment rate be ≤2.3%?",
-    "slug": "will-japans-november-2026-unemployment-rate-be-2pt3",
-    "outcome": "Yes",
-    "asset": "1303402656218343868204147403613490084742094574536156096892842745107882967040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe5e357064008f7d6086a19b73270401abf3704b625bced8e3c974e53248f13db",
-    "reason": "too small: would be $0.03, minimum is $5"
-  },
-  {
     "id": "0x7d60a6a40c7f9bcf557a952f6c03130f3923e8e252b15035f62501d2c655709d:687758282074392389072191762535273922546358983211490768619720238790801883136:SELL",
     "time": 1798036640314,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x1f7184d31ac660ebd014d2374df07a8cbc72a2d16298596a7c57f5dfeb8627df",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x074cf4120fe0874f5a96d2f91203383a432c1737c67ba53d48775e27414f6937:1076732183444726187824782513556870255213533290287833996328017826914200716289:BUY",
+    "time": 1798040717357,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Panama City be 33°C on December 23?",
+    "slug": "highest-temperature-in-panama-city-on-december-23-2026-33c",
+    "outcome": "No",
+    "asset": "1076732183444726187824782513556870255213533290287833996328017826914200716289",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x074cf4120fe0874f5a96d2f91203383a432c1737c67ba53d48775e27414f6937",
+    "reason": "too small: would be $4.80, minimum is $5"
   }
 ]
