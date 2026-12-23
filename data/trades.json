@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6c95aa41d8f954f7504f2a16b84127a871538753f7d2028abd024c1d5e98bbc6:115225716862210214436157406353743217823571549536162233841835505604407768091174:BUY",
-    "time": 1798036495893,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026-20260709164949067",
-    "outcome": "No",
-    "asset": "115225716862210214436157406353743217823571549536162233841835505604407768091174",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c95aa41d8f954f7504f2a16b84127a871538753f7d2028abd024c1d5e98bbc6",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb17b1c9a25ab13869eae9d3631e091846c9d2424df0a242f73a7785157d4b8ee:62102037492989487193235790801039921847349406951113136426277139791974241019216:BUY",
     "time": 1798036496059,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0xc8b7a8c6c8467a14ea5bcbf5c7989228d372ec3c9bdb195f33c08e579d342079",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xcd23be610fdba33fc514e6d513e861bb3953c74837eba792589f6dadced217e9:44942759318785626678914806590886053324195029566732261524029296959111236673321:BUY",
+    "time": 1798040266693,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the SpaceX Starship launch from Florida by January 31, 2027?",
+    "slug": "will-the-spacex-starship-launch-from-florida-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "44942759318785626678914806590886053324195029566732261524029296959111236673321",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcd23be610fdba33fc514e6d513e861bb3953c74837eba792589f6dadced217e9",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
