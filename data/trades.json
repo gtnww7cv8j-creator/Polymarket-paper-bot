@@ -539,5 +539,42 @@
     "pnl": null,
     "sourceTx": "0xdf8efcfba424aec221b3eae93832f090b6260a0f22662b0e9eb0a56f2282ce18",
     "reason": "settles 2027-01-26, more than 2 days out"
+  },
+  {
+    "id": "0x3bb3e7fc598b5f8dca446eb81b975ea82ca790a80de21f06cb021b51accaaae5:683760214004389947275166830277772059602466003544813122029405042705772314625:BUY",
+    "time": 1798026049200,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: The Chosen Few vs Fortress (BO3) - United21 Playoffs",
+    "slug": "cs2-tcf-for10-2026-12-23",
+    "outcome": "Fortress",
+    "asset": "683760214004389947275166830277772059602466003544813122029405042705772314625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3bb3e7fc598b5f8dca446eb81b975ea82ca790a80de21f06cb021b51accaaae5",
+    "reason": "too small: would be $2.91, minimum is $5"
+  },
+  {
+    "id": "0x3edb9b5f56a7901acff2ed7961dcfec42b6b2a7527c18983e36332119c15eb72:813827038580688453182379045052172914861693000328591234157784970431930826752:BUY",
+    "time": 1798026084464,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Air Force (-7.5)",
+    "slug": "cfb-utsa-airf-2026-12-23-spread-home-7pt5",
+    "outcome": "Air Force",
+    "asset": "813827038580688453182379045052172914861693000328591234157784970431930826752",
+    "price": 0.545,
+    "shares": 29.9,
+    "usd": 16.4455,
+    "pnl": null,
+    "sourceTx": "0x3edb9b5f56a7901acff2ed7961dcfec42b6b2a7527c18983e36332119c15eb72",
+    "fee": 0.15,
+    "reason": "trader paid 0.55 · trader bet $50 vs usual $12 (4.1x) · Polymarket US asc-cfb-utsa-airf-2026-12-23-pos-7pt5 · 29.9 contracts avg 0.545 · fee $0.15"
   }
 ]
