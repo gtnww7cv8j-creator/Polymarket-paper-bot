@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 04:45:37 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 04:46:39 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $212.86 | **$47.86** | $37.12 | $73.44 | 17 | 41 / 39 / 9 |
+| $213.59 | **$48.59** | $37.12 | $73.44 | 17 | 41 / 39 / 9 |
 
 ## Open bets
 
@@ -12,10 +12,10 @@ _Updated Wed, 23 Dec 2026 04:45:37 GMT · paper money only_
 |---|---|---|---|---|
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.12 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
-| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $22.79 | xtxpleasecallme |
+| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $23.22 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $31.30 | xtxpleasecallme |
-| Arizona State vs. Washington | Arizona State | $14.56 | $1.19 | Sassy-Bucket |
+| Arizona State vs. Washington | Arizona State | $14.56 | $1.49 | Sassy-Bucket |
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $13.24 | $12.86 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.34 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
