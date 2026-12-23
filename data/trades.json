@@ -5086,24 +5086,6 @@
     "reason": "trader paid 0.5300000063 · trader bet $27 vs usual $10 (2.6x) · Polymarket US asc-cbb-idaho-arzst-2026-12-23-pos-21pt5 · fee $0.13"
   },
   {
-    "id": "0xab4148d27e3c8909bb3229ee863d092b8911201dce338b93269ccf3709fc6c68:1115192445649145265023716891223197131877828880438730169566191480456368620289:BUY",
-    "time": 1798001230973,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Chris Carr be the 2028 Republican nominee for Senate in Georgia?",
-    "slug": "will-chris-carr-be-the-2028-republican-nominee-for-senate-in-georgia",
-    "outcome": "No",
-    "asset": "1115192445649145265023716891223197131877828880438730169566191480456368620289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xab4148d27e3c8909bb3229ee863d092b8911201dce338b93269ccf3709fc6c68",
-    "reason": "settles 2028-05-24, more than 2 days out"
-  },
-  {
     "id": "redeem:846601977087470651427733921311356850811063751680093689595891062306185936896",
     "time": 1798001235612,
     "status": "REDEEMED",
@@ -10662,5 +10644,23 @@
     "pnl": null,
     "sourceTx": "0x03a043ec208147dff78eae57d30651510605e2e749fcc6ce29ee7e32883e55d7",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x41041b2df7f491d07602e137d28552a3e06319bd2413676ab57936a1c57b69a8:663094924839797153654363357775561765625074323219966592597761603860619591680:BUY",
+    "time": 1798008367638,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump veto the chip export bill?",
+    "slug": "will-trump-veto-the-chip-export-bill",
+    "outcome": "Yes",
+    "asset": "663094924839797153654363357775561765625074323219966592597761603860619591680",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x41041b2df7f491d07602e137d28552a3e06319bd2413676ab57936a1c57b69a8",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]

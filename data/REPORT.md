@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 06:45:24 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 06:46:26 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
