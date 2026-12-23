@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 03:35:42 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 03:36:44 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $194.01 | **$29.01** | $33.80 | $97.25 | 20 | 40 / 36 / 9 |
+| $194.80 | **$29.80** | $33.80 | $97.25 | 20 | 40 / 36 / 9 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Wed, 23 Dec 2026 03:35:42 GMT · paper money only_
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.44 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $13.02 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $26.31 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $27.09 | xtxpleasecallme |
 | Arizona State vs. Washington | Arizona State | $14.56 | $2.09 | Sassy-Bucket |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
