@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 18:53:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 18:54:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.22 | **$7.22** | $56.30 | $10.05 | $1.39 | 5 | 1 / 0 / 0 |
+| $172.14 | **$7.14** | $56.30 | $10.05 | $1.39 | 5 | 1 / 0 / 0 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Wed, 23 Dec 2026 18:53:46 GMT · paper money only · Polymarket US pric
 | Louisiana vs. Jacksonville State | Jacksonville State | $39.97 | $37.66 | surfandturf |
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $16.00 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $15.26 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.73 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.65 | xtxpleasecallme |
 
 ## Latest trades
 
