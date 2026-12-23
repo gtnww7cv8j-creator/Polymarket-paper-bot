@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x4a3f62fb6a638025aa9ad437d24e4333e155209608cc5470ede9efb9f2313830:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797984915291,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a3f62fb6a638025aa9ad437d24e4333e155209608cc5470ede9efb9f2313830",
-    "reason": "too small: would be $4.25, minimum is $5"
-  },
-  {
     "id": "0x6bb9f4ce7952691ba82adc4797713118e181f63aade5cdf6b7bfaa6486c76511:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797984915296,
     "status": "SKIPPED",
@@ -10238,5 +10220,23 @@
     "pnl": null,
     "sourceTx": "0x78e4a74aeefa73cdc2ddbf5aa6f78cd2a0fdebe0dc003b25395b78f07659169b",
     "reason": "overlaps a bet we hold: Will the highest temperature in Istanbul be 15°C on December 23? (No)"
+  },
+  {
+    "id": "0xe3655a43e3ebd3f30a8c6d51a90d10a8127827c815a1a8609577b1d7fe95452b:711806742642396620097278219132172706556263522227294699021409860995027828737:SELL",
+    "time": 1797987403784,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 22, 7:55PM-8:00PM ET",
+    "slug": "btc-updown-5m-1797987300",
+    "outcome": "Down",
+    "asset": "711806742642396620097278219132172706556263522227294699021409860995027828737",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe3655a43e3ebd3f30a8c6d51a90d10a8127827c815a1a8609577b1d7fe95452b",
+    "reason": "no matching position to sell"
   }
 ]
