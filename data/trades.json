@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0xf4f5354e1db6129aa7bf128164ed83299a6d2af36d20af91df0a0c053bd53af1:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
-    "time": 1797984915245,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "Los Angeles Kings vs. Minnesota Wild",
-    "slug": "nhl-lak-min-2026-12-22",
-    "outcome": "Los Angeles Kings",
-    "asset": "602960728036764078341879164078391967790197970024207178707618615205568708608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf4f5354e1db6129aa7bf128164ed83299a6d2af36d20af91df0a0c053bd53af1",
-    "reason": "not enough cash ($0.71) for $6.64"
-  },
-  {
     "id": "0x15aff8d1a8c50c1334c98fc1131985684128108bbbe1321a23352aeb9ce50de3:602960728036764078341879164078391967790197970024207178707618615205568708608:BUY",
     "time": 1797984915249,
     "status": "SKIPPED",
@@ -10237,6 +10219,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xa9aa35128ca36e1e34950bb56bc227a952892acdfdf07d14a90c80cd2297e5cf",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5135cb2fad09be88d2084ebec0d077eb9c43ee1da644bb17d759b2a9ae5903aa:883284763448591202562435873580812655652192139184495435090521712134400770049:SELL",
+    "time": 1797987097112,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x0524ed6ba7277dd7a68eb337ddfa2c2ff449a697",
+    "traderName": "0x0dD4F75eA2A3bc3BDcf05E5c93AfB337E7D184fB-1779887408052",
+    "title": "Bitcoin Up or Down - December 22, 7:50PM-7:55PM ET",
+    "slug": "btc-updown-5m-1797987000",
+    "outcome": "Down",
+    "asset": "883284763448591202562435873580812655652192139184495435090521712134400770049",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5135cb2fad09be88d2084ebec0d077eb9c43ee1da644bb17d759b2a9ae5903aa",
     "reason": "no matching position to sell"
   }
 ]
