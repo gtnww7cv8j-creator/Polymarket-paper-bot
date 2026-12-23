@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 19:02:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 23 Dec 2026 19:03:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.77 | **$7.77** | $56.30 | $10.05 | $1.39 | 5 | 1 / 0 / 0 |
+| $172.22 | **$7.22** | $93.96 | $7.74 | $1.94 | 4 | 1 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Thunder vs. Pelicans | Thunder | $40.01 | $39.27 | surfandturf |
-| Louisiana vs. Jacksonville State | Jacksonville State | $39.97 | $38.20 | surfandturf |
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $16.00 | xtxpleasecallme |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $15.26 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.73 | xtxpleasecallme |
@@ -20,6 +19,7 @@ _Updated Wed, 23 Dec 2026 19:02:00 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 19:02 | SELL | Louisiana vs. Jacksonville State | Jacksonville State | $37.65 | -$2.31 | sold 100% (mirrors trader) · Polymarket US 121.28 contracts avg 0.315 · fee $0.55 |
 | 12-23 18:11 | BUY | Thunder vs. Pelicans | Thunder | $5.00 |  | trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05 |
 | 12-23 18:11 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.36 |  | trader paid 0.32 · trader bet $368 vs usual $44 (8.4x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.67 contracts avg 0.325 · fee $0.24 |
 | 12-23 18:10 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $5.20 |  | trader paid 0.32 · trader bet $54 vs usual $52 (1.0x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 15.78 contracts avg 0.325 · fee $0.07 |
