@@ -76,24 +76,6 @@
     "reason": "trader paid 0.47 · trader bet $12 vs usual $6 (1.9x) · Polymarket US astatc-dota2-icxi-modus-2026-12-23-game1 · 19.52 contracts avg 0.48 · fee $0.10"
   },
   {
-    "id": "0xc29c3b03ba73f5fbf43669d987e5c8073bb51788767f2332847c2b2e1cfabfa1:502964547468848189061167425312406241384002491673765170318357051400788115456:SELL",
-    "time": 1798032285337,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe6771c80481938a411b4abffa213aa7b078630e3",
-    "traderName": "0x28fD630E038059de74b011F8E8b6EF87cC1C9baa-1779887502125",
-    "title": "Bitcoin Up or Down - December 23, 8:20AM-8:25AM ET",
-    "slug": "btc-updown-5m-1798032000",
-    "outcome": "Up",
-    "asset": "502964547468848189061167425312406241384002491673765170318357051400788115456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc29c3b03ba73f5fbf43669d987e5c8073bb51788767f2332847c2b2e1cfabfa1",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf30cdffcb271a79aaf3225f1076c0a6de13d3c277a4b4b4df66bb7cfba591dad:502964547468848189061167425312406241384002491673765170318357051400788115456:SELL",
     "time": 1798032285340,
     "status": "SKIPPED",
@@ -5490,6 +5472,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x8ffa66c6ead2f0a6d4aba511f4518ea21d44f29671ff3da12f8a446c3005b7ef",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf0cea69bf1606923323a3d23255c8f8825974d68efff65875509fbd462793b8e:894928698377516709552951435696378418139594533867171769705380785352710553601:SELL",
+    "time": 1798036355156,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
+    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
+    "title": "Bitcoin Up or Down - December 23, 9:30AM-9:35AM ET",
+    "slug": "btc-updown-5m-1798036200",
+    "outcome": "Down",
+    "asset": "894928698377516709552951435696378418139594533867171769705380785352710553601",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf0cea69bf1606923323a3d23255c8f8825974d68efff65875509fbd462793b8e",
     "reason": "no matching position to sell"
   }
 ]
