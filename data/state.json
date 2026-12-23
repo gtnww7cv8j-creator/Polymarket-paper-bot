@@ -4678,7 +4678,7 @@
       "cost": 45.7225,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798063654328,
-      "lastPrice": 0.7359,
+      "lastPrice": 0.74,
       "game": "nba-uta-nyk-2026-12-23",
       "crypto": false,
       "question": "nba-uta-nyk-2026-12-23:moneyline",
@@ -4705,6 +4705,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798069670081,
+  "updatedAt": 1798069788781,
   "startedAt": 1798025360029
 }
