@@ -1,21 +1,20 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 03:44:57 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 03:45:58 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $197.74 | **$32.74** | $33.80 | $97.25 | 20 | 40 / 36 / 9 |
+| $197.56 | **$32.56** | $33.80 | $76.00 | 19 | 40 / 37 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.54 | xtxpleasecallme |
-| Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $0.02 | justwins |
-| Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.62 | xtxpleasecallme |
-| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $13.02 | xtxpleasecallme |
+| Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.44 | xtxpleasecallme |
+| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $13.24 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
-| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $29.64 | xtxpleasecallme |
+| Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $29.46 | xtxpleasecallme |
 | Arizona State vs. Washington | Arizona State | $14.56 | $2.09 | Sassy-Bucket |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.24 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
@@ -35,6 +34,7 @@ _Updated Wed, 23 Dec 2026 03:44:57 GMT · paper money only_
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 03:44 | SETTLED | Pistons vs. Thunder: O/U 219.5 | Under | $0.00 | -$21.25 | market resolved: lost |
 | 12-23 03:21 | SETTLED | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $26.41 | $10.83 | market resolved: won |
 | 12-23 03:16 | SETTLED | American Eagles vs. Penn Quakers: O/U 148.5 | Over | $0.00 | -$6.23 | market resolved: lost |
 | 12-23 03:09 | SETTLED | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $0.00 | -$25.00 | market resolved: lost |
@@ -74,4 +74,3 @@ _Updated Wed, 23 Dec 2026 03:44:57 GMT · paper money only_
 | 12-22 18:29 | SETTLED | Counter-Strike: Team OverDrive vs Team Shadowkek - Map 1 Winner | Team OverDrive | $0.00 | -$11.39 | market resolved: lost |
 | 12-22 17:46 | BUY | Dota 2: gpk Team vs Stray Team - Game 2 Winner | gpk Team | $8.33 |  | trader paid 0.45 · trader bet $11 vs usual $7 (1.7x) |
 | 12-22 17:18 | SETTLED | Will the price of Ethereum be above $1,500 on December 22? | No | $6.14 | $1.60 | market resolved: won |
-| 12-22 17:03 | BUY | Counter-Strike: Team OverDrive vs Team Shadowkek - Map 1 Winner | Team OverDrive | $11.39 |  | trader paid 0.6800000091 · trader bet $12 vs usual $5 (2.3x) |

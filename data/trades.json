@@ -4912,24 +4912,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4128798abb9c0386a41037fe9d082b8370a2ad07e036cd51153a31b599a542e9:1035000128076140573463199953896051627427798250339495139050052406269249062656:BUY",
-    "time": 1797992926721,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m",
-    "outcome": "Yes",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062656",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4128798abb9c0386a41037fe9d082b8370a2ad07e036cd51153a31b599a542e9",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xc9e6a9f1ee1c3ea469a255b228efd4f8c1b9e79c49b0bb65af9d0272ad77b35c:495579469262122463419451708160957426202125937572291988296271786649864634369:SELL",
     "time": 1797992929208,
     "status": "SKIPPED",
@@ -10397,5 +10379,40 @@
     "pnl": null,
     "sourceTx": "0x7a22eab42361350030279f1000c8eeb057bb31178efcbc4dc891dab6982cd8d1",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:680074967205755185448317201355535538707975714172290925377357480643528753153",
+    "time": 1797997497826,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+    "traderName": "justwins",
+    "title": "Pistons vs. Thunder: O/U 219.5",
+    "slug": "nba-det-okc-2026-12-22-total-219pt5",
+    "outcome": "Under",
+    "asset": "680074967205755185448317201355535538707975714172290925377357480643528753153",
+    "price": 0,
+    "shares": 39.3519,
+    "usd": 0,
+    "pnl": -21.25,
+    "reason": "market resolved: lost"
+  },
+  {
+    "id": "0x16909c5218314e93488132fb77abaddbb55ee777841004259c2ae4f8904f3ac8:1036678197791876812021719384471604957002910131298473114117502693177485688833:BUY",
+    "time": 1797997530664,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Democrats win the North Dakota governor race in 2028?",
+    "slug": "will-the-democrats-win-the-north-dakota-governor-race-in-2028",
+    "outcome": "No",
+    "asset": "1036678197791876812021719384471604957002910131298473114117502693177485688833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x16909c5218314e93488132fb77abaddbb55ee777841004259c2ae4f8904f3ac8",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
