@@ -4948,24 +4948,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x79e7f86a672b281337c0546f50704ac06d16890431fdd29cd266b988bebd41c3:872880818714703969677401329516757085410028057858425746094606977060569088001:BUY",
-    "time": 1797994490438,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "San Jose Sharks vs. Seattle Kraken",
-    "slug": "nhl-sj-sea-2026-12-22",
-    "outcome": "Seattle Kraken",
-    "asset": "872880818714703969677401329516757085410028057858425746094606977060569088001",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x79e7f86a672b281337c0546f50704ac06d16890431fdd29cd266b988bebd41c3",
-    "reason": "too small: would be $0.74, minimum is $5"
-  },
-  {
     "id": "0xcd833e5c4ea44893ea4df4681f99fce663e56e247eb9b9e08865bdc76ac23961:595925986854881267792441237096270519702995483233531444844005277643629920256:BUY",
     "time": 1797994490678,
     "status": "SKIPPED",
@@ -10465,5 +10447,23 @@
     "pnl": null,
     "sourceTx": "0xce7e569a16629c51a8749cf86127716f587aab134db186f405e8fea32292a5d5",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xfedff3233c01ace8beba60655bf305f78214db691ba156ec719335dbdffed2be:111069693345647925035516534904021398533270427293741429791845821873001425767085:BUY",
+    "time": 1797999938534,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest score achieved on Humanity’s Last Exam in 2026 be 70% or higher?",
+    "slug": "will-the-highest-score-achieved-on-humanitys-last-exam-in-2026-be-70-or-higher-20260723190142925",
+    "outcome": "No",
+    "asset": "111069693345647925035516534904021398533270427293741429791845821873001425767085",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfedff3233c01ace8beba60655bf305f78214db691ba156ec719335dbdffed2be",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
