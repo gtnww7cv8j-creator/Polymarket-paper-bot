@@ -5226,24 +5226,6 @@
     "reason": "trader paid 0.55 · trader bet $50 vs usual $11 (4.7x) · Polymarket US asc-cfb-utsa-airf-2026-12-23-pos-7pt5 · fee $0.21"
   },
   {
-    "id": "0x9e52f1bbcac7f1bf2c8dba7788ffab96b17ef8568f2286650fe542462a1f58f3:866003621232992967350566465386724710406433336586529054806787182633655730176:BUY",
-    "time": 1798007243584,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: alienn academy vs DNK (BO1) - LG UltraGear Cup Group A",
-    "slug": "cs2-aa2-dnk2-2026-12-23",
-    "outcome": "alienn academy",
-    "asset": "866003621232992967350566465386724710406433336586529054806787182633655730176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9e52f1bbcac7f1bf2c8dba7788ffab96b17ef8568f2286650fe542462a1f58f3",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x4a339c344dedde098e8de1215b9ee2c8feffeaafba5ef20eaa95f6c2a8037a07:78880808004229844787317691251195536980587137414799595676306588086376273925676:BUY",
     "time": 1798007243590,
     "status": "SKIPPED",
@@ -10662,5 +10644,23 @@
     "pnl": null,
     "sourceTx": "0xf9021f8ef42959f6714a183b895a4ab394f3da79027d2c9d2f4959d75f729f0f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe2f3968cacc64aa671359e225ccf94ac465c23d5bb39248f15bc5675b82ca0ad:113512519208146460713021000158474396084493104423583326061839777718882527996333:BUY",
+    "time": 1798012706238,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA resume China AI chip shipments by December 31, 2027?",
+    "slug": "nvidia-resumes-china-ai-chip-shipments-by-december-31-2027",
+    "outcome": "No",
+    "asset": "113512519208146460713021000158474396084493104423583326061839777718882527996333",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe2f3968cacc64aa671359e225ccf94ac465c23d5bb39248f15bc5675b82ca0ad",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
