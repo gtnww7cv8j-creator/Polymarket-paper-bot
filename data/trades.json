@@ -4822,24 +4822,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x5256cfb6fa4d90a5a09a120479e7060c4873595966007bbcb836c144d7f12c32:469111289232306041533168327822028564022999187205943337815153418119199850496:BUY",
-    "time": 1797985719874,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
-    "traderName": "VirIntrepidus",
-    "title": "Pistons vs. Thunder",
-    "slug": "nba-det-okc-2026-12-22",
-    "outcome": "Pistons",
-    "asset": "469111289232306041533168327822028564022999187205943337815153418119199850496",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5256cfb6fa4d90a5a09a120479e7060c4873595966007bbcb836c144d7f12c32",
-    "reason": "too small: would be $0.28, minimum is $5"
-  },
-  {
     "id": "0x953d31d31dbb713a11ff85d6a12e017f47c285280b40c5f3fe441e80b6e3303a:469111289232306041533168327822028564022999187205943337815153418119199850496:BUY",
     "time": 1797985719880,
     "status": "SKIPPED",
@@ -10274,5 +10256,23 @@
     "pnl": null,
     "sourceTx": "0x7ff2d10255f7965e4b7c2e1338505a06cc53fe0daaa1bc4e23d784df4c1ba3ce",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x191d53bf17841d6090b24b5797ca332a327e0572ad096a26ad877c2786283439:510581801425225225785260369244394689759139634456909073388993046498353610753:BUY",
+    "time": 1797989120622,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Spread: Washington (-9.5)",
+    "slug": "cfb-arzst-wash-2026-12-22-spread-home-9pt5",
+    "outcome": "Arizona State",
+    "asset": "510581801425225225785260369244394689759139634456909073388993046498353610753",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x191d53bf17841d6090b24b5797ca332a327e0572ad096a26ad877c2786283439",
+    "reason": "not enough cash ($19.95) for $21.95"
   }
 ]
