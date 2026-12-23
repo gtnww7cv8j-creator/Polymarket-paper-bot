@@ -3385,5 +3385,41 @@
     "pnl": null,
     "sourceTx": "0xbc8362bdd6d4c2d6d394bec3863d6aa1f0b13401a583907f054031723445e6fb",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x23c295696ca28218e33e40cb23df152fbcd097420ba26a71379dcaf146cdd4bb:643051492486037032208267320847202848210724086810214399342456927501366067201:SELL",
+    "time": 1798028723988,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 23, 7:25AM-7:30AM ET",
+    "slug": "btc-updown-5m-1798028700",
+    "outcome": "Down",
+    "asset": "643051492486037032208267320847202848210724086810214399342456927501366067201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23c295696ca28218e33e40cb23df152fbcd097420ba26a71379dcaf146cdd4bb",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcf0fc2a64b395207a10149a9d1aa9f6770c5982af7292bdf34051f218046a97e:643051492486037032208267320847202848210724086810214399342456927501366067201:SELL",
+    "time": 1798028723990,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 23, 7:25AM-7:30AM ET",
+    "slug": "btc-updown-5m-1798028700",
+    "outcome": "Down",
+    "asset": "643051492486037032208267320847202848210724086810214399342456927501366067201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf0fc2a64b395207a10149a9d1aa9f6770c5982af7292bdf34051f218046a97e",
+    "reason": "no matching position to sell"
   }
 ]
