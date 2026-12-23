@@ -4876,24 +4876,6 @@
     "reason": "trader paid 0.56 · trader bet $41 vs usual $12 (3.3x) · Polymarket US tsc-nba-sa-bkn-2026-12-23-218pt5 · fee $0.15"
   },
   {
-    "id": "0x61daa54b35d695bc49aed2674d9538519e1c805b463735a6e6661b579a8b338b:510581801425225225785260369244394689759139634456909073388993046498353610753:BUY",
-    "time": 1797989197085,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Spread: Washington (-9.5)",
-    "slug": "cfb-arzst-wash-2026-12-22-spread-home-9pt5",
-    "outcome": "Arizona State",
-    "asset": "510581801425225225785260369244394689759139634456909073388993046498353610753",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x61daa54b35d695bc49aed2674d9538519e1c805b463735a6e6661b579a8b338b",
-    "reason": "not enough cash ($19.95) for $21.53"
-  },
-  {
     "id": "0xd1e70e659525bf6eb80b8990ef8f8374b84cda06acb96bef4338bcee5c2f92f0:1210969763236748257641468746485084088749576014483622112894415508354593982465:BUY",
     "time": 1797989198223,
     "status": "SKIPPED",
@@ -10309,6 +10291,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xd98eb9c4ebc205aaa59f088f23e769c058f8b0f7267e3f09039aa4d8ab62faac",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1aa468ccd1b308862cc44199c194a7b78b2d1beaa2020df3071dceeaf880f281:840482792650766605008404953607470134268279633978973538261592356696811896832:SELL",
+    "time": 1797993275076,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
+    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
+    "title": "Bitcoin Up or Down - December 22, 9:30PM-9:35PM ET",
+    "slug": "btc-updown-5m-1797993000",
+    "outcome": "Up",
+    "asset": "840482792650766605008404953607470134268279633978973538261592356696811896832",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1aa468ccd1b308862cc44199c194a7b78b2d1beaa2020df3071dceeaf880f281",
     "reason": "no matching position to sell"
   }
 ]
