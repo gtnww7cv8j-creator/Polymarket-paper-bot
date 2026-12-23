@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 05:37:27 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 05:38:29 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $226.12 | **$61.12** | $15.92 | $41.67 | 14 | 41 / 42 / 9 |
+| $226.05 | **$61.05** | $15.92 | $41.67 | 14 | 41 / 42 / 9 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Wed, 23 Dec 2026 05:37:27 GMT · paper money only_
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $32.17 | xtxpleasecallme |
 | Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.14 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
-| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $42.99 | xtxpleasecallme |
+| Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $42.92 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.69 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $31.30 | xtxpleasecallme |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.55 | xtxpleasecallme |
