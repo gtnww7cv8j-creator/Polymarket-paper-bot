@@ -5264,24 +5264,6 @@
     "reason": "trader paid 0.52 · trader bet $50 vs usual $8 (6.0x) · Polymarket US asc-cbb-ohio-robms-2026-12-23-neg-5pt5 · fee $0.22"
   },
   {
-    "id": "0xb7b517eaed3b44a9886affb25a4b1bb84c05162e597802417c37c59b8818a7f0:22083660180681660082568337122191115906557898094191698022431238328186999304258:BUY",
-    "time": 1798011340520,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 3 people leave the Trump Cabinet by December 31, 2026?",
-    "slug": "will-3-people-leave-the-trump-cabinet-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "22083660180681660082568337122191115906557898094191698022431238328186999304258",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb7b517eaed3b44a9886affb25a4b1bb84c05162e597802417c37c59b8818a7f0",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xbddf83c5700639eb45b0accd2c77e0b1df0da44716cb1f6e4d0fe6f1bff75019:22083660180681660082568337122191115906557898094191698022431238328186999304258:BUY",
     "time": 1798011340526,
     "status": "SKIPPED",
@@ -10715,5 +10697,23 @@
     "pnl": null,
     "sourceTx": "0x761c6b47e316f032c560f951e827eb9e1f6be272f44170822602c53da471803a",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x55710536b495d1fde4303f14e6c7173a6e8d5e2925eba85d09d575a4f64abe43:455453465474975068804234563460121593344469391561497207287087046895054356481:BUY",
+    "time": 1798016381453,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Spirit Academy vs Legends Gaming - Game 1 Winner",
+    "slug": "dota2-spirit1-legend1-2026-12-23-game1",
+    "outcome": "Legends Gaming",
+    "asset": "455453465474975068804234563460121593344469391561497207287087046895054356481",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x55710536b495d1fde4303f14e6c7173a6e8d5e2925eba85d09d575a4f64abe43",
+    "reason": "too small: would be $4.23, minimum is $5"
   }
 ]
