@@ -1494,5 +1494,23 @@
     "pnl": null,
     "sourceTx": "0x9bed6d786c042f4642d406ca2cf983cf7cd55af3303cfc1f4c1f4ba7ead1b45e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x325b97390abe7efe129043867012af5c8624ab133f5b9c281839ca3b71385b43:100746597096495796496067197267381118329827621158477889052461247063541410930260:BUY",
+    "time": 1798026866284,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Magomed Ankalaev fight Carlos Ulberg next?",
+    "slug": "will-magomed-ankalaev-fight-carlos-ulberg-next-20260724195508050",
+    "outcome": "Yes",
+    "asset": "100746597096495796496067197267381118329827621158477889052461247063541410930260",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x325b97390abe7efe129043867012af5c8624ab133f5b9c281839ca3b71385b43",
+    "reason": "settles 2027-07-25, more than 2 days out"
   }
 ]
