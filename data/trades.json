@@ -93,24 +93,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x165d554d867b64c35d93895c1db549923422656e69a449b950f0412c3488c2fe:700291143936348206232843579976156992648713411927773814083526582596425220097:SELL",
-    "time": 1798043256335,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0eaf251518f95c59e852921eb71ea4c8b34cdedd",
-    "traderName": "0x5E3d5AEbFEd18c0DDd51cBE65486e0CFfae91D4B-1779887497011",
-    "title": "Bitcoin Up or Down - December 23, 11:25AM-11:30AM ET",
-    "slug": "btc-updown-5m-1798043100",
-    "outcome": "Down",
-    "asset": "700291143936348206232843579976156992648713411927773814083526582596425220097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x165d554d867b64c35d93895c1db549923422656e69a449b950f0412c3488c2fe",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xfcfe10b463454cc7612e91b4b204a2b12d62487fe1af5f5be9d66f988e7753bf:700291143936348206232843579976156992648713411927773814083526582596425220097:SELL",
     "time": 1798043256338,
     "status": "SKIPPED",
@@ -5491,5 +5473,23 @@
     "pnl": null,
     "sourceTx": "0x03ce2a0628f4bab94b80e6439db412849c4f2702995d208ff3f3014cedeae12c",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x2934f5c3430c48c9034b70e254de800968548aafa4f301f0e49fcf0579901017:105294664227070418711096265220025292912656694569943649110689614051180302609493:BUY",
+    "time": 1798046908230,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Muse Spark (1.4+) released by December 31, 2026?",
+    "slug": "next-muse-spark-1pt4-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "105294664227070418711096265220025292912656694569943649110689614051180302609493",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2934f5c3430c48c9034b70e254de800968548aafa4f301f0e49fcf0579901017",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
