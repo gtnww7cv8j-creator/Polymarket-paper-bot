@@ -1944,5 +1944,41 @@
     "pnl": null,
     "sourceTx": "0xbb9f4cec7e8c4e81748ef0a3b3b91081686d75174daf0a00d63b8d4624509a78",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xa4758e28756af2aaf3c8e600ecfcf4e856a73b91b97e9558a585f1debfda248c:107829068006347746708692922457417816554862453424559915070215554071813670793401:BUY",
+    "time": 1798027358325,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Marco Rubio Republican nomination odds leader on March 31?",
+    "slug": "marco-rubio-republican-nomination-odds-leader-on-march-31",
+    "outcome": "No",
+    "asset": "107829068006347746708692922457417816554862453424559915070215554071813670793401",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa4758e28756af2aaf3c8e600ecfcf4e856a73b91b97e9558a585f1debfda248c",
+    "reason": "settles 2027-03-31, more than 2 days out"
+  },
+  {
+    "id": "0xcd19c8d544b69faec750878f82c11ccf3d6a52349d8fa010aec29de4862d647a:107829068006347746708692922457417816554862453424559915070215554071813670793401:BUY",
+    "time": 1798027393470,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Marco Rubio Republican nomination odds leader on March 31?",
+    "slug": "marco-rubio-republican-nomination-odds-leader-on-march-31",
+    "outcome": "No",
+    "asset": "107829068006347746708692922457417816554862453424559915070215554071813670793401",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcd19c8d544b69faec750878f82c11ccf3d6a52349d8fa010aec29de4862d647a",
+    "reason": "settles 2027-03-31, more than 2 days out"
   }
 ]
