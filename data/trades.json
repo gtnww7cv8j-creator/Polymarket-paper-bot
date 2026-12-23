@@ -10346,5 +10346,22 @@
     "pnl": null,
     "sourceTx": "0x87dbc67278ae0ad13223dd654b388bce84d81c64ebc1201c6e7cb4d32e095386",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "redeem:900564107010109919800239034166442141724349022559156703468061769341058678785",
+    "time": 1797995340672,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Michigan State Spartans (-28.5)",
+    "slug": "cbb-oak-mst-2026-12-22-spread-home-28pt5",
+    "outcome": "Oakland Golden Grizzlies",
+    "asset": "900564107010109919800239034166442141724349022559156703468061769341058678785",
+    "price": 0,
+    "shares": 43.8596,
+    "usd": 0,
+    "pnl": -25,
+    "reason": "market resolved: lost"
   }
 ]
