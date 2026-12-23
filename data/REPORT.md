@@ -1,43 +1,43 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 01:06:38 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 01:07:40 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $229.62 | **$64.62** | $3.04 | $112.60 | 23 | 37 / 33 / 9 |
+| $226.29 | **$61.29** | $36.49 | $128.32 | 22 | 38 / 33 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Michigan State Spartans (-28.5) | Oakland Golden Grizzlies | $25.00 | $0.02 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.62 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.66 | xtxpleasecallme |
 | Pistons vs. Thunder: O/U 219.5 | Under | $21.25 | $20.66 | 0xa2cced8b |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $21.55 | xtxpleasecallme |
-| UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $17.73 | $33.44 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $12.37 | xtxpleasecallme |
 | Spread: BYU Cougars (-27.5) | BYU Cougars | $15.66 | $15.82 | xtxpleasecallme |
-| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $24.56 | xtxpleasecallme |
-| Raptors vs. Wizards | Raptors | $15.00 | $12.89 | surfandturf |
+| Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 | $26.16 | xtxpleasecallme |
+| Raptors vs. Wizards | Raptors | $15.00 | $13.73 | surfandturf |
 | Will the highest temperature in Istanbul be 15°C on December 23? | No | $12.82 | $13.13 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes | $12.16 | $0.02 | xtxpleasecallme |
 | Toledo vs. Georgia Southern | Toledo | $10.35 | $4.91 | Sassy-Bucket |
-| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.54 | xtxpleasecallme |
+| Will the highest temperature in Wellington be 22°C on December 24? | No | $10.31 | $10.58 | xtxpleasecallme |
 | Spread: Tennessee Tech Golden Eagles (-12.5) | Tennessee Tech Golden Eagles | $9.87 | $7.64 | xtxpleasecallme |
 | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No | $9.52 | $1.69 | xtxpleasecallme |
 | Will the highest temperature in Panama City be 33°C on December 22? | No | $6.41 | $0.01 | xtxpleasecallme |
-| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $5.66 | xtxpleasecallme |
+| American Eagles vs. Penn Quakers: O/U 148.5 | Over | $6.23 | $0.06 | xtxpleasecallme |
 | Los Angeles Kings vs. Minnesota Wild | Los Angeles Kings | $5.71 | $5.46 | 0xa2cced8b |
 | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No | $5.22 | $4.88 | xtxpleasecallme |
-| Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $1.59 | xtxpleasecallme |
+| Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 | $1.49 | xtxpleasecallme |
 | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes | $3.13 | $0.05 | xtxpleasecallme |
-| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $2.17 | xtxpleasecallme |
-| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.90 | xtxpleasecallme |
+| Spread: Georgia Southern (-9.5) | Georgia Southern | $3.07 | $2.11 | xtxpleasecallme |
+| Will the next Grok model (4.8+) be released on December 17, 2026? | Yes | $1.00 | $1.80 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-23 01:06 | SETTLED | UC Riverside Highlanders vs. UCLA Bruins: O/U 153.5 | Under | $33.45 | $15.72 | market resolved: won |
 | 12-23 00:50 | SELL | Toledo vs. Georgia Southern | Toledo | $2.33 | $0.26 | sold 17% (mirrors trader) |
 | 12-23 00:09 | SETTLED | Delaware vs. Miami (OH): O/U 41.5 | Over | $0.00 | -$6.42 | market resolved: lost |
 | 12-22 23:47 | BUY | Elon Phoenix vs. Radford Highlanders: O/U 145.5 | Over | $5.00 |  | trader paid 0.52 · trader bet $15 vs usual $15 (1.0x) · Polymarket US tsc-cbb-elon-radf-2026-12-22-145pt5 · fee $0.05 |
@@ -77,4 +77,3 @@ _Updated Wed, 23 Dec 2026 01:06:38 GMT · paper money only_
 | 12-22 15:30 | BUY | Spread: Drexel Dragons (-8.5) | Norfolk State Spartans | $15.58 |  | trader bet $50 vs usual $16 (3.1x) |
 | 12-22 15:27 | BUY | Spread: Rice Owls (-14.5) | Texas Southern Tigers | $6.64 |  | trader bet $16 vs usual $12 (1.3x) |
 | 12-22 15:19 | SETTLED | Dota 2: Eclipse vs V - Game 2 Winner | V | $13.70 | $7.26 | market resolved: won |
-| 12-22 15:05 | SETTLED | Dota 2: Yellow Submarine vs Spirit Academy - Game 1 Winner | Yellow Submarine | $8.54 | $1.83 | market resolved: won |
