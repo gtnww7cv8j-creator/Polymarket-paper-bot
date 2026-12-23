@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 06:20:41 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 06:21:43 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $223.50 | **$58.50** | $68.04 | $76.96 | 12 | 43 / 43 / 9 |
+| $223.55 | **$58.55** | $68.04 | $76.96 | 12 | 43 / 43 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Arizona State Sun Devils (-21.5) | Arizona State Sun Devils | $34.44 | $32.17 | xtxpleasecallme |
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.16 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.21 | xtxpleasecallme |
 | Spread: Air Force (-7.5) | Air Force | $22.60 | $21.98 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.69 | xtxpleasecallme |
