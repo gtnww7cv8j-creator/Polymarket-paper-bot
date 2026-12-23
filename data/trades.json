@@ -5283,24 +5283,6 @@
     "reason": "trader paid 0.56 · trader bet $50 vs usual $11 (4.7x) · Polymarket US asc-nba-por-bos-2026-12-23-pos-8pt5 · fee $0.20"
   },
   {
-    "id": "0x71de8a73dcad693cb446ef43225b6b4553e0bb415c46303a4402f8b92c97fabc:45709838075687090363466705736022426023159925004431727544013813424794430710875:BUY",
-    "time": 1798013396161,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "45709838075687090363466705736022426023159925004431727544013813424794430710875",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x71de8a73dcad693cb446ef43225b6b4553e0bb415c46303a4402f8b92c97fabc",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x5b3988fc0684e822d634f7f8f1d485c836b6d081c9ec663526768e7b99fcbc8b:673177508893167395948744541411297845435769868044272714733955351140083171328:BUY",
     "time": 1798013396276,
     "status": "SKIPPED",
@@ -10732,5 +10714,23 @@
     "pnl": null,
     "sourceTx": "0x977e78623c20473b3fefe175f18214a841f729f0a565a42fa037e3beff66c594",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x8070e26762d79a266b1091440a71d2d21e23edc58de25954e5d4b4ed2fd8eb22:800181173022101510568912410248274569585441727775263960702381216416579715073:SELL",
+    "time": 1798018262706,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
+    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
+    "title": "Bitcoin Up or Down - December 23, 4:30AM-4:35AM ET",
+    "slug": "btc-updown-5m-1798018200",
+    "outcome": "Down",
+    "asset": "800181173022101510568912410248274569585441727775263960702381216416579715073",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8070e26762d79a266b1091440a71d2d21e23edc58de25954e5d4b4ed2fd8eb22",
+    "reason": "no matching position to sell"
   }
 ]
