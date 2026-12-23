@@ -5353,24 +5353,6 @@
     "reason": "trader paid 0.6100000102 · trader bet $12 vs usual $5 (2.3x) · Polymarket US astatc-dota2-tsa-lge-2026-12-23-game2 · fee $0.10"
   },
   {
-    "id": "0xd7e750d52c1a270e45b586e18f5d468c71222804a1aba2bc2bef5e7dbf42082a:726635888115981445050676187609683132690199407234141880602809710580403798017:BUY",
-    "time": 1798020016097,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 20+ ships transit the Strait of Hormuz week of December 21?",
-    "slug": "will-20-ships-transit-the-strait-of-hormuz-week-of-december-21",
-    "outcome": "No",
-    "asset": "726635888115981445050676187609683132690199407234141880602809710580403798017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd7e750d52c1a270e45b586e18f5d468c71222804a1aba2bc2bef5e7dbf42082a",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xdf11d3a83565990864b40d9f0b895eb39d2c013c57e8001e6828e7ff417518d0:688554173392766456770722007951184764484436107691338294910818432268099387392:BUY",
     "time": 1798020016104,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0x8f005eb07b2316faf7b33ca17d40f10a9a4c1cbe1913cff3c061a52034731cb5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xadf531a1f7b377d986ca4adf71a28408635b5f7e7f0be3a615243ebc675f4938:17784964398700628575598402223520731622844306654847111532061418490692915696739:BUY",
+    "time": 1798023980419,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Revolut launch a USD stablecoin in 2026?",
+    "slug": "will-revolut-launch-a-usd-stablecoin-in-2026",
+    "outcome": "No",
+    "asset": "17784964398700628575598402223520731622844306654847111532061418490692915696739",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xadf531a1f7b377d986ca4adf71a28408635b5f7e7f0be3a615243ebc675f4938",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
