@@ -5334,24 +5334,6 @@
     "reason": "market resolved: won"
   },
   {
-    "id": "0x635294ba83fe019df801f79d66a718895370f2c57eb7121aaf37bf078704b1bf:1265448065047321756201624147444526862090085487592730278852791042746368393216:BUY",
-    "time": 1798019691453,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Suzanne LaFrance win the 2027 Anchorage mayoral election?",
-    "slug": "will-suzanne-lafrance-win-the-2027-anchorage-mayoral-election",
-    "outcome": "Yes",
-    "asset": "1265448065047321756201624147444526862090085487592730278852791042746368393216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x635294ba83fe019df801f79d66a718895370f2c57eb7121aaf37bf078704b1bf",
-    "reason": "settles 2027-04-07, more than 2 days out"
-  },
-  {
     "id": "0xe4631e6046f82ab3834e0197044c54d77482544dbdc89e8e26f399d031561051:1265448065047321756201624147444526862090085487592730278852791042746368393216:BUY",
     "time": 1798019691484,
     "status": "SKIPPED",
@@ -10751,5 +10733,23 @@
     "pnl": null,
     "sourceTx": "0x2fc9ed663a6af209f5920c97c3b1e4402acd093c8b42924e06117c20df6f6f19",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x15f3f424c1ca85921fe8de7b3b56e00e7caf440fe3d425a65e0a287ba0e07fbd:810657075792756559886713979955729865503209765002099741719746300342693789696:BUY",
+    "time": 1798023788774,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Chaos Enforcers vs WW Team (BO3) - LG UltraGear Cup Group B",
+    "slug": "cs2-ce5-ww-2026-12-23",
+    "outcome": "Chaos Enforcers",
+    "asset": "810657075792756559886713979955729865503209765002099741719746300342693789696",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x15f3f424c1ca85921fe8de7b3b56e00e7caf440fe3d425a65e0a287ba0e07fbd",
+    "reason": "not enough cash ($1.72) for $5"
   }
 ]
