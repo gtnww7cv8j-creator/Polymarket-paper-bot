@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 23 Dec 2026 04:51:47 GMT · paper money only_
+_Updated Wed, 23 Dec 2026 04:52:48 GMT · paper money only_
 
 | Account value | Total P&L | Cash | Realized | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|
-| $212.17 | **$47.17** | $37.12 | $63.57 | 16 | 41 / 40 / 9 |
+| $212.15 | **$47.15** | $37.12 | $63.57 | 16 | 41 / 40 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.12 | xtxpleasecallme |
+| Russia x Ukraine major prisoner exchange by December 23, 2026? | No | $25.00 | $25.09 | xtxpleasecallme |
 | Will Core PCE MoM be 0.2% in November? | Yes | $21.18 | $20.07 | xtxpleasecallme |
 | Mavericks vs. Warriors: O/U 231.5 | Over | $17.36 | $23.22 | xtxpleasecallme |
 | Spurs vs. Nets: O/U 218.5 | Under | $16.54 | $16.39 | xtxpleasecallme |
