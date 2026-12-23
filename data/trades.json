@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0x08409e8d341c95216722bd675ebab975c1f092d4e1671177289a9f16e301231f:825789300283194674651833288542506546907634492572922648123681340142081015809:BUY",
-    "time": 1798050768864,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Zalgiris Kaunas vs. Valencia",
-    "slug": "euroleague-kaunas-valencia-2026-12-23",
-    "outcome": "Valencia",
-    "asset": "825789300283194674651833288542506546907634492572922648123681340142081015809",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x08409e8d341c95216722bd675ebab975c1f092d4e1671177289a9f16e301231f",
-    "reason": "too small: would be $0.09, minimum is $5"
-  },
-  {
     "id": "0xf988dc8c4cc6f161f6a015c8b30cc9c4a4bf3db7674f7da18d93e43d09e657eb:592131228179595958308717452711582876821650041280575816745837887120729964544:SELL",
     "time": 1798050770172,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0x6622a106f33070547e37bce7e60ee5a8a3ae1c4ecfd6a0fb0619b091da806f4a",
     "reason": "settles 2027-04-18, more than 2 days out"
+  },
+  {
+    "id": "0x2599efa635dff42e28d846fd9b6e5eb5edd0ebd05db5ca62ebd4cc748882e254:719379600475893928229696277225998419798044543747014175220524286363360559105:SELL",
+    "time": 1798053951030,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
+    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
+    "title": "Bitcoin Up or Down - December 23, 2:25PM-2:30PM ET",
+    "slug": "btc-updown-5m-1798053900",
+    "outcome": "Down",
+    "asset": "719379600475893928229696277225998419798044543747014175220524286363360559105",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2599efa635dff42e28d846fd9b6e5eb5edd0ebd05db5ca62ebd4cc748882e254",
+    "reason": "no matching position to sell"
   }
 ]
