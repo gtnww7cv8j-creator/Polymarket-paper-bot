@@ -5139,24 +5139,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xd4ccc2998c6fe7d5a2be580cae931af69b7415d3a76beec4ee7ddcee83467987:820949192478104461617706594017208640143333676539365468336175837109116993537:SELL",
-    "time": 1798003123995,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 12:15AM-12:20AM ET",
-    "slug": "btc-updown-5m-1798002900",
-    "outcome": "Down",
-    "asset": "820949192478104461617706594017208640143333676539365468336175837109116993537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd4ccc2998c6fe7d5a2be580cae931af69b7415d3a76beec4ee7ddcee83467987",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc0dd22b7e0ddd2b31a1d2dd344277a77152c96d3962c971a5483d41e60fb79f0:820949192478104461617706594017208640143333676539365468336175837109116993537:SELL",
     "time": 1798003124002,
     "status": "SKIPPED",
@@ -10662,5 +10644,23 @@
     "pnl": null,
     "sourceTx": "0x2c5cae482f0dfb7c22a7ae6005b99aabb7cbb1165b98ead42d7257f1224a57ca",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4af4b6d47d42002f0ddd341c11aae16fa955e2164efbb84aeb406bd91222ce21:12916221742014310012732619965216316870142729001285781797359115346549142141025:BUY",
+    "time": 1798009800649,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+    "slug": "will-john-lee-be-the-next-chief-executive-of-hong-kong",
+    "outcome": "Yes",
+    "asset": "12916221742014310012732619965216316870142729001285781797359115346549142141025",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4af4b6d47d42002f0ddd341c11aae16fa955e2164efbb84aeb406bd91222ce21",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
