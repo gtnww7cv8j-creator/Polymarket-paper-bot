@@ -207,24 +207,6 @@
     "reason": "trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05"
   },
   {
-    "id": "0x7b8971fba5991754ff93afa65e5ddb731f3d60992f5d55ea8e2e7de93aea453c:714310529498011454816203344078245243746543956834698574069027994085420433409:BUY",
-    "time": 1798049488368,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Louisiana vs. Jacksonville State",
-    "slug": "cfb-loulaf-jaxst-2026-12-23",
-    "outcome": "Jacksonville State",
-    "asset": "714310529498011454816203344078245243746543956834698574069027994085420433409",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7b8971fba5991754ff93afa65e5ddb731f3d60992f5d55ea8e2e7de93aea453c",
-    "reason": "bet limit: already $39.97 on this bet (max $43.64 = 25% of the account)"
-  },
-  {
     "id": "0xa37bd0fddaa80ad03fcec162e6b72fe64b0d1338f667f0b45703f3fb6e74d7bb:60953331900594527342588678000792388561050488042651109447945133897657984403462:BUY",
     "time": 1798049546688,
     "status": "SKIPPED",
@@ -5643,5 +5625,23 @@
     "pnl": null,
     "sourceTx": "0xd1f91fd088525a8c5cd695216b8be33393e8fad1c529bd327a9f76d45ad29d2f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x81f87f931fae2def8bfbc9ab77666963d37fda603c42c3fdcfb8791761d9c6f9:654128149655167553414547306573421946110777016483383221675412770069059469312:BUY",
+    "time": 1798052936962,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Thunder vs. Pelicans",
+    "slug": "nba-okc-nop-2026-12-23",
+    "outcome": "Thunder",
+    "asset": "654128149655167553414547306573421946110777016483383221675412770069059469312",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x81f87f931fae2def8bfbc9ab77666963d37fda603c42c3fdcfb8791761d9c6f9",
+    "reason": "too small: would be $1.50, minimum is $5"
   }
 ]
