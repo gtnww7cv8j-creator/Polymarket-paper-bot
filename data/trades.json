@@ -5317,24 +5317,6 @@
     "reason": "market resolved: lost"
   },
   {
-    "id": "0x0a43b75a4de1e3efebb798d4c1ddc7ba85a41f88f912a8a02f224f252b7a7c3f:1273797340358822135977681726033449101227393249265483164163126130015238881281:BUY",
-    "time": 1798014738552,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Democrats win the North Dakota Senate race in 2028?",
-    "slug": "will-the-democrats-win-the-north-dakota-senate-race-in-2028",
-    "outcome": "No",
-    "asset": "1273797340358822135977681726033449101227393249265483164163126130015238881281",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0a43b75a4de1e3efebb798d4c1ddc7ba85a41f88f912a8a02f224f252b7a7c3f",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0x5d1937989acc16ba81bcb7ef603c9fca565807a442f7cdde1519c8cf9bf4d87b:1193782342460961912601933791532847079702310525670699501422466035143128647424:BUY",
     "time": 1798014773291,
     "status": "SKIPPED",
@@ -10732,5 +10714,23 @@
     "pnl": null,
     "sourceTx": "0x3c6707d65d5dbd0b551428bb82b4b71a8f5c1d5e7131b8491f30912a0e6021ea",
     "reason": "too small: would be $2.65, minimum is $5"
+  },
+  {
+    "id": "0x86e6f7ce92e88fe0c11fa331e2b4c0dece69c41f34e320075a5fa3c64bd4f3e8:1350181286190391627027045518385124410596711503560655588791103658547195412737:BUY",
+    "time": 1798018874357,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
+    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-30-35",
+    "outcome": "No",
+    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195412737",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x86e6f7ce92e88fe0c11fa331e2b4c0dece69c41f34e320075a5fa3c64bd4f3e8",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
