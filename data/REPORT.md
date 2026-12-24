@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 23:45:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 23:46:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.54 | **-$16.46** | $127.40 | -$17.78 | $4.68 | 1 | 16 / 6 / 2 |
+| $148.73 | **-$16.27** | $127.40 | -$17.78 | $4.68 | 1 | 16 / 6 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
+| Texans vs. Eagles | Eagles | $19.82 | $21.33 | surfandturf |
 
 ## Latest trades
 
