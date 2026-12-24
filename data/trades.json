@@ -450,24 +450,6 @@
     "reason": "trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08"
   },
   {
-    "id": "0xef2ca4ac82a75bfcc560bbc653a75af411356718f8f706f5a76dad7055a5f4b0:648386096525350317609926519861768602813767061995196591879226319174472040449:SELL",
-    "time": 1798077121934,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 8:50PM-8:55PM ET",
-    "slug": "btc-updown-5m-1798077000",
-    "outcome": "Down",
-    "asset": "648386096525350317609926519861768602813767061995196591879226319174472040449",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xef2ca4ac82a75bfcc560bbc653a75af411356718f8f706f5a76dad7055a5f4b0",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf89ddfa6c16fed94dc7438d9592bb9c1cf87b59c8a683b4179eeda292e5a9feb:648386096525350317609926519861768602813767061995196591879226319174472040449:SELL",
     "time": 1798077121940,
     "status": "SKIPPED",
@@ -6013,5 +5995,23 @@
     "pnl": null,
     "sourceTx": "0x242162e825f8801e006a662ea75b9026fc5a007542667a30e7193cabc7197413",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x759c3639b61b8e60e24751babf75153e1b4a1dcb09ef1ae070ead7db2a238a36:684821038328642652795978990901701634819459144130584699292509723588112154625:BUY",
+    "time": 1798080533995,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Nuggets vs. Lakers: O/U 232.5",
+    "slug": "nba-den-lal-2026-12-23-total-232pt5",
+    "outcome": "Under",
+    "asset": "684821038328642652795978990901701634819459144130584699292509723588112154625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x759c3639b61b8e60e24751babf75153e1b4a1dcb09ef1ae070ead7db2a238a36",
+    "reason": "not enough cash ($3.42) for $12.16"
   }
 ]
