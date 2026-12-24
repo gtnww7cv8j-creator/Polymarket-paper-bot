@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xaab208435455b98feff08ccc4fa6d6bc272dfb359e8b907f4e2095b16a6bd11c:69316618826072188396045123477030525465117066469252331746384641135785154289148:BUY",
-    "time": 1798122785957,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Ilhan Omar federally charged by June 30, 2027?",
-    "slug": "ilhan-omar-federally-charged-by-june-30-2027",
-    "outcome": "No",
-    "asset": "69316618826072188396045123477030525465117066469252331746384641135785154289148",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaab208435455b98feff08ccc4fa6d6bc272dfb359e8b907f4e2095b16a6bd11c",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xbb6a376f5b2c0a43971864fbed838a5884bda45f169fd95e01a00f524d249120:60953331900594527342588678000792388561050488042651109447945133897657984403462:BUY",
     "time": 1798122785972,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0xc7b0c9e6b2933ddac77ad52335aa9f197d9b3168c4853f4c47f09540e24e4a23",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x096b6e0f0fad321fc2ecc10226dc1eb4ff86289c622c96249241c8c34aeedd04:44843612293642480292950110498928513630782368661929321511903833281946858354171:BUY",
+    "time": 1798127230649,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election?",
+    "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "44843612293642480292950110498928513630782368661929321511903833281946858354171",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x096b6e0f0fad321fc2ecc10226dc1eb4ff86289c622c96249241c8c34aeedd04",
+    "reason": "settles 2027-04-18, more than 2 days out"
   }
 ]
