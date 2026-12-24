@@ -1,21 +1,23 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 19:38:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 19:39:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.31 | **$37.31** | $181.17 | $35.99 | $4.25 | 1 | 14 / 5 / 1 |
+| $202.28 | **$37.28** | $179.74 | $35.99 | $4.25 | 2 | 14 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
+| Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 | $1.40 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 19:38 | BUY | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 |  | trader paid 0.949 · trader bet $29 vs usual $100 (0.3x) · Polymarket US aec-boxing-tamthi-melwat-2026-12-24 · 1.5 contracts avg 0.95 · fee $0.00 |
 | 12-24 14:25 | SETTLED | Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $9.45 | $1.86 | market resolved: won (Polymarket US) |
 | 12-24 14:00 | BUY | Texans vs. Eagles | Eagles | $19.82 |  | trader paid 0.25 · trader bet $2118 vs usual $15 (137.3x) · Polymarket US aec-nfl-hou-phi-2026-12-24 · 78.04 contracts avg 0.25 · fee $0.31 |
 | 12-24 13:50 | BUY | Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 |  | trader paid 0.85 · trader bet $21 vs usual $14 (1.5x) · Polymarket US astatc-dota2-leg-yes-2026-12-24-game1 · 9.45 contracts avg 0.8 · fee $0.03 |
@@ -55,4 +57,3 @@ _Updated Thu, 24 Dec 2026 19:38:11 GMT · paper money only · Polymarket US pric
 | 12-24 00:07 | BUY | Spread: Cavaliers (-9.5) | Wizards | $14.25 |  | trader paid 0.5 · trader bet $31113 vs usual $10918 (2.8x) · Polymarket US asc-nba-cle-was-2026-12-23-neg-9pt5 · 28.2 contracts avg 0.5 · fee $0.15 |
 | 12-23 23:40 | BUY | Spread: Hawks (-2.5) | Hawks | $19.03 |  | trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19 |
 | 12-23 22:54 | BUY | Jazz vs. Knicks | Knicks | $10.03 |  | trader paid 0.74 · trader bet $576 vs usual $12 (47.1x) · trimmed to $10.03 by the $45.73 bet limit · Polymarket US aec-nba-uta-ny-2026-12-23 · 13.3 contracts avg 0.75 · fee $0.05 |
-| 12-23 22:52 | BUY | Jazz vs. Knicks | Knicks | $5.58 |  | trader paid 0.7400000019 · trader bet $15 vs usual $14 (1.1x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 7.4 contracts avg 0.75 · fee $0.03 |
