@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xb166295d8b4c88405b7b16497032c51704d54b930050234410c6780fc405b597:826250864768757083264786491486517706115959826486157454665803667772218015745:BUY",
-    "time": 1798099188276,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Dota 2: Spirit Academy vs 4Pirates - Game 1 Winner",
-    "slug": "dota2-spirit1-4p-2026-12-24-game1",
-    "outcome": "4Pirates",
-    "asset": "826250864768757083264786491486517706115959826486157454665803667772218015745",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb166295d8b4c88405b7b16497032c51704d54b930050234410c6780fc405b597",
-    "reason": "slippage: average fill 0.5757 vs trader's 0.37 (55.6% higher, max 3%)"
-  },
-  {
     "id": "0xd28b928f40420ccc3524e64c0f8fb5e9e95caae2d4d69dfca5fe5308dd24bd68:106211812343654421206302213008885542790922407129014830661366097050497608623840:BUY",
     "time": 1798099188296,
     "status": "SKIPPED",
@@ -6258,6 +6240,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x4278732857f782fb37e059aa28a744f23d565e83cc031c32c4aebb1580d5a344",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xae53b329c6011ead269517c4f59e7ee9cf6ab24f366028821f84980d3440aca0:866628943979852703185587153911614512079638606010446503253263626518956867585:SELL",
+    "time": 1798102594994,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+    "title": "Bitcoin Up or Down - December 24, 3:55AM-4:00AM ET",
+    "slug": "btc-updown-5m-1798102500",
+    "outcome": "Down",
+    "asset": "866628943979852703185587153911614512079638606010446503253263626518956867585",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xae53b329c6011ead269517c4f59e7ee9cf6ab24f366028821f84980d3440aca0",
     "reason": "no matching position to sell"
   }
 ]
