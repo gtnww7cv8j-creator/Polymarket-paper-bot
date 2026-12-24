@@ -5181,7 +5181,7 @@
       "cost": 14.2062,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798025570677,
-      "lastPrice": 0.7462,
+      "lastPrice": 0.7766,
       "game": "nba-uta-nyk-2026-12-23",
       "crypto": false,
       "question": "nba-uta-nyk-2026-12-23:spreads",
@@ -5253,7 +5253,7 @@
       "cost": 45.7225,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798063654328,
-      "lastPrice": 0.5448,
+      "lastPrice": 0.5148,
       "game": "nba-uta-nyk-2026-12-23",
       "crypto": false,
       "question": "nba-uta-nyk-2026-12-23:moneyline",
@@ -5271,7 +5271,7 @@
       "cost": 19.0294,
       "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
       "openedAt": 1798069251494,
-      "lastPrice": 0.86,
+      "lastPrice": 0.87,
       "game": "nba-det-atl-2026-12-23",
       "crypto": false,
       "question": "nba-det-atl-2026-12-23:spreads",
@@ -5289,7 +5289,7 @@
       "cost": 14.25,
       "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
       "openedAt": 1798070822511,
-      "lastPrice": 0.5147,
+      "lastPrice": 0.615,
       "game": "nba-cle-was-2026-12-23",
       "crypto": false,
       "question": "nba-cle-was-2026-12-23:spreads",
@@ -5307,7 +5307,7 @@
       "cost": 19.0753,
       "copiedFrom": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
       "openedAt": 1798071062121,
-      "lastPrice": 0.6957,
+      "lastPrice": 0.62,
       "game": "cfb-stan-oregst-2026-12-23",
       "crypto": false,
       "question": "cfb-stan-oregst-2026-12-23:totals",
@@ -5316,6 +5316,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798075565051,
+  "updatedAt": 1798075607443,
   "startedAt": 1798025360029
 }
