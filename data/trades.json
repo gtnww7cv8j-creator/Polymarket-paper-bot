@@ -1195,24 +1195,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0b301fe40a4a5a1dfba8fba25d3cc73954f709ba4735798a52fa16282bbf4191:1223244805783939458500058611336103782631433582921724093551537847413006925825:BUY",
-    "time": 1798146661036,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donna Deegan win the 2027 Jacksonville mayoral election?",
-    "slug": "will-donna-deegan-win-the-2027-jacksonville-mayoral-election",
-    "outcome": "No",
-    "asset": "1223244805783939458500058611336103782631433582921724093551537847413006925825",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b301fe40a4a5a1dfba8fba25d3cc73954f709ba4735798a52fa16282bbf4191",
-    "reason": "settles 2027-03-10, more than 2 days out"
-  },
-  {
     "id": "0x6c46e911442bce649eb037b51fdefbe5333505b65a63de967fcc31d689e35e3f:524613666536024783271371193109860692933506401441848394985448006067624607745:SELL",
     "time": 1798146661296,
     "status": "SKIPPED",
@@ -6704,5 +6686,23 @@
     "pnl": null,
     "sourceTx": "0x4b7b50ae9d3cddda6e7a2e80d07c60b139db7daef46aed859f502a48f0863e7c",
     "reason": "settles 2027-11-03, more than 2 days out"
+  },
+  {
+    "id": "0x9d0ff3eb57b59a537549cb8020ab5e429810862ccbe68b4455d3f9351d2efe35:35021649434709954121341813182746960797268319555091681296558303142507148012882:BUY",
+    "time": 1798151849469,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Variational FDV above $200M one day after launch?",
+    "slug": "variational-fdv-above-200m-one-day-after-launch-918",
+    "outcome": "Yes",
+    "asset": "35021649434709954121341813182746960797268319555091681296558303142507148012882",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9d0ff3eb57b59a537549cb8020ab5e429810862ccbe68b4455d3f9351d2efe35",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
