@@ -1,7 +1,7 @@
 "Date (UTC)","Bet","Pick","Category","Copied from","Bought for ($)","Payout if wins ($)","Current cash out ($)","P&L ($)","Status"
 "2026-12-23 11:32","Spread: Knicks (-8.5)","Jazz","NBA","xtxpleasecallme",14.21,26.54,26.54,12.33,"Won"
 "2026-12-23 11:41","Spread: Air Force (-7.5)","Air Force","College Football","xtxpleasecallme",16.45,29.90,29.90,13.45,"Won"
-"2026-12-23 12:17","Raptors vs. Grizzlies: O/U 217.5","Under","NBA","xtxpleasecallme",8.12,15.46,0.15,-7.96,"Open"
+"2026-12-23 12:17","Raptors vs. Grizzlies: O/U 217.5","Under","NBA","xtxpleasecallme",8.12,15.46,0.15,-7.96,"Lost"
 "2026-12-23 13:16","Dota 2: Inner Circle vs MODUS - Game 1 Winner","MODUS","Esports","xtxpleasecallme",9.47,19.52,19.52,10.05,"Won"
 "2026-12-23 18:00","Thunder vs. Pelicans","Thunder","NBA","surfandturf",40.01,72.07,72.07,32.06,"Won"
 "2026-12-23 18:09","Louisiana vs. Jacksonville State","Jacksonville State","College Football","surfandturf",39.97,121.28,37.65,-2.31,"Sold"
@@ -9,14 +9,14 @@
 "2026-12-23 22:07","Jazz vs. Knicks","Knicks","NBA","skk1ch",45.72,61.25,11.40,-34.33,"Lost"
 "2026-12-23 23:40","Spread: Hawks (-2.5)","Hawks","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",19.03,36.94,36.94,17.91,"Won"
 "2026-12-24 00:07","Spread: Cavaliers (-9.5)","Wizards","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",14.25,28.20,0.00,-14.25,"Lost"
-"2026-12-24 00:11","Stanford vs. Oregon State: O/U 65.5","Over","College Football","sinasinner",19.08,37.03,27.44,8.36,"Open"
+"2026-12-24 00:11","Stanford vs. Oregon State: O/U 65.5","Over","College Football","sinasinner",19.08,37.03,27.64,8.56,"Open"
 "2026-12-24 01:44","Hornets vs. Magic","Hornets","NBA","xtxpleasecallme",21.45,26.06,26.06,4.61,"Won"
 "2026-12-24 02:34","Spread: Bucks (-4.5)","Timberwolves","NBA","xtxpleasecallme",20.56,21.19,20.98,0.41,"Open"
 "2026-12-24 02:34","Spurs vs. Nets","Spurs","NBA","xtxpleasecallme",20.56,22.08,22.08,1.52,"Won"
 "2026-12-24 02:42","Trail Blazers vs. Celtics: O/U 196.5","Under","NBA","xtxpleasecallme",41.93,46.50,0.00,-41.93,"Lost"
 
-"TOTAL (all bets)",,,,,348.01,,355.70,7.69,
+"TOTAL (all bets)",,,,,348.01,,355.90,7.89,
 "Fees paid (already in P&L)",,,,,,,3.20,,
 "Cash on hand",,,,,,,124.11,,
-"Account value",,,,,165.00,,172.69,7.69,"P&L vs $165 start"
-"Updated 2026-12-24 03:42 UTC · paper money only"
+"Account value",,,,,165.00,,172.89,7.89,"P&L vs $165 start"
+"Updated 2026-12-24 03:43 UTC · paper money only"
