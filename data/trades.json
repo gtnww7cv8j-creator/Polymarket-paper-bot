@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xe7937ea382659d002b9e7582739e3ee7018cefd393e633d3fef634e62b0f1d41:1035000128076140573463199953896051627427798250339495139050052406269249061633:BUY",
-    "time": 1798151915240,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 45m and 50m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-45m-and-50m",
-    "outcome": "No",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249061633",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe7937ea382659d002b9e7582739e3ee7018cefd393e633d3fef634e62b0f1d41",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x9baf150edd2fb4e69d2bb424bfd71c842c502cdf3bd9a39899338f15fb267db8:112102300479202150836709821481704106450251520171308558236568755073606807527745:BUY",
     "time": 1798151915257,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0xb67a48d606c11b8c0acb22da866941af660b0cace0d40f5804e9dabc173a48bf",
     "reason": "settles 2026-12-30, more than 2 days out"
+  },
+  {
+    "id": "0x46ee6e0db9e8ccc5b86d6103462b074814c897cb09c8758e5d0b8befcd406a4b:27694542143241791808097884839940442432285156527111911673026828540590135305336:BUY",
+    "time": 1798154739158,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump publicly insult Kevin Warsh by June 30, 2027?",
+    "slug": "trump-publicly-insults-warsh-by-june-30-2027",
+    "outcome": "No",
+    "asset": "27694542143241791808097884839940442432285156527111911673026828540590135305336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x46ee6e0db9e8ccc5b86d6103462b074814c897cb09c8758e5d0b8befcd406a4b",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
