@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x7d8167e87af4b59530ff6afda2e89c330f83ca2511cc7a7f49c1236e7925c1f5:742249098338788594739418967769934545583748324078593496801188282433951236097:SELL",
-    "time": 1798119810715,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 24, 8:40AM-8:45AM ET",
-    "slug": "btc-updown-5m-1798119600",
-    "outcome": "Down",
-    "asset": "742249098338788594739418967769934545583748324078593496801188282433951236097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7d8167e87af4b59530ff6afda2e89c330f83ca2511cc7a7f49c1236e7925c1f5",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x872e82087340f5fc298ca149bb9f9eee6d3cb01520c835b9b8dd46397aeb11dc:742249098338788594739418967769934545583748324078593496801188282433951236097:SELL",
     "time": 1798119810720,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0xff1dff26d289eef25a164074a71d31f626048c098a4d44079b683de58b913c33",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xdf439daf40ebb278be8e896dfcf4602bd13f48994fc4e1d4ebd71eb46426c9b1:965315004198592078205055392026943842061526797159398540270804522803646174977:BUY",
+    "time": 1798122888418,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
+    "outcome": "No",
+    "asset": "965315004198592078205055392026943842061526797159398540270804522803646174977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdf439daf40ebb278be8e896dfcf4602bd13f48994fc4e1d4ebd71eb46426c9b1",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
