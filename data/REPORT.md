@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 21:13:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 21:14:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.35 | **$37.35** | $164.71 | $36.06 | $4.37 | 3 | 15 / 5 / 1 |
+| $202.52 | **$37.52** | $164.71 | $36.06 | $4.37 | 3 | 15 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $8.61 | $7.96 | skk1ch |
+| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $8.61 | $8.13 | skk1ch |
 | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $7.93 | $8.54 | skk1ch |
 
 ## Latest trades
