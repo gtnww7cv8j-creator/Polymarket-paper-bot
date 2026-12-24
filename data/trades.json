@@ -734,24 +734,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xd7aa3b6ca3cdf470fe78ded08b380bd3d22f7816fcd561258a576f5a010fd651:1035000128076140573463199953896051627427798250339495139050052406269249062145:BUY",
-    "time": 1798084480959,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 55m and 60m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-between-55m-and-60m",
-    "outcome": "No",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd7aa3b6ca3cdf470fe78ded08b380bd3d22f7816fcd561258a576f5a010fd651",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xe0d798a59d3fbb2025098e7b42d29ba3d406b3029a20729a23b8fbd4512fec3b:728695872206100717632451545151299503967441863880134504040491997128174862336:BUY",
     "time": 1798084481168,
     "status": "SKIPPED",
@@ -6225,5 +6207,23 @@
     "pnl": null,
     "sourceTx": "0xb9128563b7f4ffe6ed4e3a1da748600be8704e3d07b9623c13f5f6240eeabcba",
     "reason": "too small: would be $2.47, minimum is $5"
+  },
+  {
+    "id": "0xc1897ce9a6bcfc7df2e4377d84505e75d028df7872309ac60dc90a86e6b26d65:1085829455832702540529868102081666066252832291857826292485829835291552120833:BUY",
+    "time": 1798089231943,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mike Braun be the 2028 Republican nominee for Governor of Indiana?",
+    "slug": "will-mike-braun-be-the-2028-republican-nominee-for-governor-of-indiana",
+    "outcome": "No",
+    "asset": "1085829455832702540529868102081666066252832291857826292485829835291552120833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1897ce9a6bcfc7df2e4377d84505e75d028df7872309ac60dc90a86e6b26d65",
+    "reason": "settles 2028-05-03, more than 2 days out"
   }
 ]
