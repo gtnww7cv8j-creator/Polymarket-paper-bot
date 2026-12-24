@@ -1,0 +1,33 @@
+weather buys checked 32, would match 2
+FILLED | not a °F range bet | Will the lowest temperature in Beijing be -10°C on December 22? | Yes
+FILLED | NO: no Denver temperature market on Polymarket US | Will the highest temperature in Denver be between 32°F and 33°F on December 22? | Yes
+FILLED | NO: no Denver temperature market on Polymarket US | Will the highest temperature in Denver be between 30°F and 31°F on December 22? | Yes
+FILLED | not a °F range bet | Will the lowest temperature in Moscow be 0°C on December 22? | No
+FILLED | not a °F range bet | Will the highest temperature in Cape Town be 21°C on December 22? | Yes
+FILLED | YES: tc-temp-seahigh-2026-12-23-gte42lt43f (KSEA) | Will the highest temperature in Seattle be between 42°F and 43°F on December 23? | No
+FILLED | not a °F range bet | Will the highest temperature in Cape Town be 23°C on December 22? | No
+FILLED | not a °F range bet | Will the highest temperature in Istanbul be 15°C on December 23? | No
+FILLED | not a °F range bet | Will the highest temperature in Istanbul be 14°C on December 22? | Yes
+FILLED | NO: Polymarket US has no Seattle market with that exact range | Will the highest temperature in Seattle be between 36°F and 37°F on December 22? | No
+FILLED | not a °F range bet | Will the highest temperature in Panama City be 33°C on December 22? | No
+FILLED | not a °F range bet | Will the highest temperature in Wellington be 22°C on December 24? | No
+SKIPPED | not a °F range bet | Will the highest temperature in Istanbul be 16°C on December 23? | No
+SKIPPED | not a °F range bet | Will the lowest temperature in Jeddah be 28°C on December 24? | No
+SKIPPED | not a °F range bet | Will the lowest temperature in Milan be 0°C on December 23? | No
+SKIPPED | not a °F range bet | Will the highest temperature in Istanbul be 15°C on December 23? | Yes
+SKIPPED | not a °F range bet | Will the highest temperature in Istanbul be 17°C on December 23? | Yes
+SKIPPED | not a °F range bet | Will the highest temperature in Cape Town be 32°C on December 24? | Yes
+SKIPPED | not a °F range bet | Will the highest temperature in Istanbul be 11°C on December 24? | No
+SKIPPED | not a °F range bet | Will the lowest temperature in Milan be 0°C on December 23? | Yes
+SKIPPED | NO: Polymarket US has no Austin market with that exact range | Will the lowest temperature in Austin be between 42°F and 43°F on December 23? | Yes
+SKIPPED | not a °F range bet | Will the highest temperature in Panama City be 34°C on December 24? | No
+SKIPPED | not a °F range bet | Will the highest temperature in Panama City be 33°C on December 23? | Yes
+SKIPPED | not a °F range bet | Will the lowest temperature in Munich be 3°C on December 24? | Yes
+SKIPPED | not a °F range bet | Will the lowest temperature in Tokyo be -1°C on December 26? | No
+SKIPPED | not a °F range bet | Will the highest temperature in Cape Town be 33°C on December 25? | No
+SKIPPED | not a °F range bet | Will the lowest temperature in Tokyo be 1°C on December 26? | No
+SKIPPED | NO: no Denver temperature market on Polymarket US | Will the highest temperature in Denver be between 50°F and 51°F on December 25? | No
+SKIPPED | NO: no Denver temperature market on Polymarket US | Will the highest temperature in Denver be between 52°F and 53°F on December 25? | No
+SKIPPED | YES: tc-temp-auslow-2026-12-26-lt38f (KAUS) | Will the lowest temperature in Austin be 37°F or below on December 26? | Yes
+SKIPPED | not a °F range bet | Will the lowest temperature in Karachi be 8°C on December 25? | Yes
+SKIPPED | NO: no Denver temperature market on Polymarket US | Will the highest temperature in Denver be between 42°F and 43°F on December 24? | Yes
