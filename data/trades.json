@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7f74a20be995fdc056942877b6234720bebad721330e48e12b236b990702d65f:1343682206965047058727021154822193045632021220663122641302591132092275360512:BUY",
-    "time": 1798132466713,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-275m-and-300m-by-january-31",
-    "outcome": "Yes",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275360512",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7f74a20be995fdc056942877b6234720bebad721330e48e12b236b990702d65f",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xb56d431042e20049056c968e2b479d78d1db0193726ffba04b5268f2c71061b4:1126832417576764316393683643595034111132025135107839472130271503991781196800:BUY",
     "time": 1798132500425,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x6378dc436a080a9710c658ec724aba90701b3da4883f0063b4e9bd965d5590b5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc9e189f30dfcab4058fbb1272ffa4c665a66a39c8f8e5ebc30ecafd1e495a631:34646801395496670799313959351083515764310677152394042263222884411161741802728:BUY",
+    "time": 1798136084874,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 35 and 44 on December 24?",
+    "slug": "will-the-fear-greed-index-be-35-44-on-december-24-2026",
+    "outcome": "Yes",
+    "asset": "34646801395496670799313959351083515764310677152394042263222884411161741802728",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc9e189f30dfcab4058fbb1272ffa4c665a66a39c8f8e5ebc30ecafd1e495a631",
+    "reason": "too small: would be $0.92, minimum is $5"
   }
 ]
