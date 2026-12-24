@@ -770,24 +770,6 @@
     "reason": "trader paid 0.54 · trader bet $14 vs usual $9 (1.4x) · Polymarket US aec-nba-gs-lac-2026-12-23 · 12.87 contracts avg 0.55 · fee $0.07"
   },
   {
-    "id": "0xd2e93ee0af498f7ce529938dddf123ef277dca46984b97926e5d667e00760b79:58245321437983411448484161977272186821888458012120716560086572653740903784278:BUY",
-    "time": 1798088895585,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-    "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
-    "outcome": "No",
-    "asset": "58245321437983411448484161977272186821888458012120716560086572653740903784278",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd2e93ee0af498f7ce529938dddf123ef277dca46984b97926e5d667e00760b79",
-    "reason": "settles 2027-01-11, more than 2 days out"
-  },
-  {
     "id": "0xe31962ed4d82adf880d519142c337b8fae0c6b7c0d0ab8e28424016aa9fc288b:796098010015759757409298032672368244281031186821742624357537542557870850048:BUY",
     "time": 1798088896848,
     "status": "FILLED",
@@ -805,24 +787,6 @@
     "sourceTx": "0xe31962ed4d82adf880d519142c337b8fae0c6b7c0d0ab8e28424016aa9fc288b",
     "fee": 0.12,
     "reason": "trader paid 0.69 · trader bet $5476 vs usual $15 (358.3x) · Polymarket US aec-nba-dal-sac-2026-12-23 · 26.36 contracts avg 0.69 · fee $0.12"
-  },
-  {
-    "id": "0x428679f4998ec8610faf4d629d1913c5ebdd393af5e69f3101f43af765fb110d:58245321437983411448484161977272186821888458012120716560086572653740903784278:BUY",
-    "time": 1798088943097,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
-    "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
-    "outcome": "No",
-    "asset": "58245321437983411448484161977272186821888458012120716560086572653740903784278",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x428679f4998ec8610faf4d629d1913c5ebdd393af5e69f3101f43af765fb110d",
-    "reason": "settles 2027-01-11, more than 2 days out"
   },
   {
     "id": "0x1762559ba674eb4f71568be354a6d9f3ea46392e96cc992d12a68876d6ac58aa:796098010015759757409298032672368244281031186821742624357537542557870850048:BUY",
@@ -6258,6 +6222,42 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x1c43c7abf07aa084ebdc7fd0685bc8118fac66be5bfe7d0e199d2c4951119fdf",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x155cad6da40660fb572980799e1f8758350e0b3a8965f819311d89d450c5fa70:91023234231943539626782545682358858570790418912619367379974700742150163050617:BUY",
+    "time": 1798093937636,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ilya Sorokin win the 2026-27 Vezina Trophy?",
+    "slug": "will-ilya-sorokin-win-the-2026-27-vezina-trophy",
+    "outcome": "No",
+    "asset": "91023234231943539626782545682358858570790418912619367379974700742150163050617",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x155cad6da40660fb572980799e1f8758350e0b3a8965f819311d89d450c5fa70",
+    "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xbe1954f2424c0b4ed244f999e12ab6aa6152076627f12bfe546303b26222e424:457887422412994553336860832236623727297984438971496747687530764824737742849:SELL",
+    "time": 1798093939372,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 24, 1:30AM-1:35AM ET",
+    "slug": "btc-updown-5m-1798093800",
+    "outcome": "Down",
+    "asset": "457887422412994553336860832236623727297984438971496747687530764824737742849",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbe1954f2424c0b4ed244f999e12ab6aa6152076627f12bfe546303b26222e424",
     "reason": "no matching position to sell"
   }
 ]
