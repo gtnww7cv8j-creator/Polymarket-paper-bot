@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 00:26:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 00:27:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $186.86 | **$21.86** | $3.64 | $15.49 | $2.82 | 8 | 2 / 0 / 1 |
+| $186.69 | **$21.69** | $3.64 | $15.49 | $2.82 | 8 | 2 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Jazz vs. Knicks | Knicks | $45.72 | $45.33 | skk1ch |
+| Jazz vs. Knicks | Knicks | $45.72 | $45.07 | skk1ch |
 | Thunder vs. Pelicans | Thunder | $40.01 | $39.99 | surfandturf |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $18.89 | sinasinner |
-| Spread: Hawks (-2.5) | Hawks | $19.03 | $20.59 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Spread: Air Force (-7.5) | Air Force | $16.45 | $28.99 | xtxpleasecallme |
-| Spread: Cavaliers (-9.5) | Wizards | $14.25 | $8.89 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Spread: Knicks (-8.5) | Jazz | $14.21 | $13.13 | xtxpleasecallme |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $18.70 | sinasinner |
+| Spread: Hawks (-2.5) | Hawks | $19.03 | $20.32 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Spread: Air Force (-7.5) | Air Force | $16.45 | $28.98 | xtxpleasecallme |
+| Spread: Cavaliers (-9.5) | Wizards | $14.25 | $9.18 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Spread: Knicks (-8.5) | Jazz | $14.21 | $13.39 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $7.42 | xtxpleasecallme |
 
 ## Latest trades
