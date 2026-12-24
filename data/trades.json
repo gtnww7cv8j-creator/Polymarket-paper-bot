@@ -414,24 +414,6 @@
     "reason": "trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19"
   },
   {
-    "id": "0xe348f2e4a65f006853ec08caf1c1e9fd6c06b0bce0f70e842b0589253e56e2ee:99061003978971013000079942884922293053843966690826069938307995582100883345547:BUY",
-    "time": 1798071193144,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $320M and $340M by December 31?",
-    "slug": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-320m-and-340m-by-december-31",
-    "outcome": "Yes",
-    "asset": "99061003978971013000079942884922293053843966690826069938307995582100883345547",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe348f2e4a65f006853ec08caf1c1e9fd6c06b0bce0f70e842b0589253e56e2ee",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x02af5f5fad1f7d8b3db90e9cb6ec25a87c84736a2b0bb2567ce2b1c869d86435:99061003978971013000079942884922293053843966690826069938307995582100883345547:BUY",
     "time": 1798071193150,
     "status": "SKIPPED",
@@ -5812,5 +5794,23 @@
     "pnl": null,
     "sourceTx": "0x03a9c259b4f22c28db1f536c2735e76b9935eb503bd34efdacde4143d2416b1e",
     "reason": "not enough cash ($3.64) for $20.37"
+  },
+  {
+    "id": "0x4d765871dcbff6f7faecdac6fd841a96cdbd208c9852c4844ee03f2126c74d0e:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
+    "time": 1798073447185,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: Oregon State (-1.5)",
+    "slug": "cfb-stan-oregst-2026-12-23-spread-home-1pt5",
+    "outcome": "Oregon State",
+    "asset": "703249751145620577270229731946667511090484553817756051735448236371757498368",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4d765871dcbff6f7faecdac6fd841a96cdbd208c9852c4844ee03f2126c74d0e",
+    "reason": "too small: would be $0.16, minimum is $5"
   }
 ]
