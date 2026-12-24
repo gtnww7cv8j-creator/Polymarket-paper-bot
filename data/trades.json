@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7c4a24f76b977b897d6feeadaefa9a6fd3f2de59314d5e80bf756965b61adeb2:651716579615258510488910017264015892492771318061069851939894873670908116993:SELL",
-    "time": 1798099624175,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa12d726d08f50fca28c207f704f8737159ffa36f",
-    "traderName": "0x2355df3Aec7f22576442096e6290BF4f6Db36949-1779887591059",
-    "title": "Bitcoin Up or Down - December 24, 3:05AM-3:10AM ET",
-    "slug": "btc-updown-5m-1798099500",
-    "outcome": "Down",
-    "asset": "651716579615258510488910017264015892492771318061069851939894873670908116993",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7c4a24f76b977b897d6feeadaefa9a6fd3f2de59314d5e80bf756965b61adeb2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xa819dd8822504d491e1ce02723b80524b116db97288e1a672d362d1f4261c6b7:24008301120639626284183659345425473336217777877996805928583982207989440857223:BUY",
     "time": 1798099689159,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x4b40cb44cc0e5a3a7a340dea624f1c7e381c08cbb6382fc9282a5c7f662ff637",
     "reason": "too small: would be $3.68, minimum is $5"
+  },
+  {
+    "id": "0x8c60194ff74ea98b570f9a88a6fedd73632408fa7f18ec02279186a581784e28:13394696100182000159316053576482363237755253341615031461653020046207420190222:BUY",
+    "time": 1798104481489,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+    "slug": "b200-average-rental-price-in-december-2026-above-8pt40",
+    "outcome": "Yes",
+    "asset": "13394696100182000159316053576482363237755253341615031461653020046207420190222",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8c60194ff74ea98b570f9a88a6fedd73632408fa7f18ec02279186a581784e28",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
