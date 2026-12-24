@@ -145,6 +145,29 @@ export async function matchShipping(question: string, outcome: string, endIso?: 
   return { slug, long: /^yes$/i.test(outcome), label: slug };
 }
 
+// Daily temperature bets. Polymarket US lists some US cities as tc-temp-<code>high|low-<date>-<range>, settled on
+// the NWS daily climate report; the regular site settles on hourly METAR readings. We only match when it's the
+// same airport station, same day and exactly the same range (we then hold and settle the real US contract).
+const TEMP_CITY: Record<string, string> = { "atlanta": "atl", "san francisco": "sfo", "los angeles": "lax", "miami": "mia", "seattle": "sea",
+  "austin": "aus", "nyc": "nyc", "new york city": "nyc", "new york": "nyc", "chicago": "mdw", "philadelphia": "phl", "des moines": "dsm" };
+export async function matchWeather(question: string, outcome: string, intlSource: string, endIso?: string): Promise<UsPick | string | null> {
+  const m = question.match(/^Will the (highest|lowest) temperature in (.+?) be (?:between (\d+)°F and (\d+)°F|(\d+)°F or below|(\d+)°F or higher) on (\w+ \d{1,2})\?/i);
+  if (!m || !/^(yes|no)$/i.test(outcome)) return null;
+  const code = TEMP_CITY[m[2].toLowerCase()];
+  if (!code) return `no ${m[2]} temperature market on Polymarket US`;
+  const year = endIso ? new Date(endIso).getUTCFullYear() : new Date().getUTCFullYear();
+  const day = Date.parse(`${m[7]}, ${year} 12:00 UTC`);
+  if (isNaN(day)) return null;
+  const range = m[3] ? `gte${m[3]}lt${m[4]}f` : m[5] ? `lt${Number(m[5]) + 1}f` : `gte${m[6]}f`;
+  const slug = `tc-temp-${code}${m[1].toLowerCase() === "highest" ? "high" : "low"}-${new Date(day).toISOString().slice(0, 10)}-${range}`;
+  const mk = (await usGet(`/market/slug/${slug}`))?.market;
+  if (!mk) return `Polymarket US has no ${m[2]} market with that exact range`;
+  const usStation = String(mk.description ?? "").match(/\((K[A-Z]{3})\)/)?.[1];
+  const inStation = intlSource.match(/(?:ids=|\/)(K[A-Z]{3})\b/)?.[1];
+  if (!usStation || !inStation || usStation !== inStation) return `different weather station (${inStation ?? "?"} vs ${usStation ?? "?"} on Polymarket US)`;
+  return { slug, long: /^yes$/i.test(outcome), label: `${slug} (${usStation})` };
+}
+
 // Prices for one side. The book is quoted for the "long" side; the other side is its mirror (1 - price).
 export async function usQuote(slug: string, long: boolean): Promise<{ buy: number | null; sell: number | null; state?: string }> {
   const d = (await usGet(`/markets/${slug}/bbo`))?.marketData;
