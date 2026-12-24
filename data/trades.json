@@ -1159,24 +1159,6 @@
     "reason": "trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01"
   },
   {
-    "id": "0x20b95712f2aba35396115b142b06595e82b45dba3a3d64f90c8ba0e8ac34050a:624140480270390804694916113805568418458271640051657231223835304631042310144:SELL",
-    "time": 1798144107053,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 24, 3:25PM-3:30PM ET",
-    "slug": "btc-updown-5m-1798143900",
-    "outcome": "Up",
-    "asset": "624140480270390804694916113805568418458271640051657231223835304631042310144",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x20b95712f2aba35396115b142b06595e82b45dba3a3d64f90c8ba0e8ac34050a",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xca6a0a2c5e5d605dc4a90cf3f911cc5aa94ee4ee3fc7689da281243b7f424994:624140480270390804694916113805568418458271640051657231223835304631042310145:SELL",
     "time": 1798144152983,
     "status": "SKIPPED",
@@ -6629,5 +6611,23 @@
     "pnl": null,
     "sourceTx": "0xfd0c8f14b2a55af20649244def37e01d44f7a50f6d6927d676c640b7f0feaffc",
     "reason": "settles 2027-02-12, more than 2 days out"
+  },
+  {
+    "id": "0x477a88807068c3c6adc0db47bc370b3bbe82cd4f9c5aaaa421d583d346b8f733:72962513771036677377135298613716499993694242668196309036234540927473811552306:BUY",
+    "time": 1798148096669,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US birth rate in 2026 be 52.5 or higher?",
+    "slug": "will-the-us-birth-rate-in-2026-be-52pt5-or-higher",
+    "outcome": "Yes",
+    "asset": "72962513771036677377135298613716499993694242668196309036234540927473811552306",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x477a88807068c3c6adc0db47bc370b3bbe82cd4f9c5aaaa421d583d346b8f733",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
