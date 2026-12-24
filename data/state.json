@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 195.3173,
-  "realizedPnl": 37.4658,
+  "cash": 208.1873,
+  "realizedPnl": 43.1873,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5178,26 +5178,7 @@
     "0x7927bd832b917997342679e138381f8d81880ba1d29e1d63d0cc77909c522e92:585251112778580404918865403794473209180965834432842463941707202385164632065:SELL",
     "0x9831759b5dd6e02ceb52a7d25dc9dbc190ba24b16a240cf6bb5c7a676a0007f1:585251112778580404918865403794473209180965834432842463941707202385164632064:SELL"
   ],
-  "positions": {
-    "605339370500239112592855835428801055854749695565929158077331787530211688449": {
-      "asset": "605339370500239112592855835428801055854749695565929158077331787530211688449",
-      "conditionId": "0x01569c2529c2b7692efd04d1db1962662c000000000000000000000000000000",
-      "title": "Warriors vs. Clippers",
-      "slug": "nba-gsw-lac-2026-12-23",
-      "outcome": "Clippers",
-      "shares": 12.87,
-      "cost": 7.1485,
-      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-      "openedAt": 1798088323616,
-      "lastPrice": 0.99,
-      "game": "nba-gsw-lac-2026-12-23",
-      "crypto": false,
-      "question": "nba-gsw-lac-2026-12-23:moneyline",
-      "usSlug": "aec-nba-gs-lac-2026-12-23",
-      "usLong": false,
-      "fees": 0.07
-    }
-  },
-  "updatedAt": 1798092711767,
+  "positions": {},
+  "updatedAt": 1798092778138,
   "startedAt": 1798025360029
 }

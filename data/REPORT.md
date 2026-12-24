@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 06:12:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 06:13:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $208.06 | **$43.06** | $195.32 | $37.47 | $3.57 | 1 | 11 / 4 / 1 |
+| $208.19 | **$43.19** | $208.19 | $43.19 | $3.57 | 0 | 12 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Warriors vs. Clippers | Clippers | $7.15 | $12.74 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 06:12 | SETTLED | Warriors vs. Clippers | Clippers | $12.87 | $5.72 | market resolved: won (Polymarket US) |
 | 12-24 05:44 | SETTLED | Mavericks vs. Kings | Mavericks | $65.91 | $20.13 | market resolved: won (Polymarket US) |
 | 12-24 05:09 | BUY | Mavericks vs. Kings | Mavericks | $9.17 |  | trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06 |
 | 12-24 05:09 | BUY | Mavericks vs. Kings | Mavericks | $18.29 |  | trader paid 0.6900000008 · trader bet $223 vs usual $15 (14.6x) · Polymarket US aec-nba-dal-sac-2026-12-23 · 26.34 contracts avg 0.69 · fee $0.12 |
@@ -55,4 +55,3 @@ _Updated Thu, 24 Dec 2026 06:12:16 GMT · paper money only · Polymarket US pric
 | 12-23 18:11 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.36 |  | trader paid 0.32 · trader bet $368 vs usual $44 (8.4x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.67 contracts avg 0.325 · fee $0.24 |
 | 12-23 18:10 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $5.20 |  | trader paid 0.32 · trader bet $54 vs usual $52 (1.0x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 15.78 contracts avg 0.325 · fee $0.07 |
 | 12-23 18:09 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.41 |  | trader paid 0.32 · trader bet $2102 vs usual $107 (19.7x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.83 contracts avg 0.325 · fee $0.24 |
-| 12-23 18:07 | BUY | Thunder vs. Pelicans | Thunder | $17.48 |  | trader paid 0.55 · trader bet $611 vs usual $107 (5.7x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.49 contracts avg 0.55 · fee $0.16 |

@@ -6242,5 +6242,22 @@
     "pnl": null,
     "sourceTx": "0x9831759b5dd6e02ceb52a7d25dc9dbc190ba24b16a240cf6bb5c7a676a0007f1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:605339370500239112592855835428801055854749695565929158077331787530211688449",
+    "time": 1798092745156,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Warriors vs. Clippers",
+    "slug": "nba-gsw-lac-2026-12-23",
+    "outcome": "Clippers",
+    "asset": "605339370500239112592855835428801055854749695565929158077331787530211688449",
+    "price": 1,
+    "shares": 12.87,
+    "usd": 12.87,
+    "pnl": 5.7215,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
