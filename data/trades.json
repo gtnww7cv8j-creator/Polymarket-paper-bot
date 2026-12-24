@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x43767706d4061e8f021eeb03f39f881081d2ddeabfad45ee425cb5d1a3d03fb8:651716579615258510488910017264015892492771318061069851939894873670908116992:SELL",
-    "time": 1798099590284,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 24, 3:05AM-3:10AM ET",
-    "slug": "btc-updown-5m-1798099500",
-    "outcome": "Up",
-    "asset": "651716579615258510488910017264015892492771318061069851939894873670908116992",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x43767706d4061e8f021eeb03f39f881081d2ddeabfad45ee425cb5d1a3d03fb8",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x45d3808419c3f2ed251368e19d8c19f7debc85b8a6beaeff2a5642167da880fc:651716579615258510488910017264015892492771318061069851939894873670908116992:SELL",
     "time": 1798099590287,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0xa14236c7fbf34a4f4cc54eb2e67bc7e57500b4fcb26104ceb94948652a57acfa",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3b90d3ef87851b9a2be6f30e875c4a1978ef1c2c263d3b78bce6a40d83c8c4e2:714332867536282212093487684060471831536452407518001180804714366340826136577:BUY",
+    "time": 1798103843945,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Games Total: O/U 2.5",
+    "slug": "dota2-z10-p-2026-12-24-total-games-2pt5",
+    "outcome": "Under",
+    "asset": "714332867536282212093487684060471831536452407518001180804714366340826136577",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3b90d3ef87851b9a2be6f30e875c4a1978ef1c2c263d3b78bce6a40d83c8c4e2",
+    "reason": "not offered on Polymarket US: no 2.5 total on Polymarket US"
   }
 ]
