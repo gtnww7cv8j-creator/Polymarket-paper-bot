@@ -827,24 +827,6 @@
     "reason": "trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06"
   },
   {
-    "id": "0xd89b3f13ba05ca37164caac16a589686b9836fedb35bd181c214079374a2cb79:96076518431843920442292630367661417212274890671660279177527169049762638545307:BUY",
-    "time": 1798090757924,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
-    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
-    "outcome": "Yes",
-    "asset": "96076518431843920442292630367661417212274890671660279177527169049762638545307",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd89b3f13ba05ca37164caac16a589686b9836fedb35bd181c214079374a2cb79",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb822cef79f310d1de28ab2ee4272e8dee984e48f9c7c6997481f85a8e4e5bb43:90326043611688025904774849341049408939568844984288425332765960151310715947063:BUY",
     "time": 1798090826397,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x5649fc3422ae79e0fcd155ffe274a17b9310ffe32b28146ca90cb3fe621784f3",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x55b0f9e0b15c31e19f3af715368d1243cf3c21ac336a577bff27316d3b7499c4:21575452230707313561485187526362975936855391313074447390258586806901709036007:BUY",
+    "time": 1798095863823,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "No",
+    "asset": "21575452230707313561485187526362975936855391313074447390258586806901709036007",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x55b0f9e0b15c31e19f3af715368d1243cf3c21ac336a577bff27316d3b7499c4",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
