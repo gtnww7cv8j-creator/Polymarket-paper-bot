@@ -5189,7 +5189,7 @@
       "cost": 7.1485,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798088323616,
-      "lastPrice": 0.8369,
+      "lastPrice": 0.9084,
       "game": "nba-gsw-lac-2026-12-23",
       "crypto": false,
       "question": "nba-gsw-lac-2026-12-23:moneyline",
@@ -5216,6 +5216,6 @@
       "fees": 0.3
     }
   },
-  "updatedAt": 1798090757926,
+  "updatedAt": 1798090795439,
   "startedAt": 1798025360029
 }
