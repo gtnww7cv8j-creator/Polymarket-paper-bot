@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xaf5c677f2285a94a5a3bdd00e27730358cc1afe5357a2462d5efaf63e60b90ac:610687516735216107079437996415047761947621203477376060400420408951494934529:SELL",
-    "time": 1798118745265,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 24, 8:25AM-8:30AM ET",
-    "slug": "btc-updown-5m-1798118700",
-    "outcome": "Down",
-    "asset": "610687516735216107079437996415047761947621203477376060400420408951494934529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf5c677f2285a94a5a3bdd00e27730358cc1afe5357a2462d5efaf63e60b90ac",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x131f555e038a1ab1ddc745d7bf7099ee3204a25a0bf246d5ca33e0efacbacd79:610687516735216107079437996415047761947621203477376060400420408951494934529:SELL",
     "time": 1798118745270,
     "status": "SKIPPED",
@@ -6426,5 +6408,23 @@
     "pnl": null,
     "sourceTx": "0xd1e421d42fe7bf3b3f309e0dd5789993e8012b5d2d4ac329a484a75c24b0cd53",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc256fbdd8b40b77dc98af644c395bda3b90af1fad078be5bbaad8afa6f943b33:60953331900594527342588678000792388561050488042651109447945133897657984403462:BUY",
+    "time": 1798121378242,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+    "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+    "outcome": "No",
+    "asset": "60953331900594527342588678000792388561050488042651109447945133897657984403462",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc256fbdd8b40b77dc98af644c395bda3b90af1fad078be5bbaad8afa6f943b33",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
