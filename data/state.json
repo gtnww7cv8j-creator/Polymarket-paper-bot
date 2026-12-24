@@ -5227,7 +5227,7 @@
       "cost": 6.6665,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798143031136,
-      "lastPrice": 0.3352,
+      "lastPrice": 0.34,
       "game": "boxing-camero-mayer-2026-12-24",
       "crypto": false,
       "question": "boxing-camero-mayer-2026-12-24:moneyline",
@@ -5236,6 +5236,6 @@
       "fees": 0.09
     }
   },
-  "updatedAt": 1798143170154,
+  "updatedAt": 1798143229411,
   "startedAt": 1798025360029
 }
