@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 10:44:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 10:45:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $219.85 | **$54.85** | $194.78 | $43.19 | $3.68 | 1 | 12 / 4 / 1 |
+| $220.11 | **$55.11** | $220.11 | $55.11 | $3.68 | 0 | 13 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Spirit Academy vs 4Pirates - Game 2 Winner | 4Pirates | $13.40 | $25.07 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 10:44 | SETTLED | Dota 2: Spirit Academy vs 4Pirates - Game 2 Winner | 4Pirates | $25.33 | $11.93 | market resolved: won (Polymarket US) |
 | 12-24 10:30 | BUY | Dota 2: Spirit Academy vs 4Pirates - Game 2 Winner | 4Pirates | $8.02 |  | trader paid 0.7400000072 · trader bet $18 vs usual $12 (1.6x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 10.56 contracts avg 0.7555 over 3 price levels · fee $0.04 |
 | 12-24 09:33 | BUY | Dota 2: Spirit Academy vs 4Pirates - Game 2 Winner | 4Pirates | $5.39 |  | trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07 |
 | 12-24 06:12 | SETTLED | Warriors vs. Clippers | Clippers | $12.87 | $5.72 | market resolved: won (Polymarket US) |
@@ -55,4 +55,3 @@ _Updated Thu, 24 Dec 2026 10:44:41 GMT · paper money only · Polymarket US pric
 | 12-23 19:04 | BUY | Louisiana vs. Jacksonville State | Louisiana | $17.21 |  | trader paid 0.68 · trader bet $128 vs usual $31 (4.1x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 24.97 contracts avg 0.685 · fee $0.11 |
 | 12-23 19:02 | SELL | Louisiana vs. Jacksonville State | Jacksonville State | $37.65 | -$2.31 | sold 100% (mirrors trader) · Polymarket US 121.28 contracts avg 0.315 · fee $0.55 |
 | 12-23 18:11 | BUY | Thunder vs. Pelicans | Thunder | $5.00 |  | trader paid 0.55 · trader bet $44 vs usual $44 (1.0x) · Polymarket US aec-nba-okc-no-2026-12-23 · 9 contracts avg 0.55 · fee $0.05 |
-| 12-23 18:11 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.36 |  | trader paid 0.32 · trader bet $368 vs usual $44 (8.4x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.67 contracts avg 0.325 · fee $0.24 |
