@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xdaf57f7a0e5d97a7d3d72870e7b12b50aa99aa9baaed08eb33e29fd524d4fc9b:976809566641174477187271404996284095751067345880044820667522897125742480640:BUY",
-    "time": 1798152578652,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Israeli Leader of the Opposition before 2028?",
-    "slug": "will-there-be-no-next-israeli-leader-of-the-opposition-before-2028",
-    "outcome": "Yes",
-    "asset": "976809566641174477187271404996284095751067345880044820667522897125742480640",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdaf57f7a0e5d97a7d3d72870e7b12b50aa99aa9baaed08eb33e29fd524d4fc9b",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xbb36bc047a75cada552bc8eba3cfdc91abbf089fb9c61a470bf912eea9da388d:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
     "time": 1798152578867,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0xca05e99f7fd9dfc7fd8a6d4202920514782ca2bdf870e3083c019e6d77e9d864",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xeddb338c367b01ef4544f463591ecde5610d34216f209e06b6907ce5da226b99:21306194632662200085889861888369619866397163149940084764193082278322501284939:BUY",
+    "time": 1798156664270,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Base FDV above $10B one day after launch?",
+    "slug": "base-fdv-above-10b-one-day-after-launch-927",
+    "outcome": "Yes",
+    "asset": "21306194632662200085889861888369619866397163149940084764193082278322501284939",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeddb338c367b01ef4544f463591ecde5610d34216f209e06b6907ce5da226b99",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
