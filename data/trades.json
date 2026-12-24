@@ -751,24 +751,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x28079ca09bb2bd1c633383c25728b872b8cce0f3c1f93df8946b39967dc94b61:12973731317456647702767361647002159308340529728095463199576266792218574560787:BUY",
-    "time": 1798086260386,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 66 and 75 on January 8?",
-    "slug": "will-the-fear-greed-index-be-66-75-on-january-8-2027",
-    "outcome": "Yes",
-    "asset": "12973731317456647702767361647002159308340529728095463199576266792218574560787",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x28079ca09bb2bd1c633383c25728b872b8cce0f3c1f93df8946b39967dc94b61",
-    "reason": "settles 2027-01-09, more than 2 days out"
-  },
-  {
     "id": "0xd6f415fc7952b23637fba59d89e70cdb17bfd01ef43311d03c327be46fc8122e:104172175809030847606469019022498033112548936631091819062187734241896937329172:BUY",
     "time": 1798086260515,
     "status": "SKIPPED",
@@ -6225,5 +6207,40 @@
     "pnl": null,
     "sourceTx": "0x07d10f9d50a4f285378a141f819ba0d3abf4aea27a171d0a85f7f17aa520e018",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:796098010015759757409298032672368244281031186821742624357537542557870850048",
+    "time": 1798091068958,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Mavericks vs. Kings",
+    "slug": "nba-dal-sac-2026-12-23",
+    "outcome": "Mavericks",
+    "asset": "796098010015759757409298032672368244281031186821742624357537542557870850048",
+    "price": 1,
+    "shares": 65.91,
+    "usd": 65.91,
+    "pnl": 20.1321,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0xb29eb78df6b0b065622b038fce1fe1b925b4edba14267b4fdbb9bded227bbfb4:96550004478429618309537590282888854552572637452902657773574719581195904431936:BUY",
+    "time": 1798091099841,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Iran effective ceasefire continues through January 31, 2027?",
+    "slug": "us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130",
+    "outcome": "No",
+    "asset": "96550004478429618309537590282888854552572637452902657773574719581195904431936",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb29eb78df6b0b065622b038fce1fe1b925b4edba14267b4fdbb9bded227bbfb4",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
