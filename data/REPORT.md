@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 22:24:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 22:25:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $200.10 | **$35.10** | $127.40 | $31.66 | $4.68 | 2 | 16 / 5 / 2 |
+| $202.72 | **$37.72** | $127.40 | $31.66 | $4.68 | 2 | 16 / 5 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Boxing: Jake Paul vs. Cédric Doumbé | Paul | $49.44 | $51.56 | surfandturf |
+| Boxing: Jake Paul vs. Cédric Doumbé | Paul | $49.44 | $54.18 | surfandturf |
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
 
 ## Latest trades
