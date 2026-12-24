@@ -414,24 +414,6 @@
     "reason": "trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19"
   },
   {
-    "id": "0x1816d765ec5187d3e92e6b872869c1b8856ac758c22f5478e60671c45f751601:894908734768356180994429841993312170467004820584877219154339530260338442240:SELL",
-    "time": 1798071194213,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 7:10PM-7:15PM ET",
-    "slug": "btc-updown-5m-1798071000",
-    "outcome": "Up",
-    "asset": "894908734768356180994429841993312170467004820584877219154339530260338442240",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1816d765ec5187d3e92e6b872869c1b8856ac758c22f5478e60671c45f751601",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xff0d1393ff2f745484956a369ab25d19404b3b2bc9ca97e8b5e431ed08dae6b8:894908734768356180994429841993312170467004820584877219154339530260338442240:SELL",
     "time": 1798071194219,
     "status": "SKIPPED",
@@ -5812,5 +5794,23 @@
     "pnl": null,
     "sourceTx": "0xb6f426456f17f7e3e8699cdccd80ee81ae75786274decac49f8402a518b08c7a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf5a993793dad267eb2060ea0d809b2a128b522fe47e7c000ba81dbf9be901920:30329922364684464355834849079657514685759809348162294798960572243861858209516:BUY",
+    "time": 1798073566969,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+    "outcome": "No",
+    "asset": "30329922364684464355834849079657514685759809348162294798960572243861858209516",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5a993793dad267eb2060ea0d809b2a128b522fe47e7c000ba81dbf9be901920",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
