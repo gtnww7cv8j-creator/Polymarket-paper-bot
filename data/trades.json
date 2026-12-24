@@ -1195,24 +1195,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8557687e7861cdfa7d226b96d199cc0f5c96a4ef3beee2de1edd029f9ad98408:1308638956295108240580149893645858401123333817239806464122978445437433807872:BUY",
-    "time": 1798146890871,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the lowest temperature in Milan be -1°C on December 25?",
-    "slug": "lowest-temperature-in-milan-on-december-25-2026-neg-1c",
-    "outcome": "Yes",
-    "asset": "1308638956295108240580149893645858401123333817239806464122978445437433807872",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8557687e7861cdfa7d226b96d199cc0f5c96a4ef3beee2de1edd029f9ad98408",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xb019b9e1e68014c916e216b67a368bb19971383da9a1ac2d7dd92218850c8d60:765512702444876457892597388558287642214759868508322227305447026764380372992:SELL",
     "time": 1798146983570,
     "status": "SKIPPED",
@@ -6704,5 +6686,23 @@
     "pnl": null,
     "sourceTx": "0x320e7d0002a2d8a95f8a90b8bf72c9a498e1ceca27ec6645df7bc7e2bfb336f4",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x9eac20cecb5ce409b6cc7205069b891e5316e0586b5796579b10eeb4f69d42c8:2201874555023080118967707877208408544088545072872195060464454476381980471808:BUY",
+    "time": 1798152014966,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Children of Blood and Bone\" score 50 or higher on the Rotten Tomatoes Tomatometer?",
+    "slug": "children-of-blood-and-bone-rotten-tomatoes-score-20270118-threshold-50",
+    "outcome": "Yes",
+    "asset": "2201874555023080118967707877208408544088545072872195060464454476381980471808",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9eac20cecb5ce409b6cc7205069b891e5316e0586b5796579b10eeb4f69d42c8",
+    "reason": "settles 2027-01-18, more than 2 days out"
   }
 ]
