@@ -827,24 +827,6 @@
     "reason": "trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06"
   },
   {
-    "id": "0x3879b6634d691e3e4978e6ee775ce6bbc2dbd9f61b84dcece45dc74e677569a8:1115404137676393866032388112314582727330485791635871844593504874914434254848:BUY",
-    "time": 1798090723882,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the lowest temperature in Austin be between 42°F and 43°F on December 23?",
-    "slug": "lowest-temperature-in-austin-on-december-23-2026-42f-43f",
-    "outcome": "Yes",
-    "asset": "1115404137676393866032388112314582727330485791635871844593504874914434254848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3879b6634d691e3e4978e6ee775ce6bbc2dbd9f61b84dcece45dc74e677569a8",
-    "reason": "too small: would be $0.85, minimum is $5"
-  },
-  {
     "id": "0xd89b3f13ba05ca37164caac16a589686b9836fedb35bd181c214079374a2cb79:96076518431843920442292630367661417212274890671660279177527169049762638545307:BUY",
     "time": 1798090757924,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x12095105c2f82264b11fa5ab720cdf184a9508c2c4994127c42b0d168e77576e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5649fc3422ae79e0fcd155ffe274a17b9310ffe32b28146ca90cb3fe621784f3:663094924839797153654363357775561765625074323219966592597761603860619591680:BUY",
+    "time": 1798095797490,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump veto the chip export bill?",
+    "slug": "will-trump-veto-the-chip-export-bill",
+    "outcome": "Yes",
+    "asset": "663094924839797153654363357775561765625074323219966592597761603860619591680",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5649fc3422ae79e0fcd155ffe274a17b9310ffe32b28146ca90cb3fe621784f3",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
