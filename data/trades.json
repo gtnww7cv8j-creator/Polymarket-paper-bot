@@ -827,24 +827,6 @@
     "reason": "trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06"
   },
   {
-    "id": "0x00e61b61e9eda12dcef36b956dee98040a6c25493a0d7fd5a6dcc6bdabbbaef7:1256689418210451295532381108664829801211973159182244594187830344223561876737:BUY",
-    "time": 1798089728681,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Istanbul be 9°C on December 25?",
-    "slug": "highest-temperature-in-istanbul-on-december-25-2026-9c",
-    "outcome": "No",
-    "asset": "1256689418210451295532381108664829801211973159182244594187830344223561876737",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x00e61b61e9eda12dcef36b956dee98040a6c25493a0d7fd5a6dcc6bdabbbaef7",
-    "reason": "too small: would be $0.81, minimum is $5"
-  },
-  {
     "id": "0xb9c3f35bcabc685d0ea2d80589e8d308a63465e26b020823dc29000a2bf50df4:748238267891035928214580297951895717202532971555868723771553738182793101312:SELL",
     "time": 1798089729858,
     "status": "SKIPPED",
@@ -6258,6 +6240,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x88cd226f76bbf781e302fb1ffda5bf7f097d246405909695b868ae2b2e579edc",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4d08fe748e56b251a90c378b50366386f264197a5a5e373c285a666d29b2b881:592782471692360198091479613798118389793881984633267396285552586616953896960:SELL",
+    "time": 1798094603175,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 24, 1:40AM-1:45AM ET",
+    "slug": "btc-updown-5m-1798094400",
+    "outcome": "Up",
+    "asset": "592782471692360198091479613798118389793881984633267396285552586616953896960",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4d08fe748e56b251a90c378b50366386f264197a5a5e373c285a666d29b2b881",
     "reason": "no matching position to sell"
   }
 ]
