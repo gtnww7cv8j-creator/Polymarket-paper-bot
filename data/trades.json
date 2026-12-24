@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0e97ca358c7a749a319524f1cb90a355eb61b7472c777dd5413452245f439ecd:911325210697560555239246512089744666345045919044569960778795407748167108352:BUY",
-    "time": 1798134754208,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Luis de Guindos be the next Spanish Minister of Economy?",
-    "slug": "will-luis-de-guindos-be-the-next-spanish-minister-of-economy",
-    "outcome": "Yes",
-    "asset": "911325210697560555239246512089744666345045919044569960778795407748167108352",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0e97ca358c7a749a319524f1cb90a355eb61b7472c777dd5413452245f439ecd",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xd61468b1dd6b17fb29fb72843e5ed10ac751ad6610c6b3c6287d0f24627416c4:757757520863506846877218266101410855605063847879173183908038928011611865088:SELL",
     "time": 1798134756600,
     "status": "SKIPPED",
@@ -6442,6 +6424,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x90b6bbe94b6e12d81ea2fd96a86055b48ba115bdf9958a4065fb455ea2e733fe",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc9c0d70fb58977bdaee8cadf11f217dbd2e7556b07837af9408753cecb14b2ec:703082664025609137230765567423235873127925068908820716256756975222896197633:SELL",
+    "time": 1798139465606,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 24, 2:10PM-2:15PM ET",
+    "slug": "btc-updown-5m-1798139400",
+    "outcome": "Down",
+    "asset": "703082664025609137230765567423235873127925068908820716256756975222896197633",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc9c0d70fb58977bdaee8cadf11f217dbd2e7556b07837af9408753cecb14b2ec",
     "reason": "no matching position to sell"
   }
 ]
