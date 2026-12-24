@@ -1,28 +1,29 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 02:39:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 02:40:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $208.45 | **$43.45** | $19.29 | $8.00 | $3.12 | 8 | 4 / 1 / 1 |
+| $210.05 | **$45.05** | $19.29 | $8.00 | $3.12 | 8 | 5 / 1 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Thunder vs. Pelicans | Thunder | $40.01 | $58.38 | surfandturf |
+| Thunder vs. Pelicans | Thunder | $40.01 | $60.54 | surfandturf |
 | Hornets vs. Magic | Hornets | $21.45 | $25.80 | xtxpleasecallme |
 | Spurs vs. Nets | Spurs | $20.56 | $20.53 | xtxpleasecallme |
 | Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.55 | xtxpleasecallme |
 | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $35.14 | sinasinner |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $26.00 | xtxpleasecallme |
-| Jazz vs. Knicks | Knicks | $9.72 | $2.30 | skk1ch |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.45 | xtxpleasecallme |
+| Jazz vs. Knicks | Knicks | $9.72 | $2.04 | skk1ch |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.15 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 02:40 | SETTLED | Hornets vs. Magic | Hornets | $26.06 | $4.61 | market resolved: won (Polymarket US) |
 | 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $2.04 | -$4.40 | sold 40% (mirrors trader) · Polymarket US 8.62 contracts avg 0.24 (book ran out, partial) · fee $0.03 |
 | 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $9.36 | -$20.21 | sold 65% (mirrors trader) · Polymarket US 39.61 contracts avg 0.24 (book ran out, partial) · fee $0.15 |
 | 12-24 02:34 | BUY | Spurs vs. Nets | Spurs | $20.56 |  | trader paid 0.9099999997 · trader bet $175 vs usual $10 (18.2x) · Polymarket US aec-nba-sa-bkn-2026-12-23 · 22.08 contracts avg 0.93 · fee $0.03 |
