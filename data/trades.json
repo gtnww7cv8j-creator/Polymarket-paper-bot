@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0x6c5e66a1de6f0c5eb58af58308feff621090293eb1c46bf9663870987123b485:670792892220938744348682101484086580595281657085343016962692188281310806017:SELL",
-    "time": 1798106647524,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 24, 5:00AM-5:05AM ET",
-    "slug": "btc-updown-5m-1798106400",
-    "outcome": "Down",
-    "asset": "670792892220938744348682101484086580595281657085343016962692188281310806017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c5e66a1de6f0c5eb58af58308feff621090293eb1c46bf9663870987123b485",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x3d88148f893ea242277ae74fe60c97bf2e5d1fb56e138e1e4a5328e7e672a20b:670792892220938744348682101484086580595281657085343016962692188281310806017:SELL",
     "time": 1798106647527,
     "status": "SKIPPED",
@@ -6352,5 +6334,23 @@
     "pnl": null,
     "sourceTx": "0xf92b1de4740370820101094aae1cf1fcdc946caed57d516bed6d09dc3e97994b",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf5330327bc30200bd1155f55128e320aea459d30ac0dd795f3ad894480e602a2:882887707520762860104554056310181056139193911178167042921808628143689302017:BUY",
+    "time": 1798111668432,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage",
+    "slug": "dota2-spirit1-4p-2026-12-24",
+    "outcome": "4Pirates",
+    "asset": "882887707520762860104554056310181056139193911178167042921808628143689302017",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5330327bc30200bd1155f55128e320aea459d30ac0dd795f3ad894480e602a2",
+    "reason": "we already hold the other side (Spirit Academy)"
   }
 ]
