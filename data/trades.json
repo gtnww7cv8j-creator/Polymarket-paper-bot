@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x5abaea48b34add7901c30f17bca6934bb9739c69196e32a569d1dab9f27dd1c0:739368285485431559718547608000050713445197485466948800927182771239757283329:SELL",
-    "time": 1798114430983,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 24, 7:10AM-7:15AM ET",
-    "slug": "btc-updown-5m-1798114200",
-    "outcome": "Down",
-    "asset": "739368285485431559718547608000050713445197485466948800927182771239757283329",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5abaea48b34add7901c30f17bca6934bb9739c69196e32a569d1dab9f27dd1c0",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xee56ff08e93cc9a50bc539bb4aef9d43a1820adc3840feeba5339f296728733b:739368285485431559718547608000050713445197485466948800927182771239757283329:SELL",
     "time": 1798114431637,
     "status": "SKIPPED",
@@ -6388,5 +6370,23 @@
     "pnl": null,
     "sourceTx": "0x5cad3f1e0425ee2eefd9030f76fe355f1795479e5ba02509e4dad698772acb44",
     "reason": "settles 2026-12-30, more than 2 days out"
+  },
+  {
+    "id": "0x82d467e71e67d156a219b8dd4f680d85398d2a6711b14bf9535f534b89c7faca:44442174423255410949283280038699708627678172869731971445934228685080227158529:BUY",
+    "time": 1798118141183,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Variational launch a token by December 31, 2026?",
+    "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+    "outcome": "Yes",
+    "asset": "44442174423255410949283280038699708627678172869731971445934228685080227158529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x82d467e71e67d156a219b8dd4f680d85398d2a6711b14bf9535f534b89c7faca",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
