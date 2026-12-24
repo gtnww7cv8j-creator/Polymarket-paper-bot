@@ -26,7 +26,7 @@ Copies only bets that **Polymarket US** also offers (same game, same kind of bet
 there: every buy and sell walks the real order book for the full size (hundredths of a contract, market minimum
 respected, partial fill if the book runs out), open bets are valued at what selling all of them would net, and it takes its
 API taker fee out of every buy and sell (0.0695 x contracts x price x (1 - price), with the 70% rebate only until
-Dec 31, 2026; banker's rounding to the cent per order). Settles from Polymarket US. The 3% slippage rule uses the average fill price. Sports only for now (winner, full-game spread, full-game total); esports
+Dec 31, 2026; banker's rounding to the cent per order). Settles from Polymarket US. Daily temperature bets are copied only when Polymarket US has the same airport station, day and exact range (it settles on the NWS daily climate report, the regular site on hourly METAR readings). The 3% slippage rule uses the average fill price. Sports only for now (winner, full-game spread, full-game total); esports
 maps, weather, crypto and politics are skipped as "not offered on Polymarket US". Turn off with `US_ONLY=0`.
 Bets opened before the switch keep using international prices until they settle.
 
