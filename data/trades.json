@@ -560,24 +560,6 @@
     "reason": "sold 40% (mirrors trader) · Polymarket US 8.62 contracts avg 0.24 (book ran out, partial) · fee $0.03"
   },
   {
-    "id": "0x15ac6fe60d1172bbb2ae402a3cd4a6aeaf3170acdc7e73d9b89eb7a44fe3b218:549332023387094866040375984933521730346575620253064575516528327917257621504:SELL",
-    "time": 1798079895651,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 23, 9:35PM-9:40PM ET",
-    "slug": "btc-updown-5m-1798079700",
-    "outcome": "Up",
-    "asset": "549332023387094866040375984933521730346575620253064575516528327917257621504",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x15ac6fe60d1172bbb2ae402a3cd4a6aeaf3170acdc7e73d9b89eb7a44fe3b218",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe44be14bb2cf649ceb6c7858c29897cecb56c2a5c5e6f3a73851ca0a89effb9b:549332023387094866040375984933521730346575620253064575516528327917257621505:SELL",
     "time": 1798079895896,
     "status": "SKIPPED",
@@ -6132,5 +6114,23 @@
     "pnl": null,
     "sourceTx": "0x5c304f66a365c64fbf301de716add7377d891d36b9e62f76d92e9f702bbd4abf",
     "reason": "too small: would be $1.44, minimum is $5"
+  },
+  {
+    "id": "0x2241e53d17c05590102e5c65d85554b02a207053fec17ce7c7c6cebfe8e3f3eb:685824097190529856729291693079697376737529736471681169174451987111657603072:SELL",
+    "time": 1798084381798,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 23, 10:50PM-10:55PM ET",
+    "slug": "btc-updown-5m-1798084200",
+    "outcome": "Up",
+    "asset": "685824097190529856729291693079697376737529736471681169174451987111657603072",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2241e53d17c05590102e5c65d85554b02a207053fec17ce7c7c6cebfe8e3f3eb",
+    "reason": "no matching position to sell"
   }
 ]
