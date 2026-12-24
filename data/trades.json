@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x70620f964c86d5440b0cebb8703959cab71ae0af49f79bd2b43ed2ed3b3319bc:2488884336766979426469708896746161682501398412938127410528514050303378022504:BUY",
-    "time": 1798099555397,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will The Odyssey win Best Original Score at the 99th Academy Awards?",
-    "slug": "will-the-odyssey-win-best-original-score-at-the-99th-academy-awards-20260805190947061",
-    "outcome": "Yes",
-    "asset": "2488884336766979426469708896746161682501398412938127410528514050303378022504",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x70620f964c86d5440b0cebb8703959cab71ae0af49f79bd2b43ed2ed3b3319bc",
-    "reason": "settles 2027-03-14, more than 2 days out"
-  },
-  {
     "id": "0xb7d1e2e536799397937280756e8f9be1cce4a171c6710d1106e8e8e1fa66da1e:1256689418210451295532381108664829801211973159182244594187830344223561876993:BUY",
     "time": 1798099555401,
     "status": "SKIPPED",
@@ -6258,6 +6240,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x2164d28c186b93a39cce4ee908c0f7c0a4c6a8cdefb94175ba2a9897cd15cf9c",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5634dcc72b8fa1cdc07709f0a591cfc26e06e0de839a035fc68917638725542d:859779178310501856154897183672344115565771981907003825493849556574636343296:SELL",
+    "time": 1798103429245,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
+    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
+    "title": "Bitcoin Up or Down - December 24, 4:10AM-4:15AM ET",
+    "slug": "btc-updown-5m-1798103400",
+    "outcome": "Up",
+    "asset": "859779178310501856154897183672344115565771981907003825493849556574636343296",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5634dcc72b8fa1cdc07709f0a591cfc26e06e0de839a035fc68917638725542d",
     "reason": "no matching position to sell"
   }
 ]
