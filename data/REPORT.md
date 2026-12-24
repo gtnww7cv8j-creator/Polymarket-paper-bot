@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 13:51:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 13:52:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $198.40 | **$33.40** | $191.54 | $34.13 | $3.94 | 1 | 13 / 5 / 1 |
+| $199.07 | **$34.07** | $191.54 | $34.13 | $3.94 | 1 | 13 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 | $6.86 | xtxpleasecallme |
+| Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 | $7.53 | xtxpleasecallme |
 
 ## Latest trades
 
