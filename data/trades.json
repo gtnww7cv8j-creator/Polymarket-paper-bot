@@ -281,24 +281,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xa25c7133314acc0ae7f5ad66e0caa8b03d5b579c19af24735cade4fa8b48880a:1350181286190391627027045518385124410596711503560655588791103658547195413504:BUY",
-    "time": 1798065330600,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 45-50%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-45-50",
-    "outcome": "Yes",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195413504",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa25c7133314acc0ae7f5ad66e0caa8b03d5b579c19af24735cade4fa8b48880a",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xc059393a52221ba339bb5c38a3216e21edb1b820d16a6f5abb3685bb740cb466:1350181286190391627027045518385124410596711503560655588791103658547195414016:BUY",
     "time": 1798065330614,
     "status": "SKIPPED",
@@ -5774,5 +5756,42 @@
     "pnl": null,
     "sourceTx": "0x3ffef57cb2bd4e82e1f3bbb554be265bcb8d3beb4c9eb826fbc3ac6fd23b7052",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x062b8c664366e5cf883947ed22a58fc7e056c06ea25e84d15e199bc1f0b07779:561999072733560673926258581053588956193724160605457463513590474282413064193:BUY",
+    "time": 1798070822511,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Cavaliers (-9.5)",
+    "slug": "nba-cle-was-2026-12-23-spread-away-9pt5",
+    "outcome": "Wizards",
+    "asset": "561999072733560673926258581053588956193724160605457463513590474282413064193",
+    "price": 0.5,
+    "shares": 28.2,
+    "usd": 14.25,
+    "pnl": null,
+    "sourceTx": "0x062b8c664366e5cf883947ed22a58fc7e056c06ea25e84d15e199bc1f0b07779",
+    "fee": 0.15,
+    "reason": "trader paid 0.5 · trader bet $31113 vs usual $10918 (2.8x) · Polymarket US asc-nba-cle-was-2026-12-23-neg-9pt5 · 28.2 contracts avg 0.5 · fee $0.15"
+  },
+  {
+    "id": "0x0b5fb5ebf87ad821220dbe9492b26921c9c51a3487b20faf0bed56a0760b0267:888310233652930590490178861772328612464075702678536582000625281296997810177:BUY",
+    "time": 1798070822524,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Cavaliers (-8.5)",
+    "slug": "nba-cle-was-2026-12-23-spread-away-8pt5",
+    "outcome": "Wizards",
+    "asset": "888310233652930590490178861772328612464075702678536582000625281296997810177",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b5fb5ebf87ad821220dbe9492b26921c9c51a3487b20faf0bed56a0760b0267",
+    "reason": "overlaps a bet we hold: Spread: Cavaliers (-9.5) (Wizards)"
   }
 ]
