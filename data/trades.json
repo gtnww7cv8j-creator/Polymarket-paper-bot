@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0x166c8cf7c52721f79e53ed3db01c85403cca5ce5953f6fe6ba317829def92caa:751359169046908235880108058558564381219287541050900917806708219465296773121:SELL",
-    "time": 1798105125273,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 24, 4:35AM-4:40AM ET",
-    "slug": "btc-updown-5m-1798104900",
-    "outcome": "Down",
-    "asset": "751359169046908235880108058558564381219287541050900917806708219465296773121",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x166c8cf7c52721f79e53ed3db01c85403cca5ce5953f6fe6ba317829def92caa",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8a64abc2a85b067c4d8685ca53a02259be5cc2d45d2e7d2e3ff8062201bf94fd:751359169046908235880108058558564381219287541050900917806708219465296773121:SELL",
     "time": 1798105125277,
     "status": "SKIPPED",
@@ -6297,5 +6279,23 @@
     "pnl": null,
     "sourceTx": "0x0cf6354e30c7295b19f2230ba281e30a3c0e326dfb2b17515b4bac1c6dc67d61",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xbb479b09fe3dc1c454f204c57570a616d830267feae0427d469408a82ecc7d96:554481864215544596499634907488251676705751727405389998316065596627755204608:BUY",
+    "time": 1798108535065,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Zero Tenacity vs potn9ki - Game 2 Winner",
+    "slug": "dota2-z10-p-2026-12-24-game2",
+    "outcome": "Zero Tenacity",
+    "asset": "554481864215544596499634907488251676705751727405389998316065596627755204608",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb479b09fe3dc1c454f204c57570a616d830267feae0427d469408a82ecc7d96",
+    "reason": "not offered on Polymarket US: no Game 2 winner market on Polymarket US"
   }
 ]
