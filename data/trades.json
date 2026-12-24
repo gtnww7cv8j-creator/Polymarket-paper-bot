@@ -1178,24 +1178,6 @@
     "reason": "trader paid 0.92 · trader bet $92 vs usual $58 (1.6x) · Polymarket US aec-boxing-aliove-errzim-2026-12-24 · 8.63 contracts avg 0.9173 over 3 price levels · fee $0.01"
   },
   {
-    "id": "0xccaa45d36213ea4e291e88004ef3c0bb5f65c9e849f837e3693c10f560f27134:5612676450163064208156709047133798251756967231144484450837574479576290834896:BUY",
-    "time": 1798144909118,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Riult Rivera Gutiérrez win the 2027 Colima Governor Election?",
-    "slug": "will-riult-rivera-gutierrez-win-the-2027-colima-governor-election-20260803173852332",
-    "outcome": "Yes",
-    "asset": "5612676450163064208156709047133798251756967231144484450837574479576290834896",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xccaa45d36213ea4e291e88004ef3c0bb5f65c9e849f837e3693c10f560f27134",
-    "reason": "settles 2027-06-07, more than 2 days out"
-  },
-  {
     "id": "0x01272d99b36e465652e31d32167f806cf4bebed9520fd086a83321fc92beaac9:857020677315873780279394677786487369089167131483730749974722839358975508480:SELL",
     "time": 1798144910571,
     "status": "SKIPPED",
@@ -6628,6 +6610,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x8b05ef5ebcbd8471be97bc618cf170f89ae46582800ecc444daa9b6a07724967",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x777939f2e065e5824a0b3b6ec95969bce14047bded3289484b2208b5231f5b36:94209667215500971514491091033339214974830110557589468166977746868579819459381:BUY",
+    "time": 1798150159655,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI lab announces Yang-Mills solution in 2026?",
+    "slug": "will-ai-solve-yang-mills-in-2026",
+    "outcome": "Yes",
+    "asset": "94209667215500971514491091033339214974830110557589468166977746868579819459381",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x777939f2e065e5824a0b3b6ec95969bce14047bded3289484b2208b5231f5b36",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
