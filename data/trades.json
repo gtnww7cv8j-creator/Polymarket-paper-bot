@@ -1159,24 +1159,6 @@
     "reason": "trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01"
   },
   {
-    "id": "0x05a1f07634f5a8085e6bf91e0a2269785bfda1c759c2065e95300c2b19bf2a24:810348125227483981398662484597496782536922618909415656314086889026347859969:SELL",
-    "time": 1798143832630,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa40dbb631aaf979672519db81b6804c7dd76f3b3",
-    "traderName": "0x8A8C167B136D956ECdfE88272a4ceD256468Ea1d-1779887540058",
-    "title": "Bitcoin Up or Down - December 24, 3:20PM-3:25PM ET",
-    "slug": "btc-updown-5m-1798143600",
-    "outcome": "Down",
-    "asset": "810348125227483981398662484597496782536922618909415656314086889026347859969",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x05a1f07634f5a8085e6bf91e0a2269785bfda1c759c2065e95300c2b19bf2a24",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2a73e856d96ee1d67c6a2e06ce51ba4f7dadba2b5fccefac34183a86e83d58d7:810348125227483981398662484597496782536922618909415656314086889026347859969:SELL",
     "time": 1798143832635,
     "status": "SKIPPED",
@@ -6592,6 +6574,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xebe5935e1f2acddda6e6a84357fe1e990f822a0fb4c2e035159e0dbfbe0b18e7",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4792484383d158e35552972f37e1209adde016315e1b6ea3303fd3c03aaf675e:632046424008520767077922945124561770157551778340998314366974630133669822465:SELL",
+    "time": 1798147660277,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 24, 4:25PM-4:30PM ET",
+    "slug": "btc-updown-5m-1798147500",
+    "outcome": "Down",
+    "asset": "632046424008520767077922945124561770157551778340998314366974630133669822465",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4792484383d158e35552972f37e1209adde016315e1b6ea3303fd3c03aaf675e",
     "reason": "no matching position to sell"
   }
 ]
