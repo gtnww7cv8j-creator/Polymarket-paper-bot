@@ -1,22 +1,24 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 05:08:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 05:09:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $182.98 | **$17.98** | $156.88 | $17.33 | $3.39 | 2 | 10 / 4 / 1 |
+| $182.29 | **$17.29** | $129.41 | $17.33 | $3.57 | 2 | 10 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Mavericks vs. Kings | Mavericks | $18.31 | $18.19 | surfandturf |
-| Warriors vs. Clippers | Clippers | $7.15 | $7.92 | xtxpleasecallme |
+| Mavericks vs. Kings | Mavericks | $45.78 | $44.52 | surfandturf |
+| Warriors vs. Clippers | Clippers | $7.15 | $8.37 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 05:09 | BUY | Mavericks vs. Kings | Mavericks | $9.17 |  | trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06 |
+| 12-24 05:09 | BUY | Mavericks vs. Kings | Mavericks | $18.29 |  | trader paid 0.6900000008 · trader bet $223 vs usual $15 (14.6x) · Polymarket US aec-nba-dal-sac-2026-12-23 · 26.34 contracts avg 0.69 · fee $0.12 |
 | 12-24 05:08 | BUY | Mavericks vs. Kings | Mavericks | $18.31 |  | trader paid 0.69 · trader bet $5476 vs usual $15 (358.3x) · Polymarket US aec-nba-dal-sac-2026-12-23 · 26.36 contracts avg 0.69 · fee $0.12 |
 | 12-24 04:58 | BUY | Warriors vs. Clippers | Clippers | $7.15 |  | trader paid 0.54 · trader bet $14 vs usual $9 (1.4x) · Polymarket US aec-nba-gs-lac-2026-12-23 · 12.87 contracts avg 0.55 · fee $0.07 |
 | 12-24 04:17 | SETTLED | Stanford vs. Oregon State: O/U 65.5 | Over | $37.03 | $17.95 | market resolved: won (Polymarket US) |
@@ -55,5 +57,3 @@ _Updated Thu, 24 Dec 2026 05:08:24 GMT · paper money only · Polymarket US pric
 | 12-23 18:09 | BUY | Louisiana vs. Jacksonville State | Jacksonville State | $17.41 |  | trader paid 0.32 · trader bet $2102 vs usual $107 (19.7x) · Polymarket US aec-cfb-loulaf-jaxst-2026-12-23 · 52.83 contracts avg 0.325 · fee $0.24 |
 | 12-23 18:07 | BUY | Thunder vs. Pelicans | Thunder | $17.48 |  | trader paid 0.55 · trader bet $611 vs usual $107 (5.7x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.49 contracts avg 0.55 · fee $0.16 |
 | 12-23 18:00 | BUY | Thunder vs. Pelicans | Thunder | $17.53 |  | trader paid 0.55 · trader bet $20135 vs usual $82 (245.1x) · Polymarket US aec-nba-okc-no-2026-12-23 · 31.58 contracts avg 0.55 · fee $0.16 |
-| 12-23 13:57 | SETTLED | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $19.52 | $10.05 | market resolved: won (Polymarket US) |
-| 12-23 13:16 | BUY | Dota 2: Inner Circle vs MODUS - Game 1 Winner | MODUS | $9.47 |  | trader paid 0.47 · trader bet $12 vs usual $6 (1.9x) · Polymarket US astatc-dota2-icxi-modus-2026-12-23-game1 · 19.52 contracts avg 0.48 · fee $0.10 |
