@@ -376,24 +376,6 @@
     "reason": "trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19"
   },
   {
-    "id": "0x972b29a7afd3d44592c7241991f6d31777f35f13387ae1a92f15b54dfce8609c:873980257504652115191615144775529774009287604513733481846078236426934157312:SELL",
-    "time": 1798070656060,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 23, 7:00PM-7:05PM ET",
-    "slug": "btc-updown-5m-1798070400",
-    "outcome": "Up",
-    "asset": "873980257504652115191615144775529774009287604513733481846078236426934157312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x972b29a7afd3d44592c7241991f6d31777f35f13387ae1a92f15b54dfce8609c",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8b913bb679fabd2887e9e81836afa5c1de084d8a8e410528d77c2c71a54c23f3:23854778796040319678453865616455865567967957996800625094896611768085581451273:BUY",
     "time": 1798070714465,
     "status": "SKIPPED",
@@ -5812,5 +5794,23 @@
     "pnl": null,
     "sourceTx": "0xf8a9657f342eb6d6b310e80b68f788e77c65d990444ea86355c9e5128f37daae",
     "reason": "too small: would be $0.01, minimum is $5"
+  },
+  {
+    "id": "0x0a1d5a987f493180a0cdda8d539c57560a7533fbfd5c74cc7d745faa8fadb1ec:1267171307731766635901799783470522087008671652028427365192270155840044926208:BUY",
+    "time": 1798072847241,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US add between 100k and 125k jobs in December?",
+    "slug": "will-the-us-add-between-100k-and-125k-jobs-in-december-20270108",
+    "outcome": "Yes",
+    "asset": "1267171307731766635901799783470522087008671652028427365192270155840044926208",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0a1d5a987f493180a0cdda8d539c57560a7533fbfd5c74cc7d745faa8fadb1ec",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
