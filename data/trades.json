@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xb548dd57db95853c2947748d10e1258f0293fb88d53786755989990d110bde93:665800098943493677501601875373240938270904965094088514289311430789879037952:SELL",
-    "time": 1798140966310,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 2:35PM-2:40PM ET",
-    "slug": "btc-updown-5m-1798140900",
-    "outcome": "Up",
-    "asset": "665800098943493677501601875373240938270904965094088514289311430789879037952",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb548dd57db95853c2947748d10e1258f0293fb88d53786755989990d110bde93",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe4753700a0d38ae932568625e26b859195a2c37af4777bb953db5a82590e190a:1178599016089069391500166331164057958077448453835109602030493790652053062401:BUY",
     "time": 1798140997699,
     "status": "SKIPPED",
@@ -6557,5 +6539,23 @@
     "pnl": null,
     "sourceTx": "0xb308246e9192027d169e35f0a13e6f15adb4e2c1f2fccc5d2385818e70fd710e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb5e2869c22344a7cd90d58d6b113893d0764a6264cfaacbac6eaa7cb5e7ff86e:802485537644918428158663057270043272841870914640805960882168482163937247232:BUY",
+    "time": 1798144311458,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jake Paul be arrested before 2028?",
+    "slug": "will-jake-paul-be-arrested-before-2028",
+    "outcome": "Yes",
+    "asset": "802485537644918428158663057270043272841870914640805960882168482163937247232",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb5e2869c22344a7cd90d58d6b113893d0764a6264cfaacbac6eaa7cb5e7ff86e",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
