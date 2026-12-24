@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0x008b57d1df7cbc07b07178beb2e902b930642071a0e90e44133183bf8cb1bb16:39242380274043652152654360219952320916120568668269740489923546122317387473767:BUY",
-    "time": 1798105708816,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Supreme Court overturns federal ban on home distilleries?",
-    "slug": "supreme-court-overturns-federal-ban-on-home-distilleries",
-    "outcome": "No",
-    "asset": "39242380274043652152654360219952320916120568668269740489923546122317387473767",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x008b57d1df7cbc07b07178beb2e902b930642071a0e90e44133183bf8cb1bb16",
-    "reason": "settles 2027-08-01, more than 2 days out"
-  },
-  {
     "id": "0x4653b8e5f35568e464f9911fc8b63ba1ec371a01af9c3dc5633595c45ecb9b4b:39242380274043652152654360219952320916120568668269740489923546122317387473767:BUY",
     "time": 1798105708819,
     "status": "SKIPPED",
@@ -6314,5 +6296,23 @@
     "pnl": null,
     "sourceTx": "0x616ee8986787931402462b14a4ab5da76fefe1e2288763941a38dda3bc227ca0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfd4a1b0ed94893ca2b2e6300e89c6bc75b371833589e1ef93e3c50dba6ad4dd1:16057618710673648083178705996041238273142752996641592281266242358450304232527:BUY",
+    "time": 1798110492081,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
+    "slug": "will-lana-nusseibeh-be-the-next-secretary-general-of-the-united-nations-563",
+    "outcome": "No",
+    "asset": "16057618710673648083178705996041238273142752996641592281266242358450304232527",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfd4a1b0ed94893ca2b2e6300e89c6bc75b371833589e1ef93e3c50dba6ad4dd1",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
