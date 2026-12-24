@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4763db58c4a27b89a85cd45f3a852020323be73ebd93cd37068e85dfb978bee8:1035000128076140573463199953896051627427798250339495139050052406269249062656:BUY",
-    "time": 1798097555843,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Jumanji: Open World\" Opening Weekend Box Office be at least 65m?",
-    "slug": "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m",
-    "outcome": "Yes",
-    "asset": "1035000128076140573463199953896051627427798250339495139050052406269249062656",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4763db58c4a27b89a85cd45f3a852020323be73ebd93cd37068e85dfb978bee8",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x758c44d8f84e2216ccc17291986e8e1754d4c47fadc22d420549c20ef92184ec:500856184806859492206748059860047517067568079133397979857521099866434961408:SELL",
     "time": 1798097557014,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0xfaceefd4a8714987957d278f55609a2deea5b817a365571a19019f0b7ad219ba",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb95b89c7612945856b9bd4f2baf861387b019aee8401e2bad93ece98fb9408db:14918318232433605315610587208575522047285207242096183338399910164284845036431:BUY",
+    "time": 1798100991590,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
+    "slug": "how-many-gta-vi-units-sold-reported-before-2027-48m-or-more",
+    "outcome": "Yes",
+    "asset": "14918318232433605315610587208575522047285207242096183338399910164284845036431",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb95b89c7612945856b9bd4f2baf861387b019aee8401e2bad93ece98fb9408db",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
