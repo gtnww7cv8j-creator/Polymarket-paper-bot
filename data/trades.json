@@ -281,24 +281,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe33e9d9d9ad32ee7c129275e15e03c90ae88c5f80d7f9ef9cad228508e1731dc:108277637622301424910202580455977782996552336022795329677720740094671922067298:BUY",
-    "time": 1798065284294,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
-    "slug": "will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
-    "outcome": "No",
-    "asset": "108277637622301424910202580455977782996552336022795329677720740094671922067298",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe33e9d9d9ad32ee7c129275e15e03c90ae88c5f80d7f9ef9cad228508e1731dc",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0xa25c7133314acc0ae7f5ad66e0caa8b03d5b579c19af24735cade4fa8b48880a:1350181286190391627027045518385124410596711503560655588791103658547195413504:BUY",
     "time": 1798065330600,
     "status": "SKIPPED",
@@ -5774,5 +5756,23 @@
     "pnl": null,
     "sourceTx": "0x8b913bb679fabd2887e9e81836afa5c1de084d8a8e410528d77c2c71a54c23f3",
     "reason": "too small: would be $0.36, minimum is $5"
+  },
+  {
+    "id": "0x3ffef57cb2bd4e82e1f3bbb554be265bcb8d3beb4c9eb826fbc3ac6fd23b7052:902743501636070913984483080154395348577306104137668109345015146654686248961:SELL",
+    "time": 1798070763219,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+    "title": "Bitcoin Up or Down - December 23, 7:05PM-7:10PM ET",
+    "slug": "btc-updown-5m-1798070700",
+    "outcome": "Down",
+    "asset": "902743501636070913984483080154395348577306104137668109345015146654686248961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3ffef57cb2bd4e82e1f3bbb554be265bcb8d3beb4c9eb826fbc3ac6fd23b7052",
+    "reason": "no matching position to sell"
   }
 ]
