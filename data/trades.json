@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xda1f5d1c98833978789db383db3f5bf496168a29261919acedcfcd267431eb77:853541560658399107393954234133453492681702681384985934970815262105586892800:SELL",
-    "time": 1798140901497,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xa12d726d08f50fca28c207f704f8737159ffa36f",
-    "traderName": "0x2355df3Aec7f22576442096e6290BF4f6Db36949-1779887591059",
-    "title": "Bitcoin Up or Down - December 24, 1:05PM-1:10PM ET",
-    "slug": "btc-updown-5m-1798135500",
-    "outcome": "Up",
-    "asset": "853541560658399107393954234133453492681702681384985934970815262105586892800",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xda1f5d1c98833978789db383db3f5bf496168a29261919acedcfcd267431eb77",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x5f7a2fd0b17fdc62fb67b7172db0e40fb1aed3883a9e71c14e76729781db8e6a:495281854329458685081636345722536147533477349453438010974935370601458565120:SELL",
     "time": 1798140901501,
     "status": "SKIPPED",
@@ -6557,5 +6539,23 @@
     "pnl": null,
     "sourceTx": "0xca6a0a2c5e5d605dc4a90cf3f911cc5aa94ee4ee3fc7689da281243b7f424994",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfbe952fc31fe14ce72624712af90dc1cbfd5ea89a847f897bd8ce5990a1a99fd:109205872359783967188698008326443927354202615854407029564802238317608597635484:BUY",
+    "time": 1798144198256,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will The Art of Loving (Olivia Dean) win Album of the Year at the 69th Annual GRAMMY Awards?",
+    "slug": "will-the-art-of-loving-olivia-dean-win-album-of-the-year-at-the-69th-annual-grammy-awards-20260805190947320",
+    "outcome": "No",
+    "asset": "109205872359783967188698008326443927354202615854407029564802238317608597635484",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfbe952fc31fe14ce72624712af90dc1cbfd5ea89a847f897bd8ce5990a1a99fd",
+    "reason": "settles 2027-02-07, more than 2 days out"
   }
 ]
