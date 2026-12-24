@@ -916,24 +916,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x84fecebf27c778837fedadc16d14b07f6b85cec462ce7b8fc715e06425301977:44072826364724963529753649201968640693951981749686961739575487010142285837031:BUY",
-    "time": 1798109245474,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI lab announces Ramsey number R(5,5) in 2026?",
-    "slug": "will-ai-determine-the-ramsey-number-r55-in-2026",
-    "outcome": "Yes",
-    "asset": "44072826364724963529753649201968640693951981749686961739575487010142285837031",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x84fecebf27c778837fedadc16d14b07f6b85cec462ce7b8fc715e06425301977",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x961f8e7e21e2b4c0a351db28247bfc0dd3e86eff0ce709611f049b4d1bd93ff8:102286721476498037984574472883302777432283812725407452119110449995929392639580:BUY",
     "time": 1798109245491,
     "status": "SKIPPED",
@@ -6388,5 +6370,23 @@
     "pnl": null,
     "sourceTx": "0xde3d974d66c00b8a55b5a5633b511814c2d36003b98b59a95250dfd1b42cb8c0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x41723c8c59fb3811a596061df48979d7a11e6f4b994e16d3680e6846b30b9970:19297620184006134466090313085525477044253917331243007161601900585044322572351:BUY",
+    "time": 1798114239365,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Swiss National Bank make no change to the SNB policy rate at the June meeting?",
+    "slug": "will-the-swiss-national-bank-make-no-change-to-the-snb-policy-rate-at-the-june-2027-meeting",
+    "outcome": "No",
+    "asset": "19297620184006134466090313085525477044253917331243007161601900585044322572351",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x41723c8c59fb3811a596061df48979d7a11e6f4b994e16d3680e6846b30b9970",
+    "reason": "settles 2027-06-24, more than 2 days out"
   }
 ]
