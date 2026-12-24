@@ -1,26 +1,30 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 02:33:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 02:34:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $214.12 | **$49.12** | $49.03 | $32.61 | $2.90 | 6 | 4 / 1 / 1 |
+| $205.64 | **$40.64** | $7.90 | $32.61 | $2.94 | 8 | 4 / 1 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Jazz vs. Knicks | Knicks | $45.72 | $18.11 | skk1ch |
-| Thunder vs. Pelicans | Thunder | $40.01 | $60.54 | surfandturf |
-| Hornets vs. Magic | Hornets | $21.45 | $25.79 | xtxpleasecallme |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $35.18 | sinasinner |
-| Spread: Knicks (-8.5) | Jazz | $14.21 | $25.18 | xtxpleasecallme |
+| Jazz vs. Knicks | Knicks | $45.72 | $14.47 | skk1ch |
+| Thunder vs. Pelicans | Thunder | $40.01 | $55.49 | surfandturf |
+| Hornets vs. Magic | Hornets | $21.45 | $25.80 | xtxpleasecallme |
+| Spurs vs. Nets | Spurs | $20.56 | $20.53 | xtxpleasecallme |
+| Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.55 | xtxpleasecallme |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $35.14 | sinasinner |
+| Spread: Knicks (-8.5) | Jazz | $14.21 | $25.46 | xtxpleasecallme |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.30 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 02:34 | BUY | Spurs vs. Nets | Spurs | $20.56 |  | trader paid 0.9099999997 · trader bet $175 vs usual $10 (18.2x) · Polymarket US aec-nba-sa-bkn-2026-12-23 · 22.08 contracts avg 0.93 · fee $0.03 |
+| 12-24 02:34 | BUY | Spread: Bucks (-4.5) | Timberwolves | $20.56 |  | trader paid 0.96 · trader bet $178 vs usual $10 (18.4x) · Polymarket US asc-nba-min-mil-2026-12-23-pos-4pt5 · 21.19 contracts avg 0.97 · fee $0.01 |
 | 12-24 02:32 | SETTLED | Spread: Cavaliers (-9.5) | Wizards | $0.00 | -$14.25 | market resolved: lost (Polymarket US) |
 | 12-24 02:26 | SETTLED | Spread: Hawks (-2.5) | Hawks | $36.94 | $17.91 | market resolved: won (Polymarket US) |
 | 12-24 01:44 | BUY | Hornets vs. Magic | Hornets | $21.45 |  | trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08 |
