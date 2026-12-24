@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x37633ce070366cd50c6609e52c2c59bf9f189c52f1910c2f12a51fc40ca51635:819974893987979032717062026813204535370220780853852703988344738160358457345:SELL",
-    "time": 1798122411147,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 24, 9:25AM-9:30AM ET",
-    "slug": "btc-updown-5m-1798122300",
-    "outcome": "Down",
-    "asset": "819974893987979032717062026813204535370220780853852703988344738160358457345",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x37633ce070366cd50c6609e52c2c59bf9f189c52f1910c2f12a51fc40ca51635",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x86f380f9796938d4d3c18f4aa37b1d0714e38f5a545525ffe8725a7045729627:819974893987979032717062026813204535370220780853852703988344738160358457345:SELL",
     "time": 1798122411151,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x4dee0f86625eec0a6d2dfc9d0f5e5f1f9d25d3c1dc117ffa3e41a5cd1b64eca9",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xdcc503e2f1b7594f49efe8b3ff49b7b8b0f118968786e956af8ab2180466b187:1019750656572130285480096021151935421496887135333220645982115116892167340800:BUY",
+    "time": 1798126821121,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 18m and 22m?",
+    "slug": "will-the-angry-birds-movie-3-5-day-opening-weekend-box-office-be-between-18m-and-22m",
+    "outcome": "Yes",
+    "asset": "1019750656572130285480096021151935421496887135333220645982115116892167340800",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdcc503e2f1b7594f49efe8b3ff49b7b8b0f118968786e956af8ab2180466b187",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
