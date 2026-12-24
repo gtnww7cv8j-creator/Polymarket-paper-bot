@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe5fb34924e97eb7edfd9d0164720fd99c2b318184235917350db1febd37cf67d:481494008879110568704783387568323359775701310475049892182026895538333417473:SELL",
-    "time": 1798135130975,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 24, 12:55PM-1:00PM ET",
-    "slug": "btc-updown-5m-1798134900",
-    "outcome": "Down",
-    "asset": "481494008879110568704783387568323359775701310475049892182026895538333417473",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe5fb34924e97eb7edfd9d0164720fd99c2b318184235917350db1febd37cf67d",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xfa6526eff95ece9ea3a770e11e0e3516a358e1f28ae9ee671dbe80a3c8977544:481494008879110568704783387568323359775701310475049892182026895538333417472:SELL",
     "time": 1798135132291,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x00c2a23310067a5dd6aab0cfd03152d5e98aeb93f776f242653600b9f32277b0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe3c1f3740b2a26639926aa3639da43754033bbb4927cb6d85f0d7759f4350ae4:99639746887572886324830607066226416006880399161680778948545260814320162207140:BUY",
+    "time": 1798139737929,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "OpenAI + Anthropic vs Google - higher valuation on December 31?",
+    "slug": "openai-anthropic-vs-google-higher-valuation-on-december-31",
+    "outcome": "OpenAI + Anthropic",
+    "asset": "99639746887572886324830607066226416006880399161680778948545260814320162207140",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe3c1f3740b2a26639926aa3639da43754033bbb4927cb6d85f0d7759f4350ae4",
+    "reason": "settles 2027-01-05, more than 2 days out"
   }
 ]
