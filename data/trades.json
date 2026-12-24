@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x8bcd57f44e1ac02aaac923417695a81a7203eaa869fee1278feb26f77d46cda0:610687516735216107079437996415047761947621203477376060400420408951494934528:SELL",
-    "time": 1798118745696,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 24, 8:25AM-8:30AM ET",
-    "slug": "btc-updown-5m-1798118700",
-    "outcome": "Up",
-    "asset": "610687516735216107079437996415047761947621203477376060400420408951494934528",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8bcd57f44e1ac02aaac923417695a81a7203eaa869fee1278feb26f77d46cda0",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8d3f24a2e9208ead13e0deba998b9fef2079618f8f7be5c574360c182d6847d6:610687516735216107079437996415047761947621203477376060400420408951494934528:SELL",
     "time": 1798118745827,
     "status": "SKIPPED",
@@ -6426,5 +6408,23 @@
     "pnl": null,
     "sourceTx": "0x8835f69485575f527969a7db14ce8467cbc2200f5ea64d92358dfb8d31c9581b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x456e27098fcaaeff0a22b7a3fbae5cf68415ddc3cea8c4e832a5e8dcc9b752e8:796125868146972653446365549849804964094469168369934490793194553164685115393:BUY",
+    "time": 1798121740896,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Texans vs. Eagles",
+    "slug": "nfl-hou-phi-2026-12-25",
+    "outcome": "Eagles",
+    "asset": "796125868146972653446365549849804964094469168369934490793194553164685115393",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x456e27098fcaaeff0a22b7a3fbae5cf68415ddc3cea8c4e832a5e8dcc9b752e8",
+    "reason": "too small: would be $0.48, minimum is $5"
   }
 ]

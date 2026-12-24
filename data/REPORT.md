@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 14:14:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 14:15:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $193.73 | **$28.73** | $171.72 | $34.13 | $4.25 | 2 | 13 / 5 / 1 |
+| $200.27 | **$35.27** | $171.72 | $34.13 | $4.25 | 2 | 13 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $19.20 | surfandturf |
-| Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 | $2.82 | xtxpleasecallme |
+| Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 | $9.36 | xtxpleasecallme |
 
 ## Latest trades
 
