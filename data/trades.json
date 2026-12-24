@@ -700,24 +700,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x238493243235f10ece9588d341ab726302d4f9b6626762fc0886444d9597f748:594240321276522476949081511276139771820343300086804336772472649376010862593:SELL",
-    "time": 1798083215673,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x2dda38b63bb9a3d005f77e3aa241737a94f23b34",
-    "traderName": "0x091E5Bb3B1e8239d734DC59647Ca87f0EbE149e0-1779887425700",
-    "title": "Bitcoin Up or Down - December 23, 10:30PM-10:35PM ET",
-    "slug": "btc-updown-5m-1798083000",
-    "outcome": "Down",
-    "asset": "594240321276522476949081511276139771820343300086804336772472649376010862593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x238493243235f10ece9588d341ab726302d4f9b6626762fc0886444d9597f748",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x270500f4d93f5dee39ea1154a8a92906a6a050e5e6cc253ecac0d5a0c9cbebe8:789225242950415401670626303031950881973239988079385843938698245172109508609:BUY",
     "time": 1798083261511,
     "status": "SKIPPED",
@@ -6149,5 +6131,23 @@
     "pnl": null,
     "sourceTx": "0x8ad92ab35b0f7624e5b3491382b6faff461a77338f69e6f6524f0efc1ffe21ba",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x6433f3ef43251d4712ef417abe8fe77f0729799cb2c9fdfbc59ba15d607f2f89:86880974282670664602657023453242190518945927621333673532066513078314064122760:BUY",
+    "time": 1798088254665,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
+    "slug": "how-many-gta-vi-units-sold-reported-before-2027-30m-to-33m",
+    "outcome": "Yes",
+    "asset": "86880974282670664602657023453242190518945927621333673532066513078314064122760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6433f3ef43251d4712ef417abe8fe77f0729799cb2c9fdfbc59ba15d607f2f89",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
