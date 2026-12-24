@@ -770,24 +770,6 @@
     "reason": "trader paid 0.54 · trader bet $14 vs usual $9 (1.4x) · Polymarket US aec-nba-gs-lac-2026-12-23 · 12.87 contracts avg 0.55 · fee $0.07"
   },
   {
-    "id": "0x4e3eeef3f81cb96d2c6b5144443809923896e951754445578e17054b24d3916d:47034705777262302248739812475828301403931945490961704621288249494369140063821:BUY",
-    "time": 1798088727571,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
-    "slug": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
-    "outcome": "No",
-    "asset": "47034705777262302248739812475828301403931945490961704621288249494369140063821",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4e3eeef3f81cb96d2c6b5144443809923896e951754445578e17054b24d3916d",
-    "reason": "settles 2027-03-17, more than 2 days out"
-  },
-  {
     "id": "0x5c03f6af2181f1f81513149bd83dc919447fbabf6880f8c52c248403b07eb49f:558852648612804395554141024826843148119558405502915745251214038000266641409:SELL",
     "time": 1798088862607,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x3c7ad495975eeac348056dd2a8c28ee93e202a117c921549e8815e2f8e8b82e2",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5418d3318df90eecca9d9343aeb3da5b47fd152983a9129af253ad3a1e50cfbc:88651277988987150744356982552597721449275211218185652965300304347984318473142:BUY",
+    "time": 1798093772310,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Cindy Hyde-Smith be the Republican nominee for Mississippi Governor?",
+    "slug": "will-cindy-hyde-smith-be-the-republican-nominee-for-mississippi-governor",
+    "outcome": "No",
+    "asset": "88651277988987150744356982552597721449275211218185652965300304347984318473142",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5418d3318df90eecca9d9343aeb3da5b47fd152983a9129af253ad3a1e50cfbc",
+    "reason": "settles 2027-08-04, more than 2 days out"
   }
 ]
