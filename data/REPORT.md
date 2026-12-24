@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 02:30:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 02:31:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $215.77 | **$50.77** | $49.03 | $46.86 | $2.90 | 7 | 4 / 0 / 1 |
+| $218.43 | **$53.43** | $49.03 | $46.86 | $2.90 | 7 | 4 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Jazz vs. Knicks | Knicks | $45.72 | $15.07 | skk1ch |
-| Thunder vs. Pelicans | Thunder | $40.01 | $64.14 | surfandturf |
+| Jazz vs. Knicks | Knicks | $45.72 | $16.29 | skk1ch |
+| Thunder vs. Pelicans | Thunder | $40.01 | $65.58 | surfandturf |
 | Hornets vs. Magic | Hornets | $21.45 | $25.79 | xtxpleasecallme |
 | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $35.14 | sinasinner |
 | Spread: Cavaliers (-9.5) | Wizards | $14.25 | $0.85 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |

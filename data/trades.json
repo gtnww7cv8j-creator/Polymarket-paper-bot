@@ -431,24 +431,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x49b5a384b3a6145f6cb001266ccb42abbc332ad40aacd7130fa1f881408fb581:35997183861969450370789920130177586005081586051987467983485578276670765498045:BUY",
-    "time": 1798076257099,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Congress override 3+ Trump vetoes by December 31, 2027?",
-    "slug": "will-congress-override-3-trump-vetoes-by-december-31-2027",
-    "outcome": "No",
-    "asset": "35997183861969450370789920130177586005081586051987467983485578276670765498045",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x49b5a384b3a6145f6cb001266ccb42abbc332ad40aacd7130fa1f881408fb581",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x7024251ae579b885763a6501533304dffcc3efa8ec80c92769326ab63a39d3d0:35997183861969450370789920130177586005081586051987467983485578276670765498045:BUY",
     "time": 1798076257105,
     "status": "SKIPPED",
@@ -5865,5 +5847,23 @@
     "pnl": null,
     "sourceTx": "0x1cabaf7069c68ce11ccf33070f40de6be331c2eb5118fb7373211b0506472d49",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2affecbfb9a9be01fa99ac0f03ae5e926ed18ca6dbfa829cadcae5e76490bd24:27809879512926315328312537583845468861140685852405714687436973542962009461240:BUY",
+    "time": 1798079429412,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Export-control chip security become law this year?",
+    "slug": "will-export-control-chip-security-become-law-this-year",
+    "outcome": "Yes",
+    "asset": "27809879512926315328312537583845468861140685852405714687436973542962009461240",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2affecbfb9a9be01fa99ac0f03ae5e926ed18ca6dbfa829cadcae5e76490bd24",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
