@@ -10,7 +10,7 @@ export const config = {
   topTraders: num("TOP_TRADERS", 20),        // follow the top N traders
   leaderboardPeriod: process.env.LEADERBOARD_PERIOD ?? "WEEK", // DAY | WEEK | MONTH | ALL
   tradeUsd: num("TRADE_USD", 5),              // base stake for a trader's typical-size bet
-  minStakeUsd: num("MIN_STAKE_USD", 5),       // skip any copy that would be smaller than this (no tiny bets)
+  minStakeUsd: num("MIN_STAKE_USD", 0.01),    // no minimum of our own (Michael, Dec 24); Polymarket US minimum order size still applies
   maxStakeUsd: num("MAX_STAKE_USD", 25),      // never bet more than this on one copy
   maxStakePct: num("MAX_STAKE_PCT", 0.1),     // ...or more than this share of our equity
   startingCash: num("STARTING_CASH", 165),    // paper bankroll
