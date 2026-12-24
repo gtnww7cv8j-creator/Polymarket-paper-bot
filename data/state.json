@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 163.2056,
-  "realizedPnl": 35.9874,
+  "cash": 164.7056,
+  "realizedPnl": 36.0624,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5199,24 +5199,6 @@
       "usLong": false,
       "fees": 0.31
     },
-    "768997045556817072673265953523678769634278361281600573220950015002879721472": {
-      "asset": "768997045556817072673265953523678769634278361281600573220950015002879721472",
-      "conditionId": "0x01b33ca5b65fb74de8d4bce8a569e3b7dd000000000000000000000000000000",
-      "title": "Tammara Thibeault vs. Melinda Watpool",
-      "slug": "boxing-thibea-watpoo-2026-12-24",
-      "outcome": "Tammara Thibeault",
-      "shares": 1.5,
-      "cost": 1.425,
-      "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-      "openedAt": 1798141128388,
-      "lastPrice": 0.99,
-      "game": "boxing-thibea-watpoo-2026-12-24",
-      "crypto": false,
-      "question": "boxing-thibea-watpoo-2026-12-24:moneyline",
-      "usSlug": "aec-boxing-tamthi-melwat-2026-12-24",
-      "usLong": true,
-      "fees": 0
-    },
     "461735589934733378617156760790999123120707440588211612281073642851329376257": {
       "asset": "461735589934733378617156760790999123120707440588211612281073642851329376257",
       "conditionId": "0x01055544e6da874d5e6f0fb89539b10fcd000000000000000000000000000000",
@@ -5254,6 +5236,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798145941860,
+  "updatedAt": 1798145988224,
   "startedAt": 1798025360029
 }

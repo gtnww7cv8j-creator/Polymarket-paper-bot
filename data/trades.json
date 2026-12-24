@@ -6576,5 +6576,22 @@
     "pnl": null,
     "sourceTx": "0xc3147630cb2966fd4918d01c570882b1001e9ed97f1ee5a6f28a183769b3a2d3",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "redeem:768997045556817072673265953523678769634278361281600573220950015002879721472",
+    "time": 1798145975142,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Tammara Thibeault vs. Melinda Watpool",
+    "slug": "boxing-thibea-watpoo-2026-12-24",
+    "outcome": "Tammara Thibeault",
+    "asset": "768997045556817072673265953523678769634278361281600573220950015002879721472",
+    "price": 1,
+    "shares": 1.5,
+    "usd": 1.5,
+    "pnl": 0.075,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
