@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbaf3566c5aaafa6febde1eb69a0ce7d98f47967a456c1a5bdcb8e045cdc6334d:1162178098671537550686746100502971973051378987443951826517185055500647008769:BUY",
-    "time": 1798128495709,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Cape Town be 36°C or higher on December 25?",
-    "slug": "highest-temperature-in-cape-town-on-december-25-2026-36corhigher",
-    "outcome": "No",
-    "asset": "1162178098671537550686746100502971973051378987443951826517185055500647008769",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbaf3566c5aaafa6febde1eb69a0ce7d98f47967a456c1a5bdcb8e045cdc6334d",
-    "reason": "too small: would be $4.03, minimum is $5"
-  },
-  {
     "id": "0x29914aa533fe9cbb016810945386cc4a5711cd3254f375302c9502667f67c31b:44442174423255410949283280038699708627678172869731971445934228685080227158529:BUY",
     "time": 1798128529698,
     "status": "SKIPPED",
@@ -6442,6 +6424,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x8a92164d19d0125423838474ea4a0e1ca0577fd8ad2e5dae91c690acb3f87adf",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x0d79061a44a7c357cae37cac8c162df51f3bbbb04e70d4b232d251efed10606a:561057300046236677262694820326835987177828377321021239318876932394553704449:SELL",
+    "time": 1798132332402,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
+    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
+    "title": "Bitcoin Up or Down - December 24, 12:10PM-12:15PM ET",
+    "slug": "btc-updown-5m-1798132200",
+    "outcome": "Down",
+    "asset": "561057300046236677262694820326835987177828377321021239318876932394553704449",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0d79061a44a7c357cae37cac8c162df51f3bbbb04e70d4b232d251efed10606a",
     "reason": "no matching position to sell"
   }
 ]
