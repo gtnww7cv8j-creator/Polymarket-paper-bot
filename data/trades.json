@@ -467,24 +467,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3757dd6934ab92724bba458cfd72fc59960d6b113c3203418166b35d0bda0ce6:739530587514693120985201156503863823827423112275451434109778953189355159553:SELL",
-    "time": 1798079489622,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 23, 9:30PM-9:35PM ET",
-    "slug": "btc-updown-5m-1798079400",
-    "outcome": "Down",
-    "asset": "739530587514693120985201156503863823827423112275451434109778953189355159553",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3757dd6934ab92724bba458cfd72fc59960d6b113c3203418166b35d0bda0ce6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8b6710e72666ab382f6adeaec96740f4ff07256ff82696c782185e4c0758787c:739530587514693120985201156503863823827423112275451434109778953189355159553:SELL",
     "time": 1798079489627,
     "status": "SKIPPED",
@@ -6098,5 +6080,23 @@
     "pnl": null,
     "sourceTx": "0xa57546625f60b686a7ea138f2391f93f8facd90c2210243746250bd6827435fa",
     "reason": "too small: would be $0.15, minimum is $5"
+  },
+  {
+    "id": "0xf6116e48ef2699cc78c8bb0e6e94539a87acf5e5cdc577d27e5cc95d62796469:537116479591505740564508172058795986444702078405526013762019124957266575360:BUY",
+    "time": 1798083733632,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Artemis III launch by December 31, 2027?",
+    "slug": "will-artemis-iii-launch-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "537116479591505740564508172058795986444702078405526013762019124957266575360",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf6116e48ef2699cc78c8bb0e6e94539a87acf5e5cdc577d27e5cc95d62796469",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
