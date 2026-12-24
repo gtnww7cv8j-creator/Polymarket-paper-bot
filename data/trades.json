@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xd151f0f9b2df6180565166763e0ab53cf34e15a2b26c690f6c5fd7825344107d:63326817194737337320611774227373620503118334573935463266933668129910150226362:BUY",
-    "time": 1798152478313,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Mr. Irrelevant\" score at least 85 on the Rotten Tomatoes Tomatometer?",
-    "slug": "will-mrpt-irrelevant-score-at-least-85-on-the-rotten-tomatoes-tomatometer",
-    "outcome": "No",
-    "asset": "63326817194737337320611774227373620503118334573935463266933668129910150226362",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd151f0f9b2df6180565166763e0ab53cf34e15a2b26c690f6c5fd7825344107d",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x60197a9b553ea6fe83191e6c1041b0bcb47cdb8ab744e6d65d26f32cf15fb875:769500042546346667606535423587805888919154818056089935233442443377323802625:BUY",
     "time": 1798152478417,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0x55c0afb47ea980cb429a2b0b9731917ea8d80f76634ba32ff7a9cac529ce6640",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x68b04cbd040d0419ad2626173d451a1954f7894df37e8a63c72044c18bde91c1:14918318232433605315610587208575522047285207242096183338399910164284845036431:BUY",
+    "time": 1798155445874,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
+    "slug": "how-many-gta-vi-units-sold-reported-before-2027-48m-or-more",
+    "outcome": "Yes",
+    "asset": "14918318232433605315610587208575522047285207242096183338399910164284845036431",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x68b04cbd040d0419ad2626173d451a1954f7894df37e8a63c72044c18bde91c1",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
