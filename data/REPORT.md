@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 03:33:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 03:34:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.76 | **$8.76** | $124.11 | $6.87 | $3.20 | 3 | 8 / 3 / 1 |
+| $174.00 | **$9.00** | $124.11 | $6.87 | $3.20 | 3 | 8 / 3 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.98 | xtxpleasecallme |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $28.51 | sinasinner |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $28.75 | sinasinner |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.15 | xtxpleasecallme |
 
 ## Latest trades
