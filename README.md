@@ -53,7 +53,7 @@ npm run reset        # wipe the paper account and start over
 | `TOP_TRADERS` | 20 | How many leaders to follow |
 | `LEADERBOARD_PERIOD` | WEEK | DAY, WEEK, MONTH or ALL (ALL counts realized P&L only) |
 | `TRADE_USD` | 5 | Base stake for a trader's typical-size bet |
-| `MIN_STAKE_USD` / `MAX_STAKE_USD` | 5 / 25 | Copies under $5 are skipped; no single copy over $25 |
+| `MIN_STAKE_USD` / `MAX_STAKE_USD` | 0.01 / 25 | No minimum of our own (Polymarket US minimum order size applies); no single copy over $25 |
 | `MAX_STAKE_PCT` | 0.1 | Max share of equity per copy |
 | `STARTING_CASH` | 165 | Paper bankroll (applies after `npm run reset`) |
 | `POLL_MS` | 30000 | Poll interval |
@@ -62,7 +62,7 @@ npm run reset        # wipe the paper account and start over
 | `MAX_PER_GAME_PCT` | 0.25 | Most of the account (cash + open bets) on one bet. Every add, trader and live buy on that bet counts; a different bet on the same game (e.g. winner vs over/under) has its own limit |
 | `MAX_PER_GAME_USD` | 0 (off) | Optional fixed $ cap per game |
 | `LONG_SHOT_PRICE` / `MAX_LONG_SHOT_PER_GAME_USD` | 0 (off) / 5 | Optional smaller game cap for long shots |
-| `CRYPTO_MAX_PCT` / `CRYPTO_MAX_OPEN` | 0.02 / 2 | Crypto bets: at most 2% of the account each (adds included), at most 2 open at once; exempt from the $5 minimum |
+| `CRYPTO_MAX_PCT` / `CRYPTO_MAX_OPEN` | 0.02 / 2 | Crypto bets: at most 2% of the account each (adds included), at most 2 open at once |
 | `MIN_PRICE` / `MAX_PRICE` | 0.02 / 0.98 | Skip outcomes outside this price band |
 
 Example: `TRADE_USD=10 TOP_TRADERS=5 npm run bot`
