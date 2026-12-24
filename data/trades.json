@@ -450,24 +450,6 @@
     "reason": "trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08"
   },
   {
-    "id": "0xd925a4347f642b9e03341d8468dbbb7904c3fc2e048f8833dccfeddcad60c093:562792431590065048134254086680173321573915932148031128438521980864564297729:SELL",
-    "time": 1798078624695,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 23, 9:15PM-9:20PM ET",
-    "slug": "btc-updown-5m-1798078500",
-    "outcome": "Down",
-    "asset": "562792431590065048134254086680173321573915932148031128438521980864564297729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd925a4347f642b9e03341d8468dbbb7904c3fc2e048f8833dccfeddcad60c093",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x90a1aacaa0af47c94cb6a513f2eeee94748be7ea246ddbef4cdc1368bc6bcf8a:562792431590065048134254086680173321573915932148031128438521980864564297729:SELL",
     "time": 1798078624701,
     "status": "SKIPPED",
@@ -6064,5 +6046,23 @@
     "pnl": null,
     "sourceTx": "0x8f10d33c087fe7597770b280b80a1fb0280182cc1b463e89423ae43de8301b42",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x7c9487e9e6adcce3320d6e26782611b6e000fd031c0689b6dcb61484a0242e70:2495741164869514855992472185546919768592825594811693043740639350245507358833:BUY",
+    "time": 1798082747693,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenAI announce earbuds or headphones in 2026?",
+    "slug": "will-openai-announce-earbuds-or-headphones-in-2026",
+    "outcome": "No",
+    "asset": "2495741164869514855992472185546919768592825594811693043740639350245507358833",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c9487e9e6adcce3320d6e26782611b6e000fd031c0689b6dcb61484a0242e70",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
