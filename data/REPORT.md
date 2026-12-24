@@ -1,23 +1,24 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 20:17:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 20:18:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $201.76 | **$36.76** | $171.81 | $35.99 | $4.35 | 3 | 14 / 5 / 1 |
+| $201.72 | **$36.72** | $171.13 | $35.99 | $4.36 | 3 | 14 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $7.93 | $7.32 | skk1ch |
+| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $8.61 | $7.96 | skk1ch |
 | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 | $1.48 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 20:17 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.68 |  | trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01 |
 | 12-24 20:16 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.23 |  | trader paid 0.350000026 · trader bet $3 vs usual $58 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.67 contracts avg 0.34 · fee $0.00 |
 | 12-24 20:15 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $1.04 |  | trader paid 0.35 · trader bet $17 vs usual $81 (0.2x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 3.02 contracts avg 0.34 · fee $0.01 |
 | 12-24 20:12 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.08 |  | trader paid 0.3500000542 · trader bet $2 vs usual $100 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.22 contracts avg 0.35 · fee $0.00 |
@@ -57,4 +58,3 @@ _Updated Thu, 24 Dec 2026 20:17:06 GMT · paper money only · Polymarket US pric
 | 12-24 02:32 | SETTLED | Spread: Cavaliers (-9.5) | Wizards | $0.00 | -$14.25 | market resolved: lost (Polymarket US) |
 | 12-24 02:26 | SETTLED | Spread: Hawks (-2.5) | Hawks | $36.94 | $17.91 | market resolved: won (Polymarket US) |
 | 12-24 01:44 | BUY | Hornets vs. Magic | Hornets | $21.45 |  | trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08 |
-| 12-24 01:35 | SETTLED | Spread: Air Force (-7.5) | Air Force | $29.90 | $13.45 | market resolved: won (Polymarket US) |
