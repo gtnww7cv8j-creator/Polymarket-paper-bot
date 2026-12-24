@@ -1028,24 +1028,6 @@
     "reason": "trader paid 0.25 · trader bet $2118 vs usual $15 (137.3x) · Polymarket US aec-nfl-hou-phi-2026-12-24 · 78.04 contracts avg 0.25 · fee $0.31"
   },
   {
-    "id": "0xd55de692ba53245dc1a32b2c4be3bd8089fae73f45d1c9fab69e83c267780651:575062376238757287499136106656546037583267468405688706559349109711395880960:SELL",
-    "time": 1798122107024,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 24, 9:20AM-9:25AM ET",
-    "slug": "btc-updown-5m-1798122000",
-    "outcome": "Up",
-    "asset": "575062376238757287499136106656546037583267468405688706559349109711395880960",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd55de692ba53245dc1a32b2c4be3bd8089fae73f45d1c9fab69e83c267780651",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xce6ba86bb843781e1007cc5407d506d3501cfd3326273a51ef6ca2f29db907dd:575062376238757287499136106656546037583267468405688706559349109711395880960:SELL",
     "time": 1798122107148,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0xe64806e384d69feca65c3bb2822757faa0ce2174863a5f9f577c3779ac7da271",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x6b2d1ba65a375bdf5e7a21e7d80a3c7c298e7a609d631049904772efec3f5bc9:2218200058451425797420751740423937753586062660731875865052433825867698812417:BUY",
+    "time": 1798126548716,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $135M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-54",
+    "outcome": "No",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698812417",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b2d1ba65a375bdf5e7a21e7d80a3c7c298e7a609d631049904772efec3f5bc9",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
