@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0xe9d455a58694bf3c9eba980b02858de0981425370de865b01ad86ddaf2247d4f:571102322946407612939066431640065580105819436711016497970704486362106560513:SELL",
-    "time": 1798105613439,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x587050c6eae840a145e754ee4a0cd15bd071c95b",
-    "traderName": "0xf7098e5bF060edE0F074B0EF9196761A599Aa7Bf-1779887472295",
-    "title": "Bitcoin Up or Down - December 24, 4:45AM-4:50AM ET",
-    "slug": "btc-updown-5m-1798105500",
-    "outcome": "Down",
-    "asset": "571102322946407612939066431640065580105819436711016497970704486362106560513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe9d455a58694bf3c9eba980b02858de0981425370de865b01ad86ddaf2247d4f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x1bdadd94c85fc7d6e4dbce477f7c7cb792cc322768b2184ea08e007dc86282e4:571102322946407612939066431640065580105819436711016497970704486362106560513:SELL",
     "time": 1798105613443,
     "status": "SKIPPED",
@@ -6314,5 +6296,23 @@
     "pnl": null,
     "sourceTx": "0x840889de54d3afaf0bf2b75dda3ec89c17a693eaee272c425f596f788ae51a6c",
     "reason": "too small: would be $0.00, minimum is $5"
+  },
+  {
+    "id": "0x389980b28050126615c205c3b8d09ed0460c1b12c7992e768734966c650b04a2:891173938067887476640001814825524984360739406770606289576174325174649225216:BUY",
+    "time": 1798110237023,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Gemini Helium released by March 31, 2027?",
+    "slug": "next-gemini-helium-released-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "891173938067887476640001814825524984360739406770606289576174325174649225216",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x389980b28050126615c205c3b8d09ed0460c1b12c7992e768734966c650b04a2",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
