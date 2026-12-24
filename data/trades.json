@@ -450,24 +450,6 @@
     "reason": "trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08"
   },
   {
-    "id": "0x13f4420f8cb7cfd465d77ea50ec707086b3f308e18b853980356344a858751ca:562792431590065048134254086680173321573915932148031128438521980864564297728:SELL",
-    "time": 1798078624504,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 23, 9:15PM-9:20PM ET",
-    "slug": "btc-updown-5m-1798078500",
-    "outcome": "Up",
-    "asset": "562792431590065048134254086680173321573915932148031128438521980864564297728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x13f4420f8cb7cfd465d77ea50ec707086b3f308e18b853980356344a858751ca",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xd925a4347f642b9e03341d8468dbbb7904c3fc2e048f8833dccfeddcad60c093:562792431590065048134254086680173321573915932148031128438521980864564297729:SELL",
     "time": 1798078624695,
     "status": "SKIPPED",
@@ -6064,5 +6046,23 @@
     "pnl": null,
     "sourceTx": "0x1d2c61456d9952f25dc105021634a2c1623ee4c8efa3eed7ab3a90d81c970afa",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x8f10d33c087fe7597770b280b80a1fb0280182cc1b463e89423ae43de8301b42:36997874289234606172669398177782228675108143099475691078228251881924039115210:BUY",
+    "time": 1798082627809,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Z.ai GLM (5.5+) released by January 31, 2027?",
+    "slug": "next-zptai-glm-5pt5-released-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "36997874289234606172669398177782228675108143099475691078228251881924039115210",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8f10d33c087fe7597770b280b80a1fb0280182cc1b463e89423ae43de8301b42",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
