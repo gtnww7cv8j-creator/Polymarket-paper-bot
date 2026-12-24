@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 11:27:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 11:28:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $216.27 | **$51.27** | $205.00 | $55.11 | $3.84 | 1 | 13 / 4 / 1 |
+| $215.81 | **$50.81** | $205.00 | $55.11 | $3.84 | 1 | 13 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $15.11 | $11.27 | xtxpleasecallme |
+| Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $15.11 | $10.81 | xtxpleasecallme |
 
 ## Latest trades
 
