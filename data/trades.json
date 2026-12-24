@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0x2562ec87f428eb8c84494151f229c14d8b442db900e837dc888e4a4b8fb98179:94393996867568680805892751472730771810522063236464358961319608366576912978309:BUY",
-    "time": 1798151750834,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Arc FDV above $10B one day after launch?",
-    "slug": "arc-fdv-above-10b-one-day-after-launch",
-    "outcome": "No",
-    "asset": "94393996867568680805892751472730771810522063236464358961319608366576912978309",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2562ec87f428eb8c84494151f229c14d8b442db900e837dc888e4a4b8fb98179",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xbf36518717fe05eff771d6d5aa3a70e1056fc9c3f18cb5643219cddf053f4e99:531597239806073479490353648668882753323539848840667742013012218526994268161:BUY",
     "time": 1798151750849,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0xbfd8731b709867f5ade8376d054bb333f855f065a6c4f0124a53fac91fcbe70d",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0xcc61935965be88f9b8ee50bcdd0470d561c68fe5a6269a5f82620fb3f965fc1e:463306811646365359882429772049179818114384487290981758178699309031482195968:BUY",
+    "time": 1798154324819,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will China delay rare earth export controls by January 10?",
+    "slug": "will-china-delay-rare-earth-export-controls-by-january-10",
+    "outcome": "Yes",
+    "asset": "463306811646365359882429772049179818114384487290981758178699309031482195968",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcc61935965be88f9b8ee50bcdd0470d561c68fe5a6269a5f82620fb3f965fc1e",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
