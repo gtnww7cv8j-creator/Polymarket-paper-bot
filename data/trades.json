@@ -1159,24 +1159,6 @@
     "reason": "trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01"
   },
   {
-    "id": "0x7032b28c7492023108900ead797b64a113502dd8fac1f86cc0e165ea29fbb1c7:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
-    "time": 1798144231979,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 24, 3:30PM-3:35PM ET",
-    "slug": "btc-updown-5m-1798144200",
-    "outcome": "Up",
-    "asset": "880020834296682595064673642048962875036742134951136952390246568378320814080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7032b28c7492023108900ead797b64a113502dd8fac1f86cc0e165ea29fbb1c7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xcad804558edb9308da5dd0eac936cd0f56e6a98cee1ac14d328a0ef5bdef1209:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
     "time": 1798144231983,
     "status": "SKIPPED",
@@ -6628,6 +6610,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xe384eae78d18f64330ce7649c4147f3a32db9cf3539f21d755ae91ddfd1ee435",
+    "reason": "settles 2027-05-03, more than 2 days out"
+  },
+  {
+    "id": "0x466372a103cd9524edcce866fcb8c34afb73a86a247e19511d08bce93e215d2f:1086925153758494995401848256839464398198290164382717013454272517417505654016:BUY",
+    "time": 1798148417750,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marine Le Pen's opponent win the second round of the 2027 French presidential election by less than 5%?",
+    "slug": "will-marine-le-pens-opponent-win-the-second-round-of-the-2027-french-presidential-election-less-than-5",
+    "outcome": "Yes",
+    "asset": "1086925153758494995401848256839464398198290164382717013454272517417505654016",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x466372a103cd9524edcce866fcb8c34afb73a86a247e19511d08bce93e215d2f",
     "reason": "settles 2027-05-03, more than 2 days out"
   }
 ]
