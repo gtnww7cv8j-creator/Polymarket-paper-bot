@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 05:30:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 05:31:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $203.36 | **$38.36** | $129.41 | $17.33 | $3.57 | 2 | 10 / 4 / 1 |
+| $204.86 | **$39.86** | $129.41 | $17.33 | $3.57 | 2 | 10 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Mavericks vs. Kings | Mavericks | $45.78 | $61.88 | surfandturf |
-| Warriors vs. Clippers | Clippers | $7.15 | $12.08 | xtxpleasecallme |
+| Mavericks vs. Kings | Mavericks | $45.78 | $63.89 | surfandturf |
+| Warriors vs. Clippers | Clippers | $7.15 | $11.56 | xtxpleasecallme |
 
 ## Latest trades
 
