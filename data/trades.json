@@ -1178,24 +1178,6 @@
     "reason": "trader paid 0.92 · trader bet $92 vs usual $58 (1.6x) · Polymarket US aec-boxing-aliove-errzim-2026-12-24 · 8.63 contracts avg 0.9173 over 3 price levels · fee $0.01"
   },
   {
-    "id": "0x04d4414e6b806752a70eb4aaa12a9a484b7e73fd0b16ba2bd19e06a2249b0359:664296812997781702198592010157797092745958947076056741807503404076237848577:SELL",
-    "time": 1798144622514,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xea6b553a5f0f75c337534cf81d28ea39fcbf789b",
-    "traderName": "0x7Ca02326c99bdf7D6d246546Fb0f259296D47344-1779887467048",
-    "title": "Bitcoin Up or Down - December 24, 3:35PM-3:40PM ET",
-    "slug": "btc-updown-5m-1798144500",
-    "outcome": "Down",
-    "asset": "664296812997781702198592010157797092745958947076056741807503404076237848577",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x04d4414e6b806752a70eb4aaa12a9a484b7e73fd0b16ba2bd19e06a2249b0359",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xadb8109d25e5a67e3198cce39c39101d43fa4a294b032c4b0ffdbd4f0b6fa16c:664296812997781702198592010157797092745958947076056741807503404076237848577:SELL",
     "time": 1798144679640,
     "status": "SKIPPED",
@@ -6628,6 +6610,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xcd3a57e00fd80406b682015d6727d353fe7e5767695fda6bcdfa453f0e838656",
+    "reason": "settles 2027-06-07, more than 2 days out"
+  },
+  {
+    "id": "0x8f7993daa3b8c59f9feed6b2f8202a77044e1c3ad38ba83bacd96b529e889466:113739883688361366936129846546680949400419907318156100786305955990515074331743:BUY",
+    "time": 1798148871047,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will PAN win the most seats in the 2027 Nuevo León Congress election?",
+    "slug": "will-pan-win-the-most-seats-in-the-2027-nuevo-leon-congress-election",
+    "outcome": "No",
+    "asset": "113739883688361366936129846546680949400419907318156100786305955990515074331743",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8f7993daa3b8c59f9feed6b2f8202a77044e1c3ad38ba83bacd96b529e889466",
     "reason": "settles 2027-06-07, more than 2 days out"
   }
 ]
