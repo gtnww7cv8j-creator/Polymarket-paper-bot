@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0x2093397c60f61bacc04bcdeab6d26b7db18dca0f91e21f83f6c4b91a7961b0ec:1327949591176971627795308047477030633107362321461499066958176160193942913280:BUY",
-    "time": 1798151553647,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Chris Sununu be the 2028 Republican nominee for Senate in New Hampshire?",
-    "slug": "will-chris-sununu-be-the-2028-republican-nominee-for-senate-in-new-hampshire",
-    "outcome": "Yes",
-    "asset": "1327949591176971627795308047477030633107362321461499066958176160193942913280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2093397c60f61bacc04bcdeab6d26b7db18dca0f91e21f83f6c4b91a7961b0ec",
-    "reason": "settles 2028-09-13, more than 2 days out"
-  },
-  {
     "id": "0x1aa4f7c21c0f2363ab4062506b23538d431948a733ed4bcaf46c1d6c6a5a507e:59531468775932911383022966150366413192474221362618345748535383654908488083005:BUY",
     "time": 1798151586345,
     "status": "SKIPPED",
@@ -6704,5 +6686,40 @@
     "pnl": null,
     "sourceTx": "0x475f0835115101ba628700e4eaa2524bb867c3b6ce85e4208c6ad1965395288f",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xa4ac2dde244b0ce4ec835f6d6313f1d7b2c2154a307363559273e63b0056e7c2:769500042546346667606535423587805888919154818056089935233442443377323802625:BUY",
+    "time": 1798154065023,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Moscow air traffic suspended by December 31, 2026?",
+    "slug": "moscow-air-traffic-suspended-by-december-31-2026-20261212",
+    "outcome": "No",
+    "asset": "769500042546346667606535423587805888919154818056089935233442443377323802625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa4ac2dde244b0ce4ec835f6d6313f1d7b2c2154a307363559273e63b0056e7c2",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:778850642613670749811392627140203573099833331751499501491304721096778973184",
+    "time": 1798154067252,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+    "slug": "boxing-jake-paul-vs-cedric-doumbe",
+    "outcome": "Paul",
+    "asset": "778850642613670749811392627140203573099833331751499501491304721096778973184",
+    "price": 0,
+    "shares": 64.72,
+    "usd": 0,
+    "pnl": -49.4372,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
