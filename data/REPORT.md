@@ -1,20 +1,22 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 13:50:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 13:51:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.13 | **$34.13** | $199.13 | $34.13 | $3.91 | 0 | 13 / 5 / 1 |
+| $198.40 | **$33.40** | $191.54 | $34.13 | $3.94 | 1 | 13 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 | $6.86 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 13:50 | BUY | Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 |  | trader paid 0.85 · trader bet $21 vs usual $14 (1.5x) · Polymarket US astatc-dota2-leg-yes-2026-12-24-game1 · 9.45 contracts avg 0.8 · fee $0.03 |
 | 12-24 11:56 | SETTLED | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $0.00 | -$20.98 | market resolved: lost (Polymarket US) |
 | 12-24 11:36 | BUY | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $5.88 |  | trader paid 0.43 · trader bet $11 vs usual $9 (1.2x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 14.1 contracts avg 0.4119 over 2 price levels · fee $0.07 |
 | 12-24 11:21 | BUY | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $5.19 |  | trader paid 0.4 · trader bet $10 vs usual $10 (1.0x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 12.45 contracts avg 0.412 over 2 price levels · fee $0.06 |
@@ -54,4 +56,3 @@ _Updated Thu, 24 Dec 2026 13:50:02 GMT · paper money only · Polymarket US pric
 | 12-23 22:52 | BUY | Jazz vs. Knicks | Knicks | $5.58 |  | trader paid 0.7400000019 · trader bet $15 vs usual $14 (1.1x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 7.4 contracts avg 0.75 · fee $0.03 |
 | 12-23 22:52 | BUY | Jazz vs. Knicks | Knicks | $5.53 |  | trader paid 0.7400000107 · trader bet $15 vs usual $14 (1.1x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 7.33 contracts avg 0.75 · fee $0.03 |
 | 12-23 22:47 | BUY | Jazz vs. Knicks | Knicks | $18.18 |  | trader paid 0.74 · trader bet $28469 vs usual $12 (2328.4x) · Polymarket US aec-nba-uta-ny-2026-12-23 · 24.12 contracts avg 0.75 · fee $0.09 |
-| 12-23 22:25 | SETTLED | Louisiana vs. Jacksonville State | Louisiana | $24.97 | $7.76 | market resolved: won (Polymarket US) |
