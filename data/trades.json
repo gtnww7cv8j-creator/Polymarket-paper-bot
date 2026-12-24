@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x5a7936d91ad32760f985b94f050b3bffc4bc960de5e1616a3b74e0175b78f8ee:825105994672791233369755139127801046005857577968382358720342844613972721664:SELL",
-    "time": 1798139944964,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 24, 2:15PM-2:20PM ET",
-    "slug": "btc-updown-5m-1798139700",
-    "outcome": "Up",
-    "asset": "825105994672791233369755139127801046005857577968382358720342844613972721664",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5a7936d91ad32760f985b94f050b3bffc4bc960de5e1616a3b74e0175b78f8ee",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xa76d8f57a3774e47e55225ade229bd7cda89dbdcc7e74ef072aed1a385185f03:41627069532765024932397929593787104643607643990909943637518160293545488558553:BUY",
     "time": 1798139976453,
     "status": "SKIPPED",
@@ -6518,6 +6500,43 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x8977f43de9e9d871b7079152c6f604aaa78ed4b8d49f067255499d3e717672d0",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x0659df9f1d0573c8756455c8f20560631e0771627e75490661fb47692bf7c8bd:461735589934733378617156760790999123120707440588211612281073642851329376257:BUY",
+    "time": 1798143397295,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Chantelle Cameron vs. Mikaela Mayer",
+    "slug": "boxing-camero-mayer-2026-12-24",
+    "outcome": "Mikaela Mayer",
+    "asset": "461735589934733378617156760790999123120707440588211612281073642851329376257",
+    "price": 0.34,
+    "shares": 0.67,
+    "usd": 0.2278,
+    "pnl": null,
+    "sourceTx": "0x0659df9f1d0573c8756455c8f20560631e0771627e75490661fb47692bf7c8bd",
+    "fee": 0,
+    "reason": "trader paid 0.350000026 · trader bet $3 vs usual $58 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.67 contracts avg 0.34 · fee $0.00"
+  },
+  {
+    "id": "0x0686cbd50484e15915360e32022aff0e20714149d31e735453f9b493d1d54505:621711251658510396963328692572820613192293492868788561924796989626654916608:SELL",
+    "time": 1798143397916,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+    "title": "Bitcoin Up or Down - December 24, 3:15PM-3:20PM ET",
+    "slug": "btc-updown-5m-1798143300",
+    "outcome": "Up",
+    "asset": "621711251658510396963328692572820613192293492868788561924796989626654916608",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0686cbd50484e15915360e32022aff0e20714149d31e735453f9b493d1d54505",
     "reason": "no matching position to sell"
   }
 ]
