@@ -5211,7 +5211,7 @@
       "cost": 49.4372,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798150355067,
-      "lastPrice": 0.2758,
+      "lastPrice": 0.2263,
       "game": "boxing-paul-doumbe-2026-12-24",
       "crypto": false,
       "question": "boxing-paul-doumbe-2026-12-24:moneyline",
@@ -5220,6 +5220,6 @@
       "fees": 0.25
     }
   },
-  "updatedAt": 1798152182792,
+  "updatedAt": 1798152247468,
   "startedAt": 1798025360029
 }
