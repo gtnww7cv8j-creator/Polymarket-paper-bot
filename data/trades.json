@@ -414,24 +414,6 @@
     "reason": "trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19"
   },
   {
-    "id": "0xc2cae4a3549c151f3d16098f452969d05392c2adf1e9d7eb8f231902a9018a66:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
-    "time": 1798076067609,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Oregon State (-1.5)",
-    "slug": "cfb-stan-oregst-2026-12-23-spread-home-1pt5",
-    "outcome": "Oregon State",
-    "asset": "703249751145620577270229731946667511090484553817756051735448236371757498368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc2cae4a3549c151f3d16098f452969d05392c2adf1e9d7eb8f231902a9018a66",
-    "reason": "too small: would be $0.08, minimum is $5"
-  },
-  {
     "id": "0x2a17d5d4282a0db0137446d6e4ccd749247f4d3a1ac985c1becae453b865fdb0:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
     "time": 1798076067613,
     "status": "SKIPPED",
@@ -5865,5 +5847,23 @@
     "usd": 36.94,
     "pnl": 17.9106,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x3cb77167e1f9a78c9d83bfdcd1f4a49df812bff7ba020836dc28d818226b639c:818159262189508278272433625906688411464246766203257344075689052498382815233:SELL",
+    "time": 1798079250828,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
+    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
+    "title": "Bitcoin Up or Down - December 23, 9:25PM-9:30PM ET",
+    "slug": "btc-updown-5m-1798079100",
+    "outcome": "Down",
+    "asset": "818159262189508278272433625906688411464246766203257344075689052498382815233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3cb77167e1f9a78c9d83bfdcd1f4a49df812bff7ba020836dc28d818226b639c",
+    "reason": "no matching position to sell"
   }
 ]
