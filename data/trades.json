@@ -973,24 +973,6 @@
     "reason": "trader paid 0.43 · trader bet $11 vs usual $9 (1.2x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 14.1 contracts avg 0.4119 over 2 price levels · fee $0.07"
   },
   {
-    "id": "0xcd13eee40c74747d6909dd7cf987b0d4d6f3d5488699c1db1800373c02e69f18:27584782805476855994117515880983300902928201014220935577096322769300379789694:BUY",
-    "time": 1798113412062,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia capture Kupiansk-Vuzlovyi by December 31?",
-    "slug": "will-russia-capture-kupiansk-vuzlovyi-by-december-31-547-481",
-    "outcome": "No",
-    "asset": "27584782805476855994117515880983300902928201014220935577096322769300379789694",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcd13eee40c74747d6909dd7cf987b0d4d6f3d5488699c1db1800373c02e69f18",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "redeem:882887707520762860104554056310181056139193911178167042921808628143689302016",
     "time": 1798113413453,
     "status": "REDEEMED",
@@ -1006,24 +988,6 @@
     "usd": 0,
     "pnl": -20.985,
     "reason": "market resolved: lost (Polymarket US)"
-  },
-  {
-    "id": "0x1f86d8e754ff4b8708ece0352ce365cc6aee0e30f35c7875bc14b169c6b1a9ad:802383804198166291841188346920925341091461756904423641292731530320440983552:SELL",
-    "time": 1798113443937,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 24, 6:55AM-7:00AM ET",
-    "slug": "btc-updown-5m-1798113300",
-    "outcome": "Up",
-    "asset": "802383804198166291841188346920925341091461756904423641292731530320440983552",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1f86d8e754ff4b8708ece0352ce365cc6aee0e30f35c7875bc14b169c6b1a9ad",
-    "reason": "no matching position to sell"
   },
   {
     "id": "0x388cc0eb60611f668e3ec4e62f2e4e6adb95d5de051acf7be930ab9690936de9:802383804198166291841188346920925341091461756904423641292731530320440983552:SELL",
@@ -6388,5 +6352,41 @@
     "pnl": null,
     "sourceTx": "0xddfe0f481a8d9f10ce8010e5f09a61ca737366717c097f7e098c337b9dc8eb52",
     "reason": "settles 2028-02-25, more than 2 days out"
+  },
+  {
+    "id": "0xf96c687c5305ee3803e788ac5ad85c8420780cfe50dda78ccf7ec6d2e6d07498:816895996948171665368017805845412297517819658469230142954631712064327909376:BUY",
+    "time": 1798117471273,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic (ANT) 2027 revenue be above $100B?",
+    "slug": "will-anthropic-ant-2027-revenue-be-above-100b",
+    "outcome": "Yes",
+    "asset": "816895996948171665368017805845412297517819658469230142954631712064327909376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf96c687c5305ee3803e788ac5ad85c8420780cfe50dda78ccf7ec6d2e6d07498",
+    "reason": "settles 2028-02-25, more than 2 days out"
+  },
+  {
+    "id": "0x6a8d017016acb93613027b42c1919f2729bda47c0f1ef07873ce28a24f4ccc72:2218200058451425797420751740423937753586062660731875865052433825867698811904:BUY",
+    "time": 1798117471279,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $130M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-52",
+    "outcome": "Yes",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698811904",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6a8d017016acb93613027b42c1919f2729bda47c0f1ef07873ce28a24f4ccc72",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
