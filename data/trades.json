@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x5a88e28df9fff6c50865ec896d18604ab0180df178b9d2611eba757deb03a643:651716579615258510488910017264015892492771318061069851939894873670908116993:SELL",
-    "time": 1798099590961,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 24, 3:05AM-3:10AM ET",
-    "slug": "btc-updown-5m-1798099500",
-    "outcome": "Down",
-    "asset": "651716579615258510488910017264015892492771318061069851939894873670908116993",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5a88e28df9fff6c50865ec896d18604ab0180df178b9d2611eba757deb03a643",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x97a4437bec65cfac07de31a59cec441ee80427dbb023252e7d85c0516a9f677b:2218200058451425797420751740423937753586062660731875865052433825867698812416:BUY",
     "time": 1798099621879,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x7024924ed01a13284eafa897fbc26ddc37c10574365299f4290f752db72c3112",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf48b02c8b6874d6d74bc6cb1f3a0281632742ec4ef3e382fbdd96bc5d57f7e0b:1309425987007622777529290258206524388135813649501621515313320675425176781824:BUY",
+    "time": 1798104193843,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will egg prices be between $2.35 and $2.45 in December?",
+    "slug": "will-egg-prices-be-between-2pt35-and-2pt45-in-december-2026",
+    "outcome": "Yes",
+    "asset": "1309425987007622777529290258206524388135813649501621515313320675425176781824",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf48b02c8b6874d6d74bc6cb1f3a0281632742ec4ef3e382fbdd96bc5d57f7e0b",
+    "reason": "settles 2027-01-13, more than 2 days out"
   }
 ]
