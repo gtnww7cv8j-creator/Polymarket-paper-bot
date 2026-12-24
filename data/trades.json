@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x08d9dc6c4b48eff7d050fad357c7be9b0945e113662d2885ebf2e904d8cf3634:774756711955602405029637193805519577916691271665363419399359462516268728320:SELL",
-    "time": 1798096694274,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 2:15AM-2:20AM ET",
-    "slug": "btc-updown-5m-1798096500",
-    "outcome": "Up",
-    "asset": "774756711955602405029637193805519577916691271665363419399359462516268728320",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x08d9dc6c4b48eff7d050fad357c7be9b0945e113662d2885ebf2e904d8cf3634",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xbb2a776a4b2dc516078a5f248b800532f2619e60b233d322ff37ff3094dddbd6:774756711955602405029637193805519577916691271665363419399359462516268728321:SELL",
     "time": 1798096760307,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x974049d40f17d19ad459a940cdff4f80687aa271c67f51b69c69f5c9d30eb786",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xbd0098a0867c84807d35020baa68a554bf59cc0680e3bff169c3a7f3d869ae48:826250864768757083264786491486517706115959826486157454665803667772218015744:BUY",
+    "time": 1798100626016,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Spirit Academy vs 4Pirates - Game 1 Winner",
+    "slug": "dota2-spirit1-4p-2026-12-24-game1",
+    "outcome": "Spirit Academy",
+    "asset": "826250864768757083264786491486517706115959826486157454665803667772218015744",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbd0098a0867c84807d35020baa68a554bf59cc0680e3bff169c3a7f3d869ae48",
+    "reason": "slippage: average fill 0.6 vs trader's 0.58 (3.4% higher, max 3%)"
   }
 ]
