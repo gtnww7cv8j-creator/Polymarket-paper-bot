@@ -5204,7 +5204,7 @@
       "cost": 40.0085,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798048810689,
-      "lastPrice": 0.8372,
+      "lastPrice": 0.9185,
       "game": "nba-okc-nop-2026-12-23",
       "crypto": false,
       "question": "nba-okc-nop-2026-12-23:moneyline",
@@ -5222,7 +5222,7 @@
       "cost": 19.0753,
       "copiedFrom": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
       "openedAt": 1798071062121,
-      "lastPrice": 0.93,
+      "lastPrice": 0.92,
       "game": "cfb-stan-oregst-2026-12-23",
       "crypto": false,
       "question": "cfb-stan-oregst-2026-12-23:totals",
@@ -5267,6 +5267,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1798082339231,
+  "updatedAt": 1798082368781,
   "startedAt": 1798025360029
 }
