@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0xb09b2e22e9e086ed313b2dfb86e39e14eee78a0524c1be5f62b0f18c6253f868:857070633376129024512563296674350357125702114198094061675740440535792353280:SELL",
-    "time": 1798107821372,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 5:20AM-5:25AM ET",
-    "slug": "btc-updown-5m-1798107600",
-    "outcome": "Up",
-    "asset": "857070633376129024512563296674350357125702114198094061675740440535792353280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb09b2e22e9e086ed313b2dfb86e39e14eee78a0524c1be5f62b0f18c6253f868",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4c83639b458a837b5f626b6a43dda477910fa6553e268b1b0033e7b9b7652300:43065119752092015217487765231672101634549696439027840695890322965867235522990:BUY",
     "time": 1798107917989,
     "status": "SKIPPED",
@@ -6371,5 +6353,23 @@
     "pnl": null,
     "sourceTx": "0xe9b185ac35a81a1ee4f806d32151f5bd8d13452e256d2e0abfa0677148579277",
     "reason": "too small: would be $2.87, minimum is $5"
+  },
+  {
+    "id": "0xc59930e64a382bfea2cba7d7d10749f7e99c0f6ace318498dc21cfa3080150cf:829312585155129042692726804574389423084483861716980445107040011746099068928:BUY",
+    "time": 1798112962105,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA close at or below $106.70 by March 31, 2027?",
+    "slug": "will-nvidia-close-15pct-below-pre-jensen-return-low-by-march-31",
+    "outcome": "Yes",
+    "asset": "829312585155129042692726804574389423084483861716980445107040011746099068928",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc59930e64a382bfea2cba7d7d10749f7e99c0f6ace318498dc21cfa3080150cf",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
