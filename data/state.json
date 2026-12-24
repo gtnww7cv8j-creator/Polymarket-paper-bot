@@ -5204,7 +5204,7 @@
       "cost": 40.0085,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798048810689,
-      "lastPrice": 0.8879,
+      "lastPrice": 0.9592,
       "game": "nba-okc-nop-2026-12-23",
       "crypto": false,
       "question": "nba-okc-nop-2026-12-23:moneyline",
@@ -5267,6 +5267,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1798082460476,
+  "updatedAt": 1798082536882,
   "startedAt": 1798025360029
 }

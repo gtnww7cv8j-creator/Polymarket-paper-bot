@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 03:21:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 03:22:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.49 | **$9.49** | $52.04 | $16.74 | $3.20 | 5 | 7 / 2 / 1 |
+| $179.63 | **$14.63** | $52.04 | $16.74 | $3.20 | 5 | 7 / 2 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Trail Blazers vs. Celtics: O/U 196.5 | Under | $41.93 | $3.26 | xtxpleasecallme |
-| Thunder vs. Pelicans | Thunder | $40.01 | $63.99 | surfandturf |
+| Thunder vs. Pelicans | Thunder | $40.01 | $69.13 | surfandturf |
 | Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.98 | xtxpleasecallme |
 | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $34.07 | sinasinner |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.15 | xtxpleasecallme |
