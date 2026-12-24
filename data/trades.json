@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xf8425eb05bf069eb6cbee548ac87e3e38b7f2dad1afd18dfd4410ad1e3db4ab5:55654950300728232303778656455084147543896539005986774910597084332815557247227:BUY",
-    "time": 1798119777497,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be 4 or more North Korea tests in December 2026?",
-    "slug": "will-there-be-4-or-more-north-korea-tests-in-december-2026",
-    "outcome": "No",
-    "asset": "55654950300728232303778656455084147543896539005986774910597084332815557247227",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf8425eb05bf069eb6cbee548ac87e3e38b7f2dad1afd18dfd4410ad1e3db4ab5",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xd554ef719eea430a61d3b589da3ad56f36c787f305d685922ae86d6bc6fefaaf:742249098338788594739418967769934545583748324078593496801188282433951236097:SELL",
     "time": 1798119778191,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x192461a5a47053f2fc1933522f20f72150134684f8452e11c070ac3d7e44debc",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2f4d20d086014a07e8ca6590f42647203192394ea73dffdbdabc27cde186260f:33273167705718001130608124647465919290198484900091074697910990485236380780740:BUY",
+    "time": 1798122683568,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Malkovich be nominated for Best Actor at the 99th Academy Awards?",
+    "slug": "will-john-malkovich-be-nominated-for-best-actor-at-the-99th-academy-awards",
+    "outcome": "Yes",
+    "asset": "33273167705718001130608124647465919290198484900091074697910990485236380780740",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2f4d20d086014a07e8ca6590f42647203192394ea73dffdbdabc27cde186260f",
+    "reason": "settles 2027-01-21, more than 2 days out"
   }
 ]
