@@ -899,24 +899,6 @@
     "reason": "trader paid 0.7400000072 · trader bet $18 vs usual $12 (1.6x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 10.56 contracts avg 0.7555 over 3 price levels · fee $0.04"
   },
   {
-    "id": "0x939dcce130f0b515a6e909ba8d1e8709c5947ad9842bbcd0c6329831bfef34be:718963039886690536975391025067250271937667919604884003707728631211789123585:SELL",
-    "time": 1798108243053,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 24, 5:30AM-5:35AM ET",
-    "slug": "btc-updown-5m-1798108200",
-    "outcome": "Down",
-    "asset": "718963039886690536975391025067250271937667919604884003707728631211789123585",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x939dcce130f0b515a6e909ba8d1e8709c5947ad9842bbcd0c6329831bfef34be",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xa23367d07dab4d97a6db8b3cb833aa434ab1907d827a80209ac3315e5637f96a:718963039886690536975391025067250271937667919604884003707728631211789123585:SELL",
     "time": 1798108243057,
     "status": "SKIPPED",
@@ -6371,5 +6353,23 @@
     "pnl": null,
     "sourceTx": "0xedd3393f88d1d474a6b933bf2474b20e2acbf1c70b3bb14c6ef3e4af1d3bad75",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x88a6f4fb05d57da83bf4245fa3da9265c37cbf291cbf807eb2c2183ce7a27113:914756202548700290418290781750771274552205414534799491757620010436916151297:BUY",
+    "time": 1798113186883,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026?",
+    "slug": "donald-trump-of-truth-social-posts-december-18-december-25-2026-80-99",
+    "outcome": "No",
+    "asset": "914756202548700290418290781750771274552205414534799491757620010436916151297",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88a6f4fb05d57da83bf4245fa3da9265c37cbf291cbf807eb2c2183ce7a27113",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
