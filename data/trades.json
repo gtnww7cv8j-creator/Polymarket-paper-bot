@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x49a8bd44b1b469b8ef799f0b0feef12cb92b2058643a7aa88014c2b8298d1d77:1343682206965047058727021154822193045632021220663122641302591132092275360769:BUY",
-    "time": 1798129866658,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $300M and $325M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-300m-and-325m-by-january-31",
-    "outcome": "No",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275360769",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x49a8bd44b1b469b8ef799f0b0feef12cb92b2058643a7aa88014c2b8298d1d77",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xd3adb0bfc9b600a1b97f85e8ebd21957b2eb8873fca33cd49d3d7aec73802e0e:1330581400359077100093268275106007235704558528237264604087335634961183015169:BUY",
     "time": 1798129866682,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x3fe2a98e75c2685cb194d6fdc195e292e30f310edc1232d5598066784e66f92f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x2718158cfdc267cc28133bc709fe338d823adf5c65f494a7dc20eb5b1b3e6164:1206570793693015610400860493116824296341148509532835086013091617803675369472:BUY",
+    "time": 1798133696463,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $1B by January 31?",
+    "slug": "will-the-total-domestic-gross-for-avengers-doomsday-be-less-than-1b-by-january-31",
+    "outcome": "Yes",
+    "asset": "1206570793693015610400860493116824296341148509532835086013091617803675369472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2718158cfdc267cc28133bc709fe338d823adf5c65f494a7dc20eb5b1b3e6164",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
