@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 06:02:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 06:04:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $206.74 | **$41.74** | $195.32 | $37.47 | $3.57 | 1 | 11 / 4 / 1 |
+| $206.88 | **$41.88** | $195.32 | $37.47 | $3.57 | 1 | 11 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Warriors vs. Clippers | Clippers | $7.15 | $11.42 | xtxpleasecallme |
+| Warriors vs. Clippers | Clippers | $7.15 | $11.56 | xtxpleasecallme |
 
 ## Latest trades
 
