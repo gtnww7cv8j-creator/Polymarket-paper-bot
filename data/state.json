@@ -5190,7 +5190,7 @@
       "cost": 5.3872,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798104802064,
-      "lastPrice": 0.5346,
+      "lastPrice": 0.5646,
       "game": "dota2-spirit1-4p-2026-12-24",
       "crypto": false,
       "question": "dota2-spirit1-4p-2026-12-24:child_moneyline",
@@ -5199,6 +5199,6 @@
       "fees": 0.07
     }
   },
-  "updatedAt": 1798106290503,
+  "updatedAt": 1798106355580,
   "startedAt": 1798025360029
 }
