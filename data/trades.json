@@ -666,24 +666,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8659e201ba1c3f78eb264a9fcfa01d8e7f16e155814e99831de56395c93bc743:893730642755476980575185385260684051334952045325560445259724569820564291585:BUY",
-    "time": 1798082026085,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 195+ ships transit the Panama Canal week of December 21?",
-    "slug": "will-195-ships-transit-the-panama-canal-week-of-december-21",
-    "outcome": "No",
-    "asset": "893730642755476980575185385260684051334952045325560445259724569820564291585",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8659e201ba1c3f78eb264a9fcfa01d8e7f16e155814e99831de56395c93bc743",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x0b66fcc99521e879915e5e3b22eb81552e8affe701116eaa43ccaa5dc1502984:519560681294126607997571873003014681942284822120209432868553716005964087297:SELL",
     "time": 1798082027299,
     "status": "SKIPPED",
@@ -6149,5 +6131,23 @@
     "pnl": null,
     "sourceTx": "0x8a4e57f8d17349a1fef9619083d0818316078d397c800a0c17e34d5c258f3fad",
     "reason": "too small: would be $1.28, minimum is $5"
+  },
+  {
+    "id": "0xa9dcb909b1d27d152fc329c5878d1211d47d5da32763b545e0f8ffe6224285f2:83498516707954772095496589051743417889102049383064613413859604093999897565613:BUY",
+    "time": 1798087192909,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 10400 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026",
+    "outcome": "No",
+    "asset": "83498516707954772095496589051743417889102049383064613413859604093999897565613",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa9dcb909b1d27d152fc329c5878d1211d47d5da32763b545e0f8ffe6224285f2",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
