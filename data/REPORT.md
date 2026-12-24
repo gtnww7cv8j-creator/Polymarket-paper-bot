@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 19:42:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 19:43:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.26 | **$37.26** | $179.74 | $35.99 | $4.25 | 2 | 14 / 5 / 1 |
+| $202.28 | **$37.28** | $179.74 | $35.99 | $4.25 | 2 | 14 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 | $1.38 | skk1ch |
+| Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 | $1.40 | skk1ch |
 
 ## Latest trades
 
