@@ -1,12 +1,12 @@
 "Date (UTC)","Bet","Pick","Category","Copied from","Bought for ($)","Payout if wins ($)","Current cash out ($)","P&L ($)","Status"
-"2026-12-23 11:32","Spread: Knicks (-8.5)","Jazz","NBA","xtxpleasecallme",14.21,26.54,25.46,11.25,"Open"
+"2026-12-23 11:32","Spread: Knicks (-8.5)","Jazz","NBA","xtxpleasecallme",14.21,26.54,25.72,11.52,"Open"
 "2026-12-23 11:41","Spread: Air Force (-7.5)","Air Force","College Football","xtxpleasecallme",16.45,29.90,29.90,13.45,"Won"
 "2026-12-23 12:17","Raptors vs. Grizzlies: O/U 217.5","Under","NBA","xtxpleasecallme",8.12,15.46,0.30,-7.82,"Open"
 "2026-12-23 13:16","Dota 2: Inner Circle vs MODUS - Game 1 Winner","MODUS","Esports","xtxpleasecallme",9.47,19.52,19.52,10.05,"Won"
 "2026-12-23 18:00","Thunder vs. Pelicans","Thunder","NBA","surfandturf",40.01,72.07,55.49,15.49,"Open"
 "2026-12-23 18:09","Louisiana vs. Jacksonville State","Jacksonville State","College Football","surfandturf",39.97,121.28,37.65,-2.31,"Sold"
 "2026-12-23 19:04","Louisiana vs. Jacksonville State","Louisiana","College Football","surfandturf",17.21,24.97,24.97,7.76,"Won"
-"2026-12-23 22:07","Jazz vs. Knicks","Knicks","NBA","skk1ch",45.72,61.25,14.47,-31.26,"Open"
+"2026-12-23 22:07","Jazz vs. Knicks","Knicks","NBA","skk1ch",45.72,61.25,14.52,-31.20,"Open (part sold)"
 "2026-12-23 23:40","Spread: Hawks (-2.5)","Hawks","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",19.03,36.94,36.94,17.91,"Won"
 "2026-12-24 00:07","Spread: Cavaliers (-9.5)","Wizards","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",14.25,28.20,0.00,-14.25,"Lost"
 "2026-12-24 00:11","Stanford vs. Oregon State: O/U 65.5","Over","College Football","sinasinner",19.08,37.03,35.14,16.06,"Open"
@@ -14,8 +14,8 @@
 "2026-12-24 02:34","Spread: Bucks (-4.5)","Timberwolves","NBA","xtxpleasecallme",20.56,21.19,20.55,-0.01,"Open"
 "2026-12-24 02:34","Spurs vs. Nets","Spurs","NBA","xtxpleasecallme",20.56,22.08,20.53,-0.03,"Open"
 
-"TOTAL (all bets)",,,,,306.08,,346.73,40.64,
-"Fees paid (already in P&L)",,,,,,,2.94,,
-"Cash on hand",,,,,,,7.90,,
-"Account value",,,,,165.00,,205.64,40.64,"P&L vs $165 start"
-"Updated 2026-12-24 02:34 UTC · paper money only"
+"TOTAL (all bets)",,,,,306.08,,347.05,40.96,
+"Fees paid (already in P&L)",,,,,,,3.12,,
+"Cash on hand",,,,,,,19.29,,
+"Account value",,,,,165.00,,205.96,40.96,"P&L vs $165 start"
+"Updated 2026-12-24 02:35 UTC · paper money only"
