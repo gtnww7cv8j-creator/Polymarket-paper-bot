@@ -844,24 +844,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xdee32a51b28228c5310c71ba50936836219ce16bf2e659d9f4a338319e059945:535991204209663946170180226653537735037693415040978996894773803101655662593:SELL",
-    "time": 1798091134733,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 12:45AM-12:50AM ET",
-    "slug": "btc-updown-5m-1798091100",
-    "outcome": "Down",
-    "asset": "535991204209663946170180226653537735037693415040978996894773803101655662593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdee32a51b28228c5310c71ba50936836219ce16bf2e659d9f4a338319e059945",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xbff8a488e1ac4af0049e4339ed1dd06beb642ccfd172114e003e112f788ff783:535991204209663946170180226653537735037693415040978996894773803101655662593:SELL",
     "time": 1798091134737,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x2f313832108651e3c3bfc80dddadeb61c19b54dd9f0b3dfcee0e971c31354631",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7a03d666a8373014fbbd91b7c6f578d37885ba8f9119d7d328f97446280bd915:670863886550165946204382251541724999966612348530360001882592061489567236096:BUY",
+    "time": 1798096162943,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will NVIDIA close at or below $100.42 by March 31, 2027?",
+    "slug": "will-nvidia-close-20pct-below-pre-jensen-return-low-by-march-31",
+    "outcome": "Yes",
+    "asset": "670863886550165946204382251541724999966612348530360001882592061489567236096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7a03d666a8373014fbbd91b7c6f578d37885ba8f9119d7d328f97446280bd915",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
