@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 124.1137,
-  "realizedPnl": 6.8725,
+  "cash": 145.3037,
+  "realizedPnl": -0.621,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5176,24 +5176,6 @@
     "0x080ee6480a59344c88a90ae79cac4df0a829f14243d42c90d7ccdde0f9703357:859209709930609195206305361159266746200920831315866581639069374635648745472:SELL"
   ],
   "positions": {
-    "753658914130229346366354209533957687083373484172254145004123742653539942401": {
-      "asset": "753658914130229346366354209533957687083373484172254145004123742653539942401",
-      "conditionId": "0x01aa8e4acc51c18d27b2c9d8b75b39ef6e000000000000000000000000000000",
-      "title": "Raptors vs. Grizzlies: O/U 217.5",
-      "slug": "nba-tor-mem-2026-12-23-total-217pt5",
-      "outcome": "Under",
-      "shares": 15.46,
-      "cost": 8.1192,
-      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-      "openedAt": 1798028246087,
-      "lastPrice": 0.01,
-      "game": "nba-tor-mem-2026-12-23",
-      "crypto": false,
-      "question": "nba-tor-mem-2026-12-23:totals",
-      "usSlug": "tsc-nba-tor-mem-2026-12-23-217pt5",
-      "usLong": false,
-      "fees": 0.08
-    },
     "493867590420919093020819580583552262415310469900372270850780243329365835776": {
       "asset": "493867590420919093020819580583552262415310469900372270850780243329365835776",
       "conditionId": "0x011784e70a46e8d5eafb1c5308db17b453000000000000000000000000000000",
@@ -5204,33 +5186,15 @@
       "cost": 19.0753,
       "copiedFrom": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
       "openedAt": 1798071062121,
-      "lastPrice": 0.7464,
+      "lastPrice": 0.9897,
       "game": "cfb-stan-oregst-2026-12-23",
       "crypto": false,
       "question": "cfb-stan-oregst-2026-12-23:totals",
       "usSlug": "tsc-cfb-stan-oregst-2026-12-23-total-65pt5",
       "usLong": true,
       "fees": 0.19
-    },
-    "700810339114705648717942650329744123133511530853028968935618736942997307393": {
-      "asset": "700810339114705648717942650329744123133511530853028968935618736942997307393",
-      "conditionId": "0x018ca50433fe1a1787ac069fcafb9be860000000000000000000000000000000",
-      "title": "Spread: Bucks (-4.5)",
-      "slug": "nba-min-mil-2026-12-23-spread-home-4pt5",
-      "outcome": "Timberwolves",
-      "shares": 21.19,
-      "cost": 20.5643,
-      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-      "openedAt": 1798079667693,
-      "lastPrice": 0.99,
-      "game": "nba-min-mil-2026-12-23",
-      "crypto": false,
-      "question": "nba-min-mil-2026-12-23:spreads",
-      "usSlug": "asc-nba-min-mil-2026-12-23-pos-4pt5",
-      "usLong": true,
-      "fees": 0.01
     }
   },
-  "updatedAt": 1798083796911,
+  "updatedAt": 1798083878172,
   "startedAt": 1798025360029
 }

@@ -6115,5 +6115,22 @@
     "usd": 0,
     "pnl": -8.1192,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:700810339114705648717942650329744123133511530853028968935618736942997307393",
+    "time": 1798083878170,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Bucks (-4.5)",
+    "slug": "nba-min-mil-2026-12-23-spread-home-4pt5",
+    "outcome": "Timberwolves",
+    "asset": "700810339114705648717942650329744123133511530853028968935618736942997307393",
+    "price": 1,
+    "shares": 21.19,
+    "usd": 21.19,
+    "pnl": 0.6257,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

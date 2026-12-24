@@ -1,23 +1,22 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 03:43:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 03:44:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.89 | **$7.89** | $124.11 | $6.87 | $3.20 | 3 | 8 / 4 / 1 |
+| $181.95 | **$16.95** | $145.30 | -$0.62 | $3.20 | 1 | 9 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.98 | xtxpleasecallme |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $27.64 | sinasinner |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.15 | xtxpleasecallme |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $36.65 | sinasinner |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 03:44 | SETTLED | Spread: Bucks (-4.5) | Timberwolves | $21.19 | $0.63 | market resolved: won (Polymarket US) |
 | 12-24 03:43 | SETTLED | Raptors vs. Grizzlies: O/U 217.5 | Under | $0.00 | -$8.12 | market resolved: lost (Polymarket US) |
 | 12-24 03:32 | SETTLED | Thunder vs. Pelicans | Thunder | $72.07 | $32.06 | market resolved: won (Polymarket US) |
 | 12-24 03:29 | SETTLED | Trail Blazers vs. Celtics: O/U 196.5 | Under | $0.00 | -$41.93 | market resolved: lost (Polymarket US) |
