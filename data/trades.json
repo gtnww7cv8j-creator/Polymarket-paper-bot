@@ -5848,5 +5848,22 @@
     "pnl": null,
     "sourceTx": "0x01ee2e6065ab7e8ce3bbd4bb175e2be6d35e5e536e75b1a3feac74a7a56078f1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:648724892641923375590857545748586162915286375452132601127223331461464588288",
+    "time": 1798079193011,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Hawks (-2.5)",
+    "slug": "nba-det-atl-2026-12-23-spread-home-2pt5",
+    "outcome": "Hawks",
+    "asset": "648724892641923375590857545748586162915286375452132601127223331461464588288",
+    "price": 1,
+    "shares": 36.94,
+    "usd": 36.94,
+    "pnl": 17.9106,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
