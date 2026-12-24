@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 04:10:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 04:11:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.95 | **$16.95** | $145.30 | -$0.62 | $3.20 | 1 | 9 / 4 / 1 |
+| $181.96 | **$16.96** | $145.30 | -$0.62 | $3.20 | 1 | 9 / 4 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $36.65 | sinasinner |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $36.66 | sinasinner |
 
 ## Latest trades
 
