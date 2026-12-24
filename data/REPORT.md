@@ -1,23 +1,24 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 20:11:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 20:12:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.09 | **$37.09** | $173.15 | $35.99 | $4.34 | 3 | 14 / 5 / 1 |
+| $202.00 | **$37.00** | $173.08 | $35.99 | $4.34 | 3 | 14 / 5 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $6.59 | $6.31 | skk1ch |
+| Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $6.67 | $6.30 | skk1ch |
 | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 | $1.48 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 20:12 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.08 |  | trader paid 0.3500000542 · trader bet $2 vs usual $100 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.22 contracts avg 0.35 · fee $0.00 |
 | 12-24 20:10 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $6.59 |  | trader paid 0.35 · trader bet $133 vs usual $101 (1.3x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 18.57 contracts avg 0.35 · fee $0.09 |
 | 12-24 19:38 | BUY | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 |  | trader paid 0.949 · trader bet $29 vs usual $100 (0.3x) · Polymarket US aec-boxing-tamthi-melwat-2026-12-24 · 1.5 contracts avg 0.95 · fee $0.00 |
 | 12-24 14:25 | SETTLED | Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $9.45 | $1.86 | market resolved: won (Polymarket US) |
@@ -57,4 +58,3 @@ _Updated Thu, 24 Dec 2026 20:11:57 GMT · paper money only · Polymarket US pric
 | 12-24 01:35 | SETTLED | Spread: Air Force (-7.5) | Air Force | $29.90 | $13.45 | market resolved: won (Polymarket US) |
 | 12-24 00:11 | BUY | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 |  | trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19 |
 | 12-24 00:07 | BUY | Spread: Cavaliers (-9.5) | Wizards | $14.25 |  | trader paid 0.5 · trader bet $31113 vs usual $10918 (2.8x) · Polymarket US asc-nba-cle-was-2026-12-23-neg-9pt5 · 28.2 contracts avg 0.5 · fee $0.15 |
-| 12-23 23:40 | BUY | Spread: Hawks (-2.5) | Hawks | $19.03 |  | trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19 |
