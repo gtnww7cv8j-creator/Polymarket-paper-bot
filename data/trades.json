@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xba82c697591dcaf87a3e5291438fe4781bb6fe70db5935b1e1f5d38884cb9aab:989867813384580349276954955147877343687574059083329838738581206677491548929:BUY",
-    "time": 1798150962847,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will UMich Consumer Sentiment be between 55.0 and 57.9 in January?",
-    "slug": "will-umich-consumer-sentiment-be-between-55pt0-and-57pt9-in-january",
-    "outcome": "No",
-    "asset": "989867813384580349276954955147877343687574059083329838738581206677491548929",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xba82c697591dcaf87a3e5291438fe4781bb6fe70db5935b1e1f5d38884cb9aab",
-    "reason": "settles 2027-01-22, more than 2 days out"
-  },
-  {
     "id": "0x921b1a1c99e22b747d5303983060fc07154ed2cbdb9e55540ab47d4636d857c1:2218200058451425797420751740423937753586062660731875865052433825867698813441:BUY",
     "time": 1798151028923,
     "status": "SKIPPED",
@@ -6704,5 +6686,23 @@
     "pnl": null,
     "sourceTx": "0x51e8b7bdda999ecf776552b5b45601f916979c0a89afed49c425b7936ca3b7f6",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xfed9788c73980f792316ee6bd85093a94ac5a4051e9a07e274228dd3da5327aa:1305883182608677996153164991832113952172501281362340253433684332088840421376:BUY",
+    "time": 1798153237355,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
+    "slug": "will-how-to-fish-win-better-with-friends-steam-awards-20270102",
+    "outcome": "Yes",
+    "asset": "1305883182608677996153164991832113952172501281362340253433684332088840421376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfed9788c73980f792316ee6bd85093a94ac5a4051e9a07e274228dd3da5327aa",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
