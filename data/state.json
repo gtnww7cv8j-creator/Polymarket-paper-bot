@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 3.6364,
-  "realizedPnl": 15.493,
+  "cash": 33.5364,
+  "realizedPnl": 28.9475,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5194,24 +5194,6 @@
       "usLong": true,
       "fees": 0.14
     },
-    "813827038580688453182379045052172914861693000328591234157784970431930826752": {
-      "asset": "813827038580688453182379045052172914861693000328591234157784970431930826752",
-      "conditionId": "0x01cc9c1a922c8b4dfe8e97c703a4529f64000000000000000000000000000000",
-      "title": "Spread: Air Force (-7.5)",
-      "slug": "cfb-utsa-airf-2026-12-23-spread-home-7pt5",
-      "outcome": "Air Force",
-      "shares": 29.9,
-      "cost": 16.4455,
-      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-      "openedAt": 1798026084464,
-      "lastPrice": 0.995,
-      "game": "cfb-utsa-airf-2026-12-23",
-      "crypto": false,
-      "question": "cfb-utsa-airf-2026-12-23:spreads",
-      "usSlug": "asc-cfb-utsa-airf-2026-12-23-pos-7pt5",
-      "usLong": false,
-      "fees": 0.15
-    },
     "753658914130229346366354209533957687083373484172254145004123742653539942401": {
       "asset": "753658914130229346366354209533957687083373484172254145004123742653539942401",
       "conditionId": "0x01aa8e4acc51c18d27b2c9d8b75b39ef6e000000000000000000000000000000",
@@ -5222,7 +5204,7 @@
       "cost": 8.1192,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798028246087,
-      "lastPrice": 0.31,
+      "lastPrice": 0.28,
       "game": "nba-tor-mem-2026-12-23",
       "crypto": false,
       "question": "nba-tor-mem-2026-12-23:totals",
@@ -5240,7 +5222,7 @@
       "cost": 40.0085,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798048810689,
-      "lastPrice": 0.5749,
+      "lastPrice": 0.595,
       "game": "nba-okc-nop-2026-12-23",
       "crypto": false,
       "question": "nba-okc-nop-2026-12-23:moneyline",
@@ -5321,6 +5303,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798076139861,
+  "updatedAt": 1798076166563,
   "startedAt": 1798025360029
 }
