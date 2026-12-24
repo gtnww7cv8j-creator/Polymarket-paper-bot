@@ -827,24 +827,6 @@
     "reason": "trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06"
   },
   {
-    "id": "0xa07269ee3f86919a3a2928ec76a9c9f905a308f1d9ea03d09ee3d4b8fb0dd5a7:748238267891035928214580297951895717202532971555868723771553738182793101313:SELL",
-    "time": 1798089625936,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 24, 12:20AM-12:25AM ET",
-    "slug": "btc-updown-5m-1798089600",
-    "outcome": "Down",
-    "asset": "748238267891035928214580297951895717202532971555868723771553738182793101313",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa07269ee3f86919a3a2928ec76a9c9f905a308f1d9ea03d09ee3d4b8fb0dd5a7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4d81b5607e800e3d3f5908f70bded13607568df637daa7360b3dbc7a822c678f:748238267891035928214580297951895717202532971555868723771553738182793101313:SELL",
     "time": 1798089625939,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0x9cf8753faf931db603b237b60f990e4ab91b26761e20418a3e352355440c795e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x8ac89fcca866677e79b6bf91820010acf43f80259e1c1ad0e54f83923cee647d:698620288600080322224415676690406581423025453804594773806252748931107651585:BUY",
+    "time": 1798094502218,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Saudi coalition strike in Yemen on December 27?",
+    "slug": "saudi-coalition-strike-in-yemen-on-december-27",
+    "outcome": "No",
+    "asset": "698620288600080322224415676690406581423025453804594773806252748931107651585",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8ac89fcca866677e79b6bf91820010acf43f80259e1c1ad0e54f83923cee647d",
+    "reason": "settles 2026-12-28, more than 2 days out"
   }
 ]
