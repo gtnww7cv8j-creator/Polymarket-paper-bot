@@ -827,24 +827,6 @@
     "reason": "trader paid 0.6900000001 · trader bet $1132 vs usual $15 (74.1x) · trimmed to $9.18 by the $45.78 bet limit · Polymarket US aec-nba-dal-sac-2026-12-23 · 13.21 contracts avg 0.69 · fee $0.06"
   },
   {
-    "id": "0x5749c8246d4d893977ae543eea25ec0f2f0d999d5010b241f7d49743a287b71b:748238267891035928214580297951895717202532971555868723771553738182793101312:SELL",
-    "time": 1798089799135,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 24, 12:20AM-12:25AM ET",
-    "slug": "btc-updown-5m-1798089600",
-    "outcome": "Up",
-    "asset": "748238267891035928214580297951895717202532971555868723771553738182793101312",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5749c8246d4d893977ae543eea25ec0f2f0d999d5010b241f7d49743a287b71b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2953a94a618003d9a43e138ca35d0f396f6ff067431fd7068bf21566b2c3fec7:56219930425552431339256448169089335030694396844249192899650422076439867349859:BUY",
     "time": 1798089831789,
     "status": "SKIPPED",
@@ -6259,5 +6241,23 @@
     "pnl": null,
     "sourceTx": "0xd30ae038ef2c5d3cbdd308119726c4d8c7093d24451811d92ad1f04ebfbc9196",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x92b3c1060ddcf85a3369b1a4225bff310c667a19e0022b336635489c293d78ca:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
+    "time": 1798094865973,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "Yes",
+    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92b3c1060ddcf85a3369b1a4225bff310c667a19e0022b336635489c293d78ca",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
