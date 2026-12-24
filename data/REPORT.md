@@ -1,20 +1,20 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 03:03:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 03:04:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $163.86 | **-$1.14** | $3.42 | $12.61 | $3.20 | 8 | 5 / 1 / 1 |
+| $161.81 | **-$3.19** | $3.42 | $12.61 | $3.20 | 8 | 5 / 1 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Trail Blazers vs. Celtics: O/U 196.5 | Under | $41.93 | $5.12 | xtxpleasecallme |
-| Thunder vs. Pelicans | Thunder | $40.01 | $52.61 | surfandturf |
-| Spurs vs. Nets | Spurs | $20.56 | $21.86 | xtxpleasecallme |
+| Trail Blazers vs. Celtics: O/U 196.5 | Under | $41.93 | $2.74 | xtxpleasecallme |
+| Thunder vs. Pelicans | Thunder | $40.01 | $55.49 | surfandturf |
+| Spurs vs. Nets | Spurs | $20.56 | $21.63 | xtxpleasecallme |
 | Spread: Bucks (-4.5) | Timberwolves | $20.56 | $20.98 | xtxpleasecallme |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $33.33 | sinasinner |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $31.00 | sinasinner |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $26.26 | xtxpleasecallme |
 | Jazz vs. Knicks | Knicks | $9.72 | $0.13 | skk1ch |
 | Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $0.15 | xtxpleasecallme |
