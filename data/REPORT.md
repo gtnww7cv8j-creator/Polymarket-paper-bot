@@ -1,28 +1,29 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 01:34:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 01:35:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.61 | **$45.61** | $3.64 | $15.49 | $2.82 | 8 | 2 / 0 / 1 |
+| $214.12 | **$49.12** | $3.64 | $15.49 | $2.82 | 8 | 3 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Jazz vs. Knicks | Knicks | $45.72 | $30.92 | skk1ch |
-| Thunder vs. Pelicans | Thunder | $40.01 | $40.71 | surfandturf |
-| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $27.40 | sinasinner |
-| Spread: Hawks (-2.5) | Hawks | $19.03 | $35.46 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Jazz vs. Knicks | Knicks | $45.72 | $34.60 | skk1ch |
+| Thunder vs. Pelicans | Thunder | $40.01 | $41.43 | surfandturf |
+| Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $27.77 | sinasinner |
+| Spread: Hawks (-2.5) | Hawks | $19.03 | $35.83 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Spread: Air Force (-7.5) | Air Force | $16.45 | $29.75 | xtxpleasecallme |
-| Spread: Cavaliers (-9.5) | Wizards | $14.25 | $17.91 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Spread: Knicks (-8.5) | Jazz | $14.21 | $20.34 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $4.48 | xtxpleasecallme |
+| Spread: Cavaliers (-9.5) | Wizards | $14.25 | $16.50 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Spread: Knicks (-8.5) | Jazz | $14.21 | $19.80 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $4.79 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 01:35 | SETTLED | Spread: Air Force (-7.5) | Air Force | $29.90 | $13.45 | market resolved: won (Polymarket US) |
 | 12-24 00:11 | BUY | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 |  | trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19 |
 | 12-24 00:07 | BUY | Spread: Cavaliers (-9.5) | Wizards | $14.25 |  | trader paid 0.5 · trader bet $31113 vs usual $10918 (2.8x) · Polymarket US asc-nba-cle-was-2026-12-23-neg-9pt5 · 28.2 contracts avg 0.5 · fee $0.15 |
 | 12-23 23:40 | BUY | Spread: Hawks (-2.5) | Hawks | $19.03 |  | trader paid 0.51 · trader bet $228589 vs usual $10096 (22.6x) · Polymarket US asc-nba-det-atl-2026-12-23-pos-2pt5 · 36.94 contracts avg 0.51 · fee $0.19 |
