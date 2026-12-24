@@ -1178,24 +1178,6 @@
     "reason": "trader paid 0.92 · trader bet $92 vs usual $58 (1.6x) · Polymarket US aec-boxing-aliove-errzim-2026-12-24 · 8.63 contracts avg 0.9173 over 3 price levels · fee $0.01"
   },
   {
-    "id": "0x9646536854d1abf7d23960d50e696cb5ec6e3e9a49a5f681e696bcdbdc9d4547:664296812997781702198592010157797092745958947076056741807503404076237848577:SELL",
-    "time": 1798144724994,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 3:35PM-3:40PM ET",
-    "slug": "btc-updown-5m-1798144500",
-    "outcome": "Down",
-    "asset": "664296812997781702198592010157797092745958947076056741807503404076237848577",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9646536854d1abf7d23960d50e696cb5ec6e3e9a49a5f681e696bcdbdc9d4547",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x7a5dd1c113b7845948f0f5a6c636c083879319700a16cbbb9de4dfe48f97348c:664296812997781702198592010157797092745958947076056741807503404076237848577:SELL",
     "time": 1798144724998,
     "status": "SKIPPED",
@@ -6629,5 +6611,23 @@
     "pnl": null,
     "sourceTx": "0x0a46f254977d0d1ee81a277da13cca67da63428a49fc8459327e5c2b71766eb4",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xfb8e4b44a7b4a57d831780639f26e2b239a8ead5b885fa3ffebaedd11aeccd9e:60356850409172747110791132106619789209546766450287488826445844404796991704593:BUY",
+    "time": 1798149577905,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Opus model (5.6+) debut at a score of at least 1500 by June 30, 2027?",
+    "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1500",
+    "outcome": "No",
+    "asset": "60356850409172747110791132106619789209546766450287488826445844404796991704593",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfb8e4b44a7b4a57d831780639f26e2b239a8ead5b885fa3ffebaedd11aeccd9e",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
