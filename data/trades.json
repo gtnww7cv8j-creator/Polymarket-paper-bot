@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf2589fb9b7d36f4487bd313e83ada62bd25752a96b4570ceee4a3ddda31d5620:74432043705134730393669074387511119013039992642685078497696112938343368852359:BUY",
-    "time": 1798102434210,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anthropic's valuation hit (HIGH) $2.5T by December 31?",
-    "slug": "will-anthropics-valuation-hit-high-2pt5t-by-december-31-169",
-    "outcome": "No",
-    "asset": "74432043705134730393669074387511119013039992642685078497696112938343368852359",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf2589fb9b7d36f4487bd313e83ada62bd25752a96b4570ceee4a3ddda31d5620",
-    "reason": "settles 2027-01-05, more than 2 days out"
-  },
-  {
     "id": "0x97f06b2f9286c29082459e17df8b196fc2237d4626b03fc3366fbfbe48712553:487976738566316037824934994522712173361613050416873920877646769426907791361:BUY",
     "time": 1798102434229,
     "status": "SKIPPED",
@@ -6278,5 +6260,23 @@
     "pnl": null,
     "sourceTx": "0x3d88148f893ea242277ae74fe60c97bf2e5d1fb56e138e1e4a5328e7e672a20b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5d51fc7f35a966d5df14b46a6562a9edc2686f5c7cf5bc8d716e320c704eae22:3057886965329704253335051969770933801137954905979247992080567491340818678487:BUY",
+    "time": 1798106678994,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will at least 20 ships transit the Strait of Hormuz on any day by December 31, 2026?",
+    "slug": "will-at-least-20-ships-transit-the-strait-of-hormuz-on-any-day-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "3057886965329704253335051969770933801137954905979247992080567491340818678487",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5d51fc7f35a966d5df14b46a6562a9edc2686f5c7cf5bc8d716e320c704eae22",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
