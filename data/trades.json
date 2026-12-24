@@ -1159,24 +1159,6 @@
     "reason": "trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01"
   },
   {
-    "id": "0x38220289f56f3ce6962a266ad58bdd89bfc8c94bd416e5dd41305e98057facbc:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
-    "time": 1798144231821,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 3:30PM-3:35PM ET",
-    "slug": "btc-updown-5m-1798144200",
-    "outcome": "Up",
-    "asset": "880020834296682595064673642048962875036742134951136952390246568378320814080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x38220289f56f3ce6962a266ad58bdd89bfc8c94bd416e5dd41305e98057facbc",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8744130f7f22b106e365bffad7780b5d10e8657d63296ba2a1ade295d3e757f0:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
     "time": 1798144231825,
     "status": "SKIPPED",
@@ -6629,5 +6611,23 @@
     "pnl": null,
     "sourceTx": "0x83093e3eabdb049ba2940d335a615d856db604bc865df12554327cda7917d2ce",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x72da908033b898ffbfc42194f24e73c3a3cd3b79894230030dc6c8c67b39d618:1057050572422219823477569666247480713057588025929956420946306969536668111873:BUY",
+    "time": 1798148257003,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
+    "slug": "elon-musk-of-tweets-december-18-december-25-2026-400-419",
+    "outcome": "No",
+    "asset": "1057050572422219823477569666247480713057588025929956420946306969536668111873",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x72da908033b898ffbfc42194f24e73c3a3cd3b79894230030dc6c8c67b39d618",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
