@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe2bfab58d12bdaa6af460fc89be9a3619a6f4f75f36ef49274b90e4a7c6449f7:700877780897118281242657767219928071037400107591650051607030894402490859521:SELL",
-    "time": 1798133255370,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xc920d35b433df3f758277fcdd77c562b027cc181",
-    "traderName": "0x10e7c26bf07aD2417db094484Ad5ee754437a5d4-1779887535097",
-    "title": "Bitcoin Up or Down - December 24, 12:25PM-12:30PM ET",
-    "slug": "btc-updown-5m-1798133100",
-    "outcome": "Down",
-    "asset": "700877780897118281242657767219928071037400107591650051607030894402490859521",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2bfab58d12bdaa6af460fc89be9a3619a6f4f75f36ef49274b90e4a7c6449f7",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x6bd261b1270ba1124a44ce797531dba95e13a607c4975bb25dd81958978ea7e1:700877780897118281242657767219928071037400107591650051607030894402490859521:SELL",
     "time": 1798133255375,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0xc44f209fb41c3bf52a759da65862c7518d53e062fdddd8e4cb6e967711b76be5",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf083006d428e33632911dc166b35332dec7f88ca69ced1ac126f1f2db9a22041:1051831794099681891775782931218741168541275250261848158344054726994367087616:BUY",
+    "time": 1798137315232,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.2% and 0.0%?",
+    "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt2-and-0pt0",
+    "outcome": "Yes",
+    "asset": "1051831794099681891775782931218741168541275250261848158344054726994367087616",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf083006d428e33632911dc166b35332dec7f88ca69ced1ac126f1f2db9a22041",
+    "reason": "settles 2027-03-02, more than 2 days out"
   }
 ]
