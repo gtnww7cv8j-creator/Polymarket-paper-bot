@@ -1159,24 +1159,6 @@
     "reason": "trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01"
   },
   {
-    "id": "0x0cd8d662d08a6f0ae88456569184bb5307f66b17ddeca5b0222b42acbd5b71be:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
-    "time": 1798144449274,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xc920d35b433df3f758277fcdd77c562b027cc181",
-    "traderName": "0x10e7c26bf07aD2417db094484Ad5ee754437a5d4-1779887535097",
-    "title": "Bitcoin Up or Down - December 24, 3:30PM-3:35PM ET",
-    "slug": "btc-updown-5m-1798144200",
-    "outcome": "Up",
-    "asset": "880020834296682595064673642048962875036742134951136952390246568378320814080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0cd8d662d08a6f0ae88456569184bb5307f66b17ddeca5b0222b42acbd5b71be",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf87718028432abe3bd25ab597e99b47eda4eb2fbe088914098d8c8bc481271f2:880020834296682595064673642048962875036742134951136952390246568378320814080:SELL",
     "time": 1798144449278,
     "status": "SKIPPED",
@@ -6629,5 +6611,23 @@
     "pnl": null,
     "sourceTx": "0xeb193f566356941dcf6615e5783ea78f567ad9f09ee8a2b5d95bb5764a2be6c0",
     "reason": "settles 2026-12-30, more than 2 days out"
+  },
+  {
+    "id": "0x2e05dd60beb17ce55b4b68b1e8e815d858e48c3aeb6012963c338b3be8b614be:58245321437983411448484161977272186821888458012120716560086572653740903784278:BUY",
+    "time": 1798148611547,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the median home value in Miami be between $851,000 and $870,000 on December 31?",
+    "slug": "will-the-median-home-value-in-miami-be-between-851000-and-870000-on-december-31-2026",
+    "outcome": "No",
+    "asset": "58245321437983411448484161977272186821888458012120716560086572653740903784278",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2e05dd60beb17ce55b4b68b1e8e815d858e48c3aeb6012963c338b3be8b614be",
+    "reason": "settles 2027-01-11, more than 2 days out"
   }
 ]
