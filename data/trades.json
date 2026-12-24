@@ -700,24 +700,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x270500f4d93f5dee39ea1154a8a92906a6a050e5e6cc253ecac0d5a0c9cbebe8:789225242950415401670626303031950881973239988079385843938698245172109508609:BUY",
-    "time": 1798083261511,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Lambda default before 2028?",
-    "slug": "will-lambda-default-before-2028-1",
-    "outcome": "No",
-    "asset": "789225242950415401670626303031950881973239988079385843938698245172109508609",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x270500f4d93f5dee39ea1154a8a92906a6a050e5e6cc253ecac0d5a0c9cbebe8",
-    "reason": "settles 2028-01-31, more than 2 days out"
-  },
-  {
     "id": "0x571fe60b5c95eed2aaca63f66e7f6f59f2b6825ff138acb0725c250dbf421022:789225242950415401670626303031950881973239988079385843938698245172109508608:BUY",
     "time": 1798083261517,
     "status": "SKIPPED",
@@ -6148,6 +6130,43 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x6433f3ef43251d4712ef417abe8fe77f0729799cb2c9fdfbc59ba15d607f2f89",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x43a5cc94ceb4d3f6e406f1b27601cdbdbd6cd3695040345fb38ffc593a973d6a:605339370500239112592855835428801055854749695565929158077331787530211688449:BUY",
+    "time": 1798088323616,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Warriors vs. Clippers",
+    "slug": "nba-gsw-lac-2026-12-23",
+    "outcome": "Clippers",
+    "asset": "605339370500239112592855835428801055854749695565929158077331787530211688449",
+    "price": 0.55,
+    "shares": 12.87,
+    "usd": 7.1485,
+    "pnl": null,
+    "sourceTx": "0x43a5cc94ceb4d3f6e406f1b27601cdbdbd6cd3695040345fb38ffc593a973d6a",
+    "fee": 0.07,
+    "reason": "trader paid 0.54 · trader bet $14 vs usual $9 (1.4x) · Polymarket US aec-nba-gs-lac-2026-12-23 · 12.87 contracts avg 0.55 · fee $0.07"
+  },
+  {
+    "id": "0x343295a7735aa87ba249a5668b93e21a659a5b46473d4fb1d86e51adc155775c:99388621831971344285580601030392364174999188854550288959658982147158364377576:BUY",
+    "time": 1798088323634,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn RTX 6000 Index be between $1.25 and $1.50 on December 31, 2026?",
+    "slug": "will-the-ornn-rtx-6000-index-be-between-1pt25-and-1pt50-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "99388621831971344285580601030392364174999188854550288959658982147158364377576",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x343295a7735aa87ba249a5668b93e21a659a5b46473d4fb1d86e51adc155775c",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
