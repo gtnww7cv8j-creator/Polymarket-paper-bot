@@ -5222,7 +5222,7 @@
       "cost": 40.0085,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798048810689,
-      "lastPrice": 0.77,
+      "lastPrice": 0.79,
       "game": "nba-okc-nop-2026-12-23",
       "crypto": false,
       "question": "nba-okc-nop-2026-12-23:moneyline",
@@ -5276,7 +5276,7 @@
       "cost": 14.25,
       "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
       "openedAt": 1798070822511,
-      "lastPrice": 0.29,
+      "lastPrice": 0.2165,
       "game": "nba-cle-was-2026-12-23",
       "crypto": false,
       "question": "nba-cle-was-2026-12-23:spreads",
@@ -5321,6 +5321,6 @@
       "fees": 0.08
     }
   },
-  "updatedAt": 1798079045723,
+  "updatedAt": 1798079074083,
   "startedAt": 1798025360029
 }
