@@ -861,24 +861,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0f6ea3e015ea0e18510f02674a8ce9548eca0e1896b605af7edc98d49b7532e4:892163984987490661106500300377582927297177449503880751161928010019272392704:SELL",
-    "time": 1798101601643,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xc2f6ed4f0abeb804fd9b22bfba951c0232707879",
-    "traderName": "0xa9B94Bb42E4a3a04160440FD5a8D17c216601f8e-1779887626817",
-    "title": "Bitcoin Up or Down - December 24, 2:55AM-3:00AM ET",
-    "slug": "btc-updown-5m-1798098900",
-    "outcome": "Up",
-    "asset": "892163984987490661106500300377582927297177449503880751161928010019272392704",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f6ea3e015ea0e18510f02674a8ce9548eca0e1896b605af7edc98d49b7532e4",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x20554eed93f59e3cf9426fe08ada561b9f0e7f1edba5ce8a2d7eb72a6ff5f0c9:892163984987490661106500300377582927297177449503880751161928010019272392704:SELL",
     "time": 1798101601645,
     "status": "SKIPPED",
@@ -6278,5 +6260,23 @@
     "pnl": null,
     "sourceTx": "0x8d839891d44898ca92e2d3ec5befb64d94b31d3e04f6d618307f52154b40535b",
     "reason": "settles 2026-12-26, more than 2 days out"
+  },
+  {
+    "id": "0x35479b42b3c2189ddb148471ae5e2525baaf33d42ee880425c6213b59f3d8978:16477377627268765621538814926559909434755242429281096823570107532751630777263:BUY",
+    "time": 1798105806199,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kimi (Moonshot AI) IPO by June 30, 2027?",
+    "slug": "will-kimi-moonshot-ai-ipo-by-june-30-2027",
+    "outcome": "No",
+    "asset": "16477377627268765621538814926559909434755242429281096823570107532751630777263",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x35479b42b3c2189ddb148471ae5e2525baaf33d42ee880425c6213b59f3d8978",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
