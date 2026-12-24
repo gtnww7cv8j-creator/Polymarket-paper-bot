@@ -734,24 +734,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xb0c2619612cccdd5189f83d21b322a8825d20b7492c7938147c2e3e113392c8e:588109974214220000199180541614937569797851446239565307333636440257751678976:SELL",
-    "time": 1798084987788,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 23, 11:00PM-11:05PM ET",
-    "slug": "btc-updown-5m-1798084800",
-    "outcome": "Up",
-    "asset": "588109974214220000199180541614937569797851446239565307333636440257751678976",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb0c2619612cccdd5189f83d21b322a8825d20b7492c7938147c2e3e113392c8e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8613c0ffb066f6fde26cdd9b236251cb202141d10d77207116f41778c438eaf0:588109974214220000199180541614937569797851446239565307333636440257751678976:SELL",
     "time": 1798084987791,
     "status": "SKIPPED",
@@ -6225,5 +6207,23 @@
     "pnl": null,
     "sourceTx": "0xafa9e88a08e475768defa66a5c72a6644491cb6acbcc80eb20752f4ab2bae097",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x02c1dcd70d01acd9b2f7e2fa630caa5281cb010a45b4cddee8b30858f5292b87:1007118431593761714885651338399216292088527652042479256440264103837015474688:BUY",
+    "time": 1798089659877,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SpaceX have between 120-139 launches in 2027?",
+    "slug": "will-spacex-have-between-120-139-launches-in-2027",
+    "outcome": "Yes",
+    "asset": "1007118431593761714885651338399216292088527652042479256440264103837015474688",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x02c1dcd70d01acd9b2f7e2fa630caa5281cb010a45b4cddee8b30858f5292b87",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
