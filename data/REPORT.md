@@ -1,27 +1,29 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 01:44:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 01:45:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $214.45 | **$49.45** | $33.54 | $28.95 | $2.82 | 7 | 3 / 0 / 1 |
+| $214.46 | **$49.46** | $12.09 | $28.95 | $2.90 | 8 | 3 / 0 / 1 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Jazz vs. Knicks | Knicks | $45.72 | $33.99 | skk1ch |
-| Thunder vs. Pelicans | Thunder | $40.01 | $41.08 | surfandturf |
+| Thunder vs. Pelicans | Thunder | $40.01 | $41.43 | surfandturf |
+| Hornets vs. Magic | Hornets | $21.45 | $21.37 | xtxpleasecallme |
 | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 | $30.62 | sinasinner |
 | Spread: Hawks (-2.5) | Hawks | $19.03 | $35.81 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Spread: Cavaliers (-9.5) | Wizards | $14.25 | $17.48 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Spread: Knicks (-8.5) | Jazz | $14.21 | $19.80 | xtxpleasecallme |
-| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $2.12 | xtxpleasecallme |
+| Raptors vs. Grizzlies: O/U 217.5 | Under | $8.12 | $1.86 | xtxpleasecallme |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 01:44 | BUY | Hornets vs. Magic | Hornets | $21.45 |  | trader paid 0.8 · trader bet $1795 vs usual $7 (254.6x) · Polymarket US aec-nba-cha-orl-2026-12-23 · 26.06 contracts avg 0.82 · fee $0.08 |
 | 12-24 01:35 | SETTLED | Spread: Air Force (-7.5) | Air Force | $29.90 | $13.45 | market resolved: won (Polymarket US) |
 | 12-24 00:11 | BUY | Stanford vs. Oregon State: O/U 65.5 | Over | $19.08 |  | trader paid 0.52 · trader bet $10650 vs usual $1668 (6.4x) · Polymarket US tsc-cfb-stan-oregst-2026-12-23-total-65pt5 · 37.03 contracts avg 0.51 · fee $0.19 |
 | 12-24 00:07 | BUY | Spread: Cavaliers (-9.5) | Wizards | $14.25 |  | trader paid 0.5 · trader bet $31113 vs usual $10918 (2.8x) · Polymarket US asc-nba-cle-was-2026-12-23-neg-9pt5 · 28.2 contracts avg 0.5 · fee $0.15 |
