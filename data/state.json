@@ -4996,7 +4996,7 @@
       "cost": 14.2062,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798025570677,
-      "lastPrice": 0.5247,
+      "lastPrice": 0.4947,
       "game": "nba-uta-nyk-2026-12-23",
       "crypto": false,
       "question": "nba-uta-nyk-2026-12-23:spreads",
@@ -5032,7 +5032,7 @@
       "cost": 8.1192,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798028246087,
-      "lastPrice": 0.48,
+      "lastPrice": 0.4748,
       "game": "nba-tor-mem-2026-12-23",
       "crypto": false,
       "question": "nba-tor-mem-2026-12-23:totals",
@@ -5131,6 +5131,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798073116792,
+  "updatedAt": 1798073163448,
   "startedAt": 1798025360029
 }
