@@ -734,24 +734,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf48c77ab014dc9a63b68757f31e14db05551b299d5e63295931329bf23531c1d:30939582132057183385268760139702356550503104420314130165489997996628978070081:BUY",
-    "time": 1798084817440,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Matthew Stafford have 3,999.5+ passing yards in the 2026-27 NFL regular season?",
-    "slug": "matthew-stafford-3999pt5-passing-yards-2026-27",
-    "outcome": "Yes",
-    "asset": "30939582132057183385268760139702356550503104420314130165489997996628978070081",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf48c77ab014dc9a63b68757f31e14db05551b299d5e63295931329bf23531c1d",
-    "reason": "settles 2027-01-27, more than 2 days out"
-  },
-  {
     "id": "0x475ba253a4813a437ecf17d90b276c39a4c7570f2276ec5b4082a3f0c0db83ef:1085137397097520092883327004464343797226899715912229754466037450076116222977:BUY",
     "time": 1798084818096,
     "status": "SKIPPED",
@@ -6225,5 +6207,23 @@
     "pnl": null,
     "sourceTx": "0xbac1748f9f5596851f83d01d0de5efc8a3be5c0b800833984af1a291d01e1dad",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5d42995a8261403c8728449828b924c22ddf2a1af2069c513dffc8e12524e8fd:1306429303389197965035611076079650813116037126782985868130734223093730903553:BUY",
+    "time": 1798089488216,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Cape Town be 29°C on December 24?",
+    "slug": "highest-temperature-in-cape-town-on-december-24-2026-29c",
+    "outcome": "No",
+    "asset": "1306429303389197965035611076079650813116037126782985868130734223093730903553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5d42995a8261403c8728449828b924c22ddf2a1af2069c513dffc8e12524e8fd",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
