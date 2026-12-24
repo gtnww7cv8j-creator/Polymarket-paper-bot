@@ -1,7 +1,7 @@
 "Date (UTC)","Bet","Pick","Category","Copied from","Bought for ($)","Payout if wins ($)","Current cash out ($)","P&L ($)","Status"
 "2026-12-23 11:32","Spread: Knicks (-8.5)","Jazz","NBA","xtxpleasecallme",14.21,26.54,13.13,-1.08,"Open"
-"2026-12-23 11:41","Spread: Air Force (-7.5)","Air Force","College Football","xtxpleasecallme",16.45,29.90,29.45,13.01,"Open"
-"2026-12-23 12:17","Raptors vs. Grizzlies: O/U 217.5","Under","NBA","xtxpleasecallme",8.12,15.46,7.34,-0.78,"Open"
+"2026-12-23 11:41","Spread: Air Force (-7.5)","Air Force","College Football","xtxpleasecallme",16.45,29.90,29.29,12.85,"Open"
+"2026-12-23 12:17","Raptors vs. Grizzlies: O/U 217.5","Under","NBA","xtxpleasecallme",8.12,15.46,7.42,-0.70,"Open"
 "2026-12-23 13:16","Dota 2: Inner Circle vs MODUS - Game 1 Winner","MODUS","Esports","xtxpleasecallme",9.47,19.52,19.52,10.05,"Won"
 "2026-12-23 18:00","Thunder vs. Pelicans","Thunder","NBA","surfandturf",40.01,72.07,39.99,-0.02,"Open"
 "2026-12-23 18:09","Louisiana vs. Jacksonville State","Jacksonville State","College Football","surfandturf",39.97,121.28,37.65,-2.31,"Sold"
@@ -10,8 +10,8 @@
 "2026-12-23 23:40","Spread: Hawks (-2.5)","Hawks","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",19.03,36.94,18.84,-0.19,"Open"
 "2026-12-24 00:07","Spread: Cavaliers (-9.5)","Wizards","NBA","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",14.25,28.20,14.10,-0.15,"Open"
 
-"TOTAL (all bets)",,,,,224.43,,250.07,25.64,
+"TOTAL (all bets)",,,,,224.43,,249.99,25.56,
 "Fees paid (already in P&L)",,,,,,,2.63,,
 "Cash on hand",,,,,,,22.71,,
-"Account value",,,,,165.00,,190.64,25.64,"P&L vs $165 start"
-"Updated 2026-12-24 00:08 UTC · paper money only"
+"Account value",,,,,165.00,,190.56,25.56,"P&L vs $165 start"
+"Updated 2026-12-24 00:09 UTC · paper money only"
