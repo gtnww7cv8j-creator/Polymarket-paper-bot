@@ -632,24 +632,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xfd7dcb994be89d82a252a10b8cd83c8ad02b2441da74692c3622dabca52613c2:33696763138575634698527615166043379992036057618140467160613836751166788149496:BUY",
-    "time": 1798081870142,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Canza launch a token by December 31, 2027?",
-    "slug": "will-canza-launch-a-token-by-december-31-2027",
-    "outcome": "Yes",
-    "asset": "33696763138575634698527615166043379992036057618140467160613836751166788149496",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfd7dcb994be89d82a252a10b8cd83c8ad02b2441da74692c3622dabca52613c2",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc4490182ec6a504e81c099f779ecfefcfca8eed7dc3834292c2583f3fcecdf6e:33696763138575634698527615166043379992036057618140467160613836751166788149496:BUY",
     "time": 1798081870145,
     "status": "SKIPPED",
@@ -6148,6 +6130,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xdf2abd43262ed0c7df9f74fb342a67acd3c779fa39e50013d64e7d795e565ccb",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x02107f9e84822a9c70c75e5879d2bfe6f18dd20fb6073690d031147a484ad5ad:474259727248383520053867040144567106798653977363526360530955790959759065088:SELL",
+    "time": 1798087028340,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
+    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
+    "title": "Bitcoin Up or Down - December 23, 11:35PM-11:40PM ET",
+    "slug": "btc-updown-5m-1798086900",
+    "outcome": "Up",
+    "asset": "474259727248383520053867040144567106798653977363526360530955790959759065088",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x02107f9e84822a9c70c75e5879d2bfe6f18dd20fb6073690d031147a484ad5ad",
     "reason": "no matching position to sell"
   }
 ]
