@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x41635367fffbdde3445dd6b984a0ae5571b775de090b25d777a81316c1a0c309:518380189386541209458313581237785849589745525228935130904405874997658124288:SELL",
-    "time": 1798126618503,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 24, 10:35AM-10:40AM ET",
-    "slug": "btc-updown-5m-1798126500",
-    "outcome": "Up",
-    "asset": "518380189386541209458313581237785849589745525228935130904405874997658124288",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x41635367fffbdde3445dd6b984a0ae5571b775de090b25d777a81316c1a0c309",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x05865f00065fe57bac1dfe0f0d8dacd67f6a2fd1368f457c50449a26e150f1d8:518380189386541209458313581237785849589745525228935130904405874997658124288:SELL",
     "time": 1798126618507,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0x266ae2312cf9de65db96731b4511a4024c46b9fc83dfc772668a6ddb178d02d9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9102f3da03fd491715ff6667c183767c8536df5ff597edf7079a819a94ffb9a5:579685192329762946041084466951506034669418030544800549164917232351217451008:BUY",
+    "time": 1798130587615,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Games Total: O/U 2.5",
+    "slug": "cs2-aunk-shad-2026-12-24-total-games-2pt5",
+    "outcome": "Over",
+    "asset": "579685192329762946041084466951506034669418030544800549164917232351217451008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9102f3da03fd491715ff6667c183767c8536df5ff597edf7079a819a94ffb9a5",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
