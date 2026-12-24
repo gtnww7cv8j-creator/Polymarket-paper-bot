@@ -916,24 +916,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x81a615dea3463aada3d81bd531cac873fff34a37ae86bc73b929a73eaebf612f:634663769950585103395522739070334188404178932521954259367124520515032580097:SELL",
-    "time": 1798109469145,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 24, 5:50AM-5:55AM ET",
-    "slug": "btc-updown-5m-1798109400",
-    "outcome": "Down",
-    "asset": "634663769950585103395522739070334188404178932521954259367124520515032580097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x81a615dea3463aada3d81bd531cac873fff34a37ae86bc73b929a73eaebf612f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x72ea2f4e78fa36e18f9de9f3452e062db9f6c6e7081ec6fd22b419901dc93098:748569194835600043110532458029553174771640130827167576062751513305172410368:BUY",
     "time": 1798109500883,
     "status": "SKIPPED",
@@ -6388,5 +6370,23 @@
     "pnl": null,
     "sourceTx": "0xf721efe42e668d20e9acecfbe008458ad030990f0d5a9a2a410358ba0e60a7b6",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6cd6122da3e361fd05045e940f602a63ef8deb18f1397e2e8da6acb271c0a559:1047247827532012738305486724073965155547656411293337418122206342467410722817:BUY",
+    "time": 1798114527539,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
+    "slug": "will-big-walk-win-sit-back-and-relax-steam-awards-20270102",
+    "outcome": "No",
+    "asset": "1047247827532012738305486724073965155547656411293337418122206342467410722817",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6cd6122da3e361fd05045e940f602a63ef8deb18f1397e2e8da6acb271c0a559",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
