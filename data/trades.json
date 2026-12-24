@@ -990,24 +990,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe926d58ae2dbae6846fb8fd1591ddb52562f300553a08ad50fadb1a6bb2eab45:610687516735216107079437996415047761947621203477376060400420408951494934528:SELL",
-    "time": 1798118745688,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
-    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
-    "title": "Bitcoin Up or Down - December 24, 8:25AM-8:30AM ET",
-    "slug": "btc-updown-5m-1798118700",
-    "outcome": "Up",
-    "asset": "610687516735216107079437996415047761947621203477376060400420408951494934528",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe926d58ae2dbae6846fb8fd1591ddb52562f300553a08ad50fadb1a6bb2eab45",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4be11a472ec38580e15f8490d804a37d0559e8a044d724252a2bc6fae7c43dcc:610687516735216107079437996415047761947621203477376060400420408951494934528:SELL",
     "time": 1798118745692,
     "status": "SKIPPED",
@@ -6426,5 +6408,23 @@
     "pnl": null,
     "sourceTx": "0x5d0fda7ad8d1007c81901f8ce95192620dca0ab04c7a63b0275b7eb0ac92e315",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe36cf79e04d3aa6764850eb691a41c109f5991e12c164fb04167e586bc99bd35:1350831742604159887194516244105933867205454248819578559287461601560703796481:BUY",
+    "time": 1798121609386,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Radomir Saičić receive between 90% and 95% of the vote in the first round of the 2026 Serbian presidential election?",
+    "slug": "serbia-first-round-vote-share-radomir-saicic-90-95",
+    "outcome": "No",
+    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703796481",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe36cf79e04d3aa6764850eb691a41c109f5991e12c164fb04167e586bc99bd35",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
