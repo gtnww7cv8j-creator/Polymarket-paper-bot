@@ -5209,7 +5209,7 @@
       "cost": 1.425,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798141128388,
-      "lastPrice": 0.89,
+      "lastPrice": 0.92,
       "game": "boxing-thibea-watpoo-2026-12-24",
       "crypto": false,
       "question": "boxing-thibea-watpoo-2026-12-24:moneyline",
@@ -5218,6 +5218,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798141636271,
+  "updatedAt": 1798141671601,
   "startedAt": 1798025360029
 }
