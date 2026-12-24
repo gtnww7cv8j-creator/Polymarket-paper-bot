@@ -954,24 +954,6 @@
     "reason": "trader paid 0.4 · trader bet $10 vs usual $10 (1.0x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 12.45 contracts avg 0.412 over 2 price levels · fee $0.06"
   },
   {
-    "id": "0xf10e37ebd6cde662a81bde4496f66333a6ee0e0442c52e8168e9ff6c8b1c3902:38420166985066691675153546103255719451453331523755796377524973077740186585327:BUY",
-    "time": 1798111475131,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Toronto Raptors make the 2027 NBA Playoffs?",
-    "slug": "will-the-toronto-raptors-make-the-2027-nba-playoffs-20260708210742400",
-    "outcome": "No",
-    "asset": "38420166985066691675153546103255719451453331523755796377524973077740186585327",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf10e37ebd6cde662a81bde4496f66333a6ee0e0442c52e8168e9ff6c8b1c3902",
-    "reason": "settles 2027-05-16, more than 2 days out"
-  },
-  {
     "id": "0x093fa241fffe4a4547e7426485adff6fb6f77c8768bd657131be33fef03c5564:38420166985066691675153546103255719451453331523755796377524973077740186585327:BUY",
     "time": 1798111475135,
     "status": "SKIPPED",
@@ -6388,5 +6370,23 @@
     "pnl": null,
     "sourceTx": "0xb0f9b2d3192e3e8860fd924ee63512de17c7c1075efa0e0fc145d44c31bfdbd7",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x7a61320fca6f22e3f34e0c5f53021fa0b642854547dc6b2271d80e609495a475:52418846392643941990171285343014799331181127681659196552739026391031317493122:BUY",
+    "time": 1798115900504,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Taylor Swift pregnant by June 30, 2027?",
+    "slug": "taylor-swift-pregnant-by-june-30-2027",
+    "outcome": "No",
+    "asset": "52418846392643941990171285343014799331181127681659196552739026391031317493122",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7a61320fca6f22e3f34e0c5f53021fa0b642854547dc6b2271d80e609495a475",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
