@@ -1045,24 +1045,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe4753700a0d38ae932568625e26b859195a2c37af4777bb953db5a82590e190a:1178599016089069391500166331164057958077448453835109602030493790652053062401:BUY",
-    "time": 1798140997699,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
-    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
-    "outcome": "No",
-    "asset": "1178599016089069391500166331164057958077448453835109602030493790652053062401",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4753700a0d38ae932568625e26b859195a2c37af4777bb953db5a82590e190a",
-    "reason": "settles 2026-12-30, more than 2 days out"
-  },
-  {
     "id": "0xf1cd897db31a126885f6576f602d072864309bb0cad9a5716b7a00f2cabd6d8b:665800098943493677501601875373240938270904965094088514289311430789879037952:SELL",
     "time": 1798141030105,
     "status": "SKIPPED",
@@ -6557,5 +6539,23 @@
     "pnl": null,
     "sourceTx": "0xb5e2869c22344a7cd90d58d6b113893d0764a6264cfaacbac6eaa7cb5e7ff86e",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7c2b09bc9eecaa252842a87ea885b2042e932b9c97c35517dd4071203ebbc48f:880020834296682595064673642048962875036742134951136952390246568378320814081:SELL",
+    "time": 1798144357437,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x4a742a5858aee9ad5bf704066fe8314c36ca0e24",
+    "traderName": "0x711466DcB84970B44538473a1001c7deF8Cfaf1F-1779887400838",
+    "title": "Bitcoin Up or Down - December 24, 3:30PM-3:35PM ET",
+    "slug": "btc-updown-5m-1798144200",
+    "outcome": "Down",
+    "asset": "880020834296682595064673642048962875036742134951136952390246568378320814081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c2b09bc9eecaa252842a87ea885b2042e932b9c97c35517dd4071203ebbc48f",
+    "reason": "no matching position to sell"
   }
 ]
