@@ -1028,24 +1028,6 @@
     "reason": "trader paid 0.25 · trader bet $2118 vs usual $15 (137.3x) · Polymarket US aec-nfl-hou-phi-2026-12-24 · 78.04 contracts avg 0.25 · fee $0.31"
   },
   {
-    "id": "0xfc1699a85d59ac5d51711c1f3b1bf363ffc1775bc991546a0d4810031129f250:605321570467523365577676070963206903581452967108753705612270754332688777217:SELL",
-    "time": 1798121445234,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 24, 9:10AM-9:15AM ET",
-    "slug": "btc-updown-5m-1798121400",
-    "outcome": "Down",
-    "asset": "605321570467523365577676070963206903581452967108753705612270754332688777217",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfc1699a85d59ac5d51711c1f3b1bf363ffc1775bc991546a0d4810031129f250",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2614024bf116445c6f036b0f9a00e08b4d1167981129d070217290ac85a60fd8:605321570467523365577676070963206903581452967108753705612270754332688777216:SELL",
     "time": 1798121512054,
     "status": "SKIPPED",
@@ -6443,5 +6425,23 @@
     "pnl": null,
     "sourceTx": "0xca893b1feba057bdf4dd0c083b3bd0ba32c13d97132d045ce4e4d80d59217c2e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x116a5f022776701b8deeba175513739497b6576114c5782e38865497af0547e3:680851624089375938535479522325274253701958643066802927583309102524363964417:BUY",
+    "time": 1798125559375,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Team Lynx vs Spirit Academy (BO3) - Esports Pro Circuit  Seed Stage Group A",
+    "slug": "dota2-lynx-spirit1-2026-12-24",
+    "outcome": "Spirit Academy",
+    "asset": "680851624089375938535479522325274253701958643066802927583309102524363964417",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x116a5f022776701b8deeba175513739497b6576114c5782e38865497af0547e3",
+    "reason": "slippage: average fill 0.79 vs trader's 0.72 (9.7% higher, max 3%)"
   }
 ]
