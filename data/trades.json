@@ -1028,24 +1028,6 @@
     "reason": "trader paid 0.25 · trader bet $2118 vs usual $15 (137.3x) · Polymarket US aec-nfl-hou-phi-2026-12-24 · 78.04 contracts avg 0.25 · fee $0.31"
   },
   {
-    "id": "0x5649e12004184e1088aff86b109aaa5038cc3f4f2a35c760714ed2fde02cc30d:819974893987979032717062026813204535370220780853852703988344738160358457344:SELL",
-    "time": 1798122343120,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 24, 9:25AM-9:30AM ET",
-    "slug": "btc-updown-5m-1798122300",
-    "outcome": "Up",
-    "asset": "819974893987979032717062026813204535370220780853852703988344738160358457344",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5649e12004184e1088aff86b109aaa5038cc3f4f2a35c760714ed2fde02cc30d",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "redeem:588322395531122435975795384361107983088454343068113060142152402548799045633",
     "time": 1798122345117,
     "status": "REDEEMED",
@@ -1061,24 +1043,6 @@
     "usd": 9.45,
     "pnl": 1.86,
     "reason": "market resolved: won (Polymarket US)"
-  },
-  {
-    "id": "0x6039600df781509c6fe8f898007d4b693b1f90105c3e5c82b79cb7138db96ea3:819974893987979032717062026813204535370220780853852703988344738160358457345:SELL",
-    "time": 1798122411133,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 24, 9:25AM-9:30AM ET",
-    "slug": "btc-updown-5m-1798122300",
-    "outcome": "Down",
-    "asset": "819974893987979032717062026813204535370220780853852703988344738160358457345",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6039600df781509c6fe8f898007d4b693b1f90105c3e5c82b79cb7138db96ea3",
-    "reason": "no matching position to sell"
   },
   {
     "id": "0xacdb4d0120a5e6a856f12a8be71893d5fc8f148c5db68167a3b7f13715bfd195:819974893987979032717062026813204535370220780853852703988344738160358457345:SELL",
@@ -6443,5 +6407,41 @@
     "pnl": null,
     "sourceTx": "0x13876281394b86f231712ac54354f003ff12e817f74fd348f10a5a6b7fa983e8",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1a8554e85c54d9a4ca85b87fd952b4e9659f834581b8d363641fa2b96e6ed42c:1178599016089069391500166331164057958077448453835109602030493790652053062400:BUY",
+    "time": 1798126684967,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
+    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
+    "outcome": "Yes",
+    "asset": "1178599016089069391500166331164057958077448453835109602030493790652053062400",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1a8554e85c54d9a4ca85b87fd952b4e9659f834581b8d363641fa2b96e6ed42c",
+    "reason": "settles 2026-12-30, more than 2 days out"
+  },
+  {
+    "id": "0x55fd659cb88457a499b8999d01cc7bcdf208395dbbffcae18ffd591a15ae2947:965315004198592078205055392026943842061526797159398540270804522803646174977:BUY",
+    "time": 1798126719069,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next GPT Sol model (6.3+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-gpt-sol-model-6pt3-release-by-december-31-2026",
+    "outcome": "No",
+    "asset": "965315004198592078205055392026943842061526797159398540270804522803646174977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x55fd659cb88457a499b8999d01cc7bcdf208395dbbffcae18ffd591a15ae2947",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
