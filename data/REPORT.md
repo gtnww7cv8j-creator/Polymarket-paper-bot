@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 21:29:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 21:30:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $197.89 | **$32.89** | $168.21 | $30.95 | $4.43 | 2 | 15 / 5 / 2 |
+| $197.98 | **$32.98** | $176.84 | $31.66 | $4.43 | 1 | 16 / 5 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $7.93 | $8.54 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 21:30 | SETTLED | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $8.63 | $0.70 | market resolved: won (Polymarket US) |
 | 12-24 21:28 | SELL | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $3.50 | -$5.11 | sold 100% (mirrors trader) · Polymarket US 24.45 contracts avg 0.1457 · fee $0.06 |
 | 12-24 20:59 | SETTLED | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.50 | $0.07 | market resolved: won (Polymarket US) |
 | 12-24 20:37 | BUY | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $7.93 |  | trader paid 0.92 · trader bet $92 vs usual $58 (1.6x) · Polymarket US aec-boxing-aliove-errzim-2026-12-24 · 8.63 contracts avg 0.9173 over 3 price levels · fee $0.01 |
@@ -56,4 +56,3 @@ _Updated Thu, 24 Dec 2026 21:29:09 GMT · paper money only · Polymarket US pric
 | 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $2.04 | -$4.40 | sold 40% (mirrors trader) · Polymarket US 8.62 contracts avg 0.24 (book ran out, partial) · fee $0.03 |
 | 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $9.36 | -$20.21 | sold 65% (mirrors trader) · Polymarket US 39.61 contracts avg 0.24 (book ran out, partial) · fee $0.15 |
 | 12-24 02:34 | BUY | Spurs vs. Nets | Spurs | $20.56 |  | trader paid 0.9099999997 · trader bet $175 vs usual $10 (18.2x) · Polymarket US aec-nba-sa-bkn-2026-12-23 · 22.08 contracts avg 0.93 · fee $0.03 |
-| 12-24 02:34 | BUY | Spread: Bucks (-4.5) | Timberwolves | $20.56 |  | trader paid 0.96 · trader bet $178 vs usual $10 (18.4x) · Polymarket US asc-nba-min-mil-2026-12-23-pos-4pt5 · 21.19 contracts avg 0.97 · fee $0.01 |
