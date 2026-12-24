@@ -1,21 +1,26 @@
 # Paper bot report
 
-_Updated Thu, 24 Dec 2026 22:12:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 24 Dec 2026 22:13:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $197.98 | **$32.98** | $176.84 | $31.66 | $4.43 | 1 | 16 / 5 / 2 |
+| $196.83 | **$31.83** | $127.40 | $31.66 | $4.68 | 2 | 16 / 5 / 2 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Boxing: Jake Paul vs. Cédric Doumbé | Paul | $49.44 | $48.29 | surfandturf |
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $9.85 |  | trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05 |
+| 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $0.00 |  | Polymarket US /markets/aec-boxing-jakpau-ceddou-2026-12-25/book -> rate limited |
+| 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $19.78 |  | trader paid 0.75 · trader bet $304 vs usual $15 (19.9x) · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 25.9 contracts avg 0.76 · fee $0.10 |
+| 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $19.80 |  | trader paid 0.75 · trader bet $1595 vs usual $15 (104.3x) · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 25.92 contracts avg 0.76 · fee $0.10 |
 | 12-24 21:30 | SETTLED | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $8.63 | $0.70 | market resolved: won (Polymarket US) |
 | 12-24 21:28 | SELL | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $3.50 | -$5.11 | sold 100% (mirrors trader) · Polymarket US 24.45 contracts avg 0.1457 · fee $0.06 |
 | 12-24 20:59 | SETTLED | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.50 | $0.07 | market resolved: won (Polymarket US) |
@@ -52,7 +57,3 @@ _Updated Thu, 24 Dec 2026 22:12:20 GMT · paper money only · Polymarket US pric
 | 12-24 03:06 | SETTLED | Spread: Knicks (-8.5) | Jazz | $26.54 | $12.33 | market resolved: won (Polymarket US) |
 | 12-24 02:42 | BUY | Trail Blazers vs. Celtics: O/U 196.5 | Under | $20.96 |  | trader paid 0.8899999993 · trader bet $79 vs usual $17 (4.5x) · Polymarket US tsc-nba-por-bos-2026-12-23-196pt5 · 23.25 contracts avg 0.9 · fee $0.04 |
 | 12-24 02:42 | BUY | Trail Blazers vs. Celtics: O/U 196.5 | Under | $20.96 |  | trader paid 0.89 · trader bet $261 vs usual $17 (15.0x) · Polymarket US tsc-nba-por-bos-2026-12-23-196pt5 · 23.25 contracts avg 0.9 · fee $0.04 |
-| 12-24 02:40 | SETTLED | Hornets vs. Magic | Hornets | $26.06 | $4.61 | market resolved: won (Polymarket US) |
-| 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $2.04 | -$4.40 | sold 40% (mirrors trader) · Polymarket US 8.62 contracts avg 0.24 (book ran out, partial) · fee $0.03 |
-| 12-24 02:35 | SELL | Jazz vs. Knicks | Knicks | $9.36 | -$20.21 | sold 65% (mirrors trader) · Polymarket US 39.61 contracts avg 0.24 (book ran out, partial) · fee $0.15 |
-| 12-24 02:34 | BUY | Spurs vs. Nets | Spurs | $20.56 |  | trader paid 0.9099999997 · trader bet $175 vs usual $10 (18.2x) · Polymarket US aec-nba-sa-bkn-2026-12-23 · 22.08 contracts avg 0.93 · fee $0.03 |
