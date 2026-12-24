@@ -880,24 +880,6 @@
     "reason": "trader paid 0.35 · trader bet $9 vs usual $8 (1.1x) · Polymarket US astatc-dota2-tsa-4p-2026-12-24-game2 · 14.77 contracts avg 0.36 · fee $0.07"
   },
   {
-    "id": "0x3d88148f893ea242277ae74fe60c97bf2e5d1fb56e138e1e4a5328e7e672a20b:670792892220938744348682101484086580595281657085343016962692188281310806017:SELL",
-    "time": 1798106647527,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 24, 5:00AM-5:05AM ET",
-    "slug": "btc-updown-5m-1798106400",
-    "outcome": "Down",
-    "asset": "670792892220938744348682101484086580595281657085343016962692188281310806017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3d88148f893ea242277ae74fe60c97bf2e5d1fb56e138e1e4a5328e7e672a20b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x5d51fc7f35a966d5df14b46a6562a9edc2686f5c7cf5bc8d716e320c704eae22:3057886965329704253335051969770933801137954905979247992080567491340818678487:BUY",
     "time": 1798106678994,
     "status": "SKIPPED",
@@ -6352,5 +6334,23 @@
     "pnl": null,
     "sourceTx": "0xf5330327bc30200bd1155f55128e320aea459d30ac0dd795f3ad894480e602a2",
     "reason": "we already hold the other side (Spirit Academy)"
+  },
+  {
+    "id": "0x9382f1b3c891d5d7c82184e33f31e367d1b6cf3d553cc67d989009e8ab1a4e8f:16057618710673648083178705996041238273142752996641592281266242358450304232527:BUY",
+    "time": 1798111829439,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
+    "slug": "will-lana-nusseibeh-be-the-next-secretary-general-of-the-united-nations-563",
+    "outcome": "No",
+    "asset": "16057618710673648083178705996041238273142752996641592281266242358450304232527",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9382f1b3c891d5d7c82184e33f31e367d1b6cf3d553cc67d989009e8ab1a4e8f",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
