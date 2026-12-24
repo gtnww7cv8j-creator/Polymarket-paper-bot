@@ -751,24 +751,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe9531c9e6e996deee4650f03dc4477be7c9d32eee1873ebacd0d6fb2f333deb3:474259727248383520053867040144567106798653977363526360530955790959759065088:SELL",
-    "time": 1798087095293,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x43da63e18095f542158bf2abefb4b06fd22411d5",
-    "traderName": "0x48605Ae9a421F487B5DB2c1bf7e07487883f86b5-1779887550144",
-    "title": "Bitcoin Up or Down - December 23, 11:35PM-11:40PM ET",
-    "slug": "btc-updown-5m-1798086900",
-    "outcome": "Up",
-    "asset": "474259727248383520053867040144567106798653977363526360530955790959759065088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe9531c9e6e996deee4650f03dc4477be7c9d32eee1873ebacd0d6fb2f333deb3",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x8a4e57f8d17349a1fef9619083d0818316078d397c800a0c17e34d5c258f3fad:1126832417576764316393683643595034111132025135107839472130271503991781197568:BUY",
     "time": 1798087159943,
     "status": "SKIPPED",
@@ -6241,6 +6223,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xa17957acea2d6910c96136ad772dd3b5b61e9a18a33bd7d368e060ae3ab65189",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x5420f88de32fd5a6276d364d958ea9fc6236a823a411579789dfa68fa543bb00:541460282538629541230801747498829558914242734777445111799212723994284261376:SELL",
+    "time": 1798091939340,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xa40dbb631aaf979672519db81b6804c7dd76f3b3",
+    "traderName": "0x8A8C167B136D956ECdfE88272a4ceD256468Ea1d-1779887540058",
+    "title": "Bitcoin Up or Down - December 24, 12:55AM-1:00AM ET",
+    "slug": "btc-updown-5m-1798091700",
+    "outcome": "Up",
+    "asset": "541460282538629541230801747498829558914242734777445111799212723994284261376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5420f88de32fd5a6276d364d958ea9fc6236a823a411579789dfa68fa543bb00",
     "reason": "no matching position to sell"
   }
 ]
