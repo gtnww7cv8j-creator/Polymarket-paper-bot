@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0x33175365696679affcb4f4745e11f9c0b98d87cc66fb395dc852a8ecd92cf971:1037967740294080815105999677829476059120890277608058914778770353957311087104:BUY",
-    "time": 1798200448273,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Core PCE YoY be 3.3% in December?",
-    "slug": "will-core-pce-yoy-be-3pt3-in-december",
-    "outcome": "Yes",
-    "asset": "1037967740294080815105999677829476059120890277608058914778770353957311087104",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x33175365696679affcb4f4745e11f9c0b98d87cc66fb395dc852a8ecd92cf971",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x1b0e079594a925f103481f50ea87bc5677a14465f0ef8ce1c7f80df642fe56d7:61371441917995783761706990607573951646880237796683453244719301289670873215471:BUY",
     "time": 1798200448278,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0xa5936f3f1207ad65643771e730a4f1145f016fc984d01d3865306989185e620a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcb93e8143ca4d149b58ef2b35a9bcd6758b48efde693e1ab105c5e33b18fabfc:1223718308535488663495686011139652580620858658394229828969427647715107407105:BUY",
+    "time": 1798203729672,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Denver be between 50°F and 51°F on December 25?",
+    "slug": "highest-temperature-in-denver-on-december-25-2026-50f-51f",
+    "outcome": "No",
+    "asset": "1223718308535488663495686011139652580620858658394229828969427647715107407105",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcb93e8143ca4d149b58ef2b35a9bcd6758b48efde693e1ab105c5e33b18fabfc",
+    "reason": "not enough cash ($0.33) for $4.2"
   }
 ]
