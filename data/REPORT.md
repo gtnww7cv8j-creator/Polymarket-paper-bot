@@ -1,31 +1,31 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 23:22:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 23:23:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $142.92 | **-$22.08** | $0.55 | -$17.99 | $7.69 | 16 | 20 / 10 / 5 |
+| $144.55 | **-$20.45** | $0.55 | -$17.99 | $7.69 | 16 | 20 / 10 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Lakers (-4.5) | 76ers | $21.69 | $23.66 | HomeRunHazard |
-| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $7.93 | HomeRunHazard |
+| Spread: Lakers (-4.5) | 76ers | $21.69 | $25.76 | HomeRunHazard |
+| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $7.21 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.46 | HomeRunHazard |
 | Thunder vs. Timberwolves | Thunder | $18.01 | $18.17 | HomeRunHazard |
-| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $26.39 | HomeRunHazard |
+| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $26.66 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $14.34 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $14.06 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
-| 76ers vs. Lakers | Lakers | $3.38 | $3.32 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| 76ers vs. Lakers | Lakers | $3.38 | $3.31 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.20 | HomeRunHazard |
 | Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.13 | HomeRunHazard |
-| Spread: Bills (-5.5) | Bills | $0.14 | $0.15 | HomeRunHazard |
+| Spread: Bills (-5.5) | Bills | $0.14 | $0.16 | HomeRunHazard |
 
 ## Latest trades
 
