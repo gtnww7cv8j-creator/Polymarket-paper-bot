@@ -2589,24 +2589,6 @@
     "reason": "trader paid 0.5700000352 · trader bet $5 vs usual $76 (0.1x) · Polymarket US tsc-cfb-marsh-cmich-2026-12-26-total-46pt5 · 0.58 contracts avg 0.58 · fee $0.00"
   },
   {
-    "id": "0x106f0efdf482910db33b0a61ffa87e99e31b7a919ba16c70faf9b1136c115c72:532689473654645121003666446843288280686303909776992270428648712998421004289:SELL",
-    "time": 1798238779846,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x3798bde457978af9aaf95a52de99853fafef9fb1",
-    "traderName": "0x72d15794cef9DD3171442A1CDa3084EB58e85a60-1779887246239",
-    "title": "Bitcoin Up or Down - December 25, 5:45PM-5:50PM ET",
-    "slug": "btc-updown-5m-1798238700",
-    "outcome": "Down",
-    "asset": "532689473654645121003666446843288280686303909776992270428648712998421004289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x106f0efdf482910db33b0a61ffa87e99e31b7a919ba16c70faf9b1136c115c72",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x7af1d43863a5275bbcfcd6d7da4765dd73059c9867a5e513b435c7f45f106103:532689473654645121003666446843288280686303909776992270428648712998421004288:SELL",
     "time": 1798238780017,
     "status": "SKIPPED",
@@ -8006,5 +7988,23 @@
     "pnl": null,
     "sourceTx": "0x4c07a02b88561ed698a6d8e1ac53f02fd8169ccc4706a54f312186e21249c613",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x803d1080788db55bbcb7f8c2dbf00a9291fc9fbbb11c26508aa1d6c303e22051:6726082937275861335472501232709305889918905646370766978498345561232945853032:BUY",
+    "time": 1798242360898,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Gemini Neon (4.1+) released by December 31, 2026?",
+    "slug": "next-gemini-neon-4pt1-released-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "6726082937275861335472501232709305889918905646370766978498345561232945853032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x803d1080788db55bbcb7f8c2dbf00a9291fc9fbbb11c26508aa1d6c303e22051",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
