@@ -1942,24 +1942,6 @@
     "reason": "trader paid 0.5300000006 · trader bet $26 vs usual $82 (0.3x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 2.85 contracts avg 0.54 · fee $0.01"
   },
   {
-    "id": "0xae7f945f3299fe2fe2617c5147430d4b94d9baa849eb6201e1e645dd6a9b7cdd:613534399176828917628645211822740106092503151322679715644469558494611111937:BUY",
-    "time": 1798160917485,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Lakers (-2.5)",
-    "slug": "nba-phi-lal-2026-12-25-spread-home-2pt5",
-    "outcome": "76ers",
-    "asset": "613534399176828917628645211822740106092503151322679715644469558494611111937",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xae7f945f3299fe2fe2617c5147430d4b94d9baa849eb6201e1e645dd6a9b7cdd",
-    "reason": "overlaps a bet we hold: Spread: Lakers (-4.5) (76ers)"
-  },
-  {
     "id": "0xfb860744ac6b4a4aff71c9640ef122214ca904b345bbf4e70a211d505b3f7202:613534399176828917628645211822740106092503151322679715644469558494611111937:BUY",
     "time": 1798160917490,
     "status": "SKIPPED",
@@ -7395,5 +7377,23 @@
     "pnl": null,
     "sourceTx": "0x4921c3f198445466a4ca1601b411be2c3a2698e55134c244c58a353a320c87df",
     "reason": "settles 2027-01-09, more than 2 days out"
+  },
+  {
+    "id": "0x9dec8f816d42539f9f5faba039e358b8580f4b4bc29f553015a33cc8d4c73865:764521212267888021192381324647892788210029957711978861663890045106682593280:BUY",
+    "time": 1798170100964,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spurs vs. Knicks: O/U 214.5",
+    "slug": "nba-sas-nyk-2026-12-25-total-214pt5",
+    "outcome": "Over",
+    "asset": "764521212267888021192381324647892788210029957711978861663890045106682593280",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9dec8f816d42539f9f5faba039e358b8580f4b4bc29f553015a33cc8d4c73865",
+    "reason": "not enough cash ($1.01) for $17.96"
   }
 ]
