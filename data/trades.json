@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0xa51e320be7d7c3f1bc63833c1080955adffe6cac7989827cd944d7ed3a872802:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
-    "time": 1798175626972,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Panthers (-3.5)",
-    "slug": "nfl-car-pit-2026-12-27-spread-away-3pt5",
-    "outcome": "Steelers",
-    "asset": "601166146821785650200843554133367996579323479514055762941259061663673352193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa51e320be7d7c3f1bc63833c1080955adffe6cac7989827cd944d7ed3a872802",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x95748185cbec7d31749c1bd9cf4016e08493cf1f48f24321318431998381fb8e:496853751102626345024286763574468003022862521963039680864608885879401873408:BUY",
     "time": 1798175626975,
     "status": "SKIPPED",
@@ -7560,5 +7542,23 @@
     "pnl": null,
     "sourceTx": "0x011fece42c904310f6fc151edd14248fd3f43a47c45f9251a31ae308782123bd",
     "reason": "settles 2027-01-18, more than 2 days out"
+  },
+  {
+    "id": "0x797365ad13cdc8c4b76e29d86daee48436cf625b69edf1d672f29f3003b3f23d:851449689206369038498076409028299307369161012896164591016145264987099627520:BUY",
+    "time": 1798177265358,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Nuggets (-4.5)",
+    "slug": "nba-den-gsw-2026-12-25-spread-away-4pt5",
+    "outcome": "Nuggets",
+    "asset": "851449689206369038498076409028299307369161012896164591016145264987099627520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x797365ad13cdc8c4b76e29d86daee48436cf625b69edf1d672f29f3003b3f23d",
+    "reason": "we already hold the other side (Warriors)"
   }
 ]
