@@ -2570,24 +2570,6 @@
     "reason": "trader paid 0.4700001537 · trader bet $1 vs usual $14 (0.1x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 0.66 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0x733c614cafab6c52aee421f9f279e8f30bf36a18b0d1fc8be0c1785372a60edf:689125771526328627548649469755673275120847475404479303350498300548872142848:BUY",
-    "time": 1798236807679,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "76ers vs. Lakers",
-    "slug": "nba-phi-lal-2026-12-25",
-    "outcome": "76ers",
-    "asset": "689125771526328627548649469755673275120847475404479303350498300548872142848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x733c614cafab6c52aee421f9f279e8f30bf36a18b0d1fc8be0c1785372a60edf",
-    "reason": "we already hold the other side (Lakers)"
-  },
-  {
     "id": "0x1e9bb0b9702e6d66c32022850e65b212a6486d1dc42b600b0eaad144763aeaac:689125771526328627548649469755673275120847475404479303350498300548872142848:BUY",
     "time": 1798236807684,
     "status": "SKIPPED",
@@ -8006,5 +7988,23 @@
     "pnl": null,
     "sourceTx": "0x617702ad11eacff91864dc660a4e23ac1fcce7a34b4f6d526170ba8f0829f92c",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x55c8174eb7351dde26086107bfa8554a7d5a3cc74f4428e9080b4752a535c78d:523430410089834079717029194399730140493266501551724626792513383496046084097:SELL",
+    "time": 1798240855179,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - December 25, 6:20PM-6:25PM ET",
+    "slug": "btc-updown-5m-1798240800",
+    "outcome": "Down",
+    "asset": "523430410089834079717029194399730140493266501551724626792513383496046084097",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x55c8174eb7351dde26086107bfa8554a7d5a3cc74f4428e9080b4752a535c78d",
+    "reason": "no matching position to sell"
   }
 ]
