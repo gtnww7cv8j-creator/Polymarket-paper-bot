@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 19:51:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 19:52:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $184.38 | **$19.38** | $0.01 | -$1.40 | $6.68 | 14 | 18 / 8 / 5 |
+| $184.38 | **$19.38** | $0.01 | -$1.40 | $6.68 | 14 | 18 / 9 / 5 |
 
 ## Open bets
 
@@ -29,6 +29,7 @@ _Updated Fri, 25 Dec 2026 19:51:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 19:52 | SETTLED | Spurs vs. Knicks | Knicks | $0.00 | -$7.05 | market resolved: lost (Polymarket US) |
 | 12-25 13:53 | BUY | 76ers vs. Lakers | Lakers | $0.18 |  | trader paid 0.49 · trader bet $1 vs usual $28 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.36 contracts avg 0.498 · fee $0.00 |
 | 12-25 13:49 | BUY | Spread: Timberwolves (-6.5) | Timberwolves | $0.14 |  | trader paid 0.440000224 · trader bet $1 vs usual $28 (0.0x) · Polymarket US asc-nba-okc-min-2026-12-25-pos-6pt5 · 0.31 contracts avg 0.45 · fee $0.00 |
 | 12-25 06:24 | BUY | 76ers vs. Lakers | Lakers | $2.66 |  | trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03 |
@@ -68,4 +69,3 @@ _Updated Fri, 25 Dec 2026 19:51:30 GMT · paper money only · Polymarket US pric
 | 12-25 00:45 | BUY | Spread: Texans (-4.5) | Eagles | $14.54 |  | trader paid 0.44 · trader bet $877 vs usual $238 (3.7x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 32.29 contracts avg 0.445 · fee $0.17 |
 | 12-25 00:33 | BUY | Spread: Seahawks (-3.5) | Seahawks | $0.19 |  | trader paid 0.4900000224 · trader bet $10 vs usual $249 (0.0x) · Polymarket US asc-nfl-lar-sea-2026-12-25-pos-3pt5 · 0.38 contracts avg 0.5 · fee $0.00 |
 | 12-25 00:33 | BUY | Nuggets vs. Warriors: O/U 235.5 | Under | $2.91 |  | trader paid 0.53 · trader bet $145 vs usual $249 (0.6x) · Polymarket US tsc-nba-den-gs-2026-12-25-235pt5 · 5.33 contracts avg 0.54 · fee $0.03 |
-| 12-25 00:31 | BUY | Nuggets vs. Warriors: O/U 235.5 | Under | $10.99 |  | trader paid 0.48 · trader bet $844 vs usual $384 (2.2x) · Polymarket US tsc-nba-den-gs-2026-12-25-235pt5 · 22.88 contracts avg 0.4749 over 2 price levels · fee $0.12 |
