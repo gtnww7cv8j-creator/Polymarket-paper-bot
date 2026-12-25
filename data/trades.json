@@ -6983,5 +6983,24 @@
     "pnl": null,
     "sourceTx": "0x551a24ddeef9861b9b41dfee12aef1ad486c652fd5ad9cf72871e12c9abcb79f",
     "reason": "settles 2026-12-27, more than 2 days out"
+  },
+  {
+    "id": "0x2083882eeb3af5dffbf5fb1ea3177f8af62e777d21e0675dc16afb00a66d63c3:706770430999975226830031201304584794422305405803022186391241327953655627776:BUY",
+    "time": 1798159705306,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: North Carolina (-4.5)",
+    "slug": "cfb-ill-ncar-2026-12-26-spread-home-4pt5",
+    "outcome": "North Carolina",
+    "asset": "706770430999975226830031201304584794422305405803022186391241327953655627776",
+    "price": 0.57,
+    "shares": 0.64,
+    "usd": 0.3648,
+    "pnl": null,
+    "sourceTx": "0x2083882eeb3af5dffbf5fb1ea3177f8af62e777d21e0675dc16afb00a66d63c3",
+    "fee": 0,
+    "reason": "trader paid 0.57 · trader bet $18 vs usual $244 (0.1x) · Polymarket US asc-cfb-ill-ncar-2026-12-26-pos-4pt5 · 0.64 contracts avg 0.57 · fee $0.00"
   }
 ]
