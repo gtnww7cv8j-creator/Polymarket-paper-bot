@@ -1980,24 +1980,6 @@
     "reason": "trader paid 0.5100001617 · trader bet $1 vs usual $165 (0.0x) · Polymarket US tsc-nfl-hou-phi-2026-12-24-total-34pt5 · 0.05 contracts avg 0.515 · fee $0.00"
   },
   {
-    "id": "0x6c0acb2fa5676e3a6b81cac4c63eaed5f607b83f72f5b949aebb432b1c0968fd:689001234651586257871567132792853754134470044645597656811384255357640507393:BUY",
-    "time": 1798161870635,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cloudflare warning revealed as an RSA weakness by March 31?",
-    "slug": "cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31",
-    "outcome": "No",
-    "asset": "689001234651586257871567132792853754134470044645597656811384255357640507393",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c0acb2fa5676e3a6b81cac4c63eaed5f607b83f72f5b949aebb432b1c0968fd",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x2af8148f94344f1a15f62c9b78651878b7e5504ebc4a76511c2deadc98537cd1:1187271249428618963387596010826266540839090733481436217940940614366119592704:BUY",
     "time": 1798161930211,
     "status": "SKIPPED",
@@ -7429,5 +7411,23 @@
     "usd": 65.4,
     "pnl": 35.805,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x6ba3003736e9e2883ea4a48c4ffb967ad34b3424ae5a01a1b5415065dae5bcb2:766945527698103770923201841669204577757628518078486680727180873186588753921:BUY",
+    "time": 1798172639814,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Bears (-6.5)",
+    "slug": "nfl-gb-chi-2026-12-25-spread-home-6pt5",
+    "outcome": "Packers",
+    "asset": "766945527698103770923201841669204577757628518078486680727180873186588753921",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6ba3003736e9e2883ea4a48c4ffb967ad34b3424ae5a01a1b5415065dae5bcb2",
+    "reason": "slippage: average fill 0.61 vs trader's 0.59 (3.4% higher, max 3%)"
   }
 ]
