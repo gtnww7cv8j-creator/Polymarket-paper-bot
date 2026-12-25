@@ -1,21 +1,30 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 00:30:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 00:31:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.54 | **-$16.46** | $127.40 | -$17.78 | $4.68 | 1 | 16 / 6 / 3 |
+| $148.16 | **-$16.84** | $92.62 | -$17.78 | $5.06 | 3 | 16 / 6 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $19.75 | HomeRunHazard |
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
+| Nuggets vs. Warriors | Warriors | $14.84 | $14.65 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 00:30 | BUY | Nuggets vs. Warriors: O/U 235.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-den-gs-2026-12-25-235pt5/book -> rate limited |
+| 12-25 00:30 | BUY | Nuggets vs. Warriors: O/U 237.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-den-gs-2026-12-25-237pt5/book -> rate limited |
+| 12-25 00:30 | BUY | Spread: Nuggets (-4.5) | Warriors | $5.04 |  | trader paid 0.5300000002 · trader bet $244 vs usual $242 (1.0x) · Polymarket US asc-nba-den-gs-2026-12-25-neg-4pt5 · 9.24 contracts avg 0.54 · fee $0.05 |
+| 12-25 00:30 | BUY | Spread: Nuggets (-4.5) | Warriors | $0.05 |  | trader paid 0.53 · trader bet $3 vs usual $242 (0.0x) · Polymarket US asc-nba-den-gs-2026-12-25-neg-4pt5 · 0.09 contracts avg 0.54 · fee $0.00 |
+| 12-25 00:30 | BUY | Nuggets vs. Warriors: O/U 237.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-den-gs-2026-12-25-237pt5/book -> rate limited |
+| 12-25 00:30 | BUY | Nuggets vs. Warriors | Warriors | $14.84 |  | trader paid 0.39 · trader bet $1897 vs usual $242 (7.8x) · Polymarket US aec-nba-den-gs-2026-12-25-v2 · 38.55 contracts avg 0.38 · fee $0.19 |
+| 12-25 00:30 | BUY | Spread: Nuggets (-4.5) | Warriors | $14.85 |  | trader paid 0.5300000001 · trader bet $2265 vs usual $242 (9.3x) · Polymarket US asc-nba-den-gs-2026-12-25-neg-4pt5 · 27.24 contracts avg 0.54 · fee $0.14 |
 | 12-25 00:29 | BUY | Texans vs. Eagles: O/U 36.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nfl-hou-phi-2026-12-24-total-36pt5/book -> rate limited |
 | 12-24 23:14 | SETTLED | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $0.00 | -$49.44 | market resolved: lost (Polymarket US) |
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $9.85 |  | trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05 |
@@ -49,10 +58,3 @@ _Updated Fri, 25 Dec 2026 00:30:05 GMT · paper money only · Polymarket US pric
 | 12-24 05:08 | BUY | Mavericks vs. Kings | Mavericks | $18.31 |  | trader paid 0.69 · trader bet $5476 vs usual $15 (358.3x) · Polymarket US aec-nba-dal-sac-2026-12-23 · 26.36 contracts avg 0.69 · fee $0.12 |
 | 12-24 04:58 | BUY | Warriors vs. Clippers | Clippers | $7.15 |  | trader paid 0.54 · trader bet $14 vs usual $9 (1.4x) · Polymarket US aec-nba-gs-lac-2026-12-23 · 12.87 contracts avg 0.55 · fee $0.07 |
 | 12-24 04:17 | SETTLED | Stanford vs. Oregon State: O/U 65.5 | Over | $37.03 | $17.95 | market resolved: won (Polymarket US) |
-| 12-24 03:44 | SETTLED | Spread: Bucks (-4.5) | Timberwolves | $21.19 | $0.63 | market resolved: won (Polymarket US) |
-| 12-24 03:43 | SETTLED | Raptors vs. Grizzlies: O/U 217.5 | Under | $0.00 | -$8.12 | market resolved: lost (Polymarket US) |
-| 12-24 03:32 | SETTLED | Thunder vs. Pelicans | Thunder | $72.07 | $32.06 | market resolved: won (Polymarket US) |
-| 12-24 03:29 | SETTLED | Trail Blazers vs. Celtics: O/U 196.5 | Under | $0.00 | -$41.93 | market resolved: lost (Polymarket US) |
-| 12-24 03:13 | SETTLED | Spurs vs. Nets | Spurs | $22.08 | $1.52 | market resolved: won (Polymarket US) |
-| 12-24 03:12 | SETTLED | Jazz vs. Knicks | Knicks | $0.00 | -$9.72 | market resolved: lost (Polymarket US) |
-| 12-24 03:06 | SETTLED | Spread: Knicks (-8.5) | Jazz | $26.54 | $12.33 | market resolved: won (Polymarket US) |
