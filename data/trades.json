@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xd9c33009b45b598a6c144074fe9e32d4808b2c8807a52a51dad308f3a4f6caa7:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
-    "time": 1798152941687,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-    "slug": "boxing-jake-paul-vs-cedric-doumbe",
-    "outcome": "Doumbé",
-    "asset": "778850642613670749811392627140203573099833331751499501491304721096778973185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd9c33009b45b598a6c144074fe9e32d4808b2c8807a52a51dad308f3a4f6caa7",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0x2b1cc01fe5a98f383b9e76a4c15b27bea57f74bd49df24c2327f30badd06ec72:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
     "time": 1798152941692,
     "status": "SKIPPED",
@@ -6945,5 +6927,23 @@
     "pnl": null,
     "sourceTx": "0x53a4c75cdcfdb012a783bc259ea671cd14e1f40f0a5df565f10b15f25678d378",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x23af9ab554c727982b98e8ad6a5b5f3a97f08ef21260864508b4415252a9f82b:34166537544584980835945387048987899679455576969076155852420765507546755821151:BUY",
+    "time": 1798159318399,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jordan Bardella be on the ballot for the 2027 French presidential election?",
+    "slug": "will-jordan-bardella-be-on-the-ballot-for-the-2027-french-presidential-election",
+    "outcome": "No",
+    "asset": "34166537544584980835945387048987899679455576969076155852420765507546755821151",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23af9ab554c727982b98e8ad6a5b5f3a97f08ef21260864508b4415252a9f82b",
+    "reason": "settles 2027-04-18, more than 2 days out"
   }
 ]
