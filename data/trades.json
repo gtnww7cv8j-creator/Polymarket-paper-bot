@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0xe3901e77571f06b96327652391592131cb32c65e53e02b4a6aef768758ea8a3e:751903653020601848672306537027253887837054301015960607063540178622426906624:SELL",
-    "time": 1798188032508,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 25, 3:40AM-3:45AM ET",
-    "slug": "btc-updown-5m-1798188000",
-    "outcome": "Up",
-    "asset": "751903653020601848672306537027253887837054301015960607063540178622426906624",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe3901e77571f06b96327652391592131cb32c65e53e02b4a6aef768758ea8a3e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x53af3f156cbb39933d4d22c0ce4ea4c4c17a50a9c48db855c6a81b0b9f276e4b:1162178098671537550686746100502971973051378987443951826517185055500647008769:BUY",
     "time": 1798188120513,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x78fe9ab1b966ee4d5b9156e1c08f96b468fd42aa227f7c48a0ac65b6274cdbd3",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x01d80614fe02370ac97e6ecbf01e06ff7dae40dfa1e68f207fae003b05b521c2:26497247388430434459380797381180136279398273094736648394937684814876670156313:BUY",
+    "time": 1798191301721,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Russia enter Mykhailivka by December 31?",
+    "slug": "will-russia-enter-mykhailivka-by-december-31",
+    "outcome": "Yes",
+    "asset": "26497247388430434459380797381180136279398273094736648394937684814876670156313",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x01d80614fe02370ac97e6ecbf01e06ff7dae40dfa1e68f207fae003b05b521c2",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
