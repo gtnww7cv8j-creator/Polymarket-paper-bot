@@ -1323,24 +1323,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xc2cae4a3549c151f3d16098f452969d05392c2adf1e9d7eb8f231902a9018a66:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
-    "time": 1798158469549,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Oregon State (-1.5)",
-    "slug": "cfb-stan-oregst-2026-12-23-spread-home-1pt5",
-    "outcome": "Oregon State",
-    "asset": "703249751145620577270229731946667511090484553817756051735448236371757498368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc2cae4a3549c151f3d16098f452969d05392c2adf1e9d7eb8f231902a9018a66",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x2a17d5d4282a0db0137446d6e4ccd749247f4d3a1ac985c1becae453b865fdb0:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
     "time": 1798158469552,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0x7cacd3e1d7bb18f467f1456c81532e4ac822ee8fbafc55c6a46db244f398caa5",
     "reason": "not enough cash ($0.41) for $12.31"
+  },
+  {
+    "id": "0xf5636c2078d9b0e21a16423f7ce8626e59d6ecf991fc6362c195c8997c185624:98460806506766299678318915982052233379383870854572459031831022049315057025976:BUY",
+    "time": 1798162794999,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
+    "outcome": "No",
+    "asset": "98460806506766299678318915982052233379383870854572459031831022049315057025976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5636c2078d9b0e21a16423f7ce8626e59d6ecf991fc6362c195c8997c185624",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
