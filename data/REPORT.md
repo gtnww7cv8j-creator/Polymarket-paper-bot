@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 20:38:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 20:39:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.87 | **$9.87** | $26.69 | $24.44 | $7.20 | 14 | 19 / 9 / 5 |
+| $175.24 | **$10.24** | $26.69 | $24.44 | $7.20 | 14 | 19 / 9 / 5 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Fri, 25 Dec 2026 20:38:56 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Lakers (-4.5) | 76ers | $21.69 | $23.66 | HomeRunHazard |
 | 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $20.88 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.73 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.09 | HomeRunHazard |
 | Packers vs. Bears | Packers | $18.55 | $7.57 | sinasinner |
 | Thunder vs. Timberwolves | Thunder | $18.01 | $17.84 | HomeRunHazard |
 | Bills vs. Broncos: O/U 52.5 | Under | $16.20 | $14.94 | HomeRunHazard |
