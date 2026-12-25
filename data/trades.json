@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0x418d3772c072e14978e65f062abf48874e4a751ece9168ce7a648255ecc27398:1268726794014980032695506854062920486718340888759757642745585945133761693184:BUY",
-    "time": 1798195591261,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Istanbul be 9°C on December 26?",
-    "slug": "highest-temperature-in-istanbul-on-december-26-2026-9c",
-    "outcome": "Yes",
-    "asset": "1268726794014980032695506854062920486718340888759757642745585945133761693184",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x418d3772c072e14978e65f062abf48874e4a751ece9168ce7a648255ecc27398",
-    "reason": "not enough cash ($0.33) for $1.6"
-  },
-  {
     "id": "0x4ec72cbec6e30693001df68271cab3b777695194b8f5613639841d43e33eb00f:474875077237051629088452152202024696518515592217688691446269998785942781953:SELL",
     "time": 1798195592385,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0xc225f5c19bc64583a4c5c251f2fead7f021113105968c96a12a71ef404d5d68d",
     "reason": "settles 2027-01-21, more than 2 days out"
+  },
+  {
+    "id": "0xf5a376efa3f442a4cbccaf89a6d5fba11204d8aaefb253791f3106b0aa1e092a:2218200058451425797420751740423937753586062660731875865052433825867698813441:BUY",
+    "time": 1798199110764,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $145M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-58",
+    "outcome": "No",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698813441",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5a376efa3f442a4cbccaf89a6d5fba11204d8aaefb253791f3106b0aa1e092a",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
