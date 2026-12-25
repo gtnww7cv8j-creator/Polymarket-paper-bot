@@ -1980,24 +1980,6 @@
     "reason": "trader paid 0.5100001617 · trader bet $1 vs usual $165 (0.0x) · Polymarket US tsc-nfl-hou-phi-2026-12-24-total-34pt5 · 0.05 contracts avg 0.515 · fee $0.00"
   },
   {
-    "id": "0xf118b02632162999f787b8e7e9d0acb3e674f6f438a1a2112f9b0f7d52dbea3c:1350181286190391627027045518385124410596711503560655588791103658547195413248:BUY",
-    "time": 1798161669813,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 40-45%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-40-45",
-    "outcome": "Yes",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195413248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf118b02632162999f787b8e7e9d0acb3e674f6f438a1a2112f9b0f7d52dbea3c",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xb01c2216c43064fbd5b7168ee6839cccd36d9b242754ce319c7d19101daf794d:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
     "time": 1798161669819,
     "status": "SKIPPED",
@@ -7395,5 +7377,23 @@
     "pnl": null,
     "sourceTx": "0xd0a1c71e2a9beafb1685fa7804245f955f065ccc91e0e135d264abdafc68293c",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7281796d94e415c13aadd2ab9aa3d170c28907ab6c3badae12ca2780a238da49:84020452545640285227454031257494961136297228725779571255915439253670406953350:BUY",
+    "time": 1798172290509,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Invite\" be nominated for Best Picture at the 99th Academy Awards?",
+    "slug": "will-the-invite-be-nominated-for-best-picture-at-the-99th-academy-awards",
+    "outcome": "No",
+    "asset": "84020452545640285227454031257494961136297228725779571255915439253670406953350",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7281796d94e415c13aadd2ab9aa3d170c28907ab6c3badae12ca2780a238da49",
+    "reason": "settles 2027-01-21, more than 2 days out"
   }
 ]
