@@ -1323,24 +1323,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xbff3f1b0817876494088bfb70c4fcb753e4e47ee471bff602bc5a306eb3f4c3e:56219930425552431339256448169089335030694396844249192899650422076439867349859:BUY",
-    "time": 1798157211206,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Claude Opus model (5.6+) debut in the top 10 of the Text Arena leaderboard by June 30, 2027?",
-    "slug": "will-the-next-claude-opus-model-5pt6-debut-in-the-top-10-of-the-text-arena-leaderboard-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "56219930425552431339256448169089335030694396844249192899650422076439867349859",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbff3f1b0817876494088bfb70c4fcb753e4e47ee471bff602bc5a306eb3f4c3e",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x85200f0a97c40d6ebe7149d60ad32d023cd9c2623ed9cee2e0d7be815b0684c0:91188202353636773879228418436345771037163125717422343595582942650862945154463:BUY",
     "time": 1798157211211,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0xce73a0b7abb233504c57b6747cdbbccffb85e48d6b4d26597da94c769e797a90",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xbf0a8b5315fd4982d1420ba06e99cae0accb4c504418168774a3c03155a38b07:63923479018910143666524991948221005207274356894567994644756303092253049161587:BUY",
+    "time": 1798161570176,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Claude Sonnet model (5.6+) debut at a score of at least 1490 by June 30, 2027?",
+    "slug": "will-the-next-claude-sonnet-model-5pt6-debut-at-a-score-of-at-least-1490-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "63923479018910143666524991948221005207274356894567994644756303092253049161587",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf0a8b5315fd4982d1420ba06e99cae0accb4c504418168774a3c03155a38b07",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
