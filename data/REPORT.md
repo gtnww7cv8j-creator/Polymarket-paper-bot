@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 01:10:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 01:11:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.36 | **-$21.64** | $0.44 | -$17.78 | $6.01 | 13 | 16 / 6 / 5 |
+| $143.53 | **-$21.47** | $0.41 | -$17.78 | $6.01 | 14 | 16 / 6 / 5 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Fri, 25 Dec 2026 01:10:12 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Texans (-4.5) | Eagles | $29.59 | $28.76 | HomeRunHazard |
 | Spread: Lakers (-4.5) | 76ers | $21.69 | $20.94 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.19 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.36 | HomeRunHazard |
 | Texans vs. Eagles | Eagles | $19.82 | $21.33 | surfandturf |
 | Nuggets vs. Warriors | Warriors | $14.84 | $13.54 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $13.93 | HomeRunHazard |
@@ -23,11 +23,13 @@ _Updated Fri, 25 Dec 2026 01:10:12 GMT · paper money only · Polymarket US pric
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
 | Spread: UNLV (-4.5) | UNLV | $0.18 | $0.18 | sinasinner |
 | Thunder vs. Timberwolves | Thunder | $0.03 | $0.03 | HomeRunHazard |
+| Texans vs. Eagles: O/U 34.5 | Over | $0.03 | $0.03 | surfandturf |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 01:10 | BUY | Texans vs. Eagles: O/U 34.5 | Over | $0.03 |  | trader paid 0.5100001617 · trader bet $1 vs usual $165 (0.0x) · Polymarket US tsc-nfl-hou-phi-2026-12-24-total-34pt5 · 0.05 contracts avg 0.515 · fee $0.00 |
 | 12-25 01:09 | BUY | Spread: UNLV (-4.5) | UNLV | $0.18 |  | trader paid 0.3100000704 · trader bet $1 vs usual $25 (0.0x) · Polymarket US asc-cfb-sdst-unlv-2026-12-24-pos-4pt5 · 0.6 contracts avg 0.3 · fee $0.00 |
 | 12-25 01:07 | BUY | 76ers vs. Lakers: O/U 222.5 | Under | $1.55 |  | trader paid 0.5300000006 · trader bet $26 vs usual $82 (0.3x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 2.85 contracts avg 0.54 · fee $0.01 |
 | 12-25 01:07 | BUY | 76ers vs. Lakers: O/U 222.5 | Under | $3.21 |  | trader paid 0.53 · trader bet $53 vs usual $82 (0.6x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 5.88 contracts avg 0.54 · fee $0.03 |
@@ -67,4 +69,3 @@ _Updated Fri, 25 Dec 2026 01:10:12 GMT · paper money only · Polymarket US pric
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $0.00 |  | Polymarket US /markets/aec-boxing-jakpau-ceddou-2026-12-25/book -> rate limited |
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $19.78 |  | trader paid 0.75 · trader bet $304 vs usual $15 (19.9x) · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 25.9 contracts avg 0.76 · fee $0.10 |
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $19.80 |  | trader paid 0.75 · trader bet $1595 vs usual $15 (104.3x) · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 25.92 contracts avg 0.76 · fee $0.10 |
-| 12-24 21:30 | SETTLED | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $8.63 | $0.70 | market resolved: won (Polymarket US) |
