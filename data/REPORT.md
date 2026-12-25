@@ -1,29 +1,29 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 22:14:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 22:15:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $150.29 | **-$14.71** | $1.54 | -$17.99 | $7.68 | 14 | 20 / 10 / 5 |
+| $146.88 | **-$18.12** | $1.54 | -$17.99 | $7.68 | 14 | 20 / 10 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Lakers (-4.5) | 76ers | $21.69 | $22.87 | HomeRunHazard |
-| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $21.44 | HomeRunHazard |
+| Spread: Lakers (-4.5) | 76ers | $21.69 | $19.67 | HomeRunHazard |
+| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $19.98 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.46 | HomeRunHazard |
-| Thunder vs. Timberwolves | Thunder | $18.01 | $17.94 | HomeRunHazard |
-| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $20.56 | HomeRunHazard |
+| Thunder vs. Timberwolves | Thunder | $18.01 | $18.17 | HomeRunHazard |
+| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $21.20 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $14.34 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $14.32 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
-| 76ers vs. Lakers | Lakers | $3.38 | $3.78 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
+| 76ers vs. Lakers | Lakers | $3.38 | $4.13 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.20 | HomeRunHazard |
 | Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.13 | HomeRunHazard |
-| Spread: Bills (-5.5) | Bills | $0.14 | $0.14 | HomeRunHazard |
+| Spread: Bills (-5.5) | Bills | $0.14 | $0.15 | HomeRunHazard |
 
 ## Latest trades
 
