@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0xc047841c574854d6568eb518c281e36bd260e0de1036ca0e154f9a6fd108454a:496853751102626345024286763574468003022862521963039680864608885879401873408:BUY",
-    "time": 1798175627007,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Buccaneers vs. Falcons: O/U 40.5",
-    "slug": "nfl-tb-atl-2026-12-27-total-40pt5",
-    "outcome": "Over",
-    "asset": "496853751102626345024286763574468003022862521963039680864608885879401873408",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc047841c574854d6568eb518c281e36bd260e0de1036ca0e154f9a6fd108454a",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x20636f6f77388d103f559ae05eb52c6e69146dcd203317edde94d01ae75102cc:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
     "time": 1798175627012,
     "status": "SKIPPED",
@@ -7560,5 +7542,23 @@
     "pnl": null,
     "sourceTx": "0xb3891a214d68c691f2eb1a52453a30bb10618185d8ea9ce10c2a2718cf60310e",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x56bcefc740051ef622e917089a087e9a9fd2dea0e7987cfd6a1d2f36be7e8076:753653692954528636455479947644901155225746462730887618516471959582062673921:BUY",
+    "time": 1798177925324,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spurs vs. Knicks: O/U 213.5",
+    "slug": "nba-sas-nyk-2026-12-25-total-213pt5",
+    "outcome": "Under",
+    "asset": "753653692954528636455479947644901155225746462730887618516471959582062673921",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x56bcefc740051ef622e917089a087e9a9fd2dea0e7987cfd6a1d2f36be7e8076",
+    "reason": "overlaps a bet we hold: Spurs vs. Knicks: O/U 212.5 (Under)"
   }
 ]
