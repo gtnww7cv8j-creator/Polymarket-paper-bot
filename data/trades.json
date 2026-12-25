@@ -7378,5 +7378,22 @@
     "pnl": null,
     "sourceTx": "0x27220df2c33f2272377af4efed8c094b32d255a68f9893ed364d1fb767609b46",
     "reason": "not enough cash ($0.41) for $8.89"
+  },
+  {
+    "id": "redeem:555277407100522037075171476260042132186693565975717194599280868578243379200",
+    "time": 1798169703794,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
+    "traderName": "sinasinner",
+    "title": "Spread: UNLV (-4.5)",
+    "slug": "cfb-sdst-unlv-2026-12-24-spread-home-4pt5",
+    "outcome": "UNLV",
+    "asset": "555277407100522037075171476260042132186693565975717194599280868578243379200",
+    "price": 1,
+    "shares": 0.6,
+    "usd": 0.6,
+    "pnl": 0.42,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
