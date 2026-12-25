@@ -1867,24 +1867,6 @@
     "reason": "Polymarket US /markets/tsc-nba-okc-min-2026-12-25-221pt5/book -> rate limited"
   },
   {
-    "id": "0x1a808ab81bf2d194cb74b730fbb6a2fccdafd217791c459be4cc51b714e9d3c4:462153623430293169328312075731256553877497045281278954385474890766768668673:BUY",
-    "time": 1798160784909,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "76ers vs. Lakers: O/U 222.5",
-    "slug": "nba-phi-lal-2026-12-25-total-222pt5",
-    "outcome": "Under",
-    "asset": "462153623430293169328312075731256553877497045281278954385474890766768668673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1a808ab81bf2d194cb74b730fbb6a2fccdafd217791c459be4cc51b714e9d3c4",
-    "reason": "slippage: average fill 0.5 vs trader's 0.480000156 (4.2% higher, max 3%)"
-  },
-  {
     "id": "0x5f8c66ffa2054925d903b069bda0eb890312cb1046bbd4d0bd6fd4b2241c1d1c:689125771526328627548649469755673275120847475404479303350498300548872142849:BUY",
     "time": 1798160784922,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0x172c1b926ee4540ca6ab0a467e662327f8807b4dcdfc3c953c50a9b74ed648e9",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x3e734999c56d693a8b908e4f3f8e065e1961088e8bf8ec3ffae0c5ca64886e33:1162178098671537550686746100502971973051378987443951826517185055500647008512:BUY",
+    "time": 1798167921110,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Cape Town be 35°C on December 25?",
+    "slug": "highest-temperature-in-cape-town-on-december-25-2026-35c",
+    "outcome": "Yes",
+    "asset": "1162178098671537550686746100502971973051378987443951826517185055500647008512",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3e734999c56d693a8b908e4f3f8e065e1961088e8bf8ec3ffae0c5ca64886e33",
+    "reason": "not enough cash ($0.41) for $2.9"
   }
 ]
