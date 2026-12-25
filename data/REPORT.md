@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 01:04:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 01:05:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.43 | **-$21.57** | $12.42 | -$17.78 | $5.88 | 10 | 16 / 6 / 5 |
+| $143.22 | **-$21.78** | $12.42 | -$17.78 | $5.88 | 10 | 16 / 6 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Texans (-4.5) | Eagles | $29.59 | $28.76 | HomeRunHazard |
-| Spread: Lakers (-4.5) | 76ers | $21.69 | $21.08 | HomeRunHazard |
+| Spread: Lakers (-4.5) | 76ers | $21.69 | $20.87 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.00 | HomeRunHazard |
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
 | Nuggets vs. Warriors | Warriors | $14.84 | $13.72 | HomeRunHazard |
