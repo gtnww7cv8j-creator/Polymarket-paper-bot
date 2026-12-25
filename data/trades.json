@@ -7653,5 +7653,22 @@
     "pnl": null,
     "sourceTx": "0x4e1d6bd1955ed3dc82ece356c8eedad557f4e8a7eec7d939209fbb751319335a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:896636736628237683756940406547364648663936540331816700581868772413419814913",
+    "time": 1798228499243,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spurs vs. Knicks: O/U 212.5",
+    "slug": "nba-sas-nyk-2026-12-25-total-212pt5",
+    "outcome": "Under",
+    "asset": "896636736628237683756940406547364648663936540331816700581868772413419814913",
+    "price": 1,
+    "shares": 63.31,
+    "usd": 63.31,
+    "pnl": 32.8883,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
