@@ -7598,5 +7598,24 @@
     "pnl": null,
     "sourceTx": "0x0964026ae071dad7c185870fce7327e1979fac6cd74c245291ca592be3f839fa",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x53ff28ddd93cda548b5927d084f6df45b980bc6844466cce6d372f64d121da3b:572834797900149252984198572717944025609314654782627684508650300102770950144:BUY",
+    "time": 1798206585723,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Timberwolves (-6.5)",
+    "slug": "nba-okc-min-2026-12-25-spread-home-6pt5",
+    "outcome": "Timberwolves",
+    "asset": "572834797900149252984198572717944025609314654782627684508650300102770950144",
+    "price": 0.45,
+    "shares": 0.31,
+    "usd": 0.1395,
+    "pnl": null,
+    "sourceTx": "0x53ff28ddd93cda548b5927d084f6df45b980bc6844466cce6d372f64d121da3b",
+    "fee": 0,
+    "reason": "trader paid 0.440000224 · trader bet $1 vs usual $28 (0.0x) · Polymarket US asc-nba-okc-min-2026-12-25-pos-6pt5 · 0.31 contracts avg 0.45 · fee $0.00"
   }
 ]
