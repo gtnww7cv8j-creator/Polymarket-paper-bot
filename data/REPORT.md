@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 00:29:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 00:30:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.54 | **-$16.46** | $127.40 | -$17.78 | $4.68 | 1 | 16 / 6 / 2 |
+| $148.54 | **-$16.46** | $127.40 | -$17.78 | $4.68 | 1 | 16 / 6 / 3 |
 
 ## Open bets
 
@@ -16,6 +16,7 @@ _Updated Fri, 25 Dec 2026 00:29:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 00:29 | BUY | Texans vs. Eagles: O/U 36.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nfl-hou-phi-2026-12-24-total-36pt5/book -> rate limited |
 | 12-24 23:14 | SETTLED | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $0.00 | -$49.44 | market resolved: lost (Polymarket US) |
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $9.85 |  | trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05 |
 | 12-24 22:12 | BUY | Boxing: Jake Paul vs. Cédric Doumbé | Paul | $0.00 |  | Polymarket US /markets/aec-boxing-jakpau-ceddou-2026-12-25/book -> rate limited |
@@ -55,4 +56,3 @@ _Updated Fri, 25 Dec 2026 00:29:03 GMT · paper money only · Polymarket US pric
 | 12-24 03:13 | SETTLED | Spurs vs. Nets | Spurs | $22.08 | $1.52 | market resolved: won (Polymarket US) |
 | 12-24 03:12 | SETTLED | Jazz vs. Knicks | Knicks | $0.00 | -$9.72 | market resolved: lost (Polymarket US) |
 | 12-24 03:06 | SETTLED | Spread: Knicks (-8.5) | Jazz | $26.54 | $12.33 | market resolved: won (Polymarket US) |
-| 12-24 02:42 | BUY | Trail Blazers vs. Celtics: O/U 196.5 | Under | $20.96 |  | trader paid 0.8899999993 · trader bet $79 vs usual $17 (4.5x) · Polymarket US tsc-nba-por-bos-2026-12-23-196pt5 · 23.25 contracts avg 0.9 · fee $0.04 |
