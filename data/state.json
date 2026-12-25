@@ -5302,7 +5302,7 @@
       "cost": 21.6858,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160476287,
-      "lastPrice": 0.6095,
+      "lastPrice": 0.615,
       "game": "nba-phi-lal-2026-12-25",
       "crypto": false,
       "question": "nba-phi-lal-2026-12-25:spreads",
@@ -5401,6 +5401,6 @@
       "fees": 0.16
     }
   },
-  "updatedAt": 1798176498684,
+  "updatedAt": 1798176555756,
   "startedAt": 1798025360029
 }
