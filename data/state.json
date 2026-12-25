@@ -5413,7 +5413,7 @@
       "cost": 18.5485,
       "copiedFrom": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
       "openedAt": 1798229662531,
-      "lastPrice": 0.2115,
+      "lastPrice": 0.206,
       "game": "nfl-gb-chi-2026-12-25",
       "crypto": false,
       "question": "nfl-gb-chi-2026-12-25:moneyline",
@@ -5422,6 +5422,6 @@
       "fees": 0.29
     }
   },
-  "updatedAt": 1798230050606,
+  "updatedAt": 1798230118456,
   "startedAt": 1798025360029
 }
