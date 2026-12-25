@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0xe7cc56f7ce658eede2918494e1d51fbf387d75747712301b041a3431f3272111:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
-    "time": 1798152578888,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-    "slug": "boxing-jake-paul-vs-cedric-doumbe",
-    "outcome": "Doumbé",
-    "asset": "778850642613670749811392627140203573099833331751499501491304721096778973185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe7cc56f7ce658eede2918494e1d51fbf387d75747712301b041a3431f3272111",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xebcd059e0713b6035b2adec30b422e10a280df8131a57ba6626e2f2f9c6137f6:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
     "time": 1798152578894,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0x9f3fbeb7600189757d2ad4cab3e5360c52ea44a10b96b6a73a246f3166b218d2",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x92c143834d49af57436d6abffe0e7281b269a44ed95f2e974e2a3e3eb760d6ad:1286474509310594914551934069588122668181796270146336335507374736850219434496:BUY",
+    "time": 1798156793836,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Werwulf\" Opening Weekend Box Office be between 16m and 20m?",
+    "slug": "will-werwulf-opening-weekend-box-office-be-between-16m-and-20m",
+    "outcome": "Yes",
+    "asset": "1286474509310594914551934069588122668181796270146336335507374736850219434496",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92c143834d49af57436d6abffe0e7281b269a44ed95f2e974e2a3e3eb760d6ad",
+    "reason": "settles 2026-12-27, more than 2 days out"
   }
 ]
