@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0xe4a4cbb5ac38e780d9478fe21ce5ecbbaf39eb3900736718af9b1c4740ffab20:702183397384571477029224107260804496664168894487392802946711681323478548481:SELL",
-    "time": 1798186803474,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 25, 3:15AM-3:20AM ET",
-    "slug": "btc-updown-5m-1798186500",
-    "outcome": "Down",
-    "asset": "702183397384571477029224107260804496664168894487392802946711681323478548481",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4a4cbb5ac38e780d9478fe21ce5ecbbaf39eb3900736718af9b1c4740ffab20",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xdb4034c92ca56f54b0e4148a5b303838d0b5ee10579f5136084c45d53fdd0e7b:702183397384571477029224107260804496664168894487392802946711681323478548481:SELL",
     "time": 1798186803478,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x0e4318e28bebe8692c1d2f339da85905e9bc0b3f09e043ae9cba8d1342343197",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xa275a575f8b64f33b5648b342af56ae9daf80695b557107eaca5631cb7aba347:51565672026345247320294672656540731975531459479218022424391788544045180767300:BUY",
+    "time": 1798190010644,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kash Patel leave the Trump administration before 2028?",
+    "slug": "will-kash-patel-leave-the-trump-administration-before-2028",
+    "outcome": "No",
+    "asset": "51565672026345247320294672656540731975531459479218022424391788544045180767300",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa275a575f8b64f33b5648b342af56ae9daf80695b557107eaca5631cb7aba347",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
