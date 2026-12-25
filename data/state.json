@@ -5214,7 +5214,7 @@
       "cost": 14.839,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798158618373,
-      "lastPrice": 0.3671,
+      "lastPrice": 0.3681,
       "game": "nba-den-gsw-2026-12-25",
       "crypto": false,
       "question": "nba-den-gsw-2026-12-25:moneyline",
@@ -5439,6 +5439,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798220715753,
+  "updatedAt": 1798220756811,
   "startedAt": 1798025360029
 }
