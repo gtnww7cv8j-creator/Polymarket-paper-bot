@@ -1942,24 +1942,6 @@
     "reason": "trader paid 0.5300000006 · trader bet $26 vs usual $82 (0.3x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 2.85 contracts avg 0.54 · fee $0.01"
   },
   {
-    "id": "0xa39ee7d18a9fea24f7021720c0698b3e005d58e2a9b8d738aaa86f091abff22b:471543791360376349373022498058993816919835425943268658537705630821129388032:BUY",
-    "time": 1798160977152,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Texans (-6.5)",
-    "slug": "nfl-hou-phi-2026-12-25-spread-away-6pt5",
-    "outcome": "Texans",
-    "asset": "471543791360376349373022498058993816919835425943268658537705630821129388032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa39ee7d18a9fea24f7021720c0698b3e005d58e2a9b8d738aaa86f091abff22b",
-    "reason": "overlaps a bet we hold: Spread: Texans (-4.5) (Eagles)"
-  },
-  {
     "id": "0x372382c8ece41932a88b368d9054e393516251d3acdbdfb4ccfa594977fae8a3:471543791360376349373022498058993816919835425943268658537705630821129388032:BUY",
     "time": 1798160977157,
     "status": "SKIPPED",
@@ -7395,5 +7377,23 @@
     "pnl": null,
     "sourceTx": "0xe8c75f05abc0384097730528208d5819392d0de74b122638c730d7f581a95692",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd0b4bbf98ed9f5ed14c974051aa9b2f4bc1d83368e401e082bacc48395527956:869901123897185089957456079616214615326763178951161637549309569820119793664:BUY",
+    "time": 1798171660855,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Kaleido Gaming vs Morningstar (BO3) - VOID Masters Group A",
+    "slug": "cs2-kg-mornin-2026-12-25",
+    "outcome": "Kaleido Gaming",
+    "asset": "869901123897185089957456079616214615326763178951161637549309569820119793664",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd0b4bbf98ed9f5ed14c974051aa9b2f4bc1d83368e401e082bacc48395527956",
+    "reason": "not enough cash ($1.01) for $8.32"
   }
 ]
