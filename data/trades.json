@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0x742636cbf8d2c68d3d46b1434033fe114cb2884219e8cff9895355de7c987c31:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
-    "time": 1798152579011,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-    "slug": "boxing-jake-paul-vs-cedric-doumbe",
-    "outcome": "Doumbé",
-    "asset": "778850642613670749811392627140203573099833331751499501491304721096778973185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x742636cbf8d2c68d3d46b1434033fe114cb2884219e8cff9895355de7c987c31",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x33de070a3c34c9c55a53ed2be0d62483fd1bc0d1aaad0cf62059c6257d0477f9:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
     "time": 1798152579017,
     "status": "SKIPPED",
@@ -6721,5 +6703,23 @@
     "pnl": null,
     "sourceTx": "0x843e342375dabc7300ad5b3a3c59c503603e6bf652b8e4ef627b52609cd0fc30",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xb37edf5efd089efb89c49c128b5f9b756f46fdf9062be8b283f960de77005319:39151630359758158771259377340938128482300804394191692685363363632091865533103:BUY",
+    "time": 1798157277315,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic have a #1 AI model by December 31, 2026?",
+    "slug": "will-anthropic-have-a-1-ai-model-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "39151630359758158771259377340938128482300804394191692685363363632091865533103",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb37edf5efd089efb89c49c128b5f9b756f46fdf9062be8b283f960de77005319",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
