@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0x31a0539bceae3398bcb51e7a793a17e0140d6d87b794fa0bbbf989c632c34b91:1350181286190391627027045518385124410596711503560655588791103658547195412992:BUY",
-    "time": 1798201241866,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-35-40",
-    "outcome": "Yes",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195412992",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x31a0539bceae3398bcb51e7a793a17e0140d6d87b794fa0bbbf989c632c34b91",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0x6ff4394e05757335d61c3b6103436fd31403b2e4b2a1f44127ad1dad9714d538:655099429900051271381957006114735414946512034387361467330719291770293714944:SELL",
     "time": 1798201242819,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0xd9aba8974ad1d961697b64f1ebfa068464763449b61c1ef3e7cb0a9a9e2a9c4c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5158701b73c9026d564a06120e393413e40498fb9eeb2c9f2582c09b677799f7:570895993168880730483958266717829158229709453124478263467655885373556391936:BUY",
+    "time": 1798204781443,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: NS Club vs GPK Club - Game 1 Winner",
+    "slug": "dota2-nsclub-gpkclu-2026-12-25-game1",
+    "outcome": "NS Club",
+    "asset": "570895993168880730483958266717829158229709453124478263467655885373556391936",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5158701b73c9026d564a06120e393413e40498fb9eeb2c9f2582c09b677799f7",
+    "reason": "not enough cash ($0.33) for $8.81"
   }
 ]
