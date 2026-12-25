@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0xcb979224e7e123ab7f61ef744b555a6bc1e1be2487d51f77e952e63c1fef9f8f:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
-    "time": 1798175837032,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Panthers (-3.5)",
-    "slug": "nfl-car-pit-2026-12-27-spread-away-3pt5",
-    "outcome": "Steelers",
-    "asset": "601166146821785650200843554133367996579323479514055762941259061663673352193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcb979224e7e123ab7f61ef744b555a6bc1e1be2487d51f77e952e63c1fef9f8f",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x25a2a4fe3f1a6c7d02cd44e25286fb1fe78b13dd36b027c06c5a150a80756b18:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
     "time": 1798175837036,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0xbca3e756003b80459f169954d51a6fa159458940da49889b659c22797b6a6c5d",
     "reason": "not enough cash ($0.33) for $4.12"
+  },
+  {
+    "id": "0x375b4988356213c37e39b37a8a3b00df0e102c00bfd66902826343c741f34405:30329922364684464355834849079657514685759809348162294798960572243861858209516:BUY",
+    "time": 1798181891397,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US x Iran effective ceasefire continues through December 31, 2026?",
+    "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130",
+    "outcome": "No",
+    "asset": "30329922364684464355834849079657514685759809348162294798960572243861858209516",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x375b4988356213c37e39b37a8a3b00df0e102c00bfd66902826343c741f34405",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
