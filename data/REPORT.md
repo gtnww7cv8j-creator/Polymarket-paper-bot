@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 20:47:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 20:48:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.30 | **$5.30** | $2.25 | $24.44 | $7.67 | 15 | 19 / 9 / 5 |
+| $170.30 | **$5.30** | $2.20 | $24.44 | $7.67 | 15 | 19 / 9 / 5 |
 
 ## Open bets
 
@@ -23,13 +23,15 @@ _Updated Fri, 25 Dec 2026 20:47:10 GMT · paper money only · Polymarket US pric
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
 | Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.13 | HomeRunHazard |
-| Spread: Bears (-3.5) | Packers | $0.07 | $0.07 | sinasinner |
+| Spread: Bears (-3.5) | Packers | $0.12 | $0.11 | sinasinner |
 | Spread: Bills (-5.5) | Bills | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.05 |  | trader paid 0.19 · trader bet $2 vs usual $207 (0.0x) · Polymarket US asc-nfl-gb-chi-2026-12-25-pos-3pt5 · 0.27 contracts avg 0.185 · fee $0.00 |
+| 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.00 |  | Polymarket US /markets/asc-nfl-gb-chi-2026-12-25-pos-3pt5/book -> rate limited |
 | 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.02 |  | trader paid 0.19 · trader bet $1 vs usual $207 (0.0x) · Polymarket US asc-nfl-gb-chi-2026-12-25-pos-3pt5 · 0.1 contracts avg 0.195 · fee $0.00 |
 | 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.05 |  | trader paid 0.19 · trader bet $2 vs usual $207 (0.0x) · Polymarket US asc-nfl-gb-chi-2026-12-25-pos-3pt5 · 0.25 contracts avg 0.195 · fee $0.00 |
 | 12-25 20:44 | BUY | Packers vs. Bears | Packers | $7.18 |  | trader paid 0.06 · trader bet $2237 vs usual $94 (23.9x) · trimmed to $7.18 by the $42.93 bet limit · Polymarket US aec-nfl-gb-chi-2026-12-25-v2 · 130.37 contracts avg 0.054 · fee $0.14 |
@@ -68,5 +70,3 @@ _Updated Fri, 25 Dec 2026 20:47:10 GMT · paper money only · Polymarket US pric
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $3.19 |  | trader paid 0.44 · trader bet $92 vs usual $145 (0.6x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 7 contracts avg 0.45 over 2 price levels · fee $0.04 |
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $1.27 |  | trader paid 0.44 · trader bet $37 vs usual $145 (0.3x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 2.8 contracts avg 0.45 over 2 price levels · fee $0.01 |
 | 12-25 00:54 | BUY | Spread: Texans (-4.5) | Eagles | $0.67 |  | trader paid 0.44 · trader bet $26 vs usual $198 (0.1x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 1.46 contracts avg 0.4499 over 2 price levels · fee $0.01 |
-| 12-25 00:53 | BUY | Spread: Texans (-4.5) | Eagles | $0.04 |  | trader paid 0.44 · trader bet $2 vs usual $238 (0.0x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 0.08 contracts avg 0.4488 over 2 price levels · fee $0.00 |
-| 12-25 00:50 | BUY | Spread: Texans (-4.5) | Eagles | $0.00 |  | Polymarket US /markets/asc-nfl-hou-phi-2026-12-24-neg-4pt5/book -> rate limited |
