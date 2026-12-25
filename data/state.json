@@ -5340,7 +5340,7 @@
       "cost": 7.0474,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160800872,
-      "lastPrice": 0.364,
+      "lastPrice": 0.369,
       "game": "nba-sas-nyk-2026-12-25",
       "crypto": false,
       "question": "nba-sas-nyk-2026-12-25:moneyline",
@@ -5439,6 +5439,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798217253725,
+  "updatedAt": 1798217322384,
   "startedAt": 1798025360029
 }
