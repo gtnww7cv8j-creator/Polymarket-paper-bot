@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0xb4ea461a533344a646f3a784111f0ac6919921730d769d4e21a87007fd0e6732:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
-    "time": 1798175836966,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Panthers (-3.5)",
-    "slug": "nfl-car-pit-2026-12-27-spread-away-3pt5",
-    "outcome": "Steelers",
-    "asset": "601166146821785650200843554133367996579323479514055762941259061663673352193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb4ea461a533344a646f3a784111f0ac6919921730d769d4e21a87007fd0e6732",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0xd4cfde6f8ed6c9a6da5990781231a300ef6373f43d1ed7d9adc703a06026cee2:496853751102626345024286763574468003022862521963039680864608885879401873408:BUY",
     "time": 1798175836970,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x1471f7f9fc0e9096bd1f31d82472c7fadca9d8ee69dbdc745daca7fa06d7db3b",
     "reason": "settles 2026-12-28, more than 2 days out"
+  },
+  {
+    "id": "0xe4dded31703084c090e140ce5e4a2eb9461923b1b305ee84ce42b872923ab2ac:520992290388663569060901589267114718505121323498338591564515178731423137793:BUY",
+    "time": 1798181037644,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Heat vs. Celtics",
+    "slug": "nba-mia-bos-2026-12-25",
+    "outcome": "Celtics",
+    "asset": "520992290388663569060901589267114718505121323498338591564515178731423137793",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe4dded31703084c090e140ce5e4a2eb9461923b1b305ee84ce42b872923ab2ac",
+    "reason": "not enough cash ($0.33) for $5.43"
   }
 ]
