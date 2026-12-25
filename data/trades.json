@@ -7689,5 +7689,24 @@
     "pnl": null,
     "sourceTx": "0x29b973f0f07faa851b50195c7d84793b36930ae1fe055da97cefc4af4df1e730",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xa6696c4b12cdbcce3e089361ec8e28d839b076daa27f4f4cf6059cf1be6a79de:724722255828213784593290323102649934899945067000061562788675831958528327680:BUY",
+    "time": 1798230298653,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Thunder vs. Timberwolves",
+    "slug": "nba-okc-min-2026-12-25",
+    "outcome": "Thunder",
+    "asset": "724722255828213784593290323102649934899945067000061562788675831958528327680",
+    "price": 0.3776,
+    "shares": 47,
+    "usd": 17.979,
+    "pnl": null,
+    "sourceTx": "0xa6696c4b12cdbcce3e089361ec8e28d839b076daa27f4f4cf6059cf1be6a79de",
+    "fee": 0.23,
+    "reason": "trader paid 0.37 · trader bet $4055 vs usual $671 (6.0x) · Polymarket US aec-nba-okc-min-2026-12-25-v2 · 47 contracts avg 0.3776 over 2 price levels · fee $0.23"
   }
 ]
