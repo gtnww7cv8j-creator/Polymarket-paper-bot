@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0x132402dc279cea8a6a4b38f871692470969f1a8dc8108aec2741c7b83e49d981:6527439894417506591879968948282318689407350936676236354099012095831027111289:BUY",
-    "time": 1798201964542,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the US economy be overheating at the end of 2026?",
-    "slug": "will-the-us-economy-be-overheating-at-the-end-of-2026",
-    "outcome": "Yes",
-    "asset": "6527439894417506591879968948282318689407350936676236354099012095831027111289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x132402dc279cea8a6a4b38f871692470969f1a8dc8108aec2741c7b83e49d981",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x7bfba236a8ea9c14b5b9d8a1c3fa0f9d80c6a8e0947b98439ed871fb141dd961:57493500131501699030351222823601024876445458792949863573851775201701016493302:BUY",
     "time": 1798201964546,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x431f0b8013bce990e423339f928ae391b5fe971c0c1f66fc5f3d328fa32387e4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe5b1ea37898d0da80cc36209cfbeaffeaaad1e4cc65a26994ed41685e3363d53:1019750656572130285480096021151935421496887135333220645982115116892167340545:BUY",
+    "time": 1798205594968,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Angry Birds Movie 3\" 5-Day Opening Weekend Box Office be between 14m and 18m?",
+    "slug": "will-the-angry-birds-movie-3-5-day-opening-weekend-box-office-be-between-14m-and-18m",
+    "outcome": "No",
+    "asset": "1019750656572130285480096021151935421496887135333220645982115116892167340545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe5b1ea37898d0da80cc36209cfbeaffeaaad1e4cc65a26994ed41685e3363d53",
+    "reason": "not enough cash ($0.33) for $5.67"
   }
 ]
