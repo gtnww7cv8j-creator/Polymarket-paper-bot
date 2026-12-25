@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 20:58:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 20:59:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.46 | **$16.46** | $2.20 | $24.44 | $7.67 | 15 | 19 / 9 / 5 |
+| $181.22 | **$16.22** | $2.09 | $24.44 | $7.67 | 15 | 19 / 9 / 5 |
 
 ## Open bets
 
@@ -12,24 +12,25 @@ _Updated Fri, 25 Dec 2026 20:58:31 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Packers vs. Bears | Packers | $42.93 | $37.95 | sinasinner |
 | Spread: Lakers (-4.5) | 76ers | $21.69 | $23.27 | HomeRunHazard |
-| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $21.06 | HomeRunHazard |
+| 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $21.25 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.09 | HomeRunHazard |
 | Thunder vs. Timberwolves | Thunder | $18.01 | $17.84 | HomeRunHazard |
 | Bills vs. Broncos: O/U 52.5 | Under | $16.20 | $14.94 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $14.23 | HomeRunHazard |
-| Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $14.32 | HomeRunHazard |
+| Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $13.93 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.11 | HomeRunHazard |
-| 76ers vs. Lakers | Lakers | $3.38 | $3.59 | HomeRunHazard |
+| 76ers vs. Lakers | Lakers | $3.38 | $3.55 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
 | Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.13 | HomeRunHazard |
+| Spread: Bills (-5.5) | Bills | $0.14 | $0.14 | HomeRunHazard |
 | Spread: Bears (-3.5) | Packers | $0.12 | $0.15 | sinasinner |
-| Spread: Bills (-5.5) | Bills | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 20:59 | BUY | Spread: Bills (-5.5) | Bills | $0.11 |  | trader paid 0.39 · trader bet $2 vs usual $85 (0.0x) · Polymarket US asc-nfl-buf-den-2026-12-25-neg-5pt5 · 0.27 contracts avg 0.4 · fee $0.00 |
 | 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.05 |  | trader paid 0.19 · trader bet $2 vs usual $207 (0.0x) · Polymarket US asc-nfl-gb-chi-2026-12-25-pos-3pt5 · 0.27 contracts avg 0.185 · fee $0.00 |
 | 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.00 |  | Polymarket US /markets/asc-nfl-gb-chi-2026-12-25-pos-3pt5/book -> rate limited |
 | 12-25 20:47 | BUY | Spread: Bears (-3.5) | Packers | $0.02 |  | trader paid 0.19 · trader bet $1 vs usual $207 (0.0x) · Polymarket US asc-nfl-gb-chi-2026-12-25-pos-3pt5 · 0.1 contracts avg 0.195 · fee $0.00 |
@@ -69,4 +70,3 @@ _Updated Fri, 25 Dec 2026 20:58:31 GMT · paper money only · Polymarket US pric
 | 12-25 01:01 | BUY | Spread: Lakers (-4.5) | 76ers | $14.44 |  | trader paid 0.53 · trader bet $271 vs usual $92 (2.9x) · Polymarket US asc-nba-phi-lal-2026-12-25-pos-4pt5 · 26.48 contracts avg 0.54 · fee $0.14 |
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $3.19 |  | trader paid 0.44 · trader bet $92 vs usual $145 (0.6x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 7 contracts avg 0.45 over 2 price levels · fee $0.04 |
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $1.27 |  | trader paid 0.44 · trader bet $37 vs usual $145 (0.3x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 2.8 contracts avg 0.45 over 2 price levels · fee $0.01 |
-| 12-25 00:54 | BUY | Spread: Texans (-4.5) | Eagles | $0.67 |  | trader paid 0.44 · trader bet $26 vs usual $198 (0.1x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 1.46 contracts avg 0.4499 over 2 price levels · fee $0.01 |
