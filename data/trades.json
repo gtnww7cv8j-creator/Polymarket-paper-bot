@@ -1323,24 +1323,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x5d901a15ac8f76f49a6df4e8d85ff8ae02aa2c20a4a97949769cdcc07c721991:555277407100522037075171476260042132186693565975717194599280868578243379200:BUY",
-    "time": 1798158469619,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: UNLV (-4.5)",
-    "slug": "cfb-sdst-unlv-2026-12-24-spread-home-4pt5",
-    "outcome": "UNLV",
-    "asset": "555277407100522037075171476260042132186693565975717194599280868578243379200",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5d901a15ac8f76f49a6df4e8d85ff8ae02aa2c20a4a97949769cdcc07c721991",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xe44ed08dcfb85db5c524d688ff1a32bf909792e681f3115de9c498a048be1bf6:555277407100522037075171476260042132186693565975717194599280868578243379200:BUY",
     "time": 1798158469622,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0x441966e15fe215d7681a697e5ea5f9dc740d5361e9566ef77010e8c3e6a3ba45",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0xbdce4a36238faec3b3038730b5d1d9e7f2c5cec69499388949d104a02ccf8f6f:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
+    "time": 1798163827261,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will no Fed rate cuts happen in 2027?",
+    "slug": "will-no-fed-rate-cuts-happen-in-2027",
+    "outcome": "Yes",
+    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbdce4a36238faec3b3038730b5d1d9e7f2c5cec69499388949d104a02ccf8f6f",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
