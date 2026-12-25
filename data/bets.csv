@@ -34,9 +34,9 @@
 "2026-12-25 00:33","Spread: Seahawks (-3.5)","Seahawks","NFL","HomeRunHazard",0.19,0.38,0.20,0.01,"Open"
 "2026-12-25 00:45","Spread: Texans (-4.5)","Eagles","NFL","HomeRunHazard",29.59,65.40,65.40,35.81,"Won"
 "2026-12-25 00:48","Spread: North Carolina (-4.5)","North Carolina","College Football","HomeRunHazard",0.36,0.64,0.37,0.01,"Open"
-"2026-12-25 01:01","Spread: Lakers (-4.5)","76ers","NBA","HomeRunHazard",21.69,39.77,21.27,-0.42,"Open"
-"2026-12-25 01:02","Thunder vs. Timberwolves: O/U 221.5","Over","NBA","HomeRunHazard",14.45,26.03,14.32,-0.13,"Open"
-"2026-12-25 01:06","76ers vs. Lakers: O/U 222.5","Under","NBA","HomeRunHazard",21.08,36.64,13.01,-8.07,"Open"
+"2026-12-25 01:01","Spread: Lakers (-4.5)","76ers","NBA","HomeRunHazard",21.69,39.77,22.07,0.39,"Open"
+"2026-12-25 01:02","Thunder vs. Timberwolves: O/U 221.5","Over","NBA","HomeRunHazard",14.45,26.03,14.06,-0.39,"Open"
+"2026-12-25 01:06","76ers vs. Lakers: O/U 222.5","Under","NBA","HomeRunHazard",21.08,36.64,13.75,-7.33,"Open"
 "2026-12-25 01:06","Spurs vs. Knicks","Knicks","NBA","HomeRunHazard",7.05,20.05,0.00,-7.05,"Lost"
 "2026-12-25 01:09","Spread: UNLV (-4.5)","UNLV","College Football","sinasinner",0.18,0.60,0.60,0.42,"Won"
 "2026-12-25 01:10","Texans vs. Eagles: O/U 34.5","Over","NFL","surfandturf",0.03,0.05,0.00,-0.03,"Lost"
@@ -51,8 +51,8 @@
 "2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.33,-0.01,"Open"
 "2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.63,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,786.92,,768.46,-18.46,
+"TOTAL (all bets)",,,,,786.92,,769.74,-17.18,
 "Fees paid (already in P&L)",,,,,,,7.69,,
 "Cash on hand",,,,,,,0.55,,
-"Account value",,,,,165.00,,146.54,-18.46,"P&L vs $165 start"
-"Updated 2026-12-25 23:10 UTC · paper money only"
+"Account value",,,,,165.00,,147.82,-17.18,"P&L vs $165 start"
+"Updated 2026-12-25 23:11 UTC · paper money only"
