@@ -2200,24 +2200,6 @@
     "reason": "trader paid 0.4900000293 · trader bet $5 vs usual $9 (0.5x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 5.34 contracts avg 0.492 · fee $0.03"
   },
   {
-    "id": "0x42e21debb3b9b659f13e4e7541d884f4feeb9c7d691ec51df3053fc7203fd1a7:977709496594257499014921964254903168989891066557307737475876936952695489792:BUY",
-    "time": 1798191541205,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will ISM Services PMI be between 56.0 and 56.9 in December?",
-    "slug": "will-ism-services-pmi-be-between-56pt0-and-56pt9-in-december",
-    "outcome": "Yes",
-    "asset": "977709496594257499014921964254903168989891066557307737475876936952695489792",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x42e21debb3b9b659f13e4e7541d884f4feeb9c7d691ec51df3053fc7203fd1a7",
-    "reason": "settles 2027-01-07, more than 2 days out"
-  },
-  {
     "id": "0x8845dcb041f239ea8feaf418f608c96b558cdba81f42bb3a2bb555d373ce47b8:57493500131501699030351222823601024876445458792949863573851775201701016493302:BUY",
     "time": 1798191541400,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x39cd31ca59e6ea5ae5d6ba462da0f5703fe0b9097cd0838d420f4e535e72f43a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x23cf627cbbc0063e24c64063431c63249278debdeeb7753e6901f64d3ceee130:872599623017698960304777333302592579766257122287000288169092539809670365185:BUY",
+    "time": 1798195140825,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Games Total: O/U 2.5",
+    "slug": "cs2-bbv-invict1-2026-12-25-total-games-2pt5",
+    "outcome": "Under",
+    "asset": "872599623017698960304777333302592579766257122287000288169092539809670365185",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x23cf627cbbc0063e24c64063431c63249278debdeeb7753e6901f64d3ceee130",
+    "reason": "not enough cash ($0.33) for $10.71"
   }
 ]
