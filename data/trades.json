@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0x67d87604e55657b47a9c70303ed4016000efbddd0a7859c24151c4ddc42d2c2b:601166146821785650200843554133367996579323479514055762941259061663673352193:BUY",
-    "time": 1798175748653,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Panthers (-3.5)",
-    "slug": "nfl-car-pit-2026-12-27-spread-away-3pt5",
-    "outcome": "Steelers",
-    "asset": "601166146821785650200843554133367996579323479514055762941259061663673352193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x67d87604e55657b47a9c70303ed4016000efbddd0a7859c24151c4ddc42d2c2b",
-    "reason": "settles 2026-12-27, more than 2 days out"
-  },
-  {
     "id": "0x0bc2b6f74879d3dc9841462fe38dff2e166a158b3f84db8ca657920427fe1511:496853751102626345024286763574468003022862521963039680864608885879401873408:BUY",
     "time": 1798175748657,
     "status": "SKIPPED",
@@ -7560,5 +7542,23 @@
     "pnl": null,
     "sourceTx": "0x99341281374aa2aa9b29ca928b38071921d5867c638c0be75da71c12d0c402d6",
     "reason": "settles 2027-01-13, more than 2 days out"
+  },
+  {
+    "id": "0x7e7eb4dae124b562b0be0253159ea77194d1818fd3d707f2da670cefdfd13f40:1178599016089069391500166331164057958077448453835109602030493790652053062400:BUY",
+    "time": 1798179392827,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Emily in Paris: Season 6\" be the #2 US Netflix show this week?",
+    "slug": "will-emily-in-paris-season-6-be-the-2-us-netflix-show-this-week-20261229",
+    "outcome": "Yes",
+    "asset": "1178599016089069391500166331164057958077448453835109602030493790652053062400",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7e7eb4dae124b562b0be0253159ea77194d1818fd3d707f2da670cefdfd13f40",
+    "reason": "settles 2026-12-30, more than 2 days out"
   }
 ]
