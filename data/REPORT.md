@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 01:00:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 01:01:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $144.38 | **-$20.62** | $48.55 | -$17.78 | $5.54 | 8 | 16 / 6 / 5 |
+| $144.56 | **-$20.44** | $34.11 | -$17.78 | $5.68 | 9 | 16 / 6 / 5 |
 
 ## Open bets
 
@@ -12,8 +12,9 @@ _Updated Fri, 25 Dec 2026 01:00:56 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Texans (-4.5) | Eagles | $29.59 | $28.76 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.00 | HomeRunHazard |
-| Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
+| Texans vs. Eagles | Eagles | $19.82 | $21.46 | surfandturf |
 | Nuggets vs. Warriors | Warriors | $14.84 | $13.54 | HomeRunHazard |
+| Spread: Lakers (-4.5) | 76ers | $14.44 | $14.30 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $14.80 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.36 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
@@ -23,6 +24,7 @@ _Updated Fri, 25 Dec 2026 01:00:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 01:01 | BUY | Spread: Lakers (-4.5) | 76ers | $14.44 |  | trader paid 0.53 · trader bet $271 vs usual $92 (2.9x) · Polymarket US asc-nba-phi-lal-2026-12-25-pos-4pt5 · 26.48 contracts avg 0.54 · fee $0.14 |
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $3.19 |  | trader paid 0.44 · trader bet $92 vs usual $145 (0.6x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 7 contracts avg 0.45 over 2 price levels · fee $0.04 |
 | 12-25 00:55 | BUY | Spread: Texans (-4.5) | Eagles | $1.27 |  | trader paid 0.44 · trader bet $37 vs usual $145 (0.3x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 2.8 contracts avg 0.45 over 2 price levels · fee $0.01 |
 | 12-25 00:54 | BUY | Spread: Texans (-4.5) | Eagles | $0.67 |  | trader paid 0.44 · trader bet $26 vs usual $198 (0.1x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 1.46 contracts avg 0.4499 over 2 price levels · fee $0.01 |
@@ -62,4 +64,3 @@ _Updated Fri, 25 Dec 2026 01:00:56 GMT · paper money only · Polymarket US pric
 | 12-24 20:15 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $1.04 |  | trader paid 0.35 · trader bet $17 vs usual $81 (0.2x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 3.02 contracts avg 0.34 · fee $0.01 |
 | 12-24 20:12 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.08 |  | trader paid 0.3500000542 · trader bet $2 vs usual $100 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.22 contracts avg 0.35 · fee $0.00 |
 | 12-24 20:10 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $6.59 |  | trader paid 0.35 · trader bet $133 vs usual $101 (1.3x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 18.57 contracts avg 0.35 · fee $0.09 |
-| 12-24 19:38 | BUY | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.43 |  | trader paid 0.949 · trader bet $29 vs usual $100 (0.3x) · Polymarket US aec-boxing-tamthi-melwat-2026-12-24 · 1.5 contracts avg 0.95 · fee $0.00 |
