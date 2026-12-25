@@ -5411,7 +5411,7 @@
       "cost": 3.2036,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798179889475,
-      "lastPrice": 0.492,
+      "lastPrice": 0.4883,
       "game": "nba-phi-lal-2026-12-25",
       "crypto": false,
       "question": "nba-phi-lal-2026-12-25:moneyline",
@@ -5420,6 +5420,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798194021609,
+  "updatedAt": 1798194077460,
   "startedAt": 1798025360029
 }
