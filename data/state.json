@@ -5305,7 +5305,7 @@
       "cost": 21.6858,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160476287,
-      "lastPrice": 0.5347,
+      "lastPrice": 0.4547,
       "game": "nba-phi-lal-2026-12-25",
       "crypto": false,
       "question": "nba-phi-lal-2026-12-25:spreads",
@@ -5359,7 +5359,7 @@
       "cost": 16.5163,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798175974284,
-      "lastPrice": 0.953,
+      "lastPrice": 0.9441,
       "game": "nfl-buf-den-2026-12-25",
       "crypto": false,
       "question": "nfl-buf-den-2026-12-25:totals",
@@ -5377,7 +5377,7 @@
       "cost": 3.3829,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798179889475,
-      "lastPrice": 0.6116,
+      "lastPrice": 0.6836,
       "game": "nba-phi-lal-2026-12-25",
       "crypto": false,
       "question": "nba-phi-lal-2026-12-25:moneyline",
@@ -5476,6 +5476,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798242571832,
+  "updatedAt": 1798242629457,
   "startedAt": 1798025360029
 }
