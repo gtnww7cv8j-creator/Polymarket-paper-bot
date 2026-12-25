@@ -1547,24 +1547,6 @@
     "reason": "trader paid 0.4900000224 · trader bet $10 vs usual $249 (0.0x) · Polymarket US asc-nfl-lar-sea-2026-12-25-pos-3pt5 · 0.38 contracts avg 0.5 · fee $0.00"
   },
   {
-    "id": "0x911f15ef2839e549c72068944c6fb6b176017df72470e809aa6350ac777b4c40:1046653373589830680900309560272202874519930084049435075717448144214762193152:BUY",
-    "time": 1798159422806,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?",
-    "slug": "will-hideo-higashikokubaru-win-the-2026-miyazaki-gubernatorial-election",
-    "outcome": "Yes",
-    "asset": "1046653373589830680900309560272202874519930084049435075717448144214762193152",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x911f15ef2839e549c72068944c6fb6b176017df72470e809aa6350ac777b4c40",
-    "reason": "settles 2026-12-28, more than 2 days out"
-  },
-  {
     "id": "0xdb397728138b474fde1029583c1f1b877c7efb4be98e0562f2a2e8c3a4ba7ebb:1046653373589830680900309560272202874519930084049435075717448144214762192897:BUY",
     "time": 1798159422821,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0x07659201d394157daadd487b9bc387cf7ea9bee911d4901410d9d3cbd7c13901",
     "reason": "we already hold the other side (Warriors)"
+  },
+  {
+    "id": "0x712449afed771a419cc17cb7abc3c5e8166f5d9d7db61a3c09dcd3aa1844039b:623089627546681667205784743553015832144000332397805868341701445886068916225:BUY",
+    "time": 1798166475930,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 30-year Treasury yield dip below 5.30% in 2027?",
+    "slug": "will-the-30-year-treasury-yield-dip-below-5-30-in-2027",
+    "outcome": "No",
+    "asset": "623089627546681667205784743553015832144000332397805868341701445886068916225",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x712449afed771a419cc17cb7abc3c5e8166f5d9d7db61a3c09dcd3aa1844039b",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
