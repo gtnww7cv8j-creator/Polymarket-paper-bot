@@ -2570,24 +2570,6 @@
     "reason": "trader paid 0.4700001537 · trader bet $1 vs usual $14 (0.1x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 0.66 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0xd73916f02cb6feba3994e5fe1906407b4d11178b3a8332ee79918317a4b25ab8:834724000339181338053152371596083730007160114130480617074210748547077242880:BUY",
-    "time": 1798236394037,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Thunder vs. Timberwolves: O/U 222.5",
-    "slug": "nba-okc-min-2026-12-25-total-222pt5",
-    "outcome": "Over",
-    "asset": "834724000339181338053152371596083730007160114130480617074210748547077242880",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd73916f02cb6feba3994e5fe1906407b4d11178b3a8332ee79918317a4b25ab8",
-    "reason": "overlaps a bet we hold: Thunder vs. Timberwolves: O/U 221.5 (Over)"
-  },
-  {
     "id": "0xf1619513a5dfc1608fc90b066d70c5a32cfd0753fbd6e49c880db3acb83f1521:475700295310193582035734512547827396445225861967295943855034406762935484417:BUY",
     "time": 1798236394041,
     "status": "SKIPPED",
@@ -8006,5 +7988,23 @@
     "sourceTx": "0x492f04f83501d9675c5cfc5f39c758509af11140654d802dc5a7b39f9ec82384",
     "fee": 0.01,
     "reason": "trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01"
+  },
+  {
+    "id": "0xb29ab48e56ca13ee19852587b6c6ecfad293e0bf31e0cfda9e9b174cdf93daac:472008259872647338358900798288208986117302134616694610381631590991990358016:BUY",
+    "time": 1798239940823,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Thunder vs. Timberwolves: O/U 225.5",
+    "slug": "nba-okc-min-2026-12-25-total-225pt5",
+    "outcome": "Over",
+    "asset": "472008259872647338358900798288208986117302134616694610381631590991990358016",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb29ab48e56ca13ee19852587b6c6ecfad293e0bf31e0cfda9e9b174cdf93daac",
+    "reason": "overlaps a bet we hold: Thunder vs. Timberwolves: O/U 221.5 (Over)"
   }
 ]
