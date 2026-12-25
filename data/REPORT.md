@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 01:06:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 01:07:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.44 | **-$21.56** | $12.42 | -$17.78 | $5.88 | 10 | 16 / 6 / 5 |
+| $143.35 | **-$21.65** | $5.37 | -$17.78 | $5.97 | 11 | 16 / 6 / 6 |
 
 ## Open bets
 
@@ -17,6 +17,7 @@ _Updated Fri, 25 Dec 2026 01:06:05 GMT · paper money only · Polymarket US pric
 | Nuggets vs. Warriors | Warriors | $14.84 | $13.72 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $13.93 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $14.95 | HomeRunHazard |
+| Spurs vs. Knicks | Knicks | $7.05 | $6.96 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.36 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
 | Thunder vs. Timberwolves | Thunder | $0.03 | $0.03 | HomeRunHazard |
@@ -25,6 +26,8 @@ _Updated Fri, 25 Dec 2026 01:06:05 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 01:06 | BUY | Spurs vs. Knicks | Knicks | $7.05 |  | trader paid 0.3400000013 · trader bet $82 vs usual $58 (1.4x) · Polymarket US aec-nba-sa-ny-2026-12-25-v2 · 20.05 contracts avg 0.347 · fee $0.09 |
+| 12-25 01:06 | BUY | 76ers vs. Lakers: O/U 222.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-phi-lal-2026-12-25-222pt5/book -> rate limited |
 | 12-25 01:02 | BUY | Thunder vs. Timberwolves: O/U 221.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-okc-min-2026-12-25-221pt5/book -> rate limited |
 | 12-25 01:02 | BUY | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 |  | trader paid 0.54 · trader bet $2249 vs usual $58 (38.4x) · Polymarket US tsc-nba-okc-min-2026-12-25-221pt5 · 26.03 contracts avg 0.55 · fee $0.13 |
 | 12-25 01:02 | BUY | Spread: Lakers (-4.5) | 76ers | $7.25 |  | trader paid 0.53 · trader bet $85 vs usual $58 (1.4x) · Polymarket US asc-nba-phi-lal-2026-12-25-pos-4pt5 · 13.29 contracts avg 0.54 · fee $0.07 |
@@ -63,5 +66,3 @@ _Updated Fri, 25 Dec 2026 01:06:05 GMT · paper money only · Polymarket US pric
 | 12-24 21:28 | SELL | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $3.50 | -$5.11 | sold 100% (mirrors trader) · Polymarket US 24.45 contracts avg 0.1457 · fee $0.06 |
 | 12-24 20:59 | SETTLED | Tammara Thibeault vs. Melinda Watpool | Tammara Thibeault | $1.50 | $0.07 | market resolved: won (Polymarket US) |
 | 12-24 20:37 | BUY | Alistair Overeem vs. Errol Zimmerman | Alistair Overeem | $7.93 |  | trader paid 0.92 · trader bet $92 vs usual $58 (1.6x) · Polymarket US aec-boxing-aliove-errzim-2026-12-24 · 8.63 contracts avg 0.9173 over 3 price levels · fee $0.01 |
-| 12-24 20:17 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.68 |  | trader paid 0.350000011 · trader bet $8 vs usual $58 (0.1x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 1.97 contracts avg 0.34 · fee $0.01 |
-| 12-24 20:16 | BUY | Chantelle Cameron vs. Mikaela Mayer | Mikaela Mayer | $0.23 |  | trader paid 0.350000026 · trader bet $3 vs usual $58 (0.0x) · Polymarket US aec-boxing-chacam-mikmay-2026-12-24 · 0.67 contracts avg 0.34 · fee $0.00 |
