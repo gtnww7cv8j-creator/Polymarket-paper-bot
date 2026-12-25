@@ -2162,24 +2162,6 @@
     "reason": "trader paid 0.5 · trader bet $38 vs usual $8 (5.0x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 31.45 contracts avg 0.51 · fee $0.16"
   },
   {
-    "id": "0x582bc93793dd090e3d4eadc31dbf7c1e49553a1a66f927eaac8992df86b27898:8399490146598826523728993978205877851272961778930621974798636533558285891229:BUY",
-    "time": 1798178823414,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will The Odyssey win Best Film Editing at the 99th Academy Awards?",
-    "slug": "will-the-odyssey-win-best-film-editing-at-the-99th-academy-awards-20261013180153422",
-    "outcome": "Yes",
-    "asset": "8399490146598826523728993978205877851272961778930621974798636533558285891229",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x582bc93793dd090e3d4eadc31dbf7c1e49553a1a66f927eaac8992df86b27898",
-    "reason": "settles 2027-03-14, more than 2 days out"
-  },
-  {
     "id": "0x15a6a0ed6e4e474151ca2479e2e98e9f6766e0168ea08644a0a6389d737f5d67:66418201460676121250968879339731340736190440221458894085161592948847101481877:BUY",
     "time": 1798178823419,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x6d65d970fb0fbb434a99db8d17fb6ec9e090c39448ab6a2f1081d6d2b9b2357d",
     "reason": "overlaps a bet we hold: 76ers vs. Lakers: O/U 222.5 (Under)"
+  },
+  {
+    "id": "0x1c405a50abc4d493abd24939317ad6908662f864cfe31f403a4d9d42c5b90b59:66418201460676121250968879339731340736190440221458894085161592948847101481877:BUY",
+    "time": 1798185300768,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+    "slug": "will-the-30-year-treasury-yield-hit-5pt50-before-2027-readd",
+    "outcome": "Yes",
+    "asset": "66418201460676121250968879339731340736190440221458894085161592948847101481877",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1c405a50abc4d493abd24939317ad6908662f864cfe31f403a4d9d42c5b90b59",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
