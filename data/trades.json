@@ -1306,24 +1306,6 @@
     "reason": "trader paid 0.75 · trader bet $48 vs usual $15 (3.1x) · trimmed to $9.86 by the $49.44 bet limit · Polymarket US aec-boxing-jakpau-ceddou-2026-12-25 · 12.9 contracts avg 0.76 · fee $0.05"
   },
   {
-    "id": "0x2f2614a8639e7f3964afc14260a94364c52e5c80359fc38b57ee981702284152:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
-    "time": 1798152973870,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-    "slug": "boxing-jake-paul-vs-cedric-doumbe",
-    "outcome": "Doumbé",
-    "asset": "778850642613670749811392627140203573099833331751499501491304721096778973185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2f2614a8639e7f3964afc14260a94364c52e5c80359fc38b57ee981702284152",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0xeae87530ad5fb43ebc1ed4c753e06cef85d7baade8aac362908d0b17cc617330:778850642613670749811392627140203573099833331751499501491304721096778973185:BUY",
     "time": 1798152973874,
     "status": "SKIPPED",
@@ -7190,5 +7172,23 @@
     "sourceTx": "0x5a3e3086dae0135db8d933e5e5c7dcba84610480b18a95b6e84bf4aa1fe7563e",
     "fee": 0.04,
     "reason": "trader paid 0.44 · trader bet $92 vs usual $145 (0.6x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 7 contracts avg 0.45 over 2 price levels · fee $0.04"
+  },
+  {
+    "id": "0x982fd1e1d8ee1ff520bc25d0efba25bd7f4967baf5bc5eaf78e674b1cedb4ac2:76281533683558844499834635149467916074255961917714556750723182022300053366778:BUY",
+    "time": 1798160233482,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI lab announces odd perfect number solution in 2026?",
+    "slug": "will-ai-solve-the-odd-perfect-number-problem-in-2026",
+    "outcome": "Yes",
+    "asset": "76281533683558844499834635149467916074255961917714556750723182022300053366778",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x982fd1e1d8ee1ff520bc25d0efba25bd7f4967baf5bc5eaf78e674b1cedb4ac2",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
