@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 16:54:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 16:55:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $161.41 | **-$3.59** | $0.01 | -$1.40 | $6.68 | 14 | 18 / 8 / 5 |
+| $161.17 | **-$3.83** | $0.01 | -$1.40 | $6.68 | 14 | 18 / 8 / 5 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Fri, 25 Dec 2026 16:54:56 GMT · paper money only · Polymarket US pric
 | Bills vs. Broncos: O/U 52.5 | Under | $16.20 | $15.09 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $13.92 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $14.32 | HomeRunHazard |
-| Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.15 | HomeRunHazard |
 | Spurs vs. Knicks | Knicks | $7.05 | $7.30 | HomeRunHazard |
 | 76ers vs. Lakers | Lakers | $3.38 | $3.45 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
