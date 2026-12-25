@@ -2143,24 +2143,6 @@
     "reason": "trader paid 0.57 · trader bet $2946 vs usual $8 (382.7x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 27.79 contracts avg 0.58 · fee $0.14"
   },
   {
-    "id": "0x2cba0b17212f83da68fac5826280c65dc1063e75aeb5874df1fa0d86e8fa9216:507843684359153877571049603045092605613667587223747515160119190594716172289:BUY",
-    "time": 1798175836275,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the 5-year Treasury yield dip below 4.00% in 2027?",
-    "slug": "will-the-5-year-treasury-yield-dip-below-4-00-in-2027",
-    "outcome": "No",
-    "asset": "507843684359153877571049603045092605613667587223747515160119190594716172289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2cba0b17212f83da68fac5826280c65dc1063e75aeb5874df1fa0d86e8fa9216",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x85c2e9eac78b53f802537eb39eb0a9019f9f6c69916b789c762b4709393a8467:1037121654190472947687307001430142741496836437452685169179153844050560287745:BUY",
     "time": 1798175836443,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x883855854ec7d3a0bb3b5137bca202010dbd4c504a40c5d24f0aaa02c2f9be9d",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6797c547f1b450cae65e6576bdd028441d77a43d878a8e93cb62b5bb523f8a4e:531597239806073479490353648668882753323539848840667742013012218526994268161:BUY",
+    "time": 1798180601312,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Pete Hegseth visit Cuba by June 30, 2027?",
+    "slug": "will-pete-hegseth-visit-cuba-by-june-30-2027",
+    "outcome": "No",
+    "asset": "531597239806073479490353648668882753323539848840667742013012218526994268161",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6797c547f1b450cae65e6576bdd028441d77a43d878a8e93cb62b5bb523f8a4e",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
