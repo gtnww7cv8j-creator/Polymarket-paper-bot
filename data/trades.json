@@ -1980,24 +1980,6 @@
     "reason": "trader paid 0.5100001617 · trader bet $1 vs usual $165 (0.0x) · Polymarket US tsc-nfl-hou-phi-2026-12-24-total-34pt5 · 0.05 contracts avg 0.515 · fee $0.00"
   },
   {
-    "id": "0x6d5905ad75a8c9e8a76346557b8c5a6c29bed67103d377098863ef741d83260c:901357901457631955647469420676368258842527743477106030456694366705834524673:BUY",
-    "time": 1798162342251,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Lakers (-3.5)",
-    "slug": "nba-phi-lal-2026-12-25-spread-home-3pt5",
-    "outcome": "76ers",
-    "asset": "901357901457631955647469420676368258842527743477106030456694366705834524673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d5905ad75a8c9e8a76346557b8c5a6c29bed67103d377098863ef741d83260c",
-    "reason": "overlaps a bet we hold: Spread: Lakers (-4.5) (76ers)"
-  },
-  {
     "id": "0xc264155c6516d8a36e53adcdde97d92ae70e2a39a4969e978422ff937cf786df:770879516833080021801311427650102350113183241976062834565904799536886317056:BUY",
     "time": 1798162342270,
     "status": "SKIPPED",
@@ -7429,5 +7411,23 @@
     "pnl": null,
     "sourceTx": "0xbcabffb0ea03163d9b3dd92f503ff43fb839b9e86aa5bfc8db86f8521e9ee981",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x3b831d3af8441895af5148cca20ef99ae3436832fdd9393a42998391434a85ba:457506924390701618390271150023581153648371613969820037747831525538200027137:BUY",
+    "time": 1798173695289,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Nuggets (-6.5)",
+    "slug": "nba-den-gsw-2026-12-25-spread-away-6pt5",
+    "outcome": "Warriors",
+    "asset": "457506924390701618390271150023581153648371613969820037747831525538200027137",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3b831d3af8441895af5148cca20ef99ae3436832fdd9393a42998391434a85ba",
+    "reason": "overlaps a bet we hold: Spread: Nuggets (-4.5) (Warriors)"
   }
 ]
