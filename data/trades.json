@@ -2570,24 +2570,6 @@
     "reason": "trader paid 0.4700001537 · trader bet $1 vs usual $14 (0.1x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 0.66 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0xc9d461327cc5f09f0531f50196d8dc1854d14fce2d81acbab8b18c7d59b52684:1186905703234299000969834716484203414934526245720436801052982128069073438208:BUY",
-    "time": 1798235491176,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2027 France presidential election be 78% or more?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2027-france-presidential-election-be-78-or-more",
-    "outcome": "Yes",
-    "asset": "1186905703234299000969834716484203414934526245720436801052982128069073438208",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc9d461327cc5f09f0531f50196d8dc1854d14fce2d81acbab8b18c7d59b52684",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x51f788193367f63c1f0e6f97aa039ee54e5723d8484f9a4c6d1452bf48349eff:60506914581865435313121847250516059591225769795311789780002033451341258312145:BUY",
     "time": 1798235491180,
     "status": "SKIPPED",
@@ -7968,5 +7950,23 @@
     "pnl": null,
     "sourceTx": "0x5a43889572f73cc95a13a92c47df45dd01c83e0d7356022ee45bed6451c9633a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xc0e6631be14cb3c94e5ed413ca91803fd22e615262ae234c08b110766a21f4c5:41838913932541828561897820972772297490970389046701828827596658443777194835564:BUY",
+    "time": 1798238377665,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%?",
+    "slug": "will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
+    "outcome": "No",
+    "asset": "41838913932541828561897820972772297490970389046701828827596658443777194835564",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc0e6631be14cb3c94e5ed413ca91803fd22e615262ae234c08b110766a21f4c5",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
