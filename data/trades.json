@@ -2162,24 +2162,6 @@
     "reason": "trader paid 0.5 · trader bet $38 vs usual $8 (5.0x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 31.45 contracts avg 0.51 · fee $0.16"
   },
   {
-    "id": "0x572afd4e0223e549c228829cf044e61b4a95e126750b85a42eb3dc887649f20d:19132271617788166964608938581952006883166290014688582054903237921074441296603:BUY",
-    "time": 1798176722791,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will John Lee be the next Chief Executive of Hong Kong?",
-    "slug": "will-john-lee-be-the-next-chief-executive-of-hong-kong",
-    "outcome": "No",
-    "asset": "19132271617788166964608938581952006883166290014688582054903237921074441296603",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x572afd4e0223e549c228829cf044e61b4a95e126750b85a42eb3dc887649f20d",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x482a745c87e772038f02e44efb1f3436fd89c919c69b4a4b669f55b4f19d2ab8:19132271617788166964608938581952006883166290014688582054903237921074441296603:BUY",
     "time": 1798176722795,
     "status": "SKIPPED",
@@ -7598,5 +7580,23 @@
     "pnl": null,
     "sourceTx": "0x8f1d7f517aca4f7c53ad2f6fc5bcf384c11067561aa2e2fe2b7baf708a2a7c27",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x4c8a23e257d8e1d04bf6b0e9446e9121525d0dc5ad61861595834962414c51c8:1256689418210451295532381108664829801211973159182244594187830344223561876992:BUY",
+    "time": 1798184670459,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Istanbul be 10°C on December 25?",
+    "slug": "highest-temperature-in-istanbul-on-december-25-2026-10c",
+    "outcome": "Yes",
+    "asset": "1256689418210451295532381108664829801211973159182244594187830344223561876992",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c8a23e257d8e1d04bf6b0e9446e9121525d0dc5ad61861595834962414c51c8",
+    "reason": "not enough cash ($0.33) for $0.97"
   }
 ]
