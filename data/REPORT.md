@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 23:03:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 23:04:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $142.49 | **-$22.51** | $1.20 | -$17.99 | $7.68 | 15 | 20 / 10 / 5 |
+| $142.25 | **-$22.75** | $0.55 | -$17.99 | $7.69 | 16 | 20 / 10 / 5 |
 
 ## Open bets
 
@@ -13,13 +13,14 @@ _Updated Fri, 25 Dec 2026 23:03:13 GMT · paper money only · Polymarket US pric
 | Spread: Lakers (-4.5) | 76ers | $21.69 | $20.64 | HomeRunHazard |
 | 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $13.01 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.46 | HomeRunHazard |
-| Thunder vs. Timberwolves | Thunder | $18.01 | $18.17 | HomeRunHazard |
+| Thunder vs. Timberwolves | Thunder | $18.01 | $17.94 | HomeRunHazard |
 | Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $22.75 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $14.34 | HomeRunHazard |
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $14.32 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
 | 76ers vs. Lakers | Lakers | $3.38 | $4.17 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.64 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.20 | HomeRunHazard |
@@ -30,6 +31,7 @@ _Updated Fri, 25 Dec 2026 23:03:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 23:03 | BUY | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 |  | trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01 |
 | 12-25 22:42 | BUY | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 |  | trader paid 0.5700000352 · trader bet $5 vs usual $76 (0.1x) · Polymarket US tsc-cfb-marsh-cmich-2026-12-26-total-46pt5 · 0.58 contracts avg 0.58 · fee $0.00 |
 | 12-25 21:32 | BUY | Bills vs. Broncos: O/U 52.5 | Under | $0.32 |  | trader paid 0.4700001537 · trader bet $1 vs usual $14 (0.1x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 0.66 contracts avg 0.48 · fee $0.00 |
 | 12-25 21:16 | SETTLED | Spread: Bears (-3.5) | Packers | $0.62 | $0.50 | market resolved: won (Polymarket US) |
@@ -69,4 +71,3 @@ _Updated Fri, 25 Dec 2026 23:03:13 GMT · paper money only · Polymarket US pric
 | 12-25 01:07 | BUY | 76ers vs. Lakers: O/U 222.5 | Under | $3.21 |  | trader paid 0.53 · trader bet $53 vs usual $82 (0.6x) · Polymarket US tsc-nba-phi-lal-2026-12-25-222pt5 · 5.88 contracts avg 0.54 · fee $0.03 |
 | 12-25 01:06 | BUY | Spurs vs. Knicks | Knicks | $7.05 |  | trader paid 0.3400000013 · trader bet $82 vs usual $58 (1.4x) · Polymarket US aec-nba-sa-ny-2026-12-25-v2 · 20.05 contracts avg 0.347 · fee $0.09 |
 | 12-25 01:06 | BUY | 76ers vs. Lakers: O/U 222.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-phi-lal-2026-12-25-222pt5/book -> rate limited |
-| 12-25 01:02 | BUY | Thunder vs. Timberwolves: O/U 221.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-okc-min-2026-12-25-221pt5/book -> rate limited |

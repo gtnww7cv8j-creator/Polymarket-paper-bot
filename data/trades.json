@@ -7987,5 +7987,24 @@
     "pnl": null,
     "sourceTx": "0x69dc42b676de3af13add9444ece5f116b55d78b76f6d25b1df4946b38d0d766d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x492f04f83501d9675c5cfc5f39c758509af11140654d802dc5a7b39f9ec82384:849794627870980465537684389800247206831474828570346263135505144331542462465:BUY",
+    "time": 1798239826201,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "49ers vs. Chiefs: O/U 48.5",
+    "slug": "nfl-sf-kc-2026-12-27-total-48pt5",
+    "outcome": "Under",
+    "asset": "849794627870980465537684389800247206831474828570346263135505144331542462465",
+    "price": 0.545,
+    "shares": 1.17,
+    "usd": 0.6477,
+    "pnl": null,
+    "sourceTx": "0x492f04f83501d9675c5cfc5f39c758509af11140654d802dc5a7b39f9ec82384",
+    "fee": 0.01,
+    "reason": "trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01"
   }
 ]
