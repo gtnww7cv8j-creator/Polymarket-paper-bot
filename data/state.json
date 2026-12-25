@@ -5194,7 +5194,7 @@
       "cost": 19.82,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798120804624,
-      "lastPrice": 0.4922,
+      "lastPrice": 0.4747,
       "game": "nfl-hou-phi-2026-12-25",
       "crypto": false,
       "question": "nfl-hou-phi-2026-12-25:moneyline",
@@ -5419,6 +5419,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798170369810,
+  "updatedAt": 1798170430739,
   "startedAt": 1798025360029
 }
