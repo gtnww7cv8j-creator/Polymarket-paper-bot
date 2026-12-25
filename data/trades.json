@@ -2570,24 +2570,6 @@
     "reason": "trader paid 0.4700001537 · trader bet $1 vs usual $14 (0.1x) · Polymarket US tsc-nfl-buf-den-2026-12-25-total-52pt5 · 0.66 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0x7295145422dab960e69a3babf699a8493705eea59ef6b004472885370a673f22:812046639353189747359569892515783194323949694746973994716855898647199481856:SELL",
-    "time": 1798236233135,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x9508bf54d325809dc4f6f70565d410a5a22de81a",
-    "traderName": "0xCC480e2d20EC244425167E9463f9780f89ed45f1-1779887519627",
-    "title": "Bitcoin Up or Down - December 25, 5:00PM-5:05PM ET",
-    "slug": "btc-updown-5m-1798236000",
-    "outcome": "Up",
-    "asset": "812046639353189747359569892515783194323949694746973994716855898647199481856",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7295145422dab960e69a3babf699a8493705eea59ef6b004472885370a673f22",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x80b3f16e3ce09fe975341e1929ea1672685255ac100d6dda2bc05be59587ffaa:69462123433483837042588276600218039772527026925002755502091020625972820832951:BUY",
     "time": 1798236291559,
     "status": "SKIPPED",
@@ -7987,5 +7969,23 @@
     "pnl": null,
     "sourceTx": "0x5a784cec94f1e87eb0ca9ca403be6ba1362d3e494338d6c3d15b079402070b57",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x623edb5892e9dc619d6b8c9d1a01f2069325eb59583f68f8a18a96122f499ba9:1123476557471236055075426982154048451284774754342967279032300204606932123904:BUY",
+    "time": 1798239674470,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vox have 0 ministers in the next Spanish government?",
+    "slug": "will-vox-have-0-ministers-in-the-next-spanish-government",
+    "outcome": "Yes",
+    "asset": "1123476557471236055075426982154048451284774754342967279032300204606932123904",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x623edb5892e9dc619d6b8c9d1a01f2069325eb59583f68f8a18a96122f499ba9",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
