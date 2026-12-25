@@ -5194,7 +5194,7 @@
       "cost": 19.82,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798120804624,
-      "lastPrice": 0.6226,
+      "lastPrice": 0.5097,
       "game": "nfl-hou-phi-2026-12-25",
       "crypto": false,
       "question": "nfl-hou-phi-2026-12-25:moneyline",
@@ -5302,7 +5302,7 @@
       "cost": 29.595,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798159542080,
-      "lastPrice": 0.9338,
+      "lastPrice": 0.9286,
       "game": "nfl-hou-phi-2026-12-25",
       "crypto": false,
       "question": "nfl-hou-phi-2026-12-25:spreads",
@@ -5374,7 +5374,7 @@
       "cost": 7.0474,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160800872,
-      "lastPrice": 0.3467,
+      "lastPrice": 0.352,
       "game": "nba-sas-nyk-2026-12-25",
       "crypto": false,
       "question": "nba-sas-nyk-2026-12-25:moneyline",
@@ -5410,7 +5410,7 @@
       "cost": 0.0258,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798161038748,
-      "lastPrice": 0.05,
+      "lastPrice": 0.036,
       "game": "nfl-hou-phi-2026-12-25",
       "crypto": false,
       "question": "nfl-hou-phi-2026-12-25:totals",
@@ -5419,6 +5419,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798171421410,
+  "updatedAt": 1798171480113,
   "startedAt": 1798025360029
 }
