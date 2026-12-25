@@ -1323,24 +1323,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x2a17d5d4282a0db0137446d6e4ccd749247f4d3a1ac985c1becae453b865fdb0:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
-    "time": 1798158469552,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Oregon State (-1.5)",
-    "slug": "cfb-stan-oregst-2026-12-23-spread-home-1pt5",
-    "outcome": "Oregon State",
-    "asset": "703249751145620577270229731946667511090484553817756051735448236371757498368",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2a17d5d4282a0db0137446d6e4ccd749247f4d3a1ac985c1becae453b865fdb0",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x35367eaed194dbbed8fbb236836471dbb707f289b75eac79dc918f500d11e4cc:703249751145620577270229731946667511090484553817756051735448236371757498368:BUY",
     "time": 1798158469555,
     "status": "SKIPPED",
@@ -7378,5 +7360,23 @@
     "pnl": null,
     "sourceTx": "0xf5636c2078d9b0e21a16423f7ce8626e59d6ecf991fc6362c195c8997c185624",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0xb68cdbecb239a553ddceabcd2ce96162e6ba441e381357a0ce0e1627ce4b5ea9:689125771526328627548649469755673275120847475404479303350498300548872142848:BUY",
+    "time": 1798162843170,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "76ers vs. Lakers",
+    "slug": "nba-phi-lal-2026-12-25",
+    "outcome": "76ers",
+    "asset": "689125771526328627548649469755673275120847475404479303350498300548872142848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb68cdbecb239a553ddceabcd2ce96162e6ba441e381357a0ce0e1627ce4b5ea9",
+    "reason": "not enough cash ($0.41) for $12.22"
   }
 ]
