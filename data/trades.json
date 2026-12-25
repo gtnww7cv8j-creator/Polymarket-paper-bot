@@ -7058,5 +7058,43 @@
     "pnl": null,
     "sourceTx": "0xdcfe431a1ecc410ae2e7f0dcc41a329c3c4d64c2fb8975547a87d130acd449e0",
     "reason": "Polymarket US /markets/asc-nfl-hou-phi-2026-12-24-neg-4pt5/book -> rate limited"
+  },
+  {
+    "id": "0xffd10c16fc6a0bc9a7660a8472ae6d8baee5cdc28652b891a8d25b79c2b165aa:760175502723887009779927650266192055573831716390276404647591073006718287873:BUY",
+    "time": 1798159837457,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Texans (-4.5)",
+    "slug": "nfl-hou-phi-2026-12-25-spread-away-4pt5",
+    "outcome": "Eagles",
+    "asset": "760175502723887009779927650266192055573831716390276404647591073006718287873",
+    "price": 0.45,
+    "shares": 2.77,
+    "usd": 1.2565,
+    "pnl": null,
+    "sourceTx": "0xffd10c16fc6a0bc9a7660a8472ae6d8baee5cdc28652b891a8d25b79c2b165aa",
+    "fee": 0.01,
+    "reason": "trader paid 0.44 · trader bet $60 vs usual $238 (0.3x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 2.77 contracts avg 0.45 over 2 price levels · fee $0.01"
+  },
+  {
+    "id": "0x10cf1fc1357b1c5ca06b84633c98ba014c790313d9639a03773c8bf5804355b8:760175502723887009779927650266192055573831716390276404647591073006718287873:BUY",
+    "time": 1798159838156,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Texans (-4.5)",
+    "slug": "nfl-hou-phi-2026-12-25-spread-away-4pt5",
+    "outcome": "Eagles",
+    "asset": "760175502723887009779927650266192055573831716390276404647591073006718287873",
+    "price": 0.4499,
+    "shares": 0.68,
+    "usd": 0.306,
+    "pnl": null,
+    "sourceTx": "0x10cf1fc1357b1c5ca06b84633c98ba014c790313d9639a03773c8bf5804355b8",
+    "fee": 0,
+    "reason": "trader paid 0.44 · trader bet $15 vs usual $238 (0.1x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 0.68 contracts avg 0.4499 over 2 price levels · fee $0.00"
   }
 ]

@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Fri, 25 Dec 2026 00:49:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 25 Dec 2026 00:50:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.05 | **-$19.95** | $55.28 | -$17.78 | $5.47 | 8 | 16 / 6 / 5 |
+| $145.28 | **-$19.72** | $53.71 | -$17.78 | $5.48 | 8 | 16 / 6 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Texans (-4.5) | Eagles | $22.87 | $22.52 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.19 | HomeRunHazard |
+| Spread: Texans (-4.5) | Eagles | $24.43 | $24.32 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.00 | HomeRunHazard |
 | Texans vs. Eagles | Eagles | $19.82 | $21.14 | surfandturf |
-| Nuggets vs. Warriors | Warriors | $14.84 | $13.54 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $14.84 | $13.72 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $14.80 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.36 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Seahawks | $0.19 | $0.19 | HomeRunHazard |
@@ -23,6 +23,8 @@ _Updated Fri, 25 Dec 2026 00:49:38 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-25 00:50 | BUY | Spread: Texans (-4.5) | Eagles | $0.31 |  | trader paid 0.44 · trader bet $15 vs usual $238 (0.1x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 0.68 contracts avg 0.4499 over 2 price levels · fee $0.00 |
+| 12-25 00:50 | BUY | Spread: Texans (-4.5) | Eagles | $1.26 |  | trader paid 0.44 · trader bet $60 vs usual $238 (0.3x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 2.77 contracts avg 0.45 over 2 price levels · fee $0.01 |
 | 12-25 00:49 | BUY | Spread: Texans (-4.5) | Eagles | $0.00 |  | Polymarket US /markets/asc-nfl-hou-phi-2026-12-24-neg-4pt5/book -> rate limited |
 | 12-25 00:49 | BUY | Spread: Texans (-4.5) | Eagles | $0.11 |  | trader paid 0.44 · trader bet $5 vs usual $238 (0.0x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 0.24 contracts avg 0.445 · fee $0.00 |
 | 12-25 00:49 | BUY | Spread: Texans (-4.5) | Eagles | $0.18 |  | trader paid 0.44 · trader bet $9 vs usual $238 (0.0x) · Polymarket US asc-nfl-hou-phi-2026-12-24-neg-4pt5 · 0.4 contracts avg 0.445 · fee $0.00 |
@@ -61,5 +63,3 @@ _Updated Fri, 25 Dec 2026 00:49:38 GMT · paper money only · Polymarket US pric
 | 12-24 13:50 | BUY | Dota 2: LEGION vs Yellow Submarine - Game 1 Winner | Yellow Submarine | $7.59 |  | trader paid 0.85 · trader bet $21 vs usual $14 (1.5x) · Polymarket US astatc-dota2-leg-yes-2026-12-24-game1 · 9.45 contracts avg 0.8 · fee $0.03 |
 | 12-24 11:56 | SETTLED | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $0.00 | -$20.98 | market resolved: lost (Polymarket US) |
 | 12-24 11:36 | BUY | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $5.88 |  | trader paid 0.43 · trader bet $11 vs usual $9 (1.2x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 14.1 contracts avg 0.4119 over 2 price levels · fee $0.07 |
-| 12-24 11:21 | BUY | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $5.19 |  | trader paid 0.4 · trader bet $10 vs usual $10 (1.0x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 12.45 contracts avg 0.412 over 2 price levels · fee $0.06 |
-| 12-24 11:09 | BUY | Dota 2: Spirit Academy vs 4Pirates (BO3) - CIS Battle Group Stage | Spirit Academy | $9.92 |  | trader paid 0.52 · trader bet $13 vs usual $7 (2.0x) · Polymarket US aec-dota2-tsa-4p-2026-12-24 · 18.53 contracts avg 0.5298 over 2 price levels · fee $0.10 |
