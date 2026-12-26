@@ -3974,24 +3974,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $15 (0.1x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 0.98 contracts avg 0.678 · fee $0.00"
   },
   {
-    "id": "0xde5ddfcfe43fc4a3d36fe72732970f32d92fdba361de2b1076b177340b7e50b6:506625250542066849432253881214927487309533386987664913019283885076317732865:SELL",
-    "time": 1798287408039,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 26, 7:15AM-7:20AM ET",
-    "slug": "btc-updown-5m-1798287300",
-    "outcome": "Down",
-    "asset": "506625250542066849432253881214927487309533386987664913019283885076317732865",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xde5ddfcfe43fc4a3d36fe72732970f32d92fdba361de2b1076b177340b7e50b6",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x6c36b4a04643c162617d7b111cc668c627390cb03029b8bb37df8a4f92c106f8:506625250542066849432253881214927487309533386987664913019283885076317732865:SELL",
     "time": 1798287408044,
     "status": "SKIPPED",
@@ -10031,5 +10013,23 @@
     "pnl": null,
     "sourceTx": "0x40c027f56a5db82652090466bdc41841839ce3678e5e8c3f23f1de4fbe3701a5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb7ab7157def11df76b613236f3e0d0aa3c20f8d4535b4e24d1f8a743d1fe25c2:671222813536676866668044493249450012457266388611731277530993575950666432513:BUY",
+    "time": 1798289729741,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Lunacy Team vs JUMBO TEAM - Map 2 Winner",
+    "slug": "cs2-lt-jumbo-2026-12-26-game2",
+    "outcome": "JUMBO TEAM",
+    "asset": "671222813536676866668044493249450012457266388611731277530993575950666432513",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb7ab7157def11df76b613236f3e0d0aa3c20f8d4535b4e24d1f8a743d1fe25c2",
+    "reason": "not enough cash ($2.95) for $7.41"
   }
 ]
