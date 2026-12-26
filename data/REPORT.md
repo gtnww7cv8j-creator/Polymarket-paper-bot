@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 05:25:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 05:26:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $123.02 | **-$41.98** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
+| $120.00 | **-$45.00** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $41.38 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $13.72 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $40.74 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $14.45 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.36 | mooseborzoi |
-| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $10.66 | HomeRunHazard |
+| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.76 | Multicoloured-Serf |
+| Nuggets vs. Warriors | Warriors | $15.28 | $7.40 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.77 | mooseborzoi |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | mooseborzoi |
 | Spread: Vikings (-6.5) | Commanders | $2.50 | $2.42 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | mooseborzoi |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.76 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.34 | HomeRunHazard |
