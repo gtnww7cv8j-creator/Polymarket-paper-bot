@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 23:06:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:07:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.64 | **-$74.36** | $0.49 | -$73.07 | $10.05 | 17 | 26 / 25 / 9 |
+| $90.69 | **-$74.31** | $0.49 | -$73.07 | $10.05 | 17 | 26 / 25 / 9 |
 
 ## Open bets
 
@@ -15,14 +15,14 @@ _Updated Sat, 26 Dec 2026 23:06:35 GMT · paper money only · Polymarket US pric
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.19 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $9.03 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
-| Bengals vs. Colts | Bengals | $5.19 | $5.12 | 0x84cfffc3 |
+| Bengals vs. Colts | Bengals | $5.19 | $5.14 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
-| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.95 | Multicoloured-Serf |
+| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.97 | Multicoloured-Serf |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.22 | 0x84cfffc3 |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.23 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.00 | HomeRunHazard |
-| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.23 | HomeRunHazard |
+| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.24 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.24 | $0.24 | HomeRunHazard |
 | Pelicans vs. Nets | Pelicans | $0.08 | $0.08 | Multicoloured-Serf |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
