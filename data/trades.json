@@ -5083,24 +5083,6 @@
     "reason": "trader paid 0.4499996628 · trader bet $1 vs usual $275 (0.0x) · Polymarket US tsc-nba-ind-uta-2026-12-26-230pt5 · 0.02 contracts avg 0.46 · fee $0.00"
   },
   {
-    "id": "0x9bb4f27b08a9c660a511a12f8a74f72932324990c9033f16e99c0ea95e4e3e37:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
-    "time": 1798312720944,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Bengals vs. Colts",
-    "slug": "nfl-cin-ind-2026-12-27",
-    "outcome": "Colts",
-    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9bb4f27b08a9c660a511a12f8a74f72932324990c9033f16e99c0ea95e4e3e37",
-    "reason": "we already hold the other side (Bengals)"
-  },
-  {
     "id": "0x067e1083b32efcad622b6d56cf41fff4d5ba480589e17591d2e2ad7581c8f5dd:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
     "time": 1798312720948,
     "status": "SKIPPED",
@@ -10481,5 +10463,23 @@
     "pnl": null,
     "sourceTx": "0x7178d7d08b2f32ac1baa019127f12e25c5b86afa7f5557c9f36f6bb1b62100fd",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x30e02f38d51ed1bf0b6c746cc08c14bb287c489e4cc7cd805935b1c4d0822a74:783114458195446310667299745276082139379751403259582410052791327829822275584:BUY",
+    "time": 1798314869885,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: North Carolina (-7.5)",
+    "slug": "cfb-ill-ncar-2026-12-26-spread-home-7pt5",
+    "outcome": "North Carolina",
+    "asset": "783114458195446310667299745276082139379751403259582410052791327829822275584",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x30e02f38d51ed1bf0b6c746cc08c14bb287c489e4cc7cd805935b1c4d0822a74",
+    "reason": "overlaps a bet we hold: Spread: North Carolina (-4.5) (North Carolina)"
   }
 ]
