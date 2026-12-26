@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 00:43:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 00:44:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.37 | **-$12.63** | $0.01 | -$17.99 | $7.69 | 17 | 20 / 10 / 5 |
+| $152.37 | **-$12.63** | $0.01 | -$17.99 | $7.69 | 17 | 21 / 10 / 5 |
 
 ## Open bets
 
@@ -32,6 +32,7 @@ _Updated Sat, 26 Dec 2026 00:43:50 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 00:44 | SETTLED | Spread: Lakers (-4.5) | 76ers | $39.77 | $18.08 | market resolved: won (Polymarket US) |
 | 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.16 |  | trader paid 0.6700000455 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.23 contracts avg 0.687 · fee $0.00 |
 | 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.14 |  | trader paid 0.6700000849 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.21 contracts avg 0.687 · fee $0.00 |
 | 12-26 00:05 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
@@ -71,4 +72,3 @@ _Updated Sat, 26 Dec 2026 00:43:50 GMT · paper money only · Polymarket US pric
 | 12-25 04:51 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $3.62 |  | trader paid 0.46 · trader bet $6 vs usual $8 (0.7x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 7.61 contracts avg 0.47 · fee $0.04 |
 | 12-25 04:51 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $0.84 |  | trader paid 0.46 · trader bet $1 vs usual $8 (0.2x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 1.76 contracts avg 0.47 · fee $0.01 |
 | 12-25 04:50 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $9.67 |  | trader paid 0.46 · trader bet $17 vs usual $9 (1.9x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 20.34 contracts avg 0.47 · fee $0.11 |
-| 12-25 04:23 | SETTLED | Spread: Texans (-4.5) | Eagles | $65.40 | $35.80 | market resolved: won (Polymarket US) |
