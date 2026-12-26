@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 13:11:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 13:12:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $112.20 | **-$52.80** | $0.43 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
+| $112.22 | **-$52.78** | $0.43 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Sat, 26 Dec 2026 13:11:56 GMT · paper money only · Polymarket US pric
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $6.05 | 0x84cfffc3 |
 | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $5.24 | $4.65 | skk1ch |
-| Bengals vs. Colts | Bengals | $5.19 | $5.20 | 0x84cfffc3 |
+| Bengals vs. Colts | Bengals | $5.19 | $5.22 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.21 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.25 | HomeRunHazard |
 | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.52 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
