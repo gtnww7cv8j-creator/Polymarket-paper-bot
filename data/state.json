@@ -5205,7 +5205,7 @@
       "cost": 0.3648,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798159705306,
-      "lastPrice": 0.34,
+      "lastPrice": 0.33,
       "game": "cfb-ill-ncar-2026-12-26",
       "crypto": false,
       "question": "cfb-ill-ncar-2026-12-26:spreads",
@@ -5295,7 +5295,7 @@
       "cost": 5.1945,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256641896,
-      "lastPrice": 0.8755,
+      "lastPrice": 0.8659,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.618,
+      "lastPrice": 0.6154,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5421,7 +5421,7 @@
       "cost": 3.3177,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798290252593,
-      "lastPrice": 0.566,
+      "lastPrice": 0.5607,
       "game": "nba-phx-dal-2026-12-26",
       "crypto": false,
       "question": "nba-phx-dal-2026-12-26:moneyline",
@@ -5448,6 +5448,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798321321266,
+  "updatedAt": 1798321389421,
   "startedAt": 1798025360029
 }
