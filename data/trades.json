@@ -5168,24 +5168,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf5170114fa3b1bfa86b748a563f1131680b30f2df2715f1e4422bf91dfbcb0c8:694414574867001772467528920009737473310277806084935375248622591871079677953:BUY",
-    "time": 1798325481243,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Minnesota vs. UCF: O/U 43.5",
-    "slug": "cfb-minnst-ucf-2026-12-26-total-43pt5",
-    "outcome": "Under",
-    "asset": "694414574867001772467528920009737473310277806084935375248622591871079677953",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf5170114fa3b1bfa86b748a563f1131680b30f2df2715f1e4422bf91dfbcb0c8",
-    "reason": "slippage: average fill 0.55 vs trader's 0.5300000012 (3.8% higher, max 3%)"
-  },
-  {
     "id": "0x938a0d4a56fdd10c5965ee9123aa21afb62c66825cde69c1087b6e70b8fc7b95:727191294798497112095867159636598897216455244650243556555092157236544274433:BUY",
     "time": 1798325482650,
     "status": "FILLED",
@@ -5203,24 +5185,6 @@
     "sourceTx": "0x938a0d4a56fdd10c5965ee9123aa21afb62c66825cde69c1087b6e70b8fc7b95",
     "fee": 0,
     "reason": "trader paid 0.4900001785 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.34 contracts avg 0.5 · fee $0.00"
-  },
-  {
-    "id": "0x59d98eb700125d76b29d3914f7cb145a8d8e05432580401101507fb10a2b2787:739999267303889086096072743094854537497772773248046838665426149663725060097:BUY",
-    "time": 1798325482668,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Vikings (-4.5)",
-    "slug": "nfl-was-min-2026-12-27-spread-home-4pt5",
-    "outcome": "Commanders",
-    "asset": "739999267303889086096072743094854537497772773248046838665426149663725060097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x59d98eb700125d76b29d3914f7cb145a8d8e05432580401101507fb10a2b2787",
-    "reason": "overlaps a bet we hold: Spread: Vikings (-6.5) (Commanders)"
   },
   {
     "id": "0x1cdc40f567627f5dcba93979f837dde806e04b846a257c96e13a71968eedeab0:754193648675273883002790985917354358808890416727201660016507209306626588673:BUY",
@@ -10791,5 +10755,41 @@
     "pnl": null,
     "sourceTx": "0x7558b6fc63dada2bad900a47d6c004003067275dc16284a4f3b50aabb3277ab2",
     "reason": "we already hold the other side (Mavericks)"
+  },
+  {
+    "id": "0x303fe7685f76e64315fcfa95eba7ed92cab109a45020d7424f1ca38dcb1bbd72:827598205741689815074296507039057580018974747938378872847374427536465330176:BUY",
+    "time": 1798327150410,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pelicans vs. Nets",
+    "slug": "nba-nop-bkn-2026-12-26",
+    "outcome": "Pelicans",
+    "asset": "827598205741689815074296507039057580018974747938378872847374427536465330176",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x303fe7685f76e64315fcfa95eba7ed92cab109a45020d7424f1ca38dcb1bbd72",
+    "reason": "not enough cash ($0.23) for $1.68"
+  },
+  {
+    "id": "0x3b66a2213641259510f2f33884f68e83c4e8948417013cdcbe6680a4d4f9d095:827598205741689815074296507039057580018974747938378872847374427536465330176:BUY",
+    "time": 1798327150417,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pelicans vs. Nets",
+    "slug": "nba-nop-bkn-2026-12-26",
+    "outcome": "Pelicans",
+    "asset": "827598205741689815074296507039057580018974747938378872847374427536465330176",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3b66a2213641259510f2f33884f68e83c4e8948417013cdcbe6680a4d4f9d095",
+    "reason": "not enough cash ($0.23) for $0.34"
   }
 ]
