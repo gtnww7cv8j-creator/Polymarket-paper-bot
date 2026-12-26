@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 13:07:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 13:08:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -33,6 +33,7 @@ _Updated Sat, 26 Dec 2026 13:07:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 13:07 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
 | 12-26 13:07 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.05 |  | trader paid 0.59 · trader bet $6 vs usual $652 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.08 contracts avg 0.58 · fee $0.00 |
 | 12-26 13:07 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.19 |  | trader paid 0.5900000011 · trader bet $26 vs usual $652 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.33 contracts avg 0.59 · fee $0.00 |
 | 12-26 13:06 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $4.07 |  | trader paid 0.6 · trader bet $152 vs usual $187 (0.8x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 6.84 contracts avg 0.59 · fee $0.03 |
@@ -72,4 +73,3 @@ _Updated Sat, 26 Dec 2026 13:07:49 GMT · paper money only · Polymarket US pric
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.07 | -$0.05 | sold 1% (mirrors trader) · Polymarket US 0.22 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 | -$0.00 | sold 0% (mirrors trader) · Polymarket US 0.01 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 |  | Polymarket US /markets/atc-epl-ast-lee-2026-12-26-ast/book -> rate limited |
-| 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.03 | -$0.02 | sold 0% (mirrors trader) · Polymarket US 0.09 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
