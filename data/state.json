@@ -5236,7 +5236,7 @@
       "cost": 18.0076,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798158704564,
-      "lastPrice": 0.515,
+      "lastPrice": 0.484,
       "game": "nba-okc-min-2026-12-25",
       "crypto": false,
       "question": "nba-okc-min-2026-12-25:moneyline",
@@ -5290,7 +5290,7 @@
       "cost": 29.574,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160550003,
-      "lastPrice": 0.29,
+      "lastPrice": 0.5001,
       "game": "nba-okc-min-2026-12-25",
       "crypto": false,
       "question": "nba-okc-min-2026-12-25:totals",
@@ -5308,7 +5308,7 @@
       "cost": 0.1395,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798206585723,
-      "lastPrice": 0.27,
+      "lastPrice": 0.13,
       "game": "nba-okc-min-2026-12-25",
       "crypto": false,
       "question": "nba-okc-min-2026-12-25:spreads",
@@ -5380,7 +5380,7 @@
       "cost": 15.1495,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798246015466,
-      "lastPrice": 0.51,
+      "lastPrice": 0.575,
       "game": "nfl-la-sea-2026-12-26",
       "crypto": false,
       "question": "nfl-la-sea-2026-12-26:totals",
@@ -5398,7 +5398,7 @@
       "cost": 29.1624,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798247552551,
-      "lastPrice": 0.4898,
+      "lastPrice": 0.5285,
       "game": "nfl-la-sea-2026-12-26",
       "crypto": false,
       "question": "nfl-la-sea-2026-12-26:spreads",
@@ -5443,6 +5443,6 @@
       "fees": 0.06
     }
   },
-  "updatedAt": 1798254061092,
+  "updatedAt": 1798254129665,
   "startedAt": 1798025360029
 }
