@@ -2993,24 +2993,6 @@
     "reason": "trader paid 0.48 · trader bet $6193 vs usual $187 (33.1x) · Polymarket US asc-nfl-lar-sea-2026-12-25-pos-3pt5 · 29.69 contracts avg 0.485 · fee $0.15"
   },
   {
-    "id": "0x5f005db7e65e078572bc6da08dd244ba646ef390b224c0acfc916925b3be5d19:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
-    "time": 1798248213550,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Houthis capture Taiz city by December 31?",
-    "slug": "houthis-capture-taiz-city-by-december-31",
-    "outcome": "No",
-    "asset": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5f005db7e65e078572bc6da08dd244ba646ef390b224c0acfc916925b3be5d19",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x3b97607b870b1e68df74e169412f99439120225c4bb13a0b1d9663d94edbf6bf:1077986358916735461317330325671964260416227837290307167485567346726511052800:BUY",
     "time": 1798248214249,
     "status": "SKIPPED",
@@ -8578,5 +8560,23 @@
     "pnl": null,
     "sourceTx": "0xbe5c6c8ba59d49ac0559cd614cef6c6ea74575f32bdb8d3ef64afaa4a8083d79",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf1de279d6f27f91d3e4d9ea2b4baf8641bdb05f736877fab01889c506326a543:658309692515626807167770194474679897334485301950175516279078768096449658881:BUY",
+    "time": 1798250451096,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Nuggets vs. Warriors: O/U 237.5",
+    "slug": "nba-den-gsw-2026-12-25-total-237pt5",
+    "outcome": "Under",
+    "asset": "658309692515626807167770194474679897334485301950175516279078768096449658881",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf1de279d6f27f91d3e4d9ea2b4baf8641bdb05f736877fab01889c506326a543",
+    "reason": "overlaps a bet we hold: Nuggets vs. Warriors: O/U 235.5 (Under)"
   }
 ]
