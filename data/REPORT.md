@@ -1,20 +1,20 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 04:28:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 04:29:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.92 | **-$18.08** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
+| $152.09 | **-$12.91** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $44.56 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $45.84 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Rams | $29.16 | $1.46 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $23.23 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $25.07 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $20.28 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $22.33 | HomeRunHazard |
 | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $26.22 | HomeRunHazard |
 | Rams vs. Seahawks | Rams | $5.72 | $0.01 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
@@ -24,7 +24,7 @@ _Updated Sat, 26 Dec 2026 04:28:41 GMT · paper money only · Polymarket US pric
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
-| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
+| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.34 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
