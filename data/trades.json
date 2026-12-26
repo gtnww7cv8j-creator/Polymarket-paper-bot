@@ -5047,24 +5047,6 @@
     "reason": "trader paid 0.4900001124 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.34 contracts avg 0.49 · fee $0.00"
   },
   {
-    "id": "0xb6ee3d5456c64ec419043833a00b0a56eac19b4747ede7902e808982058b4582:590882350511882521134401005253414757517885626998126075687918914993456676865:SELL",
-    "time": 1798292370454,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 26, 8:35AM-8:40AM ET",
-    "slug": "btc-updown-5m-1798292100",
-    "outcome": "Down",
-    "asset": "590882350511882521134401005253414757517885626998126075687918914993456676865",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb6ee3d5456c64ec419043833a00b0a56eac19b4747ede7902e808982058b4582",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xf4b30e91133d6e65660c1b6672e6734ad136b2b7d982c834cfa0bad9d5fdf5e3:590882350511882521134401005253414757517885626998126075687918914993456676865:SELL",
     "time": 1798292370459,
     "status": "SKIPPED",
@@ -10445,5 +10427,23 @@
     "pnl": null,
     "sourceTx": "0x6448034a21afc14d670f9e4791aa69669cb79beeb2e85e9a570889871e638ebc",
     "reason": "not enough cash ($0.01) for $1.42"
+  },
+  {
+    "id": "0x7c093ee56a9aa023232824628da1a3d1988231a72156a2da51f486e0542d9d66:614426332741756445022994681737333569229183614615221541418834296505532153856:BUY",
+    "time": 1798294610268,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "49ers vs. Chiefs",
+    "slug": "nfl-sf-kc-2026-12-27",
+    "outcome": "49ers",
+    "asset": "614426332741756445022994681737333569229183614615221541418834296505532153856",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c093ee56a9aa023232824628da1a3d1988231a72156a2da51f486e0542d9d66",
+    "reason": "not enough cash ($0.01) for $2.24"
   }
 ]
