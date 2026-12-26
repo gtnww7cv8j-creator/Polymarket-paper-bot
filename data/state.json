@@ -5326,7 +5326,7 @@
       "cost": 14.4465,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798160550003,
-      "lastPrice": 0.54,
+      "lastPrice": 0.535,
       "game": "nba-okc-min-2026-12-25",
       "crypto": false,
       "question": "nba-okc-min-2026-12-25:totals",
@@ -5362,7 +5362,7 @@
       "cost": 16.5163,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798175974284,
-      "lastPrice": 0.9541,
+      "lastPrice": 0.9338,
       "game": "nfl-buf-den-2026-12-25",
       "crypto": false,
       "question": "nfl-buf-den-2026-12-25:totals",
@@ -5497,6 +5497,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798245623381,
+  "updatedAt": 1798245679695,
   "startedAt": 1798025360029
 }
