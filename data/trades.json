@@ -3974,24 +3974,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $15 (0.1x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 0.98 contracts avg 0.678 · fee $0.00"
   },
   {
-    "id": "0x3801b96431b043797d921b715e5458ee0cf2084d62a17ad5b5e9229e7f80a57f:795203860758479166834971325093190844513780724242248943114277611654132793345:SELL",
-    "time": 1798286162751,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x6ac3d218dc5fe6a943a2a560734f66b2006d9c6f",
-    "traderName": "0x3cdE8864B83064B6C3Fea5e28453026F96a46Fc0-1779887524769",
-    "title": "Bitcoin Up or Down - December 26, 6:55AM-7:00AM ET",
-    "slug": "btc-updown-5m-1798286100",
-    "outcome": "Down",
-    "asset": "795203860758479166834971325093190844513780724242248943114277611654132793345",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3801b96431b043797d921b715e5458ee0cf2084d62a17ad5b5e9229e7f80a57f",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x1c57f06a3fdd794a408f773393e77d7c02ac534207d3460d55f858a88c5bb650:795203860758479166834971325093190844513780724242248943114277611654132793345:SELL",
     "time": 1798286162759,
     "status": "SKIPPED",
@@ -9372,5 +9354,23 @@
     "pnl": null,
     "sourceTx": "0x45f44415eac76927f2c7d0de831e482989d1b039e1119270f1433ce9d1591011",
     "reason": "not enough cash ($0.01) for $11.99"
+  },
+  {
+    "id": "0x4b0186dc6c7c00189cc355c8b536329ec116e26b8ea24c4d42127844d5681a30:729423381342545673281538780661143762078890425148720457762572397997325287424:BUY",
+    "time": 1798287980772,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Team Resilience vs Team Tidebound - Game 2 Winner",
+    "slug": "dota2-tr7-tt2-2026-12-26-game2",
+    "outcome": "Team Resilience",
+    "asset": "729423381342545673281538780661143762078890425148720457762572397997325287424",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4b0186dc6c7c00189cc355c8b536329ec116e26b8ea24c4d42127844d5681a30",
+    "reason": "not enough cash ($0.01) for $11.21"
   }
 ]
