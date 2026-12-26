@@ -8247,5 +8247,22 @@
     "pnl": null,
     "sourceTx": "0x53d3e673d55c37985aeadd01222c44139b841d6a2cd9826c3f9524092c489f67",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:462153623430293169328312075731256553877497045281278954385474890766768668673",
+    "time": 1798246223654,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "76ers vs. Lakers: O/U 222.5",
+    "slug": "nba-phi-lal-2026-12-25-total-222pt5",
+    "outcome": "Under",
+    "asset": "462153623430293169328312075731256553877497045281278954385474890766768668673",
+    "price": 0,
+    "shares": 36.64,
+    "usd": 0,
+    "pnl": -21.082,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

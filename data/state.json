@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.0496,
-  "realizedPnl": -3.5292,
+  "realizedPnl": -24.6112,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5218,7 +5218,7 @@
       "cost": 14.839,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798158618373,
-      "lastPrice": 0.3731,
+      "lastPrice": 0.3721,
       "game": "nba-den-gsw-2026-12-25",
       "crypto": false,
       "question": "nba-den-gsw-2026-12-25:moneyline",
@@ -5236,7 +5236,7 @@
       "cost": 18.0076,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798158704564,
-      "lastPrice": 0.385,
+      "lastPrice": 0.384,
       "game": "nba-okc-min-2026-12-25",
       "crypto": false,
       "question": "nba-okc-min-2026-12-25:moneyline",
@@ -5316,24 +5316,6 @@
       "usLong": true,
       "fees": 0.27
     },
-    "462153623430293169328312075731256553877497045281278954385474890766768668673": {
-      "asset": "462153623430293169328312075731256553877497045281278954385474890766768668673",
-      "conditionId": "0x010591d6a03b0fee048148f8dc8930d680000000000000000000000000000000",
-      "title": "76ers vs. Lakers: O/U 222.5",
-      "slug": "nba-phi-lal-2026-12-25-total-222pt5",
-      "outcome": "Under",
-      "shares": 36.64,
-      "cost": 21.082,
-      "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-      "openedAt": 1798160845838,
-      "lastPrice": 0.0509,
-      "game": "nba-phi-lal-2026-12-25",
-      "crypto": false,
-      "question": "nba-phi-lal-2026-12-25:totals",
-      "usSlug": "tsc-nba-phi-lal-2026-12-25-222pt5",
-      "usLong": false,
-      "fees": 0.18
-    },
     "781162565367866223386946899719609773732521266596413923797023149241657196545": {
       "asset": "781162565367866223386946899719609773732521266596413923797023149241657196545",
       "conditionId": "0x01ba1f51ebe6ef6e0834d1d45c0361fdb9000000000000000000000000000000",
@@ -5344,7 +5326,7 @@
       "cost": 16.5163,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798175974284,
-      "lastPrice": 0.825,
+      "lastPrice": 0.995,
       "game": "nfl-buf-den-2026-12-25",
       "crypto": false,
       "question": "nfl-buf-den-2026-12-25:totals",
@@ -5479,6 +5461,6 @@
       "fees": 0.13
     }
   },
-  "updatedAt": 1798246194284,
+  "updatedAt": 1798246249754,
   "startedAt": 1798025360029
 }
