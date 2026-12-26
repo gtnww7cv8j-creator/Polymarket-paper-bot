@@ -1,28 +1,28 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 01:50:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 01:51:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $154.00 | **-$11.00** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
+| $153.74 | **-$11.26** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $37.30 | HomeRunHazard |
-| Spread: Seahawks (-3.5) | Rams | $29.16 | $37.13 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $17.73 | HomeRunHazard |
-| Thunder vs. Timberwolves | Thunder | $18.01 | $12.90 | HomeRunHazard |
-| Nuggets vs. Warriors | Warriors | $15.28 | $15.54 | HomeRunHazard |
-| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $12.38 | HomeRunHazard |
+| Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $38.68 | HomeRunHazard |
+| Spread: Seahawks (-3.5) | Rams | $29.16 | $35.72 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.09 | HomeRunHazard |
+| Thunder vs. Timberwolves | Thunder | $18.01 | $11.72 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $15.46 | HomeRunHazard |
+| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $13.30 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
-| Rams vs. Seahawks | Rams | $5.72 | $5.30 | Multicoloured-Serf |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
+| Rams vs. Seahawks | Rams | $5.72 | $5.01 | Multicoloured-Serf |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
-| Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.16 | HomeRunHazard |
+| Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.17 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
