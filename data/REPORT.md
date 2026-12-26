@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 00:05:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 00:06:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -31,6 +31,7 @@ _Updated Sat, 26 Dec 2026 00:05:02 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 00:05 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.05 |  | trader paid 0.2700000963 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.18 contracts avg 0.274 · fee $0.00 |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.09 |  | trader paid 0.2700000772 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.32 contracts avg 0.274 · fee $0.00 |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
@@ -70,4 +71,3 @@ _Updated Sat, 26 Dec 2026 00:05:02 GMT · paper money only · Polymarket US pric
 | 12-25 04:23 | SETTLED | Spread: Texans (-4.5) | Eagles | $65.40 | $35.80 | market resolved: won (Polymarket US) |
 | 12-25 04:22 | SETTLED | Texans vs. Eagles | Eagles | $0.00 | -$19.82 | market resolved: lost (Polymarket US) |
 | 12-25 03:35 | SETTLED | Spread: UNLV (-4.5) | UNLV | $0.60 | $0.42 | market resolved: won (Polymarket US) |
-| 12-25 01:10 | BUY | Texans vs. Eagles: O/U 34.5 | Over | $0.03 |  | trader paid 0.5100001617 · trader bet $1 vs usual $165 (0.0x) · Polymarket US tsc-nfl-hou-phi-2026-12-24-total-34pt5 · 0.05 contracts avg 0.515 · fee $0.00 |
