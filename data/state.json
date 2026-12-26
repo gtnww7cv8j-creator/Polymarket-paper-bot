@@ -5312,7 +5312,7 @@
       "cost": 5.1945,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256641896,
-      "lastPrice": 0.7889,
+      "lastPrice": 0.79,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:moneyline",
@@ -5330,7 +5330,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.535,
+      "lastPrice": 0.528,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5501,6 +5501,6 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798286873599,
+  "updatedAt": 1798286916669,
   "startedAt": 1798025360029
 }
