@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 22:53:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 22:54:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.12 | **-$73.88** | $9.75 | -$73.07 | $9.97 | 15 | 26 / 25 / 9 |
+| $91.04 | **-$73.96** | $0.64 | -$73.07 | $10.05 | 16 | 26 / 25 / 9 |
 
 ## Open bets
 
@@ -13,6 +13,7 @@ _Updated Sat, 26 Dec 2026 22:53:13 GMT · paper money only · Polymarket US pric
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.73 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.50 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.19 | HomeRunHazard |
+| Spread: Magic (-1.5) | Magic | $9.11 | $9.03 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
 | Bengals vs. Colts | Bengals | $5.19 | $5.43 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
@@ -30,6 +31,7 @@ _Updated Sat, 26 Dec 2026 22:53:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 22:53 | BUY | Spread: Magic (-1.5) | Magic | $9.11 |  | trader paid 0.59 · trader bet $63 vs usual $34 (1.8x) · Polymarket US asc-nba-tor-orl-2026-12-26-pos-1pt5 · 15.3 contracts avg 0.59 · fee $0.08 |
 | 12-26 22:51 | BUY | Spread: Grizzlies (-9.5) | Clippers | $0.00 |  | Polymarket US /markets/asc-nba-mem-lac-2026-12-26-neg-9pt5/book -> rate limited |
 | 12-26 22:51 | BUY | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.66 |  | trader paid 0.54 · trader bet $12 vs usual $89 (0.1x) · Polymarket US tsc-nhl-tb-fla-2026-12-26-6pt5 · 1.18 contracts avg 0.55 · fee $0.01 |
 | 12-26 22:51 | BUY | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.33 |  | trader paid 0.54 · trader bet $6 vs usual $89 (0.1x) · Polymarket US tsc-nhl-tb-fla-2026-12-26-6pt5 · 0.6 contracts avg 0.55 · fee $0.00 |
@@ -69,4 +71,3 @@ _Updated Sat, 26 Dec 2026 22:53:13 GMT · paper money only · Polymarket US pric
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 |  | Polymarket US /markets/atc-epl-ast-lee-2026-12-26-ast/book -> rate limited |
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.10 | -$0.08 | sold 1% (mirrors trader) · Polymarket US 0.32 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 | -$0.00 | sold 0% (mirrors trader) · Polymarket US 0.01 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.10 | -$0.07 | sold 1% (mirrors trader) · Polymarket US 0.3 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
