@@ -5330,7 +5330,7 @@
       "cost": 5.1592,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256888899,
-      "lastPrice": 0.55,
+      "lastPrice": 0.5448,
       "game": "cfb-vir-nw-2026-12-26",
       "crypto": false,
       "question": "cfb-vir-nw-2026-12-26:totals",
@@ -5348,7 +5348,7 @@
       "cost": 19.6453,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798257040502,
-      "lastPrice": 0.385,
+      "lastPrice": 0.39,
       "game": "nfl-cle-bal-2026-12-27",
       "crypto": false,
       "question": "nfl-cle-bal-2026-12-27:moneyline",
@@ -5420,7 +5420,7 @@
       "cost": 14.0536,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798266264583,
-      "lastPrice": 0.7568,
+      "lastPrice": 0.7602,
       "game": "nba-mem-lac-2026-12-26",
       "crypto": false,
       "question": "nba-mem-lac-2026-12-26:moneyline",
@@ -5474,7 +5474,7 @@
       "cost": 2.606,
       "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
       "openedAt": 1798269162184,
-      "lastPrice": 0.45,
+      "lastPrice": 0.4446,
       "game": "epl-hul-liv-2026-12-26-more-markets",
       "crypto": false,
       "question": "epl-hul-liv-2026-12-26-more-markets:totals",
@@ -5492,7 +5492,7 @@
       "cost": 3.3177,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798290252593,
-      "lastPrice": 0.5757,
+      "lastPrice": 0.581,
       "game": "nba-phx-dal-2026-12-26",
       "crypto": false,
       "question": "nba-phx-dal-2026-12-26:moneyline",
@@ -5501,6 +5501,6 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798295432934,
+  "updatedAt": 1798295515983,
   "startedAt": 1798025360029
 }
