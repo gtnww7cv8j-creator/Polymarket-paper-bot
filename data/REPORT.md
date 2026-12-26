@@ -1,28 +1,28 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:19:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:20:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.98 | **$9.98** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
+| $172.89 | **$7.89** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $24.51 | HomeRunHazard |
-| Spread: Seahawks (-3.5) | Rams | $29.16 | $33.71 | HomeRunHazard |
+| Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $27.71 | HomeRunHazard |
+| Spread: Seahawks (-3.5) | Rams | $29.16 | $34.60 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $19.56 | HomeRunHazard |
-| Thunder vs. Timberwolves | Thunder | $18.01 | $42.75 | HomeRunHazard |
+| Thunder vs. Timberwolves | Thunder | $18.01 | $35.92 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $15.28 | $16.25 | HomeRunHazard |
-| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $18.60 | HomeRunHazard |
+| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $19.37 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
-| Rams vs. Seahawks | Rams | $5.72 | $4.04 | Multicoloured-Serf |
+| Rams vs. Seahawks | Rams | $5.72 | $3.91 | Multicoloured-Serf |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
-| Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.00 | HomeRunHazard |
+| Spread: Timberwolves (-6.5) | Timberwolves | $0.14 | $0.01 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
