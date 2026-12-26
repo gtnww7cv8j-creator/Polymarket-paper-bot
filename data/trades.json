@@ -2608,24 +2608,6 @@
     "reason": "trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01"
   },
   {
-    "id": "0xb525734b8e31fbc8449497d7de7395cb672ece0f82f84e85441fc4b80df2edb9:689125771526328627548649469755673275120847475404479303350498300548872142848:BUY",
-    "time": 1798241475013,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xee00ba338c59557141789b127927a55f5cc5cea1",
-    "traderName": "S-Works",
-    "title": "76ers vs. Lakers",
-    "slug": "nba-phi-lal-2026-12-25",
-    "outcome": "76ers",
-    "asset": "689125771526328627548649469755673275120847475404479303350498300548872142848",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb525734b8e31fbc8449497d7de7395cb672ece0f82f84e85441fc4b80df2edb9",
-    "reason": "we already hold the other side (Lakers)"
-  },
-  {
     "id": "0x2867faadb397ac6aa5a30b616c7a74e43bc525149e72b1addc932b6958ede1ee:849794627870980465537684389800247206831474828570346263135505144331542462464:BUY",
     "time": 1798241475318,
     "status": "SKIPPED",
@@ -8155,6 +8137,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xd447271fc8d888faff5e2f946f8170750563e12af2dbfb8dab57067e5753881d",
+    "reason": "not enough cash ($0.01) for $15.24"
+  },
+  {
+    "id": "0x6cbda4a7426b9dae197a965189c760d8bc6d1e596cac3f45c7582a8aba47a978:711898546865486741982463876577078899129762196669101638515495469478685179905:BUY",
+    "time": 1798244552704,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "1H Spread: Seahawks (-2.5)",
+    "slug": "nfl-la-sea-2026-12-26-1h-spread-home-2pt5",
+    "outcome": "Rams",
+    "asset": "711898546865486741982463876577078899129762196669101638515495469478685179905",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6cbda4a7426b9dae197a965189c760d8bc6d1e596cac3f45c7582a8aba47a978",
     "reason": "not enough cash ($0.01) for $15.24"
   }
 ]
