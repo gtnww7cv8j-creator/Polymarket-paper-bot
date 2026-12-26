@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 06:35:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 06:36:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.58 | **-$45.42** | $10.03 | -$42.87 | $9.68 | 14 | 25 / 20 / 6 |
+| $119.59 | **-$45.41** | $10.03 | -$42.87 | $9.68 | 14 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Sat, 26 Dec 2026 06:35:29 GMT · paper money only · Polymarket US pric
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.83 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | 0x84cfffc3 |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
