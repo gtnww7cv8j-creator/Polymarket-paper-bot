@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 22:59:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:00:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.62 | **-$74.38** | $0.56 | -$73.07 | $10.05 | 17 | 26 / 25 / 9 |
+| $90.45 | **-$74.55** | $0.56 | -$73.07 | $10.05 | 17 | 26 / 25 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.40 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.75 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.50 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.19 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $9.03 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
-| Bengals vs. Colts | Bengals | $5.19 | $5.08 | 0x84cfffc3 |
+| Bengals vs. Colts | Bengals | $5.19 | $5.13 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.95 | Multicoloured-Serf |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.80 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.22 | 0x84cfffc3 |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
-| Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.01 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.00 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.30 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.17 | $0.17 | HomeRunHazard |
 | Pelicans vs. Nets | Pelicans | $0.08 | $0.08 | Multicoloured-Serf |
