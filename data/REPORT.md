@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:47:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:48:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.65 | **-$13.35** | $6.72 | -$16.40 | $8.80 | 15 | 23 / 15 / 6 |
+| $151.47 | **-$13.53** | $1.56 | -$16.40 | $8.85 | 16 | 23 / 15 / 6 |
 
 ## Open bets
 
@@ -14,10 +14,11 @@ _Updated Sat, 26 Dec 2026 03:47:37 GMT · paper money only · Polymarket US pric
 | Spread: Seahawks (-3.5) | Rams | $29.16 | $20.25 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $22.86 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $17.07 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $20.73 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $20.60 | HomeRunHazard |
 | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $19.10 | HomeRunHazard |
 | Rams vs. Seahawks | Rams | $5.72 | $2.14 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | mooseborzoi |
+| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.11 | mooseborzoi |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.74 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
@@ -30,6 +31,7 @@ _Updated Sat, 26 Dec 2026 03:47:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 03:48 | BUY | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 |  | trader paid 0.53 · trader bet $40 vs usual $38 (1.0x) · Polymarket US tsc-cfb-vir-nw-2026-12-26-total-42pt5 · 9.64 contracts avg 0.53 · fee $0.05 |
 | 12-26 03:47 | BUY | Bengals vs. Colts | Bengals | $0.93 |  | trader paid 0.79 · trader bet $7 vs usual $38 (0.2x) · Polymarket US aec-nfl-cin-ind-2026-12-26-v2 · 1.18 contracts avg 0.79 · fee $0.00 |
 | 12-26 03:46 | BUY | Bengals vs. Colts: O/U 52.5 | Over | $0.75 |  | trader paid 0.51 · trader bet $6 vs usual $38 (0.1x) · Polymarket US tsc-nfl-cin-ind-2026-12-26-total-52pt5 · 1.43 contracts avg 0.515 · fee $0.01 |
 | 12-26 03:45 | SETTLED | Thunder vs. Timberwolves: O/U 221.5 | Over | $0.00 | -$29.57 | market resolved: lost (Polymarket US) |
@@ -69,4 +71,3 @@ _Updated Sat, 26 Dec 2026 03:47:37 GMT · paper money only · Polymarket US pric
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.05 |  | trader paid 0.2700000963 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.18 contracts avg 0.274 · fee $0.00 |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.09 |  | trader paid 0.2700000772 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.32 contracts avg 0.274 · fee $0.00 |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
-| 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.07 |  | trader paid 0.2700000768 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.25 contracts avg 0.274 · fee $0.00 |
