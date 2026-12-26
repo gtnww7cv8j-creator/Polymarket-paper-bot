@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 20:42:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 20:43:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -18,7 +18,7 @@ _Updated Sat, 26 Dec 2026 20:42:38 GMT · paper money only · Polymarket US pric
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $8.08 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.26 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.12 | HomeRunHazard |
-| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $0.17 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $0.17 | 0x492442ea |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $0.10 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.76 | 0x84cfffc3 |
