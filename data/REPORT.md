@@ -1,20 +1,20 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:57:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:58:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $149.11 | **-$15.89** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
+| $151.75 | **-$13.25** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $42.65 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $43.93 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Rams | $29.16 | $12.59 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $20.29 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $21.40 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $17.60 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $17.87 | HomeRunHazard |
 | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $23.85 | HomeRunHazard |
 | Rams vs. Seahawks | Rams | $5.72 | $1.05 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
