@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 21:10:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 21:11:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $88.61 | **-$76.39** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
+| $88.51 | **-$76.49** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 26 Dec 2026 21:10:24 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.70 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.34 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.21 | HomeRunHazard |
-| Spread: James Madison (-6.5) | James Madison | $5.73 | $9.02 | 0x84cfffc3 |
+| Spread: James Madison (-6.5) | James Madison | $5.73 | $8.92 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.26 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.11 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |

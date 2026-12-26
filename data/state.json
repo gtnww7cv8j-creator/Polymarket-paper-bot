@@ -5367,7 +5367,7 @@
       "cost": 5.728,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798259632195,
-      "lastPrice": 0.8272,
+      "lastPrice": 0.8181,
       "game": "cfb-jmad-pitt-2026-12-26",
       "crypto": false,
       "question": "cfb-jmad-pitt-2026-12-26:spreads",
@@ -5448,6 +5448,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798319410681,
+  "updatedAt": 1798319479704,
   "startedAt": 1798025360029
 }
