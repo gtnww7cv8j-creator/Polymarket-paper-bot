@@ -5295,7 +5295,7 @@
       "cost": 5.1945,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256641896,
-      "lastPrice": 0.8529,
+      "lastPrice": 0.802,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.6101,
+      "lastPrice": 0.485,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5367,7 +5367,7 @@
       "cost": 5.728,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798259632195,
-      "lastPrice": 0.8572,
+      "lastPrice": 0.8672,
       "game": "cfb-jmad-pitt-2026-12-26",
       "crypto": false,
       "question": "cfb-jmad-pitt-2026-12-26:spreads",
@@ -5448,6 +5448,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798322971239,
+  "updatedAt": 1798323039811,
   "startedAt": 1798025360029
 }
