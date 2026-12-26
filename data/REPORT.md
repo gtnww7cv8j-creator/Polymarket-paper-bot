@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 23:09:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:10:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.69 | **-$74.31** | $0.36 | -$73.07 | $10.05 | 19 | 26 / 25 / 10 |
+| $90.69 | **-$74.31** | $0.23 | -$73.07 | $10.05 | 19 | 26 / 25 / 10 |
 
 ## Open bets
 
@@ -24,7 +24,7 @@ _Updated Sat, 26 Dec 2026 23:09:41 GMT · paper money only · Polymarket US pric
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.00 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.24 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.24 | $0.24 | HomeRunHazard |
-| Pelicans vs. Nets | Pelicans | $0.08 | $0.08 | Multicoloured-Serf |
+| Pelicans vs. Nets | Pelicans | $0.21 | $0.21 | Multicoloured-Serf |
 | Spread: Mavericks (-5.5) | Suns | $0.08 | $0.08 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.06 | $0.06 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
@@ -34,6 +34,7 @@ _Updated Sat, 26 Dec 2026 23:09:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 23:09 | BUY | Pelicans vs. Nets | Pelicans | $0.13 |  | trader paid 0.4300000114 · trader bet $2 vs usual $56 (0.0x) · Polymarket US aec-nba-no-bkn-2026-12-26-v2 · 0.3 contracts avg 0.432 · fee $0.00 |
 | 12-26 23:08 | BUY | Grizzlies vs. Clippers: O/U 221.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mem-lac-2026-12-26-221pt5/book -> rate limited |
 | 12-26 23:07 | BUY | Spread: Mavericks (-5.5) | Suns | $0.08 |  | trader paid 0.59 · trader bet $3 vs usual $192 (0.0x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.13 contracts avg 0.6 · fee $0.00 |
 | 12-26 23:07 | BUY | Spread: Pistons (-3.5) | Bulls | $0.06 |  | trader paid 0.44 · trader bet $2 vs usual $192 (0.0x) · Polymarket US asc-nba-det-chi-2026-12-26-neg-3pt5 · 0.13 contracts avg 0.45 · fee $0.00 |
@@ -73,4 +74,3 @@ _Updated Sat, 26 Dec 2026 23:09:41 GMT · paper money only · Polymarket US pric
 | 12-26 12:57 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.89 | -$0.65 | sold 17% (mirrors trader) · Polymarket US 2.73 contracts avg 0.33 (book ran out, partial) · fee $0.01 |
 | 12-26 12:57 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.17 | -$0.12 | sold 3% (mirrors trader) · Polymarket US 0.52 contracts avg 0.33 (book ran out, partial) · fee $0.00 |
 | 12-26 12:57 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.58 | -$0.43 | sold 10% (mirrors trader) · Polymarket US 1.78 contracts avg 0.33 (book ran out, partial) · fee $0.01 |
-| 12-26 12:57 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.94 | -$0.69 | sold 14% (mirrors trader) · Polymarket US 2.88 contracts avg 0.33 (book ran out, partial) · fee $0.01 |
