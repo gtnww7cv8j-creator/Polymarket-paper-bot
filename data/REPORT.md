@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:55:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:56:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.46 | **-$13.54** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
+| $149.44 | **-$15.56** | $0.07 | -$16.54 | $8.87 | 16 | 23 / 16 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $42.02 | HomeRunHazard |
-| Spread: Seahawks (-3.5) | Rams | $29.16 | $14.94 | HomeRunHazard |
+| Spread: Seahawks (-3.5) | Rams | $29.16 | $12.59 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $21.02 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $17.40 | HomeRunHazard |
-| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $23.58 | HomeRunHazard |
-| Rams vs. Seahawks | Rams | $5.72 | $1.44 | Multicoloured-Serf |
-| Bengals vs. Colts | Bengals | $5.19 | $5.17 | mooseborzoi |
+| Nuggets vs. Warriors | Warriors | $15.28 | $17.84 | HomeRunHazard |
+| Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $23.85 | HomeRunHazard |
+| Rams vs. Seahawks | Rams | $5.72 | $1.05 | Multicoloured-Serf |
+| Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.87 | mooseborzoi |
 | Browns vs. Ravens | Browns | $1.49 | $1.46 | mooseborzoi |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.72 | mooseborzoi |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.33 | HomeRunHazard |
