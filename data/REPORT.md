@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:02:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:03:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $150.39 | **-$14.61** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
+| $156.08 | **-$8.92** | $0.01 | -$15.90 | $8.43 | 14 | 22 / 14 / 6 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sat, 26 Dec 2026 03:02:26 GMT · paper money only · Polymarket US pric
 | Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $26.65 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Rams | $29.16 | $31.45 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $19.56 | HomeRunHazard |
-| Thunder vs. Timberwolves | Thunder | $18.01 | $22.79 | HomeRunHazard |
+| Thunder vs. Timberwolves | Thunder | $18.01 | $28.48 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $15.28 | $15.97 | HomeRunHazard |
 | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 | $15.15 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.11 | HomeRunHazard |
