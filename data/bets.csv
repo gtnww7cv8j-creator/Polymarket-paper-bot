@@ -53,7 +53,7 @@
 "2026-12-26 00:07","Bills vs. Broncos","Broncos","NFL","Multicoloured-Serf",6.75,25.34,0.00,-6.75,"Lost"
 "2026-12-26 00:46","Rams vs. Seahawks: O/U 40.5","Under","NFL","HomeRunHazard",15.15,26.35,26.35,11.20,"Won"
 "2026-12-26 01:12","Spread: Seahawks (-3.5)","Rams","NFL","HomeRunHazard",29.16,59.51,0.00,-29.16,"Lost"
-"2026-12-26 01:26","Spread: Buccaneers (-2.5)","Buccaneers","NFL","HomeRunHazard",0.03,0.05,0.03,-0.00,"Open"
+"2026-12-26 01:26","Spread: Buccaneers (-2.5)","Buccaneers","NFL","HomeRunHazard",0.03,0.05,0.03,0.00,"Open"
 "2026-12-26 01:26","Rams vs. Seahawks","Rams","NFL","Multicoloured-Serf",5.72,11.32,0.00,-5.72,"Lost"
 "2026-12-26 03:42","Will Aston Villa FC win on 2026-12-26?","No","Soccer","Multicoloured-Serf",17.23,30.48,16.30,-0.93,"Open"
 "2026-12-26 03:42","Bengals vs. Colts","Bengals","NFL","mooseborzoi",5.19,6.55,5.17,-0.03,"Open"
@@ -72,4 +72,4 @@
 "Fees paid (already in P&L)",,,,,,,9.78,,
 "Cash on hand",,,,,,,0.01,,
 "Account value",,,,,165.00,,119.05,-45.95,"P&L vs $165 start"
-"Updated 2026-12-26 08:39 UTC · paper money only"
+"Updated 2026-12-26 08:40 UTC · paper money only"
