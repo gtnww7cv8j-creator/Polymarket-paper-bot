@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 06:06:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 06:07:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $122.10 | **-$42.90** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
+| $121.89 | **-$43.11** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
 
 ## Open bets
 
@@ -12,15 +12,15 @@ _Updated Sat, 26 Dec 2026 06:06:12 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $63.02 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $1.43 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.36 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.76 | Multicoloured-Serf |
 | Nuggets vs. Warriors | Warriors | $15.28 | $0.08 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.83 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.06 | 0x84cfffc3 |
-| Spread: Vikings (-6.5) | Commanders | $2.50 | $2.42 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $2.50 | $2.45 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.76 | 0x84cfffc3 |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.34 | HomeRunHazard |
