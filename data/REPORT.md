@@ -1,25 +1,26 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 06:55:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 06:56:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.37 | **-$45.63** | $4.26 | -$42.87 | $9.74 | 15 | 25 / 20 / 6 |
+| $119.67 | **-$45.33** | $3.28 | -$42.87 | $9.75 | 16 | 25 / 20 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $29.08 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $29.41 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
-| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
+| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.76 | Multicoloured-Serf |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $13.89 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.80 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.58 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.71 | HomeRunHazard |
-| Spread: James Madison (-6.5) | James Madison | $5.73 | $5.83 | 0x84cfffc3 |
+| Spread: James Madison (-6.5) | James Madison | $5.73 | $5.88 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | 0x84cfffc3 |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
+| Trail Blazers vs. Wizards | Trail Blazers | $0.98 | $0.97 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
@@ -30,6 +31,7 @@ _Updated Sat, 26 Dec 2026 06:55:02 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 06:55 | BUY | Trail Blazers vs. Wizards | Trail Blazers | $0.98 |  | trader paid 0.6700001056 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 1.43 contracts avg 0.678 · fee $0.01 |
 | 12-26 06:53 | BUY | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 |  | trader paid 0.5100000176 · trader bet $10 vs usual $9 (1.2x) · Polymarket US tsc-nhl-pit-car-2026-12-26-6pt5 · 10.98 contracts avg 0.52 · fee $0.06 |
 | 12-26 06:30 | BUY | Grizzlies vs. Clippers | Grizzlies | $11.98 |  | trader paid 0.74 · trader bet $47 vs usual $8 (5.7x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 15.87 contracts avg 0.751 · fee $0.06 |
 | 12-26 06:24 | BUY | Spread: Vikings (-6.5) | Commanders | $0.07 |  | trader paid 0.46 · trader bet $6 vs usual $7 (0.9x) · trimmed to $0.07 by the $30.06 bet limit · Polymarket US asc-nfl-was-min-2026-12-26-pos-6pt5 · 0.15 contracts avg 0.465 · fee $0.00 |
@@ -69,4 +71,3 @@ _Updated Sat, 26 Dec 2026 06:55:02 GMT · paper money only · Polymarket US pric
 | 12-26 03:42 | BUY | Bengals vs. Colts | Bengals | $0.00 |  | Polymarket US /markets/aec-nfl-cin-ind-2026-12-26-v2/book -> rate limited |
 | 12-26 03:42 | BUY | Will Aston Villa FC win on 2026-12-26? | No | $17.23 |  | trader paid 0.5500000002 · trader bet $614 vs usual $22 (28.3x) · Polymarket US atc-epl-ast-lee-2026-12-26-ast · 30.48 contracts avg 0.56 · fee $0.16 |
 | 12-26 03:42 | BUY | Nuggets vs. Warriors: O/U 235.5 | Under | $17.20 |  | trader paid 0.4700000005 · trader bet $430 vs usual $64 (6.8x) · Polymarket US tsc-nba-den-gs-2026-12-25-235pt5 · 35.45 contracts avg 0.48 · fee $0.18 |
-| 12-26 03:42 | SETTLED | Thunder vs. Timberwolves | Thunder | $47.08 | $29.07 | market resolved: won (Polymarket US) |
