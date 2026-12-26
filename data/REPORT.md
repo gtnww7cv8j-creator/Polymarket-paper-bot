@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 06:43:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 06:44:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.62 | **-$45.38** | $10.03 | -$42.87 | $9.68 | 14 | 25 / 20 / 6 |
+| $119.49 | **-$45.51** | $10.03 | -$42.87 | $9.68 | 14 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 26 Dec 2026 06:43:43 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $13.89 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.68 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.55 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.83 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | 0x84cfffc3 |
