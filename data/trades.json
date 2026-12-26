@@ -3936,24 +3936,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 1.43 contracts avg 0.678 · fee $0.01"
   },
   {
-    "id": "0xe9d95aceb41d9b3702f6d32e591084f929f85d68ed6c3c4caa909cf1ab70d0ad:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
-    "time": 1798269160969,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Bengals vs. Colts",
-    "slug": "nfl-cin-ind-2026-12-27",
-    "outcome": "Colts",
-    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe9d95aceb41d9b3702f6d32e591084f929f85d68ed6c3c4caa909cf1ab70d0ad",
-    "reason": "we already hold the other side (Bengals)"
-  },
-  {
     "id": "0x2c9fcfa42f18da422c63e675b44a90bc2e03a87d3baafbedf2b6ce8f0945b67d:492150827980618187827086739583589410641439509149902334378278067464877113344:BUY",
     "time": 1798269162184,
     "status": "FILLED",
@@ -3971,24 +3953,6 @@
     "sourceTx": "0x2c9fcfa42f18da422c63e675b44a90bc2e03a87d3baafbedf2b6ce8f0945b67d",
     "fee": 0.03,
     "reason": "trader paid 0.46 · trader bet $7079 vs usual $13551 (0.5x) · Polymarket US tsc-epl-hul-liv-2026-12-26-3pt5 · 5.6 contracts avg 0.46 · fee $0.03"
-  },
-  {
-    "id": "0xa877aeeb37231842ea940a923e85ff499f19c1982b3dacfe5bea4f1a85cdbd04:515755952457917218149062694876347792036289664732246384867601395623334510593:SELL",
-    "time": 1798269162538,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xe802a40f09cffad705ae0a2a870a7316eab74ab8",
-    "traderName": "0xBCc817Fa03D1C1dDa413043F0D4f5C911Ad519C7-1779887203308",
-    "title": "Bitcoin Up or Down - December 26, 2:10AM-2:15AM ET",
-    "slug": "btc-updown-5m-1798269000",
-    "outcome": "Down",
-    "asset": "515755952457917218149062694876347792036289664732246384867601395623334510593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa877aeeb37231842ea940a923e85ff499f19c1982b3dacfe5bea4f1a85cdbd04",
-    "reason": "no matching position to sell"
   },
   {
     "id": "0x75bba62551226d5e0c3d190e20b2ebb38643564e346992fc5c35a91ae8d12ee1:515755952457917218149062694876347792036289664732246384867601395623334510593:SELL",
@@ -9353,5 +9317,41 @@
     "pnl": null,
     "sourceTx": "0x29feba934d25c35092b15b25cade6a1d5665f71829a644081ab1c2faf007c397",
     "reason": "overlaps a bet we hold: Spread: James Madison (-6.5) (James Madison)"
+  },
+  {
+    "id": "0xb684b569b52757c6320c267d6a9387f692c88db1eb3d7995d09bf8852ede0773:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
+    "time": 1798271680624,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Bengals vs. Colts",
+    "slug": "nfl-cin-ind-2026-12-27",
+    "outcome": "Colts",
+    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb684b569b52757c6320c267d6a9387f692c88db1eb3d7995d09bf8852ede0773",
+    "reason": "we already hold the other side (Bengals)"
+  },
+  {
+    "id": "0x2f4d9c2edb35634aef0fb1bf457903ee755d23d742164cf25b7ed1a9a0cebe8f:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
+    "time": 1798271680635,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Bengals vs. Colts",
+    "slug": "nfl-cin-ind-2026-12-27",
+    "outcome": "Colts",
+    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2f4d9c2edb35634aef0fb1bf457903ee755d23d742164cf25b7ed1a9a0cebe8f",
+    "reason": "we already hold the other side (Bengals)"
   }
 ]
