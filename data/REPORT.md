@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 11:41:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 11:42:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.84 | **-$45.16** | $0.01 | -$42.87 | $9.78 | 17 | 25 / 20 / 6 |
+| $119.73 | **-$45.27** | $0.01 | -$42.87 | $9.78 | 17 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -12,15 +12,15 @@ _Updated Sat, 26 Dec 2026 11:41:55 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.41 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
-| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.76 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.19 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.42 | HomeRunHazard |
+| Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.12 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.55 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.99 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.16 | 0x84cfffc3 |
-| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.52 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.62 | HomeRunHazard |
+| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.49 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.63 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
