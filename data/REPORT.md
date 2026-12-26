@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 10:38:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 10:39:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.20 | **-$45.80** | $0.01 | -$42.87 | $9.78 | 17 | 25 / 20 / 6 |
+| $119.11 | **-$45.89** | $0.01 | -$42.87 | $9.78 | 17 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Sat, 26 Dec 2026 10:38:09 GMT · paper money only · Polymarket US pric
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.99 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
-| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.06 | 0x84cfffc3 |
+| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | 0x84cfffc3 |
 | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.49 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.62 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
