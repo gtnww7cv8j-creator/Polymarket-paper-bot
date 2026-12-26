@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 07:11:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 07:12:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.19 | **-$45.81** | $3.28 | -$42.87 | $9.75 | 16 | 25 / 20 / 6 |
+| $119.06 | **-$45.94** | $3.28 | -$42.87 | $9.75 | 16 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 26 Dec 2026 07:11:30 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.30 | Multicoloured-Serf |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $13.96 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.67 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $12.06 | $11.55 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.88 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | 0x84cfffc3 |
