@@ -5100,24 +5100,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x52e608dff17d3a64cdbfe80ff562e18764300d4885b6f2d45842749fe0664a6a:685052281752078202947394258261856265196447415972239258077956515185712693248:BUY",
-    "time": 1798317102849,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Illinois vs. North Carolina: O/U 45.5",
-    "slug": "cfb-ill-ncar-2026-12-26-total-45pt5",
-    "outcome": "Over",
-    "asset": "685052281752078202947394258261856265196447415972239258077956515185712693248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x52e608dff17d3a64cdbfe80ff562e18764300d4885b6f2d45842749fe0664a6a",
-    "reason": "not enough cash ($0.01) for $2.11"
-  },
-  {
     "id": "0x69f04ea639c910c95e609757888966f991bd49c487f5220b9b1d6332a3b804ef:578239252675258743440060491169047661071715160181470909737303479056190144512:BUY",
     "time": 1798317102856,
     "status": "SKIPPED",
@@ -10497,6 +10479,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xea299798cadb9b17a2fdd9c4fabd764450969c5c4af54ab4439200d8b3f9f339",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe3acb933df58247f979306a628910c969e72f35613d3197d7edf7aa92aba166d:513670004264534521037849983185288770696741959904769504292191275076378689537:SELL",
+    "time": 1798317894776,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Bengals vs. Colts",
+    "slug": "nfl-cin-ind-2026-12-27",
+    "outcome": "Colts",
+    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe3acb933df58247f979306a628910c969e72f35613d3197d7edf7aa92aba166d",
     "reason": "no matching position to sell"
   }
 ]
