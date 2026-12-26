@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 04:31:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 04:32:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.57 | **-$17.43** | $26.42 | -$5.34 | $8.87 | 15 | 24 / 16 / 6 |
+| $147.48 | **-$17.52** | $17.24 | -$5.34 | $8.98 | 16 | 24 / 16 / 6 |
 
 ## Open bets
 
@@ -15,10 +15,11 @@ _Updated Sat, 26 Dec 2026 04:31:46 GMT · paper money only · Polymarket US pric
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $25.80 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
 | Nuggets vs. Warriors | Warriors | $15.28 | $23.31 | HomeRunHazard |
+| Browns vs. Ravens | Browns | $8.63 | $8.52 | mooseborzoi |
 | Rams vs. Seahawks | Rams | $5.72 | $0.01 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | mooseborzoi |
-| Browns vs. Ravens | Browns | $1.49 | $1.44 | mooseborzoi |
+| Spread: Vikings (-6.5) | Commanders | $2.04 | $2.02 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
@@ -30,6 +31,10 @@ _Updated Sat, 26 Dec 2026 04:31:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 04:32 | BUY | Browns vs. Ravens | Browns | $6.11 |  | trader paid 0.39 · trader bet $19 vs usual $15 (1.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 15.42 contracts avg 0.391 · fee $0.08 |
+| 12-26 04:32 | BUY | Bengals vs. Colts: O/U 52.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nfl-cin-ind-2026-12-26-total-52pt5/book -> rate limited |
+| 12-26 04:32 | BUY | Browns vs. Ravens | Browns | $1.04 |  | trader paid 0.39 · trader bet $3 vs usual $15 (0.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 2.63 contracts avg 0.391 · fee $0.01 |
+| 12-26 04:32 | BUY | Spread: Vikings (-6.5) | Commanders | $2.04 |  | trader paid 0.46 · trader bet $26 vs usual $63 (0.4x) · Polymarket US asc-nfl-was-min-2026-12-26-pos-6pt5 · 4.34 contracts avg 0.465 · fee $0.02 |
 | 12-26 04:31 | SETTLED | Rams vs. Seahawks: O/U 40.5 | Under | $26.35 | $11.20 | market resolved: won (Polymarket US) |
 | 12-26 03:50 | BUY | Browns vs. Ravens | Browns | $0.50 |  | trader paid 0.39 · trader bet $4 vs usual $36 (0.1x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 1.25 contracts avg 0.391 · fee $0.01 |
 | 12-26 03:50 | BUY | Browns vs. Ravens | Browns | $0.99 |  | trader paid 0.39 · trader bet $7 vs usual $36 (0.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 2.5 contracts avg 0.391 · fee $0.01 |
@@ -66,7 +71,3 @@ _Updated Sat, 26 Dec 2026 04:31:46 GMT · paper money only · Polymarket US pric
 | 12-26 00:47 | SETTLED | 76ers vs. Lakers | Lakers | $0.00 | -$3.63 | market resolved: lost (Polymarket US) |
 | 12-26 00:46 | BUY | Bills vs. Broncos | Broncos | $6.45 |  | trader paid 0.25 · trader bet $66 vs usual $51 (1.3x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 24.9 contracts avg 0.255 · fee $0.10 |
 | 12-26 00:46 | BUY | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 |  | trader paid 0.56 · trader bet $1120 vs usual $11 (103.4x) · Polymarket US tsc-nfl-lar-sea-2026-12-25-total-40pt5 · 26.35 contracts avg 0.57 · fee $0.13 |
-| 12-26 00:45 | BUY | Thunder vs. Timberwolves: O/U 221.5 | Over | $15.13 |  | trader paid 0.54 · trader bet $7116 vs usual $10 (697.6x) · Polymarket US tsc-nba-okc-min-2026-12-25-221pt5 · 27.25 contracts avg 0.55 · fee $0.14 |
-| 12-26 00:44 | SETTLED | Spread: Lakers (-4.5) | 76ers | $39.77 | $18.08 | market resolved: won (Polymarket US) |
-| 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.16 |  | trader paid 0.6700000455 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.23 contracts avg 0.687 · fee $0.00 |
-| 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.14 |  | trader paid 0.6700000849 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.21 contracts avg 0.687 · fee $0.00 |
