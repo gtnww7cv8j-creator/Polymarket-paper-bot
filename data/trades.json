@@ -3974,24 +3974,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $15 (0.1x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 0.98 contracts avg 0.678 · fee $0.00"
   },
   {
-    "id": "0xfa994fc04b1f9cfa555737ee6c742828a23a585351ecd1d8ee3a1ddf1bcba8f5:301780531477010074894679695533442108695800044671962930710673285733121069297:BUY",
-    "time": 1798278400721,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Matt Damon win Best Actor at the 99th Academy Awards?",
-    "slug": "will-matt-damon-win-best-actor-at-the-99th-academy-awards-20260727174302925",
-    "outcome": "No",
-    "asset": "301780531477010074894679695533442108695800044671962930710673285733121069297",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfa994fc04b1f9cfa555737ee6c742828a23a585351ecd1d8ee3a1ddf1bcba8f5",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xbed5015bd969b8d7b53fb900fd9aa372982a24114adae8be8e2bdbabba192c2d:13141944524336402630186891212259229803893232429108275980436613338677509951645:BUY",
     "time": 1798278400739,
     "status": "SKIPPED",
@@ -9372,5 +9354,23 @@
     "pnl": null,
     "sourceTx": "0x8d929675cbd2baa224a20a697b0c1995d0b234fb3117ca60b87132fcff8d670f",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xd7edf00cab1b4b30c6ad012071014062708634a3446f6adbd448a208fb109049:777533001268269528187067862862883215431479922463734910478912775951833104384:BUY",
+    "time": 1798280353616,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Tottenham Hotspur FC vs. AFC Bournemouth: O/U 3.5",
+    "slug": "epl-tot-bou-2026-12-26-total-3pt5",
+    "outcome": "Over",
+    "asset": "777533001268269528187067862862883215431479922463734910478912775951833104384",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd7edf00cab1b4b30c6ad012071014062708634a3446f6adbd448a208fb109049",
+    "reason": "not enough cash ($0.01) for $11.93"
   }
 ]
