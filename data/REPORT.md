@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 21:21:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 21:22:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.23 | **-$77.77** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
+| $87.20 | **-$77.80** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Sat, 26 Dec 2026 21:21:42 GMT · paper money only · Polymarket US pric
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
-| Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.25 | HomeRunHazard |
+| Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.22 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.34 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 | $0.01 | HomeRunHazard |
