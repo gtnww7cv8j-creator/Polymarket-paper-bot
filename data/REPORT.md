@@ -1,24 +1,24 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 22:55:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 22:56:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.78 | **-$74.22** | $0.64 | -$73.07 | $10.05 | 16 | 26 / 25 / 9 |
+| $90.42 | **-$74.58** | $0.64 | -$73.07 | $10.05 | 16 | 26 / 25 / 9 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.40 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.75 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.50 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.26 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $9.03 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.21 | HomeRunHazard |
-| Bengals vs. Colts | Bengals | $5.19 | $5.21 | 0x84cfffc3 |
+| Bengals vs. Colts | Bengals | $5.19 | $5.11 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.95 | Multicoloured-Serf |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.80 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.22 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.01 | HomeRunHazard |
