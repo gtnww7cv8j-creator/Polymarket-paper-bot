@@ -2608,24 +2608,6 @@
     "reason": "trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01"
   },
   {
-    "id": "0xa8036773810de25a910dc834fdc70d47c9050c1cdbda1c55c1e5c91a592c20d5:112701874696106231959137275505703442097301509199703702432127541034893438217794:BUY",
-    "time": 1798240603518,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
-    "slug": "will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886",
-    "outcome": "Yes",
-    "asset": "112701874696106231959137275505703442097301509199703702432127541034893438217794",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa8036773810de25a910dc834fdc70d47c9050c1cdbda1c55c1e5c91a592c20d5",
-    "reason": "settles 2027-05-01, more than 2 days out"
-  },
-  {
     "id": "0x1467418461be3282ed305b03aec9a6f7ea0c69036269678e71c34ff2192b0fac:112701874696106231959137275505703442097301509199703702432127541034893438217794:BUY",
     "time": 1798240603522,
     "status": "SKIPPED",
@@ -8156,5 +8138,23 @@
     "sourceTx": "0x67bfc01f7fa35b1128dc585efd8522132998c03af06890505857f07d806b1183",
     "fee": 0,
     "reason": "trader paid 0.6700000455 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.23 contracts avg 0.687 · fee $0.00"
+  },
+  {
+    "id": "0xa64a5c264065e6076d7ff122eae514772263d3bb7e9c0cca9a63f5f27aeb28c4:1240093209902788177285838221824009081583999780502457462384643805946010665984:BUY",
+    "time": 1798243750960,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will December 2026 Core CPI YoY be 2.8%?",
+    "slug": "will-december-2026-core-cpi-yoy-be-2pt8",
+    "outcome": "Yes",
+    "asset": "1240093209902788177285838221824009081583999780502457462384643805946010665984",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa64a5c264065e6076d7ff122eae514772263d3bb7e9c0cca9a63f5f27aeb28c4",
+    "reason": "settles 2027-01-13, more than 2 days out"
   }
 ]
