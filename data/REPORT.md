@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 06:09:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 06:10:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $120.37 | **-$44.63** | $0.03 | -$75.44 | $9.18 | 13 | 24 / 20 / 6 |
+| $120.37 | **-$44.63** | $0.03 | -$75.44 | $9.18 | 13 | 25 / 20 / 6 |
 
 ## Open bets
 
@@ -28,6 +28,7 @@ _Updated Sat, 26 Dec 2026 06:09:17 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 06:09 | SETTLED | Nuggets vs. Warriors: O/U 235.5 | Under | $63.66 | $32.57 | market resolved: won (Polymarket US) |
 | 12-26 06:08 | SETTLED | Nuggets vs. Warriors | Warriors | $0.00 | -$15.28 | market resolved: lost (Polymarket US) |
 | 12-26 06:08 | SETTLED | Spread: Nuggets (-4.5) | Warriors | $0.00 | -$19.94 | market resolved: lost (Polymarket US) |
 | 12-26 04:44 | BUY | Spread: Vikings (-6.5) | Commanders | $0.47 |  | trader paid 0.46 · trader bet $6 vs usual $63 (0.1x) · Polymarket US asc-nfl-was-min-2026-12-26-pos-6pt5 · 0.98 contracts avg 0.465 · fee $0.01 |
@@ -67,4 +68,3 @@ _Updated Sat, 26 Dec 2026 06:09:17 GMT · paper money only · Polymarket US pric
 | 12-26 01:27 | BUY | Rams vs. Seahawks | Rams | $0.74 |  | trader paid 0.4900000261 · trader bet $8 vs usual $52 (0.1x) · Polymarket US aec-nfl-lar-sea-2026-12-25-v2 · 1.46 contracts avg 0.5 · fee $0.01 |
 | 12-26 01:26 | BUY | Rams vs. Seahawks | Rams | $0.00 |  | Polymarket US /markets/aec-nfl-lar-sea-2026-12-25-v2/book -> rate limited |
 | 12-26 01:26 | BUY | Rams vs. Seahawks | Rams | $1.76 |  | trader paid 0.4900000097 · trader bet $21 vs usual $60 (0.4x) · Polymarket US aec-nfl-lar-sea-2026-12-25-v2 · 3.46 contracts avg 0.502 · fee $0.02 |
-| 12-26 01:26 | BUY | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 |  | trader paid 0.5500000218 · trader bet $1 vs usual $187 (0.0x) · Polymarket US asc-nfl-tb-atl-2026-12-27-neg-2pt5 · 0.05 contracts avg 0.555 · fee $0.00 |
