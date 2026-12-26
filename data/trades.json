@@ -10445,5 +10445,22 @@
     "pnl": null,
     "sourceTx": "0x2b8b65fe1687674f8453ee889b5f630d04a23496e93e1b2f01a49d79d423f194",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:610753013639088738577757758210031156477410866079644942366189627515051442176",
+    "time": 1798295279523,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Aston Villa FC vs. Leeds United FC: O/U 3.5",
+    "slug": "epl-ast-lee-2026-12-26-total-3pt5",
+    "outcome": "Over",
+    "asset": "610753013639088738577757758210031156477410866079644942366189627515051442176",
+    "price": 0,
+    "shares": 9.2,
+    "usd": 0,
+    "pnl": -5.4024,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
