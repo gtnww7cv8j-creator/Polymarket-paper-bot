@@ -10515,5 +10515,22 @@
     "pnl": null,
     "sourceTx": "0x50e610b03951be3a11e5cbee62fbc377ab0ac2deed6b9fbae34adbfd9cf1c59b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:700286198755128976321110249313082626868231305394424095781642678637124648960",
+    "time": 1798318847642,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Trail Blazers vs. Wizards",
+    "slug": "nba-por-was-2026-12-26",
+    "outcome": "Trail Blazers",
+    "asset": "700286198755128976321110249313082626868231305394424095781642678637124648960",
+    "price": 0,
+    "shares": 2.41,
+    "usd": 0,
+    "pnl": -1.6439,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
