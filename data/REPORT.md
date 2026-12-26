@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 16:00:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 16:01:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $110.04 | **-$54.96** | $0.01 | -$55.74 | $9.96 | 17 | 25 / 21 / 7 |
+| $110.03 | **-$54.97** | $0.01 | -$55.74 | $9.96 | 17 | 25 / 21 / 7 |
 
 ## Open bets
 
@@ -21,7 +21,7 @@ _Updated Sat, 26 Dec 2026 16:00:53 GMT · paper money only · Polymarket US pric
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
 | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.43 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.62 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.81 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.80 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.39 | HomeRunHazard |
