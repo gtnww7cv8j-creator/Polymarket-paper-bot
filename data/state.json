@@ -5275,7 +5275,7 @@
       "cost": 0.0278,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798248394151,
-      "lastPrice": 0.556,
+      "lastPrice": 0.555,
       "game": "nfl-tb-atl-2026-12-27",
       "crypto": false,
       "question": "nfl-tb-atl-2026-12-27:spreads",
@@ -5446,6 +5446,6 @@
       "fees": 0.07
     }
   },
-  "updatedAt": 1798267111979,
+  "updatedAt": 1798267166273,
   "startedAt": 1798025360029
 }
