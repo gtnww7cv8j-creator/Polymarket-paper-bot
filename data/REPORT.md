@@ -1,27 +1,25 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 04:34:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 04:35:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $142.77 | **-$22.23** | $0.85 | -$5.34 | $9.17 | 17 | 24 / 16 / 6 |
+| $141.40 | **-$23.60** | $0.85 | -$40.23 | $9.17 | 15 | 24 / 18 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $39.16 | HomeRunHazard |
-| Spread: Seahawks (-3.5) | Rams | $29.16 | $1.46 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $24.14 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $39.47 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $23.97 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.30 | $19.06 | mooseborzoi |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $20.76 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $20.72 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.67 | mooseborzoi |
-| Rams vs. Seahawks | Rams | $5.72 | $0.01 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | mooseborzoi |
 | Spread: Vikings (-6.5) | Commanders | $2.04 | $2.02 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
@@ -32,6 +30,8 @@ _Updated Sat, 26 Dec 2026 04:34:51 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 04:35 | SETTLED | Rams vs. Seahawks | Rams | $0.00 | -$5.72 | market resolved: lost (Polymarket US) |
+| 12-26 04:35 | SETTLED | Spread: Seahawks (-3.5) | Rams | $0.00 | -$29.16 | market resolved: lost (Polymarket US) |
 | 12-26 04:33 | BUY | Browns vs. Ravens | Browns | $3.78 |  | trader paid 0.39 · trader bet $11 vs usual $15 (0.8x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 9.53 contracts avg 0.391 · fee $0.05 |
 | 12-26 04:33 | BUY | Spread: James Madison (-6.5) | James Madison | $5.73 |  | trader paid 0.52 · trader bet $17 vs usual $15 (1.1x) · Polymarket US asc-cfb-jmad-pitt-2026-12-26-neg-6pt5 · 10.9 contracts avg 0.52 · fee $0.06 |
 | 12-26 04:33 | BUY | Spread: James Madison (-6.5) | James Madison | $0.00 |  | Polymarket US /markets/asc-cfb-jmad-pitt-2026-12-26-neg-6pt5/book -> rate limited |
@@ -70,5 +70,3 @@ _Updated Sat, 26 Dec 2026 04:34:51 GMT · paper money only · Polymarket US pric
 | 12-26 01:12 | BUY | Spread: Seahawks (-3.5) | Rams | $0.03 |  | trader paid 0.4800000208 · trader bet $1 vs usual $161 (0.0x) · Polymarket US asc-nfl-lar-sea-2026-12-25-pos-3pt5 · 0.06 contracts avg 0.485 · fee $0.00 |
 | 12-26 01:12 | BUY | Spread: Seahawks (-3.5) | Rams | $14.58 |  | trader paid 0.48 · trader bet $6401 vs usual $161 (39.7x) · Polymarket US asc-nfl-lar-sea-2026-12-25-pos-3pt5 · 29.76 contracts avg 0.485 · fee $0.15 |
 | 12-26 01:11 | SETTLED | Bills vs. Broncos | Broncos | $0.00 | -$6.75 | market resolved: lost (Polymarket US) |
-| 12-26 01:09 | SETTLED | Spread: Bills (-5.5) | Bills | $0.00 | -$0.14 | market resolved: lost (Polymarket US) |
-| 12-26 01:00 | SETTLED | Bills vs. Broncos: O/U 52.5 | Under | $32.11 | $15.59 | market resolved: won (Polymarket US) |
