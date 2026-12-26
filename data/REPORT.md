@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 18:00:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 18:01:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $101.29 | **-$63.71** | $0.01 | -$55.74 | $9.96 | 18 | 25 / 21 / 7 |
+| $101.23 | **-$63.77** | $0.01 | -$55.74 | $9.96 | 18 | 25 / 21 / 7 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.08 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.36 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.14 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $13.09 | $9.69 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $13.09 | $9.42 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
-| Spread: James Madison (-6.5) | James Madison | $5.73 | $6.81 | 0x84cfffc3 |
+| Spread: James Madison (-6.5) | James Madison | $5.73 | $6.87 | 0x84cfffc3 |
 | Bengals vs. Colts | Bengals | $5.19 | $5.23 | 0x84cfffc3 |
-| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $2.99 | 0x84cfffc3 |
+| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $2.95 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.15 | HomeRunHazard |
-| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $1.16 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $1.10 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.73 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.77 | 0x84cfffc3 |
