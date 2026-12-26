@@ -3936,24 +3936,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 1.43 contracts avg 0.678 · fee $0.01"
   },
   {
-    "id": "0x94159c3245e2da1ce1ba10d1e6ca5b4ede47be8b3814d8a1442671d4ec04d885:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
-    "time": 1798268840924,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-    "traderName": "surfandturf",
-    "title": "Bengals vs. Colts",
-    "slug": "nfl-cin-ind-2026-12-27",
-    "outcome": "Colts",
-    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x94159c3245e2da1ce1ba10d1e6ca5b4ede47be8b3814d8a1442671d4ec04d885",
-    "reason": "we already hold the other side (Bengals)"
-  },
-  {
     "id": "0xab8a39c07cbabafdfe8dd2411fa6c9c6487e8be836af074df76af29b877dcd9d:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
     "time": 1798268840930,
     "status": "SKIPPED",
@@ -9353,5 +9335,23 @@
     "pnl": null,
     "sourceTx": "0xb588d2ee4b18781bd4074bc9603b08da5dd3f46f8f3ed862c48cd572dbcbc6b0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x64a0365cbec362c4ecbf6814958af79e79154df6bf52c5261159a6c48a9453d1:513670004264534521037849983185288770696741959904769504292191275076378689537:BUY",
+    "time": 1798271120777,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Bengals vs. Colts",
+    "slug": "nfl-cin-ind-2026-12-27",
+    "outcome": "Colts",
+    "asset": "513670004264534521037849983185288770696741959904769504292191275076378689537",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x64a0365cbec362c4ecbf6814958af79e79154df6bf52c5261159a6c48a9453d1",
+    "reason": "we already hold the other side (Bengals)"
   }
 ]
