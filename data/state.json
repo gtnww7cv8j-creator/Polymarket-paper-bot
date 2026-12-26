@@ -5295,7 +5295,7 @@
       "cost": 5.1945,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256641896,
-      "lastPrice": 0.7969,
+      "lastPrice": 0.8,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:moneyline",
@@ -5520,6 +5520,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798314176061,
+  "updatedAt": 1798314216728,
   "startedAt": 1798025360029
 }
