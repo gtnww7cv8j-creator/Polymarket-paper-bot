@@ -8928,5 +8928,43 @@
     "pnl": null,
     "sourceTx": "0xb04ebe446a46cd418c7e1ab369c757ea573ad3b6d7c6077505b0a31999c9b1e6",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xbb93b7a9557811ccbabb759958343eacccb7f6a96018f209b1b3bc6346dfaea3:818604551766849822424173818891007835988697976590431936929351849874873647104:BUY",
+    "time": 1798259617634,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+    "traderName": "mooseborzoi",
+    "title": "Browns vs. Ravens",
+    "slug": "nfl-cle-bal-2026-12-27",
+    "outcome": "Browns",
+    "asset": "818604551766849822424173818891007835988697976590431936929351849874873647104",
+    "price": 0.391,
+    "shares": 14.68,
+    "usd": 5.8099,
+    "pnl": null,
+    "sourceTx": "0xbb93b7a9557811ccbabb759958343eacccb7f6a96018f209b1b3bc6346dfaea3",
+    "fee": 0.07,
+    "reason": "trader paid 0.39 · trader bet $17 vs usual $15 (1.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 14.68 contracts avg 0.391 · fee $0.07"
+  },
+  {
+    "id": "0xa7ab5a0431f38478a657b0e1cc1d0f0b4a218cf64514247aff48a4e7d6016a9c:818604551766849822424173818891007835988697976590431936929351849874873647104:BUY",
+    "time": 1798259618299,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+    "traderName": "mooseborzoi",
+    "title": "Browns vs. Ravens",
+    "slug": "nfl-cle-bal-2026-12-27",
+    "outcome": "Browns",
+    "asset": "818604551766849822424173818891007835988697976590431936929351849874873647104",
+    "price": 0.391,
+    "shares": 2.73,
+    "usd": 1.0774,
+    "pnl": null,
+    "sourceTx": "0xa7ab5a0431f38478a657b0e1cc1d0f0b4a218cf64514247aff48a4e7d6016a9c",
+    "fee": 0.01,
+    "reason": "trader paid 0.39 · trader bet $3 vs usual $15 (0.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 2.73 contracts avg 0.391 · fee $0.01"
   }
 ]

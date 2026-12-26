@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 04:32:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 04:33:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.48 | **-$17.52** | $17.24 | -$5.34 | $8.98 | 16 | 24 / 16 / 6 |
+| $142.84 | **-$22.16** | $10.35 | -$5.34 | $9.06 | 16 | 24 / 16 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $39.47 | HomeRunHazard |
+| Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $37.88 | HomeRunHazard |
 | Spread: Seahawks (-3.5) | Rams | $29.16 | $1.46 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $25.80 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $24.33 | HomeRunHazard |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $23.31 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $8.63 | $8.52 | mooseborzoi |
+| Browns vs. Ravens | Browns | $15.52 | $15.33 | mooseborzoi |
+| Nuggets vs. Warriors | Warriors | $15.28 | $21.80 | HomeRunHazard |
 | Rams vs. Seahawks | Rams | $5.72 | $0.01 | Multicoloured-Serf |
 | Bengals vs. Colts | Bengals | $5.19 | $5.15 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $4.96 | mooseborzoi |
 | Spread: Vikings (-6.5) | Commanders | $2.04 | $2.02 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.83 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
 | Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $0.75 | mooseborzoi |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.37 | HomeRunHazard |
@@ -31,6 +31,8 @@ _Updated Sat, 26 Dec 2026 04:32:48 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 04:33 | BUY | Browns vs. Ravens | Browns | $1.08 |  | trader paid 0.39 · trader bet $3 vs usual $15 (0.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 2.73 contracts avg 0.391 · fee $0.01 |
+| 12-26 04:33 | BUY | Browns vs. Ravens | Browns | $5.81 |  | trader paid 0.39 · trader bet $17 vs usual $15 (1.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 14.68 contracts avg 0.391 · fee $0.07 |
 | 12-26 04:32 | BUY | Browns vs. Ravens | Browns | $6.11 |  | trader paid 0.39 · trader bet $19 vs usual $15 (1.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 15.42 contracts avg 0.391 · fee $0.08 |
 | 12-26 04:32 | BUY | Bengals vs. Colts: O/U 52.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nfl-cin-ind-2026-12-26-total-52pt5/book -> rate limited |
 | 12-26 04:32 | BUY | Browns vs. Ravens | Browns | $1.04 |  | trader paid 0.39 · trader bet $3 vs usual $15 (0.2x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 2.63 contracts avg 0.391 · fee $0.01 |
@@ -69,5 +71,3 @@ _Updated Sat, 26 Dec 2026 04:32:48 GMT · paper money only · Polymarket US pric
 | 12-26 00:59 | SELL | Spread: Seahawks (-3.5) | Seahawks | $0.20 | $0.01 | sold 100% (mirrors trader) · Polymarket US 0.38 contracts avg 0.52 · fee $0.00 |
 | 12-26 00:50 | SETTLED | 76ers vs. Lakers: O/U 222.5 | Under | $0.00 | -$21.08 | market resolved: lost (Polymarket US) |
 | 12-26 00:47 | SETTLED | 76ers vs. Lakers | Lakers | $0.00 | -$3.63 | market resolved: lost (Polymarket US) |
-| 12-26 00:46 | BUY | Bills vs. Broncos | Broncos | $6.45 |  | trader paid 0.25 · trader bet $66 vs usual $51 (1.3x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 24.9 contracts avg 0.255 · fee $0.10 |
-| 12-26 00:46 | BUY | Rams vs. Seahawks: O/U 40.5 | Under | $15.15 |  | trader paid 0.56 · trader bet $1120 vs usual $11 (103.4x) · Polymarket US tsc-nfl-lar-sea-2026-12-25-total-40pt5 · 26.35 contracts avg 0.57 · fee $0.13 |
