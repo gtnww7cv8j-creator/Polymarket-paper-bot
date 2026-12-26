@@ -2758,24 +2758,6 @@
     "reason": "trader paid 0.6700000455 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.23 contracts avg 0.687 · fee $0.00"
   },
   {
-    "id": "0xc3c1026688687ac1fb1cfc1ac18806bd3e3e50b8195bbd569ac0d0bd83fb92e2:484653552887035412439237522472208732166376353852083369627719818332013068289:SELL",
-    "time": 1798245774208,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 25, 7:40PM-7:45PM ET",
-    "slug": "btc-updown-5m-1798245600",
-    "outcome": "Down",
-    "asset": "484653552887035412439237522472208732166376353852083369627719818332013068289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc3c1026688687ac1fb1cfc1ac18806bd3e3e50b8195bbd569ac0d0bd83fb92e2",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x36eaa570af9e2237380e93adb4f3fa2d4bafa099526cac251589727ace5ef57a:484653552887035412439237522472208732166376353852083369627719818332013068289:SELL",
     "time": 1798245774212,
     "status": "SKIPPED",
@@ -8391,5 +8373,23 @@
     "pnl": null,
     "sourceTx": "0x6f2baf8a4958987f8a15924193be51f2c3f386301f906d2c6bbf9cc0b1acc66e",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x74b509ce0395162525cc5fb890c2d4d868e60138c060e27206d74fac5bc0d4c7:478590735918931236348936292620376844226938580000464920882480204833269743616:BUY",
+    "time": 1798247956968,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Nuggets vs. Warriors: O/U 234.5",
+    "slug": "nba-den-gsw-2026-12-25-total-234pt5",
+    "outcome": "Over",
+    "asset": "478590735918931236348936292620376844226938580000464920882480204833269743616",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x74b509ce0395162525cc5fb890c2d4d868e60138c060e27206d74fac5bc0d4c7",
+    "reason": "overlaps a bet we hold: Nuggets vs. Warriors: O/U 235.5 (Under)"
   }
 ]
