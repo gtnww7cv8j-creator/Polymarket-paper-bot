@@ -25,8 +25,8 @@
 "2026-12-24 20:37","Alistair Overeem vs. Errol Zimmerman","Alistair Overeem","UFC/Boxing","skk1ch",7.93,8.63,8.63,0.70,"Won"
 "2026-12-24 22:12","Boxing: Jake Paul vs. Cédric Doumbé","Paul","UFC/Boxing","surfandturf",49.44,64.72,0.00,-49.44,"Lost"
 "2026-12-25 00:29","Texans vs. Eagles: O/U 36.5","Over","NFL","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-25 00:30","Spread: Nuggets (-4.5)","Warriors","NBA","HomeRunHazard",19.94,36.57,20.29,0.35,"Open"
-"2026-12-25 00:30","Nuggets vs. Warriors","Warriors","NBA","HomeRunHazard",15.28,39.64,16.49,1.21,"Open"
+"2026-12-25 00:30","Spread: Nuggets (-4.5)","Warriors","NBA","HomeRunHazard",19.94,36.57,22.13,2.19,"Open"
+"2026-12-25 00:30","Nuggets vs. Warriors","Warriors","NBA","HomeRunHazard",15.28,39.64,19.21,3.94,"Open"
 "2026-12-25 00:30","Nuggets vs. Warriors: O/U 237.5","Over","NBA","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-25 00:30","Nuggets vs. Warriors: O/U 235.5","Over","NBA","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-25 00:31","Thunder vs. Timberwolves","Thunder","NBA","HomeRunHazard",18.01,47.08,47.08,29.07,"Won"
@@ -35,7 +35,7 @@
 "2026-12-25 00:45","Spread: Texans (-4.5)","Eagles","NFL","HomeRunHazard",29.59,65.40,65.40,35.81,"Won"
 "2026-12-25 00:48","Spread: North Carolina (-4.5)","North Carolina","College Football","HomeRunHazard",0.36,0.64,0.37,0.01,"Open"
 "2026-12-25 01:01","Spread: Lakers (-4.5)","76ers","NBA","HomeRunHazard",21.69,39.77,39.77,18.08,"Won"
-"2026-12-25 01:02","Thunder vs. Timberwolves: O/U 221.5","Over","NBA","HomeRunHazard",29.57,53.28,31.44,1.86,"Open"
+"2026-12-25 01:02","Thunder vs. Timberwolves: O/U 221.5","Over","NBA","HomeRunHazard",29.57,53.28,0.00,-29.57,"Lost"
 "2026-12-25 01:06","76ers vs. Lakers: O/U 222.5","Under","NBA","HomeRunHazard",21.08,36.64,0.00,-21.08,"Lost"
 "2026-12-25 01:06","Spurs vs. Knicks","Knicks","NBA","HomeRunHazard",7.05,20.05,0.00,-7.05,"Lost"
 "2026-12-25 01:09","Spread: UNLV (-4.5)","UNLV","College Football","sinasinner",0.18,0.60,0.60,0.42,"Won"
@@ -58,8 +58,8 @@
 "2026-12-26 03:42","Will Aston Villa FC win on 2026-12-26?","No","Soccer","Multicoloured-Serf",17.23,30.48,17.07,-0.16,"Open"
 "2026-12-26 03:42","Bengals vs. Colts","Bengals","NFL","mooseborzoi",4.26,5.37,4.24,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,898.23,,904.75,6.52,
+"TOTAL (all bets)",,,,,898.23,,877.88,-20.35,
 "Fees paid (already in P&L)",,,,,,,8.79,,
 "Cash on hand",,,,,,,8.40,,
-"Account value",,,,,165.00,,171.52,6.52,"P&L vs $165 start"
-"Updated 2026-12-26 03:44 UTC · paper money only"
+"Account value",,,,,165.00,,144.65,-20.35,"P&L vs $165 start"
+"Updated 2026-12-26 03:45 UTC · paper money only"
