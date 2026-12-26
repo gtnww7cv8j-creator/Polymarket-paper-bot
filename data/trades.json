@@ -3974,24 +3974,6 @@
     "reason": "trader paid 0.6700001056 · trader bet $2 vs usual $15 (0.1x) · Polymarket US aec-nba-por-was-2026-12-26-v2 · 0.98 contracts avg 0.678 · fee $0.00"
   },
   {
-    "id": "0xe460f5fcca1398facd02fb0eb03fd333a7de7ee6302819207c72513332aeef39:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
-    "time": 1798279633604,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Houthis capture Taiz city by December 31?",
-    "slug": "houthis-capture-taiz-city-by-december-31",
-    "outcome": "No",
-    "asset": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe460f5fcca1398facd02fb0eb03fd333a7de7ee6302819207c72513332aeef39",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xfe6f994129061ce7bbf6b37096bad7291e3d0aa1ad7077d4f465a584c400a444:14063651840880700309962271241302022866937155074522070580144290723237574241616:BUY",
     "time": 1798279633611,
     "status": "SKIPPED",
@@ -9372,5 +9354,23 @@
     "pnl": null,
     "sourceTx": "0x0c7bd40d4388b644836f9ed444ea0529c0d20071ed951dc1a657c127166c0940",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0xd4f1db8fa8180567824b2bf3f42df2fbe48b329a5e4ff32e3af497e913893c8d:566256466425485040666585363365316104039065484017876252278789235045979652096:BUY",
+    "time": 1798281980118,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Game Handicap: Z10 (-1.5) vs Spirit Academy (+1.5)",
+    "slug": "dota2-z10-spirit1-2026-12-26-game-handicap-away-1pt5",
+    "outcome": "Zero Tenacity",
+    "asset": "566256466425485040666585363365316104039065484017876252278789235045979652096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd4f1db8fa8180567824b2bf3f42df2fbe48b329a5e4ff32e3af497e913893c8d",
+    "reason": "not enough cash ($0.01) for $1.13"
   }
 ]
