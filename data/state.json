@@ -5205,7 +5205,7 @@
       "cost": 0.3648,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798159705306,
-      "lastPrice": 0.28,
+      "lastPrice": 0.3,
       "game": "cfb-ill-ncar-2026-12-26",
       "crypto": false,
       "question": "cfb-ill-ncar-2026-12-26:spreads",
@@ -5448,6 +5448,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798320829895,
+  "updatedAt": 1798320856987,
   "startedAt": 1798025360029
 }
