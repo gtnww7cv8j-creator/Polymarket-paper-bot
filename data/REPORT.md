@@ -1,22 +1,21 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 00:44:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 00:45:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.37 | **-$12.63** | $0.01 | -$17.99 | $7.69 | 17 | 21 / 10 / 5 |
+| $151.39 | **-$13.61** | $24.65 | $0.10 | $7.83 | 16 | 21 / 10 / 5 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Lakers (-4.5) | 76ers | $21.69 | $39.36 | HomeRunHazard |
+| Thunder vs. Timberwolves: O/U 221.5 | Over | $29.57 | $29.30 | HomeRunHazard |
 | 76ers vs. Lakers: O/U 222.5 | Under | $21.08 | $1.86 | HomeRunHazard |
 | Spread: Nuggets (-4.5) | Warriors | $19.94 | $18.46 | HomeRunHazard |
 | Thunder vs. Timberwolves | Thunder | $18.01 | $18.13 | HomeRunHazard |
-| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $29.98 | HomeRunHazard |
+| Bills vs. Broncos: O/U 52.5 | Under | $16.52 | $28.35 | HomeRunHazard |
 | Nuggets vs. Warriors | Warriors | $14.84 | $14.42 | HomeRunHazard |
-| Thunder vs. Timberwolves: O/U 221.5 | Over | $14.45 | $13.93 | HomeRunHazard |
 | Nuggets vs. Warriors: O/U 235.5 | Under | $13.89 | $13.39 | HomeRunHazard |
 | 76ers vs. Lakers | Lakers | $3.63 | $0.01 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.84 | HomeRunHazard |
@@ -32,6 +31,7 @@ _Updated Sat, 26 Dec 2026 00:44:52 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 00:45 | BUY | Thunder vs. Timberwolves: O/U 221.5 | Over | $15.13 |  | trader paid 0.54 · trader bet $7116 vs usual $10 (697.6x) · Polymarket US tsc-nba-okc-min-2026-12-25-221pt5 · 27.25 contracts avg 0.55 · fee $0.14 |
 | 12-26 00:44 | SETTLED | Spread: Lakers (-4.5) | 76ers | $39.77 | $18.08 | market resolved: won (Polymarket US) |
 | 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.16 |  | trader paid 0.6700000455 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.23 contracts avg 0.687 · fee $0.00 |
 | 12-26 00:07 | BUY | Bills vs. Broncos | Broncos | $0.14 |  | trader paid 0.6700000849 · trader bet $2 vs usual $72 (0.0x) · Polymarket US aec-nfl-buf-den-2026-12-25-v2 · 0.21 contracts avg 0.687 · fee $0.00 |
@@ -71,4 +71,3 @@ _Updated Sat, 26 Dec 2026 00:44:52 GMT · paper money only · Polymarket US pric
 | 12-25 05:03 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $16.30 |  | trader paid 0.47 · trader bet $242 vs usual $8 (30.3x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 33.6 contracts avg 0.48 · fee $0.17 |
 | 12-25 04:51 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $3.62 |  | trader paid 0.46 · trader bet $6 vs usual $8 (0.7x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 7.61 contracts avg 0.47 · fee $0.04 |
 | 12-25 04:51 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $0.84 |  | trader paid 0.46 · trader bet $1 vs usual $8 (0.2x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 1.76 contracts avg 0.47 · fee $0.01 |
-| 12-25 04:50 | BUY | Spurs vs. Knicks: O/U 212.5 | Under | $9.67 |  | trader paid 0.46 · trader bet $17 vs usual $9 (1.9x) · Polymarket US tsc-nba-sa-ny-2026-12-25-212pt5 · 20.34 contracts avg 0.47 · fee $0.11 |
