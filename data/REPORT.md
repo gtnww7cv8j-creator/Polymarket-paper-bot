@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 23:25:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:26:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.78 | **-$73.22** | $6.10 | -$72.26 | $10.06 | 20 | 26 / 25 / 12 |
+| $91.73 | **-$73.27** | $1.54 | -$72.26 | $10.11 | 21 | 26 / 25 / 12 |
 
 ## Open bets
 
@@ -15,6 +15,7 @@ _Updated Sat, 26 Dec 2026 23:25:06 GMT · paper money only · Polymarket US pric
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.34 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $9.03 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
+| Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $4.50 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.20 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.93 | Multicoloured-Serf |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.80 | HomeRunHazard |
@@ -27,14 +28,16 @@ _Updated Sat, 26 Dec 2026 23:25:06 GMT · paper money only · Polymarket US pric
 | Spread: Mavericks (-5.5) | Suns | $0.08 | $0.08 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.06 | $0.06 | HomeRunHazard |
 | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 | $0.04 | Multicoloured-Serf |
+| Commanders vs. Vikings | Commanders | $0.03 | $0.03 | Multicoloured-Serf |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
-| Commanders vs. Vikings | Commanders | $0.02 | $0.02 | Multicoloured-Serf |
 | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 | $0.01 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 23:25 | BUY | Commanders vs. Vikings | Commanders | $0.01 |  | trader paid 0.24 · trader bet $0 vs usual $236 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.04 contracts avg 0.247 · fee $0.00 |
+| 12-26 23:25 | BUY | Raptors vs. Magic: O/U 215.5 | Under | $4.55 |  | trader paid 0.4900000006 · trader bet $149 vs usual $164 (0.9x) · Polymarket US tsc-nba-tor-orl-2026-12-26-215pt5 · 9 contracts avg 0.5 · fee $0.05 |
 | 12-26 23:25 | BUY | Commanders vs. Vikings | Commanders | $0.02 |  | trader paid 0.2400000501 · trader bet $1 vs usual $185 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.08 contracts avg 0.247 · fee $0.00 |
 | 12-26 23:24 | BUY | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 |  | trader paid 0.5300001314 · trader bet $1 vs usual $185 (0.0x) · Polymarket US aec-nhl-det-nas-2026-12-26 · 0.07 contracts avg 0.54 · fee $0.00 |
 | 12-26 23:23 | BUY | Pelicans vs. Nets | Pelicans | $0.07 |  | trader paid 0.33 · trader bet $2 vs usual $116 (0.0x) · Polymarket US aec-nba-no-bkn-2026-12-26-v2 · 0.2 contracts avg 0.336 · fee $0.00 |
@@ -73,5 +76,3 @@ _Updated Sat, 26 Dec 2026 23:25:06 GMT · paper money only · Polymarket US pric
 | 12-26 13:06 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
 | 12-26 13:06 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.19 |  | trader paid 0.6 · trader bet $7 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.32 contracts avg 0.59 · fee $0.00 |
 | 12-26 13:06 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.19 |  | trader paid 0.6 · trader bet $7 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.32 contracts avg 0.59 · fee $0.00 |
-| 12-26 13:05 | BUY | Spread: Northwestern (-2.5) | Virginia | $0.79 |  | trader paid 0.47 · trader bet $3 vs usual $21 (0.2x) · Polymarket US asc-cfb-vir-nw-2026-12-26-pos-2pt5 · 1.64 contracts avg 0.475 · fee $0.01 |
-| 12-26 13:04 | BUY | Suns vs. Mavericks | Mavericks | $3.32 |  | trader paid 0.58 · trader bet $15 vs usual $22 (0.7x) · Polymarket US aec-nba-pho-dal-2026-12-26-v2 · 5.62 contracts avg 0.585 · fee $0.03 |
