@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 21:24:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 21:25:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.93 | **-$78.07** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
+| $86.68 | **-$78.32** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.08 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.70 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.45 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.32 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.21 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $7.42 | 0x84cfffc3 |
