@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 03:48:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 03:49:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.47 | **-$13.53** | $1.56 | -$16.40 | $8.85 | 16 | 23 / 15 / 6 |
+| $151.47 | **-$13.53** | $1.56 | -$16.40 | $8.85 | 16 | 23 / 16 / 6 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Sat, 26 Dec 2026 03:48:39 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 03:49 | SETTLED | Spread: Timberwolves (-6.5) | Timberwolves | $0.00 | -$0.14 | market resolved: lost (Polymarket US) |
 | 12-26 03:48 | BUY | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 |  | trader paid 0.53 · trader bet $40 vs usual $38 (1.0x) · Polymarket US tsc-cfb-vir-nw-2026-12-26-total-42pt5 · 9.64 contracts avg 0.53 · fee $0.05 |
 | 12-26 03:47 | BUY | Bengals vs. Colts | Bengals | $0.93 |  | trader paid 0.79 · trader bet $7 vs usual $38 (0.2x) · Polymarket US aec-nfl-cin-ind-2026-12-26-v2 · 1.18 contracts avg 0.79 · fee $0.00 |
 | 12-26 03:46 | BUY | Bengals vs. Colts: O/U 52.5 | Over | $0.75 |  | trader paid 0.51 · trader bet $6 vs usual $38 (0.1x) · Polymarket US tsc-nfl-cin-ind-2026-12-26-total-52pt5 · 1.43 contracts avg 0.515 · fee $0.01 |
@@ -70,4 +71,3 @@ _Updated Sat, 26 Dec 2026 03:48:39 GMT · paper money only · Polymarket US pric
 | 12-26 00:05 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.05 |  | trader paid 0.2700000963 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.18 contracts avg 0.274 · fee $0.00 |
 | 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.09 |  | trader paid 0.2700000772 · trader bet $1 vs usual $52 (0.0x) · Polymarket US aec-nba-phi-lal-2026-12-25-v2 · 0.32 contracts avg 0.274 · fee $0.00 |
-| 12-26 00:04 | BUY | 76ers vs. Lakers | Lakers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lal-2026-12-25-v2/book -> rate limited |
