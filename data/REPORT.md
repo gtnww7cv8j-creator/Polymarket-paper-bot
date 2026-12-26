@@ -1,27 +1,26 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 22:50:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 22:51:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.88 | **-$74.12** | $0.01 | -$78.24 | $9.96 | 14 | 25 / 25 / 7 |
+| $91.35 | **-$73.65** | $10.91 | -$73.07 | $9.96 | 13 | 26 / 25 / 7 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.40 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.50 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $19.75 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.26 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.21 | HomeRunHazard |
-| Spread: James Madison (-6.5) | James Madison | $5.73 | $10.85 | 0x84cfffc3 |
-| Bengals vs. Colts | Bengals | $5.19 | $5.48 | 0x84cfffc3 |
-| Suns vs. Mavericks | Mavericks | $3.32 | $3.20 | HomeRunHazard |
+| Bengals vs. Colts | Bengals | $5.19 | $5.57 | 0x84cfffc3 |
+| Suns vs. Mavericks | Mavericks | $3.32 | $3.17 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.16 | 0x84cfffc3 |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.27 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.01 | HomeRunHazard |
-| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.34 | HomeRunHazard |
+| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.35 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 | $0.02 | HomeRunHazard |
 
@@ -29,6 +28,7 @@ _Updated Sat, 26 Dec 2026 22:50:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 22:50 | SETTLED | Spread: James Madison (-6.5) | James Madison | $10.90 | $5.17 | market resolved: won (Polymarket US) |
 | 12-26 21:03 | SETTLED | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $0.00 | -$2.61 | market resolved: lost (Polymarket US) |
 | 12-26 21:00 | SETTLED | Trail Blazers vs. Wizards | Trail Blazers | $0.00 | -$1.64 | market resolved: lost (Polymarket US) |
 | 12-26 20:54 | SETTLED | Spread: Northwestern (-2.5) | Virginia | $0.00 | -$13.09 | market resolved: lost (Polymarket US) |
@@ -68,4 +68,3 @@ _Updated Sat, 26 Dec 2026 22:50:07 GMT · paper money only · Polymarket US pric
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 |  | Polymarket US /markets/atc-epl-ast-lee-2026-12-26-ast/book -> rate limited |
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.03 | -$0.02 | sold 0% (mirrors trader) · Polymarket US 0.08 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 | -$0.00 | sold 0% (mirrors trader) · Polymarket US 0.01 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.06 | -$0.05 | sold 1% (mirrors trader) · Polymarket US 0.2 contracts avg 0.32 (book ran out, partial) · fee $0.00 |

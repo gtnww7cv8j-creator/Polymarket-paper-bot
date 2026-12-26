@@ -10549,5 +10549,22 @@
     "pnl": null,
     "sourceTx": "0xd17885c5be02cf7fcc44b824d2c0abd3a1439baa072bb0bcf9523b4c82f4ee0c",
     "reason": "not enough cash ($0.01) for $4.35"
+  },
+  {
+    "id": "redeem:769462980813038679618065080022159082913362640416562683260070279858077302784",
+    "time": 1798325423238,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
+    "traderName": "",
+    "title": "Spread: James Madison (-6.5)",
+    "slug": "cfb-jmad-pitt-2026-12-26-spread-away-6pt5",
+    "outcome": "James Madison",
+    "asset": "769462980813038679618065080022159082913362640416562683260070279858077302784",
+    "price": 1,
+    "shares": 10.9,
+    "usd": 10.9,
+    "pnl": 5.172,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

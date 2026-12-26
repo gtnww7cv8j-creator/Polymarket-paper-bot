@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.0058,
-  "realizedPnl": -78.2403,
+  "cash": 10.9058,
+  "realizedPnl": -73.0683,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5241,7 +5241,7 @@
       "cost": 0.3364,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798238541526,
-      "lastPrice": 0.59,
+      "lastPrice": 0.6,
       "game": "cfb-marsh-cmich-2026-12-26",
       "crypto": false,
       "question": "cfb-marsh-cmich-2026-12-26:totals",
@@ -5277,7 +5277,7 @@
       "cost": 0.0278,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798248394151,
-      "lastPrice": 0.556,
+      "lastPrice": 0.555,
       "game": "nfl-tb-atl-2026-12-27",
       "crypto": false,
       "question": "nfl-tb-atl-2026-12-27:spreads",
@@ -5295,7 +5295,7 @@
       "cost": 5.1945,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256641896,
-      "lastPrice": 0.837,
+      "lastPrice": 0.8509,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.8123,
+      "lastPrice": 0.885,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5331,7 +5331,7 @@
       "cost": 19.6453,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798257040502,
-      "lastPrice": 0.393,
+      "lastPrice": 0.398,
       "game": "nfl-cle-bal-2026-12-27",
       "crypto": false,
       "question": "nfl-cle-bal-2026-12-27:moneyline",
@@ -5356,24 +5356,6 @@
       "usSlug": "asc-nfl-was-min-2026-12-26-pos-6pt5",
       "usLong": true,
       "fees": 0.33
-    },
-    "769462980813038679618065080022159082913362640416562683260070279858077302784": {
-      "asset": "769462980813038679618065080022159082913362640416562683260070279858077302784",
-      "conditionId": "0x01b38028362a1b6cc5d4c1f08897bfec9f000000000000000000000000000000",
-      "title": "Spread: James Madison (-6.5)",
-      "slug": "cfb-jmad-pitt-2026-12-26-spread-away-6pt5",
-      "outcome": "James Madison",
-      "shares": 10.9,
-      "cost": 5.728,
-      "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
-      "openedAt": 1798259632195,
-      "lastPrice": 0.995,
-      "game": "cfb-jmad-pitt-2026-12-26",
-      "crypto": false,
-      "question": "cfb-jmad-pitt-2026-12-26:spreads",
-      "usSlug": "asc-cfb-jmad-pitt-2026-12-26-neg-6pt5",
-      "usLong": true,
-      "fees": 0.06
     },
     "760328469066108665774404311571977258629648118063989117947553479170243690496": {
       "asset": "760328469066108665774404311571977258629648118063989117947553479170243690496",
@@ -5421,7 +5403,7 @@
       "cost": 3.3177,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798290252593,
-      "lastPrice": 0.57,
+      "lastPrice": 0.5647,
       "game": "nba-phx-dal-2026-12-26",
       "crypto": false,
       "question": "nba-phx-dal-2026-12-26:moneyline",
@@ -5448,6 +5430,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798325380535,
+  "updatedAt": 1798325449441,
   "startedAt": 1798025360029
 }
