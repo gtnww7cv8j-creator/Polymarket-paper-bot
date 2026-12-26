@@ -2608,24 +2608,6 @@
     "reason": "trader paid 0.5300000178 · trader bet $7 vs usual $57 (0.1x) · Polymarket US tsc-nfl-sf-kc-2026-12-27-total-48pt5 · 1.17 contracts avg 0.545 · fee $0.01"
   },
   {
-    "id": "0x1e97bd3b52c32ac2b42ff4b09da4d13ae2446595e9edf3abfce450de7446d031:648335441136980241478012728117679153670036164638107962830285506899699826688:SELL",
-    "time": 1798241373636,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 25, 6:25PM-6:30PM ET",
-    "slug": "btc-updown-5m-1798241100",
-    "outcome": "Up",
-    "asset": "648335441136980241478012728117679153670036164638107962830285506899699826688",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1e97bd3b52c32ac2b42ff4b09da4d13ae2446595e9edf3abfce450de7446d031",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x0acbd48bc1707c5d18ee33218bf065f2901f536638ee9c0569cf3b40ce2fdf43:2218200058451425797420751740423937753586062660731875865052433825867698812417:BUY",
     "time": 1798241474294,
     "status": "SKIPPED",
@@ -8156,5 +8138,23 @@
     "pnl": null,
     "sourceTx": "0x51e2bd8d368c53fdbd95cb622de9519be5ba3a5fb526ec93276d969ad0878dc6",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9dcde2e6d851adbba3ae5cf170c81a17bf20c58380e3a27c81528f611fbf6c50:1309425987007622777529290258206524388135813649501621515313320675425176781568:BUY",
+    "time": 1798244430050,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will egg prices be between $2.25 and $2.35 in December?",
+    "slug": "will-egg-prices-be-between-2pt25-and-2pt35-in-december-2026",
+    "outcome": "Yes",
+    "asset": "1309425987007622777529290258206524388135813649501621515313320675425176781568",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9dcde2e6d851adbba3ae5cf170c81a17bf20c58380e3a27c81528f611fbf6c50",
+    "reason": "settles 2027-01-13, more than 2 days out"
   }
 ]
