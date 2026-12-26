@@ -1,30 +1,30 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 23:48:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:49:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.48 | **-$73.52** | $0.11 | -$72.26 | $10.12 | 24 | 26 / 25 / 12 |
+| $91.45 | **-$73.55** | $0.11 | -$72.26 | $10.12 | 24 | 26 / 25 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $29.73 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $29.40 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.42 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.49 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $8.95 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.21 | HomeRunHazard |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $4.36 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.23 | HomeRunHazard |
-| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.16 | Multicoloured-Serf |
+| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.21 | Multicoloured-Serf |
 | Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.08 | 0x84cfffc3 |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.30 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.00 | HomeRunHazard |
-| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.16 | HomeRunHazard |
-| Pelicans vs. Nets | Pelicans | $0.27 | $0.24 | Multicoloured-Serf |
+| Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.09 | HomeRunHazard |
+| Pelicans vs. Nets | Pelicans | $0.27 | $0.27 | Multicoloured-Serf |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.26 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.24 | $0.24 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.22 | $0.22 | Multicoloured-Serf |
