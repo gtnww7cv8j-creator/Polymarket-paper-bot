@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 13:14:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 13:15:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $112.22 | **-$52.78** | $0.43 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
+| $112.49 | **-$52.51** | $0.18 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sat, 26 Dec 2026 13:14:00 GMT · paper money only · Polymarket US pric
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.08 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.17 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $12.85 | $12.43 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $13.09 | $12.95 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $6.05 | 0x84cfffc3 |
 | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $5.24 | $4.65 | skk1ch |
@@ -33,6 +33,7 @@ _Updated Sat, 26 Dec 2026 13:14:00 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 13:14 | BUY | Spread: Northwestern (-2.5) | Virginia | $0.25 |  | trader paid 0.47 · trader bet $1 vs usual $19 (0.1x) · Polymarket US asc-cfb-vir-nw-2026-12-26-pos-2pt5 · 0.52 contracts avg 0.475 · fee $0.00 |
 | 12-26 13:10 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
 | 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.08 |  | trader paid 0.59 · trader bet $3 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.14 contracts avg 0.56 · fee $0.00 |
 | 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
@@ -72,4 +73,3 @@ _Updated Sat, 26 Dec 2026 13:14:00 GMT · paper money only · Polymarket US pric
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.07 | -$0.05 | sold 1% (mirrors trader) · Polymarket US 0.21 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 |  | Polymarket US /markets/atc-epl-ast-lee-2026-12-26-ast/book -> rate limited |
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.16 | -$0.13 | sold 2% (mirrors trader) · Polymarket US 0.51 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 | -$0.00 | sold 0% (mirrors trader) · Polymarket US 0.01 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
