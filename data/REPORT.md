@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 23:30:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 23:31:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.53 | **-$73.47** | $1.25 | -$72.26 | $10.11 | 22 | 26 / 25 / 12 |
+| $91.52 | **-$73.48** | $1.25 | -$72.26 | $10.11 | 22 | 26 / 25 / 12 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Sat, 26 Dec 2026 23:30:15 GMT · paper money only · Polymarket US pric
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.20 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.26 | Multicoloured-Serf |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.80 | HomeRunHazard |
-| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.34 | 0x84cfffc3 |
+| Bengals vs. Colts: O/U 52.5 | Over | $0.75 | $1.32 | 0x84cfffc3 |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: North Carolina (-4.5) | North Carolina | $0.36 | $0.00 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.14 | HomeRunHazard |
