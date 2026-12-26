@@ -2902,24 +2902,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x690216d70d64d3180b808ef6239821d365cf888374f606b47736ed66bb189f89:666309303289530965051585419439720261874021419497420940964431230096459694081:BUY",
-    "time": 1798247248291,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Timberwolves (-3.5)",
-    "slug": "nba-okc-min-2026-12-25-spread-home-3pt5",
-    "outcome": "Thunder",
-    "asset": "666309303289530965051585419439720261874021419497420940964431230096459694081",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x690216d70d64d3180b808ef6239821d365cf888374f606b47736ed66bb189f89",
-    "reason": "overlaps a bet we hold: Spread: Timberwolves (-6.5) (Timberwolves)"
-  },
-  {
     "id": "0x575d56fbbccd098d2978ecec732329439f76d64ef312dcdbbbed9cc8ebe037c7:666309303289530965051585419439720261874021419497420940964431230096459694080:BUY",
     "time": 1798247248295,
     "status": "SKIPPED",
@@ -8559,5 +8541,23 @@
     "pnl": null,
     "sourceTx": "0x4e13b1b8353cf61b84f7500bf0a93553754b516a4e53194d6ff4f4bc580a42d0",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x43c0df7f75bc54b7728cc5d7becdf2c1ce890fcf38031ffcc0fb534ea624ff2a:871862709516073832169950194833676529926810756367334683286839252004468948992:BUY",
+    "time": 1798249560390,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Pelicans vs. Nets: O/U 222.5",
+    "slug": "nba-nop-bkn-2026-12-26-total-222pt5",
+    "outcome": "Over",
+    "asset": "871862709516073832169950194833676529926810756367334683286839252004468948992",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x43c0df7f75bc54b7728cc5d7becdf2c1ce890fcf38031ffcc0fb534ea624ff2a",
+    "reason": "not enough cash ($0.44) for $0.56"
   }
 ]
