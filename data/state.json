@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 0.1088,
-  "realizedPnl": -72.2599,
+  "realizedPnl": -72.6247,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5196,24 +5196,6 @@
     "0x33e52b65d0fe1ead660af34752c5e2e69bf8e5ff82e42b491192eca75e870fc2:656456108767299815977835827794856152023391937113237213106323502708104888321:SELL"
   ],
   "positions": {
-    "706770430999975226830031201304584794422305405803022186391241327953655627776": {
-      "asset": "706770430999975226830031201304584794422305405803022186391241327953655627776",
-      "conditionId": "0x019004944c4296f8cc70acb97a9e4ee30b000000000000000000000000000000",
-      "title": "Spread: North Carolina (-4.5)",
-      "slug": "cfb-ill-ncar-2026-12-26-spread-home-4pt5",
-      "outcome": "North Carolina",
-      "shares": 0.64,
-      "cost": 0.3648,
-      "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-      "openedAt": 1798159705306,
-      "lastPrice": 0.0008,
-      "game": "cfb-ill-ncar-2026-12-26",
-      "crypto": false,
-      "question": "cfb-ill-ncar-2026-12-26:spreads",
-      "usSlug": "asc-cfb-ill-ncar-2026-12-26-pos-4pt5",
-      "usLong": false,
-      "fees": 0
-    },
     "686680560740202398318132110110943721299043710949477763714782259745677901824": {
       "asset": "686680560740202398318132110110943721299043710949477763714782259745677901824",
       "conditionId": "0x0184a5bd98347585b665e7b722c178eaeb000000000000000000000000000000",
@@ -5296,7 +5278,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.91,
+      "lastPrice": 0.915,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5404,7 +5386,7 @@
       "cost": 0.0092,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798307318848,
-      "lastPrice": 0.38,
+      "lastPrice": 0.41,
       "game": "nba-ind-uta-2026-12-26",
       "crypto": false,
       "question": "nba-ind-uta-2026-12-26:totals",
@@ -5476,7 +5458,7 @@
       "cost": 0.2749,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798325961127,
-      "lastPrice": 0.404,
+      "lastPrice": 0.4129,
       "game": "nba-nop-bkn-2026-12-26",
       "crypto": false,
       "question": "nba-nop-bkn-2026-12-26:moneyline",
@@ -5629,6 +5611,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798328963408,
+  "updatedAt": 1798329059516,
   "startedAt": 1798025360029
 }
