@@ -1,20 +1,20 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 05:41:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 05:42:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $96.87 | **-$68.13** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
+| $96.54 | **-$68.46** | $0.03 | -$40.23 | $9.18 | 15 | 24 / 18 / 6 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Nuggets vs. Warriors: O/U 235.5 | Under | $31.09 | $32.47 | HomeRunHazard |
-| Spread: Nuggets (-4.5) | Warriors | $19.94 | $5.03 | HomeRunHazard |
+| Spread: Nuggets (-4.5) | Warriors | $19.94 | $4.66 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | mooseborzoi |
 | Will Aston Villa FC win on 2026-12-26? | No | $17.23 | $16.61 | Multicoloured-Serf |
-| Nuggets vs. Warriors | Warriors | $15.28 | $2.18 | HomeRunHazard |
+| Nuggets vs. Warriors | Warriors | $15.28 | $2.22 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $5.83 | mooseborzoi |
 | Bengals vs. Colts | Bengals | $5.19 | $5.17 | mooseborzoi |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.06 | mooseborzoi |
