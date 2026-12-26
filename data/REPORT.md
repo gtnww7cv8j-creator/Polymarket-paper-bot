@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 13:09:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 13:10:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $112.62 | **-$52.38** | $0.51 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
+| $112.54 | **-$52.46** | $0.43 | -$50.34 | $9.96 | 18 | 25 / 20 / 7 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Sat, 26 Dec 2026 13:09:53 GMT · paper money only · Polymarket US pric
 | Spread: Northwestern (-2.5) | Virginia | $12.85 | $12.43 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.60 | HomeRunHazard |
 | Spread: James Madison (-6.5) | James Madison | $5.73 | $6.05 | 0x84cfffc3 |
+| Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $5.24 | $4.96 | skk1ch |
 | Bengals vs. Colts | Bengals | $5.19 | $5.20 | 0x84cfffc3 |
 | Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $5.21 | 0x84cfffc3 |
-| Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $5.16 | $4.97 | skk1ch |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.29 | HomeRunHazard |
 | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $2.52 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.62 | HomeRunHazard |
@@ -33,6 +33,9 @@ _Updated Sat, 26 Dec 2026 13:09:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-26 13:10 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
+| 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.08 |  | trader paid 0.59 · trader bet $3 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.14 contracts avg 0.56 · fee $0.00 |
+| 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
 | 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.38 |  | trader paid 0.5900000016 · trader bet $14 vs usual $187 (0.1x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.66 contracts avg 0.57 · fee $0.00 |
 | 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.10 |  | trader paid 0.5900000244 · trader bet $4 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.17 contracts avg 0.57 · fee $0.00 |
 | 12-26 13:07 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
@@ -70,6 +73,3 @@ _Updated Sat, 26 Dec 2026 13:09:53 GMT · paper money only · Polymarket US pric
 | 12-26 12:52 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 |  | Polymarket US /markets/atc-epl-ast-lee-2026-12-26-ast/book -> rate limited |
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.16 | -$0.13 | sold 2% (mirrors trader) · Polymarket US 0.51 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
 | 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.00 | -$0.00 | sold 0% (mirrors trader) · Polymarket US 0.01 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.07 | -$0.05 | sold 1% (mirrors trader) · Polymarket US 0.22 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.04 | -$0.03 | sold 0% (mirrors trader) · Polymarket US 0.11 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
-| 12-26 12:51 | SELL | Will Aston Villa FC win on 2026-12-26? | No | $0.07 | -$0.05 | sold 1% (mirrors trader) · Polymarket US 0.22 contracts avg 0.32 (book ran out, partial) · fee $0.00 |
