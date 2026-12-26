@@ -10498,5 +10498,22 @@
     "pnl": null,
     "sourceTx": "0xc1982a8236b5098b660dd6b0530b0a3612c08b47f46d400f4e599c05f4c1b218",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:860658391847221973268657140081697542126140081969306922672339267206028197889",
+    "time": 1798318457347,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Northwestern (-2.5)",
+    "slug": "cfb-vir-nw-2026-12-26-spread-home-2pt5",
+    "outcome": "Virginia",
+    "asset": "860658391847221973268657140081697542126140081969306922672339267206028197889",
+    "price": 0,
+    "shares": 27.27,
+    "usd": 0,
+    "pnl": -13.0932,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
