@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 26 Dec 2026 19:13:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 26 Dec 2026 19:14:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $102.19 | **-$62.81** | $0.01 | -$55.74 | $9.96 | 18 | 25 / 21 / 7 |
+| $102.18 | **-$62.82** | $0.01 | -$55.74 | $9.96 | 18 | 25 / 21 / 7 |
 
 ## Open bets
 
@@ -13,11 +13,11 @@ _Updated Sat, 26 Dec 2026 19:13:09 GMT · paper money only · Polymarket US pric
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $29.08 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.11 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.36 | HomeRunHazard |
-| Spread: Northwestern (-2.5) | Virginia | $13.09 | $12.41 | HomeRunHazard |
+| Spread: Northwestern (-2.5) | Virginia | $13.09 | $12.95 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.27 | HomeRunHazard |
-| Spread: James Madison (-6.5) | James Madison | $5.73 | $7.30 | 0x84cfffc3 |
-| Bengals vs. Colts | Bengals | $5.19 | $5.23 | 0x84cfffc3 |
-| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $1.45 | 0x84cfffc3 |
+| Spread: James Madison (-6.5) | James Madison | $5.73 | $6.87 | 0x84cfffc3 |
+| Bengals vs. Colts | Bengals | $5.19 | $5.21 | 0x84cfffc3 |
+| Virginia vs. Northwestern: O/U 42.5 | Over | $5.16 | $1.35 | 0x84cfffc3 |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.13 | HomeRunHazard |
 | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $2.61 | $0.61 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Trail Blazers vs. Wizards | Trail Blazers | $1.64 | $1.33 | HomeRunHazard |
