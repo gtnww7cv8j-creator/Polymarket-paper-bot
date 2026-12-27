@@ -12378,5 +12378,24 @@
     "pnl": null,
     "sourceTx": "0xe162e2948e88c644659cb2652b91986b9835ba10cb77c8a25d76d2f788fcb5e1",
     "reason": "overlaps a bet we hold: Spread: Grizzlies (-11.5) (Clippers)"
+  },
+  {
+    "id": "0x4b828c0aea8c04ab5c103be9fc8e15e931be5b71051c1e88a2c1405393a6f868:878853268930032839151963908266836214823463345606861034702379811420449538049:BUY",
+    "time": 1798347141702,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Vancouver Canucks vs. Calgary Flames",
+    "slug": "nhl-van-cal-2026-12-26",
+    "outcome": "Calgary Flames",
+    "asset": "878853268930032839151963908266836214823463345606861034702379811420449538049",
+    "price": 0.58,
+    "shares": 1.31,
+    "usd": 0.7698,
+    "pnl": null,
+    "sourceTx": "0x4b828c0aea8c04ab5c103be9fc8e15e931be5b71051c1e88a2c1405393a6f868",
+    "fee": 0.01,
+    "reason": "trader paid 0.5700000077 · trader bet $25 vs usual $164 (0.2x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 1.31 contracts avg 0.58 · fee $0.01"
   }
 ]
