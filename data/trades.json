@@ -5785,24 +5785,6 @@
     "reason": "trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00"
   },
   {
-    "id": "0x20c0d14842317af3cceecd43f27eb10ce7c6180838de46a4a93058ec4032417d:1350181286190391627027045518385124410596711503560655588791103658547195412736:BUY",
-    "time": 1798332800839,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 30-35%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-30-35",
-    "outcome": "Yes",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195412736",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x20c0d14842317af3cceecd43f27eb10ce7c6180838de46a4a93058ec4032417d",
-    "reason": "not enough cash ($0.80) for $1.39"
-  },
-  {
     "id": "0x2560b01a8b964ac27d2cd49805d5a66784b451aa3382457a523c63d8e9baf451:531955639760345352062886390300352399992658871817717597624280503591408500737:BUY",
     "time": 1798332802346,
     "status": "FILLED",
@@ -11496,5 +11478,23 @@
     "pnl": null,
     "sourceTx": "0xf94abb5aab0bea59cb4594721156d3528696221f44dc22691eea69417021a875",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0xd7e7fb0d1abec17ec472f12a548a370e8e4e0bbe1eb23d8647693bf8b4c62145:858161888902393093138735280412025943377442569257064833742889576263550238721:BUY",
+    "time": 1798338510650,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Suns vs. Mavericks",
+    "slug": "nba-phx-dal-2026-12-26",
+    "outcome": "Mavericks",
+    "asset": "858161888902393093138735280412025943377442569257064833742889576263550238721",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd7e7fb0d1abec17ec472f12a548a370e8e4e0bbe1eb23d8647693bf8b4c62145",
+    "reason": "slippage: average fill 0.483 vs trader's 0.46 (5% higher, max 3%)"
   }
 ]
