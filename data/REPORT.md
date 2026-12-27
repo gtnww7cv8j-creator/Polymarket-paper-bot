@@ -1,28 +1,27 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 04:19:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 04:20:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.69 | **-$16.31** | $41.88 | -$19.70 | $10.76 | 23 | 38 / 31 / 13 |
+| $148.74 | **-$16.26** | $48.20 | -$17.73 | $10.76 | 22 | 39 / 31 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Browns vs. Ravens | Browns | $19.65 | $19.75 | 0x84cfffc3 |
-| Spread: Panthers (-2.5) | Steelers | $16.31 | $15.78 | Multicoloured-Serf |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.05 | HomeRunHazard |
-| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $10.42 | HomeRunHazard |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.63 | HomeRunHazard |
-| Commanders vs. Vikings | Commanders | $4.35 | $6.31 | Multicoloured-Serf |
-| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $3.81 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
+| Spread: Panthers (-2.5) | Steelers | $16.31 | $15.96 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.01 | HomeRunHazard |
+| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.54 | HomeRunHazard |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.49 | HomeRunHazard |
+| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.88 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $2.48 | $2.45 | HomeRunHazard |
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.67 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.98 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
-| Spread: Jazz (-3.5) | Kings | $0.91 | $0.87 | HomeRunHazard |
+| Spread: Jazz (-3.5) | Kings | $0.91 | $0.88 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.28 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
@@ -38,6 +37,7 @@ _Updated Sun, 27 Dec 2026 04:19:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 04:20 | SETTLED | Commanders vs. Vikings | Commanders | $6.32 | $1.97 | market resolved: won (Polymarket US) |
 | 12-27 04:13 | BUY | Spread: Nuggets (-11.5) | Pacers | $6.93 |  | trader paid 0.5700000052 · trader bet $33 vs usual $24 (1.4x) · Polymarket US asc-nba-ind-den-2026-12-27-pos-11pt5 · 12.05 contracts avg 0.57 · fee $0.06 |
 | 12-27 04:10 | BUY | Spread: Panthers (-2.5) | Steelers | $15.28 |  | trader paid 0.46 · trader bet $1878 vs usual $157 (11.9x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 32.49 contracts avg 0.465 · fee $0.17 |
 | 12-27 04:08 | SETTLED | Spread: Vikings (-6.5) | Commanders | $63.93 | $33.87 | market resolved: won (Polymarket US) |
@@ -77,4 +77,3 @@ _Updated Sun, 27 Dec 2026 04:19:36 GMT · paper money only · Polymarket US pric
 | 12-27 02:35 | SETTLED | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.07 | $0.04 | market resolved: won (Polymarket US) |
 | 12-27 02:35 | SETTLED | Raptors vs. Magic: O/U 215.5 | Under | $9.00 | $4.45 | market resolved: won (Polymarket US) |
 | 12-27 02:34 | SETTLED | Spread: Magic (-1.5) | Magic | $15.30 | $6.19 | market resolved: won (Polymarket US) |
-| 12-27 02:30 | BUY | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $3.21 |  | trader paid 0.6 · trader bet $10 vs usual $15 (0.6x) · Polymarket US aec-nhl-veg-sj-2026-12-26 · 5.21 contracts avg 0.61 · fee $0.03 |

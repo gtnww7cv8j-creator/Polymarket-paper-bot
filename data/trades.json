@@ -12248,5 +12248,22 @@
     "pnl": null,
     "sourceTx": "0x9c42df1f8205367ec9a3e384c93d0f80c1a2e654cd21369d3821598f59de9ad7",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:577943135409160169186448187153834438848482357316801424129777755551019565056",
+    "time": 1798345207110,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Commanders vs. Vikings",
+    "slug": "nfl-was-min-2026-12-27",
+    "outcome": "Commanders",
+    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565056",
+    "price": 1,
+    "shares": 6.32,
+    "usd": 6.32,
+    "pnl": 1.9694,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
