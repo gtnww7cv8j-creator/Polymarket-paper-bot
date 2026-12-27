@@ -5823,24 +5823,6 @@
     "reason": "trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00"
   },
   {
-    "id": "0xa6e808c70980f9f9446c3a76368d5f0df0b90851c0ea773352a684f22cca33dd:558553892544040495311432827594253757566364509221935386368965641762666184705:BUY",
-    "time": 1798333772282,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Minnesota vs. UCF",
-    "slug": "cfb-minnst-ucf-2026-12-26",
-    "outcome": "UCF",
-    "asset": "558553892544040495311432827594253757566364509221935386368965641762666184705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6e808c70980f9f9446c3a76368d5f0df0b90851c0ea773352a684f22cca33dd",
-    "reason": "not enough cash ($0.10) for $8.99"
-  },
-  {
     "id": "0x341229ed9f84ea16787dec280c3565a55b4c9d97c9328d78b4df9dc8696e4227:558553892544040495311432827594253757566364509221935386368965641762666184705:BUY",
     "time": 1798333772287,
     "status": "SKIPPED",
@@ -11534,5 +11516,23 @@
     "sourceTx": "0x010c43a04a3a01a3c84be0b2f6f0251619830c4b4cefb8bf001c1e95171bf643",
     "fee": 0.03,
     "reason": "trader paid 0.6 · trader bet $10 vs usual $15 (0.6x) · Polymarket US aec-nhl-veg-sj-2026-12-26 · 5.21 contracts avg 0.61 · fee $0.03"
+  },
+  {
+    "id": "0x3058e1e221f85181c7b25c4024b073530b293805c2d7c666bc949a6df016806d:677365124319910679948541900122225567368174176344880648816317698892957220864:BUY",
+    "time": 1798338727846,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Grizzlies vs. Clippers: O/U 225.5",
+    "slug": "nba-mem-lac-2026-12-26-total-225pt5",
+    "outcome": "Over",
+    "asset": "677365124319910679948541900122225567368174176344880648816317698892957220864",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3058e1e221f85181c7b25c4024b073530b293805c2d7c666bc949a6df016806d",
+    "reason": "not enough cash ($0.72) for $10.23"
   }
 ]
