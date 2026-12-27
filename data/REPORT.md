@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 16:04:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 16:05:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.98 | **-$13.02** | $0.03 | -$9.36 | $11.66 | 36 | 41 / 34 / 14 |
+| $151.97 | **-$13.03** | $0.03 | -$9.36 | $11.66 | 36 | 41 / 34 / 14 |
 
 ## Open bets
 
