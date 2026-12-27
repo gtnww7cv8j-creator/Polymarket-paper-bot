@@ -6411,24 +6411,6 @@
     "reason": "sold 100% (mirrors trader) · Polymarket US 2.28 contracts avg 0.29 · fee $0.01"
   },
   {
-    "id": "0xa6f7a9ec7132a346cd51957a0d7a2fdaa0e0a00c1767de3379a3c10ce7beaae0:577943135409160169186448187153834438848482357316801424129777755551019565056:BUY",
-    "time": 1798341334673,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Commanders vs. Vikings",
-    "slug": "nfl-was-min-2026-12-27",
-    "outcome": "Commanders",
-    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa6f7a9ec7132a346cd51957a0d7a2fdaa0e0a00c1767de3379a3c10ce7beaae0",
-    "reason": "not enough cash ($0.66) for $12.04"
-  },
-  {
     "id": "0x9e0ca0f9a40bde36610795e9d6eeee34886eba3d92f7464ecafa9810982925a8:577943135409160169186448187153834438848482357316801424129777755551019565056:BUY",
     "time": 1798341335746,
     "status": "FILLED",
@@ -12193,5 +12175,23 @@
     "pnl": null,
     "sourceTx": "0x7e1d2fb56549b918eb3b496b9f2499ece7b945aa3a4edd3ff0aaa3298c28d7cb",
     "reason": "not enough cash ($0.15) for $0.93"
+  },
+  {
+    "id": "0xf22c27c6b44bf521711f96322b2a91ee52e49540d3ad653e8404d9647fab49d1:571207894245411419225460985109077490825430301959205869000597881536718569472:BUY",
+    "time": 1798344000814,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+    "traderName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+    "title": "Spread: Los Angeles Kings (-1.5)",
+    "slug": "nhl-utah-lak-2026-12-26-spread-home-1pt5",
+    "outcome": "Los Angeles Kings",
+    "asset": "571207894245411419225460985109077490825430301959205869000597881536718569472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf22c27c6b44bf521711f96322b2a91ee52e49540d3ad653e8404d9647fab49d1",
+    "reason": "not enough cash ($0.15) for $4.76"
   }
 ]
