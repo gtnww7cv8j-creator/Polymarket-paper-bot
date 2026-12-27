@@ -11274,5 +11274,22 @@
     "pnl": null,
     "sourceTx": "0x308d3b5eaeace782d99407c6255a284be49bb84527e20ac21d6dff52e1a55f0f",
     "reason": "not enough cash ($0.03) for $1.81"
+  },
+  {
+    "id": "redeem:885613413911307581329958419478291223342830125679133917075132944056615698433",
+    "time": 1798336872677,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Tampa Bay Lightning vs. Florida Panthers: O/U 6.5",
+    "slug": "nhl-tb-fla-2026-12-26-total-6pt5",
+    "outcome": "Under",
+    "asset": "885613413911307581329958419478291223342830125679133917075132944056615698433",
+    "price": 1,
+    "shares": 1.78,
+    "usd": 1.78,
+    "pnl": 0.791,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

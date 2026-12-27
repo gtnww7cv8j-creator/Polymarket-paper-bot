@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.0297,
-  "realizedPnl": -72.5616,
+  "cash": 1.8097,
+  "realizedPnl": -71.7706,
   "followed": [
     {
       "wallet": "0x0f6f76ced62a911bccef92f50faaff143854d977",
@@ -5278,7 +5278,7 @@
       "cost": 30.0576,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798259527886,
-      "lastPrice": 0.3,
+      "lastPrice": 0.29,
       "game": "nfl-was-min-2026-12-27",
       "crypto": false,
       "question": "nfl-was-min-2026-12-27:spreads",
@@ -5296,7 +5296,7 @@
       "cost": 14.0536,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798266264583,
-      "lastPrice": 0.7742,
+      "lastPrice": 0.7702,
       "game": "nba-mem-lac-2026-12-26",
       "crypto": false,
       "question": "nba-mem-lac-2026-12-26:moneyline",
@@ -5314,7 +5314,7 @@
       "cost": 5.7696,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798268011670,
-      "lastPrice": 0.7977,
+      "lastPrice": 0.7964,
       "game": "nhl-pit-car-2026-12-26",
       "crypto": false,
       "question": "nhl-pit-car-2026-12-26:totals",
@@ -5332,7 +5332,7 @@
       "cost": 3.3177,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798290252593,
-      "lastPrice": 0.542,
+      "lastPrice": 0.49,
       "game": "nba-phx-dal-2026-12-26",
       "crypto": false,
       "question": "nba-phx-dal-2026-12-26:moneyline",
@@ -5350,31 +5350,13 @@
       "cost": 0.44,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798325482650,
-      "lastPrice": 0.32,
+      "lastPrice": 0.33,
       "game": "nba-det-chi-2026-12-26",
       "crypto": false,
       "question": "nba-det-chi-2026-12-26:totals",
       "usSlug": "tsc-nba-det-chi-2026-12-26-225pt5",
       "usLong": false,
       "fees": 0
-    },
-    "885613413911307581329958419478291223342830125679133917075132944056615698433": {
-      "asset": "885613413911307581329958419478291223342830125679133917075132944056615698433",
-      "conditionId": "0x01f53d4b385933013fbbdf1955eddc3f00000000000000000000000000000000",
-      "title": "Tampa Bay Lightning vs. Florida Panthers: O/U 6.5",
-      "slug": "nhl-tb-fla-2026-12-26-total-6pt5",
-      "outcome": "Under",
-      "shares": 1.78,
-      "cost": 0.989,
-      "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-      "openedAt": 1798325498496,
-      "lastPrice": 0.99,
-      "game": "nhl-tb-fla-2026-12-26",
-      "crypto": false,
-      "question": "nhl-tb-fla-2026-12-26:totals",
-      "usSlug": "tsc-nhl-tb-fla-2026-12-26-6pt5",
-      "usLong": false,
-      "fees": 0.01
     },
     "689560341411048025658768333478556879163533744117414521559699514344228257792": {
       "asset": "689560341411048025658768333478556879163533744117414521559699514344228257792",
@@ -5386,7 +5368,7 @@
       "cost": 9.107,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798325614109,
-      "lastPrice": 0.4548,
+      "lastPrice": 0.5448,
       "game": "nba-tor-orl-2026-12-26",
       "crypto": false,
       "question": "nba-tor-orl-2026-12-26:spreads",
@@ -5611,6 +5593,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798336827608,
+  "updatedAt": 1798336885697,
   "startedAt": 1798025360029
 }
