@@ -5280,7 +5280,7 @@
       "cost": 14.5561,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798266264583,
-      "lastPrice": 0.96,
+      "lastPrice": 0.959,
       "game": "nba-mem-lac-2026-12-26",
       "crypto": false,
       "question": "nba-mem-lac-2026-12-26:moneyline",
@@ -5334,7 +5334,7 @@
       "cost": 0.648,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798332802346,
-      "lastPrice": 0.28,
+      "lastPrice": 0.2301,
       "game": "nba-mem-lac-2026-12-26",
       "crypto": false,
       "question": "nba-mem-lac-2026-12-26:spreads",
@@ -5388,7 +5388,7 @@
       "cost": 2.4794,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.8007,
+      "lastPrice": 0.805,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5442,7 +5442,7 @@
       "cost": 4.2368,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338653651,
-      "lastPrice": 0.81,
+      "lastPrice": 0.84,
       "game": "nhl-las-sj-2026-12-26",
       "crypto": false,
       "question": "nhl-las-sj-2026-12-26:moneyline",
@@ -5460,7 +5460,7 @@
       "cost": 10.1978,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798339157200,
-      "lastPrice": 0.515,
+      "lastPrice": 0.585,
       "game": "nba-mem-lac-2026-12-26",
       "crypto": false,
       "question": "nba-mem-lac-2026-12-26:totals",
@@ -5649,6 +5649,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798348130668,
+  "updatedAt": 1798348259813,
   "startedAt": 1798025360029
 }
