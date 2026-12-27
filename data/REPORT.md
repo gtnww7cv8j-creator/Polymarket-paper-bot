@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:07:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:08:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.41 | **-$74.59** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
+| $89.94 | **-$75.06** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
 
 ## Open bets
 
@@ -12,12 +12,12 @@ _Updated Sun, 27 Dec 2026 01:07:22 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Vikings (-6.5) | Commanders | $30.06 | $28.77 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.45 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $6.96 | HomeRunHazard |
-| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.54 | HomeRunHazard |
+| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $5.10 | HomeRunHazard |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $5.90 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.26 | HomeRunHazard |
-| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.91 | Multicoloured-Serf |
+| Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.93 | Multicoloured-Serf |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.64 | HomeRunHazard |
