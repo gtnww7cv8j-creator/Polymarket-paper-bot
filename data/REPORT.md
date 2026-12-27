@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 19:26:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 19:27:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $130.64 | **-$34.36** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
+| $130.84 | **-$34.16** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Browns vs. Ravens | Browns | $19.65 | $12.75 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.65 | $12.95 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $10.77 | Multicoloured-Serf |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.25 | HomeRunHazard |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.47 | Multicoloured-Serf |
