@@ -11622,5 +11622,23 @@
     "pnl": null,
     "sourceTx": "0x6e3b36517d46a0e2cd39546068620e8115a1562e89974bd20dff35dc7135c41a",
     "reason": "slippage: average fill 0.159 vs trader's 0.15 (6% higher, max 3%)"
+  },
+  {
+    "id": "0x039121cf6ba0d62905038a1d8bce14059ed077f35802c31332ebbecad7dea095:577943135409160169186448187153834438848482357316801424129777755551019565056:BUY",
+    "time": 1798339080744,
+    "status": "FAILED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Commanders vs. Vikings",
+    "slug": "nfl-was-min-2026-12-27",
+    "outcome": "Commanders",
+    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x039121cf6ba0d62905038a1d8bce14059ed077f35802c31332ebbecad7dea095",
+    "reason": "Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited"
   }
 ]
