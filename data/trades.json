@@ -7482,24 +7482,6 @@
     "reason": "trader paid 0.5200000637 · trader bet $3 vs usual $157 (0.0x) · Polymarket US tsc-nfl-lac-mia-2026-12-27-total-42pt5 · 0.15 contracts avg 0.525 · fee $0.00"
   },
   {
-    "id": "0xc68ec312ed59bd19169887541910bd3467109fab66511c34590327d7046119b2:11970986922994015226187497805761829291530410946263635096929745507538736805676:BUY",
-    "time": 1798359379989,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Houthis capture Taiz city by January 31, 2027?",
-    "slug": "houthis-capture-taiz-city-by-january-31-2027",
-    "outcome": "Yes",
-    "asset": "11970986922994015226187497805761829291530410946263635096929745507538736805676",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc68ec312ed59bd19169887541910bd3467109fab66511c34590327d7046119b2",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x10d15ef92e2c78d7f57323b2feb47aaef6c45075dbd6204842b9734d155de646:886936601209869987119147776175057139980827576822671975803438188743199031297:BUY",
     "time": 1798359380296,
     "status": "SKIPPED",
@@ -12880,5 +12862,23 @@
     "pnl": null,
     "sourceTx": "0x67b134c823165c911230748b027b47381c3a4e63c7a45d5521eed5423d65d5ea",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x4c4eeb761019822db3c9b59934f14b23d950d29fb3061b74e1d7e400ddaede0a:102804770405009334145728888657825628104142984065608640900338644393888884165672:BUY",
+    "time": 1798364216421,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be at least 10400 measles cases in the U.S. in 2026?",
+    "slug": "will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026",
+    "outcome": "Yes",
+    "asset": "102804770405009334145728888657825628104142984065608640900338644393888884165672",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4c4eeb761019822db3c9b59934f14b23d950d29fb3061b74e1d7e400ddaede0a",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
