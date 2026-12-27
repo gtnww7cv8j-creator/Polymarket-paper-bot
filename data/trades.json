@@ -6521,24 +6521,6 @@
     "reason": "trader paid 0.780000022 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00"
   },
   {
-    "id": "0x308a3bbc4306f0cc228733b379e3b7df35e3e4986ad8939b1eb5f1b0de8cf907:577943135409160169186448187153834438848482357316801424129777755551019565056:BUY",
-    "time": 1798341790582,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Commanders vs. Vikings",
-    "slug": "nfl-was-min-2026-12-27",
-    "outcome": "Commanders",
-    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x308a3bbc4306f0cc228733b379e3b7df35e3e4986ad8939b1eb5f1b0de8cf907",
-    "reason": "not enough cash ($0.14) for $0.58"
-  },
-  {
     "id": "0xd2299c6f119729d87f419498f61cb0e5e2ff20e7eb81a7ac33e85a53b238975a:577943135409160169186448187153834438848482357316801424129777755551019565056:BUY",
     "time": 1798341790590,
     "status": "SKIPPED",
@@ -12247,6 +12229,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xfb78926c6fbd073e5b58b40f0eabea5408ff4053e88f14cdc6d08cfe8b9e022d",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xea8da8677b953f14ce88a6c7cedc00bcf51ec214a75cc22f11eb28bd8cedee80:2218200058451425797420751740423937753586062660731875865052433825867698810368:BUY",
+    "time": 1798344927747,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Avengers: Doomsday\" gross at least $115M on its 2nd weekend?",
+    "slug": "avengers-doomsday-2nd-weekend-box-office-threshold-46",
+    "outcome": "Yes",
+    "asset": "2218200058451425797420751740423937753586062660731875865052433825867698810368",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xea8da8677b953f14ce88a6c7cedc00bcf51ec214a75cc22f11eb28bd8cedee80",
     "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
