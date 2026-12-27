@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:06:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:07:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $117.74 | **-$47.26** | $0.00 | -$55.88 | $10.49 | 27 | 32 / 29 / 13 |
+| $117.99 | **-$47.01** | $0.66 | -$55.67 | $10.50 | 26 | 32 / 29 / 14 |
 
 ## Open bets
 
@@ -28,7 +28,6 @@ _Updated Sun, 27 Dec 2026 03:06:35 GMT · paper money only · Polymarket US pric
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.77 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
-| Commanders vs. Vikings | Commanders | $0.45 | $0.40 | Multicoloured-Serf |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.50 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.11 | HomeRunHazard |
@@ -42,6 +41,7 @@ _Updated Sun, 27 Dec 2026 03:06:35 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:06 | SELL | Commanders vs. Vikings | Commanders | $0.65 | $0.21 | sold 100% (mirrors trader) · Polymarket US 2.28 contracts avg 0.29 · fee $0.01 |
 | 12-27 02:43 | BUY | Spread: Jaguars (-3.5) | Jaguars | $10.30 |  | trader paid 0.48 · trader bet $8937 vs usual $64 (138.8x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 21.01 contracts avg 0.485 · fee $0.11 |
 | 12-27 02:40 | BUY | Spread: Nuggets (-11.5) | Pacers | $1.00 |  | trader paid 0.57 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-ind-den-2026-12-27-pos-11pt5 · 1.7 contracts avg 0.58 · fee $0.01 |
 | 12-27 02:40 | BUY | Spread: Jazz (-3.5) | Kings | $0.91 |  | trader paid 0.52 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-uta-sac-2026-12-27-neg-3pt5 · 1.69 contracts avg 0.53 · fee $0.01 |
@@ -81,4 +81,3 @@ _Updated Sun, 27 Dec 2026 03:06:35 GMT · paper money only · Polymarket US pric
 | 12-27 00:42 | SETTLED | Pacers vs. Jazz: O/U 230.5 | Under | $0.00 | -$0.01 | market resolved: lost (Polymarket US) |
 | 12-26 23:51 | BUY | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 |  | trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00 |
 | 12-26 23:49 | SETTLED | Spread: North Carolina (-4.5) | North Carolina | $0.00 | -$0.36 | market resolved: lost (Polymarket US) |
-| 12-26 23:36 | BUY | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.03 |  | trader paid 0.4200000232 · trader bet $1 vs usual $209 (0.0x) · Polymarket US aec-nhl-nj-buf-2026-12-26 · 0.07 contracts avg 0.42 · fee $0.00 |
