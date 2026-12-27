@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 23:19:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 23:20:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $105.09 | **-$59.91** | $0.45 | -$56.80 | $11.73 | 32 | 49 / 39 / 15 |
+| $104.75 | **-$60.25** | $0.45 | -$56.80 | $11.73 | 32 | 49 / 39 / 15 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Sun, 27 Dec 2026 23:19:21 GMT · paper money only · Polymarket US pric
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.49 | HomeRunHazard |
 | Spread: Cavaliers (-14.5) | Wizards | $13.99 | $11.18 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.60 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $4.96 | $5.20 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $4.96 | $4.98 | HomeRunHazard |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | Multicoloured-Serf |
-| Wizards vs. Cavaliers | Cavaliers | $2.90 | $3.05 | HomeRunHazard |
+| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.97 | HomeRunHazard |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | Multicoloured-Serf |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.65 | HomeRunHazard |
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.55 | HomeRunHazard |
@@ -27,7 +27,7 @@ _Updated Sun, 27 Dec 2026 23:19:21 GMT · paper money only · Polymarket US pric
 | Army vs. Virginia Tech | Army | $0.95 | $1.14 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.73 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $1.08 | HomeRunHazard |
-| Spread: Knicks (-11.5) | Knicks | $0.46 | $0.51 | HomeRunHazard |
+| Spread: Knicks (-11.5) | Knicks | $0.46 | $0.47 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.31 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.31 | HomeRunHazard |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.26 | Multicoloured-Serf |
