@@ -7577,24 +7577,6 @@
     "reason": "trader paid 0.4900000088 · trader bet $10 vs usual $1464 (0.0x) · Polymarket US atc-epl-mnu-not-2026-12-27-mnu · 0.06 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0xbfebf79be44bd326532b78b8323a3f090cd591949ad633c046ea298fc81eb035:1350181286190391627027045518385124410596711503560655588791103658547195412993:BUY",
-    "time": 1798395375880,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will voter turnout in the first round of the 2026 Serbia presidential election be 35-40%?",
-    "slug": "will-voter-turnout-in-the-first-round-of-the-2026-serbia-presidential-election-35-40",
-    "outcome": "No",
-    "asset": "1350181286190391627027045518385124410596711503560655588791103658547195412993",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbfebf79be44bd326532b78b8323a3f090cd591949ad633c046ea298fc81eb035",
-    "reason": "not enough cash ($0.01) for $14.63"
-  },
-  {
     "id": "0x59e7d6895700a67d43cbceebe2f51ac0d7965106478f7f1075dd701224945556:60215341525663778595614642861951425576404707528994379678460794087954122367935:BUY",
     "time": 1798395490427,
     "status": "SKIPPED",
@@ -12975,5 +12957,23 @@
     "pnl": null,
     "sourceTx": "0xe8a817bbd5df62d9a1a72fc9d936bac40c7db1cf291408776aa4b06d3416711e",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0xd19046ece3684799effa2916fd5d55fbe837d44bb50dc94dfaaf894e0cd152fb:784878462330177484982879851123914165768447167666813342232768778342149168503:BUY",
+    "time": 1798397771215,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tee Higgins have 10.5+ receiving touchdowns in the 2026-27 NFL regular season?",
+    "slug": "tee-higgins-10pt5-receiving-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "784878462330177484982879851123914165768447167666813342232768778342149168503",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd19046ece3684799effa2916fd5d55fbe837d44bb50dc94dfaaf894e0cd152fb",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
