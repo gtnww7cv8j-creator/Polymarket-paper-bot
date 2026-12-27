@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0xd4587aa36558441d0bd51fa2ec49977c75f6b2e694532a1379d7e1d69c6ae088:712775275521902036373169502695276615886225002189534398663963251306766794752:BUY",
-    "time": 1798331910006,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Pistons (-4.5)",
-    "slug": "nba-det-chi-2026-12-26-spread-away-4pt5",
-    "outcome": "Pistons",
-    "asset": "712775275521902036373169502695276615886225002189534398663963251306766794752",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd4587aa36558441d0bd51fa2ec49977c75f6b2e694532a1379d7e1d69c6ae088",
-    "reason": "overlaps a bet we hold: Spread: Pistons (-3.5) (Bulls)"
-  },
-  {
     "id": "0x89b1b184a5ceee4eb0a216fac5a91d35bf47d1b1ebcacc86554884f4c55c4e70:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
     "time": 1798331911191,
     "status": "SKIPPED",
@@ -11238,5 +11220,23 @@
     "pnl": null,
     "sourceTx": "0x76810f69d85eee085f49fbb2a8ddcb557a77c3e012129e6a20613e7b13a4fc91",
     "reason": "we already hold the other side (Mavericks)"
+  },
+  {
+    "id": "0x621f1702a7039d7b9e6a4935d2f8a95b8bceef5ea6be4a137139e47384340fb9:820049247789816820471682673604382365956180030332448510330445975825852399616:BUY",
+    "time": 1798336330260,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Miami (FL) vs. Utah",
+    "slug": "cfb-mia-utah-2026-12-30",
+    "outcome": "Miami (FL)",
+    "asset": "820049247789816820471682673604382365956180030332448510330445975825852399616",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x621f1702a7039d7b9e6a4935d2f8a95b8bceef5ea6be4a137139e47384340fb9",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
