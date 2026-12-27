@@ -1,36 +1,34 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:46:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:47:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.07 | **-$21.93** | $6.51 | -$53.13 | $10.50 | 22 | 37 / 31 / 13 |
+| $143.84 | **-$21.16** | $6.64 | -$53.57 | $10.50 | 20 | 37 / 31 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $61.99 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $62.62 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $15.52 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $16.10 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.46 | HomeRunHazard |
 | Spread: Panthers (-2.5) | Steelers | $1.03 | $1.00 | Multicoloured-Serf |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $1.00 | $0.96 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.88 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.59 | HomeRunHazard |
+| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.46 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
-| Spread: Mavericks (-5.5) | Suns | $0.52 | $0.32 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
-| Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.12 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
