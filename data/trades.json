@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0x395aebd9178cc976d105b593634386cb445d1e1af1f8fb3cb14202c9e14222e1:757793377645843830417420048566813513160190999855150203532996585303530536961:SELL",
-    "time": 1798331616497,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-    "title": "Bitcoin Up or Down - December 26, 7:30PM-7:35PM ET",
-    "slug": "btc-updown-5m-1798331400",
-    "outcome": "Down",
-    "asset": "757793377645843830417420048566813513160190999855150203532996585303530536961",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x395aebd9178cc976d105b593634386cb445d1e1af1f8fb3cb14202c9e14222e1",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xc28a374567b62bbbfef63f3d21aba297c35f8d660ff0d028f24866aff724578b:757793377645843830417420048566813513160190999855150203532996585303530536961:SELL",
     "time": 1798331616504,
     "status": "SKIPPED",
@@ -11221,5 +11203,23 @@
     "pnl": null,
     "sourceTx": "0xfa103c13511914ba1a179423807ad5889b8addfd41690b87adb0c29318dd9ab1",
     "reason": "not enough cash ($0.10) for $2.65"
+  },
+  {
+    "id": "0x513c9a34f285f1e2fceee289e2b5718c4c0a3102d4a869353b28bf176dfc1ed7:518455502323372036752814763605486464525280066861654452563999711687690158080:BUY",
+    "time": 1798333560167,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Suns vs. Mavericks: O/U 223.5",
+    "slug": "nba-phx-dal-2026-12-26-total-223pt5",
+    "outcome": "Over",
+    "asset": "518455502323372036752814763605486464525280066861654452563999711687690158080",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x513c9a34f285f1e2fceee289e2b5718c4c0a3102d4a869353b28bf176dfc1ed7",
+    "reason": "not enough cash ($0.10) for $9.04"
   }
 ]
