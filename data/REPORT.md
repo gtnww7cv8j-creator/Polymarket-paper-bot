@@ -1,33 +1,34 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:56:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:57:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.71 | **-$78.29** | $0.10 | -$72.23 | $10.13 | 23 | 27 / 28 / 12 |
+| $86.90 | **-$78.10** | $0.03 | -$72.23 | $10.13 | 24 | 27 / 28 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $18.54 | HomeRunHazard |
-| Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $18.90 | HomeRunHazard |
+| Browns vs. Ravens | Browns | $19.65 | $19.80 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $6.96 | HomeRunHazard |
-| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $8.86 | HomeRunHazard |
+| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $9.00 | HomeRunHazard |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $8.54 | HomeRunHazard |
-| Suns vs. Mavericks | Mavericks | $3.32 | $3.48 | HomeRunHazard |
+| Suns vs. Mavericks | Mavericks | $3.32 | $3.01 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.76 | Multicoloured-Serf |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.64 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.51 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.31 | HomeRunHazard |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.23 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.01 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.21 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.22 | $0.17 | Multicoloured-Serf |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.11 | HomeRunHazard |
+| Spread: Panthers (-2.5) | Steelers | $0.07 | $0.07 | Multicoloured-Serf |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
 | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.06 | HomeRunHazard |
 | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 | $0.04 | Multicoloured-Serf |
@@ -38,6 +39,7 @@ _Updated Sun, 27 Dec 2026 01:56:40 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 01:56 | BUY | Spread: Panthers (-2.5) | Steelers | $0.07 |  | trader paid 0.4600001543 · trader bet $1 vs usual $64 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.15 contracts avg 0.465 · fee $0.00 |
 | 12-27 01:44 | SETTLED | Pelicans vs. Nets | Pelicans | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 01:00 | BUY | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 |  | trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00 |
 | 12-27 00:53 | BUY | Spread: Grizzlies (-11.5) | Clippers | $0.65 |  | trader paid 0.57 · trader bet $9 vs usual $70 (0.1x) · Polymarket US asc-nba-mem-lac-2026-12-26-neg-11pt5 · 1.1 contracts avg 0.58 · fee $0.01 |
@@ -77,4 +79,3 @@ _Updated Sun, 27 Dec 2026 01:56:40 GMT · paper money only · Polymarket US pric
 | 12-26 22:50 | SETTLED | Spread: James Madison (-6.5) | James Madison | $10.90 | $5.17 | market resolved: won (Polymarket US) |
 | 12-26 21:03 | SETTLED | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $0.00 | -$2.61 | market resolved: lost (Polymarket US) |
 | 12-26 21:00 | SETTLED | Trail Blazers vs. Wizards | Trail Blazers | $0.00 | -$1.64 | market resolved: lost (Polymarket US) |
-| 12-26 20:54 | SETTLED | Spread: Northwestern (-2.5) | Virginia | $0.00 | -$13.09 | market resolved: lost (Polymarket US) |

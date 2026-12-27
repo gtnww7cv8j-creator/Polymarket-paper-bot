@@ -11238,5 +11238,24 @@
     "pnl": null,
     "sourceTx": "0x9b37f476768895623d8693d81979e56dfcf07260c8eb06d4d177dde00f51b56f",
     "reason": "not enough cash ($0.10) for $0.21"
+  },
+  {
+    "id": "0xbfd9b9e36b69371930e17130e2752ff86348802aa0876885aab2aa202ba7c6c9:678188617497621614551861919698802253236611096899615299423400075262586519553:BUY",
+    "time": 1798336603143,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Spread: Panthers (-2.5)",
+    "slug": "nfl-car-pit-2026-12-27-spread-away-2pt5",
+    "outcome": "Steelers",
+    "asset": "678188617497621614551861919698802253236611096899615299423400075262586519553",
+    "price": 0.465,
+    "shares": 0.15,
+    "usd": 0.0698,
+    "pnl": null,
+    "sourceTx": "0xbfd9b9e36b69371930e17130e2752ff86348802aa0876885aab2aa202ba7c6c9",
+    "fee": 0,
+    "reason": "trader paid 0.4600001543 · trader bet $1 vs usual $64 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.15 contracts avg 0.465 · fee $0.00"
   }
 ]
