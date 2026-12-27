@@ -5388,7 +5388,7 @@
       "cost": 15.2989,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.4599,
+      "lastPrice": 0.465,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
@@ -5478,7 +5478,7 @@
       "cost": 0.147,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343692962,
-      "lastPrice": 0.744,
+      "lastPrice": 0.746,
       "game": "nfl-ari-no-2026-12-27",
       "crypto": false,
       "question": "nfl-ari-no-2026-12-27:moneyline",
@@ -5847,6 +5847,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798383062077,
+  "updatedAt": 1798383159518,
   "startedAt": 1798025360029
 }
