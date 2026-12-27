@@ -13394,5 +13394,22 @@
     "pnl": null,
     "sourceTx": "0x40314ba87d79600d3c31df27465890b6f86e9f223f3d6d13cb75e4efa3a63964",
     "reason": "not enough cash ($0.01) for $6.23"
+  },
+  {
+    "id": "redeem:675183052544698563163674302477859210427503462365826422035807786580072988672",
+    "time": 1798410333049,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Browns vs. Ravens: O/U 42.5",
+    "slug": "nfl-cle-bal-2026-12-27-total-42pt5",
+    "outcome": "Over",
+    "asset": "675183052544698563163674302477859210427503462365826422035807786580072988672",
+    "price": 1,
+    "shares": 8,
+    "usd": 8,
+    "pnl": 3.96,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
