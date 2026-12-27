@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:00:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:01:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.16 | **-$73.84** | $0.16 | -$71.95 | $10.13 | 23 | 27 / 27 / 12 |
+| $91.16 | **-$73.84** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
 
 ## Open bets
 
@@ -30,6 +30,7 @@ _Updated Sun, 27 Dec 2026 01:00:09 GMT · paper money only · Polymarket US pric
 | Commanders vs. Vikings | Commanders | $0.22 | $0.21 | Multicoloured-Serf |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.11 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
+| Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.06 | HomeRunHazard |
 | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 | $0.04 | Multicoloured-Serf |
 | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.03 | $0.05 | Multicoloured-Serf |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
@@ -38,6 +39,7 @@ _Updated Sun, 27 Dec 2026 01:00:09 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 01:00 | BUY | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 |  | trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00 |
 | 12-27 00:53 | BUY | Spread: Grizzlies (-11.5) | Clippers | $0.65 |  | trader paid 0.57 · trader bet $9 vs usual $70 (0.1x) · Polymarket US asc-nba-mem-lac-2026-12-26-neg-11pt5 · 1.1 contracts avg 0.58 · fee $0.01 |
 | 12-27 00:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.20 |  | trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00 |
 | 12-27 00:44 | BUY | Spread: Mavericks (-5.5) | Suns | $0.44 |  | trader paid 0.6 · trader bet $3 vs usual $34 (0.1x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.72 contracts avg 0.61 · fee $0.00 |
@@ -77,4 +79,3 @@ _Updated Sun, 27 Dec 2026 01:00:09 GMT · paper money only · Polymarket US pric
 | 12-26 21:00 | SETTLED | Trail Blazers vs. Wizards | Trail Blazers | $0.00 | -$1.64 | market resolved: lost (Polymarket US) |
 | 12-26 20:54 | SETTLED | Spread: Northwestern (-2.5) | Virginia | $0.00 | -$13.09 | market resolved: lost (Polymarket US) |
 | 12-26 20:25 | SETTLED | Virginia vs. Northwestern: O/U 42.5 | Over | $0.00 | -$5.16 | market resolved: lost (Polymarket US) |
-| 12-26 17:48 | BUY | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 |  | trader paid 0.4499996628 · trader bet $1 vs usual $275 (0.0x) · Polymarket US tsc-nba-ind-uta-2026-12-26-230pt5 · 0.02 contracts avg 0.46 · fee $0.00 |
