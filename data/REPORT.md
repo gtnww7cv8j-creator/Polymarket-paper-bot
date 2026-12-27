@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 00:50:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 00:51:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.46 | **-$73.54** | $1.00 | -$71.95 | $10.12 | 22 | 27 / 27 / 12 |
+| $91.46 | **-$73.54** | $0.80 | -$71.95 | $10.12 | 22 | 27 / 27 / 12 |
 
 ## Open bets
 
@@ -22,10 +22,10 @@ _Updated Sun, 27 Dec 2026 00:50:54 GMT · paper money only · Polymarket US pric
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.51 | HomeRunHazard |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.44 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.01 | HomeRunHazard |
 | Pelicans vs. Nets | Pelicans | $0.27 | $0.20 | Multicoloured-Serf |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.26 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.24 | $0.24 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.22 | $0.21 | Multicoloured-Serf |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.11 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
@@ -37,6 +37,7 @@ _Updated Sun, 27 Dec 2026 00:50:54 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 00:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.20 |  | trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00 |
 | 12-27 00:44 | BUY | Spread: Mavericks (-5.5) | Suns | $0.44 |  | trader paid 0.6 · trader bet $3 vs usual $34 (0.1x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.72 contracts avg 0.61 · fee $0.00 |
 | 12-27 00:43 | SETTLED | Bengals vs. Colts: O/U 52.5 | Over | $1.43 | $0.68 | market resolved: won (Polymarket US) |
 | 12-27 00:42 | SETTLED | Pacers vs. Jazz: O/U 230.5 | Under | $0.00 | -$0.01 | market resolved: lost (Polymarket US) |
@@ -76,4 +77,3 @@ _Updated Sun, 27 Dec 2026 00:50:54 GMT · paper money only · Polymarket US pric
 | 12-26 20:25 | SETTLED | Virginia vs. Northwestern: O/U 42.5 | Over | $0.00 | -$5.16 | market resolved: lost (Polymarket US) |
 | 12-26 17:48 | BUY | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 |  | trader paid 0.4499996628 · trader bet $1 vs usual $275 (0.0x) · Polymarket US tsc-nba-ind-uta-2026-12-26-230pt5 · 0.02 contracts avg 0.46 · fee $0.00 |
 | 12-26 14:27 | SETTLED | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 | -$5.40 | market resolved: lost (Polymarket US) |
-| 12-26 13:23 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.17 |  | trader paid 0.4900001124 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.34 contracts avg 0.49 · fee $0.00 |

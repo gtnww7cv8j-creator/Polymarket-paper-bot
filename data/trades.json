@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0x2ad9bca520d2ac1e397c1fd6b6aff8a0b0a01a71f14f145118c83b706c7df835:514870601202011742117252659564386652574728635065225789356425988900638425088:SELL",
-    "time": 1798330934033,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x1f4ce554d7343db49c35e450df2643ca10bfacc4",
-    "traderName": "0x20e5e881c81fE92370d5841757AafF6332Ec1140-1779887383670",
-    "title": "Bitcoin Up or Down - December 26, 7:20PM-7:25PM ET",
-    "slug": "btc-updown-5m-1798330800",
-    "outcome": "Up",
-    "asset": "514870601202011742117252659564386652574728635065225789356425988900638425088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2ad9bca520d2ac1e397c1fd6b6aff8a0b0a01a71f14f145118c83b706c7df835",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe2cb349535eaacc5b135bf6f1cdf832aee49635c3833aea4027ba9e4e2b0eea2:514870601202011742117252659564386652574728635065225789356425988900638425088:SELL",
     "time": 1798330934394,
     "status": "SKIPPED",
@@ -11164,5 +11146,42 @@
     "pnl": null,
     "sourceTx": "0x9747752dd45ed414c5d65ee090503587a1914ca4b1c47beee1d3fd74bf563463",
     "reason": "not enough cash ($1.00) for $9.17"
+  },
+  {
+    "id": "0x7ad42c3f8f37d0b0168f0a6f231c906ef3151fd484d129ff0f735813a08395a7:115225716862210214436157406353743217823571549536162233841835505604407768091174:BUY",
+    "time": 1798332671248,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026-20260709164949067",
+    "outcome": "No",
+    "asset": "115225716862210214436157406353743217823571549536162233841835505604407768091174",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7ad42c3f8f37d0b0168f0a6f231c906ef3151fd484d129ff0f735813a08395a7",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x029318101f9e22063c13cfdb761bd15efb6fe7a03722e1c6fab43c58973b6f40:727191294798497112095867159636598897216455244650243556555092157236544274433:BUY",
+    "time": 1798332672118,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pistons vs. Bulls: O/U 225.5",
+    "slug": "nba-det-chi-2026-12-26-total-225pt5",
+    "outcome": "Under",
+    "asset": "727191294798497112095867159636598897216455244650243556555092157236544274433",
+    "price": 0.5,
+    "shares": 0.4,
+    "usd": 0.2,
+    "pnl": null,
+    "sourceTx": "0x029318101f9e22063c13cfdb761bd15efb6fe7a03722e1c6fab43c58973b6f40",
+    "fee": 0,
+    "reason": "trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00"
   }
 ]
