@@ -5209,7 +5209,7 @@
       "cost": 0.6477,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798239826201,
-      "lastPrice": 0.97,
+      "lastPrice": 0.975,
       "game": "nfl-sf-kc-2026-12-27",
       "crypto": false,
       "question": "nfl-sf-kc-2026-12-27:totals",
@@ -5245,7 +5245,7 @@
       "cost": 0.4557,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798336966899,
-      "lastPrice": 0.32,
+      "lastPrice": 0.3,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:spreads",
@@ -5263,7 +5263,7 @@
       "cost": 4.9622,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.7348,
+      "lastPrice": 0.6732,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5317,7 +5317,7 @@
       "cost": 0.9057,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798339248449,
-      "lastPrice": 0.2641,
+      "lastPrice": 0.2541,
       "game": "nba-uta-sac-2026-12-27",
       "crypto": false,
       "question": "nba-uta-sac-2026-12-27:spreads",
@@ -5371,7 +5371,7 @@
       "cost": 2.8959,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343851890,
-      "lastPrice": 0.7662,
+      "lastPrice": 0.7432,
       "game": "nba-was-cle-2026-12-27",
       "crypto": false,
       "question": "nba-was-cle-2026-12-27:moneyline",
@@ -5812,6 +5812,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798414592831,
+  "updatedAt": 1798414649735,
   "startedAt": 1798025360029
 }
