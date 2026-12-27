@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:57:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:58:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.90 | **-$78.10** | $0.03 | -$72.23 | $10.13 | 24 | 27 / 28 / 12 |
+| $86.90 | **-$78.10** | $0.03 | -$72.23 | $10.13 | 24 | 27 / 29 / 12 |
 
 ## Open bets
 
@@ -39,6 +39,7 @@ _Updated Sun, 27 Dec 2026 01:57:42 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 01:58 | SETTLED | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-27 01:56 | BUY | Spread: Panthers (-2.5) | Steelers | $0.07 |  | trader paid 0.4600001543 · trader bet $1 vs usual $64 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.15 contracts avg 0.465 · fee $0.00 |
 | 12-27 01:44 | SETTLED | Pelicans vs. Nets | Pelicans | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 01:00 | BUY | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 |  | trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00 |
@@ -78,4 +79,3 @@ _Updated Sun, 27 Dec 2026 01:57:42 GMT · paper money only · Polymarket US pric
 | 12-26 22:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.17 |  | trader paid 0.4900001785 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.34 contracts avg 0.5 · fee $0.00 |
 | 12-26 22:50 | SETTLED | Spread: James Madison (-6.5) | James Madison | $10.90 | $5.17 | market resolved: won (Polymarket US) |
 | 12-26 21:03 | SETTLED | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $0.00 | -$2.61 | market resolved: lost (Polymarket US) |
-| 12-26 21:00 | SETTLED | Trail Blazers vs. Wizards | Trail Blazers | $0.00 | -$1.64 | market resolved: lost (Polymarket US) |
