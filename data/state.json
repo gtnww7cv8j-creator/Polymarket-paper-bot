@@ -5334,7 +5334,7 @@
       "cost": 0.4557,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798336966899,
-      "lastPrice": 0.48,
+      "lastPrice": 0.46,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:spreads",
@@ -5352,7 +5352,7 @@
       "cost": 2.4794,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.7847,
+      "lastPrice": 0.789,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5478,7 +5478,7 @@
       "cost": 0.147,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343692962,
-      "lastPrice": 0.765,
+      "lastPrice": 0.768,
       "game": "nfl-ari-no-2026-12-27",
       "crypto": false,
       "question": "nfl-ari-no-2026-12-27:moneyline",
@@ -5496,7 +5496,7 @@
       "cost": 1.6821,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343695759,
-      "lastPrice": 0.5026,
+      "lastPrice": 0.509,
       "game": "nba-min-gsw-2026-12-27",
       "crypto": false,
       "question": "nba-min-gsw-2026-12-27:moneyline",
@@ -5532,7 +5532,7 @@
       "cost": 14.9244,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798345462003,
-      "lastPrice": 0.625,
+      "lastPrice": 0.6203,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:moneyline",
@@ -5865,6 +5865,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798394111609,
+  "updatedAt": 1798394209643,
   "startedAt": 1798025360029
 }
