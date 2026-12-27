@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:40:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:41:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $85.02 | **-$79.98** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
+| $87.91 | **-$77.09** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $19.82 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $22.71 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.38 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $4.52 | HomeRunHazard |
