@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:07:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:08:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $117.99 | **-$47.01** | $0.66 | -$55.67 | $10.50 | 26 | 32 / 29 / 14 |
+| $117.38 | **-$47.62** | $0.66 | -$55.67 | $10.50 | 26 | 32 / 29 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $40.92 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $39.64 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $15.09 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.30 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
-| Suns vs. Mavericks | Mavericks | $3.32 | $1.70 | HomeRunHazard |
+| Suns vs. Mavericks | Mavericks | $3.32 | $2.38 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.45 | HomeRunHazard |
 | Spread: Panthers (-2.5) | Steelers | $1.03 | $1.01 | Multicoloured-Serf |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
@@ -26,11 +26,11 @@ _Updated Sun, 27 Dec 2026 03:07:36 GMT · paper money only · Polymarket US pric
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.63 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
-| Spread: Mavericks (-5.5) | Suns | $0.52 | $0.77 | HomeRunHazard |
+| Spread: Mavericks (-5.5) | Suns | $0.52 | $0.71 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.50 | HomeRunHazard |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.40 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
-| Spread: Pistons (-3.5) | Bulls | $0.27 | $0.11 | HomeRunHazard |
+| Spread: Pistons (-3.5) | Bulls | $0.27 | $0.17 | HomeRunHazard |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.13 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
 | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.07 | HomeRunHazard |
