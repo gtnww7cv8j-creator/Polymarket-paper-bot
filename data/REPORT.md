@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 00:42:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 00:43:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $93.84 | **-$71.16** | $0.01 | -$72.62 | $10.12 | 24 | 26 / 26 / 12 |
+| $95.49 | **-$69.51** | $0.01 | -$72.63 | $10.12 | 23 | 26 / 27 / 12 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sun, 27 Dec 2026 00:42:41 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.80 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.45 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $11.63 | HomeRunHazard |
-| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $4.50 | HomeRunHazard |
+| Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $6.15 | HomeRunHazard |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $5.45 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $3.21 | HomeRunHazard |
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.16 | Multicoloured-Serf |
@@ -33,12 +33,12 @@ _Updated Sun, 27 Dec 2026 00:42:41 GMT · paper money only · Polymarket US pric
 | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 | $0.04 | Multicoloured-Serf |
 | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.03 | $0.03 | Multicoloured-Serf |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
-| Pacers vs. Jazz: O/U 230.5 | Under | $0.01 | $0.00 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 00:42 | SETTLED | Pacers vs. Jazz: O/U 230.5 | Under | $0.00 | -$0.01 | market resolved: lost (Polymarket US) |
 | 12-26 23:51 | BUY | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 |  | trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00 |
 | 12-26 23:49 | SETTLED | Spread: North Carolina (-4.5) | North Carolina | $0.00 | -$0.36 | market resolved: lost (Polymarket US) |
 | 12-26 23:36 | BUY | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.03 |  | trader paid 0.4200000232 · trader bet $1 vs usual $209 (0.0x) · Polymarket US aec-nhl-nj-buf-2026-12-26 · 0.07 contracts avg 0.42 · fee $0.00 |
@@ -78,4 +78,3 @@ _Updated Sun, 27 Dec 2026 00:42:41 GMT · paper money only · Polymarket US pric
 | 12-26 13:23 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.17 |  | trader paid 0.4900001124 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.34 contracts avg 0.49 · fee $0.00 |
 | 12-26 13:14 | BUY | Spread: Northwestern (-2.5) | Virginia | $0.25 |  | trader paid 0.47 · trader bet $1 vs usual $19 (0.1x) · Polymarket US asc-cfb-vir-nw-2026-12-26-pos-2pt5 · 0.52 contracts avg 0.475 · fee $0.00 |
 | 12-26 13:10 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 |  | Polymarket US /markets/tsc-epl-ast-lee-2026-12-26-3pt5/book -> rate limited |
-| 12-26 13:09 | BUY | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.08 |  | trader paid 0.59 · trader bet $3 vs usual $187 (0.0x) · Polymarket US tsc-epl-ast-lee-2026-12-26-3pt5 · 0.14 contracts avg 0.56 · fee $0.00 |
