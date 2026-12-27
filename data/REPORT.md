@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 07:09:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 07:10:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.88 | **-$13.12** | $3.54 | -$9.36 | $11.65 | 28 | 41 / 34 / 14 |
+| $151.88 | **-$13.12** | $3.21 | -$9.36 | $11.65 | 29 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -32,6 +32,7 @@ _Updated Sun, 27 Dec 2026 07:09:48 GMT · paper money only · Polymarket US pric
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
+| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.34 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.32 | HomeRunHazard |
 | Cardinals vs. Saints | Saints | $0.15 | $0.15 | HomeRunHazard |
 | Thunder vs. Rockets: O/U 218.5 | Over | $0.08 | $0.08 | HomeRunHazard |
@@ -43,6 +44,7 @@ _Updated Sun, 27 Dec 2026 07:09:48 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 07:09 | BUY | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 |  | trader paid 0.5 · trader bet $5 vs usual $71 (0.1x) · Polymarket US asc-nba-min-gs-2026-12-27-neg-1pt5 · 0.66 contracts avg 0.51 · fee $0.00 |
 | 12-27 07:00 | BUY | Bucks vs. Magic | Magic | $0.32 |  | trader paid 0.7300000216 · trader bet $5 vs usual $84 (0.1x) · Polymarket US aec-nba-mil-orl-2026-12-27-v2 · 0.43 contracts avg 0.735 · fee $0.00 |
 | 12-27 06:54 | BUY | Browns vs. Ravens: O/U 42.5 | Over | $0.22 |  | trader paid 0.4900000224 · trader bet $5 vs usual $110 (0.0x) · Polymarket US tsc-nfl-cle-bal-2026-12-27-total-42pt5 · 0.44 contracts avg 0.5 · fee $0.00 |
 | 12-27 06:33 | BUY | Thunder vs. Rockets: O/U 218.5 | Over | $0.08 |  | trader paid 0.4900001321 · trader bet $1 vs usual $71 (0.0x) · Polymarket US tsc-nba-okc-hou-2026-12-27-218pt5 · 0.16 contracts avg 0.5 · fee $0.00 |
@@ -82,4 +84,3 @@ _Updated Sun, 27 Dec 2026 07:09:48 GMT · paper money only · Polymarket US pric
 | 12-27 03:46 | SETTLED | Spread: Mavericks (-5.5) | Suns | $0.00 | -$0.52 | market resolved: lost (Polymarket US) |
 | 12-27 03:44 | SETTLED | Spread: Pistons (-3.5) | Bulls | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 03:44 | SETTLED | Pistons vs. Bulls: O/U 225.5 | Under | $0.88 | $0.44 | market resolved: won (Polymarket US) |
-| 12-27 03:40 | SETTLED | Suns vs. Mavericks | Mavericks | $5.62 | $2.30 | market resolved: won (Polymarket US) |

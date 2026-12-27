@@ -12691,5 +12691,24 @@
     "pnl": null,
     "sourceTx": "0xdb7047207ff8f182cc969fbf70a806defbcf2bbdb5d3fd5596c37900b9201e2c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x3da08ea270e87b09a0d95455a3a12048758602e9c3beeda392905d849eeb2b48:870905284659384865530710235088301719592329550744210412921034970691790700544:BUY",
+    "time": 1798355392231,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Timberwolves (-1.5)",
+    "slug": "nba-min-gsw-2026-12-27-spread-away-1pt5",
+    "outcome": "Timberwolves",
+    "asset": "870905284659384865530710235088301719592329550744210412921034970691790700544",
+    "price": 0.51,
+    "shares": 0.66,
+    "usd": 0.3366,
+    "pnl": null,
+    "sourceTx": "0x3da08ea270e87b09a0d95455a3a12048758602e9c3beeda392905d849eeb2b48",
+    "fee": 0,
+    "reason": "trader paid 0.5 · trader bet $5 vs usual $71 (0.1x) · Polymarket US asc-nba-min-gs-2026-12-27-neg-1pt5 · 0.66 contracts avg 0.51 · fee $0.00"
   }
 ]
