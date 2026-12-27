@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 01:44:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 01:45:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.88 | **-$77.12** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 27 / 12 |
+| $87.88 | **-$77.12** | $0.10 | -$71.95 | $10.13 | 24 | 27 / 28 / 12 |
 
 ## Open bets
 
@@ -39,6 +39,7 @@ _Updated Sun, 27 Dec 2026 01:44:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 01:44 | SETTLED | Pelicans vs. Nets | Pelicans | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 01:00 | BUY | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 |  | trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00 |
 | 12-27 00:53 | BUY | Spread: Grizzlies (-11.5) | Clippers | $0.65 |  | trader paid 0.57 · trader bet $9 vs usual $70 (0.1x) · Polymarket US asc-nba-mem-lac-2026-12-26-neg-11pt5 · 1.1 contracts avg 0.58 · fee $0.01 |
 | 12-27 00:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.20 |  | trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00 |
@@ -78,4 +79,3 @@ _Updated Sun, 27 Dec 2026 01:44:20 GMT · paper money only · Polymarket US pric
 | 12-26 21:03 | SETTLED | Hull City AFC vs. Liverpool FC: O/U 3.5 | Over | $0.00 | -$2.61 | market resolved: lost (Polymarket US) |
 | 12-26 21:00 | SETTLED | Trail Blazers vs. Wizards | Trail Blazers | $0.00 | -$1.64 | market resolved: lost (Polymarket US) |
 | 12-26 20:54 | SETTLED | Spread: Northwestern (-2.5) | Virginia | $0.00 | -$13.09 | market resolved: lost (Polymarket US) |
-| 12-26 20:25 | SETTLED | Virginia vs. Northwestern: O/U 42.5 | Over | $0.00 | -$5.16 | market resolved: lost (Polymarket US) |

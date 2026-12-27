@@ -11221,5 +11221,22 @@
     "pnl": null,
     "sourceTx": "0x601ad60f2ffc4d2ae94aa307c431b8e755134c6a73eafc685c72deb2bf15f04d",
     "reason": "settles 2027-02-16, more than 2 days out"
+  },
+  {
+    "id": "redeem:827598205741689815074296507039057580018974747938378872847374427536465330176",
+    "time": 1798335899885,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pelicans vs. Nets",
+    "slug": "nba-nop-bkn-2026-12-26",
+    "outcome": "Pelicans",
+    "asset": "827598205741689815074296507039057580018974747938378872847374427536465330176",
+    "price": 0,
+    "shares": 0.68,
+    "usd": 0,
+    "pnl": -0.2749,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
