@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:36:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:37:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $101.94 | **-$63.06** | $25.09 | -$55.88 | $10.22 | 23 | 32 / 29 / 12 |
+| $102.01 | **-$62.99** | $24.06 | -$55.88 | $10.23 | 23 | 32 / 29 / 12 |
 
 ## Open bets
 
@@ -14,8 +14,8 @@ _Updated Sun, 27 Dec 2026 02:36:46 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
 | Spread: Jaguars (-3.5) | Jaguars | $5.00 | $4.85 | Multicoloured-Serf |
+| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.20 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $1.95 | HomeRunHazard |
-| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $3.21 | $3.10 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.46 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
@@ -38,6 +38,8 @@ _Updated Sun, 27 Dec 2026 02:36:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 02:37 | BUY | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $1.03 |  | trader paid 0.6 · trader bet $3 vs usual $15 (0.2x) · Polymarket US aec-nhl-veg-sj-2026-12-26 · 1.67 contracts avg 0.61 · fee $0.01 |
+| 12-27 02:36 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
 | 12-27 02:35 | SETTLED | New Jersey Devils vs. Buffalo Sabres | Buffalo Sabres | $0.07 | $0.04 | market resolved: won (Polymarket US) |
 | 12-27 02:35 | SETTLED | Raptors vs. Magic: O/U 215.5 | Under | $9.00 | $4.45 | market resolved: won (Polymarket US) |
 | 12-27 02:34 | SETTLED | Spread: Magic (-1.5) | Magic | $15.30 | $6.19 | market resolved: won (Polymarket US) |
@@ -76,5 +78,3 @@ _Updated Sun, 27 Dec 2026 02:36:46 GMT · paper money only · Polymarket US pric
 | 12-26 23:28 | BUY | Spread: Ravens (-4.5) | Browns | $0.06 |  | trader paid 0.5800000611 · trader bet $2 vs usual $111 (0.0x) · Polymarket US asc-nfl-cle-bal-2026-12-27-pos-4pt5 · 0.11 contracts avg 0.59 · fee $0.00 |
 | 12-26 23:25 | BUY | Commanders vs. Vikings | Commanders | $0.01 |  | trader paid 0.24 · trader bet $0 vs usual $236 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.04 contracts avg 0.247 · fee $0.00 |
 | 12-26 23:25 | BUY | Raptors vs. Magic: O/U 215.5 | Under | $4.55 |  | trader paid 0.4900000006 · trader bet $149 vs usual $164 (0.9x) · Polymarket US tsc-nba-tor-orl-2026-12-26-215pt5 · 9 contracts avg 0.5 · fee $0.05 |
-| 12-26 23:25 | BUY | Commanders vs. Vikings | Commanders | $0.02 |  | trader paid 0.2400000501 · trader bet $1 vs usual $185 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.08 contracts avg 0.247 · fee $0.00 |
-| 12-26 23:24 | BUY | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.04 |  | trader paid 0.5300001314 · trader bet $1 vs usual $185 (0.0x) · Polymarket US aec-nhl-det-nas-2026-12-26 · 0.07 contracts avg 0.54 · fee $0.00 |
