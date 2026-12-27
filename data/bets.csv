@@ -49,7 +49,7 @@
 "2026-12-25 20:47","Spread: Bears (-3.5)","Packers","NFL","sinasinner",0.12,0.62,0.62,0.50,"Won"
 "2026-12-25 21:10","Spread: Jets (-2.5)","Jets","NFL","HomeRunHazard",0.86,1.58,0.79,-0.07,"Open"
 "2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.00,-0.34,"Lost"
-"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.62,-0.03,"Open"
+"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.63,-0.02,"Open"
 "2026-12-26 00:07","Bills vs. Broncos","Broncos","NFL","Multicoloured-Serf",6.75,25.34,0.00,-6.75,"Lost"
 "2026-12-26 00:46","Rams vs. Seahawks: O/U 40.5","Under","NFL","HomeRunHazard",15.15,26.35,26.35,11.20,"Won"
 "2026-12-26 01:12","Spread: Seahawks (-3.5)","Rams","NFL","HomeRunHazard",29.16,59.51,0.00,-29.16,"Lost"
@@ -60,14 +60,14 @@
 "2026-12-26 03:46","Bengals vs. Colts: O/U 52.5","Over","NFL","mooseborzoi",0.75,1.43,1.43,0.68,"Won"
 "2026-12-26 03:48","Virginia vs. Northwestern: O/U 42.5","Over","College Football","mooseborzoi",5.16,9.64,0.00,-5.16,"Lost"
 "2026-12-26 03:50","Browns vs. Ravens","Browns","NFL","mooseborzoi",19.65,49.63,19.55,-0.09,"Open"
-"2026-12-26 04:32","Spread: Vikings (-6.5)","Commanders","NFL","HomeRunHazard",30.06,63.93,24.29,-5.76,"Open"
+"2026-12-26 04:32","Spread: Vikings (-6.5)","Commanders","NFL","HomeRunHazard",30.06,63.93,24.61,-5.44,"Open"
 "2026-12-26 04:33","Spread: James Madison (-6.5)","James Madison","College Football","mooseborzoi",5.73,10.90,10.90,5.17,"Won"
 "2026-12-26 06:19","Spread: Northwestern (-2.5)","Virginia","College Football","HomeRunHazard",13.09,27.27,0.00,-13.09,"Lost"
 "2026-12-26 06:24","Grizzlies vs. Clippers","Grizzlies","NBA","HomeRunHazard",14.05,18.62,14.40,0.34,"Open"
 "2026-12-26 06:53","Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5","Over","NHL","HomeRunHazard",5.77,10.98,10.98,5.21,"Won"
 "2026-12-26 06:55","Trail Blazers vs. Wizards","Trail Blazers","NBA","HomeRunHazard",1.64,2.41,0.00,-1.64,"Lost"
 "2026-12-26 07:12","Hull City AFC vs. Liverpool FC: O/U 3.5","Over","Soccer","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",2.61,5.60,0.00,-2.61,"Lost"
-"2026-12-26 13:04","Suns vs. Mavericks","Mavericks","NBA","HomeRunHazard",3.32,5.62,1.95,-1.36,"Open"
+"2026-12-26 13:04","Suns vs. Mavericks","Mavericks","NBA","HomeRunHazard",3.32,5.62,1.63,-1.69,"Open"
 "2026-12-26 13:06","Aston Villa FC vs. Leeds United FC: O/U 3.5","Over","Soccer","skk1ch",5.40,9.20,0.00,-5.40,"Lost"
 "2026-12-26 17:48","Pacers vs. Jazz: O/U 230.5","Under","NBA","HomeRunHazard",0.01,0.02,0.00,-0.01,"Lost"
 "2026-12-26 22:51","Pistons vs. Bulls: O/U 225.5","Under","NBA","HomeRunHazard",0.44,0.88,0.45,0.01,"Open"
@@ -96,9 +96,13 @@
 "2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",5.00,10.10,4.85,-0.15,"Open"
 "2026-12-27 02:30","Vegas Golden Knights vs. San Jose Sharks","Vegas Golden Knights","NHL","HomeRunHazard",4.24,6.88,4.20,-0.04,"Open"
 "2026-12-27 02:39","Grizzlies vs. Clippers: O/U 220.5","Under","NBA","HomeRunHazard",10.20,21.93,10.09,-0.11,"Open"
+"2026-12-27 02:40","Spread: Spurs (-8.5)","Hawks","NBA","HomeRunHazard",1.01,1.69,1.00,-0.01,"Open"
+"2026-12-27 02:40","Jazz vs. Kings: O/U 233.5","Under","NBA","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
+"2026-12-27 02:40","Spread: Jazz (-3.5)","Kings","NBA","HomeRunHazard",0.91,1.69,0.90,-0.01,"Open"
+"2026-12-27 02:40","Spread: Nuggets (-11.5)","Pacers","NBA","HomeRunHazard",1.00,1.70,0.99,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,1048.65,,985.55,-63.10,
-"Fees paid (already in P&L)",,,,,,,10.35,,
-"Cash on hand",,,,,,,13.21,,
-"Account value",,,,,165.00,,101.90,-63.10,"P&L vs $165 start"
-"Updated 2026-12-27 02:39 UTC · paper money only"
+"TOTAL (all bets)",,,,,1051.56,,988.43,-63.13,
+"Fees paid (already in P&L)",,,,,,,10.38,,
+"Cash on hand",,,,,,,10.30,,
+"Account value",,,,,165.00,,101.87,-63.13,"P&L vs $165 start"
+"Updated 2026-12-27 02:40 UTC · paper money only"
