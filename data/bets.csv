@@ -48,7 +48,7 @@
 "2026-12-25 20:35","Spread: Bills (-5.5)","Bills","NFL","HomeRunHazard",0.14,0.34,0.00,-0.14,"Lost"
 "2026-12-25 20:47","Spread: Bears (-3.5)","Packers","NFL","sinasinner",0.12,0.62,0.62,0.50,"Won"
 "2026-12-25 21:10","Spread: Jets (-2.5)","Jets","NFL","HomeRunHazard",0.86,1.58,0.79,-0.07,"Open"
-"2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.05,-0.29,"Open"
+"2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.03,-0.30,"Open"
 "2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.63,-0.02,"Open"
 "2026-12-26 00:07","Bills vs. Broncos","Broncos","NFL","Multicoloured-Serf",6.75,25.34,0.00,-6.75,"Lost"
 "2026-12-26 00:46","Rams vs. Seahawks: O/U 40.5","Under","NFL","HomeRunHazard",15.15,26.35,26.35,11.20,"Won"
@@ -64,7 +64,7 @@
 "2026-12-26 04:33","Spread: James Madison (-6.5)","James Madison","College Football","mooseborzoi",5.73,10.90,10.90,5.17,"Won"
 "2026-12-26 06:19","Spread: Northwestern (-2.5)","Virginia","College Football","HomeRunHazard",13.09,27.27,0.00,-13.09,"Lost"
 "2026-12-26 06:24","Grizzlies vs. Clippers","Grizzlies","NBA","HomeRunHazard",14.05,18.62,14.45,0.40,"Open"
-"2026-12-26 06:53","Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5","Over","NHL","HomeRunHazard",5.77,10.98,4.72,-1.05,"Open"
+"2026-12-26 06:53","Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5","Over","NHL","HomeRunHazard",5.77,10.98,4.61,-1.16,"Open"
 "2026-12-26 06:55","Trail Blazers vs. Wizards","Trail Blazers","NBA","HomeRunHazard",1.64,2.41,0.00,-1.64,"Lost"
 "2026-12-26 07:12","Hull City AFC vs. Liverpool FC: O/U 3.5","Over","Soccer","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",2.61,5.60,0.00,-2.61,"Lost"
 "2026-12-26 13:04","Suns vs. Mavericks","Mavericks","NBA","HomeRunHazard",3.32,5.62,3.21,-0.11,"Open"
@@ -88,8 +88,8 @@
 "2026-12-26 23:36","New Jersey Devils vs. Buffalo Sabres","Buffalo Sabres","NHL","Multicoloured-Serf",0.03,0.07,0.03,-0.00,"Open"
 "2026-12-26 23:51","Spread: New York Islanders (-1.5)","Boston Bruins","NHL","HomeRunHazard",0.10,0.13,0.11,0.01,"Open"
 
-"TOTAL (all bets)",,,,,1023.29,,952.68,-70.61,
+"TOTAL (all bets)",,,,,1023.29,,952.56,-70.73,
 "Fees paid (already in P&L)",,,,,,,10.12,,
 "Cash on hand",,,,,,,0.01,,
-"Account value",,,,,165.00,,94.39,-70.61,"P&L vs $165 start"
-"Updated 2026-12-27 00:37 UTC · paper money only"
+"Account value",,,,,165.00,,94.27,-70.73,"P&L vs $165 start"
+"Updated 2026-12-27 00:38 UTC · paper money only"
