@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 06:05:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 06:06:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $154.45 | **-$10.55** | $35.12 | -$5.12 | $11.36 | 24 | 41 / 33 / 14 |
+| $154.31 | **-$10.69** | $23.27 | -$5.12 | $11.46 | 25 | 41 / 33 / 14 |
 
 ## Open bets
 
@@ -16,18 +16,19 @@ _Updated Sun, 27 Dec 2026 06:05:03 GMT · paper money only · Polymarket US pric
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.64 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.14 | HomeRunHazard |
+| Spread: Cavaliers (-14.5) | Wizards | $11.85 | $11.75 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.49 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $1.15 | HomeRunHazard |
-| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.85 | HomeRunHazard |
+| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.86 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.80 | HomeRunHazard |
-| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.66 | HomeRunHazard |
+| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.64 | HomeRunHazard |
 | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 | $1.45 | HomeRunHazard |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.98 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $0.94 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.87 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.81 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Cardinals vs. Saints | Saints | $0.15 | $0.15 | HomeRunHazard |
@@ -39,6 +40,7 @@ _Updated Sun, 27 Dec 2026 06:05:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 06:05 | BUY | Spread: Cavaliers (-14.5) | Wizards | $11.85 |  | trader paid 0.6 · trader bet $116 vs usual $49 (2.4x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 19.26 contracts avg 0.61 · fee $0.10 |
 | 12-27 06:02 | BUY | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 |  | trader paid 0.540000009 · trader bet $19 vs usual $53 (0.4x) · Polymarket US tsc-nba-atl-sa-2026-12-27-217pt5 · 3.27 contracts avg 0.55 · fee $0.02 |
 | 12-27 06:00 | SETTLED | Grizzlies vs. Clippers: O/U 220.5 | Under | $0.00 | -$10.20 | market resolved: lost (Polymarket US) |
 | 12-27 05:57 | BUY | Pacers vs. Nuggets | Nuggets | $16.03 |  | trader paid 0.7700000001 · trader bet $1312 vs usual $53 (24.8x) · Polymarket US aec-nba-ind-den-2026-12-27-v2 · 20.52 contracts avg 0.778 · fee $0.07 |
@@ -78,4 +80,3 @@ _Updated Sun, 27 Dec 2026 06:05:03 GMT · paper money only · Polymarket US pric
 | 12-27 03:20 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.35 |  | trader paid 0.7800000012 · trader bet $67 vs usual $950 (0.1x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.44 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:18 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.02 |  | trader paid 0.78 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:16 | SETTLED | Spread: New York Islanders (-1.5) | Boston Bruins | $0.13 | $0.03 | market resolved: won (Polymarket US) |
-| 12-27 03:16 | SETTLED | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.07 | $0.03 | market resolved: won (Polymarket US) |
