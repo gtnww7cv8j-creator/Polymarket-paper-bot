@@ -5208,7 +5208,7 @@
       "cost": 0.6477,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798239826201,
-      "lastPrice": 0.755,
+      "lastPrice": 0.805,
       "game": "nfl-sf-kc-2026-12-27",
       "crypto": false,
       "question": "nfl-sf-kc-2026-12-27:totals",
@@ -5226,7 +5226,7 @@
       "cost": 0.9459,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798328019512,
-      "lastPrice": 0.595,
+      "lastPrice": 0.5898,
       "game": "cfb-army-vtech-2026-12-28",
       "crypto": false,
       "question": "cfb-army-vtech-2026-12-28:moneyline",
@@ -5262,7 +5262,7 @@
       "cost": 4.9622,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.785,
+      "lastPrice": 0.784,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5280,7 +5280,7 @@
       "cost": 15.2989,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.465,
+      "lastPrice": 0.4599,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
@@ -5352,7 +5352,7 @@
       "cost": 0.0364,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343372399,
-      "lastPrice": 0.9786,
+      "lastPrice": 0.98,
       "game": "nba-okc-hou-2026-12-27",
       "crypto": false,
       "question": "nba-okc-hou-2026-12-27:spreads",
@@ -5829,6 +5829,6 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798410554124,
+  "updatedAt": 1798410609763,
   "startedAt": 1798025360029
 }
