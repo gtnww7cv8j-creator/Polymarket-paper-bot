@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 23:10:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 23:11:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $107.58 | **-$57.42** | $0.01 | -$57.01 | $11.73 | 34 | 47 / 39 / 15 |
+| $107.58 | **-$57.42** | $0.01 | -$57.01 | $11.73 | 34 | 48 / 39 / 15 |
 
 ## Open bets
 
@@ -49,6 +49,7 @@ _Updated Sun, 27 Dec 2026 23:10:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 23:10 | SETTLED | Spread: Rockets (-15.5) | Thunder | $0.07 | $0.03 | market resolved: won (Polymarket US) |
 | 12-27 22:33 | BUY | 49ers vs. Chiefs | Chiefs | $2.47 |  | trader paid 0.56 · trader bet $152 vs usual $308 (0.5x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 4.25 contracts avg 0.576 · fee $0.02 |
 | 12-27 22:33 | BUY | 49ers vs. Chiefs | Chiefs | $0.27 |  | trader paid 0.5600000068 · trader bet $17 vs usual $308 (0.1x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 0.46 contracts avg 0.576 · fee $0.00 |
 | 12-27 22:32 | SETTLED | Chargers vs. Dolphins: O/U 42.5 | Under | $0.15 | $0.07 | market resolved: won (Polymarket US) |
@@ -88,4 +89,3 @@ _Updated Sun, 27 Dec 2026 23:10:03 GMT · paper money only · Polymarket US pric
 | 12-27 08:06 | BUY | Spread: Cavaliers (-14.5) | Wizards | $1.57 |  | trader paid 0.6 · trader bet $8 vs usual $26 (0.3x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 2.6 contracts avg 0.6 · fee $0.01 |
 | 12-27 08:02 | BUY | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 |  | trader paid 0.52 · trader bet $1 vs usual $52 (0.0x) · Polymarket US tsc-nba-min-gs-2026-12-27-225pt5 · 0.22 contracts avg 0.53 · fee $0.00 |
 | 12-27 08:02 | BUY | Jazz vs. Kings: O/U 234.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-uta-sac-2026-12-27-234pt5/book -> rate limited |
-| 12-27 08:02 | BUY | Bucks vs. Magic: O/U 220.5 | Under | $0.10 |  | trader paid 0.4900002013 · trader bet $1 vs usual $52 (0.0x) · Polymarket US tsc-nba-mil-orl-2026-12-27-220pt5 · 0.2 contracts avg 0.5 · fee $0.00 |

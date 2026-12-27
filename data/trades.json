@@ -13504,5 +13504,22 @@
     "pnl": null,
     "sourceTx": "0x4bcdbcd265934ec9c193121714ce2ca574570d39d8b512108f922add80fbe693",
     "reason": "overlaps a bet we hold: Spread: Knicks (-11.5) (Knicks)"
+  },
+  {
+    "id": "redeem:669306635476005332583328746154939875080634108639958028827074890620240658433",
+    "time": 1798413029018,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: Rockets (-15.5)",
+    "slug": "nba-okc-hou-2026-12-27-spread-home-15pt5",
+    "outcome": "Thunder",
+    "asset": "669306635476005332583328746154939875080634108639958028827074890620240658433",
+    "price": 1,
+    "shares": 0.07,
+    "usd": 0.07,
+    "pnl": 0.0336,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
