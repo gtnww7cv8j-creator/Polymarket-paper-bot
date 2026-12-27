@@ -7482,24 +7482,6 @@
     "reason": "trader paid 0.5200000637 · trader bet $3 vs usual $157 (0.0x) · Polymarket US tsc-nfl-lac-mia-2026-12-27-total-42pt5 · 0.15 contracts avg 0.525 · fee $0.00"
   },
   {
-    "id": "0x6e8d0570a0643a32bb91353be4390a93371c40569d588bdd6e4b782420391fec:27809879512926315328312537583845468861140685852405714687436973542962009461240:BUY",
-    "time": 1798362859817,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Export-control chip security become law this year?",
-    "slug": "will-export-control-chip-security-become-law-this-year",
-    "outcome": "Yes",
-    "asset": "27809879512926315328312537583845468861140685852405714687436973542962009461240",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6e8d0570a0643a32bb91353be4390a93371c40569d588bdd6e4b782420391fec",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xcf91aaacfe413c2225964dde6cabea5c28a21fc326035f3c1ca77193a7bfcebe:60878488429709208494950221706713588276187315876902685476343310812719779393504:BUY",
     "time": 1798362859835,
     "status": "SKIPPED",
@@ -12880,5 +12862,23 @@
     "pnl": null,
     "sourceTx": "0xb15983d33ecf49816746bd2cb32bc5fa9065d653be7402077dbe04ffc5ef5b1f",
     "reason": "settles 2026-12-29, more than 2 days out"
+  },
+  {
+    "id": "0x95fa115878089a41f991c3e50f7f0234fe52f711e068723c26f54483fce01211:969776894513496330351536417487056362434446903681280707738912000779984308225:BUY",
+    "time": 1798368920015,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in London be 12°C on December 27?",
+    "slug": "highest-temperature-in-london-on-december-27-2026-12c",
+    "outcome": "No",
+    "asset": "969776894513496330351536417487056362434446903681280707738912000779984308225",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x95fa115878089a41f991c3e50f7f0234fe52f711e068723c26f54483fce01211",
+    "reason": "not enough cash ($0.31) for $2.78"
   }
 ]
