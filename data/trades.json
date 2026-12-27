@@ -6006,24 +6006,6 @@
     "reason": "trader paid 0.16 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.3 contracts avg 0.163 · fee $0.00"
   },
   {
-    "id": "0xa71de0c6c09a788d90f855b954a516cf8527a56679a0c71a993e86d142dab19a:609767051029396459168800742925610874958959668101762518449639102786694021121:BUY",
-    "time": 1798338110926,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Mistral AI be acquired or acquihired before 2028?",
-    "slug": "will-mistral-ai-be-acquired-or-acquihired-before-2028",
-    "outcome": "No",
-    "asset": "609767051029396459168800742925610874958959668101762518449639102786694021121",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa71de0c6c09a788d90f855b954a516cf8527a56679a0c71a993e86d142dab19a",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x81a1611409cf63db030370f33dd51d1d279036e593e516b589859a85d38e74ec:609767051029396459168800742925610874958959668101762518449639102786694021121:BUY",
     "time": 1798338110932,
     "status": "SKIPPED",
@@ -11809,5 +11791,23 @@
     "pnl": null,
     "sourceTx": "0xd9357ce27a1ba0e806df920d869e2573bda0713075bcb3ae7289261a77473068",
     "reason": "overlaps a bet we hold: Spread: Grizzlies (-11.5) (Clippers)"
+  },
+  {
+    "id": "0x3dca9e178b592fccfe24164094cf8388453ce41b1402e645e901141b21c10764:770040723743198191487772235302628669362967464537960902272742806516452556801:BUY",
+    "time": 1798341184121,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 120th Congress confirm a federal judge by December 31, 2027?",
+    "slug": "will-the-120th-congress-confirm-a-federal-judge-by-december-31-2027",
+    "outcome": "No",
+    "asset": "770040723743198191487772235302628669362967464537960902272742806516452556801",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3dca9e178b592fccfe24164094cf8388453ce41b1402e645e901141b21c10764",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
