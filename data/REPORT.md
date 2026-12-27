@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 17:00:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 17:01:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.80 | **-$13.20** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
+| $151.76 | **-$13.24** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -21,17 +21,17 @@ _Updated Sun, 27 Dec 2026 17:00:40 GMT · paper money only · Polymarket US pric
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.15 | HomeRunHazard |
 | Browns vs. Ravens: O/U 42.5 | Over | $4.04 | $3.92 | HomeRunHazard |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.79 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $2.48 | $2.45 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.88 | HomeRunHazard |
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.59 | HomeRunHazard |
 | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 | $1.47 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.00 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $1.08 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.99 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $1.07 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.89 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.47 | HomeRunHazard |
-| Spread: Saints (-7.5) | Cardinals | $0.39 | $0.37 | HomeRunHazard |
+| Spread: Saints (-7.5) | Cardinals | $0.39 | $0.36 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.32 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.31 | HomeRunHazard |
 | Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.24 | HomeRunHazard |
