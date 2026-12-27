@@ -7181,24 +7181,6 @@
     "reason": "trader paid 0.6 · trader bet $116 vs usual $49 (2.4x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 19.26 contracts avg 0.61 · fee $0.10"
   },
   {
-    "id": "0xdfa0502062b9f82b9949a01a9c951d96bfdd5d406d1ab9cf1e3f82a81abd5575:73174044276867309847473774674159683290513780976578764523079380138746076581061:BUY",
-    "time": 1798351881100,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Democrats sweep the House and Senate and Israel and Hamas not agree to ceasefire Phase II by the end of 2027?",
-    "slug": "gaza-ceasefire-phase-ii-by-end-of-2027-dem-sweep-no",
-    "outcome": "No",
-    "asset": "73174044276867309847473774674159683290513780976578764523079380138746076581061",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdfa0502062b9f82b9949a01a9c951d96bfdd5d406d1ab9cf1e3f82a81abd5575",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x5733dc4d2faba3f5769d2890a350be7143ed8a5d7a89214dda12056188a0557b:99137272721706337332782830689442736814833420989078362394107626662034662931649:BUY",
     "time": 1798351881109,
     "status": "SKIPPED",
@@ -12748,5 +12730,23 @@
     "sourceTx": "0x46a145def5b259db85910abd67b2a62a5f9e8d0e9253c74f067833133b8089f0",
     "fee": 0,
     "reason": "trader paid 0.5300000056 · trader bet $6 vs usual $115 (0.0x) · Polymarket US tsc-nba-ind-den-2026-12-27-233pt5 · 0.44 contracts avg 0.54 · fee $0.00"
+  },
+  {
+    "id": "0x5ec782effbd7777e5481270559aadaa2697979ec9ecbf26f4862155fa66860cf:1722153241205506800906342028529090687549893971288726033441364069622793371649:BUY",
+    "time": 1798358400037,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Coventry City FC vs. Chelsea FC: O/U 2.5 AND Will Chelsea FC win on 2026-12-27?",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1722153241205506800906342028529090687549893971288726033441364069622793371649",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5ec782effbd7777e5481270559aadaa2697979ec9ecbf26f4862155fa66860cf",
+    "reason": "no settle date"
   }
 ]
