@@ -49,7 +49,7 @@
 "2026-12-25 20:47","Spread: Bears (-3.5)","Packers","NFL","sinasinner",0.12,0.62,0.62,0.50,"Won"
 "2026-12-25 21:10","Spread: Jets (-2.5)","Jets","NFL","HomeRunHazard",0.86,1.58,0.81,-0.04,"Open"
 "2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.00,-0.34,"Lost"
-"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.63,-0.02,"Open"
+"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.62,-0.03,"Open"
 "2026-12-26 00:07","Bills vs. Broncos","Broncos","NFL","Multicoloured-Serf",6.75,25.34,0.00,-6.75,"Lost"
 "2026-12-26 00:46","Rams vs. Seahawks: O/U 40.5","Under","NFL","HomeRunHazard",15.15,26.35,26.35,11.20,"Won"
 "2026-12-26 01:12","Spread: Seahawks (-3.5)","Rams","NFL","HomeRunHazard",29.16,59.51,0.00,-29.16,"Lost"
@@ -63,7 +63,7 @@
 "2026-12-26 04:32","Spread: Vikings (-6.5)","Commanders","NFL","HomeRunHazard",30.06,63.93,63.93,33.87,"Won"
 "2026-12-26 04:33","Spread: James Madison (-6.5)","James Madison","College Football","mooseborzoi",5.73,10.90,10.90,5.17,"Won"
 "2026-12-26 06:19","Spread: Northwestern (-2.5)","Virginia","College Football","HomeRunHazard",13.09,27.27,0.00,-13.09,"Lost"
-"2026-12-26 06:24","Grizzlies vs. Clippers","Grizzlies","NBA","HomeRunHazard",14.56,19.26,19.24,4.68,"Open"
+"2026-12-26 06:24","Grizzlies vs. Clippers","Grizzlies","NBA","HomeRunHazard",14.56,19.26,19.26,4.70,"Won"
 "2026-12-26 06:53","Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5","Over","NHL","HomeRunHazard",5.77,10.98,10.98,5.21,"Won"
 "2026-12-26 06:55","Trail Blazers vs. Wizards","Trail Blazers","NBA","HomeRunHazard",1.64,2.41,0.00,-1.64,"Lost"
 "2026-12-26 07:12","Hull City AFC vs. Liverpool FC: O/U 3.5","Over","Soccer","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",2.61,5.60,0.00,-2.61,"Lost"
@@ -84,10 +84,10 @@
 "2026-12-26 23:25","Commanders vs. Vikings","Commanders","NFL","Multicoloured-Serf",4.80,8.60,6.97,2.17,"Won"
 "2026-12-26 23:25","Raptors vs. Magic: O/U 215.5","Under","NBA","HomeRunHazard",4.55,9.00,9.00,4.45,"Won"
 "2026-12-26 23:28","Spread: Ravens (-4.5)","Browns","NFL","HomeRunHazard",0.06,0.11,0.06,-0.00,"Open"
-"2026-12-26 23:33","Army vs. Virginia Tech","Army","College Football","HomeRunHazard",0.95,1.91,0.94,-0.01,"Open"
+"2026-12-26 23:33","Army vs. Virginia Tech","Army","College Football","HomeRunHazard",0.95,1.91,0.93,-0.02,"Open"
 "2026-12-26 23:36","New Jersey Devils vs. Buffalo Sabres","Buffalo Sabres","NHL","Multicoloured-Serf",0.03,0.07,0.07,0.04,"Won"
 "2026-12-26 23:51","Spread: New York Islanders (-1.5)","Boston Bruins","NHL","HomeRunHazard",0.10,0.13,0.13,0.03,"Won"
-"2026-12-27 00:53","Spread: Grizzlies (-11.5)","Clippers","NBA","HomeRunHazard",0.65,1.10,0.03,-0.61,"Open"
+"2026-12-27 00:53","Spread: Grizzlies (-11.5)","Clippers","NBA","HomeRunHazard",0.65,1.10,0.00,-0.65,"Lost"
 "2026-12-27 01:00","Suns vs. Mavericks: O/U 223.5","Over","NBA","HomeRunHazard",0.06,0.13,0.13,0.07,"Won"
 "2026-12-27 01:56","Spread: Panthers (-2.5)","Steelers","NFL","Multicoloured-Serf",16.31,34.69,15.78,-0.53,"Open"
 "2026-12-27 02:02","Spread: Knicks (-11.5)","Knicks","NBA","HomeRunHazard",0.46,0.93,0.46,0.00,"Open"
@@ -109,9 +109,10 @@
 "2026-12-27 04:24","Spread: 49ers (-3.5)","49ers","NFL","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-27 04:35","Buccaneers vs. Falcons","Falcons","NFL","HomeRunHazard",14.56,37.81,14.14,-0.42,"Open"
 "2026-12-27 05:52","Panthers vs. Steelers: O/U 44.5","Over","NFL","HomeRunHazard",1.47,3.37,1.45,-0.02,"Open"
+"2026-12-27 05:57","Pacers vs. Nuggets","Nuggets","NBA","HomeRunHazard",16.03,20.52,15.96,-0.07,"Open"
 
-"TOTAL (all bets)",,,,,1140.89,,1136.30,-4.60,
-"Fees paid (already in P&L)",,,,,,,11.27,,
-"Cash on hand",,,,,,,33.71,,
-"Account value",,,,,165.00,,160.40,-4.60,"P&L vs $165 start"
-"Updated 2026-12-27 05:56 UTC · paper money only"
+"TOTAL (all bets)",,,,,1156.93,,1152.23,-4.70,
+"Fees paid (already in P&L)",,,,,,,11.34,,
+"Cash on hand",,,,,,,36.93,,
+"Account value",,,,,165.00,,160.30,-4.70,"P&L vs $165 start"
+"Updated 2026-12-27 05:57 UTC · paper money only"
