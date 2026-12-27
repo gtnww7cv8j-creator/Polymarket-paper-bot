@@ -5424,7 +5424,7 @@
       "cost": 0.9057,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798339248449,
-      "lastPrice": 0.54,
+      "lastPrice": 0.5341,
       "game": "nba-uta-sac-2026-12-27",
       "crypto": false,
       "question": "nba-uta-sac-2026-12-27:spreads",
@@ -5703,6 +5703,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798355290362,
+  "updatedAt": 1798355359564,
   "startedAt": 1798025360029
 }
