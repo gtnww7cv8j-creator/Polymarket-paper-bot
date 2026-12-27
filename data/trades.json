@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0x7ab68a140b7f012a22274247b0c062d4d687a3dcd988c6e8f7b6d2ca3c7386ae:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
-    "time": 1798331733703,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
-    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
-    "title": "Bitcoin Up or Down - December 26, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1798331700",
-    "outcome": "Down",
-    "asset": "535280609921262729016854362110138134443315354228069803813764783551589384193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7ab68a140b7f012a22274247b0c062d4d687a3dcd988c6e8f7b6d2ca3c7386ae",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x98641e683303ba994c914f8891f8bc1fcac720fdb2c2c286234ef7c9c988984c:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
     "time": 1798331733888,
     "status": "SKIPPED",
@@ -11221,5 +11203,23 @@
     "pnl": null,
     "sourceTx": "0x3073a1e5fa938e51b5ac366f8aee989344fc32c255942496ef0f173218309cf4",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xbf363daae9febd1ddf52346e76286308c8f2a895110b84cb548f65b09f7f8cd2:827598205741689815074296507039057580018974747938378872847374427536465330177:BUY",
+    "time": 1798334290686,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pelicans vs. Nets",
+    "slug": "nba-nop-bkn-2026-12-26",
+    "outcome": "Nets",
+    "asset": "827598205741689815074296507039057580018974747938378872847374427536465330177",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf363daae9febd1ddf52346e76286308c8f2a895110b84cb548f65b09f7f8cd2",
+    "reason": "we already hold the other side (Pelicans)"
   }
 ]
