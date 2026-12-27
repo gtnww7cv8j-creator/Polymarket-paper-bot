@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 00:45:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 00:46:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $95.46 | **-$69.54** | $1.00 | -$71.95 | $10.12 | 22 | 27 / 27 / 12 |
+| $95.47 | **-$69.53** | $1.00 | -$71.95 | $10.12 | 22 | 27 / 27 / 12 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Sun, 27 Dec 2026 00:45:46 GMT · paper money only · Polymarket US pric
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $1.16 | Multicoloured-Serf |
 | Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.52 | HomeRunHazard |
 | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.34 | $0.01 | HomeRunHazard |
 | Pelicans vs. Nets | Pelicans | $0.27 | $0.34 | Multicoloured-Serf |
