@@ -1,45 +1,47 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:19:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:20:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $117.76 | **-$47.24** | $0.50 | -$55.61 | $10.50 | 25 | 34 / 29 / 13 |
+| $121.56 | **-$43.44** | $0.14 | -$55.61 | $10.50 | 25 | 34 / 29 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $39.45 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $43.47 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $15.09 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.07 | $14.63 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.43 | $14.99 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
-| Suns vs. Mavericks | Mavericks | $3.32 | $2.62 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $2.48 | $2.45 | HomeRunHazard |
-| Spread: Panthers (-2.5) | Steelers | $1.03 | $1.01 | Multicoloured-Serf |
+| Suns vs. Mavericks | Mavericks | $3.32 | $2.24 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
+| Spread: Panthers (-2.5) | Steelers | $1.03 | $1.00 | Multicoloured-Serf |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $1.00 | $0.96 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.88 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.61 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
-| Spread: Mavericks (-5.5) | Suns | $0.52 | $0.73 | HomeRunHazard |
+| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.62 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| Spread: Mavericks (-5.5) | Suns | $0.52 | $0.76 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.48 | HomeRunHazard |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.58 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.34 | $0.34 | Multicoloured-Serf |
-| Spread: Pistons (-3.5) | Bulls | $0.27 | $0.17 | HomeRunHazard |
+| Spread: Pistons (-3.5) | Bulls | $0.27 | $0.20 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
-| Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.07 | HomeRunHazard |
+| Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.10 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:20 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.02 |  | trader paid 0.780000022 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00 |
+| 12-27 03:20 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.35 |  | trader paid 0.7800000012 · trader bet $67 vs usual $950 (0.1x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.44 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:18 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.02 |  | trader paid 0.78 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:16 | SETTLED | Spread: New York Islanders (-1.5) | Boston Bruins | $0.13 | $0.03 | market resolved: won (Polymarket US) |
 | 12-27 03:16 | SETTLED | Detroit Red Wings vs. Nashville Predators | Nashville Predators | $0.07 | $0.03 | market resolved: won (Polymarket US) |
@@ -78,5 +80,3 @@ _Updated Sun, 27 Dec 2026 03:19:57 GMT · paper money only · Polymarket US pric
 | 12-27 01:44 | SETTLED | Pelicans vs. Nets | Pelicans | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 01:00 | BUY | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 |  | trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00 |
 | 12-27 00:53 | BUY | Spread: Grizzlies (-11.5) | Clippers | $0.65 |  | trader paid 0.57 · trader bet $9 vs usual $70 (0.1x) · Polymarket US asc-nba-mem-lac-2026-12-26-neg-11pt5 · 1.1 contracts avg 0.58 · fee $0.01 |
-| 12-27 00:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.20 |  | trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00 |
-| 12-27 00:44 | BUY | Spread: Mavericks (-5.5) | Suns | $0.44 |  | trader paid 0.6 · trader bet $3 vs usual $34 (0.1x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.72 contracts avg 0.61 · fee $0.00 |
