@@ -1,32 +1,32 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 04:34:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 04:35:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.79 | **-$19.21** | $16.20 | -$17.73 | $11.05 | 24 | 39 / 31 / 14 |
+| $145.57 | **-$19.43** | $16.20 | -$17.73 | $11.05 | 24 | 39 / 31 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Browns vs. Ravens | Browns | $19.65 | $19.80 | 0x84cfffc3 |
-| Spread: Panthers (-2.5) | Steelers | $16.31 | $15.78 | Multicoloured-Serf |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
+| Spread: Panthers (-2.5) | Steelers | $16.31 | $15.96 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.81 | HomeRunHazard |
 | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $14.79 | $14.62 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.89 | HomeRunHazard |
-| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $5.83 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.96 | HomeRunHazard |
+| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $5.61 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.49 | HomeRunHazard |
-| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $5.20 | HomeRunHazard |
+| Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $5.16 | HomeRunHazard |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.89 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.64 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.98 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.87 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
-| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.14 | HomeRunHazard |
+| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.10 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
