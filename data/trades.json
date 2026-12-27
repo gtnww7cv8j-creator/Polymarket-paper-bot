@@ -7867,24 +7867,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xd613481ef5f5a023ee019039fba89306f87a0dab782a0312e3f0f5435710db49:857043970296399953072423027197232917531742178109296148929371872886033219584:BUY",
-    "time": 1798406861330,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Spread: 49ers (-1.5)",
-    "slug": "nfl-sf-kc-2026-12-27-spread-away-1pt5",
-    "outcome": "49ers",
-    "asset": "857043970296399953072423027197232917531742178109296148929371872886033219584",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd613481ef5f5a023ee019039fba89306f87a0dab782a0312e3f0f5435710db49",
-    "reason": "overlaps a bet we hold: Spread: 49ers (-3.5) (49ers)"
-  },
-  {
     "id": "0x430fd11f964063788ea4e28cd64817df078c3ce35859120d7dd732652cf95af5:719714679848716355842498102834097684327865555296297081081852262651931918336:BUY",
     "time": 1798406861337,
     "status": "SKIPPED",
@@ -13322,5 +13304,23 @@
     "pnl": null,
     "sourceTx": "0x8a3e4c9c3db28eea453555eef8a2ad810c8af8c38dfaa3fc44b5ea87550ef138",
     "reason": "overlaps a bet we hold: Bucks vs. Magic: O/U 220.5 (Under)"
+  },
+  {
+    "id": "0xec1f7a1cebf751e6a0627d624717c6478ec789bce09832e1f9ea6d07458d0e9a:1788786335503063420243009995854548889135195103911916004970495470042240516097:BUY",
+    "time": 1798408732891,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+    "traderName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+    "title": "Hornets vs. Heat AND Grizzlies vs. Lakers AND Nets vs. Knicks",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1788786335503063420243009995854548889135195103911916004970495470042240516097",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xec1f7a1cebf751e6a0627d624717c6478ec789bce09832e1f9ea6d07458d0e9a",
+    "reason": "no settle date"
   }
 ]
