@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 05:49:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 05:50:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $159.56 | **-$5.44** | $0.17 | -$17.73 | $11.25 | 25 | 39 / 31 / 14 |
+| $159.40 | **-$5.60** | $0.17 | -$17.73 | $11.25 | 25 | 39 / 31 / 14 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sun, 27 Dec 2026 05:49:38 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.80 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $15.78 | Multicoloured-Serf |
 | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $16.26 | $32.61 | Multicoloured-Serf |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.74 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.14 | HomeRunHazard |
 | Grizzlies vs. Clippers | Grizzlies | $14.56 | $19.24 | HomeRunHazard |
