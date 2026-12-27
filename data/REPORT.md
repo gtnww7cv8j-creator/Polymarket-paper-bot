@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 21:36:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 21:37:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $105.52 | **-$59.48** | $0.11 | -$41.29 | $11.67 | 35 | 44 / 38 / 14 |
+| $107.36 | **-$57.64** | $0.11 | -$41.29 | $11.67 | 35 | 44 / 38 / 14 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Sun, 27 Dec 2026 21:36:57 GMT · paper money only · Polymarket US pric
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.54 | HomeRunHazard |
 | Spread: Cavaliers (-14.5) | Wizards | $13.99 | $14.60 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.53 | HomeRunHazard |
-| Browns vs. Ravens: O/U 42.5 | Over | $4.04 | $6.13 | HomeRunHazard |
+| Browns vs. Ravens: O/U 42.5 | Over | $4.04 | $7.96 | HomeRunHazard |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.72 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.38 | HomeRunHazard |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.65 | HomeRunHazard |

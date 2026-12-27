@@ -49,7 +49,7 @@
 "2026-12-25 20:47","Spread: Bears (-3.5)","Packers","NFL","sinasinner",0.12,0.62,0.62,0.50,"Won"
 "2026-12-25 21:10","Spread: Jets (-2.5)","Jets","NFL","HomeRunHazard",0.86,1.58,1.58,0.72,"Won"
 "2026-12-25 22:42","Marshall vs. Central Michigan: O/U 46.5","Under","College Football","HomeRunHazard",0.34,0.58,0.00,-0.34,"Lost"
-"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.66,0.01,"Open"
+"2026-12-25 23:03","49ers vs. Chiefs: O/U 48.5","Under","NFL","HomeRunHazard",0.65,1.17,0.66,0.02,"Open"
 "2026-12-26 00:07","Bills vs. Broncos","Broncos","NFL","Multicoloured-Serf",6.75,25.34,0.00,-6.75,"Lost"
 "2026-12-26 00:46","Rams vs. Seahawks: O/U 40.5","Under","NFL","HomeRunHazard",15.15,26.35,26.35,11.20,"Won"
 "2026-12-26 01:12","Spread: Seahawks (-3.5)","Rams","NFL","HomeRunHazard",29.16,59.51,0.00,-29.16,"Lost"
@@ -113,7 +113,7 @@
 "2026-12-27 06:02","Hawks vs. Spurs: O/U 217.5","Over","NBA","HomeRunHazard",1.82,3.27,1.65,-0.17,"Open"
 "2026-12-27 06:05","Spread: Cavaliers (-14.5)","Wizards","NBA","HomeRunHazard",13.99,22.82,14.60,0.61,"Open"
 "2026-12-27 06:18","Hornets vs. Heat: O/U 219.5","Under","NBA","HomeRunHazard",15.29,29.69,16.77,1.48,"Open"
-"2026-12-27 06:18","Browns vs. Ravens: O/U 42.5","Over","NFL","HomeRunHazard",4.04,8.00,6.13,2.09,"Open"
+"2026-12-27 06:18","Browns vs. Ravens: O/U 42.5","Over","NFL","HomeRunHazard",4.04,8.00,7.96,3.92,"Open"
 "2026-12-27 06:33","Thunder vs. Rockets: O/U 218.5","Over","NBA","HomeRunHazard",0.19,0.37,0.22,0.03,"Open"
 "2026-12-27 07:00","Bucks vs. Magic","Magic","NBA","HomeRunHazard",0.32,0.43,0.32,0.00,"Open"
 "2026-12-27 07:09","Spread: Timberwolves (-1.5)","Timberwolves","NBA","HomeRunHazard",0.34,0.66,0.31,-0.03,"Open"
@@ -131,8 +131,8 @@
 "2026-12-27 21:24","Trail Blazers vs. Pistons: O/U 215.5","Over","NBA","HomeRunHazard",0.02,0.03,0.02,0.00,"Open"
 "2026-12-27 21:25","49ers vs. Chiefs","49ers","NFL","surfandturf",0.04,0.07,0.04,-0.00,"Open"
 
-"TOTAL (all bets)",,,,,1195.58,,1136.10,-59.48,
+"TOTAL (all bets)",,,,,1195.58,,1137.94,-57.64,
 "Fees paid (already in P&L)",,,,,,,11.67,,
 "Cash on hand",,,,,,,0.11,,
-"Account value",,,,,165.00,,105.52,-59.48,"P&L vs $165 start"
-"Updated 2026-12-27 21:36 UTC · paper money only"
+"Account value",,,,,165.00,,107.36,-57.64,"P&L vs $165 start"
+"Updated 2026-12-27 21:37 UTC · paper money only"
