@@ -7577,24 +7577,6 @@
     "reason": "trader paid 0.4900000088 · trader bet $10 vs usual $1464 (0.0x) · Polymarket US atc-epl-mnu-not-2026-12-27-mnu · 0.06 contracts avg 0.48 · fee $0.00"
   },
   {
-    "id": "0xe29671372e9404d793ee19899d93c22c81b84c9ac72890fedb4f4a65212e3f1b:1350831742604159887194516244105933867205454248819578559287461601560703795712:BUY",
-    "time": 1798396380202,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 75% and 80% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-75-80",
-    "outcome": "Yes",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703795712",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe29671372e9404d793ee19899d93c22c81b84c9ac72890fedb4f4a65212e3f1b",
-    "reason": "not enough cash ($0.01) for $0.34"
-  },
-  {
     "id": "0x3f736a8111c56b53d46690e55478a5073b958a6a0f9e03dc9809fde3c7519e40:1350831742604159887194516244105933867205454248819578559287461601560703795456:BUY",
     "time": 1798396380209,
     "status": "SKIPPED",
@@ -12975,5 +12957,23 @@
     "pnl": null,
     "sourceTx": "0x8d0aaf741e908acfb5caf3add01f78f2c46136ffb648efcd114e24110e5ca996",
     "reason": "price 0.997 outside 0.02-0.98"
+  },
+  {
+    "id": "0x749c02fbc44455166a8a4b1a7402ec59c422be86a1495f07cf15023c4416fe5a:685739995359319218154104728498947208476615330219378688454187062009792561153:BUY",
+    "time": 1798398620996,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+    "traderName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+    "title": "Crystal Palace FC vs. Arsenal FC: O/U 2.5",
+    "slug": "epl-cry-ars-2026-12-27-total-2pt5",
+    "outcome": "Under",
+    "asset": "685739995359319218154104728498947208476615330219378688454187062009792561153",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x749c02fbc44455166a8a4b1a7402ec59c422be86a1495f07cf15023c4416fe5a",
+    "reason": "not enough cash ($0.01) for $13.65"
   }
 ]
