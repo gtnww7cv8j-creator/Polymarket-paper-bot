@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 05:51:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 05:52:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $159.40 | **-$5.60** | $0.17 | -$17.73 | $11.25 | 25 | 39 / 31 / 14 |
+| $160.47 | **-$4.53** | $35.18 | $1.02 | $11.25 | 24 | 40 / 31 / 14 |
 
 ## Open bets
 
@@ -12,17 +12,16 @@ _Updated Sun, 27 Dec 2026 05:51:41 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Browns vs. Ravens | Browns | $19.65 | $19.80 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $15.78 | Multicoloured-Serf |
-| Vancouver Canucks vs. Calgary Flames | Calgary Flames | $16.26 | $32.61 | Multicoloured-Serf |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.74 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.14 | HomeRunHazard |
 | Grizzlies vs. Clippers | Grizzlies | $14.56 | $19.24 | HomeRunHazard |
-| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $7.36 | HomeRunHazard |
+| Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $5.84 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.49 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $1.15 | HomeRunHazard |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.85 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $2.48 | $2.45 | HomeRunHazard |
-| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.64 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $2.48 | $2.46 | HomeRunHazard |
+| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.66 | HomeRunHazard |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.98 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.87 | HomeRunHazard |
@@ -40,6 +39,7 @@ _Updated Sun, 27 Dec 2026 05:51:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 05:52 | SETTLED | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $35.01 | $18.75 | market resolved: won (Polymarket US) |
 | 12-27 04:56 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.03 |  | trader paid 0.5700001118 · trader bet $1 vs usual $157 (0.0x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.06 contracts avg 0.58 · fee $0.00 |
 | 12-27 04:55 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.50 |  | trader paid 0.5700000039 · trader bet $16 vs usual $157 (0.1x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.87 contracts avg 0.58 · fee $0.00 |
 | 12-27 04:52 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.77 |  | trader paid 0.5700000077 · trader bet $25 vs usual $164 (0.2x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 1.31 contracts avg 0.58 · fee $0.01 |
@@ -79,4 +79,3 @@ _Updated Sun, 27 Dec 2026 05:51:41 GMT · paper money only · Polymarket US pric
 | 12-27 02:40 | BUY | Spread: Nuggets (-11.5) | Pacers | $1.00 |  | trader paid 0.57 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-ind-den-2026-12-27-pos-11pt5 · 1.7 contracts avg 0.58 · fee $0.01 |
 | 12-27 02:40 | BUY | Spread: Jazz (-3.5) | Kings | $0.91 |  | trader paid 0.52 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-uta-sac-2026-12-27-neg-3pt5 · 1.69 contracts avg 0.53 · fee $0.01 |
 | 12-27 02:40 | BUY | Jazz vs. Kings: O/U 233.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-uta-sac-2026-12-27-233pt5/book -> rate limited |
-| 12-27 02:40 | BUY | Spread: Spurs (-8.5) | Hawks | $1.01 |  | trader paid 0.58 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-atl-sa-2026-12-27-pos-8pt5 · 1.69 contracts avg 0.59 · fee $0.01 |

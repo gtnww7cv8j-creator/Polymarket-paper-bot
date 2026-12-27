@@ -12435,5 +12435,22 @@
     "pnl": null,
     "sourceTx": "0x3bd17c24b30cda5c038b68c25790ed2d05e3bcd6cd09e5d8af4693eaa2c5a545",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:878853268930032839151963908266836214823463345606861034702379811420449538049",
+    "time": 1798350729927,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Vancouver Canucks vs. Calgary Flames",
+    "slug": "nhl-van-cal-2026-12-26",
+    "outcome": "Calgary Flames",
+    "asset": "878853268930032839151963908266836214823463345606861034702379811420449538049",
+    "price": 1,
+    "shares": 35.01,
+    "usd": 35.01,
+    "pnl": 18.7466,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
