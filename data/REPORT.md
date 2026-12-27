@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 23:02:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 23:03:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $107.70 | **-$57.30** | $0.01 | -$57.01 | $11.73 | 34 | 47 / 39 / 15 |
+| $107.53 | **-$57.47** | $0.01 | -$57.01 | $11.73 | 34 | 47 / 39 / 15 |
 
 ## Open bets
 
@@ -15,15 +15,15 @@ _Updated Sun, 27 Dec 2026 23:02:49 GMT · paper money only · Polymarket US pric
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.92 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.38 | HomeRunHazard |
 | Spread: Cavaliers (-14.5) | Wizards | $13.99 | $14.27 | HomeRunHazard |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.60 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $4.96 | $4.85 | HomeRunHazard |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.53 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $4.96 | $4.83 | HomeRunHazard |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | Multicoloured-Serf |
-| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.74 | HomeRunHazard |
+| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.73 | HomeRunHazard |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | Multicoloured-Serf |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.58 | HomeRunHazard |
-| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.54 | HomeRunHazard |
+| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.55 | HomeRunHazard |
 | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.13 | $1.12 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.08 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.01 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.13 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.84 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.99 | HomeRunHazard |
