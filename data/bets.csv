@@ -93,7 +93,7 @@
 "2026-12-27 02:02","Spread: Knicks (-11.5)","Knicks","NBA","HomeRunHazard",0.46,0.93,0.46,0.00,"Open"
 "2026-12-27 02:24","Nets vs. Knicks","Knicks","NBA","HomeRunHazard",2.48,3.03,2.46,-0.02,"Open"
 "2026-12-27 02:24","Spread: Saints (-7.5)","Cardinals","NFL","HomeRunHazard",0.39,0.73,0.38,-0.01,"Open"
-"2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",15.30,31.11,14.62,-0.68,"Open"
+"2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",15.30,31.11,14.78,-0.52,"Open"
 "2026-12-27 02:30","Vegas Golden Knights vs. San Jose Sharks","Vegas Golden Knights","NHL","HomeRunHazard",4.24,6.88,0.00,-4.24,"Lost"
 "2026-12-27 02:39","Grizzlies vs. Clippers: O/U 220.5","Under","NBA","HomeRunHazard",10.20,21.93,0.00,-10.20,"Lost"
 "2026-12-27 02:40","Spread: Spurs (-8.5)","Hawks","NBA","HomeRunHazard",1.01,1.69,0.99,-0.02,"Open"
@@ -102,7 +102,7 @@
 "2026-12-27 02:40","Spread: Nuggets (-11.5)","Pacers","NBA","HomeRunHazard",7.92,13.75,7.56,-0.36,"Open"
 "2026-12-27 03:49","Spread: Rockets (-15.5)","Thunder","NBA","HomeRunHazard",0.04,0.07,0.03,-0.00,"Open"
 "2026-12-27 03:54","Cardinals vs. Saints","Saints","NFL","HomeRunHazard",0.15,0.20,0.15,0.00,"Open"
-"2026-12-27 03:54","Timberwolves vs. Warriors","Timberwolves","NBA","HomeRunHazard",1.68,3.12,1.63,-0.06,"Open"
+"2026-12-27 03:54","Timberwolves vs. Warriors","Timberwolves","NBA","HomeRunHazard",1.68,3.12,1.63,-0.05,"Open"
 "2026-12-27 03:57","Wizards vs. Cavaliers","Cavaliers","NBA","HomeRunHazard",2.90,3.54,2.85,-0.04,"Open"
 "2026-12-27 04:24","Vancouver Canucks vs. Calgary Flames","Calgary Flames","NHL","Multicoloured-Serf",16.26,35.01,35.01,18.75,"Won"
 "2026-12-27 04:24","Jaguars vs. Cowboys","Jaguars","NFL","HomeRunHazard",14.92,23.22,14.43,-0.50,"Open"
@@ -122,9 +122,10 @@
 "2026-12-27 08:02","Jazz vs. Kings: O/U 234.5","Under","NBA","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-27 08:02","Timberwolves vs. Warriors: O/U 225.5","Over","NBA","HomeRunHazard",0.12,0.22,0.12,0.00,"Open"
 "2026-12-27 08:14","Chargers vs. Dolphins: O/U 42.5","Under","NFL","Multicoloured-Serf",0.08,0.15,0.08,-0.00,"Open"
+"2026-12-27 12:12","Nets vs. Knicks: O/U 210.5","Under","NBA","HomeRunHazard",0.19,0.43,0.19,0.00,"Open"
 
-"TOTAL (all bets)",,,,,1193.56,,1180.18,-13.38,
+"TOTAL (all bets)",,,,,1193.75,,1180.53,-13.22,
 "Fees paid (already in P&L)",,,,,,,11.66,,
-"Cash on hand",,,,,,,0.31,,
-"Account value",,,,,165.00,,151.62,-13.38,"P&L vs $165 start"
-"Updated 2026-12-27 12:11 UTC · paper money only"
+"Cash on hand",,,,,,,0.12,,
+"Account value",,,,,165.00,,151.78,-13.22,"P&L vs $165 start"
+"Updated 2026-12-27 12:12 UTC · paper money only"

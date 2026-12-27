@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 12:11:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 12:12:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.62 | **-$13.38** | $0.31 | -$9.36 | $11.66 | 34 | 41 / 34 / 14 |
+| $151.78 | **-$13.22** | $0.12 | -$9.36 | $11.66 | 35 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sun, 27 Dec 2026 12:11:34 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.95 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $15.60 | Multicoloured-Serf |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $15.96 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $14.69 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.43 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.18 | HomeRunHazard |
@@ -35,6 +35,7 @@ _Updated Sun, 27 Dec 2026 12:11:34 GMT · paper money only · Polymarket US pric
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.32 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.31 | HomeRunHazard |
 | Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.24 | HomeRunHazard |
+| Nets vs. Knicks: O/U 210.5 | Under | $0.19 | $0.19 | HomeRunHazard |
 | Thunder vs. Rockets: O/U 218.5 | Over | $0.19 | $0.20 | HomeRunHazard |
 | Cardinals vs. Saints | Saints | $0.15 | $0.15 | HomeRunHazard |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.12 | HomeRunHazard |
@@ -49,6 +50,7 @@ _Updated Sun, 27 Dec 2026 12:11:34 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 12:12 | BUY | Nets vs. Knicks: O/U 210.5 | Under | $0.19 |  | trader paid 0.440000224 · trader bet $1 vs usual $21 (0.0x) · Polymarket US tsc-nba-bkn-ny-2026-12-27-210pt5 · 0.43 contracts avg 0.44 · fee $0.00 |
 | 12-27 08:14 | BUY | Chargers vs. Dolphins: O/U 42.5 | Under | $0.08 |  | trader paid 0.5200000637 · trader bet $3 vs usual $157 (0.0x) · Polymarket US tsc-nfl-lac-mia-2026-12-27-total-42pt5 · 0.15 contracts avg 0.525 · fee $0.00 |
 | 12-27 08:06 | BUY | Spread: Cavaliers (-14.5) | Wizards | $0.58 |  | trader paid 0.6 · trader bet $3 vs usual $26 (0.1x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 0.96 contracts avg 0.6 · fee $0.00 |
 | 12-27 08:06 | BUY | Spread: Cavaliers (-14.5) | Wizards | $1.57 |  | trader paid 0.6 · trader bet $8 vs usual $26 (0.3x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 2.6 contracts avg 0.6 · fee $0.01 |
@@ -88,4 +90,3 @@ _Updated Sun, 27 Dec 2026 12:11:34 GMT · paper money only · Polymarket US pric
 | 12-27 04:08 | SETTLED | Spread: Vikings (-6.5) | Commanders | $63.93 | $33.87 | market resolved: won (Polymarket US) |
 | 12-27 03:57 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.16 |  | trader paid 0.530000009 · trader bet $1 vs usual $36 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.29 contracts avg 0.535 · fee $0.00 |
 | 12-27 03:57 | BUY | Wizards vs. Cavaliers | Cavaliers | $0.61 |  | trader paid 0.8100000274 · trader bet $4 vs usual $36 (0.1x) · Polymarket US aec-nba-was-cle-2026-12-27-v2 · 0.75 contracts avg 0.816 · fee $0.00 |
-| 12-27 03:54 | BUY | Timberwolves vs. Warriors | Timberwolves | $1.53 |  | trader paid 0.53 · trader bet $50 vs usual $165 (0.3x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 2.83 contracts avg 0.536 · fee $0.01 |
