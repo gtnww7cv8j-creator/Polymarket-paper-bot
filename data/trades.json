@@ -7054,24 +7054,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf45c8295b499d0ca039e185ced76ce8a73becb7d8c7e204ccbb32ee1e502fecc:99137272721706337332782830689442736814833420989078362394107626662034662931649:BUY",
-    "time": 1798350774760,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",
-    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
-    "outcome": "Yes",
-    "asset": "99137272721706337332782830689442736814833420989078362394107626662034662931649",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf45c8295b499d0ca039e185ced76ce8a73becb7d8c7e204ccbb32ee1e502fecc",
-    "reason": "settles 2027-12-31, more than 2 days out"
-  },
-  {
     "id": "0xb9344f1d469987bf93fff7ff18fa9872c70f1c33753780972427f5b0f5ea3260:99137272721706337332782830689442736814833420989078362394107626662034662931649:BUY",
     "time": 1798350774767,
     "status": "SKIPPED",
@@ -12729,5 +12711,23 @@
     "pnl": null,
     "sourceTx": "0x103e650e575dc7911655b743f2a05192697bb47c8f7b0b59ab8aa44a795e686a",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x07e31bdc0344fd8434b6d4c97d6be22a9bd8ada0d2724858b219af5b3e338952:34457905124038305345097050875565264853097923587529600242075537694783205432837:BUY",
+    "time": 1798357446740,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Caleb Williams have 21.5+ passing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "caleb-williams-21pt5-passing-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "34457905124038305345097050875565264853097923587529600242075537694783205432837",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x07e31bdc0344fd8434b6d4c97d6be22a9bd8ada0d2724858b219af5b3e338952",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
