@@ -7867,24 +7867,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x73b9f098d7811d8308bd93a87e56af535eca3d7549fc4ecdc8f0dcb860ce8d49:818604551766849822424173818891007835988697976590431936929351849874873647105:BUY",
-    "time": 1798407271238,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
-    "traderName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
-    "title": "Browns vs. Ravens",
-    "slug": "nfl-cle-bal-2026-12-27",
-    "outcome": "Ravens",
-    "asset": "818604551766849822424173818891007835988697976590431936929351849874873647105",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x73b9f098d7811d8308bd93a87e56af535eca3d7549fc4ecdc8f0dcb860ce8d49",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x99607a25fab8b324f41832ebc37e017774894ed90eb329735080d1e027b134a2:818604551766849822424173818891007835988697976590431936929351849874873647105:BUY",
     "time": 1798407271245,
     "status": "SKIPPED",
@@ -13375,5 +13357,23 @@
     "pnl": null,
     "sourceTx": "0x2fe7535fb47ea8960903c99ae562463a65073d6656260d38ff71cffcd8869103",
     "reason": "settles 2027-01-28, more than 2 days out"
+  },
+  {
+    "id": "0x531f84f21861cbbf793433966910ab31be774cb1e596914ce92f11a941a27a4e:700699772689227052342539023006870917686712685515049993133543342524520726529:BUY",
+    "time": 1798409476567,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Pacers vs. Nuggets",
+    "slug": "nba-ind-den-2026-12-27",
+    "outcome": "Nuggets",
+    "asset": "700699772689227052342539023006870917686712685515049993133543342524520726529",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x531f84f21861cbbf793433966910ab31be774cb1e596914ce92f11a941a27a4e",
+    "reason": "not enough cash ($0.03) for $9.12"
   }
 ]
