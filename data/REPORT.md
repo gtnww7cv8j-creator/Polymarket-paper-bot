@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 21:31:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 21:32:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $109.16 | **-$55.84** | $0.11 | -$41.29 | $11.67 | 35 | 44 / 38 / 14 |
+| $109.98 | **-$55.02** | $0.11 | -$41.29 | $11.67 | 35 | 44 / 38 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Browns vs. Ravens | Browns | $19.81 | $3.63 | 0x84cfffc3 |
+| Browns vs. Ravens | Browns | $19.81 | $4.51 | 0x84cfffc3 |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.59 | HomeRunHazard |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.31 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.77 | HomeRunHazard |
@@ -26,7 +26,7 @@ _Updated Sun, 27 Dec 2026 21:31:49 GMT · paper money only · Polymarket US pric
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $1.07 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.11 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.86 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.58 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.52 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.43 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.31 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.32 | HomeRunHazard |
@@ -39,7 +39,7 @@ _Updated Sun, 27 Dec 2026 21:31:49 GMT · paper money only · Polymarket US pric
 | Bucks vs. Magic: O/U 220.5 | Under | $0.10 | $0.09 | HomeRunHazard |
 | Chargers vs. Dolphins: O/U 42.5 | Under | $0.08 | $0.07 | Multicoloured-Serf |
 | Grizzlies vs. Lakers | Lakers | $0.08 | $0.08 | Multicoloured-Serf |
-| Spread: Ravens (-4.5) | Browns | $0.06 | $0.10 | HomeRunHazard |
+| Spread: Ravens (-4.5) | Browns | $0.06 | $0.11 | HomeRunHazard |
 | Spread: Rockets (-15.5) | Thunder | $0.04 | $0.04 | HomeRunHazard |
 | 49ers vs. Chiefs | 49ers | $0.04 | $0.04 | surfandturf |
 | Will Manchester United FC win on 2026-12-27? | No | $0.03 | $0.03 | 0x4bff30af |
