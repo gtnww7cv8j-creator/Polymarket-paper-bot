@@ -11828,5 +11828,39 @@
     "pnl": null,
     "sourceTx": "0x1785ee86895e00f883422950499861bba41ef93fbb89272ba6c54de6bc3cd75e",
     "reason": "overlaps a bet we hold: Grizzlies vs. Clippers: O/U 220.5 (Under)"
+  },
+  {
+    "id": "redeem:749022268433114351656670529766358074675913536824541704296253108239202254849",
+    "time": 1798341392680,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Detroit Red Wings vs. Nashville Predators",
+    "slug": "nhl-det-nsh-2026-12-26",
+    "outcome": "Nashville Predators",
+    "asset": "749022268433114351656670529766358074675913536824541704296253108239202254849",
+    "price": 1,
+    "shares": 0.07,
+    "usd": 0.07,
+    "pnl": 0.0322,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:848357186034858319551542530367565467496072399941546942463068880963872227329",
+    "time": 1798341406496,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Spread: New York Islanders (-1.5)",
+    "slug": "nhl-nyi-bos-2026-12-26-spread-away-1pt5",
+    "outcome": "Boston Bruins",
+    "asset": "848357186034858319551542530367565467496072399941546942463068880963872227329",
+    "price": 1,
+    "shares": 0.13,
+    "usd": 0.13,
+    "pnl": 0.0338,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
