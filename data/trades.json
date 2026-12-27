@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0x4ff85be9fd2833dbf731b59596947e00719fa2c429ae69a35f2b3623e7711105:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
-    "time": 1798331823312,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfc4a8f470ea4f69b55f56e0a19d109bfa3a22355",
-    "traderName": "0x6Ccbd48BC12227b952b22f76405dF86De10Ca4BE-1779887420415",
-    "title": "Bitcoin Up or Down - December 26, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1798331700",
-    "outcome": "Down",
-    "asset": "535280609921262729016854362110138134443315354228069803813764783551589384193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4ff85be9fd2833dbf731b59596947e00719fa2c429ae69a35f2b3623e7711105",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x2287ed0f7112e48d1a845a12b5fe7f34db65ee45970a55f5e53c880f44d88fd4:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
     "time": 1798331823319,
     "status": "SKIPPED",
@@ -11221,5 +11203,23 @@
     "pnl": null,
     "sourceTx": "0xf7b04f8c39757887476fcf021969212b02d439675c85adb46a4d1cbc5d2ef999",
     "reason": "not enough cash ($0.10) for $6.08"
+  },
+  {
+    "id": "0x4621ca3ff7345504d575bd97fb0846e6899f1383c9767bd7f82ab1aceb818fe6:663541656537289429434270864709756863242403724925774383101568979352363728897:BUY",
+    "time": 1798335450947,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Israel military action against Syria by March 31, 2027?",
+    "slug": "israel-military-action-against-syria-by-march-31-2027",
+    "outcome": "No",
+    "asset": "663541656537289429434270864709756863242403724925774383101568979352363728897",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4621ca3ff7345504d575bd97fb0846e6899f1383c9767bd7f82ab1aceb818fe6",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
