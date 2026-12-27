@@ -8106,24 +8106,6 @@
     "reason": "trader paid 0.56 · trader bet $152 vs usual $308 (0.5x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 4.25 contracts avg 0.576 · fee $0.02"
   },
   {
-    "id": "0x5825e166bb9bf8752d474c1575984847c81e662de839503a36cd4f40b84d4f36:771286611054199474201530186033463002742641228069272157170474077977814499328:BUY",
-    "time": 1798412238601,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf4f381476cda20730dbfb9204d7dbdd1203da1a1",
-    "traderName": "hewhodoesit",
-    "title": "Nets vs. Knicks",
-    "slug": "nba-bkn-nyk-2026-12-27",
-    "outcome": "Nets",
-    "asset": "771286611054199474201530186033463002742641228069272157170474077977814499328",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5825e166bb9bf8752d474c1575984847c81e662de839503a36cd4f40b84d4f36",
-    "reason": "we already hold the other side (Knicks)"
-  },
-  {
     "id": "0x79d408f1e1192ba017f505dbe11483d21b0829cb8b6ad65b11e2303f75838444:713031341460870529857054456964132238529452169149938172838508823715927556097:BUY",
     "time": 1798412238607,
     "status": "SKIPPED",
@@ -13521,5 +13503,23 @@
     "pnl": null,
     "sourceTx": "0x9ed6c92f7d8b5b6095fcd54d4e60584222e0fd9de239fcad2d7da4a4361e88dc",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x1b4f52a8d02c01870adcdbdb6e5fdf0d7db1dd572eeda11f3275bc905fb9a3d8:856794869800091076639670852009226857159425329028481332856531282302452367361:BUY",
+    "time": 1798413251207,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Pacers vs. Nuggets: O/U 232.5",
+    "slug": "nba-ind-den-2026-12-27-total-232pt5",
+    "outcome": "Under",
+    "asset": "856794869800091076639670852009226857159425329028481332856531282302452367361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1b4f52a8d02c01870adcdbdb6e5fdf0d7db1dd572eeda11f3275bc905fb9a3d8",
+    "reason": "overlaps a bet we hold: Pacers vs. Nuggets: O/U 233.5 (Under)"
   }
 ]
