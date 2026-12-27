@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 21:20:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 21:21:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $131.47 | **-$33.53** | $0.06 | -$8.61 | $11.67 | 38 | 43 / 34 / 14 |
+| $130.56 | **-$34.44** | $0.06 | -$25.31 | $11.67 | 36 | 43 / 36 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Browns vs. Ravens | Browns | $19.81 | $23.34 | 0x84cfffc3 |
-| Spread: Panthers (-2.5) | Steelers | $16.31 | $0.39 | Multicoloured-Serf |
+| Browns vs. Ravens | Browns | $19.81 | $22.83 | 0x84cfffc3 |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.77 | HomeRunHazard |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.47 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.77 | HomeRunHazard |
@@ -27,11 +26,10 @@ _Updated Sun, 27 Dec 2026 21:20:31 GMT · paper money only · Polymarket US pric
 | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 | $0.10 | HomeRunHazard |
 | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.13 | $1.12 | HomeRunHazard |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $1.07 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $1.10 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $1.11 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.88 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.43 | HomeRunHazard |
-| Spread: Saints (-7.5) | Cardinals | $0.39 | $0.01 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.31 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.32 | HomeRunHazard |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.26 | Multicoloured-Serf |
@@ -53,6 +51,8 @@ _Updated Sun, 27 Dec 2026 21:20:31 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 21:20 | SETTLED | Spread: Saints (-7.5) | Cardinals | $0.00 | -$0.39 | market resolved: lost (Polymarket US) |
+| 12-27 21:20 | SETTLED | Spread: Panthers (-2.5) | Steelers | $0.00 | -$16.31 | market resolved: lost (Polymarket US) |
 | 12-27 21:19 | BUY | Thunder vs. Rockets | Thunder | $0.01 |  | trader paid 0.1900000648 · trader bet $0 vs usual $113 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.05 contracts avg 0.186 · fee $0.00 |
 | 12-27 21:18 | BUY | Thunder vs. Rockets | Thunder | $0.01 |  | trader paid 0.1900000306 · trader bet $0 vs usual $293 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.05 contracts avg 0.185 · fee $0.00 |
 | 12-27 21:12 | SETTLED | Spread: Buccaneers (-2.5) | Buccaneers | $0.05 | $0.02 | market resolved: won (Polymarket US) |
@@ -91,5 +91,3 @@ _Updated Sun, 27 Dec 2026 21:20:31 GMT · paper money only · Polymarket US pric
 | 12-27 05:52 | BUY | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 |  | trader paid 0.42 · trader bet $16 vs usual $53 (0.3x) · Polymarket US tsc-nfl-car-pit-2026-12-27-total-44pt5 · 3.37 contracts avg 0.43 · fee $0.02 |
 | 12-27 05:52 | SETTLED | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $35.01 | $18.75 | market resolved: won (Polymarket US) |
 | 12-27 04:56 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.03 |  | trader paid 0.5700001118 · trader bet $1 vs usual $157 (0.0x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.06 contracts avg 0.58 · fee $0.00 |
-| 12-27 04:55 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.50 |  | trader paid 0.5700000039 · trader bet $16 vs usual $157 (0.1x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.87 contracts avg 0.58 · fee $0.00 |
-| 12-27 04:52 | BUY | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $0.77 |  | trader paid 0.5700000077 · trader bet $25 vs usual $164 (0.2x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 1.31 contracts avg 0.58 · fee $0.01 |
