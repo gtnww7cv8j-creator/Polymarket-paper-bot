@@ -129,10 +129,10 @@
 "2026-12-27 21:07","Wizards vs. Cavaliers: O/U 230.5","Under","NBA","HomeRunHazard",1.13,1.96,1.12,-0.01,"Open"
 "2026-12-27 21:18","Thunder vs. Rockets","Thunder","NBA","0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",0.02,0.10,0.02,0.00,"Open"
 "2026-12-27 21:24","Trail Blazers vs. Pistons: O/U 215.5","Over","NBA","HomeRunHazard",0.02,0.03,0.02,0.00,"Open"
-"2026-12-27 21:25","49ers vs. Chiefs","49ers","NFL","surfandturf",0.04,0.07,0.04,-0.00,"Open"
+"2026-12-27 21:25","49ers vs. Chiefs","49ers","NFL","surfandturf",0.04,0.07,0.04,0.01,"Sold"
 
-"TOTAL (all bets)",,,,,1195.58,,1138.12,-57.47,
+"TOTAL (all bets)",,,,,1195.58,,1138.12,-57.46,
 "Fees paid (already in P&L)",,,,,,,11.67,,
-"Cash on hand",,,,,,,0.11,,
-"Account value",,,,,165.00,,107.53,-57.47,"P&L vs $165 start"
-"Updated 2026-12-27 21:41 UTC · paper money only"
+"Cash on hand",,,,,,,0.15,,
+"Account value",,,,,165.00,,107.54,-57.46,"P&L vs $165 start"
+"Updated 2026-12-27 21:42 UTC · paper money only"

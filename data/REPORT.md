@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 21:41:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 21:42:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $107.53 | **-$57.47** | $0.11 | -$41.29 | $11.67 | 35 | 44 / 38 / 14 |
+| $107.54 | **-$57.46** | $0.15 | -$41.28 | $11.67 | 34 | 44 / 38 / 15 |
 
 ## Open bets
 
@@ -41,7 +41,6 @@ _Updated Sun, 27 Dec 2026 21:41:04 GMT · paper money only · Polymarket US pric
 | Grizzlies vs. Lakers | Lakers | $0.08 | $0.08 | Multicoloured-Serf |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.11 | HomeRunHazard |
 | Spread: Rockets (-15.5) | Thunder | $0.04 | $0.04 | HomeRunHazard |
-| 49ers vs. Chiefs | 49ers | $0.04 | $0.04 | surfandturf |
 | Will Manchester United FC win on 2026-12-27? | No | $0.03 | $0.03 | 0x4bff30af |
 | Thunder vs. Rockets | Thunder | $0.02 | $0.02 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.02 | $0.02 | HomeRunHazard |
@@ -50,6 +49,7 @@ _Updated Sun, 27 Dec 2026 21:41:04 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 21:41 | SELL | 49ers vs. Chiefs | 49ers | $0.04 | $0.01 | sold 100% (mirrors trader) · Polymarket US 0.07 contracts avg 0.61 · fee $0.00 |
 | 12-27 21:26 | SETTLED | Panthers vs. Steelers: O/U 44.5 | Over | $0.00 | -$1.47 | market resolved: lost (Polymarket US) |
 | 12-27 21:25 | BUY | 49ers vs. Chiefs | 49ers | $0.04 |  | trader paid 0.51 · trader bet $3 vs usual $321 (0.0x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 0.07 contracts avg 0.508 · fee $0.00 |
 | 12-27 21:24 | BUY | Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.02 |  | trader paid 0.5699998445 · trader bet $0 vs usual $26 (0.0x) · Polymarket US tsc-nba-por-det-2026-12-27-215pt5 · 0.03 contracts avg 0.58 · fee $0.00 |
@@ -89,4 +89,3 @@ _Updated Sun, 27 Dec 2026 21:41:04 GMT · paper money only · Polymarket US pric
 | 12-27 06:16 | SETTLED | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $0.00 | -$4.24 | market resolved: lost (Polymarket US) |
 | 12-27 06:05 | BUY | Spread: Cavaliers (-14.5) | Wizards | $11.85 |  | trader paid 0.6 · trader bet $116 vs usual $49 (2.4x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 19.26 contracts avg 0.61 · fee $0.10 |
 | 12-27 06:02 | BUY | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 |  | trader paid 0.540000009 · trader bet $19 vs usual $53 (0.4x) · Polymarket US tsc-nba-atl-sa-2026-12-27-217pt5 · 3.27 contracts avg 0.55 · fee $0.02 |
-| 12-27 06:00 | SETTLED | Grizzlies vs. Clippers: O/U 220.5 | Under | $0.00 | -$10.20 | market resolved: lost (Polymarket US) |
