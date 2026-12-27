@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 19:46:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 19:47:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $127.35 | **-$37.65** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
+| $127.21 | **-$37.79** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Browns vs. Ravens | Browns | $19.65 | $15.75 | 0x84cfffc3 |
-| Spread: Panthers (-2.5) | Steelers | $16.31 | $6.01 | Multicoloured-Serf |
+| Browns vs. Ravens | Browns | $19.65 | $15.61 | 0x84cfffc3 |
+| Spread: Panthers (-2.5) | Steelers | $16.31 | $5.86 | Multicoloured-Serf |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.14 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.31 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.47 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.77 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.40 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $2.45 | HomeRunHazard |
@@ -43,7 +43,7 @@ _Updated Sun, 27 Dec 2026 19:46:00 GMT · paper money only · Polymarket US pric
 | Bucks vs. Magic: O/U 220.5 | Under | $0.10 | $0.09 | HomeRunHazard |
 | Chargers vs. Dolphins: O/U 42.5 | Under | $0.08 | $0.07 | Multicoloured-Serf |
 | Grizzlies vs. Lakers | Lakers | $0.08 | $0.08 | Multicoloured-Serf |
-| Spread: Ravens (-4.5) | Browns | $0.06 | $0.05 | HomeRunHazard |
+| Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
 | Spread: Rockets (-15.5) | Thunder | $0.04 | $0.03 | HomeRunHazard |
 | Will Manchester United FC win on 2026-12-27? | No | $0.03 | $0.03 | Sassy-Bucket |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.05 | HomeRunHazard |
