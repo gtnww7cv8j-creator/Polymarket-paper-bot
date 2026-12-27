@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 04:49:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 04:50:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.44 | **-$13.56** | $1.65 | -$17.73 | $11.24 | 25 | 39 / 31 / 14 |
+| $151.46 | **-$13.54** | $1.65 | -$17.73 | $11.24 | 25 | 39 / 31 / 14 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Sun, 27 Dec 2026 04:49:27 GMT · paper money only · Polymarket US pric
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.74 | HomeRunHazard |
 | Vancouver Canucks vs. Calgary Flames | Calgary Flames | $14.79 | $18.68 | Multicoloured-Serf |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.14 | HomeRunHazard |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.71 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $18.73 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $8.00 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.49 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $5.23 | HomeRunHazard |

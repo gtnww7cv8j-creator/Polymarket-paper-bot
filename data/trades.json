@@ -6610,24 +6610,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x56ed5121acd98507a30686ef01015cf63a156c0f321c9a0741e9e8a92a68549c:577943135409160169186448187153834438848482357316801424129777755551019565057:BUY",
-    "time": 1798343090932,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Commanders vs. Vikings",
-    "slug": "nfl-was-min-2026-12-27",
-    "outcome": "Vikings",
-    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565057",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x56ed5121acd98507a30686ef01015cf63a156c0f321c9a0741e9e8a92a68549c",
-    "reason": "we already hold the other side (Commanders)"
-  },
-  {
     "id": "0xf7aa4b9cab70db0431c4444fc055aeda9ccbe4b2597dd061fe70455df7cd5ce7:577943135409160169186448187153834438848482357316801424129777755551019565057:BUY",
     "time": 1798343151778,
     "status": "SKIPPED",
@@ -12359,5 +12341,23 @@
     "pnl": null,
     "sourceTx": "0xe6ef9d247cc7d9bb72ca1b916d0cfee84e5fcc34efef5da35ffa2fe8a406f804",
     "reason": "not enough cash ($1.65) for $10.75"
+  },
+  {
+    "id": "0x8971a15c5cca37ea0a29b04e10907921529d1b393f7af01960db89a6a1da8f1a:481081195124949298325156169385340952914519339979709558931246064896063832065:BUY",
+    "time": 1798347022076,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Wizards vs. Cavaliers",
+    "slug": "nba-was-cle-2026-12-27",
+    "outcome": "Cavaliers",
+    "asset": "481081195124949298325156169385340952914519339979709558931246064896063832065",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8971a15c5cca37ea0a29b04e10907921529d1b393f7af01960db89a6a1da8f1a",
+    "reason": "not enough cash ($1.65) for $2.34"
   }
 ]
