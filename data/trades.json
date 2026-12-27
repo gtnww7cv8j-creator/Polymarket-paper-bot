@@ -8106,24 +8106,6 @@
     "reason": "trader paid 0.56 · trader bet $152 vs usual $308 (0.5x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 4.25 contracts avg 0.576 · fee $0.02"
   },
   {
-    "id": "0x2baf1cd565fc0c92f55454c43256243b462a00950beb2e68f1578d574b5dd530:650354491457176122057259463652000410385245129293693697924480098651644887040:BUY",
-    "time": 1798412522651,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Hawks vs. Spurs",
-    "slug": "nba-atl-sas-2026-12-27",
-    "outcome": "Hawks",
-    "asset": "650354491457176122057259463652000410385245129293693697924480098651644887040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2baf1cd565fc0c92f55454c43256243b462a00950beb2e68f1578d574b5dd530",
-    "reason": "not enough cash ($0.01) for $10.77"
-  },
-  {
     "id": "0x7e32685961dfeb398a52aba0b98f39d6fe21eb18ce9f44ea166c4e7705f3471b:471834406234177174919837503741163195014490544724867521552801353317039996929:BUY",
     "time": 1798412522659,
     "status": "SKIPPED",
@@ -13632,5 +13614,23 @@
     "pnl": null,
     "sourceTx": "0xb4794ff0acab64ceafcafa652b2fe24a80cd07ac58d60761d2fd396b41184af6",
     "reason": "not enough cash ($0.07) for $9.93"
+  },
+  {
+    "id": "0x4280a17320a8871ec4bfc9f8c99e3b79f109e682e28557ce0abf40e3aac69686:771286611054199474201530186033463002742641228069272157170474077977814499329:BUY",
+    "time": 1798415061281,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+    "traderName": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+    "title": "Nets vs. Knicks",
+    "slug": "nba-bkn-nyk-2026-12-27",
+    "outcome": "Knicks",
+    "asset": "771286611054199474201530186033463002742641228069272157170474077977814499329",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4280a17320a8871ec4bfc9f8c99e3b79f109e682e28557ce0abf40e3aac69686",
+    "reason": "not enough cash ($0.07) for $9.91"
   }
 ]
