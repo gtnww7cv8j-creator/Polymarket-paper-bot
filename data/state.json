@@ -5208,7 +5208,7 @@
       "cost": 0.6477,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798239826201,
-      "lastPrice": 0.86,
+      "lastPrice": 0.865,
       "game": "nfl-sf-kc-2026-12-27",
       "crypto": false,
       "question": "nfl-sf-kc-2026-12-27:totals",
@@ -5811,6 +5811,6 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798411117775,
+  "updatedAt": 1798411159698,
   "startedAt": 1798025360029
 }
