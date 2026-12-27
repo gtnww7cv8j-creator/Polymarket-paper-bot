@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 17:33:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 17:34:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.71 | **-$12.29** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
+| $152.87 | **-$12.13** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sun, 27 Dec 2026 17:33:32 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $20.50 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $14.74 | Multicoloured-Serf |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.23 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.31 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.47 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.03 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.38 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.33 | HomeRunHazard |
@@ -21,11 +21,11 @@ _Updated Sun, 27 Dec 2026 17:33:32 GMT · paper money only · Polymarket US pric
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $7.15 | HomeRunHazard |
 | Browns vs. Ravens: O/U 42.5 | Over | $4.04 | $3.96 | HomeRunHazard |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.73 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $2.48 | $2.42 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $2.48 | $2.43 | HomeRunHazard |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.88 | HomeRunHazard |
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.59 | HomeRunHazard |
 | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 | $1.43 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.00 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.99 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.08 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.89 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
