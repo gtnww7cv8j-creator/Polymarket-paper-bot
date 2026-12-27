@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:43:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:44:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $142.15 | **-$22.85** | $5.63 | -$53.30 | $10.50 | 24 | 35 / 29 / 13 |
+| $143.05 | **-$21.95** | $6.51 | -$53.13 | $10.50 | 22 | 36 / 30 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $61.64 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $61.97 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $14.91 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $15.52 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.46 | HomeRunHazard |
@@ -27,10 +27,8 @@ _Updated Sun, 27 Dec 2026 03:43:36 GMT · paper money only · Polymarket US pric
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.32 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.87 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.34 | $0.34 | Multicoloured-Serf |
-| Spread: Pistons (-3.5) | Bulls | $0.27 | $0.05 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
 | Suns vs. Mavericks: O/U 223.5 | Over | $0.06 | $0.12 | HomeRunHazard |
 | Spread: Buccaneers (-2.5) | Buccaneers | $0.03 | $0.03 | HomeRunHazard |
@@ -39,6 +37,8 @@ _Updated Sun, 27 Dec 2026 03:43:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:44 | SETTLED | Spread: Pistons (-3.5) | Bulls | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
+| 12-27 03:44 | SETTLED | Pistons vs. Bulls: O/U 225.5 | Under | $0.88 | $0.44 | market resolved: won (Polymarket US) |
 | 12-27 03:40 | SETTLED | Suns vs. Mavericks | Mavericks | $5.62 | $2.30 | market resolved: won (Polymarket US) |
 | 12-27 03:26 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.09 |  | trader paid 0.78 · trader bet $5 vs usual $300 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.11 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:24 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.04 |  | trader paid 0.7800000069 · trader bet $7 vs usual $800 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.05 contracts avg 0.785 · fee $0.00 |
@@ -77,5 +77,3 @@ _Updated Sun, 27 Dec 2026 03:43:36 GMT · paper money only · Polymarket US pric
 | 12-27 02:11 | BUY | Spread: Panthers (-2.5) | Steelers | $0.12 |  | trader paid 0.46 · trader bet $6 vs usual $249 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.25 contracts avg 0.465 · fee $0.00 |
 | 12-27 02:02 | BUY | Spread: Knicks (-11.5) | Knicks | $0.46 |  | trader paid 0.48 · trader bet $2 vs usual $19 (0.1x) · Polymarket US asc-nba-bkn-ny-2026-12-27-pos-11pt5 · 0.93 contracts avg 0.49 · fee $0.00 |
 | 12-27 02:01 | SETTLED | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $1.78 | $0.79 | market resolved: won (Polymarket US) |
-| 12-27 01:58 | SETTLED | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
-| 12-27 01:56 | BUY | Spread: Panthers (-2.5) | Steelers | $0.07 |  | trader paid 0.4600001543 · trader bet $1 vs usual $64 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.15 contracts avg 0.465 · fee $0.00 |
