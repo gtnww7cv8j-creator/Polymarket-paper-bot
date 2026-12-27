@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:20:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:21:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $95.79 | **-$69.21** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
+| $96.92 | **-$68.08** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $19.50 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $20.64 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $13.43 | HomeRunHazard |
@@ -20,7 +20,7 @@ _Updated Sun, 27 Dec 2026 02:20:18 GMT · paper money only · Polymarket US pric
 | Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.62 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.59 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.45 | $0.41 | Multicoloured-Serf |
