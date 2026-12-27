@@ -5352,7 +5352,7 @@
       "cost": 2.4794,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.8087,
+      "lastPrice": 0.8057,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5514,7 +5514,7 @@
       "cost": 1.6821,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343695759,
-      "lastPrice": 0.5256,
+      "lastPrice": 0.5236,
       "game": "nba-min-gsw-2026-12-27",
       "crypto": false,
       "question": "nba-min-gsw-2026-12-27:moneyline",
@@ -5649,6 +5649,6 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798351740792,
+  "updatedAt": 1798351849780,
   "startedAt": 1798025360029
 }
