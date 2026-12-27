@@ -5278,7 +5278,7 @@
       "cost": 0.7464,
       "copiedFrom": "0x84cfffc3f16dcc353094de30d4a45226eccd2f63",
       "openedAt": 1798256765755,
-      "lastPrice": 0.955,
+      "lastPrice": 0.995,
       "game": "nfl-cin-ind-2026-12-27",
       "crypto": false,
       "question": "nfl-cin-ind-2026-12-27:totals",
@@ -5350,7 +5350,7 @@
       "cost": 5.7696,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798268011670,
-      "lastPrice": 0.43,
+      "lastPrice": 0.4,
       "game": "nhl-pit-car-2026-12-26",
       "crypto": false,
       "question": "nhl-pit-car-2026-12-26:totals",
@@ -5386,7 +5386,7 @@
       "cost": 0.0092,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798307318848,
-      "lastPrice": 0.58,
+      "lastPrice": 0.59,
       "game": "nba-ind-uta-2026-12-26",
       "crypto": false,
       "question": "nba-ind-uta-2026-12-26:totals",
@@ -5629,6 +5629,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798330724757,
+  "updatedAt": 1798330779665,
   "startedAt": 1798025360029
 }
