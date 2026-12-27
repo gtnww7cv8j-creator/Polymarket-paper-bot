@@ -5766,24 +5766,6 @@
     "reason": "trader paid 0.6 · trader bet $3 vs usual $34 (0.1x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.72 contracts avg 0.61 · fee $0.00"
   },
   {
-    "id": "0x21e69a33f59b57af9718f43720cb7a9942b9b38f3a9a1dc92f1784e1da2074d4:577472330798396144936948264057005713205972459649093481100710435174387548160:BUY",
-    "time": 1798332468162,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Vikings (-6.5)",
-    "slug": "nfl-was-min-2026-12-27-spread-home-6pt5",
-    "outcome": "Vikings",
-    "asset": "577472330798396144936948264057005713205972459649093481100710435174387548160",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x21e69a33f59b57af9718f43720cb7a9942b9b38f3a9a1dc92f1784e1da2074d4",
-    "reason": "we already hold the other side (Commanders)"
-  },
-  {
     "id": "0x8e996e3f5cb052855eb83a2ef8f45f6bb5b45eba85a45c961992de432009952a:577472330798396144936948264057005713205972459649093481100710435174387548160:BUY",
     "time": 1798332468167,
     "status": "SKIPPED",
@@ -11404,5 +11386,23 @@
     "pnl": null,
     "sourceTx": "0xec19efbe2a19f3805a1b305c41be52af8037e23fa1cc57af4e5bcfe6318e208f",
     "reason": "not enough cash ($1.01) for $10.13"
+  },
+  {
+    "id": "0xda6fdcb1dfec8e2a139163c9c6d73d581d8d95b88943f7685d94a086615c5b30:810865055995361853983054207588254752094281041032016629878245540559851618305:BUY",
+    "time": 1798337911753,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Perplexity's valuation hit (HIGH) $30B by June 30, 2027?",
+    "slug": "will-perplexitys-valuation-hit-high-30b-by-june-30-2027",
+    "outcome": "No",
+    "asset": "810865055995361853983054207588254752094281041032016629878245540559851618305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xda6fdcb1dfec8e2a139163c9c6d73d581d8d95b88943f7685d94a086615c5b30",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
