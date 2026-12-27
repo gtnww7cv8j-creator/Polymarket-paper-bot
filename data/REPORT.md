@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 06:18:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 06:19:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.71 | **-$12.29** | $4.16 | -$9.36 | $11.65 | 26 | 41 / 34 / 14 |
+| $152.56 | **-$12.44** | $4.16 | -$9.36 | $11.65 | 26 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Sun, 27 Dec 2026 06:18:25 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.85 | 0x84cfffc3 |
 | Spread: Panthers (-2.5) | Steelers | $16.31 | $15.78 | Multicoloured-Serf |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $15.87 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.78 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $15.14 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.64 | HomeRunHazard |
 | Buccaneers vs. Falcons | Falcons | $14.56 | $14.33 | HomeRunHazard |
@@ -28,7 +28,7 @@ _Updated Sun, 27 Dec 2026 06:18:25 GMT · paper money only · Polymarket US pric
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.99 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.94 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.88 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $0.81 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $0.82 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
