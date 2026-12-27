@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 18:57:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 18:58:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $141.56 | **-$23.44** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
+| $141.55 | **-$23.45** | $0.01 | -$9.36 | $11.66 | 37 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -26,12 +26,12 @@ _Updated Sun, 27 Dec 2026 18:57:44 GMT · paper money only · Polymarket US pric
 | Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.57 | HomeRunHazard |
 | Panthers vs. Steelers: O/U 44.5 | Over | $1.47 | $0.56 | HomeRunHazard |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $1.04 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $1.08 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $1.09 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.87 | HomeRunHazard |
-| Spread: Jets (-2.5) | Jets | $0.86 | $1.07 | HomeRunHazard |
+| Spread: Jets (-2.5) | Jets | $0.86 | $1.06 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.43 | HomeRunHazard |
-| Spread: Saints (-7.5) | Cardinals | $0.39 | $0.21 | HomeRunHazard |
+| Spread: Saints (-7.5) | Cardinals | $0.39 | $0.20 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.32 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.32 | HomeRunHazard |
 | Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.22 | HomeRunHazard |
