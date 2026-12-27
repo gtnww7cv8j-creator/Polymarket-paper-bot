@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:21:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:22:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $96.92 | **-$68.08** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
+| $96.92 | **-$68.08** | $1.01 | -$71.77 | $10.13 | 23 | 29 / 29 / 12 |
 
 ## Open bets
 
@@ -38,6 +38,7 @@ _Updated Sun, 27 Dec 2026 02:21:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 02:22 | SETTLED | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $10.98 | $5.21 | market resolved: won (Polymarket US) |
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.05 |  | trader paid 0.16 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.3 contracts avg 0.163 · fee $0.00 |
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.03 |  | trader paid 0.16 · trader bet $0 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.18 contracts avg 0.163 · fee $0.00 |
@@ -77,4 +78,3 @@ _Updated Sun, 27 Dec 2026 02:21:20 GMT · paper money only · Polymarket US pric
 | 12-26 23:07 | BUY | Spread: Pistons (-3.5) | Bulls | $0.06 |  | trader paid 0.44 · trader bet $2 vs usual $192 (0.0x) · Polymarket US asc-nba-det-chi-2026-12-26-neg-3pt5 · 0.13 contracts avg 0.45 · fee $0.00 |
 | 12-26 23:01 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.07 |  | trader paid 0.4900001785 · trader bet $1 vs usual $73 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.14 contracts avg 0.5 · fee $0.00 |
 | 12-26 22:59 | BUY | Pelicans vs. Nets | Pelicans | $0.08 |  | trader paid 0.4300000114 · trader bet $1 vs usual $49 (0.0x) · Polymarket US aec-nba-no-bkn-2026-12-26-v2 · 0.18 contracts avg 0.434 · fee $0.00 |
-| 12-26 22:53 | BUY | Spread: Magic (-1.5) | Magic | $9.11 |  | trader paid 0.59 · trader bet $63 vs usual $34 (1.8x) · Polymarket US asc-nba-tor-orl-2026-12-26-pos-1pt5 · 15.3 contracts avg 0.59 · fee $0.08 |
