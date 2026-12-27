@@ -59,7 +59,7 @@
 "2026-12-26 03:42","Bengals vs. Colts","Bengals","NFL","mooseborzoi",5.19,6.55,6.00,0.81,"Sold"
 "2026-12-26 03:46","Bengals vs. Colts: O/U 52.5","Over","NFL","mooseborzoi",0.75,1.43,1.43,0.68,"Won"
 "2026-12-26 03:48","Virginia vs. Northwestern: O/U 42.5","Over","College Football","mooseborzoi",5.16,9.64,0.00,-5.16,"Lost"
-"2026-12-26 03:50","Browns vs. Ravens","Browns","NFL","mooseborzoi",19.65,49.63,19.80,0.16,"Open"
+"2026-12-26 03:50","Browns vs. Ravens","Browns","NFL","mooseborzoi",19.65,49.63,19.55,-0.09,"Open"
 "2026-12-26 04:32","Spread: Vikings (-6.5)","Commanders","NFL","HomeRunHazard",30.06,63.93,28.44,-1.62,"Open"
 "2026-12-26 04:33","Spread: James Madison (-6.5)","James Madison","College Football","mooseborzoi",5.73,10.90,10.90,5.17,"Won"
 "2026-12-26 06:19","Spread: Northwestern (-2.5)","Virginia","College Football","HomeRunHazard",13.09,27.27,0.00,-13.09,"Lost"
@@ -88,8 +88,8 @@
 "2026-12-26 23:36","New Jersey Devils vs. Buffalo Sabres","Buffalo Sabres","NHL","Multicoloured-Serf",0.03,0.07,0.05,0.02,"Open"
 "2026-12-26 23:51","Spread: New York Islanders (-1.5)","Boston Bruins","NHL","HomeRunHazard",0.10,0.13,0.11,0.01,"Open"
 
-"TOTAL (all bets)",,,,,1023.73,,950.44,-73.29,
+"TOTAL (all bets)",,,,,1023.73,,950.19,-73.54,
 "Fees paid (already in P&L)",,,,,,,10.12,,
 "Cash on hand",,,,,,,1.00,,
-"Account value",,,,,165.00,,91.71,-73.29,"P&L vs $165 start"
-"Updated 2026-12-27 00:49 UTC · paper money only"
+"Account value",,,,,165.00,,91.46,-73.54,"P&L vs $165 start"
+"Updated 2026-12-27 00:50 UTC · paper money only"
