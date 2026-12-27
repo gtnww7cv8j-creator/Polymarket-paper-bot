@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:54:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:55:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $144.12 | **-$20.88** | $2.45 | -$53.57 | $10.52 | 22 | 37 / 31 / 13 |
+| $144.11 | **-$20.89** | $0.92 | -$53.57 | $10.53 | 23 | 37 / 31 / 13 |
 
 ## Open bets
 
@@ -18,6 +18,7 @@ _Updated Sun, 27 Dec 2026 03:54:55 GMT · paper money only · Polymarket US pric
 | Commanders vs. Vikings | Commanders | $4.35 | $4.84 | Multicoloured-Serf |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $5.90 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.44 | HomeRunHazard |
+| Timberwolves vs. Warriors | Timberwolves | $1.53 | $1.52 | HomeRunHazard |
 | Spread: Panthers (-2.5) | Steelers | $1.03 | $1.00 | Multicoloured-Serf |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.97 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $1.00 | $0.96 | HomeRunHazard |
@@ -37,6 +38,7 @@ _Updated Sun, 27 Dec 2026 03:54:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:54 | BUY | Timberwolves vs. Warriors | Timberwolves | $1.53 |  | trader paid 0.53 · trader bet $50 vs usual $165 (0.3x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 2.83 contracts avg 0.536 · fee $0.01 |
 | 12-27 03:54 | BUY | Cardinals vs. Saints | Saints | $0.15 |  | trader paid 0.7200000348 · trader bet $5 vs usual $165 (0.0x) · Polymarket US aec-nfl-ari-no-2026-12-27-v2 · 0.2 contracts avg 0.735 · fee $0.00 |
 | 12-27 03:51 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
 | 12-27 03:51 | BUY | Commanders vs. Vikings | Commanders | $0.80 |  | trader paid 0.78 · trader bet $22 vs usual $138 (0.2x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 1.05 contracts avg 0.766 · fee $0.00 |
@@ -76,4 +78,3 @@ _Updated Sun, 27 Dec 2026 03:54:55 GMT · paper money only · Polymarket US pric
 | 12-27 02:24 | BUY | Spread: Panthers (-2.5) | Steelers | $0.00 |  | Polymarket US /markets/asc-nfl-car-pit-2026-12-27-neg-2pt5/book -> rate limited |
 | 12-27 02:24 | BUY | Spread: Saints (-7.5) | Cardinals | $0.39 |  | trader paid 0.5200000698 · trader bet $1 vs usual $15 (0.1x) · Polymarket US asc-nfl-ari-no-2026-12-27-pos-7pt5 · 0.73 contracts avg 0.53 · fee $0.00 |
 | 12-27 02:24 | BUY | Nets vs. Knicks | Knicks | $2.48 |  | trader paid 0.8 · trader bet $8 vs usual $15 (0.5x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 3.03 contracts avg 0.815 · fee $0.01 |
-| 12-27 02:22 | SETTLED | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $10.98 | $5.21 | market resolved: won (Polymarket US) |
