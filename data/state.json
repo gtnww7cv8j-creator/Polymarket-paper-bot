@@ -5332,7 +5332,7 @@
       "cost": 5.7696,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798268011670,
-      "lastPrice": 0.5246,
+      "lastPrice": 0.5245,
       "game": "nhl-pit-car-2026-12-26",
       "crypto": false,
       "question": "nhl-pit-car-2026-12-26:totals",
@@ -5386,7 +5386,7 @@
       "cost": 0.989,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798325498496,
-      "lastPrice": 0.4944,
+      "lastPrice": 0.5,
       "game": "nhl-tb-fla-2026-12-26",
       "crypto": false,
       "question": "nhl-tb-fla-2026-12-26:totals",
@@ -5404,7 +5404,7 @@
       "cost": 9.107,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798325614109,
-      "lastPrice": 0.4748,
+      "lastPrice": 0.4448,
       "game": "nba-tor-orl-2026-12-26",
       "crypto": false,
       "question": "nba-tor-orl-2026-12-26:spreads",
@@ -5422,7 +5422,7 @@
       "cost": 0.2749,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798325961127,
-      "lastPrice": 0.247,
+      "lastPrice": 0.3279,
       "game": "nba-nop-bkn-2026-12-26",
       "crypto": false,
       "question": "nba-nop-bkn-2026-12-26:moneyline",
@@ -5611,6 +5611,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798333101650,
+  "updatedAt": 1798333186253,
   "startedAt": 1798025360029
 }
