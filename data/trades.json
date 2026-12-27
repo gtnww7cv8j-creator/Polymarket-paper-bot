@@ -5713,24 +5713,6 @@
     "reason": "trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00"
   },
   {
-    "id": "0x1692f2026b5d60011347391064e29b886d4e04bf936e53f08d36790af05b7e33:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
-    "time": 1798331733953,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x77444925063c23d37c6c762f90db0d9b96c41f33",
-    "traderName": "0x2914677f00B175C95c03Cd18478f1c7170187A41-1779887596110",
-    "title": "Bitcoin Up or Down - December 26, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1798331700",
-    "outcome": "Down",
-    "asset": "535280609921262729016854362110138134443315354228069803813764783551589384193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1692f2026b5d60011347391064e29b886d4e04bf936e53f08d36790af05b7e33",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4ee2aba39991666fed67b4785b0b29cbac2f331124ecee70bdf7819a62ce9e98:570618871801702004223569134979765588236101120635279459951398380864396066816:BUY",
     "time": 1798331819293,
     "status": "SKIPPED",
@@ -11221,5 +11203,23 @@
     "pnl": null,
     "sourceTx": "0x1eb6bcced9531935f8ab4e728b71dd61bacf84c379bd1ce994a87d4baaba9648",
     "reason": "not enough cash ($0.10) for $8.03"
+  },
+  {
+    "id": "0xbb8ea276079dcd47779f8b3d48c3aced0d8152ba3ff12a1a3ea2bc90078a0728:718728918505803208923068499017009018246771797588976744347342847289828835328:BUY",
+    "time": 1798334704845,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will any AI model score 75% or higher on the Vals Index by March 31, 2027?",
+    "slug": "will-any-ai-model-score-75-or-higher-on-the-vals-index-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "718728918505803208923068499017009018246771797588976744347342847289828835328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbb8ea276079dcd47779f8b3d48c3aced0d8152ba3ff12a1a3ea2bc90078a0728",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
