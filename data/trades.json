@@ -5823,24 +5823,6 @@
     "reason": "trader paid 0.4200001353 · trader bet $1 vs usual $77 (0.0x) · Polymarket US tsc-nba-pho-dal-2026-12-26-223pt5 · 0.13 contracts avg 0.43 · fee $0.00"
   },
   {
-    "id": "0xa9d1b8f3d5235e5170514ecc9305642945efd4e68e60fef7bd6c1e26f6767010:678188617497621614551861919698802253236611096899615299423400075262586519553:BUY",
-    "time": 1798335114998,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Spread: Panthers (-2.5)",
-    "slug": "nfl-car-pit-2026-12-27-spread-away-2pt5",
-    "outcome": "Steelers",
-    "asset": "678188617497621614551861919698802253236611096899615299423400075262586519553",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa9d1b8f3d5235e5170514ecc9305642945efd4e68e60fef7bd6c1e26f6767010",
-    "reason": "not enough cash ($0.10) for $5"
-  },
-  {
     "id": "0xbfef6b5c12d2e0b55e8c3a1b14516253ee828ce11a0e6a255fd6661d7319b99b:468790483248558208316241134106442331731737141084964316989993559276602261504:BUY",
     "time": 1798335256798,
     "status": "SKIPPED",
@@ -11790,5 +11772,23 @@
     "pnl": null,
     "sourceTx": "0x3c02c0697d507eb8de8d057e41165e671d9df4010d55daf573342dfaa07b15aa",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf623d635519efca32363e8e3a73722b30396aef1f2d408c17c2e11b72e3c7776:577943135409160169186448187153834438848482357316801424129777755551019565057:BUY",
+    "time": 1798339569850,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Commanders vs. Vikings",
+    "slug": "nfl-was-min-2026-12-27",
+    "outcome": "Vikings",
+    "asset": "577943135409160169186448187153834438848482357316801424129777755551019565057",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf623d635519efca32363e8e3a73722b30396aef1f2d408c17c2e11b72e3c7776",
+    "reason": "we already hold the other side (Commanders)"
   }
 ]
