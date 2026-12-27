@@ -7501,24 +7501,6 @@
     "reason": "trader paid 0.440000224 · trader bet $1 vs usual $21 (0.0x) · Polymarket US tsc-nba-bkn-ny-2026-12-27-210pt5 · 0.43 contracts avg 0.44 · fee $0.00"
   },
   {
-    "id": "0x089818d8ccaea8a62f41c10bdf8073890ed131f7ad1a8188916dbcfe75b83739:556150180503384401560800865674751539824471460561373995192991282494288429057:BUY",
-    "time": 1798374881661,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-    "traderName": "HomeRunHazard",
-    "title": "Spread: Lakers (-2.5)",
-    "slug": "nba-mem-lal-2026-12-27-spread-home-2pt5",
-    "outcome": "Grizzlies",
-    "asset": "556150180503384401560800865674751539824471460561373995192991282494288429057",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x089818d8ccaea8a62f41c10bdf8073890ed131f7ad1a8188916dbcfe75b83739",
-    "reason": "not enough cash ($0.12) for $15.19"
-  },
-  {
     "id": "0x003dc8e9584e9ba290df54975f33bea77dd6126faf70870ceb289ad0c88a1544:481081195124949298325156169385340952914519339979709558931246064896063832065:BUY",
     "time": 1798374881667,
     "status": "SKIPPED",
@@ -12937,5 +12919,23 @@
     "pnl": null,
     "sourceTx": "0x2f5b325c3df75d42615e87cc57fd517fde194a0b69fbcbc5767e90b7d1ad47f1",
     "reason": "not enough cash ($0.04) for $9.31"
+  },
+  {
+    "id": "0xf6172babf2a2d0f767a85db0e1ae813732fa03a5ff25c1fec317813037da7e69:469111289232306041533168327822028564022999187205943337815153418119199850497:BUY",
+    "time": 1798377920455,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "Sassy-Bucket",
+    "title": "Pistons vs. Thunder",
+    "slug": "nba-det-okc-2026-12-22",
+    "outcome": "Thunder",
+    "asset": "469111289232306041533168327822028564022999187205943337815153418119199850497",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf6172babf2a2d0f767a85db0e1ae813732fa03a5ff25c1fec317813037da7e69",
+    "reason": "trade too old to copy"
   }
 ]
