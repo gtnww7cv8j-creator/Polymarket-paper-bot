@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:36:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:37:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $139.98 | **-$25.02** | $0.01 | -$55.61 | $10.50 | 25 | 34 / 29 / 13 |
+| $140.20 | **-$24.80** | $0.01 | -$55.61 | $10.50 | 25 | 34 / 29 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $59.70 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $59.69 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.62 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.56 | $14.95 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.56 | $14.98 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $5.55 | HomeRunHazard |
@@ -28,7 +28,7 @@ _Updated Sun, 27 Dec 2026 03:36:23 GMT · paper money only · Polymarket US pric
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.32 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.68 | HomeRunHazard |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.87 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.05 | HomeRunHazard |
