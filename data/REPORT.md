@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:28:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:29:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $102.19 | **-$62.81** | $8.92 | -$66.56 | $10.14 | 24 | 29 / 29 / 12 |
+| $102.15 | **-$62.85** | $3.92 | -$66.56 | $10.19 | 25 | 29 / 29 / 12 |
 
 ## Open bets
 
@@ -14,13 +14,14 @@ _Updated Sun, 27 Dec 2026 02:28:32 GMT · paper money only · Polymarket US pric
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.47 | HomeRunHazard |
 | Spread: Magic (-1.5) | Magic | $9.11 | $15.15 | HomeRunHazard |
+| Spread: Jaguars (-3.5) | Jaguars | $5.00 | $4.95 | Multicoloured-Serf |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $8.91 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $2.75 | HomeRunHazard |
 | Nets vs. Knicks | Knicks | $2.48 | $2.47 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.62 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.59 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.45 | $0.35 | Multicoloured-Serf |
@@ -39,6 +40,7 @@ _Updated Sun, 27 Dec 2026 02:28:32 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 02:29 | BUY | Spread: Jaguars (-3.5) | Jaguars | $5.00 |  | trader paid 0.48 · trader bet $233 vs usual $233 (1.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 10.1 contracts avg 0.49 · fee $0.05 |
 | 12-27 02:24 | BUY | Spread: Panthers (-2.5) | Steelers | $0.20 |  | trader paid 0.46 · trader bet $3 vs usual $70 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.43 contracts avg 0.465 · fee $0.00 |
 | 12-27 02:24 | BUY | Spread: Panthers (-2.5) | Steelers | $0.00 |  | Polymarket US /markets/asc-nfl-car-pit-2026-12-27-neg-2pt5/book -> rate limited |
 | 12-27 02:24 | BUY | Spread: Saints (-7.5) | Cardinals | $0.39 |  | trader paid 0.5200000698 · trader bet $1 vs usual $15 (0.1x) · Polymarket US asc-nfl-ari-no-2026-12-27-pos-7pt5 · 0.73 contracts avg 0.53 · fee $0.00 |
@@ -78,4 +80,3 @@ _Updated Sun, 27 Dec 2026 02:28:32 GMT · paper money only · Polymarket US pric
 | 12-26 23:21 | BUY | Spread: UCF (-3.5) | UCF | $0.00 |  | Polymarket US /markets/asc-cfb-minnst-ucf-2026-12-26-pos-3pt5/book -> rate limited |
 | 12-26 23:20 | SELL | Bengals vs. Colts | Bengals | $6.00 | $0.81 | sold 100% (mirrors trader) · Polymarket US 6.55 contracts avg 0.918 · fee $0.01 |
 | 12-26 23:09 | BUY | Pelicans vs. Nets | Pelicans | $0.13 |  | trader paid 0.4300000114 · trader bet $2 vs usual $56 (0.0x) · Polymarket US aec-nba-no-bkn-2026-12-26-v2 · 0.3 contracts avg 0.432 · fee $0.00 |
-| 12-26 23:08 | BUY | Grizzlies vs. Clippers: O/U 221.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mem-lac-2026-12-26-221pt5/book -> rate limited |
