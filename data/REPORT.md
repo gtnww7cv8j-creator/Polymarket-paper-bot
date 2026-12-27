@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:51:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:52:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -36,6 +36,7 @@ _Updated Sun, 27 Dec 2026 03:51:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:51 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
 | 12-27 03:51 | BUY | Commanders vs. Vikings | Commanders | $0.80 |  | trader paid 0.78 · trader bet $22 vs usual $138 (0.2x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 1.05 contracts avg 0.766 · fee $0.00 |
 | 12-27 03:51 | BUY | Commanders vs. Vikings | Commanders | $3.21 |  | trader paid 0.78 · trader bet $89 vs usual $138 (0.6x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 4.16 contracts avg 0.766 · fee $0.02 |
 | 12-27 03:49 | BUY | Spread: Rockets (-15.5) | Thunder | $0.04 |  | trader paid 0.51 · trader bet $3 vs usual $393 (0.0x) · Polymarket US asc-nba-okc-hou-2026-12-27-pos-15pt5 · 0.07 contracts avg 0.52 · fee $0.00 |
@@ -75,4 +76,3 @@ _Updated Sun, 27 Dec 2026 03:51:49 GMT · paper money only · Polymarket US pric
 | 12-27 02:24 | BUY | Nets vs. Knicks | Knicks | $2.48 |  | trader paid 0.8 · trader bet $8 vs usual $15 (0.5x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 3.03 contracts avg 0.815 · fee $0.01 |
 | 12-27 02:22 | SETTLED | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $10.98 | $5.21 | market resolved: won (Polymarket US) |
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.05 |  | trader paid 0.16 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.3 contracts avg 0.163 · fee $0.00 |
-| 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
