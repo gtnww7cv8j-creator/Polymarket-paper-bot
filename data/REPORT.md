@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 22:03:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 22:04:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $107.31 | **-$57.69** | $0.01 | -$41.28 | $11.67 | 36 | 44 / 38 / 15 |
+| $107.33 | **-$57.67** | $0.01 | -$41.28 | $11.67 | 36 | 45 / 39 / 15 |
 
 ## Open bets
 
@@ -26,7 +26,7 @@ _Updated Sun, 27 Dec 2026 22:03:41 GMT · paper money only · Polymarket US pric
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $1.07 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.12 | HomeRunHazard |
 | Spread: Jazz (-3.5) | Kings | $0.91 | $0.86 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.87 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.89 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.43 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.31 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.32 | HomeRunHazard |
@@ -51,6 +51,8 @@ _Updated Sun, 27 Dec 2026 22:03:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 22:04 | SETTLED | Spread: Ravens (-4.5) | Browns | $0.11 | $0.05 | market resolved: won (Polymarket US) |
+| 12-27 22:04 | SETTLED | Browns vs. Ravens | Browns | $0.00 | -$19.81 | market resolved: lost (Polymarket US) |
 | 12-27 21:47 | BUY | Titans vs. Raiders | Titans | $0.05 |  | trader paid 0.2600000222 · trader bet $2 vs usual $220 (0.0x) · Polymarket US aec-nfl-ten-lv-2026-12-27-v2 · 0.19 contracts avg 0.26 · fee $0.00 |
 | 12-27 21:43 | BUY | Spread: Lakers (-2.5) | Lakers | $0.10 |  | trader paid 0.48 · trader bet $2 vs usual $87 (0.0x) · Polymarket US asc-nba-mem-lal-2026-12-27-pos-2pt5 · 0.2 contracts avg 0.49 · fee $0.00 |
 | 12-27 21:41 | SELL | 49ers vs. Chiefs | 49ers | $0.04 | $0.01 | sold 100% (mirrors trader) · Polymarket US 0.07 contracts avg 0.61 · fee $0.00 |
@@ -89,5 +91,3 @@ _Updated Sun, 27 Dec 2026 22:03:41 GMT · paper money only · Polymarket US pric
 | 12-27 06:54 | BUY | Browns vs. Ravens: O/U 42.5 | Over | $0.22 |  | trader paid 0.4900000224 · trader bet $5 vs usual $110 (0.0x) · Polymarket US tsc-nfl-cle-bal-2026-12-27-total-42pt5 · 0.44 contracts avg 0.5 · fee $0.00 |
 | 12-27 06:33 | BUY | Thunder vs. Rockets: O/U 218.5 | Over | $0.08 |  | trader paid 0.4900001321 · trader bet $1 vs usual $71 (0.0x) · Polymarket US tsc-nba-okc-hou-2026-12-27-218pt5 · 0.16 contracts avg 0.5 · fee $0.00 |
 | 12-27 06:18 | BUY | Browns vs. Ravens: O/U 42.5 | Over | $3.82 |  | trader paid 0.49 · trader bet $44 vs usual $58 (0.8x) · Polymarket US tsc-nfl-cle-bal-2026-12-27-total-42pt5 · 7.56 contracts avg 0.5 · fee $0.04 |
-| 12-27 06:18 | BUY | Hornets vs. Heat: O/U 219.5 | Under | $15.29 |  | trader paid 0.5 · trader bet $211 vs usual $58 (3.7x) · Polymarket US tsc-nba-cha-mia-2026-12-27-219pt5 · 29.68 contracts avg 0.51 · fee $0.15 |
-| 12-27 06:16 | SETTLED | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $0.00 | -$4.24 | market resolved: lost (Polymarket US) |
