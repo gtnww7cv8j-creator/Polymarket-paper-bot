@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:01:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:02:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.17 | **-$77.83** | $1.81 | -$71.77 | $10.13 | 22 | 28 / 29 / 12 |
+| $87.17 | **-$77.83** | $1.35 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
 
 ## Open bets
 
@@ -22,6 +22,7 @@ _Updated Sun, 27 Dec 2026 02:01:49 GMT · paper money only · Polymarket US pric
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.64 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.51 | HomeRunHazard |
+| Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.29 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.21 | HomeRunHazard |
 | Commanders vs. Vikings | Commanders | $0.22 | $0.17 | Multicoloured-Serf |
@@ -37,6 +38,7 @@ _Updated Sun, 27 Dec 2026 02:01:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 02:02 | BUY | Spread: Knicks (-11.5) | Knicks | $0.46 |  | trader paid 0.48 · trader bet $2 vs usual $19 (0.1x) · Polymarket US asc-nba-bkn-ny-2026-12-27-pos-11pt5 · 0.93 contracts avg 0.49 · fee $0.00 |
 | 12-27 02:01 | SETTLED | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $1.78 | $0.79 | market resolved: won (Polymarket US) |
 | 12-27 01:58 | SETTLED | Marshall vs. Central Michigan: O/U 46.5 | Under | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-27 01:56 | BUY | Spread: Panthers (-2.5) | Steelers | $0.07 |  | trader paid 0.4600001543 · trader bet $1 vs usual $64 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.15 contracts avg 0.465 · fee $0.00 |
@@ -76,4 +78,3 @@ _Updated Sun, 27 Dec 2026 02:01:49 GMT · paper money only · Polymarket US pric
 | 12-26 22:51 | BUY | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.33 |  | trader paid 0.54 · trader bet $6 vs usual $89 (0.1x) · Polymarket US tsc-nhl-tb-fla-2026-12-26-6pt5 · 0.6 contracts avg 0.55 · fee $0.00 |
 | 12-26 22:51 | BUY | Spread: Nets (-4.5) | Pelicans | $0.00 |  | Polymarket US /markets/asc-nba-no-bkn-2026-12-26-pos-4pt5/book -> rate limited |
 | 12-26 22:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.17 |  | trader paid 0.4900001785 · trader bet $1 vs usual $33 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.34 contracts avg 0.5 · fee $0.00 |
-| 12-26 22:50 | SETTLED | Spread: James Madison (-6.5) | James Madison | $10.90 | $5.17 | market resolved: won (Polymarket US) |
