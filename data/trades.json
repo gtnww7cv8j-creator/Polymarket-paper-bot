@@ -7482,24 +7482,6 @@
     "reason": "trader paid 0.5200000637 · trader bet $3 vs usual $157 (0.0x) · Polymarket US tsc-nfl-lac-mia-2026-12-27-total-42pt5 · 0.15 contracts avg 0.525 · fee $0.00"
   },
   {
-    "id": "0xfccf7eda3c2f9cd625966e11ebfa54c02cfa7b57c2bf22c011cfd8213065e991:1350831742604159887194516244105933867205454248819578559287461601560703795456:BUY",
-    "time": 1798370840884,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Radomir Saičić receive between 70% and 75% of the vote in the first round of the 2026 Serbian presidential election?",
-    "slug": "serbia-first-round-vote-share-radomir-saicic-70-75",
-    "outcome": "Yes",
-    "asset": "1350831742604159887194516244105933867205454248819578559287461601560703795456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfccf7eda3c2f9cd625966e11ebfa54c02cfa7b57c2bf22c011cfd8213065e991",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe2fdbffa43dc66e102ef9ba58c792abd59211b870c78773f6dc109923dedb40a:99137272721706337332782830689442736814833420989078362394107626662034662931649:BUY",
     "time": 1798370840909,
     "status": "SKIPPED",
@@ -12899,5 +12881,23 @@
     "pnl": null,
     "sourceTx": "0x4f20b9e6d8505ba9aeb25065278d52502a1576d5643a1f801cb7d2f03a686adc",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x4ea436ea1b819324eebd746ccf481a1f8211c156e6539dd4124db596d5ba352c:521417300746443735084359743527768072140320596016325273919068188373065662464:BUY",
+    "time": 1798374231261,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Zero Tenacity vs MODUS - Game 2 Winner",
+    "slug": "dota2-z10-modus-2026-12-27-game2",
+    "outcome": "Zero Tenacity",
+    "asset": "521417300746443735084359743527768072140320596016325273919068188373065662464",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4ea436ea1b819324eebd746ccf481a1f8211c156e6539dd4124db596d5ba352c",
+    "reason": "not enough cash ($0.12) for $7.92"
   }
 ]
