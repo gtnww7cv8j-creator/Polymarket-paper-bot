@@ -5352,7 +5352,7 @@
       "cost": 2.4794,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798338243678,
-      "lastPrice": 0.8117,
+      "lastPrice": 0.8107,
       "game": "nba-bkn-nyk-2026-12-27",
       "crypto": false,
       "question": "nba-bkn-nyk-2026-12-27:moneyline",
@@ -5811,6 +5811,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798364050101,
+  "updatedAt": 1798364186249,
   "startedAt": 1798025360029
 }
