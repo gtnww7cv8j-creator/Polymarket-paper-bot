@@ -1,16 +1,15 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 22:04:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 22:05:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $107.33 | **-$57.67** | $0.01 | -$41.28 | $11.67 | 36 | 45 / 39 / 15 |
+| $107.28 | **-$57.72** | $0.12 | -$61.05 | $11.67 | 34 | 45 / 39 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Browns vs. Ravens | Browns | $19.81 | $0.05 | 0x84cfffc3 |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.75 | HomeRunHazard |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.31 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $16.77 | HomeRunHazard |
@@ -40,7 +39,6 @@ _Updated Sun, 27 Dec 2026 22:04:42 GMT · paper money only · Polymarket US pric
 | Spread: Lakers (-2.5) | Lakers | $0.10 | $0.10 | HomeRunHazard |
 | Chargers vs. Dolphins: O/U 42.5 | Under | $0.08 | $0.07 | Multicoloured-Serf |
 | Grizzlies vs. Lakers | Lakers | $0.08 | $0.08 | Multicoloured-Serf |
-| Spread: Ravens (-4.5) | Browns | $0.06 | $0.11 | HomeRunHazard |
 | Titans vs. Raiders | Titans | $0.05 | $0.05 | Multicoloured-Serf |
 | Spread: Rockets (-15.5) | Thunder | $0.04 | $0.04 | HomeRunHazard |
 | Will Manchester United FC win on 2026-12-27? | No | $0.03 | $0.03 | 0x4bff30af |
