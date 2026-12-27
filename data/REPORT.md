@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:14:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:15:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $124.02 | **-$40.98** | $0.66 | -$55.67 | $10.50 | 26 | 32 / 29 / 14 |
+| $120.42 | **-$44.58** | $0.32 | -$55.67 | $10.50 | 27 | 32 / 29 / 13 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $46.08 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $42.55 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $15.09 | Multicoloured-Serf |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.49 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.42 | HomeRunHazard |
 | Grizzlies vs. Clippers: O/U 220.5 | Under | $10.20 | $9.87 | HomeRunHazard |
 | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $4.24 | $4.10 | HomeRunHazard |
 | Suns vs. Mavericks | Mavericks | $3.32 | $2.35 | HomeRunHazard |
@@ -30,6 +30,7 @@ _Updated Sun, 27 Dec 2026 03:14:49 GMT · paper money only · Polymarket US pric
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.46 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.52 | HomeRunHazard |
 | Spread: Saints (-7.5) | Cardinals | $0.39 | $0.38 | HomeRunHazard |
+| Commanders vs. Vikings | Commanders | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.16 | HomeRunHazard |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.13 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
@@ -41,6 +42,7 @@ _Updated Sun, 27 Dec 2026 03:14:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:15 | BUY | Commanders vs. Vikings | Commanders | $0.34 |  | trader paid 0.31 · trader bet $2 vs usual $23 (0.1x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 1.11 contracts avg 0.306 · fee $0.00 |
 | 12-27 03:06 | SELL | Commanders vs. Vikings | Commanders | $0.65 | $0.21 | sold 100% (mirrors trader) · Polymarket US 2.28 contracts avg 0.29 · fee $0.01 |
 | 12-27 02:43 | BUY | Spread: Jaguars (-3.5) | Jaguars | $10.30 |  | trader paid 0.48 · trader bet $8937 vs usual $64 (138.8x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 21.01 contracts avg 0.485 · fee $0.11 |
 | 12-27 02:40 | BUY | Spread: Nuggets (-11.5) | Pacers | $1.00 |  | trader paid 0.57 · trader bet $3 vs usual $15 (0.2x) · Polymarket US asc-nba-ind-den-2026-12-27-pos-11pt5 · 1.7 contracts avg 0.58 · fee $0.01 |
@@ -80,4 +82,3 @@ _Updated Sun, 27 Dec 2026 03:14:49 GMT · paper money only · Polymarket US pric
 | 12-27 00:43 | SETTLED | Bengals vs. Colts: O/U 52.5 | Over | $1.43 | $0.68 | market resolved: won (Polymarket US) |
 | 12-27 00:42 | SETTLED | Pacers vs. Jazz: O/U 230.5 | Under | $0.00 | -$0.01 | market resolved: lost (Polymarket US) |
 | 12-26 23:51 | BUY | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 |  | trader paid 0.7300000216 · trader bet $3 vs usual $129 (0.0x) · Polymarket US asc-nhl-nyi-bos-2026-12-26-neg-1pt5 · 0.13 contracts avg 0.74 · fee $0.00 |
-| 12-26 23:49 | SETTLED | Spread: North Carolina (-4.5) | North Carolina | $0.00 | -$0.36 | market resolved: lost (Polymarket US) |
