@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 00:52:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 00:53:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.60 | **-$73.40** | $0.80 | -$71.95 | $10.12 | 22 | 27 / 27 / 12 |
+| $91.59 | **-$73.41** | $0.16 | -$71.95 | $10.13 | 23 | 27 / 27 / 12 |
 
 ## Open bets
 
@@ -20,6 +20,7 @@ _Updated Sun, 27 Dec 2026 00:52:58 GMT · paper money only · Polymarket US pric
 | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.99 | $0.88 | Multicoloured-Serf |
 | Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
+| Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.64 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.51 | HomeRunHazard |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.43 | HomeRunHazard |
@@ -37,6 +38,7 @@ _Updated Sun, 27 Dec 2026 00:52:58 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 00:53 | BUY | Spread: Grizzlies (-11.5) | Clippers | $0.65 |  | trader paid 0.57 · trader bet $9 vs usual $70 (0.1x) · Polymarket US asc-nba-mem-lac-2026-12-26-neg-11pt5 · 1.1 contracts avg 0.58 · fee $0.01 |
 | 12-27 00:51 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.20 |  | trader paid 0.4900001785 · trader bet $1 vs usual $24 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.4 contracts avg 0.5 · fee $0.00 |
 | 12-27 00:44 | BUY | Spread: Mavericks (-5.5) | Suns | $0.44 |  | trader paid 0.6 · trader bet $3 vs usual $34 (0.1x) · Polymarket US asc-nba-pho-dal-2026-12-26-pos-5pt5 · 0.72 contracts avg 0.61 · fee $0.00 |
 | 12-27 00:43 | SETTLED | Bengals vs. Colts: O/U 52.5 | Over | $1.43 | $0.68 | market resolved: won (Polymarket US) |
@@ -76,4 +78,3 @@ _Updated Sun, 27 Dec 2026 00:52:58 GMT · paper money only · Polymarket US pric
 | 12-26 20:54 | SETTLED | Spread: Northwestern (-2.5) | Virginia | $0.00 | -$13.09 | market resolved: lost (Polymarket US) |
 | 12-26 20:25 | SETTLED | Virginia vs. Northwestern: O/U 42.5 | Over | $0.00 | -$5.16 | market resolved: lost (Polymarket US) |
 | 12-26 17:48 | BUY | Pacers vs. Jazz: O/U 230.5 | Under | $0.01 |  | trader paid 0.4499996628 · trader bet $1 vs usual $275 (0.0x) · Polymarket US tsc-nba-ind-uta-2026-12-26-230pt5 · 0.02 contracts avg 0.46 · fee $0.00 |
-| 12-26 14:27 | SETTLED | Aston Villa FC vs. Leeds United FC: O/U 3.5 | Over | $0.00 | -$5.40 | market resolved: lost (Polymarket US) |
