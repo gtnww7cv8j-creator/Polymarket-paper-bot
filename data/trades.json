@@ -7037,24 +7037,6 @@
     "reason": "trader paid 0.5700001118 · trader bet $1 vs usual $157 (0.0x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.06 contracts avg 0.58 · fee $0.00"
   },
   {
-    "id": "0x2a0e1f22d56b47eae8d2fa0e42599c6430ca64f77215f4eb212fa4dcb4353f7d:1202811554601978293410890661434974277172785943998439602350242771447368910849:BUY",
-    "time": 1798348610627,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Taiwanese Premier before 2028?",
-    "slug": "will-there-be-no-next-taiwanese-premier-before-2028",
-    "outcome": "No",
-    "asset": "1202811554601978293410890661434974277172785943998439602350242771447368910849",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2a0e1f22d56b47eae8d2fa0e42599c6430ca64f77215f4eb212fa4dcb4353f7d",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x487f3698d5958323c025820bf0697e7c71e03fff697c233d803979285475ee52:878853268930032839151963908266836214823463345606861034702379811420449538049:BUY",
     "time": 1798348610985,
     "status": "SKIPPED",
@@ -12634,5 +12616,23 @@
     "pnl": null,
     "sourceTx": "0xad259bc7d31c7ebd0927974ff927d6659fe90d6cf8aafd94b8fd1166a8ceee4b",
     "reason": "no settle date"
+  },
+  {
+    "id": "0xdbd28fa3e6d7085f7bbb004944f562a2a35056505c70dcad80f6d9188f56a4d7:82234004378687716222574319391103443663827419845039274431236575112407593557723:BUY",
+    "time": 1798352920349,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Octane (Don Toliver) win Best Rap Album at the 69th Annual GRAMMY Awards?",
+    "slug": "will-octane-don-toliver-win-best-rap-album-at-the-69th-annual-grammy-awards-20260805190947710",
+    "outcome": "Yes",
+    "asset": "82234004378687716222574319391103443663827419845039274431236575112407593557723",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbd28fa3e6d7085f7bbb004944f562a2a35056505c70dcad80f6d9188f56a4d7",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
