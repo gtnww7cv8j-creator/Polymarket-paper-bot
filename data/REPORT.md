@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:14:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:15:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $98.90 | **-$66.10** | $1.24 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
+| $98.90 | **-$66.10** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
 
 ## Open bets
 
@@ -23,9 +23,9 @@ _Updated Sun, 27 Dec 2026 02:14:08 GMT · paper money only · Polymarket US pric
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.59 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
+| Commanders vs. Vikings | Commanders | $0.45 | $0.37 | Multicoloured-Serf |
 | Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.28 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.22 | HomeRunHazard |
-| Commanders vs. Vikings | Commanders | $0.22 | $0.14 | Multicoloured-Serf |
 | Spread: Panthers (-2.5) | Steelers | $0.19 | $0.18 | Multicoloured-Serf |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.13 | HomeRunHazard |
 | Spread: Ravens (-4.5) | Browns | $0.06 | $0.06 | HomeRunHazard |
@@ -38,6 +38,10 @@ _Updated Sun, 27 Dec 2026 02:14:08 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.05 |  | trader paid 0.16 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.3 contracts avg 0.163 · fee $0.00 |
+| 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.00 |  | Polymarket US /markets/aec-nfl-was-min-2026-12-26-v2/book -> rate limited |
+| 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.03 |  | trader paid 0.16 · trader bet $0 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.18 contracts avg 0.163 · fee $0.00 |
+| 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.15 |  | trader paid 0.1600000118 · trader bet $2 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.92 contracts avg 0.163 · fee $0.00 |
 | 12-27 02:11 | BUY | Spread: Panthers (-2.5) | Steelers | $0.12 |  | trader paid 0.46 · trader bet $6 vs usual $249 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.25 contracts avg 0.465 · fee $0.00 |
 | 12-27 02:02 | BUY | Spread: Knicks (-11.5) | Knicks | $0.46 |  | trader paid 0.48 · trader bet $2 vs usual $19 (0.1x) · Polymarket US asc-nba-bkn-ny-2026-12-27-pos-11pt5 · 0.93 contracts avg 0.49 · fee $0.00 |
 | 12-27 02:01 | SETTLED | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $1.78 | $0.79 | market resolved: won (Polymarket US) |
@@ -74,7 +78,3 @@ _Updated Sun, 27 Dec 2026 02:14:08 GMT · paper money only · Polymarket US pric
 | 12-26 23:01 | BUY | Pistons vs. Bulls: O/U 225.5 | Under | $0.07 |  | trader paid 0.4900001785 · trader bet $1 vs usual $73 (0.0x) · Polymarket US tsc-nba-det-chi-2026-12-26-225pt5 · 0.14 contracts avg 0.5 · fee $0.00 |
 | 12-26 22:59 | BUY | Pelicans vs. Nets | Pelicans | $0.08 |  | trader paid 0.4300000114 · trader bet $1 vs usual $49 (0.0x) · Polymarket US aec-nba-no-bkn-2026-12-26-v2 · 0.18 contracts avg 0.434 · fee $0.00 |
 | 12-26 22:53 | BUY | Spread: Magic (-1.5) | Magic | $9.11 |  | trader paid 0.59 · trader bet $63 vs usual $34 (1.8x) · Polymarket US asc-nba-tor-orl-2026-12-26-pos-1pt5 · 15.3 contracts avg 0.59 · fee $0.08 |
-| 12-26 22:51 | BUY | Spread: Grizzlies (-9.5) | Clippers | $0.00 |  | Polymarket US /markets/asc-nba-mem-lac-2026-12-26-neg-9pt5/book -> rate limited |
-| 12-26 22:51 | BUY | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.66 |  | trader paid 0.54 · trader bet $12 vs usual $89 (0.1x) · Polymarket US tsc-nhl-tb-fla-2026-12-26-6pt5 · 1.18 contracts avg 0.55 · fee $0.01 |
-| 12-26 22:51 | BUY | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $0.33 |  | trader paid 0.54 · trader bet $6 vs usual $89 (0.1x) · Polymarket US tsc-nhl-tb-fla-2026-12-26-6pt5 · 0.6 contracts avg 0.55 · fee $0.00 |
-| 12-26 22:51 | BUY | Spread: Nets (-4.5) | Pelicans | $0.00 |  | Polymarket US /markets/asc-nba-no-bkn-2026-12-26-pos-4pt5/book -> rate limited |
