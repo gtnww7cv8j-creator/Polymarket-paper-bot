@@ -1,30 +1,30 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 02:16:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 02:17:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $98.90 | **-$66.10** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
+| $101.28 | **-$63.72** | $1.01 | -$71.77 | $10.13 | 23 | 28 / 29 / 12 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Vikings (-6.5) | Commanders | $30.06 | $24.61 | HomeRunHazard |
+| Spread: Vikings (-6.5) | Commanders | $30.06 | $24.93 | HomeRunHazard |
 | Browns vs. Ravens | Browns | $19.65 | $19.55 | 0x84cfffc3 |
-| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.40 | HomeRunHazard |
-| Spread: Magic (-1.5) | Magic | $9.11 | $11.48 | HomeRunHazard |
+| Grizzlies vs. Clippers | Grizzlies | $14.05 | $14.47 | HomeRunHazard |
+| Spread: Magic (-1.5) | Magic | $9.11 | $13.43 | HomeRunHazard |
 | Pittsburgh Penguins vs. Carolina Hurricanes: O/U 6.5 | Over | $5.77 | $10.87 | HomeRunHazard |
 | Raptors vs. Magic: O/U 215.5 | Under | $4.55 | $8.82 | HomeRunHazard |
-| Suns vs. Mavericks | Mavericks | $3.32 | $2.76 | HomeRunHazard |
-| Army vs. Virginia Tech | Army | $0.95 | $0.92 | HomeRunHazard |
+| Suns vs. Mavericks | Mavericks | $3.32 | $2.75 | HomeRunHazard |
+| Army vs. Virginia Tech | Army | $0.95 | $0.93 | HomeRunHazard |
 | Spread: Jets (-2.5) | Jets | $0.86 | $0.79 | HomeRunHazard |
 | Spread: Grizzlies (-11.5) | Clippers | $0.65 | $0.62 | HomeRunHazard |
-| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.63 | HomeRunHazard |
+| 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $0.62 | HomeRunHazard |
 | Spread: Mavericks (-5.5) | Suns | $0.52 | $0.59 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.45 | HomeRunHazard |
-| Commanders vs. Vikings | Commanders | $0.45 | $0.37 | Multicoloured-Serf |
-| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.28 | HomeRunHazard |
+| Commanders vs. Vikings | Commanders | $0.45 | $0.41 | Multicoloured-Serf |
+| Pistons vs. Bulls: O/U 225.5 | Under | $0.44 | $0.29 | HomeRunHazard |
 | Spread: Pistons (-3.5) | Bulls | $0.27 | $0.22 | HomeRunHazard |
 | Spread: Panthers (-2.5) | Steelers | $0.19 | $0.18 | Multicoloured-Serf |
 | Spread: New York Islanders (-1.5) | Boston Bruins | $0.10 | $0.13 | HomeRunHazard |
