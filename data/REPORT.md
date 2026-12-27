@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 06:16:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 06:17:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $154.04 | **-$10.96** | $23.27 | -$5.12 | $11.46 | 25 | 41 / 33 / 14 |
+| $154.04 | **-$10.96** | $23.27 | -$5.12 | $11.46 | 25 | 41 / 34 / 14 |
 
 ## Open bets
 
@@ -40,6 +40,7 @@ _Updated Sun, 27 Dec 2026 06:16:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 06:16 | SETTLED | Vegas Golden Knights vs. San Jose Sharks | Vegas Golden Knights | $0.00 | -$4.24 | market resolved: lost (Polymarket US) |
 | 12-27 06:05 | BUY | Spread: Cavaliers (-14.5) | Wizards | $11.85 |  | trader paid 0.6 · trader bet $116 vs usual $49 (2.4x) · Polymarket US asc-nba-was-cle-2026-12-27-pos-14pt5 · 19.26 contracts avg 0.61 · fee $0.10 |
 | 12-27 06:02 | BUY | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 |  | trader paid 0.540000009 · trader bet $19 vs usual $53 (0.4x) · Polymarket US tsc-nba-atl-sa-2026-12-27-217pt5 · 3.27 contracts avg 0.55 · fee $0.02 |
 | 12-27 06:00 | SETTLED | Grizzlies vs. Clippers: O/U 220.5 | Under | $0.00 | -$10.20 | market resolved: lost (Polymarket US) |
@@ -79,4 +80,3 @@ _Updated Sun, 27 Dec 2026 06:16:22 GMT · paper money only · Polymarket US pric
 | 12-27 03:20 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.02 |  | trader paid 0.780000022 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:20 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.35 |  | trader paid 0.7800000012 · trader bet $67 vs usual $950 (0.1x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.44 contracts avg 0.785 · fee $0.00 |
 | 12-27 03:18 | BUY | Grizzlies vs. Clippers | Grizzlies | $0.02 |  | trader paid 0.78 · trader bet $4 vs usual $950 (0.0x) · Polymarket US aec-nba-mem-lac-2026-12-26-v2 · 0.02 contracts avg 0.785 · fee $0.00 |
-| 12-27 03:16 | SETTLED | Spread: New York Islanders (-1.5) | Boston Bruins | $0.13 | $0.03 | market resolved: won (Polymarket US) |
