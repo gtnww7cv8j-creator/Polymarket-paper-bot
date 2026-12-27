@@ -12541,5 +12541,24 @@
     "pnl": null,
     "sourceTx": "0xc796d72de45e07b82e3d785dbc97eb0bd60ed68b2334a08b20afa0035c399e5e",
     "reason": "price 0.995 outside 0.02-0.98"
+  },
+  {
+    "id": "0x730825f397f464494b1e8537d09a628b6f35f350fc30d460e48e1532044f9ed7:701956384963273379659289648246519527469588191116185284123840530783687147520:BUY",
+    "time": 1798351343013,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "HomeRunHazard",
+    "title": "Hawks vs. Spurs: O/U 217.5",
+    "slug": "nba-atl-sas-2026-12-27-total-217pt5",
+    "outcome": "Over",
+    "asset": "701956384963273379659289648246519527469588191116185284123840530783687147520",
+    "price": 0.55,
+    "shares": 3.27,
+    "usd": 1.8185,
+    "pnl": null,
+    "sourceTx": "0x730825f397f464494b1e8537d09a628b6f35f350fc30d460e48e1532044f9ed7",
+    "fee": 0.02,
+    "reason": "trader paid 0.540000009 · trader bet $19 vs usual $53 (0.4x) · Polymarket US tsc-nba-atl-sa-2026-12-27-217pt5 · 3.27 contracts avg 0.55 · fee $0.02"
   }
 ]
