@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sun, 27 Dec 2026 03:45:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sun, 27 Dec 2026 03:46:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.07 | **-$21.93** | $6.51 | -$53.13 | $10.50 | 22 | 36 / 30 / 13 |
+| $143.07 | **-$21.93** | $6.51 | -$53.13 | $10.50 | 22 | 37 / 31 / 13 |
 
 ## Open bets
 
@@ -37,6 +37,8 @@ _Updated Sun, 27 Dec 2026 03:45:39 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-27 03:46 | SETTLED | Suns vs. Mavericks: O/U 223.5 | Over | $0.13 | $0.07 | market resolved: won (Polymarket US) |
+| 12-27 03:46 | SETTLED | Spread: Mavericks (-5.5) | Suns | $0.00 | -$0.52 | market resolved: lost (Polymarket US) |
 | 12-27 03:44 | SETTLED | Spread: Pistons (-3.5) | Bulls | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-27 03:44 | SETTLED | Pistons vs. Bulls: O/U 225.5 | Under | $0.88 | $0.44 | market resolved: won (Polymarket US) |
 | 12-27 03:40 | SETTLED | Suns vs. Mavericks | Mavericks | $5.62 | $2.30 | market resolved: won (Polymarket US) |
@@ -75,5 +77,3 @@ _Updated Sun, 27 Dec 2026 03:45:39 GMT · paper money only · Polymarket US pric
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.03 |  | trader paid 0.16 · trader bet $0 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.18 contracts avg 0.163 · fee $0.00 |
 | 12-27 02:14 | BUY | Commanders vs. Vikings | Commanders | $0.15 |  | trader paid 0.1600000118 · trader bet $2 vs usual $53 (0.0x) · Polymarket US aec-nfl-was-min-2026-12-26-v2 · 0.92 contracts avg 0.163 · fee $0.00 |
 | 12-27 02:11 | BUY | Spread: Panthers (-2.5) | Steelers | $0.12 |  | trader paid 0.46 · trader bet $6 vs usual $249 (0.0x) · Polymarket US asc-nfl-car-pit-2026-12-27-neg-2pt5 · 0.25 contracts avg 0.465 · fee $0.00 |
-| 12-27 02:02 | BUY | Spread: Knicks (-11.5) | Knicks | $0.46 |  | trader paid 0.48 · trader bet $2 vs usual $19 (0.1x) · Polymarket US asc-nba-bkn-ny-2026-12-27-pos-11pt5 · 0.93 contracts avg 0.49 · fee $0.00 |
-| 12-27 02:01 | SETTLED | Tampa Bay Lightning vs. Florida Panthers: O/U 6.5 | Under | $1.78 | $0.79 | market resolved: won (Polymarket US) |
