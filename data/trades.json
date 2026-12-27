@@ -7037,24 +7037,6 @@
     "reason": "trader paid 0.5700001118 · trader bet $1 vs usual $157 (0.0x) · Polymarket US aec-nhl-van-cgy-2026-12-26 · 0.06 contracts avg 0.58 · fee $0.00"
   },
   {
-    "id": "0x9c85d36861e09bd7064a50950d3f3ee87ad1855d407fe487bce3b8139fbcdccc:698854041276699927720576407333093820790073060287648161119393133833750577153:BUY",
-    "time": 1798350180130,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xee00ba338c59557141789b127927a55f5cc5cea1",
-    "traderName": "S-Works",
-    "title": "Vegas Golden Knights vs. San Jose Sharks",
-    "slug": "nhl-las-sj-2026-12-26",
-    "outcome": "San Jose Sharks",
-    "asset": "698854041276699927720576407333093820790073060287648161119393133833750577153",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9c85d36861e09bd7064a50950d3f3ee87ad1855d407fe487bce3b8139fbcdccc",
-    "reason": "price 0.99 outside 0.02-0.98"
-  },
-  {
     "id": "0xbde296ed79dba4b98754c4162b8dae4154e75ea63870026b4089f24399a7fa10:698854041276699927720576407333093820790073060287648161119393133833750577153:BUY",
     "time": 1798350180137,
     "status": "SKIPPED",
@@ -12710,5 +12692,23 @@
     "pnl": null,
     "sourceTx": "0x42ee3ac772a2d847e2ab3d35046c83920f00c9f7c96418721748ed05aeaef631",
     "reason": "not enough cash ($3.21) for $4.1"
+  },
+  {
+    "id": "0x04a8418e0da1e1470e0daae144b0655a6f868cdf0678d8b8b4ae9e8de1d3cbb0:1054599812715783857427467537017950983244324286783027295143057805917084977153:BUY",
+    "time": 1798355777382,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Chengdu be 13°C on December 27?",
+    "slug": "highest-temperature-in-chengdu-on-december-27-2026-13c",
+    "outcome": "No",
+    "asset": "1054599812715783857427467537017950983244324286783027295143057805917084977153",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x04a8418e0da1e1470e0daae144b0655a6f868cdf0678d8b8b4ae9e8de1d3cbb0",
+    "reason": "not enough cash ($3.21) for $5.02"
   }
 ]
