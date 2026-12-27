@@ -7482,24 +7482,6 @@
     "reason": "trader paid 0.5200000637 · trader bet $3 vs usual $157 (0.0x) · Polymarket US tsc-nfl-lac-mia-2026-12-27-total-42pt5 · 0.15 contracts avg 0.525 · fee $0.00"
   },
   {
-    "id": "0xe4f258dbcf362061d86049c12830e1d895227f663d9f0a500d206e283559f6cc:109592678904810057002493483716660995296395997473352977641574408716547799045975:BUY",
-    "time": 1798361099980,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-    "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-    "outcome": "No",
-    "asset": "109592678904810057002493483716660995296395997473352977641574408716547799045975",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4f258dbcf362061d86049c12830e1d895227f663d9f0a500d206e283559f6cc",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x8fefefb76318d59684d1d7cd1fd5bac2ce2a0201f1c1e1510f3e087acc0bce35:36342864926284644003283595741257595655709757799681943153551982143131732331338:BUY",
     "time": 1798361099990,
     "status": "SKIPPED",
@@ -12880,5 +12862,23 @@
     "pnl": null,
     "sourceTx": "0x24767fe9b6152511ded07c7a389eec1a5b46b6ae5748ea8d8bf6b953dffe76d9",
     "reason": "not enough cash ($0.31) for $1.08"
+  },
+  {
+    "id": "0xc3b3aee86e61110c42349847d60bae6650131df1dcb661315bcface73971727a:641509114026039767235787703377624355824269531302146175436886486745176080384:BUY",
+    "time": 1798366869816,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: potn9ki vs Spirit Academy - Game 2 Winner",
+    "slug": "dota2-p-spirit1-2026-12-27-game2",
+    "outcome": "potn9ki",
+    "asset": "641509114026039767235787703377624355824269531302146175436886486745176080384",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc3b3aee86e61110c42349847d60bae6650131df1dcb661315bcface73971727a",
+    "reason": "not enough cash ($0.31) for $3.23"
   }
 ]
