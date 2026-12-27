@@ -7539,24 +7539,6 @@
     "reason": "trader paid 0.5400002024 · trader bet $1 vs usual $133 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.07 contracts avg 0.55 · fee $0.00"
   },
   {
-    "id": "0x151c423238dab6216f6e4ed935198cb34357941a2e89aa67aa415cb18c9d18f7:1075551411058908938589127504476671591518677215132829952540180829252647650817:BUY",
-    "time": 1798378171866,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Google have the third highest OpenRouter market share the week of December 21?",
-    "slug": "will-google-have-the-third-highest-openrouter-market-share-the-week-of-december-21",
-    "outcome": "No",
-    "asset": "1075551411058908938589127504476671591518677215132829952540180829252647650817",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x151c423238dab6216f6e4ed935198cb34357941a2e89aa67aa415cb18c9d18f7",
-    "reason": "settles 2026-12-29, more than 2 days out"
-  },
-  {
     "id": "0x1f14b37b32af324dba7f6fc5c46393145cba080c7b8e4ebd8b02c4ef6206c4af:629507194319958687694176639868920377397240856178510837323912850480205660161:BUY",
     "time": 1798378299853,
     "status": "SKIPPED",
@@ -12956,5 +12938,23 @@
     "pnl": null,
     "sourceTx": "0xf5db35c34136f2965a47acbafafa058501c7caf4d93ce273f4727a0c5a342f62",
     "reason": "not enough cash ($0.03) for $0.4"
+  },
+  {
+    "id": "0xa18a2d458ce802baaa5efebf965e07904638bf91600ca4c2e77721672cb6fe54:800937669540073637898765838634897156419588687512491738507700288207772975105:BUY",
+    "time": 1798380936944,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Perplexity IPO before 2028?",
+    "slug": "will-perplexity-ipo-before-2028",
+    "outcome": "No",
+    "asset": "800937669540073637898765838634897156419588687512491738507700288207772975105",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa18a2d458ce802baaa5efebf965e07904638bf91600ca4c2e77721672cb6fe54",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
