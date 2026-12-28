@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x03639e9ecd8e0ecdc39456faf1c22bb34433573833ce1756df7143d6bcf3d450:1317973888062497747768298723544448054403975507785404654397407447048005877760:BUY",
-    "time": 1798458857708,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Ethereum be less than $1,000 on December 28?",
-    "slug": "will-the-price-of-ethereum-be-less-than-1000-on-december-28-2026",
-    "outcome": "Yes",
-    "asset": "1317973888062497747768298723544448054403975507785404654397407447048005877760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x03639e9ecd8e0ecdc39456faf1c22bb34433573833ce1756df7143d6bcf3d450",
-    "reason": "price 0.001 outside 0.02-0.98"
-  },
-  {
     "id": "0x4899827fc5df5f5873695c12161f1e60f8a19750957363666d49cc22db4a1720:1317973888062497747768298723544448054403975507785404654397407447048005878272:BUY",
     "time": 1798458857762,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x00a625ec553e66cafd6414f1646e2a178514826de2c6f1c85a0fbb64e8e794d1",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe95d148e911e2e00412f345078476da4a9e595c8782117784fe307763cbd071d:40969337130012355778317150611726649915290912738022456857879924471711151769253:BUY",
+    "time": 1798463564786,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-between-2pt6-and-2pt8",
+    "outcome": "No",
+    "asset": "40969337130012355778317150611726649915290912738022456857879924471711151769253",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe95d148e911e2e00412f345078476da4a9e595c8782117784fe307763cbd071d",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
