@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 10:10:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 10:12:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $125.40 | **-$39.60** | $110.06 | -$38.30 | $12.10 | 4 | 67 / 58 / 15 |
+| $124.53 | **-$40.47** | $110.06 | -$43.30 | $12.10 | 3 | 67 / 59 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $11.54 | xtxpleasecallme |
-| Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 | $2.34 | xtxpleasecallme |
+| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $13.00 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.18 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
@@ -19,6 +18,7 @@ _Updated Mon, 28 Dec 2026 10:10:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 10:11 | SETTLED | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 12-28 09:53 | BUY | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 |  | trader paid 0.31 · trader bet $16 vs usual $16 (1.0x) · Polymarket US astatc-cs2-kom-eac-2026-12-28-map1 · 17 contracts avg 0.29 · fee $0.07 |
 | 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $0.00 |  | Polymarket US /markets/astatc-dota2-lge-ggs-2026-12-28-game1/book -> rate limited |
 | 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 |  | trader paid 0.71 · trader bet $36 vs usual $17 (2.1x) · Polymarket US astatc-dota2-lge-ggs-2026-12-28-game1 · 14.61 contracts avg 0.71 · fee $0.06 |
@@ -58,4 +58,3 @@ _Updated Mon, 28 Dec 2026 10:10:47 GMT · paper money only · Polymarket US pric
 | 12-28 01:49 | SETTLED | Nets vs. Knicks: O/U 210.5 | Under | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Bucks vs. Magic: O/U 220.5 | Under | $0.20 | $0.10 | market resolved: won (Polymarket US) |
 | 12-28 01:46 | SETTLED | Nets vs. Knicks | Knicks | $7.39 | $1.69 | market resolved: won (Polymarket US) |
-| 12-28 01:45 | SETTLED | Spread: Knicks (-11.5) | Knicks | $0.00 | -$0.46 | market resolved: lost (Polymarket US) |
