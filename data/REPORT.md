@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 16:33:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 16:34:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -11,8 +11,8 @@ _Updated Mon, 28 Dec 2026 16:33:27 GMT · paper money only · Polymarket US pric
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $12.61 | $12.24 | juice-fruit |
-| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.17 | xtxpleasecallme |
-| Army vs. Virginia Tech | Army | $0.95 | $1.26 | 0x52685279 |
+| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.16 | xtxpleasecallme |
+| Army vs. Virginia Tech | Army | $0.95 | $1.27 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
