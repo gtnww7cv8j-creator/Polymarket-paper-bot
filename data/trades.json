@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0xbd321bf146ee4d94c004008f76bb73f56cbb95dced444d526334971f9e54ab23:30946502615554163148922432181739178831828205196807428681243649172052202454410:BUY",
-    "time": 1798467422805,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Alibaba have the best Chinese AI model at the end of January 2027?",
-    "slug": "will-alibaba-have-the-best-chinese-ai-model-at-the-end-of-january-2027",
-    "outcome": "No",
-    "asset": "30946502615554163148922432181739178831828205196807428681243649172052202454410",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbd321bf146ee4d94c004008f76bb73f56cbb95dced444d526334971f9e54ab23",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xd93ec3ae9937aab32b0f917c4779a1f99ad32dd157a177b67ddd90045b9be9fc:58373770177956639967552882955262817075775482006687126427212975340128614746689:BUY",
     "time": 1798467422822,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x5c6e9de636b48be58598fc2aa0e3fa95b1fba2d62f3a3970ca999de04c590c7b",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x75931ff6a4deeb13e040e8d40209ea2ed3de01f9fb11abcf90079d2762797813:103185726509171579601639649968168995206665977301765519295223176660276480180839:BUY",
+    "time": 1798471331763,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brighton finish in the top 4 of the 2026-27 English Premier League season?",
+    "slug": "will-brighton-finish-in-the-top-4-of-the-2026-27-english-premier-league-season",
+    "outcome": "No",
+    "asset": "103185726509171579601639649968168995206665977301765519295223176660276480180839",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x75931ff6a4deeb13e040e8d40209ea2ed3de01f9fb11abcf90079d2762797813",
+    "reason": "settles 2027-06-14, more than 2 days out"
   }
 ]
