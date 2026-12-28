@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x812b0db9f56e6c8342958c71ab64795c8f43bb56a013999d55445482ee40e6b5:51864633139466341813447609508166724607781080665353993079182119696883838794319:BUY",
-    "time": 1798457309050,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Swiss National Bank decrease the SNB policy rate by 25 bps at the June meeting?",
-    "slug": "will-the-swiss-national-bank-decrease-the-snb-policy-rate-by-25-bps-at-the-june-2027-meeting",
-    "outcome": "No",
-    "asset": "51864633139466341813447609508166724607781080665353993079182119696883838794319",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x812b0db9f56e6c8342958c71ab64795c8f43bb56a013999d55445482ee40e6b5",
-    "reason": "settles 2027-06-24, more than 2 days out"
-  },
-  {
     "id": "0x664431d513b3d494b500402912742370a6b33fff284cffb2ed27c7483a114921:106153361516762577200705385888188439179938606069364223581898112964304403845348:BUY",
     "time": 1798457309166,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xfa0ae885be90c3dd9aa7b612fc42402b506fc16f05b56383fe88b17aaa196733",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xd42dcd365822039ddd0a6f0bf833c9c75ba890d0258bd4935673666e274a1652:17756112816344570840851419454133962073908186043188658763690609708856999056518:BUY",
+    "time": 1798462186889,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Arc FDV above $800M one day after launch?",
+    "slug": "arc-fdv-above-800m-one-day-after-launch",
+    "outcome": "No",
+    "asset": "17756112816344570840851419454133962073908186043188658763690609708856999056518",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd42dcd365822039ddd0a6f0bf833c9c75ba890d0258bd4935673666e274a1652",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
