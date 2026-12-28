@@ -9706,24 +9706,6 @@
     "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   },
   {
-    "id": "0x5a7cdc2ab6b6ea567f05628e1e4f7cee9e8f97d3a65fa0408b15244f224098e8:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
-    "time": 1798491395084,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
-    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
-    "outcome": "No",
-    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5a7cdc2ab6b6ea567f05628e1e4f7cee9e8f97d3a65fa0408b15244f224098e8",
-    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
-  },
-  {
     "id": "0x3599ebf083bf545d3cc837afe4a844591ac5c8f8a02c3fef239af89b197c1dd8:1099233914360468003003125129684223077876595965030808192171718593450587718913:BUY",
     "time": 1798491395090,
     "status": "SKIPPED",
@@ -15460,5 +15442,23 @@
     "pnl": null,
     "sourceTx": "0x345f408de277e12e2c940395096d93c12c65cf1aeca2a2aaaa0578389ab09fe7",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x56daca26310107aac5acabb5fab396e325f77a7253190d88635334f320a53381:694545761591953157949540145992896273014412040537329347087089612966997262336:BUY",
+    "time": 1798500365346,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Giants vs. Lions",
+    "slug": "nfl-nyg-det-2026-12-29",
+    "outcome": "Giants",
+    "asset": "694545761591953157949540145992896273014412040537329347087089612966997262336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x56daca26310107aac5acabb5fab396e325f77a7253190d88635334f320a53381",
+    "reason": "bet limit: already $36.78 on this bet (max $36.64 = 25% of the account)"
   }
 ]
