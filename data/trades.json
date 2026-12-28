@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9c5be6ca52bda4824a46934d0295eb3b8c24b056c292c5c61aee0b371d698cac:1023967096490537372638996384565991924021136028169174709114372967565365347841:BUY",
-    "time": 1798438386619,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Chongqing be 13°C on December 28?",
-    "slug": "highest-temperature-in-chongqing-on-december-28-2026-13c",
-    "outcome": "No",
-    "asset": "1023967096490537372638996384565991924021136028169174709114372967565365347841",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9c5be6ca52bda4824a46934d0295eb3b8c24b056c292c5c61aee0b371d698cac",
-    "reason": "price 0.9983976143 outside 0.02-0.98"
-  },
-  {
     "id": "0x19f82816e2d7e9fb894e54b9999d504c4936fc653dc7a99f7fd58925ce5b7dd0:1160666745853107531760022296573525928605897387708688476102020791173461837313:BUY",
     "time": 1798438455374,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x9498898dadd5a7a785f41114779f15421912e70640ad11a4dee9a5629527a682",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x03217b0e2b32652c3ea998a5f0b3eb619b91f0411cc7e7b202c0fed5e541efc7:99283068681105012624163998162421672564792534834993749474266818416217941374070:BUY",
+    "time": 1798443143451,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+    "slug": "will-anthropics-valuation-hit-high-2pt25t-by-december-31",
+    "outcome": "Yes",
+    "asset": "99283068681105012624163998162421672564792534834993749474266818416217941374070",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x03217b0e2b32652c3ea998a5f0b3eb619b91f0411cc7e7b202c0fed5e541efc7",
+    "reason": "settles 2027-01-05, more than 2 days out"
   }
 ]
