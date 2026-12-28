@@ -8698,24 +8698,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x047bff525d8d569ead88e148550da2d836ec3078994a1dc51c72c29ffcb65df6:654457211327265567549919736507214318475878040979227316974508847398643564545:BUY",
-    "time": 1798421878702,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-    "traderName": "skk1ch",
-    "title": "Thunder vs. Rockets",
-    "slug": "nba-okc-hou-2026-12-27",
-    "outcome": "Rockets",
-    "asset": "654457211327265567549919736507214318475878040979227316974508847398643564545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x047bff525d8d569ead88e148550da2d836ec3078994a1dc51c72c29ffcb65df6",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xabf86300c9fb8d9f8aee1ca3d9c5576ad137369b53dc33a1fa69368fc37c59e6:654457211327265567549919736507214318475878040979227316974508847398643564545:BUY",
     "time": 1798421878707,
     "status": "SKIPPED",
@@ -14374,5 +14356,23 @@
     "pnl": null,
     "sourceTx": "0x2587daa16d11918909307ba1a22f3ace5054dceb5b6edd5a749ffb98c89df1ec",
     "reason": "price 0.002 outside 0.02-0.98"
+  },
+  {
+    "id": "0x3bf45940e46192c3071662680aa53c35e516070de1db77cb9010cab357b29b98:15005653350202922348701786607519856020257461135905285631675545513297078700601:BUY",
+    "time": 1798424928107,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will the Buffalo Bills win the 2027 NFL league championship?",
+    "slug": "will-the-buffalo-bills-win-the-2027-nfl-league-championship",
+    "outcome": "Yes",
+    "asset": "15005653350202922348701786607519856020257461135905285631675545513297078700601",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3bf45940e46192c3071662680aa53c35e516070de1db77cb9010cab357b29b98",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
