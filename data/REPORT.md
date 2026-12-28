@@ -1,40 +1,40 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 00:02:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 00:03:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $94.49 | **-$70.51** | $0.01 | -$56.80 | $11.73 | 35 | 49 / 39 / 15 |
+| $95.20 | **-$69.80** | $0.18 | -$56.81 | $11.73 | 35 | 49 / 39 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Nuggets | Nuggets | $16.03 | $16.78 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.15 | Multicoloured-Serf |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $16.77 | HomeRunHazard |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.31 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $1.17 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.47 | HomeRunHazard |
 | Spread: Cavaliers (-14.5) | Wizards | $13.99 | $19.40 | HomeRunHazard |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.53 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $4.96 | $3.76 | HomeRunHazard |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.60 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $4.96 | $3.80 | HomeRunHazard |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | Multicoloured-Serf |
-| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.13 | HomeRunHazard |
+| Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.58 | HomeRunHazard |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | Multicoloured-Serf |
-| Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.65 | HomeRunHazard |
-| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.53 | HomeRunHazard |
+| Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $1.68 | HomeRunHazard |
+| Timberwolves vs. Warriors | Timberwolves | $1.68 | $1.51 | HomeRunHazard |
 | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.13 | $1.12 | HomeRunHazard |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.03 | HomeRunHazard |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $1.02 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.13 | HomeRunHazard |
-| Spread: Jazz (-3.5) | Kings | $0.91 | $0.22 | HomeRunHazard |
+| Spread: Jazz (-3.5) | Kings | $0.91 | $0.24 | HomeRunHazard |
 | 49ers vs. Chiefs: O/U 48.5 | Under | $0.65 | $1.16 | HomeRunHazard |
-| Spread: Knicks (-11.5) | Knicks | $0.46 | $0.22 | HomeRunHazard |
+| Spread: Knicks (-11.5) | Knicks | $0.46 | $0.20 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.30 | HomeRunHazard |
-| Trail Blazers vs. Pistons | Trail Blazers | $0.33 | $0.33 | hewhodoesit |
 | Bucks vs. Magic | Magic | $0.32 | $0.37 | HomeRunHazard |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.26 | Multicoloured-Serf |
 | Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.23 | HomeRunHazard |
 | Spread: 49ers (-3.5) | 49ers | $0.22 | $0.01 | HomeRunHazard |
 | Nets vs. Knicks: O/U 210.5 | Under | $0.19 | $0.19 | HomeRunHazard |
+| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.15 | HomeRunHazard |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.13 | HomeRunHazard |
 | Bucks vs. Magic: O/U 220.5 | Under | $0.10 | $0.08 | HomeRunHazard |
 | Spread: Lakers (-2.5) | Lakers | $0.10 | $0.10 | HomeRunHazard |
@@ -50,6 +50,8 @@ _Updated Mon, 28 Dec 2026 00:02:42 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 00:03 | BUY | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 |  | trader paid 0.4500000636 · trader bet $3 vs usual $92 (0.0x) · Polymarket US tsc-nba-mem-lal-2026-12-27-218pt5 · 0.32 contracts avg 0.4584 over 2 price levels · fee $0.00 |
+| 12-28 00:03 | SELL | Trail Blazers vs. Pistons | Trail Blazers | $0.32 | -$0.01 | sold 100% (mirrors trader) · Polymarket US 0.69 contracts avg 0.462 · fee $0.00 |
 | 12-27 23:49 | BUY | Hawks vs. Spurs | Hawks | $0.06 |  | trader paid 0.36 · trader bet $1 vs usual $89 (0.0x) · Polymarket US aec-nba-atl-sa-2026-12-27-v2 · 0.16 contracts avg 0.366 · fee $0.00 |
 | 12-27 23:31 | BUY | Trail Blazers vs. Pistons | Trail Blazers | $0.18 |  | trader paid 0.4700000132 · trader bet $2 vs usual $50 (0.0x) · Polymarket US aec-nba-por-det-2026-12-27-v2 · 0.38 contracts avg 0.472 · fee $0.00 |
 | 12-27 23:28 | BUY | Spread: Pistons (-1.5) | Trail Blazers | $0.05 |  | trader paid 0.4900001785 · trader bet $1 vs usual $93 (0.0x) · Polymarket US asc-nba-por-det-2026-12-27-pos-1pt5 · 0.1 contracts avg 0.5 · fee $0.00 |
@@ -88,5 +90,3 @@ _Updated Mon, 28 Dec 2026 00:02:42 GMT · paper money only · Polymarket US pric
 | 12-27 21:07 | BUY | Spread: Lions (-6.5) | Lions | $0.26 |  | trader paid 0.4900000021 · trader bet $10 vs usual $187 (0.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 0.53 contracts avg 0.49 · fee $0.00 |
 | 12-27 21:05 | SETTLED | Spread: Jets (-2.5) | Jets | $1.58 | $0.72 | market resolved: won (Polymarket US) |
 | 12-27 16:51 | BUY | Will Manchester United FC win on 2026-12-27? | No | $0.03 |  | trader paid 0.4900000088 · trader bet $10 vs usual $1464 (0.0x) · Polymarket US atc-epl-mnu-not-2026-12-27-mnu · 0.06 contracts avg 0.48 · fee $0.00 |
-| 12-27 13:52 | BUY | Hornets vs. Heat: O/U 219.5 | Under | $0.01 |  | trader paid 0.5 · trader bet $0 vs usual $13 (0.0x) · Polymarket US tsc-nba-cha-mia-2026-12-27-219pt5 · 0.01 contracts avg 0.51 · fee $0.00 |
-| 12-27 13:09 | BUY | Grizzlies vs. Lakers | Lakers | $0.04 |  | trader paid 0.5400002024 · trader bet $1 vs usual $133 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.07 contracts avg 0.55 · fee $0.00 |
