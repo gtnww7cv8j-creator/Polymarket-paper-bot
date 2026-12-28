@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x5b6cdb319b6a3d52e81cc446f8b8d22e3a0f3aacc8d473a5755950dbd138a5b4:921729550943305656796824409420524309970073128360092935211995166972804334337:BUY",
-    "time": 1798470287436,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Amsterdam be 8°C on December 30?",
-    "slug": "highest-temperature-in-amsterdam-on-december-30-2026-8c",
-    "outcome": "No",
-    "asset": "921729550943305656796824409420524309970073128360092935211995166972804334337",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5b6cdb319b6a3d52e81cc446f8b8d22e3a0f3aacc8d473a5755950dbd138a5b4",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x3a041a87a771821ecf808663b77616bd030f29fe28e0967434a77fca7feaba10:921729550943305656796824409420524309970073128360092935211995166972804334081:BUY",
     "time": 1798470287459,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x56b1c83d92bc8f496d2cf9b6d8272654a636ea04d3be8986e3cbba80c6f34aba",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x3f060b0fb6db9a464acf7e2a0e8e3c8b7e65cc9c185b93b7e68ebad135418c3b:1520111237779131767058166293972067863561332018967766759572681126383810772992:BUY",
+    "time": 1798475694472,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Woking FC vs. Yeovil Town FC: O/U 0.5 AND AFC Totton vs. Farnborough FC: O/U 0.5 AND Worthing FC vs. Aldershot Town FC: O/U 1.5 AND Chesham United vs. Slough Town: O/U 0.5 AND Horsham FC vs. Tonbridge Angels: O/U 0.5 AND Altrincham FC vs. Barrow AFC: O/U 0.5 AND Carlisle United FC vs. Hartlepool United FC: O/U 1.5 AND FC Halifax Town vs. Scunthorpe United FC: O/U 1.5 AND Hornchurch FC vs. Boreham Wood FC: O/U 1.5",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1520111237779131767058166293972067863561332018967766759572681126383810772992",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3f060b0fb6db9a464acf7e2a0e8e3c8b7e65cc9c185b93b7e68ebad135418c3b",
+    "reason": "no settle date"
   }
 ]
