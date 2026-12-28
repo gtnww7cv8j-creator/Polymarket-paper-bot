@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x8c7a90c003fd627aaa94db4b6a8eb87ae91e6d011510b67f9673ea4c987b8530:922570691622726563848901714361904143379635663681496616400158377038942570241:BUY",
-    "time": 1798468596537,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Tokyo be 12°C on December 29?",
-    "slug": "highest-temperature-in-tokyo-on-december-29-2026-12c",
-    "outcome": "No",
-    "asset": "922570691622726563848901714361904143379635663681496616400158377038942570241",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8c7a90c003fd627aaa94db4b6a8eb87ae91e6d011510b67f9673ea4c987b8530",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x4d29a4ed91c83fd3f0f2c0f032f3e6d98b53b3ed00d57d4c83dde73294067fae:922570691622726563848901714361904143379635663681496616400158377038942570497:BUY",
     "time": 1798468596558,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0xad74c4edee5fd812b5bfbf8894ae8aee434159532d41b3ee4fb2b8440a8d6056",
     "reason": "price 0.987 outside 0.02-0.98"
+  },
+  {
+    "id": "0xb0d5b6840875a7bd4f7b4eafa679c976d73fdf5171e1361945726552445bf706:40940719288558069370434272694240618666526584457015558275509685484097661510070:BUY",
+    "time": 1798473200797,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Malacca Strait be 220+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-malacca-strait-be-220-on-december-31",
+    "outcome": "Yes",
+    "asset": "40940719288558069370434272694240618666526584457015558275509685484097661510070",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb0d5b6840875a7bd4f7b4eafa679c976d73fdf5171e1361945726552445bf706",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
