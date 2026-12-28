@@ -9651,24 +9651,6 @@
     "reason": "trader paid 0.72 · trader bet $36 vs usual $4 (9.5x) · Polymarket US astatc-dota2-yes-z10-2026-12-28-game1 · 16.95 contracts avg 0.73 · fee $0.07"
   },
   {
-    "id": "0x1b66d122fb90b3d6767b595161c366ab3d9e7bf359c2b766cce58e3aec3422eb:96773953960313048340895711765817431775606353405814859249629785260485292633238:BUY",
-    "time": 1798483851202,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will there be no Head of State in Iran end of 2026?",
-    "slug": "will-there-be-no-head-of-state-in-iran-end-of-2026",
-    "outcome": "No",
-    "asset": "96773953960313048340895711765817431775606353405814859249629785260485292633238",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1b66d122fb90b3d6767b595161c366ab3d9e7bf359c2b766cce58e3aec3422eb",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x1d97116063f4a2f02652919a5a497f5e85c4d64f706535991b1f387649eb6798:1791055091002784064723748629030263102884359716739806670031291295773602349056:BUY",
     "time": 1798483910650,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0xbad3a5682f590568fe00f307e3a581a00678e6165e9a99a41205055cd3a54b9c",
     "reason": "price 0.995 outside 0.02-0.98"
+  },
+  {
+    "id": "0x84b530db576b0da055647a761c6bef375e671def93f3fb4b62d8e564596f4288:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
+    "time": 1798489366670,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
+    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
+    "outcome": "No",
+    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x84b530db576b0da055647a761c6bef375e671def93f3fb4b62d8e564596f4288",
+    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
   }
 ]
