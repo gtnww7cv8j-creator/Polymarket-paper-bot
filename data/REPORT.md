@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 14:01:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 14:02:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.09 | **-$38.91** | $122.46 | -$39.12 | $12.11 | 3 | 68 / 59 / 15 |
+| $126.08 | **-$38.92** | $122.46 | -$39.12 | $12.11 | 3 | 68 / 59 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.17 | xtxpleasecallme |
+| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.16 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.17 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
