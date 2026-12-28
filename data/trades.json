@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x101d1f2d0b553f9fae925d1cb99f77f664c62c7f50f7a0de232b7b739f4f84bf:68912391197223975191815260632784853555941869394730713790190506897274996356467:BUY",
-    "time": 1798445490860,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Sheikh Hasina return to Bangladesh by December 31?",
-    "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31",
-    "outcome": "Yes",
-    "asset": "68912391197223975191815260632784853555941869394730713790190506897274996356467",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x101d1f2d0b553f9fae925d1cb99f77f664c62c7f50f7a0de232b7b739f4f84bf",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x41fde3742c9beed0e51630e59be9a032e2c9a356cca3d01c8fd1f82741df4d65:63396423986062034636625373404202970920080078602349826866595954726582462497358:BUY",
     "time": 1798445559705,
     "status": "SKIPPED",
@@ -14826,5 +14808,23 @@
     "pnl": null,
     "sourceTx": "0xf238b7330346825ce24bacc3ceab21a27669dc668c9b1d0710e6cd06e770077c",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xb24a214457a5f23c977d26b03ed34b9b32d3f1dccf385a15bff308cb65464504:25323129452283221108028264449472040883375343009672660558478883971697873890940:BUY",
+    "time": 1798452361211,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Vance's Republican nomination odds dip to 25% by December 31?",
+    "slug": "vances-republican-nomination-odds-dip-to-25-by-december-31",
+    "outcome": "Yes",
+    "asset": "25323129452283221108028264449472040883375343009672660558478883971697873890940",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb24a214457a5f23c977d26b03ed34b9b32d3f1dccf385a15bff308cb65464504",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
