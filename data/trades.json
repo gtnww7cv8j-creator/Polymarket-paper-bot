@@ -9706,24 +9706,6 @@
     "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   },
   {
-    "id": "0x6ad5b071c11a96254105542bf49b4008e41aaf4640356f32a0bce9c949393f4b:40986953706891863795352704502907131849111486545765840540557402899436434589883:BUY",
-    "time": 1798490351773,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Bank of Russia make no change to the key rate at the April meeting?",
-    "slug": "will-the-bank-of-russia-make-no-change-to-the-key-rate-at-the-april-2027-meeting",
-    "outcome": "No",
-    "asset": "40986953706891863795352704502907131849111486545765840540557402899436434589883",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6ad5b071c11a96254105542bf49b4008e41aaf4640356f32a0bce9c949393f4b",
-    "reason": "settles 2027-04-30, more than 2 days out"
-  },
-  {
     "id": "0x49d4711c31cc1c653353634cd0b246aa4af2f2fe1acabc5691e344b9b20aae28:88400699392388282207908721975901712418884321802390316323097382317086191729315:BUY",
     "time": 1798490351779,
     "status": "SKIPPED",
@@ -15403,5 +15385,23 @@
     "pnl": null,
     "sourceTx": "0x59de7da1749ce4bc30839b4060aa2ef740ae545892a027f11714dadd86e04dc8",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x84749f3a81c8d6346c7e721299d871dc134457877a4ecd7165a01578f5d58bff:1118739923028053639337282379535066711667950854858650030112973690100531593985:BUY",
+    "time": 1798498026324,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Democratic 2028 presidential odds 68-70% on January 1?",
+    "slug": "democratic-2028-presidential-odds-68-70-on-january-1",
+    "outcome": "No",
+    "asset": "1118739923028053639337282379535066711667950854858650030112973690100531593985",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x84749f3a81c8d6346c7e721299d871dc134457877a4ecd7165a01578f5d58bff",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
