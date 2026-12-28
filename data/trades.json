@@ -14215,5 +14215,39 @@
     "pnl": null,
     "sourceTx": "0xece6a67bb508fde2bf5fdb57d3aa4a3c69da8957059446dd8fab3c6d6a65f4dd",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:1200399828837118405056838557272773747992783766496166398665077218257802362881",
+    "time": 1798422823138,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
+    "traderName": "",
+    "title": "Will Manchester United FC win on 2026-12-27?",
+    "slug": "epl-mun-not-2026-12-27-mun",
+    "outcome": "No",
+    "asset": "1200399828837118405056838557272773747992783766496166398665077218257802362881",
+    "price": 0,
+    "shares": 0.06,
+    "usd": 0,
+    "pnl": -0.0288,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:743626842554151386577474535903374378558844079590678964058236859375775907841",
+    "time": 1798422836415,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "",
+    "title": "Wizards vs. Cavaliers: O/U 230.5",
+    "slug": "nba-was-cle-2026-12-27-total-230pt5",
+    "outcome": "Under",
+    "asset": "743626842554151386577474535903374378558844079590678964058236859375775907841",
+    "price": 1,
+    "shares": 1.96,
+    "usd": 1.96,
+    "pnl": 0.8328,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
