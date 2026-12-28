@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4c850625dd107d49ec2ebd0850e1f9c26fbab15cbe8493574286c739b4bd82a6:956741469756846046709788218296634743103526314020094377671010517815106996225:BUY",
-    "time": 1798461626315,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Cape Town be 27°C on December 28?",
-    "slug": "highest-temperature-in-cape-town-on-december-28-2026-27c",
-    "outcome": "No",
-    "asset": "956741469756846046709788218296634743103526314020094377671010517815106996225",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4c850625dd107d49ec2ebd0850e1f9c26fbab15cbe8493574286c739b4bd82a6",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xbc8946d067efe25d7e1cc9974069bcad63152b17933feb96866c18ac1d178369:956741469756846046709788218296634743103526314020094377671010517815106995713:BUY",
     "time": 1798461626779,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0xe32c4251a5ebec96ceff272a3072e21496d5e1d63abce3d2a53c6f7f87e3250b",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x1601e2a5c9765801db932c1eac3f0c9b5537b75d62fbb709d8529f2c9add7254:1257247565147083013211410932659884914096891061011105782063675099759360607233:BUY",
+    "time": 1798466292628,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in New York City be between 46°F and 47°F on December 28?",
+    "slug": "highest-temperature-in-nyc-on-december-28-2026-46f-47f",
+    "outcome": "No",
+    "asset": "1257247565147083013211410932659884914096891061011105782063675099759360607233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1601e2a5c9765801db932c1eac3f0c9b5537b75d62fbb709d8529f2c9add7254",
+    "reason": "not offered on Polymarket US: different weather station (KLGA vs KNYC on Polymarket US)"
   }
 ]
