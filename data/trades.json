@@ -9632,24 +9632,6 @@
     "reason": "trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00"
   },
   {
-    "id": "0xbabc236365161e3dd08ca607ee5a2c62336d80c5d317020bd2c0fc3a01b8c197:1012319138510397087538991245727370905764823134383345814892743154936947147009:BUY",
-    "time": 1798483164682,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Dallas be between 52°F and 53°F on December 30?",
-    "slug": "highest-temperature-in-dallas-on-december-30-2026-52f-53f",
-    "outcome": "No",
-    "asset": "1012319138510397087538991245727370905764823134383345814892743154936947147009",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbabc236365161e3dd08ca607ee5a2c62336d80c5d317020bd2c0fc3a01b8c197",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x1f6438fa3c6a00ceb8347a73dc759efd1a3f0d0eca5a884b2cfb902e910f3ae1:740107680644518269305778752659677049927919356399346000135971026077084549121:BUY",
     "time": 1798483211659,
     "status": "SKIPPED",
@@ -15084,6 +15066,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x8ab5070bfe9964d71d82b7d2d11479d6b62c41e7869c8a31634748abd99c248d",
+    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
+  },
+  {
+    "id": "0x614f2909917d9aff0319e6530ba46052fd24814a3ec8ac9c21347af7070a7757:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
+    "time": 1798488216874,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
+    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
+    "outcome": "No",
+    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x614f2909917d9aff0319e6530ba46052fd24814a3ec8ac9c21347af7070a7757",
     "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
   }
 ]
