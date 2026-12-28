@@ -15085,5 +15085,24 @@
     "pnl": null,
     "sourceTx": "0x3c16dd9958567cfeaf83fc812f98f8cb915a5575a09359f69e2a5ac3e4a5225f",
     "reason": "price 0.998 outside 0.02-0.98"
+  },
+  {
+    "id": "0xdc0777e05101814268ff47e255c6daf29a6d7c2efbefb8ff623a914795782aac:1190205359127728762896356253688864203450872795977910582456076843618905622017:BUY",
+    "time": 1798488562565,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Austin be between 66°F and 67°F on December 28?",
+    "slug": "highest-temperature-in-austin-on-december-28-2026-66f-67f",
+    "outcome": "No",
+    "asset": "1190205359127728762896356253688864203450872795977910582456076843618905622017",
+    "price": 0.23,
+    "shares": 10,
+    "usd": 2.34,
+    "pnl": null,
+    "sourceTx": "0xdc0777e05101814268ff47e255c6daf29a6d7c2efbefb8ff623a914795782aac",
+    "fee": 0.04,
+    "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   }
 ]
