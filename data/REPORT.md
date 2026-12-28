@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:39:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:40:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.50 | **-$77.50** | $3.59 | -$78.87 | $11.97 | 17 | 59 / 51 / 15 |
+| $87.67 | **-$77.33** | $3.59 | -$78.87 | $11.97 | 17 | 59 / 51 / 15 |
 
 ## Open bets
 
@@ -14,8 +14,8 @@ _Updated Mon, 28 Dec 2026 02:39:42 GMT · paper money only · Polymarket US pric
 | Pacers vs. Nuggets | Nuggets | $16.03 | $20.07 | 0x52685279 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $18.35 | 0x958bdb8a |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $17.16 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $3.30 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.05 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $3.44 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.08 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.43 | 0x52685279 |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.17 | 0x52685279 |
