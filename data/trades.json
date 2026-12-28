@@ -9613,24 +9613,6 @@
     "reason": "trader paid 0.65 · trader bet $18750 vs usual $38 (490.6x) · trimmed to $3.84 by the $31.31 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 5.86 contracts avg 0.65 · fee $0.03"
   },
   {
-    "id": "0x7cbccfaffb196c9da978e6e89b40d9ebcf4cca76e2296cd492ea4233df413b09:909480627302240283717497487854064898768689278725899414734997424872735376384:BUY",
-    "time": 1798481912581,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Cory Booker win the Michigan Democratic primary?",
-    "slug": "will-cory-booker-win-the-michigan-democratic-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "909480627302240283717497487854064898768689278725899414734997424872735376384",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7cbccfaffb196c9da978e6e89b40d9ebcf4cca76e2296cd492ea4233df413b09",
-    "reason": "settles 2028-02-23, more than 2 days out"
-  },
-  {
     "id": "0xeaae9c913e627e1a7676c9c6a7786667424e17e0c6b2b2040432fd6cf5cb8204:909480627302240283717497487854064898768689278725899414734997424872735377664:BUY",
     "time": 1798481912588,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0x03a14ba2d5f2f6874a4a8443f5f8b896da842d894e2864c3a1e60327ca322f8a",
     "reason": "not offered on Polymarket US: no Dallas temperature market on Polymarket US"
+  },
+  {
+    "id": "0xbdf6488e9f51afd612b33995a2fc1b24e039b9d52c28ce2a484631352f8acce0:1123466561196628522750424223707191194449954025515436554089563348963868803328:BUY",
+    "time": 1798486300322,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Nodirbek Abdusattorov win the 2026 FIDE World Blitz Open Championship?",
+    "slug": "will-nodirbek-abdusattorov-win-the-2026-fide-world-blitz-open-championship",
+    "outcome": "Yes",
+    "asset": "1123466561196628522750424223707191194449954025515436554089563348963868803328",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbdf6488e9f51afd612b33995a2fc1b24e039b9d52c28ce2a484631352f8acce0",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
