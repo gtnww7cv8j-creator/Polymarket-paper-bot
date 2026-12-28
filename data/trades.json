@@ -9500,24 +9500,6 @@
     "reason": "trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0xba08db9925aa8c5f55686fcdd4b7e357da1865e474dfe23575c49e275f343423:1321975796058128864747990035838292192204430623888824032391749411864571807489:BUY",
-    "time": 1798471792905,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Munich be 9°C on December 28?",
-    "slug": "highest-temperature-in-munich-on-december-28-2026-9c",
-    "outcome": "No",
-    "asset": "1321975796058128864747990035838292192204430623888824032391749411864571807489",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xba08db9925aa8c5f55686fcdd4b7e357da1865e474dfe23575c49e275f343423",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xbfea0e98788789033a1eeb493210d6b24b5349b7ac5fd249522fee386d4d2d83:1321975796058128864747990035838292192204430623888824032391749411864571807489:BUY",
     "time": 1798471850627,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x379ae0361d866e884c84fc8ef18270aabb61d290333a832ea30aee4fb91e01e5",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0c45308e796912f3ee9482e2c671059dd251ef5af15c8bb2f7713b9383d106ef:1617879702934959656045694959370072975110945765643498188517249240964953800704:BUY",
+    "time": 1798476941412,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Scunthorpe United FC (-1.5) AND Dagenham and Redbridge FC vs. Maidstone United FC: O/U 4.5 AND Will Gateshead FC win on 2026-12-28?",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1617879702934959656045694959370072975110945765643498188517249240964953800704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0c45308e796912f3ee9482e2c671059dd251ef5af15c8bb2f7713b9383d106ef",
+    "reason": "no settle date"
   }
 ]
