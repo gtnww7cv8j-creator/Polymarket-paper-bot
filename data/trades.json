@@ -9556,24 +9556,6 @@
     "reason": "Polymarket US /markets/tc-temp-sfohigh-2026-12-28-gte56lt57f/book -> rate limited"
   },
   {
-    "id": "0x568fa653ec4cae1f79ab1eb1994379351c12c1cb10b396f46575906a193d63c4:1058638923119963642036893719420845682327860043359153126265181704006701940736:BUY",
-    "time": 1798480803821,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Vop Osili win the 2027 Indianapolis mayoral election?",
-    "slug": "will-vop-osili-win-the-2027-indianapolis-mayoral-election",
-    "outcome": "Yes",
-    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701940736",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x568fa653ec4cae1f79ab1eb1994379351c12c1cb10b396f46575906a193d63c4",
-    "reason": "settles 2027-11-03, more than 2 days out"
-  },
-  {
     "id": "0xb72d92342fa750a04a061a5348463a60a30d077847ed12c9cbfb705d96880ef5:1027426998759950753893163489222528022778560206638128488000316169196109039104:BUY",
     "time": 1798480850970,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0x8fa443257a4b5ab7463b5022f563c15de9191ed7227e7d4ebacba3bed21225b3",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xbf3687d91dde04d0d5985c637f0c1df12ea958991b0e068711ca656958f63cdc:998636806963669426232937799233271143522183504418310256876150416183463510272:BUY",
+    "time": 1798485673932,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marco Rubio win the New Hampshire Republican primary?",
+    "slug": "will-marco-rubio-win-the-new-hampshire-republican-presidential-primary-2028",
+    "outcome": "Yes",
+    "asset": "998636806963669426232937799233271143522183504418310256876150416183463510272",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf3687d91dde04d0d5985c637f0c1df12ea958991b0e068711ca656958f63cdc",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
