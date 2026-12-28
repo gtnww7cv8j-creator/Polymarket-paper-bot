@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0xff910a85cfc8d74b41565c1c34a8226825db66266a09b7a4913fed4947ca6493:1229914756789825830297616682472150908984182341696321146485474770881932690176:BUY",
-    "time": 1798470411852,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Praggnanandhaa Rameshbabu win the 2026 FIDE World Rapid Open Championship?",
-    "slug": "will-praggnanandhaa-rameshbabu-win-the-2026-fide-world-rapid-open-championship",
-    "outcome": "Yes",
-    "asset": "1229914756789825830297616682472150908984182341696321146485474770881932690176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xff910a85cfc8d74b41565c1c34a8226825db66266a09b7a4913fed4947ca6493",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x8f784f36c2a1031487dbbe572c319909defd02e0e7ce829802b6d35a3ead0098:1284381574975323784572371710632087486858993581440261606029986771278439122945:BUY",
     "time": 1798470411979,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0xdac5d1cde388fbfbc88a92fabdf2a9c83cc5a6b711b32665adcefec2c4cc5fe3",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xb980773b601c88e43e3087bf6875b9735b44feec3439162942129f3f95115d4d:1058638923119963642036893719420845682327860043359153126265181704006701941760:BUY",
+    "time": 1798475833725,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Fady Qaddoura win the 2027 Indianapolis mayoral election?",
+    "slug": "will-fady-qaddoura-win-the-2027-indianapolis-mayoral-election",
+    "outcome": "Yes",
+    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb980773b601c88e43e3087bf6875b9735b44feec3439162942129f3f95115d4d",
+    "reason": "settles 2027-11-03, more than 2 days out"
   }
 ]
