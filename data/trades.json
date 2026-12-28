@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x73b56fdce6262b0b38ca2723e7e9e2374d85b686d343a3839b347a2bbaf93eba:60094516906389622370751224001253224654585484012476442350895798832878301366549:BUY",
-    "time": 1798459613550,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Isaiah Likely be the highest-scoring TE of the 2026-27 NFL season?",
-    "slug": "will-isaiah-likely-be-the-highest-scoring-te-of-the-2026-27-nfl-season-20260806224131160",
-    "outcome": "No",
-    "asset": "60094516906389622370751224001253224654585484012476442350895798832878301366549",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x73b56fdce6262b0b38ca2723e7e9e2374d85b686d343a3839b347a2bbaf93eba",
-    "reason": "settles 2027-01-27, more than 2 days out"
-  },
-  {
     "id": "0x0cb90c006a897d98de99a2df53c426e8d4058ba47049970f93c896f8ab2f10e5:15613652435294043643345484491379824311426993250206585955618329630552175811020:BUY",
     "time": 1798459613570,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xef606bbb4696da497f73ce41c65e5baf2b3b07c2c6d4febe18babd2fe4a739f4",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x66b7452e1b5e9e31b2541ae5d0bcbe70db0e75151e3ab42bc8b867cf37adf926:83518818261174697310684767947138339552444045921703606483385377769430725175191:BUY",
+    "time": 1798464096023,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 25 and 34 on December 31?",
+    "slug": "will-the-fear-greed-index-be-25-34-on-december-31-2026",
+    "outcome": "No",
+    "asset": "83518818261174697310684767947138339552444045921703606483385377769430725175191",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x66b7452e1b5e9e31b2541ae5d0bcbe70db0e75151e3ab42bc8b867cf37adf926",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
