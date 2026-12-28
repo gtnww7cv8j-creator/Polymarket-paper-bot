@@ -9632,24 +9632,6 @@
     "reason": "trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00"
   },
   {
-    "id": "0x2644beadf813b03eecda1c150248fe528bdc4f4e9ea2b2248c1ec3f68b1fb28b:12649168108416866741765954782499752709846575294562915416418198500201098734310:BUY",
-    "time": 1798483045098,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ilia Topuria fight Paddy Pimblett next?",
-    "slug": "will-ilia-topuria-fight-paddy-pimblett-next-20260616144856073",
-    "outcome": "No",
-    "asset": "12649168108416866741765954782499752709846575294562915416418198500201098734310",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2644beadf813b03eecda1c150248fe528bdc4f4e9ea2b2248c1ec3f68b1fb28b",
-    "reason": "settles 2027-06-17, more than 2 days out"
-  },
-  {
     "id": "0x6cbc91218c8873ac8713db95307d304ddc7c87b7d5f7a19f49b0e0fced267193:1041139869955728629576156438676270248215511910372150349723875921586567513601:BUY",
     "time": 1798483045835,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0xc4db769c2bae258897df919aaf03f0f6d8b37d823231e7c8dee6ca4f5972d15c",
     "reason": "price 0.9855423016 outside 0.02-0.98"
+  },
+  {
+    "id": "0x94c734db1cf0805dc681944909490fc7a286f280435032a493f4fbc7a48d9980:994457162190290740635409558736399045811561740272098533612278105670158385409:BUY",
+    "time": 1798487991465,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Miami be between 66°F and 67°F on December 28?",
+    "slug": "highest-temperature-in-miami-on-december-28-2026-66f-67f",
+    "outcome": "No",
+    "asset": "994457162190290740635409558736399045811561740272098533612278105670158385409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x94c734db1cf0805dc681944909490fc7a286f280435032a493f4fbc7a48d9980",
+    "reason": "not offered on Polymarket US: Polymarket US has no Miami market with that exact range"
   }
 ]
