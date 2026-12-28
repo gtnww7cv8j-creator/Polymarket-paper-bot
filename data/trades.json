@@ -9538,24 +9538,6 @@
     "reason": "trader paid 0.33 · trader bet $0 vs usual $5 (0.1x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 1.25 contracts avg 0.31 · fee $0.01"
   },
   {
-    "id": "0xa51dceda66dd890dee8abd546d0519bd10ac6bedfe09a8d1f38976ee14b16493:883433811066166800402121823810195585825399469032880218618168756938628661249:BUY",
-    "time": 1798479067105,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Miguel Díaz-Canel attend a US x Cuba diplomatic meeting by June 30, 2027?",
-    "slug": "will-miguel-diaz-canel-attend-a-us-x-cuba-diplomatic-meeting-by-june-30-2027",
-    "outcome": "No",
-    "asset": "883433811066166800402121823810195585825399469032880218618168756938628661249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa51dceda66dd890dee8abd546d0519bd10ac6bedfe09a8d1f38976ee14b16493",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xb3d1d98f2284ccbffd53b50e931e483797aa9d5dc113491b1b6364db858643ff:1270905810504890097506903152430014072375212837251971042773817962350912737025:BUY",
     "time": 1798479113241,
     "status": "SKIPPED",
@@ -15030,5 +15012,23 @@
     "pnl": null,
     "sourceTx": "0xefaf12d115e80b815c6de08192cd2ecfba45141f6088b0f40c0bb9e621422e0c",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x26759e1d851649a481311e8176a7900d844e328ac999027680c44702207fcdef:708933423360252470852274596484944164026730173676559245252798695832360583168:BUY",
+    "time": 1798483434254,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Game Handicap: YeS (-1.5) vs Zero Tenacity (+1.5)",
+    "slug": "dota2-yes-z10-2026-12-28-game-handicap-away-1pt5",
+    "outcome": "Yellow Submarine",
+    "asset": "708933423360252470852274596484944164026730173676559245252798695832360583168",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x26759e1d851649a481311e8176a7900d844e328ac999027680c44702207fcdef",
+    "reason": "not offered on Polymarket US: this kind of bet isn't matched to Polymarket US"
   }
 ]
