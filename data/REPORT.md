@@ -1,31 +1,29 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:31:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:32:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.81 | **-$77.19** | $0.32 | -$80.18 | $11.97 | 21 | 59 / 48 / 15 |
+| $85.72 | **-$79.28** | $3.59 | -$78.84 | $11.97 | 19 | 59 / 49 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $21.79 | 0x958bdb8a |
-| Pacers vs. Nuggets | Nuggets | $16.03 | $19.16 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $16.95 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $19.48 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $3.51 | 0x52685279 |
-| Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $3.24 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $0.59 | 0x52685279 |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $23.82 | 0x958bdb8a |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $20.09 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $16.80 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.08 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $1.93 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $0.71 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.43 | 0x52685279 |
-| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.12 | 0x52685279 |
-| Spread: Lions (-6.5) | Lions | $0.26 | $0.26 | 0x958bdb8a |
-| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.38 | 0x52685279 |
+| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.14 | 0x52685279 |
+| Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
+| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.40 | 0x52685279 |
 | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.12 | 0x52685279 |
-| Hawks vs. Spurs | Hawks | $0.12 | $0.12 | 0x52685279 |
-| Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.09 | 0x52685279 |
-| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.08 | 0x52685279 |
+| Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.08 | 0x52685279 |
+| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.09 | 0x52685279 |
 | Spread: Pistons (-1.5) | Trail Blazers | $0.05 | $0.00 | 0xf4f38147 |
 | 76ers vs. Clippers | Clippers | $0.02 | $0.02 | 0x52685279 |
 | Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.02 | $0.00 | 0x52685279 |
@@ -36,6 +34,7 @@ _Updated Mon, 28 Dec 2026 02:31:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 02:31 | SETTLED | Hawks vs. Spurs | Hawks | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
 | 12-28 02:30 | SETTLED | Hawks vs. Spurs: O/U 217.5 | Over | $3.27 | $1.45 | market resolved: won (Polymarket US) |
 | 12-28 02:29 | SETTLED | Spread: Spurs (-8.5) | Hawks | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
 | 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $4.88 |  | trader paid 0.5200000003 · trader bet $310 vs usual $14 (21.5x) · trimmed to $4.88 by the $24.01 bet limit · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 9.39 contracts avg 0.514 · fee $0.05 |
@@ -75,4 +74,3 @@ _Updated Mon, 28 Dec 2026 02:31:26 GMT · paper money only · Polymarket US pric
 | 12-28 00:16 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.02 |  | trader paid 0.4900001785 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.04 contracts avg 0.493 · fee $0.00 |
 | 12-28 00:16 | BUY | Grizzlies vs. Lakers | Lakers | $0.02 |  | trader paid 0.46 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.04 contracts avg 0.469 · fee $0.00 |
 | 12-28 00:05 | BUY | Hawks vs. Spurs | Hawks | $0.06 |  | trader paid 0.36 · trader bet $1 vs usual $92 (0.0x) · Polymarket US aec-nba-atl-sa-2026-12-27-v2 · 0.16 contracts avg 0.369 · fee $0.00 |
-| 12-28 00:05 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.05 |  | trader paid 0.49 · trader bet $1 vs usual $93 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.1 contracts avg 0.494 · fee $0.00 |
