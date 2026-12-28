@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4aee8487c62d92f4a86accb02c8cd4b1efdf05475e1504adc8c3b2ae64d92908:1260234470245340582436668038625035932731881111726933550221821350968844877825:BUY",
-    "time": 1798443006812,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the lowest temperature in Austin be 27°F or below on December 28?",
-    "slug": "lowest-temperature-in-austin-on-december-28-2026-27forbelow",
-    "outcome": "No",
-    "asset": "1260234470245340582436668038625035932731881111726933550221821350968844877825",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4aee8487c62d92f4a86accb02c8cd4b1efdf05475e1504adc8c3b2ae64d92908",
-    "reason": "not offered on Polymarket US: Polymarket US has no Austin market with that exact range"
-  },
-  {
     "id": "0xe2682376fd1dd5f2b22482d1a2c374c7379f8a0c20723a6b4011cb414e957c8a:60320775210574023394720055740565254740760539232866853331847776830696348607266:BUY",
     "time": 1798443006825,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x9aeb018d2ac08a04648ca621a08dab2cc16585979ba34ca399cfb7af5611ee3a",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd199df26c9075cf19bf3e7fa631d2371d335022a3cc6f2cf9af1ff2e79c92f88:617626760141709078306891714874316462464747609493276521439502551912535818240:BUY",
+    "time": 1798448067193,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: potn9ki vs Eclipse - Game 1 Winner",
+    "slug": "dota2-p-ecp-2026-12-28-game1",
+    "outcome": "potn9ki",
+    "asset": "617626760141709078306891714874316462464747609493276521439502551912535818240",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd199df26c9075cf19bf3e7fa631d2371d335022a3cc6f2cf9af1ff2e79c92f88",
+    "reason": "not offered on Polymarket US: no Game 1 winner market on Polymarket US"
   }
 ]
