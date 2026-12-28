@@ -9556,24 +9556,6 @@
     "reason": "Polymarket US /markets/tc-temp-sfohigh-2026-12-28-gte56lt57f/book -> rate limited"
   },
   {
-    "id": "0x2b94faca1347011fc34585230d1caf6c6def4b1c2355e29cab143b69a99fd714:25325539941664376070266914717801918949165018021029666866895090558576358824815:BUY",
-    "time": 1798480803518,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Dune: Messiah\" make it into the IMDb Top 250?",
-    "slug": "will-dune-messiah-make-it-into-the-imdb-top-250",
-    "outcome": "Yes",
-    "asset": "25325539941664376070266914717801918949165018021029666866895090558576358824815",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2b94faca1347011fc34585230d1caf6c6def4b1c2355e29cab143b69a99fd714",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x568fa653ec4cae1f79ab1eb1994379351c12c1cb10b396f46575906a193d63c4:1058638923119963642036893719420845682327860043359153126265181704006701940736:BUY",
     "time": 1798480803821,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0xe53e312369e5fd87519baec0071a17c611476a24570ad0c14cf05c0a763be757",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x8fa443257a4b5ab7463b5022f563c15de9191ed7227e7d4ebacba3bed21225b3:1059479438603677077894230125683543887045583014377858360844577619011824523777:BUY",
+    "time": 1798485570491,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) be released on December 29, 2026?",
+    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
+    "outcome": "No",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824523777",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8fa443257a4b5ab7463b5022f563c15de9191ed7227e7d4ebacba3bed21225b3",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
