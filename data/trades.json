@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x869520eafcfc0fae254b7bc0d3b984288b54e440d083b52fd4093e727a4656a9:58930800660764356294936330451947422989397835550763798431610064359928332511283:BUY",
-    "time": 1798435148568,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yin Li be a member of China’s 21st Politburo Standing Committee?",
-    "slug": "will-yin-li-be-a-member-of-chinas-21st-politburo-standing-committee",
-    "outcome": "Yes",
-    "asset": "58930800660764356294936330451947422989397835550763798431610064359928332511283",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x869520eafcfc0fae254b7bc0d3b984288b54e440d083b52fd4093e727a4656a9",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x626bc463fe83670a7cc4fd07efe8e0ad3704ac41a254ab0f7a919aa4ec48a085:566263610805215319641620718758586352803743419853099090975412466128428990465:BUY",
     "time": 1798435183773,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xe6109f4a0cf79b182958ee53060bb3c1e1300bf21f6bbb25237f50354aab52bd",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x376b4f716ff84b8831ff1e53fe5cb8a126edf29d79c4a2c70e51f40cdc809a30:56293823111732961432066278893121202233120391731624403083480617597050536968376:BUY",
+    "time": 1798439594322,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Ángela Aguilar & Christian Nodal split in 2026?",
+    "slug": "ngela-aguilar-christian-nodal-split-in-2026",
+    "outcome": "Yes",
+    "asset": "56293823111732961432066278893121202233120391731624403083480617597050536968376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x376b4f716ff84b8831ff1e53fe5cb8a126edf29d79c4a2c70e51f40cdc809a30",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
