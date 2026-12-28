@@ -5265,7 +5265,7 @@
       "cost": 31.3194,
       "copiedFrom": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
       "openedAt": 1798471055447,
-      "lastPrice": 0.5448,
+      "lastPrice": 0.5348,
       "game": "nhl-las-min-2026-12-28",
       "crypto": false,
       "question": "nhl-las-min-2026-12-28:spreads",
@@ -5301,7 +5301,7 @@
       "cost": 10.5615,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798481167904,
-      "lastPrice": 0.46,
+      "lastPrice": 0.56,
       "game": "highest-temperature-in-san-francisco-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-san-francisco-on-december-28-2026",
@@ -5328,6 +5328,6 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798493095796,
+  "updatedAt": 1798493154970,
   "startedAt": 1798025360029
 }
