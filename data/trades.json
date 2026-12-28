@@ -9594,24 +9594,6 @@
     "reason": "trader paid 0.66 · trader bet $51928 vs usual $38 (1358.7x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 18.84 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0xcfb37bd774986e2820dd54814f9dc4331434e2941ef356c340d165d82d9878a5:1032953270314864342006573857914624265564971164871584175800924861086646141184:BUY",
-    "time": 1798481570382,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will London have between 20-40mm of precipitation in January?",
-    "slug": "will-london-have-between-20-40mm-of-precipitation-in-january",
-    "outcome": "Yes",
-    "asset": "1032953270314864342006573857914624265564971164871584175800924861086646141184",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcfb37bd774986e2820dd54814f9dc4331434e2941ef356c340d165d82d9878a5",
-    "reason": "settles 2027-04-08, more than 2 days out"
-  },
-  {
     "id": "0x9e2a22e391faa1dca92c7cf1e06a1be33b7db0732b07ebd918846809400ea94e:1032953270314864342006573857914624265564971164871584175800924861086646141696:BUY",
     "time": 1798481570389,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0x8e8c7970b157de997f61b902a7f15a3c530779ae4cb5a8a848d79f1274d342fe",
     "reason": "trade too old to copy"
+  },
+  {
+    "id": "0xde7f12bd382e53af60f331f1ffcdbb73ed31478ee4360e69f415b14e6a2b999a:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
+    "time": 1798485852148,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
+    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
+    "outcome": "No",
+    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xde7f12bd382e53af60f331f1ffcdbb73ed31478ee4360e69f415b14e6a2b999a",
+    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
   }
 ]
