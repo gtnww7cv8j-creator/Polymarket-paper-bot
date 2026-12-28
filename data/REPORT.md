@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 21:33:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 21:34:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $138.73 | **-$26.27** | $55.32 | -$34.61 | $12.91 | 7 | 69 / 59 / 16 |
+| $138.92 | **-$26.08** | $55.32 | -$34.61 | $12.91 | 7 | 69 / 59 / 16 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Mon, 28 Dec 2026 21:33:22 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $46.85 | 0x5fdd66ff |
 | Giants vs. Lions | Giants | $27.03 | $26.62 | surfandturf |
-| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $5.30 | e46m3 |
+| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $5.49 | e46m3 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.90 | 0x52685279 |
