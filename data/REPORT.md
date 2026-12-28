@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 03:52:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 03:53:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $80.08 | **-$84.92** | $24.44 | -$82.15 | $11.97 | 13 | 61 / 53 / 15 |
+| $81.04 | **-$83.96** | $24.44 | -$82.15 | $11.97 | 13 | 61 / 53 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $36.03 | 0x958bdb8a |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $5.11 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $10.24 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.88 | 0x52685279 |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $36.87 | 0x958bdb8a |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $5.69 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $9.96 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.78 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
-| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.25 | 0x52685279 |
-| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.33 | 0x52685279 |
+| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.15 | 0x52685279 |
+| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.30 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
-| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.17 | 0x52685279 |
+| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.20 | 0x52685279 |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.03 | 0x52685279 |
-| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.14 | 0x52685279 |
-| 76ers vs. Clippers | Clippers | $0.02 | $0.01 | 0x52685279 |
+| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.15 | 0x52685279 |
+| 76ers vs. Clippers | Clippers | $0.02 | $0.03 | 0x52685279 |
 | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 | $0.01 | 0x52685279 |
 
 ## Latest trades
