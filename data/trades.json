@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x507448016b77c5837b9d46e47e62819691e5e5960111c602e88cb05aee0a1695:1028190741224160672357443111725137170514757420859293588389411492418098825216:BUY",
-    "time": 1798442460059,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
-    "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-december-28-2026",
-    "outcome": "Yes",
-    "asset": "1028190741224160672357443111725137170514757420859293588389411492418098825216",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x507448016b77c5837b9d46e47e62819691e5e5960111c602e88cb05aee0a1695",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x96315f75e713bfce05e021ff900c47d39da3642849220bd9205ce5574b71ac69:1028190741224160672357443111725137170514757420859293588389411492418098825472:BUY",
     "time": 1798442460065,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x3f6c18838a6d7a4ea9e9748a20685764804ed5f6ce777a8cca21f8a74896fd4c",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xf8cca1e3fb7af8ec18e80d77840c001539ba94326f8522f1c975875f2d20adfc:72403961882513291027488635369392351537978210037272426291605914946867502956834:BUY",
+    "time": 1798447482746,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Ex-Cuba leader Raul Castro in US custody by December 31?",
+    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31",
+    "outcome": "Yes",
+    "asset": "72403961882513291027488635369392351537978210037272426291605914946867502956834",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8cca1e3fb7af8ec18e80d77840c001539ba94326f8522f1c975875f2d20adfc",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
