@@ -5301,7 +5301,7 @@
       "cost": 34.869,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798493053364,
-      "lastPrice": 0.265,
+      "lastPrice": 0.264,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:moneyline",
@@ -5328,6 +5328,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798494484437,
+  "updatedAt": 1798494515228,
   "startedAt": 1798025360029
 }
