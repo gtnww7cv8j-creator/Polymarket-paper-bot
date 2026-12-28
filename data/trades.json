@@ -9613,24 +9613,6 @@
     "reason": "trader paid 0.65 · trader bet $18750 vs usual $38 (490.6x) · trimmed to $3.84 by the $31.31 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 5.86 contracts avg 0.65 · fee $0.03"
   },
   {
-    "id": "0x038c09e84e6e5fc11bf0fb9b748bfe542508cd10f4c973822e35e9d534737cbe:1190205359127728762896356253688864203450872795977910582456076843618905622017:BUY",
-    "time": 1798482746287,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Austin be between 66°F and 67°F on December 28?",
-    "slug": "highest-temperature-in-austin-on-december-28-2026-66f-67f",
-    "outcome": "No",
-    "asset": "1190205359127728762896356253688864203450872795977910582456076843618905622017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x038c09e84e6e5fc11bf0fb9b748bfe542508cd10f4c973822e35e9d534737cbe",
-    "reason": "slippage: average fill 0.3875 vs trader's 0.37 (4.7% higher, max 3%)"
-  },
-  {
     "id": "0x9fdebe55d075ce1883be19ecc33c20fed8a8fe45ec2ab3fe5653a2f810d0d743:619959050307058482231925712752678686140175066286557526712642458637249282049:BUY",
     "time": 1798482746984,
     "status": "FILLED",
@@ -9648,24 +9630,6 @@
     "sourceTx": "0x9fdebe55d075ce1883be19ecc33c20fed8a8fe45ec2ab3fe5653a2f810d0d743",
     "fee": 0,
     "reason": "trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00"
-  },
-  {
-    "id": "0xd5227e83ab67fecdcdc3b510fea4b3f7b682d5e53fe7cbcd214b225d14dee3a1:903178513586464683710154493296393886774322650573148178933167734051984900097:BUY",
-    "time": 1798482818239,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Zelenskyy speak to Putin by December 31, 2027?",
-    "slug": "will-zelenskyy-speak-to-putin-by-december-31-2027",
-    "outcome": "No",
-    "asset": "903178513586464683710154493296393886774322650573148178933167734051984900097",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd5227e83ab67fecdcdc3b510fea4b3f7b682d5e53fe7cbcd214b225d14dee3a1",
-    "reason": "settles 2028-01-01, more than 2 days out"
   },
   {
     "id": "0xe10ecf3be8b2d456b608bc06e70f6788413ae49c385249e851b1af559c5165e3:96500799063906186022576648571300288413183615896187754644030989415933169536436:BUY",
@@ -15085,5 +15049,41 @@
     "pnl": null,
     "sourceTx": "0x95bffe6dc6c0839db421456e8bc09ebcd9880cc5a4dabd7ac2c759ebfa2258e4",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0xdbeae5b20ffe10670491e43ef81483ac8b788b780f1c824c4e8b4e2b2e4bfa22:1187271249428618963387596010826266540839090733481436217940940614366119592961:BUY",
+    "time": 1798487872475,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Trump not sign the chip export bill by January 8?",
+    "slug": "will-trump-not-sign-the-chip-export-bill-by-january-8",
+    "outcome": "No",
+    "asset": "1187271249428618963387596010826266540839090733481436217940940614366119592961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbeae5b20ffe10670491e43ef81483ac8b788b780f1c824c4e8b4e2b2e4bfa22",
+    "reason": "settles 2027-01-09, more than 2 days out"
+  },
+  {
+    "id": "0x2936c7a3054205c41c4bf536dbc4edef6676545fd117cdb6e8ba3c0a4899ba37:1187271249428618963387596010826266540839090733481436217940940614366119592449:BUY",
+    "time": 1798487872609,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Trump sign the chip export bill from December 29 to 31?",
+    "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
+    "outcome": "No",
+    "asset": "1187271249428618963387596010826266540839090733481436217940940614366119592449",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2936c7a3054205c41c4bf536dbc4edef6676545fd117cdb6e8ba3c0a4899ba37",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
