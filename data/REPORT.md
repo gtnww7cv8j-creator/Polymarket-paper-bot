@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 00:28:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 00:29:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.41 | **-$73.59** | $1.10 | -$56.50 | $11.73 | 34 | 50 / 40 / 16 |
+| $91.19 | **-$73.81** | $0.46 | -$56.50 | $11.73 | 34 | 50 / 40 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Pacers vs. Nuggets | Nuggets | $16.03 | $16.77 | HomeRunHazard |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.15 | Multicoloured-Serf |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $14.00 | Multicoloured-Serf |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $1.75 | HomeRunHazard |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $14.40 | HomeRunHazard |
 | Spread: Cavaliers (-14.5) | Wizards | $13.99 | $16.20 | HomeRunHazard |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $6.53 | HomeRunHazard |
-| Nets vs. Knicks | Knicks | $5.07 | $3.87 | HomeRunHazard |
+| Nets vs. Knicks | Knicks | $5.70 | $4.50 | HomeRunHazard |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | Multicoloured-Serf |
 | Wizards vs. Cavaliers | Cavaliers | $2.90 | $2.80 | HomeRunHazard |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | Multicoloured-Serf |
@@ -25,7 +25,7 @@ _Updated Mon, 28 Dec 2026 00:28:32 GMT · paper money only · Polymarket US pric
 | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.13 | $1.12 | HomeRunHazard |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.78 | HomeRunHazard |
 | Army vs. Virginia Tech | Army | $0.95 | $1.14 | HomeRunHazard |
-| Spread: Jazz (-3.5) | Kings | $0.91 | $0.45 | HomeRunHazard |
+| Spread: Jazz (-3.5) | Kings | $0.91 | $0.38 | HomeRunHazard |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.17 | HomeRunHazard |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.30 | HomeRunHazard |
 | Bucks vs. Magic | Magic | $0.32 | $0.37 | HomeRunHazard |
@@ -49,6 +49,8 @@ _Updated Mon, 28 Dec 2026 00:28:32 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.29 |  | trader paid 0.62 · trader bet $8 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.47 contracts avg 0.609 · fee $0.00 |
+| 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.35 |  | trader paid 0.62 · trader bet $10 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.57 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:28 | BUY | Nets vs. Knicks | Knicks | $0.00 |  | Polymarket US /markets/aec-nba-bkn-ny-2026-12-27-v2/book -> rate limited |
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000076 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.08 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000671 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.09 contracts avg 0.609 · fee $0.00 |
@@ -87,5 +89,3 @@ _Updated Mon, 28 Dec 2026 00:28:32 GMT · paper money only · Polymarket US pric
 | 12-27 21:25 | BUY | 49ers vs. Chiefs | 49ers | $0.04 |  | trader paid 0.51 · trader bet $3 vs usual $321 (0.0x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 0.07 contracts avg 0.508 · fee $0.00 |
 | 12-27 21:24 | BUY | Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.02 |  | trader paid 0.5699998445 · trader bet $0 vs usual $26 (0.0x) · Polymarket US tsc-nba-por-det-2026-12-27-215pt5 · 0.03 contracts avg 0.58 · fee $0.00 |
 | 12-27 21:23 | BUY | Spread: 49ers (-3.5) | 49ers | $0.10 |  | trader paid 0.36 · trader bet $1 vs usual $30 (0.0x) · Polymarket US asc-nfl-sf-kc-2026-12-27-neg-3pt5 · 0.27 contracts avg 0.37 · fee $0.00 |
-| 12-27 21:22 | SETTLED | Buccaneers vs. Falcons | Falcons | $0.00 | -$14.56 | market resolved: lost (Polymarket US) |
-| 12-27 21:22 | SETTLED | Cardinals vs. Saints | Saints | $0.20 | $0.05 | market resolved: won (Polymarket US) |
