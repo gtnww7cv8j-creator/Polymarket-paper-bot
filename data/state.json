@@ -5265,7 +5265,7 @@
       "cost": 31.3194,
       "copiedFrom": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
       "openedAt": 1798471055447,
-      "lastPrice": 0.5248,
+      "lastPrice": 0.5348,
       "game": "nhl-las-min-2026-12-28",
       "crypto": false,
       "question": "nhl-las-min-2026-12-28:spreads",
@@ -5310,6 +5310,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798492661267,
+  "updatedAt": 1798492689954,
   "startedAt": 1798025360029
 }
