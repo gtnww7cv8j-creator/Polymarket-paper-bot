@@ -5228,7 +5228,7 @@
       "cost": 15.4155,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.2512,
+      "lastPrice": 0.1679,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
@@ -5489,6 +5489,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798428791113,
+  "updatedAt": 1798428855124,
   "startedAt": 1798025360029
 }
