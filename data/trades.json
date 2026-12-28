@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xfa81b7963d3ea3701b8feee97710671eedc16f84d6fd6532030fa8e671627658:34182138339104007964334646776241473005564227470912815714405073727807372908942:BUY",
-    "time": 1798453349398,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-    "slug": "b300-average-rental-price-in-january-2027-above-10pt00",
-    "outcome": "Yes",
-    "asset": "34182138339104007964334646776241473005564227470912815714405073727807372908942",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfa81b7963d3ea3701b8feee97710671eedc16f84d6fd6532030fa8e671627658",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x7b307007027234c1596e1e84b54a1dcc969eaaa0a5a9c5c76656ff1ac8d91dcb:17145772970155534292361119294361327854815463253910054833411588868182255113499:BUY",
     "time": 1798453395289,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x3b760f36e21883baab497c4514f4a7e4dc3ca57336cda9db3901250ce5f3676c",
     "reason": "price 0.99 outside 0.02-0.98"
+  },
+  {
+    "id": "0x93d662ee8821971e7bf1f8abdbc141a3bdbbd0515603ef98db0cd18f23094de7:55404192439775628931124671719520886657525387168536821457706619003199189099864:BUY",
+    "time": 1798458229851,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will David Lisnard win the 2027 French presidential election?",
+    "slug": "will-david-lisnard-win-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "55404192439775628931124671719520886657525387168536821457706619003199189099864",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x93d662ee8821971e7bf1f8abdbc141a3bdbbd0515603ef98db0cd18f23094de7",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
