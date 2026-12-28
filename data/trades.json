@@ -9185,24 +9185,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf5d827b2c4b6da32914d4e93d8692be8f1625fe63b22cd7e9f02a7ad333e27a3:820284362551311240424516192628559485745064745630389924910155120159626362881:SELL",
-    "time": 1798430468260,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x5bf678580f15f3bc9c8cbbf6b1bfd271965526a5",
-    "traderName": "0xF2D5B971B315cDf45E1fb70c3D85d7E6A99122f4-1779888583782",
-    "title": "Bitcoin Up or Down - December 26, 7:15PM-7:20PM ET",
-    "slug": "btc-updown-5m-1798330500",
-    "outcome": "Down",
-    "asset": "820284362551311240424516192628559485745064745630389924910155120159626362881",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf5d827b2c4b6da32914d4e93d8692be8f1625fe63b22cd7e9f02a7ad333e27a3",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x91184038337cef1b14cc0bb1f19667eb3a1cc4a0e4e6067b53f69037515e98b1:514870601202011742117252659564386652574728635065225789356425988900638425089:SELL",
     "time": 1798430468266,
     "status": "SKIPPED",
@@ -14769,6 +14751,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x3d623b64107f42fd8549ae331303bc04203009d73e0c9a55f2a734a5475243cf",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x5e1afa005d4701bef72e005899227279c3dbc748f592f7ff3996539c520f5a7e:566263610805215319641620718758586352803743419853099090975412466128428990464:BUY",
+    "time": 1798433580488,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Lynn Vision vs Wept Xyloid Melancholy - Map 1 Winner",
+    "slug": "cs2-lvg-wxm-2026-12-28-game1",
+    "outcome": "Lynn Vision",
+    "asset": "566263610805215319641620718758586352803743419853099090975412466128428990464",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5e1afa005d4701bef72e005899227279c3dbc748f592f7ff3996539c520f5a7e",
     "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
