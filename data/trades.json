@@ -14266,5 +14266,22 @@
     "pnl": null,
     "sourceTx": "0xcb7998783a29599857876b3149e07dfa944764f867c5db689a2e0928be870065",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:617402179954540709414857491745146602478358870380024315878081651649036681216",
+    "time": 1798423381210,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "",
+    "title": "Titans vs. Raiders",
+    "slug": "nfl-ten-lv-2026-12-27",
+    "outcome": "Titans",
+    "asset": "617402179954540709414857491745146602478358870380024315878081651649036681216",
+    "price": 0,
+    "shares": 0.19,
+    "usd": 0,
+    "pnl": -0.0494,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
