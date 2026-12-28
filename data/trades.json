@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8e1f0bbd02efb5cf3da0def233125f2fc45c67e54cb4d37f557fbe64be379710:1021274010398271556207822881459441130707841721914043531115716133605997543937:BUY",
-    "time": 1798437549197,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Hong Kong be 10°C on December 28?",
-    "slug": "lowest-temperature-in-hong-kong-on-december-28-2026-10c",
-    "outcome": "No",
-    "asset": "1021274010398271556207822881459441130707841721914043531115716133605997543937",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8e1f0bbd02efb5cf3da0def233125f2fc45c67e54cb4d37f557fbe64be379710",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xf3e574533d7257436f077055f910fbbaff08824d59001ecc9aac40cd4007fc2c:1021274010398271556207822881459441130707841721914043531115716133605997544449:BUY",
     "time": 1798437549203,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x42ae9a59468a6e1a89598a848bfdf3dcb7bc4acf455fa39e24a09a9238976bd4",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x2d953152797627272520e8c3209960de74a1056a7b3f3e9b3693ca1d162ded3e:1200564509764411523066930741978657157532024997536498347793645778936849760769:BUY",
+    "time": 1798442186732,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?",
+    "slug": "elon-musk-of-tweets-december-26-december-28-2026-65-89",
+    "outcome": "No",
+    "asset": "1200564509764411523066930741978657157532024997536498347793645778936849760769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2d953152797627272520e8c3209960de74a1056a7b3f3e9b3693ca1d162ded3e",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
