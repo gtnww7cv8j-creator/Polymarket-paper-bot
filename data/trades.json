@@ -15479,5 +15479,24 @@
     "sourceTx": "0x728e6bce1f2f3edb40e7c81a5f3ac44a8c3a09f11a600a0041107d8da3066315",
     "fee": 0.05,
     "reason": "trader paid 0.25 · trader bet $3113 vs usual $4492 (0.7x) · Polymarket US aec-nba-gs-pho-2026-12-28-v2 · 14.14 contracts avg 0.241 · fee $0.05"
+  },
+  {
+    "id": "0x05cb4cb19e7220d7b6e33079417d301e2d51dd48635d150013270fa89b368521:694545761591953157949540145992896273014412040537329347087089612966997262336:BUY",
+    "time": 1798502251325,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Giants vs. Lions",
+    "slug": "nfl-nyg-det-2026-12-29",
+    "outcome": "Giants",
+    "asset": "694545761591953157949540145992896273014412040537329347087089612966997262336",
+    "price": 0.266,
+    "shares": 0.3,
+    "usd": 0.0798,
+    "pnl": null,
+    "sourceTx": "0x05cb4cb19e7220d7b6e33079417d301e2d51dd48635d150013270fa89b368521",
+    "fee": 0,
+    "reason": "trader paid 0.26 · trader bet $2779 vs usual $7 (395.5x) · trimmed to $0.08 by the $36.86 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.3 contracts avg 0.266 · fee $0.00"
   }
 ]
