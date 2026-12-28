@@ -9706,24 +9706,6 @@
     "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   },
   {
-    "id": "0x0b3d71f4e4b2daa417841633dbc7efb92aaab0c7f889467e6984ddc9b682a391:1243493671144837981753550334970674588184869565841622825649437401108422071297:BUY",
-    "time": 1798489037118,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 400-419 tweets from December 22 to December 29, 2026?",
-    "slug": "elon-musk-of-tweets-december-22-december-29-2026-400-419",
-    "outcome": "No",
-    "asset": "1243493671144837981753550334970674588184869565841622825649437401108422071297",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0b3d71f4e4b2daa417841633dbc7efb92aaab0c7f889467e6984ddc9b682a391",
-    "reason": "price 0.996 outside 0.02-0.98"
-  },
-  {
     "id": "0x14eec2db23fb637d7d5419552f1bf7ed9daa706a768ca26b1d97ed466a031779:1243493671144837981753550334970674588184869565841622825649437401108422070529:BUY",
     "time": 1798489037551,
     "status": "SKIPPED",
@@ -15403,5 +15385,23 @@
     "pnl": null,
     "sourceTx": "0x302286568c16ccc335847ba15309fcbc92140c4736c1f8f6d9827d83cb4f7817",
     "reason": "settles 2027-04-19, more than 2 days out"
+  },
+  {
+    "id": "0x2bdf43fc95062dba6cc57724cf3c13beff06a68cd19beaf042634f550a86dc0b:694545761591953157949540145992896273014412040537329347087089612966997262336:BUY",
+    "time": 1798497030714,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Giants vs. Lions",
+    "slug": "nfl-nyg-det-2026-12-29",
+    "outcome": "Giants",
+    "asset": "694545761591953157949540145992896273014412040537329347087089612966997262336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2bdf43fc95062dba6cc57724cf3c13beff06a68cd19beaf042634f550a86dc0b",
+    "reason": "bet limit: already $34.99 on this bet (max $34.83 = 25% of the account)"
   }
 ]
