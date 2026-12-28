@@ -9236,24 +9236,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x152ad2162ccf48d26f0c9a09445ca07db32939c5acea7425667c1cbbf31c5958:799844926185305028584632538349683632567306835258727562820576177629425565696:BUY",
-    "time": 1798431922468,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xee00ba338c59557141789b127927a55f5cc5cea1",
-    "traderName": "S-Works",
-    "title": "76ers vs. Clippers",
-    "slug": "nba-phi-lac-2026-12-27",
-    "outcome": "76ers",
-    "asset": "799844926185305028584632538349683632567306835258727562820576177629425565696",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x152ad2162ccf48d26f0c9a09445ca07db32939c5acea7425667c1cbbf31c5958",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xb5011d656a831ea304ed21cdd92d9bbe3f13ab7c8a97aff953838f58aacf0c42:799844926185305028584632538349683632567306835258727562820576177629425565696:BUY",
     "time": 1798431922490,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x9ca9546307ada09771b420b7f3a83841a2e928e8ada3b3b8926ed758d195d430",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x7e6857c28620b74615c51fa77e868855231b2ebfd2ee712b72d6a1a156bde40e:1256168698406030333804551172677847365405195372377999278143547514948228744705:BUY",
+    "time": 1798435992245,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Beijing be 5°C on December 28?",
+    "slug": "highest-temperature-in-beijing-on-december-28-2026-5c",
+    "outcome": "No",
+    "asset": "1256168698406030333804551172677847365405195372377999278143547514948228744705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7e6857c28620b74615c51fa77e868855231b2ebfd2ee712b72d6a1a156bde40e",
+    "reason": "price 0.999 outside 0.02-0.98"
   }
 ]
