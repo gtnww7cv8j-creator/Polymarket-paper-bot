@@ -9236,24 +9236,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xd50474cb9d6d78ba6a6885cb73932e56b6007c25fa7e9227b83866867fffe352:863954232902289719553261546489571861624248086032286058607727197445483921409:SELL",
-    "time": 1798431924753,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 26, 6:25PM-6:30PM ET",
-    "slug": "btc-updown-5m-1798327500",
-    "outcome": "Down",
-    "asset": "863954232902289719553261546489571861624248086032286058607727197445483921409",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd50474cb9d6d78ba6a6885cb73932e56b6007c25fa7e9227b83866867fffe352",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xaba06ae75d9971dc11c548f8bb210fd6b193c91285445af8c3abeba7ebe9ba6d:880572809745885671753992465659799540691722814154699885288892975117592690689:SELL",
     "time": 1798431924758,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xf0ac6586663e3b67ea05a40c41ec5e9ffd440c0b291091fcfdbd4126ee56bc3e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x0d246cc0b37102154e710a8d3126ec7da0ec93f8622819d3ea29809ebba20de2:29716920168010155839995171252348825659785597938103513564976665928929913307769:BUY",
+    "time": 1798436128878,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Mythos Model (5.3+) released by January 31, 2027?",
+    "slug": "next-mythos-model-5pt3-released-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "29716920168010155839995171252348825659785597938103513564976665928929913307769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0d246cc0b37102154e710a8d3126ec7da0ec93f8622819d3ea29809ebba20de2",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
