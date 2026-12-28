@@ -9236,24 +9236,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xa58e2f80e946ec025d4f943563f4dae7bac722829c3f4a75389a649b8737c863:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
-    "time": 1798431924873,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xb8c5238d8126123267b80b448d68ce983b389b58",
-    "traderName": "0xE528676bc13DbB685E903E5672F38D4323e59F0B-1779887413099",
-    "title": "Bitcoin Up or Down - December 26, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1798331700",
-    "outcome": "Down",
-    "asset": "535280609921262729016854362110138134443315354228069803813764783551589384193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa58e2f80e946ec025d4f943563f4dae7bac722829c3f4a75389a649b8737c863",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x6069c2eb7287a257b470b66cf93c061b1d1ce242e0b4a6f02b0babbab57aa40f:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
     "time": 1798431924877,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x0c1e5daa42670bb3dbbfa4a54a0bbcd2a364fd55a24ba2625527fdd1f1aefb6c",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x6e43f07a768bae8ec63ab13f35525c9aab14d1a5e3a23dc98b732886428621d6:65035563974525651818116889544931907897420084470639705723154309547017038600982:BUY",
+    "time": 1798436372328,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Liverpool qualify for the 2027-28 UEFA Champions League?",
+    "slug": "will-liverpool-qualify-for-the-2027-28-uefa-champions-league",
+    "outcome": "Yes",
+    "asset": "65035563974525651818116889544931907897420084470639705723154309547017038600982",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6e43f07a768bae8ec63ab13f35525c9aab14d1a5e3a23dc98b732886428621d6",
+    "reason": "settles 2027-06-01, more than 2 days out"
   }
 ]
