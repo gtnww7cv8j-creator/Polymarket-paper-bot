@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 13:26:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 13:27:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.13 | **-$38.87** | $124.67 | -$39.12 | $12.10 | 2 | 68 / 59 / 15 |
+| $126.12 | **-$38.88** | $122.46 | -$39.12 | $12.11 | 3 | 68 / 59 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.20 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.18 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
@@ -17,6 +18,7 @@ _Updated Mon, 28 Dec 2026 13:26:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 13:27 | BUY | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 |  | trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01 |
 | 12-28 10:47 | SETTLED | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $14.61 | $4.18 | market resolved: won (Polymarket US) |
 | 12-28 10:11 | SETTLED | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 12-28 09:53 | BUY | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 |  | trader paid 0.31 · trader bet $16 vs usual $16 (1.0x) · Polymarket US astatc-cs2-kom-eac-2026-12-28-map1 · 17 contracts avg 0.29 · fee $0.07 |
@@ -56,4 +58,3 @@ _Updated Mon, 28 Dec 2026 13:26:13 GMT · paper money only · Polymarket US pric
 | 12-28 01:53 | SETTLED | Will Manchester United FC win on 2026-12-27? | No | $0.00 | -$0.03 | market resolved: lost (Polymarket US) |
 | 12-28 01:50 | SETTLED | Hornets vs. Heat: O/U 219.5 | Under | $0.00 | -$15.29 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Nets vs. Knicks: O/U 210.5 | Under | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
-| 12-28 01:49 | SETTLED | Bucks vs. Magic: O/U 220.5 | Under | $0.20 | $0.10 | market resolved: won (Polymarket US) |
