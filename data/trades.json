@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xad71b3c3dace51ba92d0f2880ca36be51cef818fd68d9578b6e8673539d104bd:693135231832256762835540645875549126419671975106983446521403058325911764993:BUY",
-    "time": 1798434422812,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "McEntee's Republican nomination odds hit 20% by March 31?",
-    "slug": "mcentees-republican-nomination-odds-hit-20-by-march-31-2027",
-    "outcome": "No",
-    "asset": "693135231832256762835540645875549126419671975106983446521403058325911764993",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad71b3c3dace51ba92d0f2880ca36be51cef818fd68d9578b6e8673539d104bd",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xc209f1de55ff35de67ba385eff52ea54cf8171bc1d02502e0efd6b93971b1cee:693135231832256762835540645875549126419671975106983446521403058325911764993:BUY",
     "time": 1798434422819,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x118048422ed100ad23789ff1fc495496ae531e4a64911566290de2785278f4cf",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xf7ccd4d308fb398a82430ff188c256ea148a0f3ebfd45dbb7371e1fa5ed27142:63527261355600810397436833106967072167888506897611711140075424779551878231077:BUY",
+    "time": 1798438765096,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump sign a bill from the new Congress by March 31?",
+    "slug": "trump-signs-a-bill-from-the-new-congress-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "63527261355600810397436833106967072167888506897611711140075424779551878231077",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf7ccd4d308fb398a82430ff188c256ea148a0f3ebfd45dbb7371e1fa5ed27142",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
