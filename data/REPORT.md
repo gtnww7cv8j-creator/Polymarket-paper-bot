@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 01:50:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 01:51:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.75 | **-$77.25** | $11.58 | -$69.50 | $11.73 | 29 | 54 / 44 / 15 |
+| $87.75 | **-$77.25** | $11.58 | -$69.50 | $11.73 | 29 | 54 / 45 / 15 |
 
 ## Open bets
 
@@ -44,6 +44,7 @@ _Updated Mon, 28 Dec 2026 01:50:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 01:50 | SETTLED | Hornets vs. Heat: O/U 219.5 | Under | $0.00 | -$15.29 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Nets vs. Knicks: O/U 210.5 | Under | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Bucks vs. Magic: O/U 220.5 | Under | $0.20 | $0.10 | market resolved: won (Polymarket US) |
 | 12-28 01:46 | SETTLED | Nets vs. Knicks | Knicks | $7.39 | $1.69 | market resolved: won (Polymarket US) |
@@ -83,4 +84,3 @@ _Updated Mon, 28 Dec 2026 01:50:07 GMT · paper money only · Polymarket US pric
 | 12-27 23:15 | SETTLED | Thunder vs. Rockets: O/U 218.5 | Over | $0.37 | $0.18 | market resolved: won (Polymarket US) |
 | 12-27 23:10 | SETTLED | Spread: Rockets (-15.5) | Thunder | $0.07 | $0.03 | market resolved: won (Polymarket US) |
 | 12-27 22:33 | BUY | 49ers vs. Chiefs | Chiefs | $2.47 |  | trader paid 0.56 · trader bet $152 vs usual $308 (0.5x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 4.25 contracts avg 0.576 · fee $0.02 |
-| 12-27 22:33 | BUY | 49ers vs. Chiefs | Chiefs | $0.27 |  | trader paid 0.5600000068 · trader bet $17 vs usual $308 (0.1x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 0.46 contracts avg 0.576 · fee $0.00 |
