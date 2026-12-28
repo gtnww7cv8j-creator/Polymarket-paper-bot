@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe388b3bad354cf10b0921a2066a6a401f64059e3b750043394efa86f044de2c4:114203032381872724446565929660514318812106346193116864457486120314379341267612:BUY",
-    "time": 1798458790825,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Ex-Cuba leader Raul Castro in US custody by December 31?",
-    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31",
-    "outcome": "No",
-    "asset": "114203032381872724446565929660514318812106346193116864457486120314379341267612",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe388b3bad354cf10b0921a2066a6a401f64059e3b750043394efa86f044de2c4",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x15863a3dec21338d75880f8bee74d47ad4c9ec1e2b7622abd7f58ee4366b8031:1124666666906624476753023539937440045008048832955647784217056483862019835905:BUY",
     "time": 1798458791620,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x51108a72e962bedbd65a5f8ae72c3a0c0b5312d5f39b0f125e3cc66f44472925",
     "reason": "price 0.99 outside 0.02-0.98"
+  },
+  {
+    "id": "0x2b2da2303fa2589575c4488bd09c4a39d90934447aea7614975cfecda5334bc7:784009349037133360298231428766477660364364614697826587571874500118799450113:BUY",
+    "time": 1798463190739,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: MODUS vs Monaspa - Game 2 Winner",
+    "slug": "dota2-modus-mnsp-2026-12-28-game2",
+    "outcome": "Monaspa",
+    "asset": "784009349037133360298231428766477660364364614697826587571874500118799450113",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2b2da2303fa2589575c4488bd09c4a39d90934447aea7614975cfecda5334bc7",
+    "reason": "slippage: average fill 0.33 vs trader's 0.27 (22.2% higher, max 3%)"
   }
 ]
