@@ -5211,7 +5211,7 @@
       "cost": 0.9459,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798328019512,
-      "lastPrice": 0.6298,
+      "lastPrice": 0.6998,
       "game": "cfb-army-vtech-2026-12-28",
       "crypto": false,
       "question": "cfb-army-vtech-2026-12-28:moneyline",
@@ -5310,6 +5310,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798486418536,
+  "updatedAt": 1798486446811,
   "startedAt": 1798025360029
 }
