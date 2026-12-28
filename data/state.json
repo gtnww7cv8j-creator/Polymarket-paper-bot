@@ -5265,7 +5265,7 @@
       "cost": 10.5615,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798481167904,
-      "lastPrice": 0.9613,
+      "lastPrice": 0.9597,
       "game": "highest-temperature-in-san-francisco-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-san-francisco-on-december-28-2026",
@@ -5310,6 +5310,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798499875243,
+  "updatedAt": 1798499936268,
   "startedAt": 1798025360029
 }
