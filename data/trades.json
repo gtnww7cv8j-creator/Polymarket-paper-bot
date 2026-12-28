@@ -14283,5 +14283,22 @@
     "pnl": null,
     "sourceTx": "0x75e8e5bb7ae3deafd995e1dff0110d0b61327ff92e527a05285791270310ac1a",
     "reason": "price 0.998 outside 0.02-0.98"
+  },
+  {
+    "id": "redeem:614426332741756445022994681737333569229183614615221541418834296505532153857",
+    "time": 1798423497323,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "",
+    "title": "49ers vs. Chiefs",
+    "slug": "nfl-sf-kc-2026-12-27",
+    "outcome": "Chiefs",
+    "asset": "614426332741756445022994681737333569229183614615221541418834296505532153857",
+    "price": 1,
+    "shares": 4.9,
+    "usd": 4.9,
+    "pnl": 2.0773,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
