@@ -1,30 +1,30 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:50:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:51:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $84.80 | **-$80.20** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
+| $79.88 | **-$85.12** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $20.23 | 0x958bdb8a |
-| Pacers vs. Nuggets | Nuggets | $16.03 | $19.37 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $16.60 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.41 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $4.95 | 0x52685279 |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $18.99 | 0x958bdb8a |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $19.35 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $14.15 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $14.54 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $5.64 | 0x52685279 |
 | Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.05 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
-| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.37 | 0x52685279 |
+| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.30 | 0x52685279 |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.20 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
-| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.41 | 0x52685279 |
-| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.16 | 0x52685279 |
+| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.42 | 0x52685279 |
+| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.17 | 0x52685279 |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.08 | 0x52685279 |
-| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.08 | 0x52685279 |
-| 76ers vs. Clippers | Clippers | $0.02 | $0.02 | 0x52685279 |
+| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.07 | 0x52685279 |
+| 76ers vs. Clippers | Clippers | $0.02 | $0.03 | 0x52685279 |
 | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 | $0.01 | 0x52685279 |
 
 ## Latest trades
