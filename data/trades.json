@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x86d5e0cc0ec341424066447316476292c52334c747f637e5aab2f8e2142eb49b:47528725127895827050504608922176777607286842513466821049389100847399693960429:BUY",
-    "time": 1798438490669,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will OpenAI be the second-best AI lab at the end of December 2026?",
-    "slug": "will-openai-be-the-second-best-ai-lab-at-the-end-of-december-2026",
-    "outcome": "No",
-    "asset": "47528725127895827050504608922176777607286842513466821049389100847399693960429",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x86d5e0cc0ec341424066447316476292c52334c747f637e5aab2f8e2142eb49b",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x7fdc4410d984d5cfb3c2a8cd35c753b7147998e1fdf4ba4225d402c217a05495:59268943728670964490871363250778464797191830028137019969389433678829459877130:BUY",
     "time": 1798438490806,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x2588b8accfdde6e1fbbb7bb87a1b5851f26986978e694c1325e415f60992b271",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x3d043ad36efff21a3fbc2b51e5c3c9e745739ec1a863dad7e5259890ce91c075:844486375483557920305599019082899449179987780465665971279048907168545767425:BUY",
+    "time": 1798443384034,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump pardon Roger Ver before 2028?",
+    "slug": "will-trump-pardon-roger-ver-before-2028",
+    "outcome": "No",
+    "asset": "844486375483557920305599019082899449179987780465665971279048907168545767425",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3d043ad36efff21a3fbc2b51e5c3c9e745739ec1a863dad7e5259890ce91c075",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
