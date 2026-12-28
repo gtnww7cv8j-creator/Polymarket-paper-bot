@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 21:28:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 21:29:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $119.53 | **-$45.47** | $69.48 | -$34.61 | $12.69 | 7 | 69 / 59 / 16 |
+| $119.58 | **-$45.42** | $69.45 | -$34.61 | $12.69 | 7 | 69 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $25.27 | 0x5fdd66ff |
-| Giants vs. Lions | Giants | $12.88 | $12.64 | surfandturf |
+| Giants vs. Lions | Giants | $12.90 | $12.71 | surfandturf |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $7.52 | e46m3 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
@@ -22,6 +22,7 @@ _Updated Mon, 28 Dec 2026 21:28:14 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 21:28 | BUY | Giants vs. Lions | Giants | $0.03 |  | trader paid 0.26 · trader bet $0 vs usual $54 (0.0x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.11 contracts avg 0.265 · fee $0.00 |
 | 12-28 21:26 | BUY | Giants vs. Lions | Giants | $0.19 |  | trader paid 0.2600000222 · trader bet $2 vs usual $54 (0.0x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.71 contracts avg 0.265 · fee $0.00 |
 | 12-28 21:24 | BUY | Giants vs. Lions | Giants | $0.00 |  | Polymarket US /markets/aec-nfl-nyg-det-2026-12-28-v2/book -> rate limited |
 | 12-28 21:24 | BUY | Giants vs. Lions | Giants | $0.31 |  | trader paid 0.2600000104 · trader bet $4 vs usual $57 (0.1x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 1.16 contracts avg 0.265 · fee $0.00 |
@@ -61,4 +62,3 @@ _Updated Mon, 28 Dec 2026 21:28:14 GMT · paper money only · Polymarket US pric
 | 12-28 02:48 | SETTLED | Spread: Pistons (-1.5) | Trail Blazers | $0.00 | -$0.05 | market resolved: lost (Polymarket US) |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.00 |  | Polymarket US /markets/asc-nfl-jax-dal-2026-12-27-neg-3pt5/book -> rate limited |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.02 |  | trader paid 0.5600001131 · trader bet $2 vs usual $464 (0.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 0.03 contracts avg 0.555 · fee $0.00 |
-| 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.10 |  | trader paid 0.56 · trader bet $9 vs usual $464 (0.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 0.18 contracts avg 0.555 · fee $0.00 |
