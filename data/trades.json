@@ -14249,5 +14249,22 @@
     "pnl": null,
     "sourceTx": "0x6897dabbf2ab9787d1979449c91ba0e4d13a6e0f25d3c61e8c6e3436b8f6b16c",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:654457211327265567549919736507214318475878040979227316974508847398643564544",
+    "time": 1798423201282,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x2c335066fe58fe9237c3d3dc7b275c2a034a0563",
+    "traderName": "",
+    "title": "Thunder vs. Rockets",
+    "slug": "nba-okc-hou-2026-12-27",
+    "outcome": "Thunder",
+    "asset": "654457211327265567549919736507214318475878040979227316974508847398643564544",
+    "price": 1,
+    "shares": 0.17,
+    "usd": 0.17,
+    "pnl": 0.1331,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
