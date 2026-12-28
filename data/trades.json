@@ -9304,24 +9304,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x414db00c369b05cfcd80fe8ccf3e11d1c6e959a6d5d2ea5bc49e77183fbae8cc:1058638923119963642036893719420845682327860043359153126265181704006701941505:BUY",
-    "time": 1798432636075,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Ryan Mears win the 2027 Indianapolis mayoral election?",
-    "slug": "will-ryan-mears-win-the-2027-indianapolis-mayoral-election",
-    "outcome": "No",
-    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x414db00c369b05cfcd80fe8ccf3e11d1c6e959a6d5d2ea5bc49e77183fbae8cc",
-    "reason": "settles 2027-11-03, more than 2 days out"
-  },
-  {
     "id": "0xec1bbcd7f23c815b0e91b08bb78c75da87d2a6d0468d5d70cd5789524360faf5:1058638923119963642036893719420845682327860043359153126265181704006701941249:BUY",
     "time": 1798432636081,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x80ccab43b0b7c81146c0f70ce689a61115f0ac1ff54be27481415a544d8e98d6",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x2bf826a84199b3bb3ce628123250991a188c515721db6d2eb2ec5353f2a71dc6:1285265191881084834455770733002681213982259750125633676705093348718763050753:BUY",
+    "time": 1798437304827,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Wuhan be 13°C on December 28?",
+    "slug": "highest-temperature-in-wuhan-on-december-28-2026-13c",
+    "outcome": "No",
+    "asset": "1285265191881084834455770733002681213982259750125633676705093348718763050753",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2bf826a84199b3bb3ce628123250991a188c515721db6d2eb2ec5353f2a71dc6",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
