@@ -5247,7 +5247,7 @@
       "cost": 10.4331,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798451489199,
-      "lastPrice": 0.63,
+      "lastPrice": 0.65,
       "game": "dota2-legend1-ggs-2026-12-28",
       "crypto": false,
       "question": "dota2-legend1-ggs-2026-12-28:child_moneyline",
@@ -5274,6 +5274,6 @@
       "fees": 0.07
     }
   },
-  "updatedAt": 1798452141608,
+  "updatedAt": 1798452188539,
   "startedAt": 1798025360029
 }
