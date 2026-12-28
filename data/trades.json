@@ -14442,5 +14442,22 @@
     "pnl": null,
     "sourceTx": "0x0f4b435c9a1083a4b6c7e1b20545b6b128e7fb85875f8e8c89d6e3b0fe229f2c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:781630203410556912114216318635841502587725180866241208776314667254214033408",
+    "time": 1798425376339,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "",
+    "title": "Trail Blazers vs. Pistons",
+    "slug": "nba-por-det-2026-12-27",
+    "outcome": "Trail Blazers",
+    "asset": "781630203410556912114216318635841502587725180866241208776314667254214033408",
+    "price": 0,
+    "shares": 0.02,
+    "usd": 0,
+    "pnl": -0.0074,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
