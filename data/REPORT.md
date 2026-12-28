@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 00:25:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 00:26:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $93.02 | **-$71.98** | $0.03 | -$56.81 | $11.73 | 36 | 49 / 39 / 16 |
+| $93.02 | **-$71.98** | $0.03 | -$56.81 | $11.73 | 36 | 50 / 39 / 16 |
 
 ## Open bets
 
@@ -51,6 +51,7 @@ _Updated Mon, 28 Dec 2026 00:25:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 00:25 | SETTLED | 49ers vs. Chiefs: O/U 48.5 | Under | $1.17 | $0.52 | market resolved: won (Polymarket US) |
 | 12-28 00:20 | BUY | Trail Blazers vs. Pistons | Trail Blazers | $0.01 |  | trader paid 0.36 · trader bet $0 vs usual $197 (0.0x) · Polymarket US aec-nba-por-det-2026-12-27-v2 · 0.02 contracts avg 0.368 · fee $0.00 |
 | 12-28 00:16 | BUY | 76ers vs. Clippers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lac-2026-12-27-v2/book -> rate limited |
 | 12-28 00:16 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.02 |  | trader paid 0.4900001785 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.04 contracts avg 0.493 · fee $0.00 |
@@ -90,4 +91,3 @@ _Updated Mon, 28 Dec 2026 00:25:26 GMT · paper money only · Polymarket US pric
 | 12-27 21:20 | SETTLED | Spread: Panthers (-2.5) | Steelers | $0.00 | -$16.31 | market resolved: lost (Polymarket US) |
 | 12-27 21:19 | BUY | Thunder vs. Rockets | Thunder | $0.01 |  | trader paid 0.1900000648 · trader bet $0 vs usual $113 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.05 contracts avg 0.186 · fee $0.00 |
 | 12-27 21:18 | BUY | Thunder vs. Rockets | Thunder | $0.01 |  | trader paid 0.1900000306 · trader bet $0 vs usual $293 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.05 contracts avg 0.185 · fee $0.00 |
-| 12-27 21:12 | SETTLED | Spread: Buccaneers (-2.5) | Buccaneers | $0.05 | $0.02 | market resolved: won (Polymarket US) |
