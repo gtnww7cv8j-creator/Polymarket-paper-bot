@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:30:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:31:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $87.81 | **-$77.19** | $0.32 | -$80.18 | $11.97 | 21 | 58 / 48 / 15 |
+| $87.81 | **-$77.19** | $0.32 | -$80.18 | $11.97 | 21 | 59 / 48 / 15 |
 
 ## Open bets
 
@@ -36,6 +36,7 @@ _Updated Mon, 28 Dec 2026 02:30:24 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 02:30 | SETTLED | Hawks vs. Spurs: O/U 217.5 | Over | $3.27 | $1.45 | market resolved: won (Polymarket US) |
 | 12-28 02:29 | SETTLED | Spread: Spurs (-8.5) | Hawks | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
 | 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $4.88 |  | trader paid 0.5200000003 · trader bet $310 vs usual $14 (21.5x) · trimmed to $4.88 by the $24.01 bet limit · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 9.39 contracts avg 0.514 · fee $0.05 |
 | 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $9.61 |  | trader paid 0.52 · trader bet $52 vs usual $14 (3.6x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 18.5 contracts avg 0.514 · fee $0.10 |
@@ -75,4 +76,3 @@ _Updated Mon, 28 Dec 2026 02:30:24 GMT · paper money only · Polymarket US pric
 | 12-28 00:16 | BUY | Grizzlies vs. Lakers | Lakers | $0.02 |  | trader paid 0.46 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.04 contracts avg 0.469 · fee $0.00 |
 | 12-28 00:05 | BUY | Hawks vs. Spurs | Hawks | $0.06 |  | trader paid 0.36 · trader bet $1 vs usual $92 (0.0x) · Polymarket US aec-nba-atl-sa-2026-12-27-v2 · 0.16 contracts avg 0.369 · fee $0.00 |
 | 12-28 00:05 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.05 |  | trader paid 0.49 · trader bet $1 vs usual $93 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.1 contracts avg 0.494 · fee $0.00 |
-| 12-28 00:03 | BUY | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 |  | trader paid 0.4500000636 · trader bet $3 vs usual $92 (0.0x) · Polymarket US tsc-nba-mem-lal-2026-12-27-218pt5 · 0.32 contracts avg 0.4584 over 2 price levels · fee $0.00 |
