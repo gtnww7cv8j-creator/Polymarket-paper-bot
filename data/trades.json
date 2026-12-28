@@ -9500,24 +9500,6 @@
     "reason": "trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0x70a49940c0bce0c35387a60cdc38119ba6f5e86f90e114df870d11735ca1431a:711017878715850730054311419972701818143266756930828967239142451533555171329:BUY",
-    "time": 1798477078763,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will 185+ ships transit the Panama Canal week of December 28?",
-    "slug": "will-185-ships-transit-the-panama-canal-week-of-december-28",
-    "outcome": "No",
-    "asset": "711017878715850730054311419972701818143266756930828967239142451533555171329",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x70a49940c0bce0c35387a60cdc38119ba6f5e86f90e114df870d11735ca1431a",
-    "reason": "settles 2027-01-04, more than 2 days out"
-  },
-  {
     "id": "0xec69ed9facf8f909f1163fad9e51f1614385118f20f9354423034681c24dc0ba:1152122232379475923226827039325620587665982588621754309816274919047364085505:BUY",
     "time": 1798477078976,
     "status": "SKIPPED",
@@ -14992,5 +14974,23 @@
     "pnl": null,
     "sourceTx": "0xbe5836332ac68c60651736c11814ffa609ff7287204851fc82c88533d3ac7ffe",
     "reason": "settles 2027-04-30, more than 2 days out"
+  },
+  {
+    "id": "0x3ffb825b5f87c35190383d0788e8eb6e1c16a3c8d9b63e5a3e655b6d938761c8:795037986976422026581331525775509972983040113238445250467091315486231625728:BUY",
+    "time": 1798481748610,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 195+ ships transit the Panama Canal week of December 28?",
+    "slug": "will-195-ships-transit-the-panama-canal-week-of-december-28",
+    "outcome": "Yes",
+    "asset": "795037986976422026581331525775509972983040113238445250467091315486231625728",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3ffb825b5f87c35190383d0788e8eb6e1c16a3c8d9b63e5a3e655b6d938761c8",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
