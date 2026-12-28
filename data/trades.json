@@ -15460,5 +15460,24 @@
     "pnl": null,
     "sourceTx": "0xcdd9e8b0d8b4342e14190ad9f96378a9355abbeb1729be5ca8715c0dbae78fda",
     "reason": "settles 2027-01-09, more than 2 days out"
+  },
+  {
+    "id": "0x728e6bce1f2f3edb40e7c81a5f3ac44a8c3a09f11a600a0041107d8da3066315:867286494023019268286394794585114023165911875020353011195203271297574371328:BUY",
+    "time": 1798502192118,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Warriors vs. Suns",
+    "slug": "nba-gsw-phx-2026-12-28",
+    "outcome": "Warriors",
+    "asset": "867286494023019268286394794585114023165911875020353011195203271297574371328",
+    "price": 0.241,
+    "shares": 14.14,
+    "usd": 3.4577,
+    "pnl": null,
+    "sourceTx": "0x728e6bce1f2f3edb40e7c81a5f3ac44a8c3a09f11a600a0041107d8da3066315",
+    "fee": 0.05,
+    "reason": "trader paid 0.25 · trader bet $3113 vs usual $4492 (0.7x) · Polymarket US aec-nba-gs-pho-2026-12-28-v2 · 14.14 contracts avg 0.241 · fee $0.05"
   }
 ]
