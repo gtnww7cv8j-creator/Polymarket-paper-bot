@@ -9651,24 +9651,6 @@
     "reason": "trader paid 0.72 · trader bet $36 vs usual $4 (9.5x) · Polymarket US astatc-dota2-yes-z10-2026-12-28-game1 · 16.95 contracts avg 0.73 · fee $0.07"
   },
   {
-    "id": "0x1d97116063f4a2f02652919a5a497f5e85c4d64f706535991b1f387649eb6798:1791055091002784064723748629030263102884359716739806670031291295773602349056:BUY",
-    "time": 1798483910650,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "El Ahly SC vs. El Ittihad SC El Iskandary: 1st Half O/U 2.5 AND CS Marítimo vs. SC Braga: 1st Half O/U 3.5 AND El Qanah SC vs. Montakhab Suez Petrojet: 1st Half O/U 2.5",
-    "slug": "",
-    "outcome": "Yes",
-    "asset": "1791055091002784064723748629030263102884359716739806670031291295773602349056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1d97116063f4a2f02652919a5a497f5e85c4d64f706535991b1f387649eb6798",
-    "reason": "no settle date"
-  },
-  {
     "id": "0x992d2cc835ed2c7bd13a8754da52544482e4e95a99d7932d94b546918b7df3bc:952332486099517173587410716137323836876980618625483570024645229736915633921:BUY",
     "time": 1798483911407,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0x84b530db576b0da055647a761c6bef375e671def93f3fb4b62d8e564596f4288",
     "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
+  },
+  {
+    "id": "0x4e4d5d0721e1dd502c092dd88af112bad207322b9ed61ae61a03a923356669ba:1226136414555343473830950875198467667903593551371328627633365679024277292289:BUY",
+    "time": 1798489485664,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Chicago be between 44°F and 45°F on December 28?",
+    "slug": "highest-temperature-in-chicago-on-december-28-2026-44f-45f",
+    "outcome": "No",
+    "asset": "1226136414555343473830950875198467667903593551371328627633365679024277292289",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4e4d5d0721e1dd502c092dd88af112bad207322b9ed61ae61a03a923356669ba",
+    "reason": "price 0.995 outside 0.02-0.98"
   }
 ]
