@@ -5301,7 +5301,7 @@
       "cost": 34.6994,
       "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
       "openedAt": 1798493053364,
-      "lastPrice": 0.26,
+      "lastPrice": 0.264,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:moneyline",
@@ -5319,7 +5319,7 @@
       "cost": 13.8616,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798494177058,
-      "lastPrice": 0.94,
+      "lastPrice": 0.9493,
       "game": "highest-temperature-in-los-angeles-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-los-angeles-on-december-28-2026",
@@ -5328,6 +5328,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798494283988,
+  "updatedAt": 1798494345315,
   "startedAt": 1798025360029
 }
