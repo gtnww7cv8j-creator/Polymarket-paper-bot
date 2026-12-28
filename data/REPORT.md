@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 01:28:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 01:29:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.65 | **-$78.35** | $0.03 | -$56.50 | $11.73 | 36 | 50 / 40 / 15 |
+| $86.65 | **-$78.35** | $0.03 | -$56.50 | $11.73 | 36 | 50 / 41 / 15 |
 
 ## Open bets
 
@@ -51,6 +51,7 @@ _Updated Mon, 28 Dec 2026 01:28:24 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 01:29 | SETTLED | Spread: Cavaliers (-14.5) | Wizards | $0.00 | -$13.99 | market resolved: lost (Polymarket US) |
 | 12-28 00:36 | BUY | Grizzlies vs. Lakers | Lakers | $0.03 |  | trader paid 0.4700001537 · trader bet $1 vs usual $171 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.06 contracts avg 0.471 · fee $0.00 |
 | 12-28 00:30 | BUY | Spread: 76ers (-8.5) | 76ers | $0.13 |  | trader paid 0.55 · trader bet $6 vs usual $223 (0.0x) · Polymarket US asc-nba-phi-lac-2026-12-27-neg-8pt5 · 0.24 contracts avg 0.54 · fee $0.00 |
 | 12-28 00:30 | BUY | Spread: 76ers (-8.5) | 76ers | $0.13 |  | trader paid 0.5500000186 · trader bet $6 vs usual $223 (0.0x) · Polymarket US asc-nba-phi-lac-2026-12-27-neg-8pt5 · 0.24 contracts avg 0.54 · fee $0.00 |
@@ -90,4 +91,3 @@ _Updated Mon, 28 Dec 2026 01:28:24 GMT · paper money only · Polymarket US pric
 | 12-27 22:10 | BUY | 49ers vs. Chiefs | Chiefs | $0.09 |  | trader paid 0.47 · trader bet $4 vs usual $256 (0.0x) · Polymarket US aec-nfl-sf-kc-2026-12-27-v2 · 0.19 contracts avg 0.472 · fee $0.00 |
 | 12-27 22:04 | SETTLED | Spread: Ravens (-4.5) | Browns | $0.11 | $0.05 | market resolved: won (Polymarket US) |
 | 12-27 22:04 | SETTLED | Browns vs. Ravens | Browns | $0.00 | -$19.81 | market resolved: lost (Polymarket US) |
-| 12-27 21:47 | BUY | Titans vs. Raiders | Titans | $0.05 |  | trader paid 0.2600000222 · trader bet $2 vs usual $220 (0.0x) · Polymarket US aec-nfl-ten-lv-2026-12-27-v2 · 0.19 contracts avg 0.26 · fee $0.00 |
