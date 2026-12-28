@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6c24766f919bb665ac40e760b7c087a88143fabbecb993b32709d916479b4a56:1059479438603677077894230125683543887045583014377858360844577619011824524033:BUY",
-    "time": 1798457341943,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the next Grok model (4.8+) be released on December 30, 2026?",
-    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
-    "outcome": "No",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6c24766f919bb665ac40e760b7c087a88143fabbecb993b32709d916479b4a56",
-    "reason": "settles 2026-12-31, more than 2 days out"
-  },
-  {
     "id": "0xf0201dec6853dfdb679f37acbf8fd6bc2f28b1c9a42e43b2d3d8d25ef4fc85f9:1059479438603677077894230125683543887045583014377858360844577619011824523777:BUY",
     "time": 1798457342382,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x43fb25502f758d64e5720e08fcf58cf68b9b44e11b5f3864d65ee6e6765f7df0",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x8abd66c94ba8fbbe5a09efe224eba0c3ea01d15d50d22249ad0d4bce3096c77c:1200564509764411523066930741978657157532024997536498347793645778936849760769:BUY",
+    "time": 1798462287515,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?",
+    "slug": "elon-musk-of-tweets-december-26-december-28-2026-65-89",
+    "outcome": "No",
+    "asset": "1200564509764411523066930741978657157532024997536498347793645778936849760769",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8abd66c94ba8fbbe5a09efe224eba0c3ea01d15d50d22249ad0d4bce3096c77c",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
