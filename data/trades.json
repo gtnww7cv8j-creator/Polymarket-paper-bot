@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x98cc937799ac5fad9842ddd120b11d79dc840e16462f92916f633c7468270790:1269284021674352424328949067865820362686392000502570193479086269836430412033:BUY",
-    "time": 1798468595989,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Madrid be 17°C on December 28?",
-    "slug": "highest-temperature-in-madrid-on-december-28-2026-17c",
-    "outcome": "No",
-    "asset": "1269284021674352424328949067865820362686392000502570193479086269836430412033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x98cc937799ac5fad9842ddd120b11d79dc840e16462f92916f633c7468270790",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xdf850e3c930b1c7235fb10818cce8b9be03fcba32ef6bab47cffc035f13324d0:1269284021674352424328949067865820362686392000502570193479086269836430411777:BUY",
     "time": 1798468595997,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0xbe623691497b898aa6ddf844f4fa194e333e576df296f85ab6fce48bcf0b6820",
     "reason": "price 0.998 outside 0.02-0.98"
+  },
+  {
+    "id": "0xb471161cda8906a8f39db196fb78619d19858d9ed8d549d12b6b1fcdf5673cd8:22850368903725914331650006795015766182733633543305485983336162859761509405138:BUY",
+    "time": 1798473062883,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+    "traderName": "ndb1",
+    "title": "Will Ashton Jeanty have 9.5+ rushing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "ashton-jeanty-9pt5-rushing-touchdowns-2026-27",
+    "outcome": "No",
+    "asset": "22850368903725914331650006795015766182733633543305485983336162859761509405138",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb471161cda8906a8f39db196fb78619d19858d9ed8d549d12b6b1fcdf5673cd8",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
