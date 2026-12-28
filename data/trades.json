@@ -9687,24 +9687,6 @@
     "reason": "trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01"
   },
   {
-    "id": "0x3525a5a86a984f50e288e95ac3ff7be2fa9e94c055bf6d19b2e4f5d67fd4b6fc:738423106676356348689385024591267858433096016981554695069619236483578724352:BUY",
-    "time": 1798485733708,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. aircraft carrier enters SOUTHCOM by January 31, 2027?",
-    "slug": "us-aircraft-carrier-enters-southcom-by-january-31-2027",
-    "outcome": "Yes",
-    "asset": "738423106676356348689385024591267858433096016981554695069619236483578724352",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3525a5a86a984f50e288e95ac3ff7be2fa9e94c055bf6d19b2e4f5d67fd4b6fc",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xe81b3dc00f5eabe2296a4e035936f5843558f6b6fdea7f98ecc71a37f226a09f:846274555051389883567773481516389598059213203558884859281360324008662269953:BUY",
     "time": 1798485733826,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0x4824e5452cf1a750d27823b9473171a2b59fb035613fb9fbee7006d9e91124b7",
     "reason": "settles 2027-04-19, more than 2 days out"
+  },
+  {
+    "id": "0x2c1105736936c8f070e9300c4b8e007b02868c7317529f994a891e8265a789e8:26389527296740801779198954059898697408454663830248792710373406109250256057043:BUY",
+    "time": 1798491798900,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will DeVonta Smith have 1,000+ receiving yards in the 2026-27 NFL regular season?",
+    "slug": "devonta-smith-1000-receiving-yards-2026-27",
+    "outcome": "Yes",
+    "asset": "26389527296740801779198954059898697408454663830248792710373406109250256057043",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c1105736936c8f070e9300c4b8e007b02868c7317529f994a891e8265a789e8",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
