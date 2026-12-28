@@ -9687,24 +9687,6 @@
     "reason": "trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01"
   },
   {
-    "id": "0x34a392b64afd0c540c3c90f6f625d875f3c781760125b345fb44a7caaa3d3de7:1097621044819833853725575612702388262251397768211951745092707892750178060033:BUY",
-    "time": 1798488157136,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Houston be between 68°F and 69°F on December 30?",
-    "slug": "highest-temperature-in-houston-on-december-30-2026-68f-69f",
-    "outcome": "No",
-    "asset": "1097621044819833853725575612702388262251397768211951745092707892750178060033",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x34a392b64afd0c540c3c90f6f625d875f3c781760125b345fb44a7caaa3d3de7",
-    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
-  },
-  {
     "id": "0x4451af1b26d11c1aaca1c34093f2569eb80df9387faf9c56a85d034326e45771:1097621044819833853725575612702388262251397768211951745092707892750178060545:BUY",
     "time": 1798488157142,
     "status": "SKIPPED",
@@ -15403,5 +15385,23 @@
     "usd": 1.91,
     "pnl": 0.9641,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x833f35be8e72d928269ad9f8874670eeecce2e692ed7a7fd62d992480e65e798:2225175534288703244323484964976729313667068348720448470347213348996309326336:BUY",
+    "time": 1798496276784,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Angry Birds Movie 3\" gross at least $6.5M on its 2nd weekend?",
+    "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-26",
+    "outcome": "Yes",
+    "asset": "2225175534288703244323484964976729313667068348720448470347213348996309326336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x833f35be8e72d928269ad9f8874670eeecce2e692ed7a7fd62d992480e65e798",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]

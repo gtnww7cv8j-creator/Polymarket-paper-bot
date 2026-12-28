@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 22:17:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 22:18:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $139.85 | **-$25.15** | $81.33 | -$18.10 | $13.04 | 7 | 71 / 59 / 16 |
+| $139.86 | **-$25.14** | $83.24 | -$17.14 | $13.04 | 6 | 71 / 59 / 16 |
 
 ## Open bets
 
@@ -15,7 +15,6 @@ _Updated Mon, 28 Dec 2026 22:17:08 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $5.29 | e46m3 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
-| Army vs. Virginia Tech | Army | $0.95 | $1.90 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
