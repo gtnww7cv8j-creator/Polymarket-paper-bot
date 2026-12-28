@@ -5265,7 +5265,7 @@
       "cost": 31.3194,
       "copiedFrom": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
       "openedAt": 1798471055447,
-      "lastPrice": 0.4848,
+      "lastPrice": 0.4777,
       "game": "nhl-las-min-2026-12-28",
       "crypto": false,
       "question": "nhl-las-min-2026-12-28:spreads",
@@ -5283,7 +5283,7 @@
       "cost": 0.3975,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798478555043,
-      "lastPrice": 0.24,
+      "lastPrice": 0.22,
       "game": "highest-temperature-in-austin-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-austin-on-december-28-2026",
@@ -5310,6 +5310,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798486922861,
+  "updatedAt": 1798486981593,
   "startedAt": 1798025360029
 }
