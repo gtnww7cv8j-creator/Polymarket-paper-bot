@@ -8698,24 +8698,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3d4611865b55152f6f7b3e6d1b67032ce759be5e22f3a264592f1e0ac12ba1b0:570742237659427996753352373146855249309620117454675419202328925192761376768:BUY",
-    "time": 1798421878471,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
-    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-    "title": "Thunder vs. Rockets: O/U 220.5",
-    "slug": "nba-okc-hou-2026-12-27-total-220pt5",
-    "outcome": "Over",
-    "asset": "570742237659427996753352373146855249309620117454675419202328925192761376768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3d4611865b55152f6f7b3e6d1b67032ce759be5e22f3a264592f1e0ac12ba1b0",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x8a686cef3fa18fee2edbc0b5e0926e3eb3071a285ec0b766c81f0383e76755fa:570742237659427996753352373146855249309620117454675419202328925192761376768:BUY",
     "time": 1798421878474,
     "status": "SKIPPED",
@@ -14374,5 +14356,23 @@
     "pnl": null,
     "sourceTx": "0x807a70748021d101bb7aa90d7d76687e617c457c6ed828e3c2b7754c460fbc4b",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0x2864b656d53659a9e20dca4aeba955e1bca3a4f32bf49282e11c73560171f2b4:1347304826805013363995220510749144382079628648993584548413489920709963863036:BUY",
+    "time": 1798424405262,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Korea make no change to the base rate at the April meeting?",
+    "slug": "will-the-bank-of-korea-make-no-change-to-the-base-rate-at-the-april-2027-meeting",
+    "outcome": "No",
+    "asset": "1347304826805013363995220510749144382079628648993584548413489920709963863036",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2864b656d53659a9e20dca4aeba955e1bca3a4f32bf49282e11c73560171f2b4",
+    "reason": "settles 2027-04-09, more than 2 days out"
   }
 ]
