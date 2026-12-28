@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x461c5eea46b6c7a94d7686c51c8d70e1199fc07846aa5d7ccf413b43f2dbd221:1192313594430190678879781009328122725301465249396466240506643491715199010304:BUY",
-    "time": 1798443452635,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ding Xuexiang be the next Politburo member purged by June 30, 2027?",
-    "slug": "will-ding-xuexiang-be-the-next-politburo-member-purged-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199010304",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x461c5eea46b6c7a94d7686c51c8d70e1199fc07846aa5d7ccf413b43f2dbd221",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x1d3e5b106918dc4dbd9d3485f333b503ed2e20eeb2bbaf0fdd4287a417f610da:1192313594430190678879781009328122725301465249396466240506643491715199010304:BUY",
     "time": 1798443452642,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x48e298281f4c14273ac3ea7aa21bf7b5fa1e8f1355502a6bbd09df26d9787ca9",
     "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
+  },
+  {
+    "id": "0xa1ea638a9902f77a80a1c48119a69841a90baa4408db6ccec60a952e57e82e17:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
+    "time": 1798448722070,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "Yes",
+    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa1ea638a9902f77a80a1c48119a69841a90baa4408db6ccec60a952e57e82e17",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
