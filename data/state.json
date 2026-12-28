@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 0.3234,
-  "realizedPnl": -79.1688,
+  "realizedPnl": -80.1759,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5228,31 +5228,13 @@
       "cost": 15.2989,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.5468,
+      "lastPrice": 0.5449,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
       "usSlug": "asc-nfl-jax-dal-2026-12-27-neg-3pt5",
       "usLong": true,
       "fees": 0.16
-    },
-    "477737714771239096456764495911125566008277293203895161348593486519578132481": {
-      "asset": "477737714771239096456764495911125566008277293203895161348593486519578132481",
-      "conditionId": "0x010e63d4b35094eed0ccc3e30741554c61000000000000000000000000000000",
-      "title": "Spread: Spurs (-8.5)",
-      "slug": "nba-atl-sas-2026-12-27-spread-home-8pt5",
-      "outcome": "Hawks",
-      "shares": 1.69,
-      "cost": 1.0071,
-      "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-      "openedAt": 1798339234621,
-      "lastPrice": 0.01,
-      "game": "nba-atl-sas-2026-12-27",
-      "crypto": false,
-      "question": "nba-atl-sas-2026-12-27:spreads",
-      "usSlug": "asc-nba-atl-sa-2026-12-27-pos-8pt5",
-      "usLong": true,
-      "fees": 0.01
     },
     "719714679848716355842498102834097684327865555296297081081852262651931918337": {
       "asset": "719714679848716355842498102834097684327865555296297081081852262651931918337",
@@ -5597,6 +5579,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798424945719,
+  "updatedAt": 1798424993475,
   "startedAt": 1798025360029
 }

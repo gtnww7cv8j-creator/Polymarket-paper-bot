@@ -14374,5 +14374,22 @@
     "pnl": null,
     "sourceTx": "0x3bf45940e46192c3071662680aa53c35e516070de1db77cb9010cab357b29b98",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:477737714771239096456764495911125566008277293203895161348593486519578132481",
+    "time": 1798424981060,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "",
+    "title": "Spread: Spurs (-8.5)",
+    "slug": "nba-atl-sas-2026-12-27-spread-home-8pt5",
+    "outcome": "Hawks",
+    "asset": "477737714771239096456764495911125566008277293203895161348593486519578132481",
+    "price": 0,
+    "shares": 1.69,
+    "usd": 0,
+    "pnl": -1.0071,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
