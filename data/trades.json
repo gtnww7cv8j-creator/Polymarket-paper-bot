@@ -9134,24 +9134,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe70169323d19fc51564fd9240f5e120f68c5adce0f5ca3c3ecad4823c3838801:1028190741224160672357443111725137170514757420859293588389411492418098825729:BUY",
-    "time": 1798426283746,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be greater than $54,000 on December 28?",
-    "slug": "will-the-price-of-bitcoin-be-greater-than-54000-on-december-28-2026",
-    "outcome": "No",
-    "asset": "1028190741224160672357443111725137170514757420859293588389411492418098825729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe70169323d19fc51564fd9240f5e120f68c5adce0f5ca3c3ecad4823c3838801",
-    "reason": "price 0.997 outside 0.02-0.98"
-  },
-  {
     "id": "0xfff26bb6cb34360365a549ef25a70d86d43875815ad160a7fc664ade1a883d24:759080971197226479583522133053495331309874477530519025159464903002587922432:BUY",
     "time": 1798426283803,
     "status": "SKIPPED",
@@ -14634,5 +14616,23 @@
     "pnl": null,
     "sourceTx": "0x6ec00cdf15238bc49169e9ffce14cd425e53cff8b42d1e66a97a82dd93764232",
     "reason": "settles 2028-04-26, more than 2 days out"
+  },
+  {
+    "id": "0x7c4b32bfdc90b0983f1d9a8434cf6d78e22f01c9f66c0fa8b1c2bb6311c6055b:13834874151047816629946327445261302274953574420935186822321053212405166805929:BUY",
+    "time": 1798431566773,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will a 6.0+ magnitude earthquake occur in Peru this month?",
+    "slug": "will-a-6pt0-magnitude-earthquake-occur-in-peru-this-month-20270103",
+    "outcome": "Yes",
+    "asset": "13834874151047816629946327445261302274953574420935186822321053212405166805929",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c4b32bfdc90b0983f1d9a8434cf6d78e22f01c9f66c0fa8b1c2bb6311c6055b",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
