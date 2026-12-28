@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xc0572b066789009fa72e8d78a8dbe01582886ed5e80f6e6ae0a9ab03474ed87e:68012295283354448206601314247270904171550497691052930376518666122934830305165:BUY",
-    "time": 1798438525776,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Bank of Israel decrease the Bank of Israel Interest Rate by 25 bps at the January meeting?",
-    "slug": "will-the-bank-of-israel-decrease-the-bank-of-israel-interest-rate-by-25-bps-at-the-january-2027-meeting",
-    "outcome": "No",
-    "asset": "68012295283354448206601314247270904171550497691052930376518666122934830305165",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc0572b066789009fa72e8d78a8dbe01582886ed5e80f6e6ae0a9ab03474ed87e",
-    "reason": "settles 2027-01-04, more than 2 days out"
-  },
-  {
     "id": "0xaaf890e4688ecda0b5e5c951244ff33594dedef2a7eb82062230c74fd4020749:1269842768690412046454872124618394387007840735453490096377221392509819683328:BUY",
     "time": 1798438593652,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x966d4bac25ff184c31f44e3bfceb198fc1338da2216263ecc18f034f3b47803b",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xf82b47fe41261be667f66fcad6918fba3729d9977cc135a6dd1b8962d77c4d30:750820559547798709940305463408220635635058789780566387567460184754644582401:BUY",
+    "time": 1798443522117,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will USD/JPY hit 180 (High) before 2028?",
+    "slug": "will-usd-jpy-hit-180-high-before-2028",
+    "outcome": "No",
+    "asset": "750820559547798709940305463408220635635058789780566387567460184754644582401",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf82b47fe41261be667f66fcad6918fba3729d9977cc135a6dd1b8962d77c4d30",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
