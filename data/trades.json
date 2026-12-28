@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xc495f4201a390db03fd6390741d2ff21676e3e1cb022484680378cc8d4901a26:938826891450981173014825166987475959413972351743191871208765835452478391809:BUY",
-    "time": 1798444940114,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Cape Town be 25°C on December 29?",
-    "slug": "highest-temperature-in-cape-town-on-december-29-2026-25c",
-    "outcome": "No",
-    "asset": "938826891450981173014825166987475959413972351743191871208765835452478391809",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc495f4201a390db03fd6390741d2ff21676e3e1cb022484680378cc8d4901a26",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x54427ced28551ab5551828c3dd13c912a6a6b34b7e115f882cd0c933c036459d:89258040380644699799263492554997475644179079139817244862149774726733993369188:BUY",
     "time": 1798444974609,
     "status": "SKIPPED",
@@ -14807,5 +14789,23 @@
     "pnl": null,
     "sourceTx": "0x1c672923768733f70950b38972d5de24b3123e961b447fa8c3d05758f6da4f9b",
     "reason": "Polymarket US /markets/astatc-dota2-lge-ggs-2026-12-28-game1/book -> rate limited"
+  },
+  {
+    "id": "0x1b3735d5ed7bb1bce020b235e4828be64a6f5b2bde3d4e013e2cc6aa081da6ac:941864234865983053781201651756480826908054651125506672988501187375927395585:BUY",
+    "time": 1798451549784,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Seattle be between 48°F and 49°F on December 29?",
+    "slug": "highest-temperature-in-seattle-on-december-29-2026-48f-49f",
+    "outcome": "No",
+    "asset": "941864234865983053781201651756480826908054651125506672988501187375927395585",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1b3735d5ed7bb1bce020b235e4828be64a6f5b2bde3d4e013e2cc6aa081da6ac",
+    "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
   }
 ]
