@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x5e99316ee9c66d9723527a70920a6a3ec701f14807ef3f0bafeb19a3a8643192:1345292940433282253937746322194481529940311153038402752596227184291529883648:BUY",
-    "time": 1798446209585,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be fewer than 5 earthquakes of magnitude 7.0 or higher worldwide in 2027?",
-    "slug": "will-there-be-fewer-than-5-earthquakes-of-magnitude-7pt0-or-higher-worldwide-in-2027",
-    "outcome": "Yes",
-    "asset": "1345292940433282253937746322194481529940311153038402752596227184291529883648",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5e99316ee9c66d9723527a70920a6a3ec701f14807ef3f0bafeb19a3a8643192",
-    "reason": "settles 2028-01-07, more than 2 days out"
-  },
-  {
     "id": "0xf6822d7db400ed95b09a44258640e7280e187dfee684894359d52edb8b10119b:1265102130706414683809881079887240118779122341005186103262783172457434975488:BUY",
     "time": 1798446278363,
     "status": "SKIPPED",
@@ -14843,5 +14825,23 @@
     "pnl": null,
     "sourceTx": "0x7b307007027234c1596e1e84b54a1dcc969eaaa0a5a9c5c76656ff1ac8d91dcb",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7b79bf88997341e50bd8130fd8d1b52715291e8b47996f113c70ad0cda7ebbb2:829315412015740984265514019203121678840408850436930381813618283711750471680:BUY",
+    "time": 1798453441282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Pete Hegseth visit Cuba by March 31, 2027?",
+    "slug": "will-pete-hegseth-visit-cuba-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "829315412015740984265514019203121678840408850436930381813618283711750471680",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7b79bf88997341e50bd8130fd8d1b52715291e8b47996f113c70ad0cda7ebbb2",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
