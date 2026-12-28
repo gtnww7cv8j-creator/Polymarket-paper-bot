@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 01:58:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 01:59:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.56 | **-$73.44** | $13.54 | -$83.98 | $11.73 | 26 | 55 / 46 / 15 |
+| $90.43 | **-$74.57** | $13.54 | -$83.98 | $11.73 | 26 | 55 / 46 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Pacers vs. Nuggets | Nuggets | $16.03 | $18.33 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $22.27 | 0x958bdb8a |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $21.17 | 0x958bdb8a |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $19.46 | 0x52685279 |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $5.02 | 0x52685279 |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | 0x958bdb8a |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | 0x958bdb8a |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $2.74 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.28 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.25 | 0x52685279 |
 | Spread: Spurs (-8.5) | Hawks | $1.01 | $0.02 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.39 | 0x52685279 |
