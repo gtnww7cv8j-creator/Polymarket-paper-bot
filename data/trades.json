@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x5a2160af2dd80e55a0ad2e45016f896e2ae7f7293bec0eb82cc2248d7d27b6a2:34646801395496670799313959351083515764310677152394042263222884411161741802728:BUY",
-    "time": 1798464028970,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Fear & Greed Index be between 35 and 44 on December 24?",
-    "slug": "will-the-fear-greed-index-be-35-44-on-december-24-2026",
-    "outcome": "Yes",
-    "asset": "34646801395496670799313959351083515764310677152394042263222884411161741802728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5a2160af2dd80e55a0ad2e45016f896e2ae7f7293bec0eb82cc2248d7d27b6a2",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xf6c011748432cc4d4eeda77549fa8f0a6883e10d419ad48943c06e5eff336240:21426319125470979432994739233353557225760759492351164390663081573766593929211:BUY",
     "time": 1798464029277,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0x686be909afa50a382de3a20ba025634214e1bbb6c3caca746d4b9af4a5f2f80f",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xe5f4c2d0bc556127f9cb30f8ffec554f9cb5d0a923d0ca27728c172d6e7cb5c8:650168699713887474209128498479215029863671125103429985451065256475210285056:BUY",
+    "time": 1798467842447,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jean-Luc Mélenchon win the most votes in a department of metropolitan France in the first round of the 2027 French presidential election?",
+    "slug": "france-first-round-jean-luc-melenchon-wins-a-metropolitan-department",
+    "outcome": "Yes",
+    "asset": "650168699713887474209128498479215029863671125103429985451065256475210285056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe5f4c2d0bc556127f9cb30f8ffec554f9cb5d0a923d0ca27728c172d6e7cb5c8",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
