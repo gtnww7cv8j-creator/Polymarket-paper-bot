@@ -1,16 +1,15 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 04:40:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 04:41:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.77 | **-$38.23** | $70.95 | -$62.12 | $11.97 | 6 | 64 / 57 / 15 |
+| $126.92 | **-$38.08** | $102.27 | -$46.21 | $11.97 | 5 | 65 / 57 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $31.16 | 0x958bdb8a |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $23.20 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.17 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.01 | 0x52685279 |
@@ -21,6 +20,7 @@ _Updated Mon, 28 Dec 2026 04:40:54 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 04:41 | SETTLED | Spread: Jaguars (-3.5) | Jaguars | $31.32 | $15.90 | market resolved: won (Polymarket US) |
 | 12-28 04:35 | SETTLED | 76ers vs. Clippers | Clippers | $0.00 | -$0.02 | market resolved: lost (Polymarket US) |
 | 12-28 04:34 | SETTLED | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.32 | $0.17 | market resolved: won (Polymarket US) |
 | 12-28 04:32 | SETTLED | Spread: Lakers (-2.5) | Lakers | $0.20 | $0.10 | market resolved: won (Polymarket US) |
@@ -60,4 +60,3 @@ _Updated Mon, 28 Dec 2026 04:40:54 GMT · paper money only · Polymarket US pric
 | 12-28 01:31 | BUY | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 |  | trader paid 0.55 · trader bet $3 vs usual $988 (0.0x) · Polymarket US tsc-nba-phi-lac-2026-12-27-219pt5 · 0.01 contracts avg 0.56 · fee $0.00 |
 | 12-28 01:29 | SETTLED | Spread: Cavaliers (-14.5) | Wizards | $0.00 | -$13.99 | market resolved: lost (Polymarket US) |
 | 12-28 00:36 | BUY | Grizzlies vs. Lakers | Lakers | $0.03 |  | trader paid 0.4700001537 · trader bet $1 vs usual $171 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.06 contracts avg 0.471 · fee $0.00 |
-| 12-28 00:30 | BUY | Spread: 76ers (-8.5) | 76ers | $0.13 |  | trader paid 0.55 · trader bet $6 vs usual $223 (0.0x) · Polymarket US asc-nba-phi-lac-2026-12-27-neg-8pt5 · 0.24 contracts avg 0.54 · fee $0.00 |

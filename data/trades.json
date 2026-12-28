@@ -14702,5 +14702,22 @@
     "pnl": null,
     "sourceTx": "0xf644bc2a133e8b1ce222320b13bf601da4024f0e8d7ffce9951d075f14e0a4bf",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "redeem:618462409037378520107773021622778211091248738622332717320485270458734739456",
+    "time": 1798432875990,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "",
+    "title": "Spread: Jaguars (-3.5)",
+    "slug": "nfl-jax-dal-2026-12-28-spread-away-3pt5",
+    "outcome": "Jaguars",
+    "asset": "618462409037378520107773021622778211091248738622332717320485270458734739456",
+    "price": 1,
+    "shares": 31.32,
+    "usd": 31.32,
+    "pnl": 15.9045,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
