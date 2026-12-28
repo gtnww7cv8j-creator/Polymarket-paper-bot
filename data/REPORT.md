@@ -1,27 +1,28 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 19:01:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 19:02:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.08 | **-$38.92** | $72.87 | -$39.12 | $12.45 | 7 | 68 / 59 / 16 |
+| $130.17 | **-$34.83** | $84.69 | -$34.61 | $12.46 | 6 | 69 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $29.43 | juice-fruit |
-| Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner | Yellow Submarine | $12.44 | $16.78 | xtxpleasecallme |
-| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $5.44 | $2.96 | e46m3 |
+| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.01 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
-| Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
-| Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 | $0.28 | e46m3 |
+| Army vs. Virginia Tech | Army | $0.95 | $1.14 | 0x52685279 |
+| Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 | $0.29 | e46m3 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 19:02 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $5.12 |  | trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01 |
+| 12-28 19:02 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner | Yellow Submarine | $16.95 | $4.51 | market resolved: won (Polymarket US) |
 | 12-28 18:45 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner | Yellow Submarine | $12.44 |  | trader paid 0.72 · trader bet $36 vs usual $4 (9.5x) · Polymarket US astatc-dota2-yes-z10-2026-12-28-game1 · 16.95 contracts avg 0.73 · fee $0.07 |
 | 12-28 18:32 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $0.01 |  | trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00 |
 | 12-28 18:16 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $3.84 |  | trader paid 0.65 · trader bet $18750 vs usual $38 (490.6x) · trimmed to $3.84 by the $31.31 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 5.86 contracts avg 0.65 · fee $0.03 |
@@ -60,5 +61,3 @@ _Updated Mon, 28 Dec 2026 19:01:56 GMT · paper money only · Polymarket US pric
 | 12-28 02:31 | SETTLED | Hawks vs. Spurs | Hawks | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
 | 12-28 02:30 | SETTLED | Hawks vs. Spurs: O/U 217.5 | Over | $3.27 | $1.45 | market resolved: won (Polymarket US) |
 | 12-28 02:29 | SETTLED | Spread: Spurs (-8.5) | Hawks | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
-| 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $4.88 |  | trader paid 0.5200000003 · trader bet $310 vs usual $14 (21.5x) · trimmed to $4.88 by the $24.01 bet limit · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 9.39 contracts avg 0.514 · fee $0.05 |
-| 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $9.61 |  | trader paid 0.52 · trader bet $52 vs usual $14 (3.6x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 18.5 contracts avg 0.514 · fee $0.10 |
