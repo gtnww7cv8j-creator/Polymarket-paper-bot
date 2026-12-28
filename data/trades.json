@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xa7765b0fc97f01ec9efacc3bdad9836b52bbc37f99eeac2495314e6db004527e:36342864926284644003283595741257595655709757799681943153551982143131732331338:BUY",
-    "time": 1798445559791,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-    "outcome": "No",
-    "asset": "36342864926284644003283595741257595655709757799681943153551982143131732331338",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa7765b0fc97f01ec9efacc3bdad9836b52bbc37f99eeac2495314e6db004527e",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0xf780b152ebb45aa863da724e0af9fb2f7d6eb7d0ca14851ce1450d6e0f88e2e2:109592678904810057002493483716660995296395997473352977641574408716547799045975:BUY",
     "time": 1798445559816,
     "status": "SKIPPED",
@@ -14826,5 +14808,23 @@
     "pnl": null,
     "sourceTx": "0x1262cb3685429df2d78ce6ed5c5b8048465f5e06311609e7c37fd2aa5c25d921",
     "reason": "settles 2027-01-31, more than 2 days out"
+  },
+  {
+    "id": "0x1cca15f9b1aa76b73a778fab671e47d245d70119104ee8c62ac2a75616fd0cb4:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
+    "time": 1798452503648,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will San Antonio Spurs win the 2027 NBA Finals?",
+    "slug": "will-san-antonio-spurs-win-the-2027-nba-finals",
+    "outcome": "Yes",
+    "asset": "47942880964158617614279118228047750547985543191564455484169740327839925876869",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1cca15f9b1aa76b73a778fab671e47d245d70119104ee8c62ac2a75616fd0cb4",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
