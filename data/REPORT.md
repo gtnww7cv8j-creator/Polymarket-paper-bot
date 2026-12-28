@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 03:23:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 03:24:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $67.17 | **-$97.83** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
+| $64.87 | **-$100.13** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $14.32 | 0x958bdb8a |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $14.37 | 0x958bdb8a |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $20.50 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $10.97 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $12.74 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $10.05 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $12.10 | 0x52685279 |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $0.14 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $2.13 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.58 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.32 | 0x52685279 |
-| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.42 | 0x52685279 |
+| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.28 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
-| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.43 | 0x52685279 |
+| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.33 | 0x52685279 |
 | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.20 | 0x52685279 |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.02 | 0x52685279 |
 | Spread: Lakers (-2.5) | Lakers | $0.10 | $0.05 | 0x52685279 |
