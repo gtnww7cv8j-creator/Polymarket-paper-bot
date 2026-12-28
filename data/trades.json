@@ -9969,24 +9969,6 @@
     "reason": "trader paid 0.26 · trader bet $193 vs usual $54 (3.6x) · trimmed to $0.02 by the $34.89 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.07 contracts avg 0.265 · fee $0.00"
   },
   {
-    "id": "0x7765374727378883d50c2a5a616cf10fa4969464ecbe05ca0e9fe0279754f25d:1062226438194309843033363869337314259586192941184205179226287450056340538625:BUY",
-    "time": 1798495199403,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28?",
-    "slug": "highest-temperature-in-los-angeles-on-december-28-2026-72f-73f",
-    "outcome": "No",
-    "asset": "1062226438194309843033363869337314259586192941184205179226287450056340538625",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7765374727378883d50c2a5a616cf10fa4969464ecbe05ca0e9fe0279754f25d",
-    "reason": "price 0.99 outside 0.02-0.98"
-  },
-  {
     "id": "0x58e11a18174824ba1ccf543555cd51a5662f97ffa152500d9a6f81df4d63295a:604376442494402262917750430019423016448839964557452693983288669702113460224:BUY",
     "time": 1798495260347,
     "status": "SKIPPED",
@@ -15460,5 +15442,23 @@
     "pnl": null,
     "sourceTx": "0xe8f5452c2e73d1de8dc31bb672203fce95dcc0b92b33b6bef0ba56399a8e75b3",
     "reason": "bet limit: already $36.78 on this bet (max $36.73 = 25% of the account)"
+  },
+  {
+    "id": "0x1e7b917a6524743f92cda4ce0f21b95c5d6a2cd208c40a4e740407b002fc3da2:80126130006328798497526434858558220854687621707153566344550274134049322266198:BUY",
+    "time": 1798501943765,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tama Shimabukuro qualify for the 2027 PPA Tour Finals?",
+    "slug": "will-tama-shimabukuro-qualify-for-the-2027-ppa-tour-finals",
+    "outcome": "No",
+    "asset": "80126130006328798497526434858558220854687621707153566344550274134049322266198",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1e7b917a6524743f92cda4ce0f21b95c5d6a2cd208c40a4e740407b002fc3da2",
+    "reason": "settles 2027-05-10, more than 2 days out"
   }
 ]
