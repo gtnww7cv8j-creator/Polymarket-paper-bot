@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 04:28:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 04:29:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $101.50 | **-$63.50** | $24.44 | -$84.36 | $11.97 | 10 | 61 / 56 / 15 |
+| $106.78 | **-$58.22** | $24.44 | -$84.36 | $11.97 | 10 | 61 / 56 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Grizzlies vs. Lakers | Lakers | $24.00 | $45.81 | 0x958bdb8a |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $13.46 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $15.84 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $17.38 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $17.21 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.01 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
