@@ -14843,5 +14843,22 @@
     "pnl": null,
     "sourceTx": "0x9b9ec26c8fbaa7d420574eb6e79463afaffd4e5532934e1b1a4274379c7fe920",
     "reason": "settles 2027-05-16, more than 2 days out"
+  },
+  {
+    "id": "redeem:566401896661692011618018188951836678536571496232150757096862512365992673280",
+    "time": 1798454861381,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Legends Gaming vs ggsel - Game 1 Winner",
+    "slug": "dota2-legend1-ggs-2026-12-28-game1",
+    "outcome": "Legends Gaming",
+    "asset": "566401896661692011618018188951836678536571496232150757096862512365992673280",
+    "price": 1,
+    "shares": 14.61,
+    "usd": 14.61,
+    "pnl": 4.1769,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

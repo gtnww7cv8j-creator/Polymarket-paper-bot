@@ -1,16 +1,15 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 10:47:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 10:48:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $125.97 | **-$39.03** | $110.06 | -$43.30 | $12.10 | 3 | 67 / 59 / 15 |
+| $126.11 | **-$38.89** | $124.67 | -$39.12 | $12.10 | 2 | 68 / 59 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $14.46 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
@@ -18,6 +17,7 @@ _Updated Mon, 28 Dec 2026 10:47:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 10:47 | SETTLED | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $14.61 | $4.18 | market resolved: won (Polymarket US) |
 | 12-28 10:11 | SETTLED | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 12-28 09:53 | BUY | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 |  | trader paid 0.31 · trader bet $16 vs usual $16 (1.0x) · Polymarket US astatc-cs2-kom-eac-2026-12-28-map1 · 17 contracts avg 0.29 · fee $0.07 |
 | 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $0.00 |  | Polymarket US /markets/astatc-dota2-lge-ggs-2026-12-28-game1/book -> rate limited |
@@ -57,4 +57,3 @@ _Updated Mon, 28 Dec 2026 10:47:22 GMT · paper money only · Polymarket US pric
 | 12-28 01:50 | SETTLED | Hornets vs. Heat: O/U 219.5 | Under | $0.00 | -$15.29 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Nets vs. Knicks: O/U 210.5 | Under | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 12-28 01:49 | SETTLED | Bucks vs. Magic: O/U 220.5 | Under | $0.20 | $0.10 | market resolved: won (Polymarket US) |
-| 12-28 01:46 | SETTLED | Nets vs. Knicks | Knicks | $7.39 | $1.69 | market resolved: won (Polymarket US) |
