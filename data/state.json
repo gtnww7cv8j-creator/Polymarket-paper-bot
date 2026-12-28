@@ -5228,7 +5228,7 @@
       "cost": 15.2989,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.543,
+      "lastPrice": 0.5349,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
@@ -5264,7 +5264,7 @@
       "cost": 1.7512,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798343695759,
-      "lastPrice": 0.2859,
+      "lastPrice": 0.3029,
       "game": "nba-min-gsw-2026-12-27",
       "crypto": false,
       "question": "nba-min-gsw-2026-12-27:moneyline",
@@ -5282,7 +5282,7 @@
       "cost": 14.9244,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798345462003,
-      "lastPrice": 0.7047,
+      "lastPrice": 0.6797,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:moneyline",
@@ -5507,6 +5507,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798425389488,
+  "updatedAt": 1798425450659,
   "startedAt": 1798025360029
 }
