@@ -9500,24 +9500,6 @@
     "reason": "trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0xc12e255f1e4dd09a0954aeef37c7674b314006dd945f1e9d72656083d341ac52:813972161679841277173637408899426579142048618506976713669687148947106168832:BUY",
-    "time": 1798471468936,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Congress holds a recorded vote by January 2?",
-    "slug": "congress-holds-a-recorded-vote-by-january-2",
-    "outcome": "Yes",
-    "asset": "813972161679841277173637408899426579142048618506976713669687148947106168832",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc12e255f1e4dd09a0954aeef37c7674b314006dd945f1e9d72656083d341ac52",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0xb142ccf35206ff055352f01b22c413f3d4ff7958b4cce31ddb83550708f52fb6:667694366262321322914145959061835835141093196638623970152447266173564747776:BUY",
     "time": 1798471469586,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x206571b8ff7ce7eca69eb316693d379d4242f01bbb332913d6eb3daf640ca7c2",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x0e9f0671fb4db1c7fca5de8006198e1f8e9ec860259f2a9404b5e8d7d74dfe80:769938831432181295060957491423456546812122880072394894625850027808789626881:BUY",
+    "time": 1798476573201,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Shipping targeted in Hormuz on December 28, 2026?",
+    "slug": "shipping-targeted-in-hormuz-on-december-28-2026",
+    "outcome": "No",
+    "asset": "769938831432181295060957491423456546812122880072394894625850027808789626881",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0e9f0671fb4db1c7fca5de8006198e1f8e9ec860259f2a9404b5e8d7d74dfe80",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
