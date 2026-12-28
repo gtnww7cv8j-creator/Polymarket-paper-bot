@@ -8681,24 +8681,6 @@
     "reason": "trader paid 0.55 · trader bet $3 vs usual $988 (0.0x) · Polymarket US tsc-nba-phi-lac-2026-12-27-219pt5 · 0.01 contracts avg 0.56 · fee $0.00"
   },
   {
-    "id": "0x614831e0c0173f0955b2fdd5d79ab5a853074055259a8250b2a0d9658a9b9428:531350571662185241043072099962297830601726076470030254272570989210744389633:BUY",
-    "time": 1798421544402,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Giants vs. Lions: O/U 50.5",
-    "slug": "nfl-nyg-det-2026-12-29-total-50pt5",
-    "outcome": "Under",
-    "asset": "531350571662185241043072099962297830601726076470030254272570989210744389633",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x614831e0c0173f0955b2fdd5d79ab5a853074055259a8250b2a0d9658a9b9428",
-    "reason": "not enough cash ($0.02) for $8.21"
-  },
-  {
     "id": "0x4d1ed655465363a7033d3d814effa124f6fc35701ebec969e9aebc1d965ddba7:531350571662185241043072099962297830601726076470030254272570989210744389633:BUY",
     "time": 1798421544412,
     "status": "SKIPPED",
@@ -14215,5 +14197,23 @@
     "pnl": null,
     "sourceTx": "0x6efa4d8e42cabd8a8afc839b780fbed92fa55681d7456e17250048523e7d2594",
     "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
+  },
+  {
+    "id": "0xece6a67bb508fde2bf5fdb57d3aa4a3c69da8957059446dd8fab3c6d6a65f4dd:55035946160991775852939022956664364919436973895028160552429818425983044703947:BUY",
+    "time": 1798422764336,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Yaxel Lendeborg win the 2026-27 NBA Rookie of the Year?",
+    "slug": "will-yaxel-lendeborg-win-the-2026-27-nba-rookie-of-the-year-20260624161716890",
+    "outcome": "Yes",
+    "asset": "55035946160991775852939022956664364919436973895028160552429818425983044703947",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xece6a67bb508fde2bf5fdb57d3aa4a3c69da8957059446dd8fab3c6d6a65f4dd",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
