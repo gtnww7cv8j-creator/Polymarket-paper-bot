@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xd515f32de7d92315c9f8429547ae38b86270270e23671169df3312fb4480dd96:477053539609648692234299807076551666921425009802025462926171346410150035457:BUY",
-    "time": 1798459924374,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cuba nationwide internet/power outage by January 31?",
-    "slug": "cuba-nationwide-internetpower-outage-by-january-31-2027",
-    "outcome": "No",
-    "asset": "477053539609648692234299807076551666921425009802025462926171346410150035457",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd515f32de7d92315c9f8429547ae38b86270270e23671169df3312fb4480dd96",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0xd854054d44c3c952ebdb94969b2ea4594262df72f4bf614dc68b8687b09656a6:48659547231478298104069571028778442695668773541216900731893559824728331072451:BUY",
     "time": 1798459924492,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0xcf03d377d1cdfb19a8e3cc003056eebd8e578aad9f6767e458ac57e785b00791",
     "reason": "price 0.994 outside 0.02-0.98"
+  },
+  {
+    "id": "0x8673cd6c946fa22dae9c43bc84b54c60a7cdeff4a348ee62073136b756fa4d10:17756112816344570840851419454133962073908186043188658763690609708856999056518:BUY",
+    "time": 1798464852724,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Arc FDV above $800M one day after launch?",
+    "slug": "arc-fdv-above-800m-one-day-after-launch",
+    "outcome": "No",
+    "asset": "17756112816344570840851419454133962073908186043188658763690609708856999056518",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8673cd6c946fa22dae9c43bc84b54c60a7cdeff4a348ee62073136b756fa4d10",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
