@@ -9500,24 +9500,6 @@
     "reason": "trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0x8c177c0223cbfd7df9a76fa45410d38647e2d83328b3aea83fb03e058dbbfe33:922570691622726563848901714361904143379635663681496616400158377038942570241:BUY",
-    "time": 1798473805369,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Tokyo be 12°C on December 29?",
-    "slug": "highest-temperature-in-tokyo-on-december-29-2026-12c",
-    "outcome": "No",
-    "asset": "922570691622726563848901714361904143379635663681496616400158377038942570241",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8c177c0223cbfd7df9a76fa45410d38647e2d83328b3aea83fb03e058dbbfe33",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe31b6c15e82529e5ea4714f918e406d63014ee600a853f2d603046f56bc47ac2:31693357632444175683799592407418944114884313407448694321726510224750390587216:BUY",
     "time": 1798473988561,
     "status": "SKIPPED",
@@ -14936,5 +14918,23 @@
     "pnl": null,
     "sourceTx": "0x5718c70e0b9cd5de29f1eb3e5d427ad3ac9f6593d7ee60b3a56ab6fab8a6e376",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0xb299004a93747f32a3403a08cd19f182b437d9d1c8275f64476668f833d11001:34064953859152622123335513625619335848160042455432685349602086937819782928881:BUY",
+    "time": 1798478658939,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",
+    "slug": "will-the-next-russia-ukraine-senior-diplomatic-meeting-take-place-in-the-uae-by-december-31-2027",
+    "outcome": "No",
+    "asset": "34064953859152622123335513625619335848160042455432685349602086937819782928881",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb299004a93747f32a3403a08cd19f182b437d9d1c8275f64476668f833d11001",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
