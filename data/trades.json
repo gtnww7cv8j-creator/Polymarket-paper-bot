@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x508f6167e3a4ca00f3eb182cb26ad5e3bc7a7d97bb9c30dddb3acc350daea02d:1245932591280531657347894707389793355495444814344811720916540632507191657729:BUY",
-    "time": 1798453007853,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump post 100-119 Truth Social posts from December 22 to December 29, 2026?",
-    "slug": "donald-trump-of-truth-social-posts-december-22-december-29-2026-100-119",
-    "outcome": "No",
-    "asset": "1245932591280531657347894707389793355495444814344811720916540632507191657729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x508f6167e3a4ca00f3eb182cb26ad5e3bc7a7d97bb9c30dddb3acc350daea02d",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xcc7d2f5174f50a8db29e0e41ef4f765c34f7944b9b3163769bfa1db42bc73ef9:1035000128076140573463199953896051627427798250339495139050052406269249062144:BUY",
     "time": 1798453008541,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x3a065e8ecd128262e6d97fbc5d7d960cef41d530611524cf86c612175bf5e8e9",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xbf571204ac52329faff2dea108a4f860f7c47ebf3fa431bd3a0d3ab8bce1558d:643458243940230462552615343384063500472863561107362648307723407920952508417:BUY",
+    "time": 1798457936763,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dua Lipa release an album before 2028?",
+    "slug": "will-dua-lipa-release-an-album-before-2028",
+    "outcome": "No",
+    "asset": "643458243940230462552615343384063500472863561107362648307723407920952508417",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xbf571204ac52329faff2dea108a4f860f7c47ebf3fa431bd3a0d3ab8bce1558d",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
