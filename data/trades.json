@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe2682376fd1dd5f2b22482d1a2c374c7379f8a0c20723a6b4011cb414e957c8a:60320775210574023394720055740565254740760539232866853331847776830696348607266:BUY",
-    "time": 1798443006825,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "NATO downs another Russian drone by December 31?",
-    "slug": "nato-downs-another-russian-drone-by-december-31-20261022",
-    "outcome": "No",
-    "asset": "60320775210574023394720055740565254740760539232866853331847776830696348607266",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2682376fd1dd5f2b22482d1a2c374c7379f8a0c20723a6b4011cb414e957c8a",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x20559a241fede40bf4aa60ff7206c82edce76f058841eade3c3856d2008643af:489455172581471374140084081596660375889933132652435161599782369592824823808:BUY",
     "time": 1798443006988,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xd199df26c9075cf19bf3e7fa631d2371d335022a3cc6f2cf9af1ff2e79c92f88",
     "reason": "not offered on Polymarket US: no Game 1 winner market on Polymarket US"
+  },
+  {
+    "id": "0x72d43b170e8633d597065fd003e16ec656dda1788d1ae6cee9eb7774552b5920:774374130380272158291721717909634509777205881965491861630942738663144947712:BUY",
+    "time": 1798448169610,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+    "slug": "russia-x-ukraine-major-prisoner-exchange-by-december-31-2026-20261216",
+    "outcome": "Yes",
+    "asset": "774374130380272158291721717909634509777205881965491861630942738663144947712",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x72d43b170e8633d597065fd003e16ec656dda1788d1ae6cee9eb7774552b5920",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
