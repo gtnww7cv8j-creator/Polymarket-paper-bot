@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 12:28:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 12:29:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.11 | **-$38.89** | $124.67 | -$39.12 | $12.10 | 2 | 68 / 59 / 15 |
+| $126.12 | **-$38.88** | $124.67 | -$39.12 | $12.10 | 2 | 68 / 59 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
+| Army vs. Virginia Tech | Army | $0.95 | $1.17 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
