@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0xa0025a4c217dd38291cd753ad5f94a2d2a83a1da05b88e8b71ab1540187f15f6:1272362930112711084120126992335440272176483063276745443023942778153512998913:BUY",
-    "time": 1798468917181,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 480-499 tweets from December 29 to January 5, 2027?",
-    "slug": "elon-musk-of-tweets-december-29-january-5-2027-480-499",
-    "outcome": "No",
-    "asset": "1272362930112711084120126992335440272176483063276745443023942778153512998913",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa0025a4c217dd38291cd753ad5f94a2d2a83a1da05b88e8b71ab1540187f15f6",
-    "reason": "settles 2027-01-05, more than 2 days out"
-  },
-  {
     "id": "0x85373c6a78ef47bc17a4bea24d60c09257ca8fa6b9879a2c460849cf626a7141:1272362930112711084120126992335440272176483063276745443023942778153512994561:BUY",
     "time": 1798468917188,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0xd876d7fb556ec7cc53dc7ca9019215d36600c00fec7b8f16f0bf381c93f6748d",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x00a1edaa47fc47b60eaf5009e20818727ce139c3c53c83173c32a2d68cdf2605:64226460500193826284255353086665564569028823969941309713994893196918347716525:BUY",
+    "time": 1798474034697,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kenneth Walker III have 11.5+ rushing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "kenneth-walker-iii-11pt5-rushing-touchdowns-2026-27",
+    "outcome": "No",
+    "asset": "64226460500193826284255353086665564569028823969941309713994893196918347716525",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x00a1edaa47fc47b60eaf5009e20818727ce139c3c53c83173c32a2d68cdf2605",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
