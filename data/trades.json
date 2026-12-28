@@ -9706,24 +9706,6 @@
     "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   },
   {
-    "id": "0x5d34b3d5d864e9798c37661860e6301dd8f9e3d56e0739ad3ed78b1dd09a9eac:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
-    "time": 1798491275932,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
-    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
-    "outcome": "No",
-    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5d34b3d5d864e9798c37661860e6301dd8f9e3d56e0739ad3ed78b1dd09a9eac",
-    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
-  },
-  {
     "id": "0xb4c4b7320e1764af3752106eb735a00e923dcc66a60f85c3f3152edbd833623f:1099233914360468003003125129684223077876595965030808192171718593450587718913:BUY",
     "time": 1798491275938,
     "status": "SKIPPED",
@@ -15422,5 +15404,23 @@
     "pnl": null,
     "sourceTx": "0x264d0d0500bba9277adb92200e2efdef42062bf20cf79aa36a60e6894a57fbf9",
     "reason": "price 0.987 outside 0.02-0.98"
+  },
+  {
+    "id": "0x80608db39596df13de2b715ebdd77f20dfbb60448e566d8d615d2bc26357203f:1122245227938984334340890709540465912359597802974218083008973911697112696321:BUY",
+    "time": 1798499372677,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Ankara be 6°C on December 29?",
+    "slug": "highest-temperature-in-ankara-on-december-29-2026-6c",
+    "outcome": "No",
+    "asset": "1122245227938984334340890709540465912359597802974218083008973911697112696321",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x80608db39596df13de2b715ebdd77f20dfbb60448e566d8d615d2bc26357203f",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
