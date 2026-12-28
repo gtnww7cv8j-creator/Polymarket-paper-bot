@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6ea5f3a7703ced5b9c10c9dc93edfa6bd21a1102c43495af90ffc103de96e1d1:46154952091121217072449261432101796618926141307105934338051422272877880679451:BUY",
-    "time": 1798445182004,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
-    "slug": "will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
-    "outcome": "Yes",
-    "asset": "46154952091121217072449261432101796618926141307105934338051422272877880679451",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6ea5f3a7703ced5b9c10c9dc93edfa6bd21a1102c43495af90ffc103de96e1d1",
-    "reason": "settles 2027-01-31, more than 2 days out"
-  },
-  {
     "id": "0x1134322c7c048bb58be105fa3a9b7776e2b7f1a2d31e28ba69b036acb5e893b6:108277637622301424910202580455977782996552336022795329677720740094671922067298:BUY",
     "time": 1798445182011,
     "status": "SKIPPED",
@@ -14826,5 +14808,23 @@
     "pnl": null,
     "sourceTx": "0x7518b5e176429e5403c22c2c303a7193dc2810b91c66d7e723d3c2883024a1de",
     "reason": "settles 2027-03-18, more than 2 days out"
+  },
+  {
+    "id": "0xe9cf7a697662d5d2be37120192979ccfb3095ea6e0e967f031763227838fedeb:1027426998759950753893163489222528022778560206638128488000316169196109039872:BUY",
+    "time": 1798451886168,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "860 or more votes for Ilse Aigner for President of Germany?",
+    "slug": "860-or-more-votes-for-ilse-aigner-for-president-of-germany",
+    "outcome": "Yes",
+    "asset": "1027426998759950753893163489222528022778560206638128488000316169196109039872",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe9cf7a697662d5d2be37120192979ccfb3095ea6e0e967f031763227838fedeb",
+    "reason": "settles 2027-01-31, more than 2 days out"
   }
 ]
