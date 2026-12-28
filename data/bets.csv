@@ -90,7 +90,7 @@
 "2026-12-27 00:53","Spread: Grizzlies (-11.5)","Clippers","NBA","HomeRunHazard",0.65,1.10,0.00,-0.65,"Lost"
 "2026-12-27 01:00","Suns vs. Mavericks: O/U 223.5","Over","NBA","HomeRunHazard",0.06,0.13,0.13,0.07,"Won"
 "2026-12-27 01:56","Spread: Panthers (-2.5)","Steelers","NFL","Multicoloured-Serf",16.31,34.69,0.00,-16.31,"Lost"
-"2026-12-27 02:02","Spread: Knicks (-11.5)","Knicks","NBA","HomeRunHazard",0.46,0.93,0.02,-0.44,"Open"
+"2026-12-27 02:02","Spread: Knicks (-11.5)","Knicks","NBA","HomeRunHazard",0.46,0.93,0.00,-0.46,"Lost"
 "2026-12-27 02:24","Nets vs. Knicks","Knicks","NBA","HomeRunHazard",5.70,7.39,7.38,1.68,"Open"
 "2026-12-27 02:24","Spread: Saints (-7.5)","Cardinals","NFL","HomeRunHazard",0.39,0.73,0.00,-0.39,"Lost"
 "2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",15.30,31.11,19.92,4.62,"Open"
@@ -142,8 +142,8 @@
 "2026-12-28 00:30","Spread: 76ers (-8.5)","76ers","NBA","HomeRunHazard",0.39,0.72,0.39,0.00,"Open"
 "2026-12-28 01:31","76ers vs. Clippers: O/U 219.5","Over","NBA","HomeRunHazard",0.01,0.01,0.01,0.00,"Open"
 
-"TOTAL (all bets)",,,,,1205.90,,1126.92,-78.98,
+"TOTAL (all bets)",,,,,1205.90,,1126.90,-79.00,
 "Fees paid (already in P&L)",,,,,,,11.73,,
 "Cash on hand",,,,,,,3.99,,
-"Account value",,,,,165.00,,86.02,-78.98,"P&L vs $165 start"
-"Updated 2026-12-28 01:44 UTC · paper money only"
+"Account value",,,,,165.00,,86.00,-79.00,"P&L vs $165 start"
+"Updated 2026-12-28 01:45 UTC · paper money only"
