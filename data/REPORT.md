@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 09:54:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 09:55:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $122.44 | **-$42.56** | $110.06 | -$38.30 | $12.10 | 4 | 67 / 58 / 15 |
+| $113.10 | **-$51.90** | $110.06 | -$38.30 | $12.10 | 4 | 67 / 58 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $5.99 | xtxpleasecallme |
-| Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 | $4.93 | xtxpleasecallme |
+| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $0.57 | xtxpleasecallme |
+| Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 | $1.00 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.18 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
