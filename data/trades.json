@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xfe811fb8320390d8a6ec217e54f56630f7b7ba0dc3eb40ee5f0adabc5539f9ac:1200564509764411523066930741978657157532024997536498347793645778936849760769:BUY",
-    "time": 1798441566556,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 65-89 tweets from December 26 to December 28, 2026?",
-    "slug": "elon-musk-of-tweets-december-26-december-28-2026-65-89",
-    "outcome": "No",
-    "asset": "1200564509764411523066930741978657157532024997536498347793645778936849760769",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfe811fb8320390d8a6ec217e54f56630f7b7ba0dc3eb40ee5f0adabc5539f9ac",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x0051c34679036f8d6ca375a567bcc2735404edce02b5f9c1d95f5e0c2ea89d2f:1245932591280531657347894707389793355495444814344811720916540632507191657473:BUY",
     "time": 1798441600537,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xeeac8bd55ef35dbea93c75782d976d309a6b652da88e4abdb91353428b39c1a2",
     "reason": "settles 2027-01-31, more than 2 days out"
+  },
+  {
+    "id": "0x9f6a2518982b918007d1586286a080c71978416dc547db0a60381d8ab58dd2bd:96310413912759507704264843622863848163414508183534661117995938520039972471540:SELL",
+    "time": 1798445799225,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+    "traderName": "ndb1",
+    "title": "Will Jacory Croskey-Merritt have 574.5+ rushing yards in the 2026-27 NFL regular season?",
+    "slug": "jacory-croskey-merritt-574pt5-rushing-yards-2026-27",
+    "outcome": "No",
+    "asset": "96310413912759507704264843622863848163414508183534661117995938520039972471540",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9f6a2518982b918007d1586286a080c71978416dc547db0a60381d8ab58dd2bd",
+    "reason": "no matching position to sell"
   }
 ]
