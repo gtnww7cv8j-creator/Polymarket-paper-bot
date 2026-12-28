@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3433dbf9f6275b37753d005effc128764b7d74000d2e9e1dafc52cbf9243cf96:44131024834163643853086934975669104685414084326047798129707794875074962410651:BUY",
-    "time": 1798443660529,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will OpenAI's IPO valuation be between $1.5T and $1.75T?",
-    "slug": "will-openais-ipo-valuation-be-between-1pt5t-and-1pt75t",
-    "outcome": "No",
-    "asset": "44131024834163643853086934975669104685414084326047798129707794875074962410651",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3433dbf9f6275b37753d005effc128764b7d74000d2e9e1dafc52cbf9243cf96",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb9d5d1c8bf1ced56c1153fdd120bcd6c91fe120a51c5df0c0cbff44688b4135c:113397003100217984762195580321256789166277759066966334177650893260538609012398:BUY",
     "time": 1798443660661,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x26af15a78e906f264b44fb1fd2a3d84e23460c52fd881a32494c967a3907aa9c",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xa67e914d9ec556a4682454c9e1d774f03a70269ecf8ee6d3a052459e023c7463:617626760141709078306891714874316462464747609493276521439502551912535818241:BUY",
+    "time": 1798449237102,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: potn9ki vs Eclipse - Game 1 Winner",
+    "slug": "dota2-p-ecp-2026-12-28-game1",
+    "outcome": "Eclipse",
+    "asset": "617626760141709078306891714874316462464747609493276521439502551912535818241",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa67e914d9ec556a4682454c9e1d774f03a70269ecf8ee6d3a052459e023c7463",
+    "reason": "not offered on Polymarket US: no Game 1 winner market on Polymarket US"
   }
 ]
