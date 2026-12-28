@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:16:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:18:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $91.40 | **-$73.60** | $0.32 | -$79.17 | $11.97 | 22 | 58 / 47 / 15 |
+| $91.89 | **-$73.11** | $0.32 | -$79.17 | $11.97 | 22 | 58 / 47 / 15 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Mon, 28 Dec 2026 02:16:58 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Grizzlies vs. Lakers | Lakers | $24.00 | $21.79 | 0x958bdb8a |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $19.16 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $20.52 | 0x958bdb8a |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $21.01 | 0x958bdb8a |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $19.48 | 0x52685279 |
 | Spread: Nuggets (-11.5) | Pacers | $7.92 | $3.51 | 0x52685279 |
 | Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $3.24 | 0x52685279 |
