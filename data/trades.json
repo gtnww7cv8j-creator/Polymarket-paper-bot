@@ -8766,24 +8766,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x13105e98a23adbad3f8a6bbd2375e168d3f84a2e11699b5152845b1abcafee28:36342864926284644003283595741257595655709757799681943153551982143131732331338:SELL",
-    "time": 1798422497852,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-    "traderName": "ndb1",
-    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-    "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-    "outcome": "No",
-    "asset": "36342864926284644003283595741257595655709757799681943153551982143131732331338",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x13105e98a23adbad3f8a6bbd2375e168d3f84a2e11699b5152845b1abcafee28",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xb9dab7af87f6697ceea9b5ac4b8e7ed40127ef81bf00bf504ffb1dc672f5296d:36342864926284644003283595741257595655709757799681943153551982143131732331338:SELL",
     "time": 1798422497858,
     "status": "SKIPPED",
@@ -14532,5 +14514,23 @@
     "pnl": null,
     "sourceTx": "0xaed2d638da2da657a1fbff8dacad96bc1dc205a6f5cefb5c31de6f8f5a85e351",
     "reason": "price 0.989 outside 0.02-0.98"
+  },
+  {
+    "id": "0xa12606f8d284857d5031689cc3ce3613028f151c7481d7d791fa99008e8f9a72:98411773662252819612955889365789113856367299384751019142122387680745120253606:BUY",
+    "time": 1798428024431,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Felix Protocol launch a token by December 31, 2027?",
+    "slug": "will-felix-protocol-launch-a-token-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "98411773662252819612955889365789113856367299384751019142122387680745120253606",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa12606f8d284857d5031689cc3ce3613028f151c7481d7d791fa99008e8f9a72",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
