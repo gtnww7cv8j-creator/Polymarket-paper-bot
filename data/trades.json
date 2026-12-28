@@ -9651,24 +9651,6 @@
     "reason": "trader paid 0.72 · trader bet $36 vs usual $4 (9.5x) · Polymarket US astatc-dota2-yes-z10-2026-12-28-game1 · 16.95 contracts avg 0.73 · fee $0.07"
   },
   {
-    "id": "0x91c0a6c1ab8ed08a0dbc15128f366323cc59e1f1165995aa77ff1271e0ff1293:1190205359127728762896356253688864203450872795977910582456076843618905622017:BUY",
-    "time": 1798484210870,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Austin be between 66°F and 67°F on December 28?",
-    "slug": "highest-temperature-in-austin-on-december-28-2026-66f-67f",
-    "outcome": "No",
-    "asset": "1190205359127728762896356253688864203450872795977910582456076843618905622017",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x91c0a6c1ab8ed08a0dbc15128f366323cc59e1f1165995aa77ff1271e0ff1293",
-    "reason": "price moved: average fill 0.3288 vs trader's 0.43 (23.5% lower, max 10%)"
-  },
-  {
     "id": "0xfbfd71bffcf93b5effc740be52162edb9f81ea49791f939ca053f8037859db86:994457162190290740635409558736399045811561740272098533612278105670158385665:BUY",
     "time": 1798484211228,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0xfc421afea53552cfceae06e08be1e99b95d8d86953839099bcf7560edd23d8ec",
     "reason": "settles 2027-01-08, more than 2 days out"
+  },
+  {
+    "id": "0x85ecad773b3fa448751656850f00b424547891c8e3b18b00a60edeeabc6ad6ba:59257837972236483768216621494902878440403240139229506310859108513412248842605:BUY",
+    "time": 1798490232410,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jayden Daniels have 2,999.5+ passing yards in the 2026-27 NFL regular season?",
+    "slug": "jayden-daniels-2999pt5-passing-yards-2026-27",
+    "outcome": "No",
+    "asset": "59257837972236483768216621494902878440403240139229506310859108513412248842605",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x85ecad773b3fa448751656850f00b424547891c8e3b18b00a60edeeabc6ad6ba",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
