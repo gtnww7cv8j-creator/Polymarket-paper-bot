@@ -8938,24 +8938,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xa4649eccf74c8ae877147de9689b2ee3eb02b2d020b7bd9a562e457c2872ccc8:10858259723130676218090848006535112992807095578015426715542492630042898437087:BUY",
-    "time": 1798423879403,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Rockstar releases PC version of GTA VI by March 31, 2027?",
-    "slug": "rockstar-releases-pc-version-of-gta-vi-by-march-31-2027",
-    "outcome": "No",
-    "asset": "10858259723130676218090848006535112992807095578015426715542492630042898437087",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa4649eccf74c8ae877147de9689b2ee3eb02b2d020b7bd9a562e457c2872ccc8",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x085711df6f9c035376157f238d162987e35702a644312e01e9e568dcc4d3239c:1109051774431512574154669810867170503916488237405856766406567733283273049601:BUY",
     "time": 1798423880181,
     "status": "SKIPPED",
@@ -14583,5 +14565,23 @@
     "pnl": null,
     "sourceTx": "0xef23fb97f5195614e34eb2e9faf641cd94edd342c3ef64eddfb6412945dab8eb",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xcf9d3d39847a3b64855eb304d093e1db489b8f5f704c82c67289d0bcf618a5b8:43065119752092015217487765231672101634549696439027840695890322965867235522990:BUY",
+    "time": 1798430170242,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will USD be between 3.0M and 3.5M Iranian rials on December 31?",
+    "slug": "will-usd-be-between-3pt0m-and-3pt5m-iranian-rials-on-december-31",
+    "outcome": "No",
+    "asset": "43065119752092015217487765231672101634549696439027840695890322965867235522990",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf9d3d39847a3b64855eb304d093e1db489b8f5f704c82c67289d0bcf618a5b8",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
