@@ -5283,7 +5283,7 @@
       "cost": 0.3975,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798478555043,
-      "lastPrice": 0.258,
+      "lastPrice": 0.26,
       "game": "highest-temperature-in-austin-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-austin-on-december-28-2026",
@@ -5292,6 +5292,6 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798479810518,
+  "updatedAt": 1798479869128,
   "startedAt": 1798025360029
 }
