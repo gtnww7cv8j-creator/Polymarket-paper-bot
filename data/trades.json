@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xab5612a41d9b872512c5e11cd30230fdef6b815e0bacc2331fc54074156c5a1a:471099897650099092503820342589901705504428824621259182128607074048098172929:BUY",
-    "time": 1798454629340,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Cuban airspace closed by December 31, 2026?",
-    "slug": "cuban-airspace-closed-by-december-31-2026",
-    "outcome": "No",
-    "asset": "471099897650099092503820342589901705504428824621259182128607074048098172929",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xab5612a41d9b872512c5e11cd30230fdef6b815e0bacc2331fc54074156c5a1a",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x7215ec33b86e33284bbf26d826598bbd6aa55e1d01ae5bb8616a777fc9a0f45d:1243493671144837981753550334970674588184869565841622825649437401108422071809:BUY",
     "time": 1798454629583,
     "status": "SKIPPED",
@@ -14859,6 +14841,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x3c7f3bdcb845e3f2bb156433cf6e345ec4748f5710d0207016e90e0ccfd2d6ac",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x1a136c84f6e6bd721a67e89a54266173e4b12ce17da7a8364c30988293457652:1969623005279729400581896148583919051894980121656781022283005896564300796306:BUY",
+    "time": 1798458890501,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 5 Jensen Huang affairs be reported by December 31?",
+    "slug": "will-5-jensen-huang-affairs-be-reported-by-december-31",
+    "outcome": "No",
+    "asset": "1969623005279729400581896148583919051894980121656781022283005896564300796306",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1a136c84f6e6bd721a67e89a54266173e4b12ce17da7a8364c30988293457652",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
