@@ -8851,24 +8851,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6897dabbf2ab9787d1979449c91ba0e4d13a6e0f25d3c61e8c6e3436b8f6b16c:55035946160991775852939022956664364919436973895028160552429818425983044703947:BUY",
-    "time": 1798423079911,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Yaxel Lendeborg win the 2026-27 NBA Rookie of the Year?",
-    "slug": "will-yaxel-lendeborg-win-the-2026-27-nba-rookie-of-the-year-20260624161716890",
-    "outcome": "Yes",
-    "asset": "55035946160991775852939022956664364919436973895028160552429818425983044703947",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6897dabbf2ab9787d1979449c91ba0e4d13a6e0f25d3c61e8c6e3436b8f6b16c",
-    "reason": "settles 2027-05-01, more than 2 days out"
-  },
-  {
     "id": "redeem:654457211327265567549919736507214318475878040979227316974508847398643564544",
     "time": 1798423201282,
     "status": "REDEEMED",
@@ -14532,5 +14514,23 @@
     "pnl": null,
     "sourceTx": "0x37888955221f4a54fd132228852040a8fa295c1de90f379c0fcbdf62c34290de",
     "reason": "not enough cash ($3.48) for $3.51"
+  },
+  {
+    "id": "0x88d0b9e1542572f283f83a327318549cf854554e7097742ec4a84b4e6ab71aff:1278316001633918411822602365242523624637556183597446913207302012794797294849:BUY",
+    "time": 1798428886053,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will open-weight models take between 80% and 85% of OpenRouter tokens the week of June 21, 2027?",
+    "slug": "will-open-weight-models-take-between-80pct-and-85pct-of-openrouter-tokens-the-week-of-june-21-2027",
+    "outcome": "No",
+    "asset": "1278316001633918411822602365242523624637556183597446913207302012794797294849",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88d0b9e1542572f283f83a327318549cf854554e7097742ec4a84b4e6ab71aff",
+    "reason": "settles 2027-06-28, more than 2 days out"
   }
 ]
