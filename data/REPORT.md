@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 19:29:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 19:30:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $125.80 | **-$39.20** | $84.69 | -$34.61 | $12.46 | 6 | 69 / 59 / 16 |
+| $126.25 | **-$38.75** | $84.69 | -$34.61 | $12.46 | 6 | 69 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $31.83 | juice-fruit |
+| Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $32.30 | juice-fruit |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $5.21 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
-| Army vs. Virginia Tech | Army | $0.95 | $1.17 | 0x52685279 |
+| Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 | $0.28 | e46m3 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
