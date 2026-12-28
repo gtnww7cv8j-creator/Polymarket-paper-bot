@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 17:59:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 18:00:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $125.74 | **-$39.26** | $106.93 | -$39.12 | $12.23 | 5 | 68 / 59 / 15 |
+| $125.72 | **-$39.28** | $106.93 | -$39.12 | $12.23 | 5 | 68 / 59 / 16 |
 
 ## Open bets
 
@@ -13,13 +13,14 @@ _Updated Mon, 28 Dec 2026 17:59:02 GMT · paper money only · Polymarket US pric
 | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $15.14 | $14.69 | juice-fruit |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.25 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.30 | 0x52685279 |
-| Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 | $0.29 | e46m3 |
+| Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 | $0.27 | e46m3 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 17:59 | BUY | Will the highest temperature in San Francisco be between 56°F and 57°F on December 28? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2026-12-28-gte56lt57f/book -> rate limited |
 | 12-28 17:22 | BUY | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.40 |  | trader paid 0.33 · trader bet $0 vs usual $5 (0.1x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 1.25 contracts avg 0.31 · fee $0.01 |
 | 12-28 17:12 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $2.53 |  | trader paid 0.6500000052 · trader bet $19 vs usual $37 (0.5x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 3.86 contracts avg 0.65 · fee $0.02 |
 | 12-28 15:17 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $12.61 |  | trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09 |
@@ -59,4 +60,3 @@ _Updated Mon, 28 Dec 2026 17:59:02 GMT · paper money only · Polymarket US pric
 | 12-28 02:04 | SETTLED | 49ers vs. Chiefs | Chiefs | $4.90 | $2.08 | market resolved: won (Polymarket US) |
 | 12-28 02:03 | SETTLED | Titans vs. Raiders | Titans | $0.00 | -$0.05 | market resolved: lost (Polymarket US) |
 | 12-28 02:00 | SETTLED | Thunder vs. Rockets | Thunder | $0.17 | $0.13 | market resolved: won (Polymarket US) |
-| 12-28 01:53 | SETTLED | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.96 | $0.83 | market resolved: won (Polymarket US) |
