@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x486fccfbdca581340809f456c8d200223fa534ad60e7e6b26adb4eb0f9620173:1243493671144837981753550334970674588184869565841622825649437401108422070529:BUY",
-    "time": 1798454630069,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 340-359 tweets from December 22 to December 29, 2026?",
-    "slug": "elon-musk-of-tweets-december-22-december-29-2026-340-359",
-    "outcome": "No",
-    "asset": "1243493671144837981753550334970674588184869565841622825649437401108422070529",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x486fccfbdca581340809f456c8d200223fa534ad60e7e6b26adb4eb0f9620173",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x23b8e9e38d10332cb71f580def7e08fcfd7149b70a3657dbda533ae466b38888:1322255510114234256396789074954680395976408608044833621390038101209781372161:BUY",
     "time": 1798454675167,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xcf513b15e17927a3cf48b460f781d3936f7a971c4ae890452d1919e52d22a54a",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xf3947978743d2f752dcb9dc0c4605615acd76d53cc29f2accc6a755752122b58:1090940679466652142332881372952182329442200252471373046078567839359521784065:BUY",
+    "time": 1798459053650,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Crispin Rea win the 2027 Kansas City mayoral election?",
+    "slug": "will-crispin-rea-win-the-2027-kansas-city-mayoral-election",
+    "outcome": "No",
+    "asset": "1090940679466652142332881372952182329442200252471373046078567839359521784065",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3947978743d2f752dcb9dc0c4605615acd76d53cc29f2accc6a755752122b58",
+    "reason": "settles 2027-06-23, more than 2 days out"
   }
 ]
