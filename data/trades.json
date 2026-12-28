@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xaaeba9b3c864a9ddf6201ffaa2098afd52ae41834d389bc6bdd7bb812e399f98:1154662283180471610362556145978146788189221692411134827874995590867915374593:BUY",
-    "time": 1798458824131,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs?",
-    "slug": "will-ildefonso-castro-be-the-next-spanish-minister-of-foreign-affairs",
-    "outcome": "No",
-    "asset": "1154662283180471610362556145978146788189221692411134827874995590867915374593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaaeba9b3c864a9ddf6201ffaa2098afd52ae41834d389bc6bdd7bb812e399f98",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xa58369a702d3faa31089249a94eb3640f639d5209335f12eff662f44a62cb6b6:1124666666906624476753023539937440045008048832955647784217056483862019834881:BUY",
     "time": 1798458824317,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xc0301f722749da1506055b94d1666b2c3461304f47ea298941472d8e08a6e8e5",
     "reason": "price 0.989 outside 0.02-0.98"
+  },
+  {
+    "id": "0xf1d7f59049efc9af799e9e530862fd82de45d804a5a6532b84b9e1cf41224f75:1229914756789825830297616682472150908984182341696321146485474770881932689409:BUY",
+    "time": 1798463268697,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Magnus Carlsen win the 2026 FIDE World Rapid Open Championship?",
+    "slug": "will-magnus-carlsen-win-the-2026-fide-world-rapid-open-championship",
+    "outcome": "No",
+    "asset": "1229914756789825830297616682472150908984182341696321146485474770881932689409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf1d7f59049efc9af799e9e530862fd82de45d804a5a6532b84b9e1cf41224f75",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
