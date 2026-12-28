@@ -8732,24 +8732,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe354c807dc4152dabbdaef55eb93004e844d9130f2856f36e5fa877be058149b:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
-    "time": 1798421982243,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x6ac3d218dc5fe6a943a2a560734f66b2006d9c6f",
-    "traderName": "0x3cdE8864B83064B6C3Fea5e28453026F96a46Fc0-1779887524769",
-    "title": "Bitcoin Up or Down - December 26, 7:35PM-7:40PM ET",
-    "slug": "btc-updown-5m-1798331700",
-    "outcome": "Down",
-    "asset": "535280609921262729016854362110138134443315354228069803813764783551589384193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe354c807dc4152dabbdaef55eb93004e844d9130f2856f36e5fa877be058149b",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x2b4ec17b345d3fcbf24d7e2b29a238b2d44d6478843642341e83c1851bd8d29e:535280609921262729016854362110138134443315354228069803813764783551589384193:SELL",
     "time": 1798421982247,
     "status": "SKIPPED",
@@ -14532,5 +14514,23 @@
     "pnl": null,
     "sourceTx": "0x9d0e53d4fc36cdd4c6da67d05074c70569faa29e32bbd9abc784eed2f1d3d9cd",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x31263ca8fa7a06b89f47c1e4403e04b26a589f3013cda770d770379d0fb3f72f:39853422442981671933382212391593676476366305886323263872601981545443428193005:BUY",
+    "time": 1798427424179,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-between-2pt6-and-2pt8",
+    "outcome": "Yes",
+    "asset": "39853422442981671933382212391593676476366305886323263872601981545443428193005",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x31263ca8fa7a06b89f47c1e4403e04b26a589f3013cda770d770379d0fb3f72f",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
