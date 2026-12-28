@@ -9706,24 +9706,6 @@
     "reason": "trader paid 0.2247118217 · trader bet $2 vs usual $5 (0.5x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 10 contracts avg 0.23 · fee $0.04"
   },
   {
-    "id": "0x4361cfcaae3a33baf7ea36556024e043e5fd3950d08b686bee420e9927a14b05:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
-    "time": 1798491275943,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
-    "slug": "highest-temperature-in-houston-on-december-28-2026-64f-65f",
-    "outcome": "No",
-    "asset": "1099233914360468003003125129684223077876595965030808192171718593450587719169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4361cfcaae3a33baf7ea36556024e043e5fd3950d08b686bee420e9927a14b05",
-    "reason": "not offered on Polymarket US: no Houston temperature market on Polymarket US"
-  },
-  {
     "id": "0x4a4eafac65426b17deac357cbe8d0c49e3746f22c537d3d252661ec6b4a6a7f1:1099233914360468003003125129684223077876595965030808192171718593450587718913:BUY",
     "time": 1798491335333,
     "status": "SKIPPED",
@@ -15460,5 +15442,23 @@
     "pnl": null,
     "sourceTx": "0x2da3cf40367261eaf6685c81736b37152a94f170cecdacf417108a2fdda678f4",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xd22d74fa4f628c359560436e23783730e945660516d8e14a3b4bcf5a68b5716e:1047869400800082148412450186845621952631296914029699975992120327421883842817:BUY",
+    "time": 1798499737128,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the JD Vance and Abdul El-Sayed handshake last less than 2 seconds at the Senate swearing-in?",
+    "slug": "vance-el-sayed-swearing-in-handshake-under-2s",
+    "outcome": "No",
+    "asset": "1047869400800082148412450186845621952631296914029699975992120327421883842817",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd22d74fa4f628c359560436e23783730e945660516d8e14a3b4bcf5a68b5716e",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
