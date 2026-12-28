@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9bbbced0333fb775d4cdd9cfef5e7d1360fd94677f9536ab94405a4c3422ec86:1058638923119963642036893719420845682327860043359153126265181704006701941248:BUY",
-    "time": 1798445900714,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will David Bride win the 2027 Indianapolis mayoral election?",
-    "slug": "will-david-bride-win-the-2027-indianapolis-mayoral-election",
-    "outcome": "Yes",
-    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9bbbced0333fb775d4cdd9cfef5e7d1360fd94677f9536ab94405a4c3422ec86",
-    "reason": "settles 2027-11-03, more than 2 days out"
-  },
-  {
     "id": "0x96244395807de08de62d622612f0d9ae26c17d7fce9a6f3a7334216671f2f545:114108479691139801841985147193443941799082887849611265635965541953631761308303:SELL",
     "time": 1798445901432,
     "status": "SKIPPED",
@@ -14843,5 +14825,23 @@
     "pnl": null,
     "sourceTx": "0x3028a28bfbbcc4bb4c312d0347a47089efd741aa3cbf08b0fd54b9bdda56ebc0",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x6652995573a1729a816d74990670b8ea9104b7db3e572d29186373b99658c683:1161792610189931426929104849555482115264914311080256353792825856828330999809:BUY",
+    "time": 1798453087312,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Ratcliffe replace Pete Hegseth as Secretary of Defense by December 31, 2027?",
+    "slug": "will-john-ratcliffe-replace-pete-hegseth-as-secretary-of-defense-by-december-31-2027",
+    "outcome": "No",
+    "asset": "1161792610189931426929104849555482115264914311080256353792825856828330999809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6652995573a1729a816d74990670b8ea9104b7db3e572d29186373b99658c683",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
