@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x7dc90ac99ea2a56c4be9073a639787aec8ec4a37a98140edbae45e09763b89ae:1123621014865155575962698643751014141688751622429588472850392457273810092289:BUY",
-    "time": 1798468321909,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will NVIDIA be the largest company by market cap end of 2027?",
-    "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2027",
-    "outcome": "No",
-    "asset": "1123621014865155575962698643751014141688751622429588472850392457273810092289",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7dc90ac99ea2a56c4be9073a639787aec8ec4a37a98140edbae45e09763b89ae",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x39523ec81d9eadbffb50faea69e8c4f237fb264ac15ef4bcbf138d2dec4c5fa6:774374130380272158291721717909634509777205881965491861630942738663144947713:BUY",
     "time": 1798468366663,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0xc13d6bd39dec739d21286247d0e1f0dbd4ec6d5a1e03c933e1d04519992fff2a",
     "reason": "settles 2027-06-30, more than 2 days out"
+  },
+  {
+    "id": "0xcda6688fc16df453271c339b478afb4596f871dab1b30ad6108b1eaae4d9b14d:63800894248228305849910152123990674794849149840310517928817597338797532508620:BUY",
+    "time": 1798472646570,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Arc FDV above $3B one day after launch?",
+    "slug": "arc-fdv-above-3b-one-day-after-launch",
+    "outcome": "Yes",
+    "asset": "63800894248228305849910152123990674794849149840310517928817597338797532508620",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcda6688fc16df453271c339b478afb4596f871dab1b30ad6108b1eaae4d9b14d",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
