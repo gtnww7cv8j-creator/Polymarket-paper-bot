@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x57f0eca655d0a92e399ae85fbe2b3dd4e1d5a4921469cffb29bd1aa63b113eb5:60008420673085887438640761548171220436125276203176393401411407805403028723050:BUY",
-    "time": 1798466541711,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. diplomat expelled by June 30, 2027?",
-    "slug": "us-diplomat-expelled-by-june-30-2027",
-    "outcome": "No",
-    "asset": "60008420673085887438640761548171220436125276203176393401411407805403028723050",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x57f0eca655d0a92e399ae85fbe2b3dd4e1d5a4921469cffb29bd1aa63b113eb5",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x672a6acdb37a62977b1c938bd5a83ff2d338efd0993e7c84945264072c15c3b9:619467046835418591824822256624409846940897947124874125748349956239153692673:BUY",
     "time": 1798466587412,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0x6d3ad7a305edde78d8aaaabb19ed430185e2de7f554868488d7eba037c8c412d",
     "reason": "not offered on Polymarket US: no Game 2 winner market on Polymarket US"
+  },
+  {
+    "id": "0x418472d286f3a9400bd93974458feae14096284c9f8340029992d25ce47bc130:48213364426713460188775532534849495490698913637364065900648422548640184751305:BUY",
+    "time": 1798469796556,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brian Kemp announce a presidential run before 2028?",
+    "slug": "will-brian-kemp-announce-a-presidential-run-before-2028-20260803143241655",
+    "outcome": "No",
+    "asset": "48213364426713460188775532534849495490698913637364065900648422548640184751305",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x418472d286f3a9400bd93974458feae14096284c9f8340029992d25ce47bc130",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
