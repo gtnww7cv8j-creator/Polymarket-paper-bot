@@ -9687,24 +9687,6 @@
     "reason": "trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01"
   },
   {
-    "id": "0x8e8c7970b157de997f61b902a7f15a3c530779ae4cb5a8a848d79f1274d342fe:874185991676465904048493461419943052762834648901317646795694525230704754689:BUY",
-    "time": 1798485734559,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Army vs. Virginia Tech",
-    "slug": "cfb-army-vtech-2026-12-28",
-    "outcome": "Virginia Tech",
-    "asset": "874185991676465904048493461419943052762834648901317646795694525230704754689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8e8c7970b157de997f61b902a7f15a3c530779ae4cb5a8a848d79f1274d342fe",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xde7f12bd382e53af60f331f1ffcdbb73ed31478ee4360e69f415b14e6a2b999a:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
     "time": 1798485852148,
     "status": "SKIPPED",
@@ -15293,5 +15275,23 @@
     "pnl": null,
     "sourceTx": "0xdaf65764007cb0d62f5f55e55893cb3a61e9ce082326b72c52dea9300c737358",
     "reason": "settles 2027-10-25, more than 2 days out"
+  },
+  {
+    "id": "0x82590be99bc675ac9c0d1d7980d37b9da31e9df71694507209d890c79984ca66:85602757148215003564914580897009908276400276375354398912260209618735622092789:BUY",
+    "time": 1798494079548,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"You Can See Everything\" be nominated for Best Picture at the 99th Academy Awards?",
+    "slug": "will-you-can-see-everything-be-nominated-for-best-picture-at-the-99th-academy-awards",
+    "outcome": "Yes",
+    "asset": "85602757148215003564914580897009908276400276375354398912260209618735622092789",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x82590be99bc675ac9c0d1d7980d37b9da31e9df71694507209d890c79984ca66",
+    "reason": "settles 2027-01-22, more than 2 days out"
   }
 ]
