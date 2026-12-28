@@ -93,7 +93,7 @@
 "2026-12-27 02:02","Spread: Knicks (-11.5)","Knicks","NBA","HomeRunHazard",0.46,0.93,0.00,-0.46,"Lost"
 "2026-12-27 02:24","Nets vs. Knicks","Knicks","NBA","HomeRunHazard",5.70,7.39,7.39,1.69,"Won"
 "2026-12-27 02:24","Spread: Saints (-7.5)","Cardinals","NFL","HomeRunHazard",0.39,0.73,0.00,-0.39,"Lost"
-"2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",15.42,31.32,9.26,-6.16,"Open"
+"2026-12-27 02:29","Spread: Jaguars (-3.5)","Jaguars","NFL","Multicoloured-Serf",15.42,31.32,9.24,-6.18,"Open"
 "2026-12-27 02:30","Vegas Golden Knights vs. San Jose Sharks","Vegas Golden Knights","NHL","HomeRunHazard",4.24,6.88,0.00,-4.24,"Lost"
 "2026-12-27 02:39","Grizzlies vs. Clippers: O/U 220.5","Under","NBA","HomeRunHazard",10.20,21.93,0.00,-10.20,"Lost"
 "2026-12-27 02:40","Spread: Spurs (-8.5)","Hawks","NBA","HomeRunHazard",1.01,1.69,0.00,-1.01,"Lost"
@@ -102,10 +102,10 @@
 "2026-12-27 02:40","Spread: Nuggets (-11.5)","Pacers","NBA","HomeRunHazard",7.92,13.75,0.00,-7.92,"Lost"
 "2026-12-27 03:49","Spread: Rockets (-15.5)","Thunder","NBA","HomeRunHazard",0.04,0.07,0.07,0.03,"Won"
 "2026-12-27 03:54","Cardinals vs. Saints","Saints","NFL","HomeRunHazard",0.15,0.20,0.20,0.05,"Won"
-"2026-12-27 03:54","Timberwolves vs. Warriors","Timberwolves","NBA","HomeRunHazard",1.75,3.26,1.41,-0.34,"Lost"
+"2026-12-27 03:54","Timberwolves vs. Warriors","Timberwolves","NBA","HomeRunHazard",1.75,3.26,0.00,-1.75,"Lost"
 "2026-12-27 03:57","Wizards vs. Cavaliers","Cavaliers","NBA","HomeRunHazard",2.90,3.54,3.54,0.64,"Won"
 "2026-12-27 04:24","Vancouver Canucks vs. Calgary Flames","Calgary Flames","NHL","Multicoloured-Serf",16.26,35.01,35.01,18.75,"Won"
-"2026-12-27 04:24","Jaguars vs. Cowboys","Jaguars","NFL","HomeRunHazard",14.92,23.22,12.19,-2.74,"Open"
+"2026-12-27 04:24","Jaguars vs. Cowboys","Jaguars","NFL","HomeRunHazard",14.92,23.22,14.38,-0.54,"Open"
 "2026-12-27 04:24","Spread: 49ers (-3.5)","49ers","NFL","HomeRunHazard",0.22,0.54,0.00,-0.22,"Lost"
 "2026-12-27 04:35","Buccaneers vs. Falcons","Falcons","NFL","HomeRunHazard",14.56,37.81,0.00,-14.56,"Lost"
 "2026-12-27 05:52","Panthers vs. Steelers: O/U 44.5","Over","NFL","HomeRunHazard",1.47,3.37,0.00,-1.47,"Lost"
@@ -116,7 +116,7 @@
 "2026-12-27 06:18","Browns vs. Ravens: O/U 42.5","Over","NFL","HomeRunHazard",4.04,8.00,8.00,3.96,"Won"
 "2026-12-27 06:33","Thunder vs. Rockets: O/U 218.5","Over","NBA","HomeRunHazard",0.19,0.37,0.37,0.18,"Won"
 "2026-12-27 07:00","Bucks vs. Magic","Magic","NBA","HomeRunHazard",0.32,0.43,0.43,0.11,"Won"
-"2026-12-27 07:09","Spread: Timberwolves (-1.5)","Timberwolves","NBA","HomeRunHazard",0.34,0.66,0.07,-0.26,"Open"
+"2026-12-27 07:09","Spread: Timberwolves (-1.5)","Timberwolves","NBA","HomeRunHazard",0.34,0.66,0.07,-0.26,"Lost"
 "2026-12-27 07:58","Pacers vs. Nuggets: O/U 233.5","Under","NBA","HomeRunHazard",0.24,0.44,0.44,0.20,"Won"
 "2026-12-27 08:02","Bucks vs. Magic: O/U 220.5","Under","NBA","HomeRunHazard",0.10,0.20,0.20,0.10,"Won"
 "2026-12-27 08:02","Jazz vs. Kings: O/U 234.5","Under","NBA","HomeRunHazard",0.00,0.00,0.00,0.00,"Sold"
@@ -142,8 +142,8 @@
 "2026-12-28 00:30","Spread: 76ers (-8.5)","76ers","NBA","HomeRunHazard",0.39,0.72,0.04,-0.34,"Open"
 "2026-12-28 01:31","76ers vs. Clippers: O/U 219.5","Over","NBA","HomeRunHazard",0.01,0.01,0.01,0.00,"Open"
 
-"TOTAL (all bets)",,,,,1229.90,,1155.65,-74.25,
+"TOTAL (all bets)",,,,,1229.90,,1156.41,-73.48,
 "Fees paid (already in P&L)",,,,,,,11.97,,
 "Cash on hand",,,,,,,24.44,,
-"Account value",,,,,165.00,,90.75,-74.25,"P&L vs $165 start"
-"Updated 2026-12-28 04:05 UTC · paper money only"
+"Account value",,,,,165.00,,91.52,-73.48,"P&L vs $165 start"
+"Updated 2026-12-28 04:06 UTC · paper money only"
