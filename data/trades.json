@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x25cf2506d2c8e5267abfaaefabd5941a01995640b76816f413b745a1c22b178a:1251318401687746407532986001193523329524815196304517860155649733139722405889:BUY",
-    "time": 1798467968336,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $50,000 and $52,000 on December 29?",
-    "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-december-29-2026",
-    "outcome": "No",
-    "asset": "1251318401687746407532986001193523329524815196304517860155649733139722405889",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x25cf2506d2c8e5267abfaaefabd5941a01995640b76816f413b745a1c22b178a",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x113c72b6bcf3edff6168fcc2718874659d9d8964727756a45ae6f24f5cf95587:1251318401687746407532986001193523329524815196304517860155649733139722405889:BUY",
     "time": 1798467968344,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x5bc0bde379dc1d43228268257a57c76a887e5e937bda950e1b26025373cc284f",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x5c21c8692da5f2874cf16f857bdf3913c28c119cadd1ec83af5fedbe85320bdf:738423106676356348689385024591267858433096016981554695069619236483578724352:BUY",
+    "time": 1798472034827,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "U.S. aircraft carrier enters SOUTHCOM by January 31, 2027?",
+    "slug": "us-aircraft-carrier-enters-southcom-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "738423106676356348689385024591267858433096016981554695069619236483578724352",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5c21c8692da5f2874cf16f857bdf3913c28c119cadd1ec83af5fedbe85320bdf",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
