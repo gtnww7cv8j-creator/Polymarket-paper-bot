@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xd9e08e3d80ae09642f9c257989d62ed7b19eefff1adbdef90695a1926d070885:932715305880652275029083140215403584150976131232489330660584806363099563521:BUY",
-    "time": 1798439697462,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Chengdu be 12°C on December 28?",
-    "slug": "highest-temperature-in-chengdu-on-december-28-2026-12c",
-    "outcome": "No",
-    "asset": "932715305880652275029083140215403584150976131232489330660584806363099563521",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd9e08e3d80ae09642f9c257989d62ed7b19eefff1adbdef90695a1926d070885",
-    "reason": "price 0.995 outside 0.02-0.98"
-  },
-  {
     "id": "0x7a4cd76678858eb02f91acae0487260a03803294623516b6894e870c55a14375:1028190741224160672357443111725137170514757420859293588389411492418098825729:BUY",
     "time": 1798439765181,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xcac4cff1ee30a7ebe8eca925fc47d132fe1541b700385212acb428cd33eedf6f",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0x7b25159a400b33b56937352ae07d603109bf6477a68ff8cbf5652fab442ae82d:1051351506763158468498454530873070636617252599992878702751823093144129373441:BUY",
+    "time": 1798444384498,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Istanbul be 9°C on December 29?",
+    "slug": "highest-temperature-in-istanbul-on-december-29-2026-9c",
+    "outcome": "No",
+    "asset": "1051351506763158468498454530873070636617252599992878702751823093144129373441",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7b25159a400b33b56937352ae07d603109bf6477a68ff8cbf5652fab442ae82d",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
