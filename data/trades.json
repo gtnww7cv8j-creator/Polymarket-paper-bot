@@ -9538,24 +9538,6 @@
     "reason": "trader paid 0.33 · trader bet $0 vs usual $5 (0.1x) · Polymarket US tc-temp-aushigh-2026-12-28-gte66lt67f · 1.25 contracts avg 0.31 · fee $0.01"
   },
   {
-    "id": "0xcb4969b78a04a60b1710e2375c3d416b463e7f8730f4ef35ee49f82528261e87:1186769248914331746468479546136901555421019135013237614966809743407779415297:BUY",
-    "time": 1798480742069,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 28?",
-    "slug": "highest-temperature-in-san-francisco-on-december-28-2026-54f-55f",
-    "outcome": "No",
-    "asset": "1186769248914331746468479546136901555421019135013237614966809743407779415297",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcb4969b78a04a60b1710e2375c3d416b463e7f8730f4ef35ee49f82528261e87",
-    "reason": "no one selling on Polymarket US right now (empty book or below minimum size)"
-  },
-  {
     "id": "0x1252c1f1ea9f1b7013c1de73d9982563cfe77e856ac986dbe258ea24731da7dd:1186769248914331746468479546136901555421019135013237614966809743407779415809:BUY",
     "time": 1798480743479,
     "status": "SKIPPED",
@@ -15085,5 +15067,23 @@
     "pnl": null,
     "sourceTx": "0x6c0c5c6d797a709688c85cbfee50e910e5b2045b074ef1537806fdc4053d7b0e",
     "reason": "slippage: average fill 0.86 vs trader's 0.63 (36.5% higher, max 3%)"
+  },
+  {
+    "id": "0x503fd172212d26359e8472f41dd627b4ef3dc447da30169699586878bf01b214:1345292940433282253937746322194481529940311153038402752596227184291529883648:BUY",
+    "time": 1798485347858,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be fewer than 5 earthquakes of magnitude 7.0 or higher worldwide in 2027?",
+    "slug": "will-there-be-fewer-than-5-earthquakes-of-magnitude-7pt0-or-higher-worldwide-in-2027",
+    "outcome": "Yes",
+    "asset": "1345292940433282253937746322194481529940311153038402752596227184291529883648",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x503fd172212d26359e8472f41dd627b4ef3dc447da30169699586878bf01b214",
+    "reason": "settles 2028-01-07, more than 2 days out"
   }
 ]
