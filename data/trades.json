@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xcfed0b7e4e428a05a4f5843631bdc70515409da2cfc23dffa9a791a1241e8067:19297620184006134466090313085525477044253917331243007161601900585044322572351:BUY",
-    "time": 1798457243341,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Swiss National Bank make no change to the SNB policy rate at the June meeting?",
-    "slug": "will-the-swiss-national-bank-make-no-change-to-the-snb-policy-rate-at-the-june-2027-meeting",
-    "outcome": "No",
-    "asset": "19297620184006134466090313085525477044253917331243007161601900585044322572351",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcfed0b7e4e428a05a4f5843631bdc70515409da2cfc23dffa9a791a1241e8067",
-    "reason": "settles 2027-06-24, more than 2 days out"
-  },
-  {
     "id": "0x5c2f980ada31398efae4ee1da1013eb2b3e4324f34fa63e0d8ee84ebc931cb16:1309425987007622777529290258206524388135813649501621515313320675425176781568:BUY",
     "time": 1798457275752,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x98ae0bfc08f3e2341747fd11d631fb77ebcb736dfcdc5cd9b68b645c03628acb",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x80b2d505d4042366d2dde28544f31f1f28ade6928dd9e3df546da1fd785f6113:1059479438603677077894230125683543887045583014377858360844577619011824524032:BUY",
+    "time": 1798461990099,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) be released on December 30, 2026?",
+    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
+    "outcome": "Yes",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524032",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x80b2d505d4042366d2dde28544f31f1f28ade6928dd9e3df546da1fd785f6113",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
