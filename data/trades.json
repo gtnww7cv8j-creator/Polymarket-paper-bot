@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x63c4310c16f1d40ef15bf8baa49a6682abd60eb2b10247e903ed39e7e7350f83:72099336007015515320417384464085626785741188848546247629461425907861482242102:BUY",
-    "time": 1798456849026,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the ECB increase the deposit facility rate by 25 bps at the March meeting?",
-    "slug": "will-the-ecb-increase-the-deposit-facility-rate-by-25-bps-at-the-march-2027-meeting",
-    "outcome": "No",
-    "asset": "72099336007015515320417384464085626785741188848546247629461425907861482242102",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x63c4310c16f1d40ef15bf8baa49a6682abd60eb2b10247e903ed39e7e7350f83",
-    "reason": "settles 2027-03-18, more than 2 days out"
-  },
-  {
     "id": "0x555cb553b4dd7b099ac3103344b33e06e541d6ab67975423b78c14ed5f558390:19711067533928519451143641276418784557422051777106854506148784951443257917778:BUY",
     "time": 1798456915019,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xbc8946d067efe25d7e1cc9974069bcad63152b17933feb96866c18ac1d178369",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x26d92e7ee3a04266431a502bc134e67090df4899eeae26859c7b91b4c54ee6d1:18840627149640810914216636369184931482884309636475938074324505879095193556999:BUY",
+    "time": 1798461659619,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Vancouver Canucks finish the 2026-27 regular season with the fewest points?",
+    "slug": "will-the-vancouver-canucks-finish-the-2026-27-regular-season-with-the-fewest-points",
+    "outcome": "Yes",
+    "asset": "18840627149640810914216636369184931482884309636475938074324505879095193556999",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x26d92e7ee3a04266431a502bc134e67090df4899eeae26859c7b91b4c54ee6d1",
+    "reason": "settles 2027-04-30, more than 2 days out"
   }
 ]
