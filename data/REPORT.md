@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 00:16:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 00:17:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $93.63 | **-$71.37** | $0.04 | -$56.81 | $11.73 | 35 | 49 / 39 / 16 |
+| $93.63 | **-$71.37** | $0.04 | -$56.81 | $11.73 | 35 | 49 / 39 / 17 |
 
 ## Open bets
 
@@ -50,6 +50,7 @@ _Updated Mon, 28 Dec 2026 00:16:08 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 00:16 | BUY | 76ers vs. Clippers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lac-2026-12-27-v2/book -> rate limited |
 | 12-28 00:16 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.02 |  | trader paid 0.4900001785 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.04 contracts avg 0.493 · fee $0.00 |
 | 12-28 00:16 | BUY | Grizzlies vs. Lakers | Lakers | $0.02 |  | trader paid 0.46 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.04 contracts avg 0.469 · fee $0.00 |
 | 12-28 00:05 | BUY | Hawks vs. Spurs | Hawks | $0.06 |  | trader paid 0.36 · trader bet $1 vs usual $92 (0.0x) · Polymarket US aec-nba-atl-sa-2026-12-27-v2 · 0.16 contracts avg 0.369 · fee $0.00 |
@@ -89,4 +90,3 @@ _Updated Mon, 28 Dec 2026 00:16:08 GMT · paper money only · Polymarket US pric
 | 12-27 21:18 | BUY | Thunder vs. Rockets | Thunder | $0.01 |  | trader paid 0.1900000306 · trader bet $0 vs usual $293 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.05 contracts avg 0.185 · fee $0.00 |
 | 12-27 21:12 | SETTLED | Spread: Buccaneers (-2.5) | Buccaneers | $0.05 | $0.02 | market resolved: won (Polymarket US) |
 | 12-27 21:08 | BUY | Browns vs. Ravens | Browns | $0.02 |  | trader paid 0.4920002013 · trader bet $1 vs usual $220 (0.0x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 0.04 contracts avg 0.488 · fee $0.00 |
-| 12-27 21:08 | BUY | Browns vs. Ravens | Browns | $0.15 |  | trader paid 0.492 · trader bet $7 vs usual $220 (0.0x) · Polymarket US aec-nfl-cle-bal-2026-12-27-v2 · 0.3 contracts avg 0.488 · fee $0.00 |
