@@ -1,37 +1,37 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:47:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:48:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $85.45 | **-$79.55** | $3.48 | -$78.87 | $11.97 | 17 | 59 / 51 / 15 |
+| $84.80 | **-$80.20** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $20.36 | 0x958bdb8a |
-| Pacers vs. Nuggets | Nuggets | $16.03 | $19.13 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $16.91 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.35 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $5.36 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.07 | 0x52685279 |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $20.23 | 0x958bdb8a |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $19.37 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $16.60 | 0x958bdb8a |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.41 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $4.95 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.05 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
-| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.43 | 0x52685279 |
+| Spread: 76ers (-8.5) | 76ers | $0.39 | $0.37 | 0x52685279 |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.20 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
-| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.38 | 0x52685279 |
-| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.19 | 0x52685279 |
-| Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.07 | 0x52685279 |
+| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.41 | 0x52685279 |
+| Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.16 | 0x52685279 |
+| Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.08 | 0x52685279 |
 | Spread: Lakers (-2.5) | Lakers | $0.10 | $0.08 | 0x52685279 |
-| Spread: Pistons (-1.5) | Trail Blazers | $0.05 | $0.00 | 0xf4f38147 |
-| 76ers vs. Clippers | Clippers | $0.02 | $0.01 | 0x52685279 |
+| 76ers vs. Clippers | Clippers | $0.02 | $0.02 | 0x52685279 |
 | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 | $0.01 | 0x52685279 |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 02:48 | SETTLED | Spread: Pistons (-1.5) | Trail Blazers | $0.00 | -$0.05 | market resolved: lost (Polymarket US) |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.00 |  | Polymarket US /markets/asc-nfl-jax-dal-2026-12-27-neg-3pt5/book -> rate limited |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.02 |  | trader paid 0.5600001131 · trader bet $2 vs usual $464 (0.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 0.03 contracts avg 0.555 · fee $0.00 |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.10 |  | trader paid 0.56 · trader bet $9 vs usual $464 (0.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 0.18 contracts avg 0.555 · fee $0.00 |
@@ -71,4 +71,3 @@ _Updated Mon, 28 Dec 2026 02:47:57 GMT · paper money only · Polymarket US pric
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000076 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.08 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000671 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.09 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:27 | SETTLED | Spread: 49ers (-3.5) | 49ers | $0.00 | -$0.22 | market resolved: lost (Polymarket US) |
-| 12-28 00:25 | SETTLED | 49ers vs. Chiefs: O/U 48.5 | Under | $1.17 | $0.52 | market resolved: won (Polymarket US) |

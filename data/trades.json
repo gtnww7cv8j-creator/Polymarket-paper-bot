@@ -14515,5 +14515,22 @@
     "pnl": null,
     "sourceTx": "0xe1f97a19213629a643c61b2edc0a843f992452d566a3b5860131b6d0600ff0ad",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:665068001426369627982639342128308764120275295674278249740254935674569883649",
+    "time": 1798426110230,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf4f381476cda20730dbfb9204d7dbdd1203da1a1",
+    "traderName": "",
+    "title": "Spread: Pistons (-1.5)",
+    "slug": "nba-por-det-2026-12-27-spread-home-1pt5",
+    "outcome": "Trail Blazers",
+    "asset": "665068001426369627982639342128308764120275295674278249740254935674569883649",
+    "price": 0,
+    "shares": 0.1,
+    "usd": 0,
+    "pnl": -0.05,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
