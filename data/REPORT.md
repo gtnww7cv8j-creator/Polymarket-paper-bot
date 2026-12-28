@@ -1,32 +1,31 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:34:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:35:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.46 | **-$78.54** | $3.59 | -$78.84 | $11.97 | 19 | 59 / 50 / 15 |
+| $87.39 | **-$77.61** | $3.59 | -$78.86 | $11.97 | 18 | 59 / 50 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Grizzlies vs. Lakers | Lakers | $24.00 | $23.82 | 0x958bdb8a |
-| Pacers vs. Nuggets | Nuggets | $16.03 | $20.09 | 0x52685279 |
+| Grizzlies vs. Lakers | Lakers | $24.00 | $25.42 | 0x958bdb8a |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $20.25 | 0x52685279 |
 | Spread: Jaguars (-3.5) | Jaguars | $15.30 | $16.95 | 0x958bdb8a |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.27 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $2.20 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $0.83 | 0x52685279 |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $16.22 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $1.51 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $0.74 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.43 | 0x52685279 |
-| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.14 | 0x52685279 |
+| Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.15 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.27 | 0x958bdb8a |
-| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.40 | 0x52685279 |
+| Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.38 | 0x52685279 |
 | Grizzlies vs. Lakers: O/U 218.5 | Under | $0.15 | $0.12 | 0x52685279 |
 | Timberwolves vs. Warriors: O/U 225.5 | Over | $0.12 | $0.08 | 0x52685279 |
-| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.09 | 0x52685279 |
+| Spread: Lakers (-2.5) | Lakers | $0.10 | $0.10 | 0x52685279 |
 | Spread: Pistons (-1.5) | Trail Blazers | $0.05 | $0.00 | 0xf4f38147 |
 | 76ers vs. Clippers | Clippers | $0.02 | $0.02 | 0x52685279 |
-| Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.02 | $0.00 | 0x52685279 |
 | Trail Blazers vs. Pistons | Trail Blazers | $0.01 | $0.00 | 0x958bdb8a |
 | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 | $0.01 | 0x52685279 |
 
