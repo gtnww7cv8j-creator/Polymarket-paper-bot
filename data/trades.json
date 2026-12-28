@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x60a02aa5dfb6f2b6f01279820a8f53403b04c9e863fe19caea0289d81d781759:1272362930112711084120126992335440272176483063276745443023942778153513000193:BUY",
-    "time": 1798467193296,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 580+ tweets from December 29 to January 5, 2027?",
-    "slug": "elon-musk-of-tweets-december-29-january-5-2027-580plus",
-    "outcome": "No",
-    "asset": "1272362930112711084120126992335440272176483063276745443023942778153513000193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x60a02aa5dfb6f2b6f01279820a8f53403b04c9e863fe19caea0289d81d781759",
-    "reason": "settles 2027-01-05, more than 2 days out"
-  },
-  {
     "id": "0x8071eb777ae54238f31e6f8e64d3aab5f4348b4be6a62815d127b01b4dfa7884:1272362930112711084120126992335440272176483063276745443023942778153512995329:BUY",
     "time": 1798467193305,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0x9aae45edbbdc4f644ce3f037db62395631ec497ef0a604fc451d562a5688ca48",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5116576699f6b2e97ec56ccde340725f2d4e708fd560db38685d16e53d1b162e:524708115481040885048308674061495064370445900095791520941961938344662269952:BUY",
+    "time": 1798470733046,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will SpaceX report more than 29 rocket launches in Q1 2027?",
+    "slug": "spacex-q1-2027-rocket-launches-above-29",
+    "outcome": "Yes",
+    "asset": "524708115481040885048308674061495064370445900095791520941961938344662269952",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5116576699f6b2e97ec56ccde340725f2d4e708fd560db38685d16e53d1b162e",
+    "reason": "settles 2027-05-05, more than 2 days out"
   }
 ]
