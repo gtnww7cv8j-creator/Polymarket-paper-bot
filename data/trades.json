@@ -14319,5 +14319,22 @@
     "sourceTx": "0x8cb48906241c63c920f8628d1b72219f92f6225e2a6d4ffc5db3de093815f5ef",
     "fee": 0.09,
     "reason": "trader paid 0.52 · trader bet $13101 vs usual $28 (473.1x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 17.86 contracts avg 0.521 · fee $0.09"
+  },
+  {
+    "id": "redeem:713031341460870529857054456964132238529452169149938172838508823715927556097",
+    "time": 1798423819295,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "",
+    "title": "Spread: Heat (-10.5)",
+    "slug": "nba-cha-mia-2026-12-27-spread-home-10pt5",
+    "outcome": "Hornets",
+    "asset": "713031341460870529857054456964132238529452169149938172838508823715927556097",
+    "price": 1,
+    "shares": 5.59,
+    "usd": 5.59,
+    "pnl": 2.6532,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
