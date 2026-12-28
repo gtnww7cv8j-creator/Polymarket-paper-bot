@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6731f964eac28372a3be01c43155a30e5498bba99e1489f59d9e88636465079c:1192313594430190678879781009328122725301465249396466240506643491715199011329:BUY",
-    "time": 1798436233888,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will He Lifeng be the next Politburo member purged by June 30, 2027?",
-    "slug": "will-he-lifeng-be-the-next-politburo-member-purged-by-june-30-2027",
-    "outcome": "No",
-    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199011329",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6731f964eac28372a3be01c43155a30e5498bba99e1489f59d9e88636465079c",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x0ae336ab874198317f189e8b234c8333deac1e209081c83ef5a62d5c71179c0d:1192313594430190678879781009328122725301465249396466240506643491715199010561:BUY",
     "time": 1798436234036,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x5ba222643229cd2c7ee24ee6dce05ba794f86e3645447d2974df94cc5c271800",
     "reason": "settles 2027-03-18, more than 2 days out"
+  },
+  {
+    "id": "0x58626278c623ed0f783a409b36d9b8b8dc002f3dd42b6da3dc740521fa569bb8:1057140701853947291676710546555987271493341675532269803743044878073814058241:BUY",
+    "time": 1798440966704,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Kuala Lumpur be 31°C on December 28?",
+    "slug": "highest-temperature-in-kuala-lumpur-on-december-28-2026-31c",
+    "outcome": "No",
+    "asset": "1057140701853947291676710546555987271493341675532269803743044878073814058241",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x58626278c623ed0f783a409b36d9b8b8dc002f3dd42b6da3dc740521fa569bb8",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
