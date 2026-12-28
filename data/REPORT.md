@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 03:43:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 03:44:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $59.72 | **-$105.28** | $3.48 | -$78.92 | $11.97 | 16 | 59 / 52 / 15 |
+| $57.45 | **-$107.55** | $3.48 | -$86.84 | $11.97 | 15 | 59 / 53 / 15 |
 
 ## Open bets
 
@@ -12,9 +12,8 @@ _Updated Mon, 28 Dec 2026 03:43:44 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Grizzlies vs. Lakers | Lakers | $24.00 | $14.32 | 0x958bdb8a |
 | Pacers vs. Nuggets | Nuggets | $16.03 | $20.50 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $6.28 | 0x958bdb8a |
+| Spread: Jaguars (-3.5) | Jaguars | $15.42 | $4.15 | 0x958bdb8a |
 | Jaguars vs. Cowboys | Jaguars | $14.92 | $11.02 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $0.14 | 0x52685279 |
 | Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.24 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.16 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.34 | 0x52685279 |
@@ -31,6 +30,7 @@ _Updated Mon, 28 Dec 2026 03:43:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 03:44 | SETTLED | Spread: Nuggets (-11.5) | Pacers | $0.00 | -$7.92 | market resolved: lost (Polymarket US) |
 | 12-28 02:48 | SETTLED | Spread: Pistons (-1.5) | Trail Blazers | $0.00 | -$0.05 | market resolved: lost (Polymarket US) |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.00 |  | Polymarket US /markets/asc-nfl-jax-dal-2026-12-27-neg-3pt5/book -> rate limited |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.02 |  | trader paid 0.5600001131 · trader bet $2 vs usual $464 (0.0x) · Polymarket US asc-nfl-jax-dal-2026-12-27-neg-3pt5 · 0.03 contracts avg 0.555 · fee $0.00 |
@@ -70,4 +70,3 @@ _Updated Mon, 28 Dec 2026 03:43:44 GMT · paper money only · Polymarket US pric
 | 12-28 00:28 | BUY | Nets vs. Knicks | Knicks | $0.00 |  | Polymarket US /markets/aec-nba-bkn-ny-2026-12-27-v2/book -> rate limited |
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000076 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.08 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000671 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.09 contracts avg 0.609 · fee $0.00 |
-| 12-28 00:27 | SETTLED | Spread: 49ers (-3.5) | 49ers | $0.00 | -$0.22 | market resolved: lost (Polymarket US) |

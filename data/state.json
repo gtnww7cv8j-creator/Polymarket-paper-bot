@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.4768,
-  "realizedPnl": -78.9168,
+  "realizedPnl": -86.8413,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5228,31 +5228,13 @@
       "cost": 15.4155,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798338573049,
-      "lastPrice": 0.2006,
+      "lastPrice": 0.1324,
       "game": "nfl-jax-dal-2026-12-28",
       "crypto": false,
       "question": "nfl-jax-dal-2026-12-28:spreads",
       "usSlug": "asc-nfl-jax-dal-2026-12-27-neg-3pt5",
       "usLong": true,
       "fees": 0.16
-    },
-    "719714679848716355842498102834097684327865555296297081081852262651931918337": {
-      "asset": "719714679848716355842498102834097684327865555296297081081852262651931918337",
-      "conditionId": "0x019758152c1f0e39d69bd8fe1eced01e8d000000000000000000000000000000",
-      "title": "Spread: Nuggets (-11.5)",
-      "slug": "nba-ind-den-2026-12-27-spread-home-11pt5",
-      "outcome": "Pacers",
-      "shares": 13.75,
-      "cost": 7.9245,
-      "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
-      "openedAt": 1798339249878,
-      "lastPrice": 0.01,
-      "game": "nba-ind-den-2026-12-27",
-      "crypto": false,
-      "question": "nba-ind-den-2026-12-27:spreads",
-      "usSlug": "asc-nba-ind-den-2026-12-27-pos-11pt5",
-      "usLong": true,
-      "fees": 0.07
     },
     "623760613378396745793386777251397999008553661909975253381120915860571029504": {
       "asset": "623760613378396745793386777251397999008553661909975253381120915860571029504",
@@ -5489,6 +5471,6 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798429409516,
+  "updatedAt": 1798429473910,
   "startedAt": 1798025360029
 }
