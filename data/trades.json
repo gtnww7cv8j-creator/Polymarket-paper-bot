@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0939962b3a37061200bfb752f87445b091bff98eb42339b9a7d6a5ac1c9faa7e:1308821094661000570821207805393131250742552853812129893763116370031194146817:BUY",
-    "time": 1798438972867,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 215-239 tweets from December 28 to December 30, 2026?",
-    "slug": "elon-musk-of-tweets-december-28-december-30-2026-215-239",
-    "outcome": "No",
-    "asset": "1308821094661000570821207805393131250742552853812129893763116370031194146817",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0939962b3a37061200bfb752f87445b091bff98eb42339b9a7d6a5ac1c9faa7e",
-    "reason": "settles 2026-12-30, more than 2 days out"
-  },
-  {
     "id": "0x0e45138f932462d4e07ea7282953687f803611f0c89317c1f1f409445122c316:1308821094661000570821207805393131250742552853812129893763116370031194145281:BUY",
     "time": 1798438972998,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x1dcdb1d76dbef5b65627f45aa21a3fd4510e493419b50d8f73931a042dab55d6",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x4f2095c56014fbff7b37414af786ec5f198ac4695f6cfddba6d15eb264898838:1123621014865155575962698643751014141688751622429588472850392457273810094848:BUY",
+    "time": 1798443968961,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Anthropic be the largest company by market cap end of 2027?",
+    "slug": "will-anthropic-be-the-largest-company-in-the-world-by-market-cap-on-december-31-2027",
+    "outcome": "Yes",
+    "asset": "1123621014865155575962698643751014141688751622429588472850392457273810094848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4f2095c56014fbff7b37414af786ec5f198ac4695f6cfddba6d15eb264898838",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
