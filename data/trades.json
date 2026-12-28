@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x92e41809304aba8e71b5ca02b0b8e7a1576d145433ee24c911c737b3643b9424:1243493671144837981753550334970674588184869565841622825649437401108422070273:BUY",
-    "time": 1798454630050,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026?",
-    "slug": "elon-musk-of-tweets-december-22-december-29-2026-320-339",
-    "outcome": "No",
-    "asset": "1243493671144837981753550334970674588184869565841622825649437401108422070273",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x92e41809304aba8e71b5ca02b0b8e7a1576d145433ee24c911c737b3643b9424",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x486fccfbdca581340809f456c8d200223fa534ad60e7e6b26adb4eb0f9620173:1243493671144837981753550334970674588184869565841622825649437401108422070529:BUY",
     "time": 1798454630069,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x49e4e0c91261cacd1a522c1b9bee1e14b6bb1cca05b6a0e53594bc3ab6f43b47",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xcf513b15e17927a3cf48b460f781d3936f7a971c4ae890452d1919e52d22a54a:1192313594430190678879781009328122725301465249396466240506643491715199008768:BUY",
+    "time": 1798459021278,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will no Politburo member be purged by June 30, 2027?",
+    "slug": "will-no-politburo-member-be-purged-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199008768",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf513b15e17927a3cf48b460f781d3936f7a971c4ae890452d1919e52d22a54a",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
