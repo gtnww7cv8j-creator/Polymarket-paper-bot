@@ -5211,7 +5211,7 @@
       "cost": 0.9459,
       "copiedFrom": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
       "openedAt": 1798328019512,
-      "lastPrice": 0.6348,
+      "lastPrice": 0.6298,
       "game": "cfb-army-vtech-2026-12-28",
       "crypto": false,
       "question": "cfb-army-vtech-2026-12-28:moneyline",
@@ -5283,7 +5283,7 @@
       "cost": 0.3975,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798478555043,
-      "lastPrice": 0.238,
+      "lastPrice": 0.24,
       "game": "highest-temperature-in-austin-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-austin-on-december-28-2026",
@@ -5301,7 +5301,7 @@
       "cost": 5.4372,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798481167904,
-      "lastPrice": 0.704,
+      "lastPrice": 0.716,
       "game": "highest-temperature-in-san-francisco-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-san-francisco-on-december-28-2026",
@@ -5328,6 +5328,6 @@
       "fees": 0.07
     }
   },
-  "updatedAt": 1798484299638,
+  "updatedAt": 1798484359664,
   "startedAt": 1798025360029
 }
