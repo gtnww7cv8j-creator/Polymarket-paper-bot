@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 04:04:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 04:05:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $90.75 | **-$74.25** | $24.44 | -$82.15 | $11.97 | 13 | 61 / 53 / 15 |
+| $90.75 | **-$74.25** | $24.44 | -$82.15 | $11.97 | 13 | 61 / 54 / 15 |
 
 ## Open bets
 
@@ -28,6 +28,7 @@ _Updated Mon, 28 Dec 2026 04:04:24 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 04:05 | SETTLED | Timberwolves vs. Warriors | Timberwolves | $0.00 | -$1.75 | market resolved: lost (Polymarket US) |
 | 12-28 03:45 | SETTLED | Pacers vs. Nuggets: O/U 233.5 | Under | $0.44 | $0.20 | market resolved: won (Polymarket US) |
 | 12-28 03:45 | SETTLED | Pacers vs. Nuggets | Nuggets | $20.52 | $4.49 | market resolved: won (Polymarket US) |
 | 12-28 03:44 | SETTLED | Spread: Nuggets (-11.5) | Pacers | $0.00 | -$7.92 | market resolved: lost (Polymarket US) |
@@ -67,4 +68,3 @@ _Updated Mon, 28 Dec 2026 04:04:24 GMT · paper money only · Polymarket US pric
 | 12-28 00:30 | BUY | 76ers vs. Clippers | Clippers | $0.02 |  | trader paid 0.22 · trader bet $1 vs usual $223 (0.0x) · Polymarket US aec-nba-phi-lac-2026-12-27-v2 · 0.09 contracts avg 0.205 · fee $0.00 |
 | 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.29 |  | trader paid 0.62 · trader bet $8 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.47 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.35 |  | trader paid 0.62 · trader bet $10 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.57 contracts avg 0.609 · fee $0.00 |
-| 12-28 00:28 | BUY | Nets vs. Knicks | Knicks | $0.00 |  | Polymarket US /markets/aec-nba-bkn-ny-2026-12-27-v2/book -> rate limited |
