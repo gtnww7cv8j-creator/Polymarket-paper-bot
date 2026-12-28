@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x81527daf340dede6ba445672b05695d68accfed1c10e71e549696c12db73db4c:774374130380272158291721717909634509777205881965491861630942738663144947712:BUY",
-    "time": 1798461593296,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
-    "slug": "russia-x-ukraine-major-prisoner-exchange-by-december-31-2026-20261216",
-    "outcome": "Yes",
-    "asset": "774374130380272158291721717909634509777205881965491861630942738663144947712",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x81527daf340dede6ba445672b05695d68accfed1c10e71e549696c12db73db4c",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4c850625dd107d49ec2ebd0850e1f9c26fbab15cbe8493574286c739b4bd82a6:956741469756846046709788218296634743103526314020094377671010517815106996225:BUY",
     "time": 1798461626315,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0xe147dae5f34a7f03ee9ef7896df5faae9958b7a3831985920bb75fdf4b6e4fef",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe32c4251a5ebec96ceff272a3072e21496d5e1d63abce3d2a53c6f7f87e3250b:471964107177796743909705524393796945932053860893964714124758512473644990464:BUY",
+    "time": 1798466258180,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Vox be in the next Spanish government?",
+    "slug": "will-vox-be-in-the-next-spanish-government",
+    "outcome": "Yes",
+    "asset": "471964107177796743909705524393796945932053860893964714124758512473644990464",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe32c4251a5ebec96ceff272a3072e21496d5e1d63abce3d2a53c6f7f87e3250b",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
