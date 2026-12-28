@@ -14425,5 +14425,22 @@
     "pnl": null,
     "sourceTx": "0x40a4669183cac8a9fbbdb73657bd159a113a8fbd68a86b21347cff56483917a1",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:797173407254623419451240658564552711454379624935380884819931042404894769152",
+    "time": 1798425259442,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "",
+    "title": "Trail Blazers vs. Pistons: O/U 215.5",
+    "slug": "nba-por-det-2026-12-27-total-215pt5",
+    "outcome": "Over",
+    "asset": "797173407254623419451240658564552711454379624935380884819931042404894769152",
+    "price": 0,
+    "shares": 0.03,
+    "usd": 0,
+    "pnl": -0.0174,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 02:33:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 02:34:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $86.46 | **-$78.54** | $3.59 | -$78.84 | $11.97 | 19 | 59 / 49 / 15 |
+| $86.46 | **-$78.54** | $3.59 | -$78.84 | $11.97 | 19 | 59 / 50 / 15 |
 
 ## Open bets
 
@@ -34,6 +34,7 @@ _Updated Mon, 28 Dec 2026 02:33:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 02:34 | SETTLED | Trail Blazers vs. Pistons: O/U 215.5 | Over | $0.00 | -$0.02 | market resolved: lost (Polymarket US) |
 | 12-28 02:31 | SETTLED | Hawks vs. Spurs | Hawks | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
 | 12-28 02:30 | SETTLED | Hawks vs. Spurs: O/U 217.5 | Over | $3.27 | $1.45 | market resolved: won (Polymarket US) |
 | 12-28 02:29 | SETTLED | Spread: Spurs (-8.5) | Hawks | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
@@ -73,4 +74,3 @@ _Updated Mon, 28 Dec 2026 02:33:30 GMT · paper money only · Polymarket US pric
 | 12-28 00:16 | BUY | 76ers vs. Clippers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-phi-lac-2026-12-27-v2/book -> rate limited |
 | 12-28 00:16 | BUY | Timberwolves vs. Warriors | Timberwolves | $0.02 |  | trader paid 0.4900001785 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-min-gs-2026-12-27-v2 · 0.04 contracts avg 0.493 · fee $0.00 |
 | 12-28 00:16 | BUY | Grizzlies vs. Lakers | Lakers | $0.02 |  | trader paid 0.46 · trader bet $1 vs usual $197 (0.0x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 0.04 contracts avg 0.469 · fee $0.00 |
-| 12-28 00:05 | BUY | Hawks vs. Spurs | Hawks | $0.06 |  | trader paid 0.36 · trader bet $1 vs usual $92 (0.0x) · Polymarket US aec-nba-atl-sa-2026-12-27-v2 · 0.16 contracts avg 0.369 · fee $0.00 |
