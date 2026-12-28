@@ -9519,24 +9519,6 @@
     "reason": "trader paid 0.6500000052 · trader bet $19 vs usual $37 (0.5x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 3.86 contracts avg 0.65 · fee $0.02"
   },
   {
-    "id": "0xc4d8e93f05ecd16f35f0cb44f34a839ccddbed232f2f428af7b44ad25222d838:1058638923119963642036893719420845682327860043359153126265181704006701941248:BUY",
-    "time": 1798478553562,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will David Bride win the 2027 Indianapolis mayoral election?",
-    "slug": "will-david-bride-win-the-2027-indianapolis-mayoral-election",
-    "outcome": "Yes",
-    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941248",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc4d8e93f05ecd16f35f0cb44f34a839ccddbed232f2f428af7b44ad25222d838",
-    "reason": "settles 2027-11-03, more than 2 days out"
-  },
-  {
     "id": "0xff25227f2f7565d2f71c6cb6905f5a7cfeb55e2b6e120ce7f5c31d4ce9dd1a1d:5467030817807267268948710964942607372033203332766820769455307869801280752949:BUY",
     "time": 1798478553809,
     "status": "SKIPPED",
@@ -15030,5 +15012,23 @@
     "pnl": null,
     "sourceTx": "0xeb2b386fe589825e93f3659017519d87df7f39b4e7f0885dae610904b653cddf",
     "reason": "price 0.998 outside 0.02-0.98"
+  },
+  {
+    "id": "0xd8399cf4049a41b8b24236005d780090e43f1a92455fe40f0718378cbb993f5f:664014608721319368364144513926834025289872759357495566061613941082113966081:BUY",
+    "time": 1798482927050,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Natus Vincere vs LEGION - Game 3 Winner",
+    "slug": "dota2-navi-legion1-2026-12-28-game3",
+    "outcome": "LEGION",
+    "asset": "664014608721319368364144513926834025289872759357495566061613941082113966081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd8399cf4049a41b8b24236005d780090e43f1a92455fe40f0718378cbb993f5f",
+    "reason": "slippage: average fill 0.1854 vs trader's 0.17 (9.1% higher, max 3%)"
   }
 ]
