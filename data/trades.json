@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0xf83620d36f1d4c2026ea987359ec6ecf079f50ae8b782bbf9f4892d7f49e2f89:36160457301150042161697003881474309562101326697013880361052108943736211153203:BUY",
-    "time": 1798467422788,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will SpaceXAI be the best AI lab on January 15, 2027?",
-    "slug": "will-spacexai-be-the-best-ai-lab-on-january-15-2027",
-    "outcome": "No",
-    "asset": "36160457301150042161697003881474309562101326697013880361052108943736211153203",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf83620d36f1d4c2026ea987359ec6ecf079f50ae8b782bbf9f4892d7f49e2f89",
-    "reason": "settles 2027-01-16, more than 2 days out"
-  },
-  {
     "id": "0xbd321bf146ee4d94c004008f76bb73f56cbb95dced444d526334971f9e54ab23:30946502615554163148922432181739178831828205196807428681243649172052202454410:BUY",
     "time": 1798467422805,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x65c574f294ae5becb453003c17a2f718dc1b0a3b4c60f4ff17dbf497baa58b69",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5c6e9de636b48be58598fc2aa0e3fa95b1fba2d62f3a3970ca999de04c590c7b:1059479438603677077894230125683543887045583014377858360844577619011824523777:BUY",
+    "time": 1798471285596,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) be released on December 29, 2026?",
+    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
+    "outcome": "No",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824523777",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5c6e9de636b48be58598fc2aa0e3fa95b1fba2d62f3a3970ca999de04c590c7b",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
