@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 09:51:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 09:52:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $126.96 | **-$38.04** | $125.50 | -$38.30 | $11.97 | 2 | 67 / 58 / 15 |
+| $125.73 | **-$39.27** | $115.06 | -$38.30 | $12.03 | 3 | 67 / 58 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 | $9.20 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.18 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
@@ -17,6 +18,8 @@ _Updated Mon, 28 Dec 2026 09:51:09 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $0.00 |  | Polymarket US /markets/astatc-dota2-lge-ggs-2026-12-28-game1/book -> rate limited |
+| 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 |  | trader paid 0.71 · trader bet $36 vs usual $17 (2.1x) · Polymarket US astatc-dota2-lge-ggs-2026-12-28-game1 · 14.61 contracts avg 0.71 · fee $0.06 |
 | 12-28 04:43 | SETTLED | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 | $0.00 | market resolved: won (Polymarket US) |
 | 12-28 04:42 | SETTLED | Spread: 76ers (-8.5) | 76ers | $0.00 | -$0.39 | market resolved: lost (Polymarket US) |
 | 12-28 04:42 | SETTLED | Jaguars vs. Cowboys | Jaguars | $23.22 | $8.30 | market resolved: won (Polymarket US) |
@@ -55,5 +58,3 @@ _Updated Mon, 28 Dec 2026 09:51:09 GMT · paper money only · Polymarket US pric
 | 12-28 01:46 | SETTLED | Nets vs. Knicks | Knicks | $7.39 | $1.69 | market resolved: won (Polymarket US) |
 | 12-28 01:45 | SETTLED | Spread: Knicks (-11.5) | Knicks | $0.00 | -$0.46 | market resolved: lost (Polymarket US) |
 | 12-28 01:38 | SETTLED | Bucks vs. Magic | Magic | $0.43 | $0.11 | market resolved: won (Polymarket US) |
-| 12-28 01:38 | SETTLED | Spread: Jazz (-3.5) | Kings | $0.00 | -$0.91 | market resolved: lost (Polymarket US) |
-| 12-28 01:33 | SETTLED | Wizards vs. Cavaliers | Cavaliers | $3.54 | $0.64 | market resolved: won (Polymarket US) |
