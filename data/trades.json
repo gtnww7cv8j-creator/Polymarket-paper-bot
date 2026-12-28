@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6d7f64747d6c2a0326cc873d7149fa6e348680f93757c97983f8cf48d1ff6071:72696404831181994802255223544754943689585388948348039118881988232851636319135:BUY",
-    "time": 1798437722195,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Tom Holland be the #1 searched actor on Google this year?",
-    "slug": "will-tom-holland-be-the-1-searched-actor-on-google-this-year-20260717224316134",
-    "outcome": "No",
-    "asset": "72696404831181994802255223544754943689585388948348039118881988232851636319135",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d7f64747d6c2a0326cc873d7149fa6e348680f93757c97983f8cf48d1ff6071",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xb596be5cd6806d3a4e4a8f18feea3c775fe11a13ec711fc24e9921bd7c4ad3e5:37768136860583464686845201912546965297123262910834117824746295011850581400454:BUY",
     "time": 1798437722216,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x52958cf5eafc5a89fe0baae138302be78e84a5d97f3a405135b0fbf10633dc71",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0xc1b5db259f96d8b63a9d6c53b178ad476a1b2c8a13e75d663c2065dcb06b72c9:2065817718576403925271454638302071141203403073897797562538909635352124388376:BUY",
+    "time": 1798442699616,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Miguel Díaz-Canel out as President of Cuba by December 31?",
+    "slug": "miguel-daz-canel-out-as-president-of-cuba-by-december-31",
+    "outcome": "No",
+    "asset": "2065817718576403925271454638302071141203403073897797562538909635352124388376",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1b5db259f96d8b63a9d6c53b178ad476a1b2c8a13e75d663c2065dcb06b72c9",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
