@@ -9117,24 +9117,6 @@
     "reason": "Polymarket US /markets/asc-nfl-jax-dal-2026-12-27-neg-3pt5/book -> rate limited"
   },
   {
-    "id": "0x4f1ceb271e4ad808fc25ee52ac579d90483afcd151ecd2a29ca4cd031222ccea:1251318401687746407532986001193523329524815196304517860155649733139722406145:BUY",
-    "time": 1798426050996,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $52,000 and $54,000 on December 29?",
-    "slug": "will-the-price-of-bitcoin-be-between-52000-54000-on-december-29-2026",
-    "outcome": "No",
-    "asset": "1251318401687746407532986001193523329524815196304517860155649733139722406145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4f1ceb271e4ad808fc25ee52ac579d90483afcd151ecd2a29ca4cd031222ccea",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xd0caae0ba37cfc1844ea866361791c858bf0bf9700ec830bf399fd4e2819923c:1028190741224160672357443111725137170514757420859293588389411492418098824961:BUY",
     "time": 1798426051538,
     "status": "SKIPPED",
@@ -14634,5 +14616,23 @@
     "pnl": null,
     "sourceTx": "0x60d7176827cd504facc083e9d381ba8d70523610811baea45000a86cdb809821",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x98e432642dc2bf3422a05b61d9783a61be428a19c39a8ca3147a0bb1ffb435fb:3931131364151219804587952251276360940619051969977501065026665242516776370329:BUY",
+    "time": 1798431211422,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Central Bank of Chile make no change to the monetary policy rate at the March meeting?",
+    "slug": "will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-march-2027-meeting",
+    "outcome": "No",
+    "asset": "3931131364151219804587952251276360940619051969977501065026665242516776370329",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x98e432642dc2bf3422a05b61d9783a61be428a19c39a8ca3147a0bb1ffb435fb",
+    "reason": "settles 2027-03-30, more than 2 days out"
   }
 ]
