@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 03:44:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 03:45:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $57.45 | **-$107.55** | $3.48 | -$86.84 | $11.97 | 15 | 59 / 53 / 15 |
+| $57.45 | **-$107.55** | $3.48 | -$86.84 | $11.97 | 15 | 61 / 53 / 15 |
 
 ## Open bets
 
@@ -30,6 +30,8 @@ _Updated Mon, 28 Dec 2026 03:44:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 03:45 | SETTLED | Pacers vs. Nuggets: O/U 233.5 | Under | $0.44 | $0.20 | market resolved: won (Polymarket US) |
+| 12-28 03:45 | SETTLED | Pacers vs. Nuggets | Nuggets | $20.52 | $4.49 | market resolved: won (Polymarket US) |
 | 12-28 03:44 | SETTLED | Spread: Nuggets (-11.5) | Pacers | $0.00 | -$7.92 | market resolved: lost (Polymarket US) |
 | 12-28 02:48 | SETTLED | Spread: Pistons (-1.5) | Trail Blazers | $0.00 | -$0.05 | market resolved: lost (Polymarket US) |
 | 12-28 02:45 | BUY | Spread: Jaguars (-3.5) | Jaguars | $0.00 |  | Polymarket US /markets/asc-nfl-jax-dal-2026-12-27-neg-3pt5/book -> rate limited |
@@ -68,5 +70,3 @@ _Updated Mon, 28 Dec 2026 03:44:46 GMT · paper money only · Polymarket US pric
 | 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.29 |  | trader paid 0.62 · trader bet $8 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.47 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:29 | BUY | Nets vs. Knicks | Knicks | $0.35 |  | trader paid 0.62 · trader bet $10 vs usual $140 (0.1x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.57 contracts avg 0.609 · fee $0.00 |
 | 12-28 00:28 | BUY | Nets vs. Knicks | Knicks | $0.00 |  | Polymarket US /markets/aec-nba-bkn-ny-2026-12-27-v2/book -> rate limited |
-| 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000076 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.08 contracts avg 0.609 · fee $0.00 |
-| 12-28 00:27 | BUY | Nets vs. Knicks | Knicks | $0.05 |  | trader paid 0.6200000671 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 0.09 contracts avg 0.609 · fee $0.00 |
