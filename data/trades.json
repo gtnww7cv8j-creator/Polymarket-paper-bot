@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x6fada88e862410c0120daec83c4818d4adec7e52a9d754129d39b8b4b271682c:1028190741224160672357443111725137170514757420859293588389411492418098825729:BUY",
-    "time": 1798444141277,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be greater than $54,000 on December 28?",
-    "slug": "will-the-price-of-bitcoin-be-greater-than-54000-on-december-28-2026",
-    "outcome": "No",
-    "asset": "1028190741224160672357443111725137170514757420859293588389411492418098825729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6fada88e862410c0120daec83c4818d4adec7e52a9d754129d39b8b4b271682c",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x94a328db2d35611febb9353339b4df2616743fe0ec6f305c306ca0bb67e072ea:1028190741224160672357443111725137170514757420859293588389411492418098825473:BUY",
     "time": 1798444141284,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x35508f81be7b832cb307b3c6fd7fa9f8d8c4cac43a4dfcfe47b99223bd02cf85",
     "reason": "settles 2027-01-11, more than 2 days out"
+  },
+  {
+    "id": "0x975a44a062aee27a6c316f81d7972d9742b3d1ec1f453163958bb11595223c9e:9953611917087557260376560312247025537261273083339245387676937435451847957578:BUY",
+    "time": 1798449918099,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Travis Kelce have 6.5+ receiving touchdowns in the 2026-27 NFL regular season?",
+    "slug": "travis-kelce-6pt5-receiving-touchdowns-2026-27",
+    "outcome": "Yes",
+    "asset": "9953611917087557260376560312247025537261273083339245387676937435451847957578",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x975a44a062aee27a6c316f81d7972d9742b3d1ec1f453163958bb11595223c9e",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
