@@ -9687,24 +9687,6 @@
     "reason": "trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01"
   },
   {
-    "id": "0x503fd172212d26359e8472f41dd627b4ef3dc447da30169699586878bf01b214:1345292940433282253937746322194481529940311153038402752596227184291529883648:BUY",
-    "time": 1798485347858,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be fewer than 5 earthquakes of magnitude 7.0 or higher worldwide in 2027?",
-    "slug": "will-there-be-fewer-than-5-earthquakes-of-magnitude-7pt0-or-higher-worldwide-in-2027",
-    "outcome": "Yes",
-    "asset": "1345292940433282253937746322194481529940311153038402752596227184291529883648",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x503fd172212d26359e8472f41dd627b4ef3dc447da30169699586878bf01b214",
-    "reason": "settles 2028-01-07, more than 2 days out"
-  },
-  {
     "id": "0xffce91046eb7ff44832d625072cbae63b7b6886ae13d3f7475e5c592596b0192:1099233914360468003003125129684223077876595965030808192171718593450587719169:BUY",
     "time": 1798485393977,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0x3b4389d46ac6c2a598f36b628eb22a6b1bd14cb927f687e21fb3157d48ae7753",
     "reason": "overlaps a bet we hold: Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? (No)"
+  },
+  {
+    "id": "0x8628e88c356834d6b2cec4faf4054e7b3c4d4f1b5aa9f83d5cbd95582a78ffcc:55385250882653843488150263853018436240211776352615079334689438566368830769094:BUY",
+    "time": 1798491621469,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Florence Pugh announced as next Bond girl?",
+    "slug": "florence-pugh-announced-as-next-bond-girl",
+    "outcome": "Yes",
+    "asset": "55385250882653843488150263853018436240211776352615079334689438566368830769094",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8628e88c356834d6b2cec4faf4054e7b3c4d4f1b5aa9f83d5cbd95582a78ffcc",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
