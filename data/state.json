@@ -5283,7 +5283,7 @@
       "cost": 0.3975,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798478555043,
-      "lastPrice": 0.27,
+      "lastPrice": 0.28,
       "game": "highest-temperature-in-austin-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-austin-on-december-28-2026",
@@ -5301,7 +5301,7 @@
       "cost": 5.4372,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798481167904,
-      "lastPrice": 0.4035,
+      "lastPrice": 0.69,
       "game": "highest-temperature-in-san-francisco-on-december-28-2026",
       "crypto": false,
       "question": "highest-temperature-in-san-francisco-on-december-28-2026",
@@ -5310,6 +5310,6 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798481658509,
+  "updatedAt": 1798481718014,
   "startedAt": 1798025360029
 }
