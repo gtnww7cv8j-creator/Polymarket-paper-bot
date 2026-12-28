@@ -9687,24 +9687,6 @@
     "reason": "trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01"
   },
   {
-    "id": "0x8ee75d53abc79ea8ac421fbf077da78907c8a68420ee6429f56bd3cd899a905f:502928350004358565986698220682133597471105039514331330804527792461732380673:BUY",
-    "time": 1798485734350,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
-    "traderName": "Sassy-Bucket",
-    "title": "Spread: 76ers (-10.5)",
-    "slug": "nba-phi-lac-2026-12-27-spread-away-10pt5",
-    "outcome": "Clippers",
-    "asset": "502928350004358565986698220682133597471105039514331330804527792461732380673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8ee75d53abc79ea8ac421fbf077da78907c8a68420ee6429f56bd3cd899a905f",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xf0c741e66d9b5daf8fcb274c16ca2a4a7b2c264e3fb9adaaaad689d6e3713939:879441497902211517205259005643699438888245518880522329111179039903722766337:BUY",
     "time": 1798485734355,
     "status": "SKIPPED",
@@ -15104,5 +15086,23 @@
     "pnl": null,
     "sourceTx": "0xaacb2e25253500de79e80c864782a606da66f8e88eee38e7cf27de8a5b76d5ea",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xa24e36bac0b4f32e536c76c90961c1a183cede2317520726ce097a39c26a5444:1124692406555285254782986692880629920226963631172898221178323293424177906433:BUY",
+    "time": 1798492377427,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 25 bps at the February meeting?",
+    "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting",
+    "outcome": "No",
+    "asset": "1124692406555285254782986692880629920226963631172898221178323293424177906433",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa24e36bac0b4f32e536c76c90961c1a183cede2317520726ce097a39c26a5444",
+    "reason": "settles 2027-02-11, more than 2 days out"
   }
 ]
