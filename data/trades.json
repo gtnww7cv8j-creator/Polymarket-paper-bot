@@ -9445,24 +9445,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xc9aa5fc43a095deb89222033a54dcfb8131885c46753a4280826bfb034017541:896577573124012992357556834072589807061671497411488824730135808104894300160:BUY",
-    "time": 1798453578094,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. anti-cartel operation outside of the U.S. by January 31, 2027?",
-    "slug": "uptspt-anti-cartel-operation-outside-of-the-uptspt-by-january-31-2027-20261216",
-    "outcome": "Yes",
-    "asset": "896577573124012992357556834072589807061671497411488824730135808104894300160",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc9aa5fc43a095deb89222033a54dcfb8131885c46753a4280826bfb034017541",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x1fd5966145ca27e1f3d56d861217629a101076c166516d1f32a8d84346cd3b98:896577573124012992357556834072589807061671497411488824730135808104894300160:BUY",
     "time": 1798453578105,
     "status": "SKIPPED",
@@ -14859,6 +14841,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x291f7c7eaf9c05628e9dc95916297bf8709f4dd78f4f38cec9865497f6cfdcf8",
+    "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x3de8e16d138eba4f593eb45ad1223b31c7d67149cf823d34b961d08c06501209:921528651218734000047023962974051564933493352050296716322896856565157987073:BUY",
+    "time": 1798458459875,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Spanish government have 14 ministries?",
+    "slug": "will-the-next-spanish-government-have-14-ministries",
+    "outcome": "No",
+    "asset": "921528651218734000047023962974051564933493352050296716322896856565157987073",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3de8e16d138eba4f593eb45ad1223b31c7d67149cf823d34b961d08c06501209",
     "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
