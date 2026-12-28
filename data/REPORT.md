@@ -1,33 +1,31 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 01:38:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 01:39:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $82.38 | **-$82.62** | $3.56 | -$69.85 | $11.73 | 35 | 51 / 42 / 15 |
+| $86.02 | **-$78.98** | $3.99 | -$70.64 | $11.73 | 33 | 52 / 42 / 15 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Pacers vs. Nuggets | Nuggets | $16.03 | $17.89 | 0x52685279 |
-| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $17.11 | 0x958bdb8a |
+| Pacers vs. Nuggets | Nuggets | $16.03 | $18.66 | 0x52685279 |
+| Spread: Jaguars (-3.5) | Jaguars | $15.30 | $19.92 | 0x958bdb8a |
 | Hornets vs. Heat: O/U 219.5 | Under | $15.29 | $0.30 | 0x52685279 |
-| Jaguars vs. Cowboys | Jaguars | $14.92 | $15.38 | 0x52685279 |
-| Spread: Nuggets (-11.5) | Pacers | $7.92 | $5.29 | 0x52685279 |
-| Nets vs. Knicks | Knicks | $5.70 | $7.32 | 0x52685279 |
+| Jaguars vs. Cowboys | Jaguars | $14.92 | $17.77 | 0x52685279 |
+| Spread: Nuggets (-11.5) | Pacers | $7.92 | $3.93 | 0x52685279 |
+| Nets vs. Knicks | Knicks | $5.70 | $7.38 | 0x52685279 |
 | Spread: Heat (-10.5) | Hornets | $2.94 | $2.91 | 0x958bdb8a |
 | 49ers vs. Chiefs | Chiefs | $2.82 | $2.82 | 0x958bdb8a |
-| Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $2.25 | 0x52685279 |
-| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.62 | 0x52685279 |
+| Hawks vs. Spurs: O/U 217.5 | Over | $1.82 | $2.22 | 0x52685279 |
+| Timberwolves vs. Warriors | Timberwolves | $1.75 | $1.63 | 0x52685279 |
 | Wizards vs. Cavaliers: O/U 230.5 | Under | $1.13 | $1.12 | 0x52685279 |
-| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.03 | 0x52685279 |
+| Spread: Spurs (-8.5) | Hawks | $1.01 | $0.02 | 0x52685279 |
 | Army vs. Virginia Tech | Army | $0.95 | $1.15 | 0x52685279 |
-| Spread: Jazz (-3.5) | Kings | $0.91 | $0.98 | 0x52685279 |
 | Spread: Knicks (-11.5) | Knicks | $0.46 | $0.02 | 0x52685279 |
 | Spread: 76ers (-8.5) | 76ers | $0.39 | $0.39 | 0x52685279 |
 | Spread: Timberwolves (-1.5) | Timberwolves | $0.34 | $0.30 | 0x52685279 |
-| Bucks vs. Magic | Magic | $0.32 | $0.43 | 0x52685279 |
 | Spread: Lions (-6.5) | Lions | $0.26 | $0.26 | 0x958bdb8a |
 | Pacers vs. Nuggets: O/U 233.5 | Under | $0.24 | $0.20 | 0x52685279 |
 | Nets vs. Knicks: O/U 210.5 | Under | $0.19 | $0.01 | 0x52685279 |
@@ -50,6 +48,7 @@ _Updated Mon, 28 Dec 2026 01:38:45 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 01:38 | SETTLED | Bucks vs. Magic | Magic | $0.43 | $0.11 | market resolved: won (Polymarket US) |
 | 12-28 01:38 | SETTLED | Spread: Jazz (-3.5) | Kings | $0.00 | -$0.91 | market resolved: lost (Polymarket US) |
 | 12-28 01:33 | SETTLED | Wizards vs. Cavaliers | Cavaliers | $3.54 | $0.64 | market resolved: won (Polymarket US) |
 | 12-28 01:31 | BUY | 76ers vs. Clippers: O/U 219.5 | Over | $0.01 |  | trader paid 0.55 · trader bet $3 vs usual $988 (0.0x) · Polymarket US tsc-nba-phi-lac-2026-12-27-219pt5 · 0.01 contracts avg 0.56 · fee $0.00 |
@@ -89,4 +88,3 @@ _Updated Mon, 28 Dec 2026 01:38:45 GMT · paper money only · Polymarket US pric
 | 12-27 22:29 | BUY | Nets vs. Knicks | Knicks | $2.48 |  | trader paid 0.7800000059 · trader bet $11 vs usual $21 (0.5x) · Polymarket US aec-nba-bkn-ny-2026-12-27-v2 · 3.15 contracts avg 0.785 · fee $0.01 |
 | 12-27 22:29 | BUY | Spread: Heat (-10.5) | Hornets | $2.94 |  | trader paid 0.5100000006 · trader bet $297 vs usual $505 (0.6x) · Polymarket US asc-nba-cha-mia-2026-12-27-pos-10pt5 · 5.59 contracts avg 0.52 · fee $0.03 |
 | 12-27 22:25 | SETTLED | Browns vs. Ravens: O/U 42.5 | Over | $8.00 | $3.96 | market resolved: won (Polymarket US) |
-| 12-27 22:16 | BUY | Thunder vs. Rockets | Thunder | $0.02 |  | trader paid 0.26 · trader bet $0 vs usual $39 (0.0x) · Polymarket US aec-nba-okc-hou-2026-12-27-v2 · 0.07 contracts avg 0.262 · fee $0.00 |
