@@ -9481,24 +9481,6 @@
     "reason": "trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01"
   },
   {
-    "id": "0x37b32dda7d721bc0be6a3d92f50416e3cafc5c4a6e7a56afa6471e86bb2f599f:36534518892106781642544231473472889903666799503777484880476311676731596586260:BUY",
-    "time": 1798465118903,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the South African Reserve Bank increase the repo rate by 25 bps at the March meeting?",
-    "slug": "will-the-south-african-reserve-bank-increase-the-repo-rate-by-25-bps-at-the-march-2027-meeting",
-    "outcome": "Yes",
-    "asset": "36534518892106781642544231473472889903666799503777484880476311676731596586260",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x37b32dda7d721bc0be6a3d92f50416e3cafc5c4a6e7a56afa6471e86bb2f599f",
-    "reason": "settles 2027-03-18, more than 2 days out"
-  },
-  {
     "id": "0x0a6fe5e1ed3eaf77591392929d522c09270abbd5a10791a6762135b0af8d7e0e:1059479438603677077894230125683543887045583014377858360844577619011824523520:BUY",
     "time": 1798465165407,
     "status": "SKIPPED",
@@ -14879,5 +14861,23 @@
     "pnl": null,
     "sourceTx": "0xb37db0952038f172d1ac897ab2481ab5ace1fae7cfbc22acb56720f3ab7bcb35",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xefa9a94fbe9783b589a5fe750ffdb17ba7a8b48e26b6c2317273fdf984b66c96:94427108181487943896075823430785673326937579837080551051866822100457381230547:BUY",
+    "time": 1798468687280,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will DeVonta Smith have 1,000+ receiving yards in the 2026-27 NFL regular season?",
+    "slug": "devonta-smith-1000-receiving-yards-2026-27",
+    "outcome": "No",
+    "asset": "94427108181487943896075823430785673326937579837080551051866822100457381230547",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xefa9a94fbe9783b589a5fe750ffdb17ba7a8b48e26b6c2317273fdf984b66c96",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
