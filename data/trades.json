@@ -8698,24 +8698,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x14fc5ff6cea170e69dc82e2fda27e43a3804ab365d2395cacc1c549ccc5d29ec:490462915557395046124705367530837717764678468533080933134726849511808827393:SELL",
-    "time": 1798421881094,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x0eaf251518f95c59e852921eb71ea4c8b34cdedd",
-    "traderName": "0x5E3d5AEbFEd18c0DDd51cBE65486e0CFfae91D4B-1779887497011",
-    "title": "Bitcoin Up or Down - December 26, 6:10PM-6:15PM ET",
-    "slug": "btc-updown-5m-1798326600",
-    "outcome": "Down",
-    "asset": "490462915557395046124705367530837717764678468533080933134726849511808827393",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x14fc5ff6cea170e69dc82e2fda27e43a3804ab365d2395cacc1c549ccc5d29ec",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xebcc41904b3f8d17487a9161da3ddfe35a94a7dec93119917b73ac8b949f410b:862658774110154620317528851829600732552538064284735042674158532689542512640:SELL",
     "time": 1798421881098,
     "status": "SKIPPED",
@@ -14532,5 +14514,23 @@
     "pnl": null,
     "sourceTx": "0xb348925062d34e59bf32d06cce7c73ba80c081078dcfa85625c8bc4fe61e18c6",
     "reason": "we already hold the other side (Timberwolves)"
+  },
+  {
+    "id": "0x19eca7d02efb2688ab9916558c0b79105fb36b630831709caa71e1a46de968e1:51864673947190331785430189782434681356572876145855680821995682037085607546520:BUY",
+    "time": 1798426564390,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Israeli airspace closed by June 30, 2027?",
+    "slug": "israeli-airspace-closed-by-june-30-2027",
+    "outcome": "No",
+    "asset": "51864673947190331785430189782434681356572876145855680821995682037085607546520",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x19eca7d02efb2688ab9916558c0b79105fb36b630831709caa71e1a46de968e1",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
