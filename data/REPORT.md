@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Mon, 28 Dec 2026 18:32:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Mon, 28 Dec 2026 18:33:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $125.29 | **-$39.71** | $85.32 | -$39.12 | $12.38 | 6 | 68 / 59 / 16 |
+| $125.52 | **-$39.48** | $85.31 | -$39.12 | $12.38 | 6 | 68 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.31 | $30.38 | juice-fruit |
+| Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $31.32 | $30.61 | juice-fruit |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $5.44 | $5.41 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
 | Army vs. Virginia Tech | Army | $0.95 | $1.30 | 0x52685279 |
@@ -21,6 +21,7 @@ _Updated Mon, 28 Dec 2026 18:32:01 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-28 18:32 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $0.01 |  | trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00 |
 | 12-28 18:16 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $3.84 |  | trader paid 0.65 · trader bet $18750 vs usual $38 (490.6x) · trimmed to $3.84 by the $31.31 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 5.86 contracts avg 0.65 · fee $0.03 |
 | 12-28 18:10 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $12.34 |  | trader paid 0.66 · trader bet $51928 vs usual $38 (1358.7x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 18.84 contracts avg 0.65 · fee $0.09 |
 | 12-28 18:06 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $5.44 |  | trader paid 0.73 · trader bet $5 vs usual $5 (1.1x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 7.51 contracts avg 0.72 · fee $0.03 |
@@ -60,4 +61,3 @@ _Updated Mon, 28 Dec 2026 18:32:01 GMT · paper money only · Polymarket US pric
 | 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $4.88 |  | trader paid 0.5200000003 · trader bet $310 vs usual $14 (21.5x) · trimmed to $4.88 by the $24.01 bet limit · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 9.39 contracts avg 0.514 · fee $0.05 |
 | 12-28 02:11 | BUY | Grizzlies vs. Lakers | Lakers | $9.61 |  | trader paid 0.52 · trader bet $52 vs usual $14 (3.6x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 18.5 contracts avg 0.514 · fee $0.10 |
 | 12-28 02:10 | SETTLED | Spread: Heat (-10.5) | Hornets | $5.59 | $2.65 | market resolved: won (Polymarket US) |
-| 12-28 02:08 | BUY | Grizzlies vs. Lakers | Lakers | $9.40 |  | trader paid 0.52 · trader bet $13101 vs usual $28 (473.1x) · Polymarket US aec-nba-mem-lal-2026-12-27-v2 · 17.86 contracts avg 0.521 · fee $0.09 |
