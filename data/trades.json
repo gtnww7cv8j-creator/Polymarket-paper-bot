@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7b022e771aa22fde888003153ba5ee3ef9b376ce3f91f2a712a2c212bb7e606f:1296819234049542746306247940131426542166080660099252595915150700262329419008:BUY",
-    "time": 1798446106907,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Gemini model family be named Gemini Cobalt?",
-    "slug": "will-the-next-gemini-model-family-be-named-gemini-cobalt-20261219",
-    "outcome": "Yes",
-    "asset": "1296819234049542746306247940131426542166080660099252595915150700262329419008",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7b022e771aa22fde888003153ba5ee3ef9b376ce3f91f2a712a2c212bb7e606f",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x17cb01334fda4428f62b21f53ecf6a492a4fb8beb7a604471c812057abdff6cd:633912401250902983069597862531760669311811765263606123362368706031460024321:BUY",
     "time": 1798446141153,
     "status": "SKIPPED",
@@ -14843,5 +14825,23 @@
     "pnl": null,
     "sourceTx": "0x213e0ca851d6f57450a2b4c4077f0066c0bc94ef073edc089ca3e7c4c6bc9d3e",
     "reason": "settles 2027-03-30, more than 2 days out"
+  },
+  {
+    "id": "0x84ee7e7941af7ebfeeeb24cd4e7f41ea309f12846485431a216b4fd9a7073a2e:35333420365512578892257233512052112213476845034567571902719107094816848251673:BUY",
+    "time": 1798453257793,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI labs announce 2 Millennium solutions in 2026?",
+    "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+    "outcome": "No",
+    "asset": "35333420365512578892257233512052112213476845034567571902719107094816848251673",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x84ee7e7941af7ebfeeeb24cd4e7f41ea309f12846485431a216b4fd9a7073a2e",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
