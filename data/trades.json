@@ -8698,24 +8698,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4c0b7e3dfd8f43c0c4df17314bfed6c223e414dcd0e45eb7b13431141c10d4df:623760613378396745793386777251397999008553661909975253381120915860571029505:BUY",
-    "time": 1798421647380,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf4f381476cda20730dbfb9204d7dbdd1203da1a1",
-    "traderName": "hewhodoesit",
-    "title": "Timberwolves vs. Warriors",
-    "slug": "nba-min-gsw-2026-12-27",
-    "outcome": "Warriors",
-    "asset": "623760613378396745793386777251397999008553661909975253381120915860571029505",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4c0b7e3dfd8f43c0c4df17314bfed6c223e414dcd0e45eb7b13431141c10d4df",
-    "reason": "we already hold the other side (Timberwolves)"
-  },
-  {
     "id": "0xa31c5ca6bbf6724defbca52288c28aea094754dd582a7f46fee6b2b004da8cc8:623760613378396745793386777251397999008553661909975253381120915860571029505:BUY",
     "time": 1798421647387,
     "status": "SKIPPED",
@@ -14249,5 +14231,23 @@
     "pnl": null,
     "sourceTx": "0x685111d9c6a6dda66694199de4dd48129c2e502fb6dd3dcbcf399ad731316aaa",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xeba0a191a06a65adf3aac82ef4858282a18d36603be878ca7d4c8a9158377338:1109901424895094138131923250380015497327772029645877683788210937944814388737:BUY",
+    "time": 1798422942221,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Munich be 3°C on December 28?",
+    "slug": "lowest-temperature-in-munich-on-december-28-2026-3c",
+    "outcome": "No",
+    "asset": "1109901424895094138131923250380015497327772029645877683788210937944814388737",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xeba0a191a06a65adf3aac82ef4858282a18d36603be878ca7d4c8a9158377338",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
