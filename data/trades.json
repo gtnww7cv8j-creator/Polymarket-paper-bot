@@ -14992,5 +14992,24 @@
     "pnl": null,
     "sourceTx": "0x3ffb825b5f87c35190383d0788e8eb6e1c16a3c8d9b63e5a3e655b6d938761c8",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0x18be996f5da29e9e4e6692a67fd25feef7d659d2f184755f439eab7c8ed58b1d:619959050307058482231925712752678686140175066286557526712642458637249282049:BUY",
+    "time": 1798481795035,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+    "traderName": "juice-fruit",
+    "title": "Spread: Minnesota Wild (-1.5)",
+    "slug": "nhl-las-min-2026-12-28-spread-home-1pt5",
+    "outcome": "Vegas Golden Knights",
+    "asset": "619959050307058482231925712752678686140175066286557526712642458637249282049",
+    "price": 0.65,
+    "shares": 5.86,
+    "usd": 3.839,
+    "pnl": null,
+    "sourceTx": "0x18be996f5da29e9e4e6692a67fd25feef7d659d2f184755f439eab7c8ed58b1d",
+    "fee": 0.03,
+    "reason": "trader paid 0.65 · trader bet $18750 vs usual $38 (490.6x) · trimmed to $3.84 by the $31.31 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 5.86 contracts avg 0.65 · fee $0.03"
   }
 ]
