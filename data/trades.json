@@ -14164,5 +14164,39 @@
     "pnl": null,
     "sourceTx": "0x063e5af237db239f53dfd41471f27ce9fad462811f2463f72d1338efbc7a2fe4",
     "reason": "overlaps a bet we hold: Spread: 76ers (-8.5) (76ers)"
+  },
+  {
+    "id": "redeem:676238289329496608661143136899067960191862548708721497223925556359477592065",
+    "time": 1798422555909,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "",
+    "title": "Bucks vs. Magic: O/U 220.5",
+    "slug": "nba-mil-orl-2026-12-27-total-220pt5",
+    "outcome": "Under",
+    "asset": "676238289329496608661143136899067960191862548708721497223925556359477592065",
+    "price": 1,
+    "shares": 0.2,
+    "usd": 0.2,
+    "pnl": 0.1,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:485677568106950485707449764845621089065287552169304217807117944257006010369",
+    "time": 1798422569065,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x5268527977f700f9bf9b6d5cd843859e4e70135d",
+    "traderName": "",
+    "title": "Nets vs. Knicks: O/U 210.5",
+    "slug": "nba-bkn-nyk-2026-12-27-total-210pt5",
+    "outcome": "Under",
+    "asset": "485677568106950485707449764845621089065287552169304217807117944257006010369",
+    "price": 0,
+    "shares": 0.43,
+    "usd": 0,
+    "pnl": -0.1892,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
