@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x213a77026072bdd798e80764dfe7c027c43e8364f3a243a23ae4aa64ccc37c74:47942880964158617614279118228047750547985543191564455484169740327839925876869:BUY",
-    "time": 1798433855844,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will San Antonio Spurs win the 2027 NBA Finals?",
-    "slug": "will-san-antonio-spurs-win-the-2027-nba-finals",
-    "outcome": "Yes",
-    "asset": "47942880964158617614279118228047750547985543191564455484169740327839925876869",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x213a77026072bdd798e80764dfe7c027c43e8364f3a243a23ae4aa64ccc37c74",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xee70caecceb814683fdb2d0664866b441808d4bdeeac50c7b2d6935ba7640fb7:66333961507318913179306831195745903568764809539782842812044490126936676257357:BUY",
     "time": 1798433856017,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0xa77eadeaca05fbcc8c37e0ae9bec2905b5ed39c2a9c78259f8f0fc78a6bf3228",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x9b12797ca6954d41f8d2f4b0a31d2b8f48381afe5d169f96ab469cc950697d19:34992666858773613345230649252901332546018933378269816504471806970031828882986:BUY",
+    "time": 1798438213873,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
+    "slug": "will-amazon-get-a-credit-rating-downgrade-before-2028",
+    "outcome": "No",
+    "asset": "34992666858773613345230649252901332546018933378269816504471806970031828882986",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9b12797ca6954d41f8d2f4b0a31d2b8f48381afe5d169f96ab469cc950697d19",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
