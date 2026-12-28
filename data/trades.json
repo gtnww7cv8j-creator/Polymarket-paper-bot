@@ -9372,24 +9372,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8e087e70d22d747d2439a6bcdd093e979a30c0dd47ef350e3f6682cbbc6b5f2f:1343682206965047058727021154822193045632021220663122641302591132092275360512:BUY",
-    "time": 1798442631393,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the total domestic gross for \"Dune: Part Three\" be between $275M and $300M by January 31?",
-    "slug": "will-the-total-domestic-gross-for-dune-part-three-be-between-275m-and-300m-by-january-31",
-    "outcome": "Yes",
-    "asset": "1343682206965047058727021154822193045632021220663122641302591132092275360512",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8e087e70d22d747d2439a6bcdd093e979a30c0dd47ef350e3f6682cbbc6b5f2f",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xc34d5623d113066a50ceb52a55faafee40fc802b7b42065e9c14924dd0ada958:1343682206965047058727021154822193045632021220663122641302591132092275360512:BUY",
     "time": 1798442631399,
     "status": "SKIPPED",
@@ -14770,5 +14752,23 @@
     "pnl": null,
     "sourceTx": "0x86cdc2a1e3604ce09bdc2506314efed14fb3daf03af4d1443c800893e253ef9e",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x75851a775b1fd3a075200f1125f1840136792fb4feb5e76be20a1c2372516c01:19967059818801930638643337597986245363511721488928257816037834017566178979796:BUY",
+    "time": 1798447859046,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the House impeach Pete Hegseth by June 30, 2027?",
+    "slug": "will-the-house-impeach-pete-hegseth-by-june-30-2027",
+    "outcome": "No",
+    "asset": "19967059818801930638643337597986245363511721488928257816037834017566178979796",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x75851a775b1fd3a075200f1125f1840136792fb4feb5e76be20a1c2372516c01",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
