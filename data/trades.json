@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x314f797ff10ac8de46b1ac58beaf2c74d02b0f1505c2d92db9b8c02d6e029cb2:1317973888062497747768298723544448054403975507785404654397407447048005879040:BUY",
-    "time": 1798458857689,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Ethereum be between $1,400 and $1,500 on December 28?",
-    "slug": "will-the-price-of-ethereum-be-between-1400-1500-on-december-28-2026",
-    "outcome": "Yes",
-    "asset": "1317973888062497747768298723544448054403975507785404654397407447048005879040",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x314f797ff10ac8de46b1ac58beaf2c74d02b0f1505c2d92db9b8c02d6e029cb2",
-    "reason": "too small: would be $0.66, minimum is $1"
-  },
-  {
     "id": "0x03639e9ecd8e0ecdc39456faf1c22bb34433573833ce1756df7143d6bcf3d450:1317973888062497747768298723544448054403975507785404654397407447048005877760:BUY",
     "time": 1798458857708,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0xe2086c25893486a836aa4adf7ede5053810aa8d103061dc721d502aefd127b28",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x00a625ec553e66cafd6414f1646e2a178514826de2c6f1c85a0fbb64e8e794d1:552380401219419357601551977348271416747863184718690976534403891085671661568:BUY",
+    "time": 1798463467706,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Google acquire or acquihire an AI lab before 2028?",
+    "slug": "will-google-acquire-or-acquihire-an-ai-lab-before-2028",
+    "outcome": "Yes",
+    "asset": "552380401219419357601551977348271416747863184718690976534403891085671661568",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x00a625ec553e66cafd6414f1646e2a178514826de2c6f1c85a0fbb64e8e794d1",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
