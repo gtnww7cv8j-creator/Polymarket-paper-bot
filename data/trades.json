@@ -9462,24 +9462,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x595452b697cd9494ed823a1940cc858a9d3157e614740788df13017c99b03315:1272362930112711084120126992335440272176483063276745443023942778153512999937:BUY",
-    "time": 1798457606074,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 560-579 tweets from December 29 to January 5, 2027?",
-    "slug": "elon-musk-of-tweets-december-29-january-5-2027-560-579",
-    "outcome": "No",
-    "asset": "1272362930112711084120126992335440272176483063276745443023942778153512999937",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x595452b697cd9494ed823a1940cc858a9d3157e614740788df13017c99b03315",
-    "reason": "settles 2027-01-05, more than 2 days out"
-  },
-  {
     "id": "0xb99c6ae59b55cb5a0b72a40fd2d2980811678f40bd71a0274c5cd186eaa80595:1272362930112711084120126992335440272176483063276745443023942778153512994049:BUY",
     "time": 1798457606098,
     "status": "SKIPPED",
@@ -14860,5 +14842,23 @@
     "pnl": null,
     "sourceTx": "0x7824f63652694e61e9d11bf16c97d046c62eceeef8308fa893c3e273844c6182",
     "reason": "price 0.996 outside 0.02-0.98"
+  },
+  {
+    "id": "0x21e477a1101f651695ebdf7ebf0448765b03bdb816bc26d26ec07e7b5fd28baa:812132727922069678365896162122908351098203089281275385044250520900736122880:BUY",
+    "time": 1798462484487,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+    "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-31-2026-20261215",
+    "outcome": "Yes",
+    "asset": "812132727922069678365896162122908351098203089281275385044250520900736122880",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x21e477a1101f651695ebdf7ebf0448765b03bdb816bc26d26ec07e7b5fd28baa",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
