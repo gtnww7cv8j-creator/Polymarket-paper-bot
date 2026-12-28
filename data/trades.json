@@ -9500,24 +9500,6 @@
     "reason": "trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09"
   },
   {
-    "id": "0x631d88c7445b11b61bde96cea330fbe6fe94e31d65b46023d0f0562d93a07370:1106785868119063912389830185195633365155166473364988766867696411219461145089:BUY",
-    "time": 1798471055829,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in New York City be between 36°F and 37°F on December 30?",
-    "slug": "highest-temperature-in-nyc-on-december-30-2026-36f-37f",
-    "outcome": "No",
-    "asset": "1106785868119063912389830185195633365155166473364988766867696411219461145089",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x631d88c7445b11b61bde96cea330fbe6fe94e31d65b46023d0f0562d93a07370",
-    "reason": "price 0.994 outside 0.02-0.98"
-  },
-  {
     "id": "0x1b418dc1273fae2b2712fda97c3a8ef053bdfd41017644bd1842c08e44937704:1106785868119063912389830185195633365155166473364988766867696411219461146881:BUY",
     "time": 1798471055848,
     "status": "SKIPPED",
@@ -14898,5 +14880,23 @@
     "pnl": null,
     "sourceTx": "0x160fdf39c6a0ebdee6c84097af8e3c4b56bbfa8541296f9a191f85faf6a96047",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x90b52ae0a799c3c1bbf11269b9d8221f3ef662e9a37b172a3c057a6d4955ebc0:757582064853244846515977342933654266796225614106843833174508276678010077184:BUY",
+    "time": 1798476201630,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 320+ ships transit the Suez Canal week of December 28?",
+    "slug": "will-320-ships-transit-the-suez-canal-week-of-december-28",
+    "outcome": "Yes",
+    "asset": "757582064853244846515977342933654266796225614106843833174508276678010077184",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x90b52ae0a799c3c1bbf11269b9d8221f3ef662e9a37b172a3c057a6d4955ebc0",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
