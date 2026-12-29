@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 04:09:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 04:10:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $212.02 | **$47.02** | $41.99 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
+| $211.71 | **$46.71** | $41.99 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Tue, 29 Dec 2026 04:09:43 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
 | Giants vs. Lions | Lions | $10.10 | $12.00 | surfandturf |
-| Spread: Lions (-6.5) | Lions | $8.65 | $14.27 | 0x958bdb8a |
+| Spread: Lions (-6.5) | Lions | $8.65 | $13.96 | 0x958bdb8a |
 | Warriors vs. Suns | Warriors | $3.46 | $0.46 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
