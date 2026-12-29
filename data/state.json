@@ -5286,7 +5286,7 @@
       "cost": 17.2186,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798556080607,
-      "lastPrice": 0.54,
+      "lastPrice": 0.5449,
       "game": "epl-tot-bri-2026-12-29-more-markets",
       "crypto": false,
       "question": "epl-tot-bri-2026-12-29-more-markets:totals",
@@ -5349,7 +5349,7 @@
       "fees": 0.09
     }
   },
-  "updatedAt": 1798565081717,
+  "updatedAt": 1798565140276,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
