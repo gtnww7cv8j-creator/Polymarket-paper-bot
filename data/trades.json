@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x1a9ecdf6f3e3d42ec95688d81908ab383a745dc4dc6749a0a0ab5aa641b04bc2:15237006998155854949178451953249505665693862492097496092551788284773910865523:BUY",
-    "time": 1798537025472,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by January 15, 2027?",
-    "slug": "next-grok-model-4pt8-released-by-january-15-2027",
-    "outcome": "Yes",
-    "asset": "15237006998155854949178451953249505665693862492097496092551788284773910865523",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1a9ecdf6f3e3d42ec95688d81908ab383a745dc4dc6749a0a0ab5aa641b04bc2",
-    "reason": "settles 2027-01-16, more than 2 days out"
-  },
-  {
     "id": "0xe4a2e6b63e2e24133c14806aa99251cabd3b0e636ad4a3e7095e6feee15e5593:15237006998155854949178451953249505665693862492097496092551788284773910865523:BUY",
     "time": 1798537025478,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xc7c90cd6c1f115c2741cf2cf2719fcce032c26ae5647fb0478f222c91c9a21ff",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x11588356fccc11a41804a7ce42dfe572a287b19fead6a3a1c4e1b44d2fa07201:1462351811151174257539853681572883030800668881940635916951237810398324326401:BUY",
+    "time": 1798544460247,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: West Ham United FC (-1.5) AND Southampton FC vs. West Ham United FC: O/U 2.5",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1462351811151174257539853681572883030800668881940635916951237810398324326401",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11588356fccc11a41804a7ce42dfe572a287b19fead6a3a1c4e1b44d2fa07201",
+    "reason": "no settle date"
   }
 ]
