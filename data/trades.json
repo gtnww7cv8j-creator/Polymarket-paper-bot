@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0x9127b0ec37cee3dc6d5ebe59c239508840d0f728feead13dc285ccaf5e6462fc:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
-    "time": 1798556080689,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "outcome": "No",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9127b0ec37cee3dc6d5ebe59c239508840d0f728feead13dc285ccaf5e6462fc",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xe6efb366de3c3ad7c603414a0c7be75c6ab2c6a0874b45996f9ca347f83beff2:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
     "time": 1798556080698,
     "status": "SKIPPED",
@@ -16462,5 +16444,23 @@
     "pnl": null,
     "sourceTx": "0x547e83f5834aa604001b46459bec5abdf957a46126ea50a43b03fd8255630dd2",
     "reason": "price 0.985 outside 0.02-0.98"
+  },
+  {
+    "id": "0xba3f0bd1dee04b183a4b522db2cb9bcbbd7bc071bd2f86e1168e96f83a712972:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
+    "time": 1798561410626,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
+    "outcome": "No",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xba3f0bd1dee04b183a4b522db2cb9bcbbd7bc071bd2f86e1168e96f83a712972",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
