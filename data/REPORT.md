@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 00:10:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 00:11:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.81 | **-$18.19** | $77.87 | -$17.14 | $13.11 | 7 | 71 / 59 / 16 |
+| $146.36 | **-$18.64** | $47.74 | -$17.14 | $13.42 | 8 | 71 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Giants vs. Lions | Giants | $36.90 | $35.79 | surfandturf |
+| Giants vs. Lions | Giants | $36.90 | $35.65 | surfandturf |
+| Spread: Raptors (-4.5) | Raptors | $30.13 | $29.82 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Warriors vs. Suns | Warriors | $3.46 | $3.34 | skk1ch |
@@ -22,6 +23,10 @@ _Updated Tue, 29 Dec 2026 00:10:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.81 |  | trader paid 0.4900000603 · trader bet $1 vs usual $7 (0.2x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 1.6 contracts avg 0.5 · fee $0.01 |
+| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-no-tor-2026-12-28-pos-4pt5/book -> rate limited |
+| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $14.65 |  | trader paid 0.49 · trader bet $588 vs usual $7 (89.9x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 29 contracts avg 0.5 · fee $0.15 |
+| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $14.67 |  | trader paid 0.4900000002 · trader bet $137 vs usual $7 (21.0x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 29.04 contracts avg 0.5 · fee $0.15 |
 | 12-28 23:58 | BUY | Giants vs. Lions | Giants | $0.04 |  | trader paid 0.2600000003 · trader bet $138 vs usual $7 (19.7x) · trimmed to $0.04 by the $36.90 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.15 contracts avg 0.266 · fee $0.00 |
 | 12-28 23:57 | BUY | Giants vs. Lions | Giants | $0.08 |  | trader paid 0.26 · trader bet $2779 vs usual $7 (395.5x) · trimmed to $0.08 by the $36.86 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.3 contracts avg 0.266 · fee $0.00 |
 | 12-28 23:56 | BUY | Warriors vs. Suns | Warriors | $3.46 |  | trader paid 0.25 · trader bet $3113 vs usual $4492 (0.7x) · Polymarket US aec-nba-gs-pho-2026-12-28-v2 · 14.14 contracts avg 0.241 · fee $0.05 |
@@ -58,7 +63,3 @@ _Updated Tue, 29 Dec 2026 00:10:49 GMT · paper money only · Polymarket US pric
 | 12-28 15:17 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $12.61 |  | trader paid 0.65 · trader bet $13694 vs usual $38 (358.3x) · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 19.26 contracts avg 0.65 · fee $0.09 |
 | 12-28 13:27 | BUY | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 |  | trader paid 0.8100000013 · trader bet $6 vs usual $14 (0.4x) · Polymarket US stsc-hormuz-highw-2026-12-27-ge7 · 2.65 contracts avg 0.83 · fee $0.01 |
 | 12-28 10:47 | SETTLED | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $14.61 | $4.18 | market resolved: won (Polymarket US) |
-| 12-28 10:11 | SETTLED | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
-| 12-28 09:53 | BUY | Counter-Strike: KOMANDA vs Esport Academy Copenhagen - Map 1 Winner | KOMANDA | $5.00 |  | trader paid 0.31 · trader bet $16 vs usual $16 (1.0x) · Polymarket US astatc-cs2-kom-eac-2026-12-28-map1 · 17 contracts avg 0.29 · fee $0.07 |
-| 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $0.00 |  | Polymarket US /markets/astatc-dota2-lge-ggs-2026-12-28-game1/book -> rate limited |
-| 12-28 09:51 | BUY | Dota 2: Legends Gaming vs ggsel - Game 1 Winner | Legends Gaming | $10.43 |  | trader paid 0.71 · trader bet $36 vs usual $17 (2.1x) · Polymarket US astatc-dota2-lge-ggs-2026-12-28-game1 · 14.61 contracts avg 0.71 · fee $0.06 |
