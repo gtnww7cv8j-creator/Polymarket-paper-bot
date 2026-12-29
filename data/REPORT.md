@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 14:44:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 14:45:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.20 | **$7.20** | $118.31 | $4.42 | $15.47 | 5 | 75 / 62 / 18 |
+| $172.20 | **$7.20** | $117.94 | $4.42 | $15.47 | 6 | 75 / 62 / 18 |
 
 ## Open bets
 
@@ -15,11 +15,13 @@ _Updated Tue, 29 Dec 2026 14:44:48 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.60 | xtxpleasecallme |
+| Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.38 | ax2026 |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 14:45 | BUY | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 |  | trader paid 0.4599999034 · trader bet $2 vs usual $27 (0.1x) · Polymarket US tsc-cbb-delst-rutger-2026-12-29-148pt5 · 0.82 contracts avg 0.46 · fee $0.00 |
 | 12-29 13:12 | BUY | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $17.21 |  | trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17 |
 | 12-29 13:08 | SETTLED | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.00 | -$2.74 | market resolved: lost (Polymarket US) |
 | 12-29 09:19 | BUY | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 |  | trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10 |
@@ -59,4 +61,3 @@ _Updated Tue, 29 Dec 2026 14:44:48 GMT · paper money only · Polymarket US pric
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nfl-nyg-det-2026-12-28-total-50pt5/book -> rate limited |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $14.71 |  | trader paid 0.49 · trader bet $32253 vs usual $5 (6450.5x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 29.12 contracts avg 0.5 · fee $0.15 |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $1.92 |  | trader paid 0.4900000484 · trader bet $2 vs usual $5 (0.4x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 3.8 contracts avg 0.5 · fee $0.02 |
-| 12-29 00:29 | BUY | Giants vs. Lions | Giants | $0.03 |  | trader paid 0.2600000266 · trader bet $2 vs usual $7 (0.3x) · trimmed to $0.03 by the $36.94 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.11 contracts avg 0.265 · fee $0.00 |
