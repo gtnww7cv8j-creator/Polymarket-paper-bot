@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xaee2f99ea6ded4f14c9d1422f9115c96746d5507cfde3b865d23885b6a633b79:1108200706271437504135495986824786886198371199881422963202225944837352326657:BUY",
-    "time": 1798527430692,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Hong Kong be 20°C on December 29?",
-    "slug": "highest-temperature-in-hong-kong-on-december-29-2026-20c",
-    "outcome": "No",
-    "asset": "1108200706271437504135495986824786886198371199881422963202225944837352326657",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaee2f99ea6ded4f14c9d1422f9115c96746d5507cfde3b865d23885b6a633b79",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xada1a05f69e331652f280f339433f9b77253fb84e0c7278e9762c96dc7b5e5e8:1336048750844210338534456550570651034683414394041406340642777485191420053249:BUY",
     "time": 1798527430698,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0x1f00f0551ef11ffd3eb3b4f7cdf40500ab6b0924ebb2bdd9660084c39d20775a",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xf35f8294832c67ed4e06d44369e40dd9d1e6f6a680a9f085aa5d81799d1e63cc:6606821390800390049122180077167277612265717643326802063154371220904037773605:BUY",
+    "time": 1798534752172,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Riikka Purra be the next Prime Minister of Finland?",
+    "slug": "will-riikka-purra-be-the-next-prime-minister-of-finland",
+    "outcome": "Yes",
+    "asset": "6606821390800390049122180077167277612265717643326802063154371220904037773605",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf35f8294832c67ed4e06d44369e40dd9d1e6f6a680a9f085aa5d81799d1e63cc",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
