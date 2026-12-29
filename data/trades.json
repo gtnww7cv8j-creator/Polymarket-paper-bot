@@ -15989,5 +15989,22 @@
     "pnl": null,
     "sourceTx": "0x2343a22f5c6d8a490802bd6119e960be9497a07154bad6a26fd40108fd5efa57",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:707577394461960636838978544377762360966994853004633697058191233998552825856",
+    "time": 1798513798955,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Spread: Raptors (-4.5)",
+    "slug": "nba-nop-tor-2026-12-28-spread-home-4pt5",
+    "outcome": "Raptors",
+    "asset": "707577394461960636838978544377762360966994853004633697058191233998552825856",
+    "price": 1,
+    "shares": 59.64,
+    "usd": 59.64,
+    "pnl": 29.51,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
