@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x1b64fb8f0a9bc6cd2437bd050d1ad1687dcc0aaddac5b3f2787086b4fcf4e9ab:1229819338418123301304505907615740267940915745237760683395253862222933263360:BUY",
-    "time": 1798543678779,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the lowest temperature in Austin be between 32°F and 33°F on December 29?",
-    "slug": "lowest-temperature-in-austin-on-december-29-2026-32f-33f",
-    "outcome": "Yes",
-    "asset": "1229819338418123301304505907615740267940915745237760683395253862222933263360",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1b64fb8f0a9bc6cd2437bd050d1ad1687dcc0aaddac5b3f2787086b4fcf4e9ab",
-    "reason": "overlaps a bet we hold: Will the lowest temperature in Austin be between 30°F and 31°F on December 29? (Yes)"
-  },
-  {
     "id": "0xe38a45d2198b19dd3bd946196ee7d06ff0ad0324ab4fdbd7371197f0982383b6:1108461460916779952517019000757012128890673949132957807206606196678233948416:BUY",
     "time": 1798543679014,
     "status": "SKIPPED",
@@ -16354,5 +16336,23 @@
     "pnl": null,
     "sourceTx": "0x7efed9feb9e8e28e39bbe18fb7457d8b8bb30f8b9acf1b9ce45c92446672dd38",
     "reason": "settles 2029-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb15927c5a5aaf2b9a9cb25cedc5517edbc66d8d6632754b66ff977f338cb100e:1192313594430190678879781009328122725301465249396466240506643491715199010304:BUY",
+    "time": 1798550756515,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ding Xuexiang be the next Politburo member purged by June 30, 2027?",
+    "slug": "will-ding-xuexiang-be-the-next-politburo-member-purged-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199010304",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb15927c5a5aaf2b9a9cb25cedc5517edbc66d8d6632754b66ff977f338cb100e",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
