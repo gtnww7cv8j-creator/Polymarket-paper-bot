@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 130.22,
-  "realizedPnl": 64.5872,
+  "cash": 142.79,
+  "realizedPnl": 63.6032,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5275,42 +5275,6 @@
       "usLong": false,
       "fees": 0.01
     },
-    "867286494023019268286394794585114023165911875020353011195203271297574371328": {
-      "asset": "867286494023019268286394794585114023165911875020353011195203271297574371328",
-      "conditionId": "0x01eadde3fafa637781e48ef5d51ce07a6a000000000000000000000000000000",
-      "title": "Warriors vs. Suns",
-      "slug": "nba-gsw-phx-2026-12-28",
-      "outcome": "Warriors",
-      "shares": 14.14,
-      "cost": 3.4577,
-      "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
-      "openedAt": 1798502192118,
-      "lastPrice": 0.006,
-      "game": "nba-gsw-phx-2026-12-28",
-      "crypto": false,
-      "question": "nba-gsw-phx-2026-12-28:moneyline",
-      "usSlug": "aec-nba-gs-pho-2026-12-28-v2",
-      "usLong": true,
-      "fees": 0.05
-    },
-    "694545761591953157949540145992896273014412040537329347087089612966997262337": {
-      "asset": "694545761591953157949540145992896273014412040537329347087089612966997262337",
-      "conditionId": "0x018919561bba0aaa9fd837faf7f6bc25ec000000000000000000000000000000",
-      "title": "Giants vs. Lions",
-      "slug": "nfl-nyg-det-2026-12-29",
-      "outcome": "Lions",
-      "shares": 12.57,
-      "cost": 10.0963,
-      "copiedFrom": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
-      "openedAt": 1798508583367,
-      "lastPrice": 0.999,
-      "game": "nfl-nyg-det-2026-12-29",
-      "crypto": false,
-      "question": "nfl-nyg-det-2026-12-29:moneyline",
-      "usSlug": "aec-nfl-nyg-det-2026-12-28-v2",
-      "usLong": false,
-      "fees": 0.04
-    },
     "847972256812893173326171040694221397649072023871249395133373903312185720833": {
       "asset": "847972256812893173326171040694221397649072023871249395133373903312185720833",
       "conditionId": "0x01dfef6f1b1776951eda98e3b302c4d266000000000000000000000000000000",
@@ -5330,6 +5294,6 @@
       "fees": 0.35
     }
   },
-  "updatedAt": 1798519193930,
+  "updatedAt": 1798519253434,
   "startedAt": 1798025360029
 }

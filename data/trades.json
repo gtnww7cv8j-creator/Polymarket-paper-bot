@@ -16230,5 +16230,39 @@
     "usd": 72.6,
     "pnl": 35.92,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:867286494023019268286394794585114023165911875020353011195203271297574371328",
+    "time": 1798519240332,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "",
+    "title": "Warriors vs. Suns",
+    "slug": "nba-gsw-phx-2026-12-28",
+    "outcome": "Warriors",
+    "asset": "867286494023019268286394794585114023165911875020353011195203271297574371328",
+    "price": 0,
+    "shares": 14.14,
+    "usd": 0,
+    "pnl": -3.4577,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:694545761591953157949540145992896273014412040537329347087089612966997262337",
+    "time": 1798519241034,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Giants vs. Lions",
+    "slug": "nfl-nyg-det-2026-12-29",
+    "outcome": "Lions",
+    "asset": "694545761591953157949540145992896273014412040537329347087089612966997262337",
+    "price": 1,
+    "shares": 12.57,
+    "usd": 12.57,
+    "pnl": 2.4737,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
