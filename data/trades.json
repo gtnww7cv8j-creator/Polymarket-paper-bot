@@ -10515,24 +10515,6 @@
     "reason": "trader paid 0.56 · trader bet $5265 vs usual $87 (60.4x) · trimmed to $10.22 by the $34.58 bet limit · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.4 contracts avg 0.55 · fee $0.09"
   },
   {
-    "id": "0x3e5c13e3ce279fcd5d1ae24660db19b75e3f95293492ac3782b7a1b976d31744:976379240090499204403009092651638879053665486764555020574692315508124946176:BUY",
-    "time": 1798508508341,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will David Bitan replace Gadi Eisenkot as Israeli Minister of Religious Services by March 31, 2027?",
-    "slug": "will-david-bitan-replace-gadi-eisenkot-as-israeli-minister-of-religious-services-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "976379240090499204403009092651638879053665486764555020574692315508124946176",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3e5c13e3ce279fcd5d1ae24660db19b75e3f95293492ac3782b7a1b976d31744",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xc31867ec62d6cee3bcb8e57207bbd4ab58e78eafee9394c49d906b5fd9e489f4:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
     "time": 1798508582171,
     "status": "SKIPPED",
@@ -16139,5 +16121,23 @@
     "pnl": null,
     "sourceTx": "0xeb892714a43f3f7ab815a678d4a0045b40a726ec9d603cb29a71a811f5e437ed",
     "reason": "we already hold the other side (Lions)"
+  },
+  {
+    "id": "0x06652ef70080233465c4b4ee841c9f01cbb3a259fe6d538e0806110041770a24:47153420974767136243491895650693013798791234482060794545849748912833396684499:BUY",
+    "time": 1798514568461,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "AI labs announce 2 Millennium solutions in 2026?",
+    "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+    "outcome": "Yes",
+    "asset": "47153420974767136243491895650693013798791234482060794545849748912833396684499",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x06652ef70080233465c4b4ee841c9f01cbb3a259fe6d538e0806110041770a24",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
