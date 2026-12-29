@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 23:39:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 23:40:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $188.68 | **$23.68** | $85.82 | $27.53 | $17.34 | 11 | 82 / 66 / 19 |
+| $188.19 | **$23.19** | $66.99 | $27.53 | $17.51 | 12 | 82 / 66 / 19 |
 
 ## Open bets
 
@@ -13,8 +13,9 @@ _Updated Tue, 29 Dec 2026 23:39:06 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-8.5) | Kings | $19.19 | $18.32 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.39 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $17.42 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pacers (-10.5) | Clippers | $18.83 | $18.66 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.96 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.30 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.83 | 0xaa6c296a |
@@ -26,6 +27,7 @@ _Updated Tue, 29 Dec 2026 23:39:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 23:39 | BUY | Spread: Pacers (-10.5) | Clippers | $18.83 |  | trader paid 0.55 · trader bet $7569 vs usual $80 (94.5x) · Polymarket US asc-nba-lac-ind-2026-12-29-pos-10pt5 · 33.33 contracts avg 0.56 · fee $0.17 |
 | 12-29 22:52 | SETTLED | East Carolina vs. South Carolina | South Carolina | $19.05 | $2.81 | market resolved: won (Polymarket US) |
 | 12-29 22:49 | SETTLED | Spread: South Carolina (-14.5) | South Carolina | $0.00 | -$16.23 | market resolved: lost (Polymarket US) |
 | 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
@@ -65,4 +67,3 @@ _Updated Tue, 29 Dec 2026 23:39:06 GMT · paper money only · Polymarket US pric
 | 12-29 04:40 | SETTLED | Warriors vs. Suns | Warriors | $0.00 | -$3.46 | market resolved: lost (Polymarket US) |
 | 12-29 04:39 | SETTLED | Giants vs. Lions: O/U 50.5 | Under | $72.60 | $35.92 | market resolved: won (Polymarket US) |
 | 12-29 04:27 | SETTLED | Spread: Lions (-6.5) | Lions | $15.63 | $6.98 | market resolved: won (Polymarket US) |
-| 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.23 |  | trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00 |
