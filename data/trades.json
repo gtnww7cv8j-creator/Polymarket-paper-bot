@@ -11195,24 +11195,6 @@
     "reason": "trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00"
   },
   {
-    "id": "0x04847769af9255f70a67b4c832b0152df4629adf2911cd550fdfb907eefbaa46:98510419442387454895805766707264980500719881328500989992133076060209252362108:BUY",
-    "time": 1798571390534,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-    "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-    "outcome": "No",
-    "asset": "98510419442387454895805766707264980500719881328500989992133076060209252362108",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x04847769af9255f70a67b4c832b0152df4629adf2911cd550fdfb907eefbaa46",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x27bb876f18463cac5cd8c6d66e361cf60e4e6103e8c7fef4a289e4ab8e2948f7:109592678904810057002493483716660995296395997473352977641574408716547799045975:BUY",
     "time": 1798571390540,
     "status": "SKIPPED",
@@ -16665,5 +16647,23 @@
     "pnl": null,
     "sourceTx": "0x7e7771f2ee13bcf8c8f7ca1c6150e13e7e65a088ee1f2c2e756cf3e70c774f54",
     "reason": "asking price 0.99 outside 0.02-0.98 (trader paid 0.86)"
+  },
+  {
+    "id": "0x92d5b364be841acc3a55c8f2eac27399c93d9394e10f524a553a838d0fe2ffbe:1349080878810521139975135005041896029711016994495295058900483164843305598976:BUY",
+    "time": 1798575787557,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Julianne Moore win Best Actress at the 2027 BAFTA Awards?",
+    "slug": "will-julianne-moore-win-best-actress-at-the-2027-bafta-awards",
+    "outcome": "Yes",
+    "asset": "1349080878810521139975135005041896029711016994495295058900483164843305598976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92d5b364be841acc3a55c8f2eac27399c93d9394e10f524a553a838d0fe2ffbe",
+    "reason": "settles 2027-02-22, more than 2 days out"
   }
 ]
