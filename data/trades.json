@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0x59e4622c52e39d20c401b29f3115605bd66cc86a8e0227f9eab0fd5086f33ac6:958847890323553561166757198505457981283191954686204274177450435650808448769:BUY",
-    "time": 1798554385301,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in London be 12°C on December 30?",
-    "slug": "highest-temperature-in-london-on-december-30-2026-12c",
-    "outcome": "No",
-    "asset": "958847890323553561166757198505457981283191954686204274177450435650808448769",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x59e4622c52e39d20c401b29f3115605bd66cc86a8e0227f9eab0fd5086f33ac6",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x3f1d51617d4422676f62ce5104bb8bd06d3536c56db48995001703f6961786a1:958847890323553561166757198505457981283191954686204274177450435650808448513:BUY",
     "time": 1798554385319,
     "status": "SKIPPED",
@@ -16411,5 +16393,23 @@
     "pnl": null,
     "sourceTx": "0xc8b2ee4ac5bb183e0b89ce59930c999ca2ec6ad17defa2c7f802c385be91c554",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x697c58dfe9dafd9996e6f3995f2467aa94fdb3ea0b68ef0f22d38af6059020ff:64347331751948650892055452974723137417595315656612023941543186050978341140121:BUY",
+    "time": 1798559739959,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 2-year Treasury yield hit 4.90% before 2027?",
+    "slug": "will-the-2-year-treasury-yield-hit-4pt90-before-2027",
+    "outcome": "Yes",
+    "asset": "64347331751948650892055452974723137417595315656612023941543186050978341140121",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x697c58dfe9dafd9996e6f3995f2467aa94fdb3ea0b68ef0f22d38af6059020ff",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
