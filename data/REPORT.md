@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 16:45:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 16:46:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.26 | **-$9.74** | $126.74 | -$9.85 | $15.64 | 6 | 77 / 63 / 18 |
+| $155.13 | **-$9.87** | $111.21 | -$9.85 | $15.77 | 7 | 77 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $17.06 | BreakTheBank |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.40 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.62 | xtxpleasecallme |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.90 | ax2026 |
@@ -21,6 +22,7 @@ _Updated Tue, 29 Dec 2026 16:45:38 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 16:46 | BUY | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 |  | trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13 |
 | 12-29 16:35 | BUY | Spread: Spurs (-3.5) | Grizzlies | $0.94 |  | trader paid 0.5099999776 · trader bet $5 vs usual $27 (0.2x) · Polymarket US asc-nba-sa-mem-2026-12-29-neg-3pt5 · 1.82 contracts avg 0.51 · fee $0.01 |
 | 12-29 16:05 | SETTLED | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $13.08 | $2.52 | market resolved: won (Polymarket US) |
 | 12-29 16:04 | SETTLED | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $0.00 | -$17.21 | market resolved: lost (Polymarket US) |
@@ -60,4 +62,3 @@ _Updated Tue, 29 Dec 2026 16:45:38 GMT · paper money only · Polymarket US pric
 | 12-29 00:46 | BUY | Giants vs. Lions | Giants | $0.27 |  | trader paid 0.2600000012 · trader bet $35 vs usual $7 (4.7x) · trimmed to $0.27 by the $37.21 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 1.01 contracts avg 0.265 · fee $0.00 |
 | 12-29 00:38 | BUY | Spread: Lions (-6.5) | Lions | $0.01 |  | trader paid 0.54 · trader bet $6 vs usual $5525 (0.0x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 0.01 contracts avg 0.545 · fee $0.00 |
 | 12-29 00:36 | BUY | Spread: Lions (-6.5) | Lions | $10.27 |  | trader paid 0.54 · trader bet $6471 vs usual $3152 (2.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.66 contracts avg 0.545 · fee $0.10 |
-| 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $3.44 |  | trader paid 0.4900000224 · trader bet $10 vs usual $5 (1.9x) · trimmed to $3.44 by the $36.68 bet limit · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 6.8 contracts avg 0.5 · fee $0.04 |
