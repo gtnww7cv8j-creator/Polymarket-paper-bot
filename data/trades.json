@@ -10591,24 +10591,6 @@
     "reason": "sold 25% (mirrors trader) · Polymarket US 15.62 contracts avg 0.755 (book ran out, partial) · fee $0.06"
   },
   {
-    "id": "0xe2529175f1b4de333190b916984cf17424b76a0a3b437d953add26a2c595bfc4:54122496793874652998752863034744089289745608874628593113143591792548623709441:BUY",
-    "time": 1798513466719,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Tencent be the best AI lab on January 15, 2027?",
-    "slug": "will-tencent-be-the-best-ai-lab-on-january-15-2027",
-    "outcome": "No",
-    "asset": "54122496793874652998752863034744089289745608874628593113143591792548623709441",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe2529175f1b4de333190b916984cf17424b76a0a3b437d953add26a2c595bfc4",
-    "reason": "settles 2027-01-16, more than 2 days out"
-  },
-  {
     "id": "0x6837b2bfb32e99d85e3ce114c0c827bd9037434b4eb97255958d9b013f0530c1:54122496793874652998752863034744089289745608874628593113143591792548623709441:BUY",
     "time": 1798513466727,
     "status": "SKIPPED",
@@ -16196,5 +16178,23 @@
     "pnl": null,
     "sourceTx": "0xcd2b5d788680146ad3d9b6ff82171d8f09fa73c0593027afc8ccace9d320cc96",
     "reason": "too small: would be $0.00, minimum is $0.01"
+  },
+  {
+    "id": "0x879cd965c678d3ca8b19e213d7ac34105c35898f74efec5f85fb594e73ca4c2e:63710907736771040672995609227705200810047110214941113021684395598160036852025:BUY",
+    "time": 1798518391604,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Ornn H200 Index be less than $4.50 on December 31, 2026?",
+    "slug": "will-the-ornn-h200-index-be-less-than-4pt50-on-december-31-2026",
+    "outcome": "Yes",
+    "asset": "63710907736771040672995609227705200810047110214941113021684395598160036852025",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x879cd965c678d3ca8b19e213d7ac34105c35898f74efec5f85fb594e73ca4c2e",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
