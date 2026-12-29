@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 66.771,
-  "realizedPnl": 56.475,
+  "realizedPnl": 40.9486,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5250,7 +5250,7 @@
       "cost": 0.3995,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555576625,
-      "lastPrice": 0.42,
+      "lastPrice": 0.43,
       "game": "cbb-drake-indst-2026-12-29",
       "crypto": false,
       "question": "cbb-drake-indst-2026-12-29:totals",
@@ -5276,24 +5276,6 @@
       "usLong": false,
       "fees": 0.01
     },
-    "1227926172852894338120792445718144657819956027063781591504502559086051590656": {
-      "asset": "1227926172852894338120792445718144657819956027063781591504502559086051590656",
-      "conditionId": "0x02b6fb49211dc0420fc2c66dcaf9ed3759000300000000000000000000000200",
-      "title": "Will Manchester City FC win on 2026-12-29?",
-      "slug": "epl-eve-mac-2026-12-29-mac",
-      "outcome": "Yes",
-      "shares": 25.24,
-      "cost": 15.5264,
-      "copiedFrom": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-      "openedAt": 1798562787168,
-      "lastPrice": 0.0196,
-      "game": "epl-eve-mac-2026-12-29",
-      "crypto": false,
-      "question": "epl-eve-mac-2026-12-29:moneyline",
-      "usSlug": "atc-epl-eve-mnc-2026-12-29-mnc",
-      "usLong": true,
-      "fees": 0.13
-    },
     "697774065984251708514290210457366163685641149579344443888434997211776942080": {
       "asset": "697774065984251708514290210457366163685641149579344443888434997211776942080",
       "conditionId": "0x018aed1692c9a8ad694d50d1c48c939411000000000000000000000000000000",
@@ -5304,7 +5286,7 @@
       "cost": 16.2278,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1798569444357,
-      "lastPrice": 0.175,
+      "lastPrice": 0.22,
       "game": "cfb-ecar-sc-2026-12-29",
       "crypto": false,
       "question": "cfb-ecar-sc-2026-12-29:spreads",
@@ -5322,7 +5304,7 @@
       "cost": 16.2425,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1798570486996,
-      "lastPrice": 0.8879,
+      "lastPrice": 0.9284,
       "game": "cfb-ecar-sc-2026-12-29",
       "crypto": false,
       "question": "cfb-ecar-sc-2026-12-29:moneyline",
@@ -5457,7 +5439,7 @@
       "fees": 0.18
     }
   },
-  "updatedAt": 1798582514990,
+  "updatedAt": 1798582585760,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
