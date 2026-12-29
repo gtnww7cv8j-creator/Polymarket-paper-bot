@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 04:38:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 04:39:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.88 | **$40.88** | $57.62 | $28.67 | $15.20 | 8 | 73 / 59 / 17 |
+| $205.69 | **$40.69** | $57.62 | $28.67 | $15.20 | 8 | 73 / 59 / 17 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Tue, 29 Dec 2026 04:38:34 GMT · paper money only · Polymarket US pric
 | Timberwolves vs. Nuggets | Nuggets | $56.44 | $33.87 | BreakTheBank |
 | Giants vs. Lions: O/U 50.5 | Under | $36.68 | $72.23 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
-| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
+| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
 | Giants vs. Lions | Lions | $10.10 | $12.56 | surfandturf |
 | Warriors vs. Suns | Warriors | $3.46 | $0.08 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
