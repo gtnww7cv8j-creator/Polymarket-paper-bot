@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x2cd2d8be4704e37298774e418fdf238b98cde2d7580d91ada7a2b32a086b6c2b:1059479438603677077894230125683543887045583014377858360844577619011824523776:BUY",
-    "time": 1798524249962,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Grok model (4.8+) be released on December 29, 2026?",
-    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
-    "outcome": "Yes",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824523776",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2cd2d8be4704e37298774e418fdf238b98cde2d7580d91ada7a2b32a086b6c2b",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x8359f6b628df98d85094a5cde60dacd811af7f33a98399b62f87980048253afb:945869005468473433704461659131291203673250158249878638707148967970928068353:BUY",
     "time": 1798524250230,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0xbc7f95694a54a949020524446a41a5e639767e9d94ff0c2a2818e4d9e6942638",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x76cd338153b5739f9a85ae0be50de863ceffaf4fe4a505c393716e46056d1f35:66262025415717696082090189684784023810289122640950726271849188672937760316683:BUY",
+    "time": 1798529901920,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Islam Makhachev fight Sean Brady next?",
+    "slug": "will-islam-makhachev-fight-sean-brady-next",
+    "outcome": "No",
+    "asset": "66262025415717696082090189684784023810289122640950726271849188672937760316683",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x76cd338153b5739f9a85ae0be50de863ceffaf4fe4a505c393716e46056d1f35",
+    "reason": "settles 2027-08-17, more than 2 days out"
   }
 ]
