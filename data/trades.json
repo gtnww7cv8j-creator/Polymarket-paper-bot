@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbb3d348cb2b809db491f1c1b24f614b5156ffb2ba9f4eb1ce084985d8d439a86:1148642212586088525019327060525636485164676709061658669764907389061829756673:BUY",
-    "time": 1798524368197,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Austin be between 72°F and 73°F on December 30?",
-    "slug": "highest-temperature-in-austin-on-december-30-2026-72f-73f",
-    "outcome": "No",
-    "asset": "1148642212586088525019327060525636485164676709061658669764907389061829756673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbb3d348cb2b809db491f1c1b24f614b5156ffb2ba9f4eb1ce084985d8d439a86",
-    "reason": "price 0.993 outside 0.02-0.98"
-  },
-  {
     "id": "0xce523f9371729e5a1a20bd3751a4303372519eb89856111ef6daed53a7d20c82:1148642212586088525019327060525636485164676709061658669764907389061829755137:BUY",
     "time": 1798524368211,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0xb2d6616ec66ccc4f38f8b8b4eb6e124706eb6f154bf1ccfb131ba484b8761606",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0xc878b3cebe94532cce25b630cf4f3181482e8a0d2e14470be6142819d9a12bbf:1229819338418123301304505907615740267940915745237760683395253862222933262848:BUY",
+    "time": 1798530542098,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Austin be between 28°F and 29°F on December 29?",
+    "slug": "lowest-temperature-in-austin-on-december-29-2026-28f-29f",
+    "outcome": "Yes",
+    "asset": "1229819338418123301304505907615740267940915745237760683395253862222933262848",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc878b3cebe94532cce25b630cf4f3181482e8a0d2e14470be6142819d9a12bbf",
+    "reason": "slippage: average fill 0.3425 vs trader's 0.24 (42.7% higher, max 3%)"
   }
 ]
