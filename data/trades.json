@@ -10994,24 +10994,6 @@
     "reason": "trader paid 0.4599999034 · trader bet $2 vs usual $26 (0.1x) · Polymarket US tsc-cbb-drake-indst-2026-12-29-139pt5 · 0.85 contracts avg 0.47 · fee $0.00"
   },
   {
-    "id": "0x66d85351f0d47d5660b1129301db595c76e15e48a13e8a7d483361dc69373ca3:92410633131463892727424186024240032921884015488093882839140826888166519280236:BUY",
-    "time": 1798556032305,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by January 15, 2027?",
-    "slug": "next-grok-model-4pt8-released-by-january-15-2027",
-    "outcome": "No",
-    "asset": "92410633131463892727424186024240032921884015488093882839140826888166519280236",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x66d85351f0d47d5660b1129301db595c76e15e48a13e8a7d483361dc69373ca3",
-    "reason": "settles 2027-01-16, more than 2 days out"
-  },
-  {
     "id": "0x9da360484ffeb13e5baa453ad8d189be9b3fbacfdabf61dd0c75ee375b2d53d9:92410633131463892727424186024240032921884015488093882839140826888166519280236:BUY",
     "time": 1798556032314,
     "status": "SKIPPED",
@@ -16462,5 +16444,23 @@
     "pnl": null,
     "sourceTx": "0x8528db9b10efd7df27fdc2250e29d4bd0012653582fd97a0cdb5ac9e25539e44",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xe91cb59a06c48e5054f09b771c1bbd133f165033b2973fce3ed29d053e31aa00:2891373351942940119901206638543533541294744161169254545151825363632284907046:BUY",
+    "time": 1798561153828,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Houthis capture Taiz city by March 31, 2027?",
+    "slug": "houthis-capture-taiz-city-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "2891373351942940119901206638543533541294744161169254545151825363632284907046",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe91cb59a06c48e5054f09b771c1bbd133f165033b2973fce3ed29d053e31aa00",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
