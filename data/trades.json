@@ -10798,24 +10798,6 @@
     "reason": "trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00"
   },
   {
-    "id": "0xc8f8bef68d439213f9b3ce0cabda7eb8cfc2955a109de626d83ea2a7ae84e335:1019376444081986474067135827579394470209938533584109062423700270917464622593:BUY",
-    "time": 1798517910060,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?",
-    "slug": "highest-temperature-in-los-angeles-on-december-30-2026-64f-65f",
-    "outcome": "No",
-    "asset": "1019376444081986474067135827579394470209938533584109062423700270917464622593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc8f8bef68d439213f9b3ce0cabda7eb8cfc2955a109de626d83ea2a7ae84e335",
-    "reason": "slippage: average fill 0.9 vs trader's 0.65 (38.5% higher, max 3%)"
-  },
-  {
     "id": "0xdeb3a79e7f49816a18fb15f51df80c7cb2f6cd024211580002467e91fa0642e4:1219782983359159115137540567230977376015827543415517283914355743797165426177:BUY",
     "time": 1798517910833,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "pnl": null,
     "sourceTx": "0xfd3d4297b4cc4a9b9a0879737cb4bd82f747445351911d67754c82d260595f37",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xe61e91d13e5be9565be3bd46b01d9e3e976bf2f370bcfc830b91ee52061a7718:1117395462351374764829076785681703810150152592073824485846515935032417191937:BUY",
+    "time": 1798523490348,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Beijing be 7°C on December 29?",
+    "slug": "highest-temperature-in-beijing-on-december-29-2026-7c",
+    "outcome": "No",
+    "asset": "1117395462351374764829076785681703810150152592073824485846515935032417191937",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe61e91d13e5be9565be3bd46b01d9e3e976bf2f370bcfc830b91ee52061a7718",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
