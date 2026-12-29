@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 18:55:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 18:56:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.42 | **-$2.58** | $86.93 | -$1.66 | $16.08 | 9 | 78 / 63 / 18 |
+| $162.26 | **-$2.74** | $86.93 | -$1.66 | $16.08 | 9 | 78 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.43 | BreakTheBank |
+| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.27 | BreakTheBank |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $16.05 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $16.21 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.40 | juice-fruit |
