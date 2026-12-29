@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0xea5658ada5e214f6e82c0e4a618a2f4a78d28a3e35f0ecb199a7ab3dad294d79:894977450725863594428672151532715265744379862528189301341815864477406461953:BUY",
-    "time": 1798537798409,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Canva's valuation hit (LOW) $20B by December 31, 2027?",
-    "slug": "will-canvas-valuation-hit-low-20b-by-december-31-2027",
-    "outcome": "No",
-    "asset": "894977450725863594428672151532715265744379862528189301341815864477406461953",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xea5658ada5e214f6e82c0e4a618a2f4a78d28a3e35f0ecb199a7ab3dad294d79",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8fc3253f03618a6f90e460072fa73b7be31b1758f3cd1df157e7c1ec448af5cf:622247889609723527710197193162944780492626389043795072791411031436733448193:BUY",
     "time": 1798537844227,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xb738e4fcd4ba42543c5052766909066431e9296b6bc440a46865618d20751b3a",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x93dfe9e449c26da1310efec225ca34601306e3c3215e6c7808489a3fdc6db049:1654790980958649639355325715898585446452233210658475436848746516640119652353:BUY",
+    "time": 1798545268879,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Spread: Plymouth Argyle FC (-1.5) AND Plymouth Argyle FC vs. Milton Keynes Dons FC: O/U 2.5",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1654790980958649639355325715898585446452233210658475436848746516640119652353",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x93dfe9e449c26da1310efec225ca34601306e3c3215e6c7808489a3fdc6db049",
+    "reason": "no settle date"
   }
 ]
