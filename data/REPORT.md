@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 00:08:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 00:09:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.37 | **-$17.63** | $77.87 | -$17.14 | $13.11 | 7 | 71 / 59 / 16 |
+| $146.81 | **-$18.19** | $77.87 | -$17.14 | $13.11 | 7 | 71 / 59 / 16 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Giants vs. Lions | Giants | $36.90 | $36.35 | surfandturf |
+| Giants vs. Lions | Giants | $36.90 | $35.79 | surfandturf |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Warriors vs. Suns | Warriors | $3.46 | $3.34 | skk1ch |
