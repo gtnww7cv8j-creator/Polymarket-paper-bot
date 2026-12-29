@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:26:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:27:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.03 | **$24.03** | $127.01 | $43.32 | $16.44 | 10 | 80 / 64 / 18 |
+| $187.56 | **$22.56** | $127.01 | $43.32 | $16.44 | 10 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -12,8 +12,8 @@ _Updated Tue, 29 Dec 2026 21:26:01 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $22.04 | xtxpleasecallme |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $12.10 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $3.61 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $12.12 | juice-fruit |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $2.78 | Sassy-Bucket |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $11.48 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.05 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
