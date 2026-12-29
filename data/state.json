@@ -5303,7 +5303,7 @@
       "cost": 3.4577,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798502192118,
-      "lastPrice": 0.036,
+      "lastPrice": 0.035,
       "game": "nba-gsw-phx-2026-12-28",
       "crypto": false,
       "question": "nba-gsw-phx-2026-12-28:moneyline",
@@ -5366,6 +5366,6 @@
       "fees": 0.35
     }
   },
-  "updatedAt": 1798515215000,
+  "updatedAt": 1798515256711,
   "startedAt": 1798025360029
 }
