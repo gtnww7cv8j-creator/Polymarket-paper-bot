@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf419a1134ab92c0efba8abd44669128778be2ccc7e5f20cde9667a968961674b:1219782983359159115137540567230977376015827543415517283914355743797165426689:BUY",
-    "time": 1798520820364,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Seoul (Incheon) be 5°C on December 29?",
-    "slug": "highest-temperature-in-seoul-on-december-29-2026-5c",
-    "outcome": "No",
-    "asset": "1219782983359159115137540567230977376015827543415517283914355743797165426689",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf419a1134ab92c0efba8abd44669128778be2ccc7e5f20cde9667a968961674b",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x17fbb9aaaa016a2a27f659d3548d9f6850dd799f2be216490c1a7a5ed2ecb1a5:1219782983359159115137540567230977376015827543415517283914355743797165426945:BUY",
     "time": 1798520820379,
     "status": "SKIPPED",
@@ -16280,6 +16262,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x0c3d02e35111a43241b7cf5cba9bec1cefa6d86b6389a3e219b4115c9a8e9f00",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xe9b64f61acfb78ad60763607d1b240bc0467951895c12e5aee2bfd796c2f5a67:505445548730913681731839889069962898168482612878251200757394163882862313472:BUY",
+    "time": 1798526376856,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy - Map 2 Winner",
+    "slug": "cs2-mornin-wxm-2026-12-29-game2",
+    "outcome": "Morningstar",
+    "asset": "505445548730913681731839889069962898168482612878251200757394163882862313472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe9b64f61acfb78ad60763607d1b240bc0467951895c12e5aee2bfd796c2f5a67",
     "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
