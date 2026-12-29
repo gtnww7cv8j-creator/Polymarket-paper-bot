@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:48:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:49:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.26 | **$24.26** | $66.77 | $40.95 | $17.34 | 13 | 81 / 65 / 19 |
+| $188.92 | **$23.92** | $66.77 | $24.72 | $17.34 | 12 | 81 / 66 / 19 |
 
 ## Open bets
 
@@ -16,10 +16,9 @@ _Updated Tue, 29 Dec 2026 22:48:53 GMT · paper money only · Polymarket US pric
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.47 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $18.95 | 0x4bff30af |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $0.32 | 0x4bff30af |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.05 | e46m3 |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | 0xaa6c296a |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.85 | 0xaa6c296a |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.36 | 0xaa6c296a |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.39 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
@@ -28,6 +27,7 @@ _Updated Tue, 29 Dec 2026 22:48:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 22:49 | SETTLED | Spread: South Carolina (-14.5) | South Carolina | $0.00 | -$16.23 | market resolved: lost (Polymarket US) |
 | 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
 | 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
 | 12-29 22:15 | SETTLED | Will Manchester City FC win on 2026-12-29? | Yes | $0.00 | -$15.53 | market resolved: lost (Polymarket US) |
@@ -67,4 +67,3 @@ _Updated Tue, 29 Dec 2026 22:48:53 GMT · paper money only · Polymarket US pric
 | 12-29 04:27 | SETTLED | Spread: Lions (-6.5) | Lions | $15.63 | $6.98 | market resolved: won (Polymarket US) |
 | 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.23 |  | trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00 |
 | 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.25 |  | trader paid 0.68 · trader bet $6 vs usual $126 (0.1x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.36 contracts avg 0.686 · fee $0.00 |
-| 12-29 03:25 | SELL | Spread: Lions (-6.5) | Lions | $13.72 | $5.08 | sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03 |
