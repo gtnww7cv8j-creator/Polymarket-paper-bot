@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xea678d8883ecbe079f27fecc1cdb05e02d28cb6fedb104c666b59135207afcb8:727337184497536076897646256967654536314802127224893293527429152940000018432:BUY",
-    "time": 1798531371216,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Russia x Ukraine prisoner exchange by December 31, 2026?",
-    "slug": "russia-x-ukraine-prisoner-exchange-by-december-31-2026-20261216",
-    "outcome": "Yes",
-    "asset": "727337184497536076897646256967654536314802127224893293527429152940000018432",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xea678d8883ecbe079f27fecc1cdb05e02d28cb6fedb104c666b59135207afcb8",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xceb89de49299d65d54443a578e71fcc131a8df000a7f56bd7017155e0bc232c7:1260618364671266450239547920185358626839534308589488658663164396666093569537:BUY",
     "time": 1798531371376,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xb63628b6fcc57efe0fd743e56a61e8f2d60aa2e6c6f9209a58c3bb26a9c72a0a",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0xa8f6f99e1217079d9d6779c035a3b83139706b668aaf37ab647e2a0fca0ab695:532131718378774770089502297079143764700423533292347233743069788126643748864:BUY",
+    "time": 1798539075229,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Legends Gaming vs Troll Division - Game 2 Winner",
+    "slug": "dota2-legend1-trolld-2026-12-29-game2",
+    "outcome": "Legends Gaming",
+    "asset": "532131718378774770089502297079143764700423533292347233743069788126643748864",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa8f6f99e1217079d9d6779c035a3b83139706b668aaf37ab647e2a0fca0ab695",
+    "reason": "not offered on Polymarket US: no Game 2 winner market on Polymarket US"
   }
 ]
