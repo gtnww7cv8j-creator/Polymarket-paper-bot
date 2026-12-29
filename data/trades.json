@@ -10798,24 +10798,6 @@
     "reason": "trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00"
   },
   {
-    "id": "0x8cf9155d8f744ec7b96e42850adeca1d54fe366b0a05940942042b88ea31cbf7:24267163544996140442239946221196996886272499087453231954021872658376535782532:BUY",
-    "time": 1798517834022,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Julianne Moore win Best Actress at the 99th Academy Awards?",
-    "slug": "will-julianne-moore-win-best-actress-at-the-99th-academy-awards-20260727174350986",
-    "outcome": "Yes",
-    "asset": "24267163544996140442239946221196996886272499087453231954021872658376535782532",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8cf9155d8f744ec7b96e42850adeca1d54fe366b0a05940942042b88ea31cbf7",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x0309d34ace1d3d4a94dbeb73e9f59587f6e9ae8aa6922d9224b905c197478ae2:51484800521549341825359482157075001011693393576427622110304729397282080555361:BUY",
     "time": 1798517834035,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "pnl": null,
     "sourceTx": "0xf1fad72e76cd7c8d2eaf54aa25d69ea9fa4d1c4fb3bbbd5346cf318b4f5c1b8a",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xd43ea037e4b1b3b58b63db03bacfae82f8a3f5b19aac25d318e263a9647101a7:70274777435946038089786491288844824543175358517208060833343750044259825395277:BUY",
+    "time": 1798523188558,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Paul Giamatti win Best Supporting Actor at the 99th Academy Awards?",
+    "slug": "will-paul-giamatti-win-best-supporting-actor-at-the-99th-academy-awards-20260805190945736",
+    "outcome": "Yes",
+    "asset": "70274777435946038089786491288844824543175358517208060833343750044259825395277",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd43ea037e4b1b3b58b63db03bacfae82f8a3f5b19aac25d318e263a9647101a7",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
