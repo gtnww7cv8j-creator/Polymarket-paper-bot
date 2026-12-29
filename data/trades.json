@@ -11102,24 +11102,6 @@
     "reason": "trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13"
   },
   {
-    "id": "0xe4820b71ada1b9e2de69d15fa0412139ab10e1af8f09c19a1dae142757d0895e:743367728728994042467205104949419280337734301668496809081911785809688657921:BUY",
-    "time": 1798563986511,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will USD/CAD hit 1.36 (Low) before 2028?",
-    "slug": "will-usd-cad-hit-1-36-low-before-2028",
-    "outcome": "No",
-    "asset": "743367728728994042467205104949419280337734301668496809081911785809688657921",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe4820b71ada1b9e2de69d15fa0412139ab10e1af8f09c19a1dae142757d0895e",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb9aecec48aaf8254b3d109f8d2965925b0ff3fb2d21de1793e5dd95b21de12fd:112176004670913079984404842379232659886672512991851012080345684404243223909080:BUY",
     "time": 1798563986531,
     "status": "SKIPPED",
@@ -16555,5 +16537,23 @@
     "pnl": null,
     "sourceTx": "0x6fb28db0b55d394006d8fc3e7db7cf4cf9f8620c5347c27e02e28216f4c3f51e",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0xb16360e15e2311e1ef438374e2c3715e02996ccf910120fe5bd6d2982c47236d:74378446856027650436699959706302964163949587494377298624715731949922831075690:BUY",
+    "time": 1798570001282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump acquire Greenland by December 31, 2027?",
+    "slug": "will-trump-acquire-greenland-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "74378446856027650436699959706302964163949587494377298624715731949922831075690",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb16360e15e2311e1ef438374e2c3715e02996ccf910120fe5bd6d2982c47236d",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
