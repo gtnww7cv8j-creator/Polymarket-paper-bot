@@ -11157,24 +11157,6 @@
     "reason": "trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17"
   },
   {
-    "id": "0x4f9afa162077b3009ee888331ac7eba4d07710222161f7e9204efeb88b1c40e9:1053817307672896483084358581679028766543985426639441835772508178039944774400:BUY",
-    "time": 1798569517169,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Iran be The Economist's Country of the Year for 2027?",
-    "slug": "will-iran-be-the-economists-country-of-the-year-for-2027",
-    "outcome": "Yes",
-    "asset": "1053817307672896483084358581679028766543985426639441835772508178039944774400",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4f9afa162077b3009ee888331ac7eba4d07710222161f7e9204efeb88b1c40e9",
-    "reason": "settles 2028-02-01, more than 2 days out"
-  },
-  {
     "id": "0x1904f2adc56d0c1fe9d514dcdf8fcf35b1a3a13fa264e2b590763d2f2bfc3bb9:755785909203813165835829684756810987471085890227836870736462417637561860096:BUY",
     "time": 1798569517365,
     "status": "SKIPPED",
@@ -16629,5 +16611,23 @@
     "usd": 72.53,
     "pnl": 61.7605,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x871c2bf447a02149e4cb2ba87be5c6af67e390f3beb1e4ea00a83d7e8a906974:114395993402260630182690626140897340360136721235091856512608469548742203217272:BUY",
+    "time": 1798573108084,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Russia capture all of Krasnopodillya by March 31, 2027?",
+    "slug": "will-russia-capture-all-of-krasnopodillya-by-march-31-2027",
+    "outcome": "Yes",
+    "asset": "114395993402260630182690626140897340360136721235091856512608469548742203217272",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x871c2bf447a02149e4cb2ba87be5c6af67e390f3beb1e4ea00a83d7e8a906974",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
