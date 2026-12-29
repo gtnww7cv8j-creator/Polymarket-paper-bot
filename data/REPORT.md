@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 19:48:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 19:49:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $214.41 | **$49.41** | $145.37 | $60.10 | $16.27 | 11 | 79 / 63 / 18 |
+| $214.41 | **$49.41** | $145.37 | $60.10 | $16.27 | 11 | 80 / 63 / 18 |
 
 ## Open bets
 
@@ -26,6 +26,7 @@ _Updated Tue, 29 Dec 2026 19:48:33 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 19:49 | SETTLED | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.65 | $0.44 | market resolved: won (Polymarket US) |
 | 12-29 19:42 | BUY | Spread: Kentucky (-3.5) | Kentucky | $0.34 |  | trader paid 0.5 · trader bet $2 vs usual $30 (0.1x) · Polymarket US asc-cfb-pennst-uk-2026-12-30-pos-3pt5 · 0.68 contracts avg 0.495 · fee $0.00 |
 | 12-29 19:37 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $72.53 | $61.76 | market resolved: won (Polymarket US) |
 | 12-29 19:14 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 |  | trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19 |
@@ -65,4 +66,3 @@ _Updated Tue, 29 Dec 2026 19:48:33 GMT · paper money only · Polymarket US pric
 | 12-29 03:01 | SELL | Spread: Lions (-6.5) | Lions | $11.73 | $3.09 | sold 25% (mirrors trader) · Polymarket US 15.62 contracts avg 0.755 (book ran out, partial) · fee $0.06 |
 | 12-29 01:54 | BUY | Giants vs. Lions | Lions | $0.56 |  | trader paid 0.8 · trader bet $19 vs usual $166 (0.1x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.7 contracts avg 0.806 · fee $0.00 |
 | 12-29 01:54 | BUY | Giants vs. Lions | Lions | $2.85 |  | trader paid 0.8 · trader bet $94 vs usual $166 (0.6x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 3.52 contracts avg 0.806 · fee $0.01 |
-| 12-29 01:43 | BUY | Giants vs. Lions | Lions | $6.68 |  | trader paid 0.79 · trader bet $185 vs usual $138 (1.3x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 8.35 contracts avg 0.797 · fee $0.03 |
