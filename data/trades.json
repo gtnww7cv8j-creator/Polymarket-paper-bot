@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0xead0aeb14129447b421fb67ce198ecab59cdbe46406c0ecd63dbb79a9765b156:97245799977894357598837147532833620529723311424040955615366725927895481626724:BUY",
-    "time": 1798559785515,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by December 31, 2026?",
-    "slug": "next-grok-model-4pt8-released-by-december-31-2026",
-    "outcome": "No",
-    "asset": "97245799977894357598837147532833620529723311424040955615366725927895481626724",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xead0aeb14129447b421fb67ce198ecab59cdbe46406c0ecd63dbb79a9765b156",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xeb59dd28349a85e08b6d2f48564d853315bcecccd767276255f8b90529cd7255:19558612054840538285651347054316254221389819865778465247497649799514756644025:BUY",
     "time": 1798559921897,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0x0f0cf2dfe468cf82aef8a3267711756ae48dc4c6de9282e9bdbe7b61425d3259",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xcd9e946837a480016ab6413053dc7aa03487b946b1f07c5a58522bcd89ae5888:824634547279249233945372973953266052369591828745593744774272085451507499008:BUY",
+    "time": 1798566435000,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "traderName": "ax2026",
+    "title": "Trail Blazers Team Total: O/U 115.5",
+    "slug": "nba-bkn-por-2026-12-29-team-total-por-115pt5",
+    "outcome": "Over",
+    "asset": "824634547279249233945372973953266052369591828745593744774272085451507499008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcd9e946837a480016ab6413053dc7aa03487b946b1f07c5a58522bcd89ae5888",
+    "reason": "not offered on Polymarket US: this kind of bet isn't matched to Polymarket US"
   }
 ]
