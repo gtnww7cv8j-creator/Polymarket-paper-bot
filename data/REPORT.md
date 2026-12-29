@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:02:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:03:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.11 | **$24.11** | $32.61 | $43.32 | $17.34 | 15 | 80 / 64 / 18 |
+| $187.79 | **$22.79** | $32.61 | $43.32 | $17.34 | 15 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Tue, 29 Dec 2026 22:02:18 GMT · paper money only · Polymarket US pric
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.14 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $12.10 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $2.86 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $4.04 | juice-fruit |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $2.73 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.10 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
