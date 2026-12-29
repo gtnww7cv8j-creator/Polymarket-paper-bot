@@ -11379,24 +11379,6 @@
     "reason": "trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18"
   },
   {
-    "id": "0xf959292dbfb290183612cfeb0b58c113c9dc06fb9ea64c7b76b90fd7218c1f4f:862081451599925921725152077344167430754409267887181723080542068657897865217:BUY",
-    "time": 1798581596323,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
-    "title": "Spread: Heat (-2.5)",
-    "slug": "nba-mia-dal-2026-12-29-spread-away-2pt5",
-    "outcome": "Mavericks",
-    "asset": "862081451599925921725152077344167430754409267887181723080542068657897865217",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf959292dbfb290183612cfeb0b58c113c9dc06fb9ea64c7b76b90fd7218c1f4f",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0xb524ca16bb452b640287e7c9756386f2ee384c6f41648b13b9a83146ccf3ab84:3761511843437308470372119325637666163844351530419933875347337025379651397521:BUY",
     "time": 1798581696763,
     "status": "SKIPPED",
@@ -16900,5 +16882,23 @@
     "pnl": null,
     "sourceTx": "0xf512076f87e00cd366da508449452ee18074842cd57448b975a682f9c278d461",
     "reason": "settles 2027-01-16, more than 2 days out"
+  },
+  {
+    "id": "0x8577906ed2a7387c0d4096de06f98826c512782de8f28c9ce453d90c1d1ff7af:952332486099517173587410716137323836876980618625483570024645229736915633665:BUY",
+    "time": 1798587068681,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Paris be 10°C on December 30?",
+    "slug": "highest-temperature-in-paris-on-december-30-2026-10c",
+    "outcome": "No",
+    "asset": "952332486099517173587410716137323836876980618625483570024645229736915633665",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8577906ed2a7387c0d4096de06f98826c512782de8f28c9ce453d90c1d1ff7af",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
