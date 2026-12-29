@@ -10515,24 +10515,6 @@
     "reason": "trader paid 0.56 · trader bet $5265 vs usual $87 (60.4x) · trimmed to $10.22 by the $34.58 bet limit · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.4 contracts avg 0.55 · fee $0.09"
   },
   {
-    "id": "0xc31867ec62d6cee3bcb8e57207bbd4ab58e78eafee9394c49d906b5fd9e489f4:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
-    "time": 1798508582171,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
-    "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
-    "outcome": "Yes",
-    "asset": "19052863478273362554032686182701950911385254246318349339823352177943397548986",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc31867ec62d6cee3bcb8e57207bbd4ab58e78eafee9394c49d906b5fd9e489f4",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0xea27a293efc2b2c91400aaf6497e01380b49455f97ac1c42ff1f60474febfaee:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
     "time": 1798508582178,
     "status": "SKIPPED",
@@ -16139,5 +16121,23 @@
     "pnl": null,
     "sourceTx": "0x06652ef70080233465c4b4ee841c9f01cbb3a259fe6d538e0806110041770a24",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb3baff245b1d4192db26f658e44bbd02bb6c1b687c0cf3dc653978f2d8103eb2:506001667059228631303967956398035423926189893102815606031350910435184345089:BUY",
+    "time": 1798514643717,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Games Total: O/U 2.5",
+    "slug": "cs2-5s-lvg-2026-12-28-total-games-2pt5",
+    "outcome": "Under",
+    "asset": "506001667059228631303967956398035423926189893102815606031350910435184345089",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb3baff245b1d4192db26f658e44bbd02bb6c1b687c0cf3dc653978f2d8103eb2",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
