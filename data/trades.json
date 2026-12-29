@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0xc2e8d6fc397d333322865adbe022d93c3ced95c09315ccf466565548f0b0f5a7:1010312590771190316345378773196543352888110014994738029357804149728599867392:BUY",
-    "time": 1798558779406,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Michael Bennet be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-michael-bennet-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599867392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc2e8d6fc397d333322865adbe022d93c3ced95c09315ccf466565548f0b0f5a7",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0xfc716c8fca81a1d282209ba4721f0e95409538ec55a8a0bba310c6a86c196c6c:1010312590771190316345378773196543352888110014994738029357804149728599868160:BUY",
     "time": 1798558779464,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0xa0864ac157d49409439f49a27451e218c53251ddadb6f46cce80c5351691e28b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x34728cb2562363a7b5b5300bd599d751316a3c7f6038ac39ed4615ea18a1e25d:87270796715477925887098380279379278517958542401875957075534581495976704118976:BUY",
+    "time": 1798565544181,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Iran leadership change by January 31, 2027?",
+    "slug": "iran-leadership-change-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "87270796715477925887098380279379278517958542401875957075534581495976704118976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x34728cb2562363a7b5b5300bd599d751316a3c7f6038ac39ed4615ea18a1e25d",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
