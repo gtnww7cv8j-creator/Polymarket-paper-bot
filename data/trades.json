@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xcdda8958662c3be4c16548ddc19625e20e983a916f56005763586cd90d0b4e0b:1172373984124186067910671095944755089600271376788020366668609385233838506497:BUY",
-    "time": 1798527981770,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in New York City be between 34°F and 35°F on December 30?",
-    "slug": "lowest-temperature-in-nyc-on-december-30-2026-34f-35f",
-    "outcome": "No",
-    "asset": "1172373984124186067910671095944755089600271376788020366668609385233838506497",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcdda8958662c3be4c16548ddc19625e20e983a916f56005763586cd90d0b4e0b",
-    "reason": "not offered on Polymarket US: Polymarket US has no New York City market with that exact range"
-  },
-  {
     "id": "0xce7655d7f8bc74f7de98a2ce43846e6dda06693a57f658d799b2155441728584:1172373984124186067910671095944755089600271376788020366668609385233838508033:BUY",
     "time": 1798527981787,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0x8bcac0d43b7dd7be952e43d8760e42fda7a4478305e69fec4c8a26143eb7ea9e",
     "reason": "settles 2027-01-16, more than 2 days out"
+  },
+  {
+    "id": "0x96c1fa8aa104938bc4ef0dbbd34a1c9364be338b0ea01907bc3b1fffddf5ebf6:1267171307731766635901799783470522087008671652028427365192270155840044926464:BUY",
+    "time": 1798535391401,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US add at least 125k jobs in December?",
+    "slug": "will-the-us-add-at-least-125k-jobs-in-december-20270108",
+    "outcome": "Yes",
+    "asset": "1267171307731766635901799783470522087008671652028427365192270155840044926464",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x96c1fa8aa104938bc4ef0dbbd34a1c9364be338b0ea01907bc3b1fffddf5ebf6",
+    "reason": "settles 2027-01-09, more than 2 days out"
   }
 ]
