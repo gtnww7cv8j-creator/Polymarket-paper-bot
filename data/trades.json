@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8fb02d1d2882527758385175a04e9cab642c4acd2b2d029b8a4e8c5c2cdb8673:960316397888830869076230507512245121795352535664050962045830576572794407169:BUY",
-    "time": 1798522989415,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Katharina Dröge be the next Chancellor of Germany?",
-    "slug": "will-katharina-droge-be-the-next-chancellor-of-germany-before-2030",
-    "outcome": "No",
-    "asset": "960316397888830869076230507512245121795352535664050962045830576572794407169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8fb02d1d2882527758385175a04e9cab642c4acd2b2d029b8a4e8c5c2cdb8673",
-    "reason": "settles 2030-01-01, more than 2 days out"
-  },
-  {
     "id": "0x11910421272cffb28daab326916e197acbdb6b6ce29c259b7892eafdc9cf57d8:960316397888830869076230507512245121795352535664050962045830576572794408705:BUY",
     "time": 1798522989426,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0xb4bc298d5e72f01f7397362980ab62f4a6d5c6078a1d7ce49ec8a71cfc9998f0",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x2c08d90e456e5b8deecc45fee353ed55ad34de9028b2add2a7eeea8e7f16aa0f:1229819338418123301304505907615740267940915745237760683395253862222933263104:BUY",
+    "time": 1798528347868,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the lowest temperature in Austin be between 30°F and 31°F on December 29?",
+    "slug": "lowest-temperature-in-austin-on-december-29-2026-30f-31f",
+    "outcome": "Yes",
+    "asset": "1229819338418123301304505907615740267940915745237760683395253862222933263104",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c08d90e456e5b8deecc45fee353ed55ad34de9028b2add2a7eeea8e7f16aa0f",
+    "reason": "slippage: average fill 0.397 vs trader's 0.37 (7.3% higher, max 3%)"
   }
 ]
