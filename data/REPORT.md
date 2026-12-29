@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 03:24:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 03:25:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $224.92 | **$59.92** | $28.74 | $16.60 | $15.17 | 9 | 72 / 59 / 17 |
+| $224.93 | **$59.93** | $42.46 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
 
 ## Open bets
 
@@ -12,10 +12,10 @@ _Updated Tue, 29 Dec 2026 03:24:56 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Timberwolves vs. Nuggets | Nuggets | $55.97 | $55.16 | BreakTheBank |
 | Giants vs. Lions: O/U 50.5 | Under | $36.68 | $71.49 | BreakTheBank |
-| Spread: Lions (-6.5) | Lions | $17.29 | $27.44 | 0x958bdb8a |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
 | Giants vs. Lions | Lions | $10.10 | $12.13 | surfandturf |
+| Spread: Lions (-6.5) | Lions | $8.65 | $13.72 | 0x958bdb8a |
 | Warriors vs. Suns | Warriors | $3.46 | $0.64 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
@@ -24,6 +24,7 @@ _Updated Tue, 29 Dec 2026 03:24:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 03:25 | SELL | Spread: Lions (-6.5) | Lions | $13.72 | $5.08 | sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03 |
 | 12-29 03:19 | SELL | Spread: Lions (-6.5) | Lions | $12.84 | $4.20 | sold 33% (mirrors trader) · Polymarket US 15.62 contracts avg 0.825 (book ran out, partial) · fee $0.05 |
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $11.46 |  | trader paid 0.68 · trader bet $129 vs usual $43 (3.0x) · trimmed to $11.46 by the $55.97 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 16.55 contracts avg 0.688 · fee $0.07 |
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $7.71 |  | trader paid 0.68 · trader bet $66 vs usual $43 (1.5x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 11.13 contracts avg 0.688 · fee $0.05 |
@@ -63,4 +64,3 @@ _Updated Tue, 29 Dec 2026 03:24:56 GMT · paper money only · Polymarket US pric
 | 12-28 23:10 | BUY | Giants vs. Lions | Giants | $0.18 |  | trader paid 0.26 · trader bet $2 vs usual $7 (0.3x) · trimmed to $0.18 by the $36.78 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.67 contracts avg 0.265 · fee $0.00 |
 | 12-28 23:10 | BUY | Giants vs. Lions | Giants | $0.13 |  | trader paid 0.26 · trader bet $1 vs usual $7 (0.2x) · trimmed to $0.13 by the $36.60 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.49 contracts avg 0.265 · fee $0.00 |
 | 12-28 22:58 | BUY | Giants vs. Lions | Giants | $1.49 |  | trader paid 0.26 · trader bet $20 vs usual $7 (2.9x) · trimmed to $1.49 by the $36.48 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 5.54 contracts avg 0.265 · fee $0.02 |
-| 12-28 22:16 | SETTLED | Army vs. Virginia Tech | Army | $1.91 | $0.96 | market resolved: won (Polymarket US) |

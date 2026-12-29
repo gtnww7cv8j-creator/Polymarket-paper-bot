@@ -16139,5 +16139,24 @@
     "pnl": null,
     "sourceTx": "0xb3baff245b1d4192db26f658e44bbd02bb6c1b687c0cf3dc653978f2d8103eb2",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x71d70f288271f15d9108d1dc612b9490461da1f916a734379582adfba597c741:606953839926592667225160353077687016649759996816210645715701952451092414464:SELL",
+    "time": 1798514718009,
+    "status": "FILLED",
+    "side": "SELL",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Spread: Lions (-6.5)",
+    "slug": "nfl-nyg-det-2026-12-29-spread-home-6pt5",
+    "outcome": "Lions",
+    "asset": "606953839926592667225160353077687016649759996816210645715701952451092414464",
+    "price": 0.88,
+    "shares": 15.63,
+    "usd": 13.7244,
+    "pnl": 5.0791,
+    "sourceTx": "0x71d70f288271f15d9108d1dc612b9490461da1f916a734379582adfba597c741",
+    "fee": 0.03,
+    "reason": "sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03"
   }
 ]
