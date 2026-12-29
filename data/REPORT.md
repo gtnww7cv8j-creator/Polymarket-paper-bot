@@ -1,22 +1,23 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 18:57:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 18:58:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.26 | **-$2.74** | $86.93 | -$1.66 | $16.08 | 9 | 78 / 63 / 18 |
+| $162.38 | **-$2.62** | $83.94 | -$1.66 | $16.08 | 10 | 78 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.27 | BreakTheBank |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $16.05 | Sassy-Bucket |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $16.29 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $16.21 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.40 | juice-fruit |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.27 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
+| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $2.99 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.62 | xtxpleasecallme |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.87 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.39 | ax2026 |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.36 | ax2026 |
 
@@ -24,6 +25,7 @@ _Updated Tue, 29 Dec 2026 18:57:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 18:58 | BUY | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 |  | trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00 |
 | 12-29 18:54 | BUY | East Carolina vs. South Carolina | South Carolina | $16.24 |  | trader paid 0.85 · trader bet $14903 vs usual $62 (240.8x) · Polymarket US aec-cfb-ecar-sc-2026-12-29 · 19.05 contracts avg 0.85 · fee $0.05 |
 | 12-29 18:37 | BUY | Spread: South Carolina (-14.5) | South Carolina | $16.23 |  | trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17 |
 | 12-29 18:14 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $18.40 | $8.19 | market resolved: won (Polymarket US) |
@@ -63,4 +65,3 @@ _Updated Tue, 29 Dec 2026 18:57:41 GMT · paper money only · Polymarket US pric
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $10.21 |  | trader paid 0.56 · trader bet $5265 vs usual $87 (60.4x) · trimmed to $10.22 by the $34.58 bet limit · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.4 contracts avg 0.55 · fee $0.09 |
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $13.82 |  | trader paid 0.56 · trader bet $449 vs usual $87 (5.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 24.9 contracts avg 0.55 · fee $0.13 |
 | 12-29 01:14 | SELL | Giants vs. Lions | Giants | $34.52 | -$3.06 | sold 100% (mirrors trader) · Polymarket US 139.71 contracts avg 0.251 · fee $0.55 |
-| 12-29 00:47 | BUY | Giants vs. Lions | Giants | $0.17 |  | trader paid 0.2600000014 · trader bet $22 vs usual $7 (3.0x) · trimmed to $0.17 by the $37.58 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.64 contracts avg 0.265 · fee $0.00 |
