@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x9cb699a34c502b798f45213cbddc99d0ce14d464a6e471c169c9fa34afbd0802:15237006998155854949178451953249505665693862492097496092551788284773910865523:BUY",
-    "time": 1798537025465,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by January 15, 2027?",
-    "slug": "next-grok-model-4pt8-released-by-january-15-2027",
-    "outcome": "Yes",
-    "asset": "15237006998155854949178451953249505665693862492097496092551788284773910865523",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9cb699a34c502b798f45213cbddc99d0ce14d464a6e471c169c9fa34afbd0802",
-    "reason": "settles 2027-01-16, more than 2 days out"
-  },
-  {
     "id": "0x1a9ecdf6f3e3d42ec95688d81908ab383a745dc4dc6749a0a0ab5aa641b04bc2:15237006998155854949178451953249505665693862492097496092551788284773910865523:BUY",
     "time": 1798537025472,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x42fce6ae78ac81f17092d8d9bd76828c44ab83f684cd7f1ac55c615d32690fe5",
     "reason": "no one selling on Polymarket US right now (empty book or below minimum size)"
+  },
+  {
+    "id": "0xc7c90cd6c1f115c2741cf2cf2719fcce032c26ae5647fb0478f222c91c9a21ff:27572220558308197148731074944918647187739180597882562926663547295799544264045:BUY",
+    "time": 1798544412433,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) debut at a score of at least 1450 by June 30, 2027?",
+    "slug": "will-the-next-grok-model-4pt8-debut-at-a-score-of-at-least-1450-by-june-30-2027",
+    "outcome": "No",
+    "asset": "27572220558308197148731074944918647187739180597882562926663547295799544264045",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc7c90cd6c1f115c2741cf2cf2719fcce032c26ae5647fb0478f222c91c9a21ff",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
