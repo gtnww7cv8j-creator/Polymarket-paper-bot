@@ -15630,5 +15630,43 @@
     "pnl": null,
     "sourceTx": "0xa7a9d88b6df521ba5981f6eb1b670e1bae999d51396766040c14db6e6e36caba",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xf8db775a653fb98b831a7b4ba8f4ad7aaf956fcfdeb7b83a37a8a661f66687e1:531350571662185241043072099962297830601726076470030254272570989210744389633:BUY",
+    "time": 1798504278355,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Giants vs. Lions: O/U 50.5",
+    "slug": "nfl-nyg-det-2026-12-29-total-50pt5",
+    "outcome": "Under",
+    "asset": "531350571662185241043072099962297830601726076470030254272570989210744389633",
+    "price": 0.5,
+    "shares": 3.8,
+    "usd": 1.92,
+    "pnl": null,
+    "sourceTx": "0xf8db775a653fb98b831a7b4ba8f4ad7aaf956fcfdeb7b83a37a8a661f66687e1",
+    "fee": 0.02,
+    "reason": "trader paid 0.4900000484 · trader bet $2 vs usual $5 (0.4x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 3.8 contracts avg 0.5 · fee $0.02"
+  },
+  {
+    "id": "0xec29ccf9100c524369a2bf0d39622716edbe034b7618c4380248f93dce6d540e:531350571662185241043072099962297830601726076470030254272570989210744389633:BUY",
+    "time": 1798504279020,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Giants vs. Lions: O/U 50.5",
+    "slug": "nfl-nyg-det-2026-12-29-total-50pt5",
+    "outcome": "Under",
+    "asset": "531350571662185241043072099962297830601726076470030254272570989210744389633",
+    "price": 0.5,
+    "shares": 29.12,
+    "usd": 14.71,
+    "pnl": null,
+    "sourceTx": "0xec29ccf9100c524369a2bf0d39622716edbe034b7618c4380248f93dce6d540e",
+    "fee": 0.15,
+    "reason": "trader paid 0.49 · trader bet $32253 vs usual $5 (6450.5x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 29.12 contracts avg 0.5 · fee $0.15"
   }
 ]
