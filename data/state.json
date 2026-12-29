@@ -5233,7 +5233,7 @@
       "cost": 0.3772,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555530090,
-      "lastPrice": 0.34,
+      "lastPrice": 0.37,
       "game": "cbb-delst-rutger-2026-12-29",
       "crypto": false,
       "question": "cbb-delst-rutger-2026-12-29:totals",
@@ -5305,7 +5305,7 @@
       "cost": 0.3366,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798573323934,
-      "lastPrice": 0.4,
+      "lastPrice": 0.395,
       "game": "cfb-pennst-uk-2026-12-30",
       "crypto": false,
       "question": "cfb-pennst-uk-2026-12-30:spreads",
@@ -5404,7 +5404,7 @@
       "fees": 0.18
     }
   },
-  "updatedAt": 1798585751461,
+  "updatedAt": 1798585809085,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
