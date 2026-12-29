@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x46ab125ac1181a7b98a1777cd776317d72424c0f0cb8de232e9cc1d116c84d83:35333420365512578892257233512052112213476845034567571902719107094816848251673:BUY",
-    "time": 1798528940928,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "AI labs announce 2 Millennium solutions in 2026?",
-    "slug": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
-    "outcome": "No",
-    "asset": "35333420365512578892257233512052112213476845034567571902719107094816848251673",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x46ab125ac1181a7b98a1777cd776317d72424c0f0cb8de232e9cc1d116c84d83",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xf37035119edc9b5ec4b832cb07b50f57294a511c7b7aa99bd4a674a57bcfa407:35333420365512578892257233512052112213476845034567571902719107094816848251673:BUY",
     "time": 1798528940934,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xf847adfd395f25f5a55fb89b3cdd886d67507321aec28334c9047762ca038ff8",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0xb2fb9898e504b99d9a6b7a6c323eafc5aad01b63649b3918336ad69a4a156163:1283188467005386470483231095063291555993435233697585192493311617009335666177:BUY",
+    "time": 1798536753927,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Seattle be between 48°F and 49°F on December 30?",
+    "slug": "highest-temperature-in-seattle-on-december-30-2026-48f-49f",
+    "outcome": "No",
+    "asset": "1283188467005386470483231095063291555993435233697585192493311617009335666177",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb2fb9898e504b99d9a6b7a6c323eafc5aad01b63649b3918336ad69a4a156163",
+    "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
   }
 ]
