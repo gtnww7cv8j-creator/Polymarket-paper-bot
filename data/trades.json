@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xc24238d034ec31dd20d2a6dfb3e064fb407436ead873d7752e8683db440d92ee:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
-    "time": 1798528575614,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "outcome": "No",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc24238d034ec31dd20d2a6dfb3e064fb407436ead873d7752e8683db440d92ee",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb6449ec3a2bb709606424808833f050c535065956dfeb12dfed88c11cb123119:1037286300232858549523206558617256463844898941623152795018762629178235815681:BUY",
     "time": 1798528575863,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x4ed7ee32ed2a1fce81e5e9970e3a1e4210adb4b5a44b57bf962aee64e6073f5d",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xca51103ceabba949e1110f3c32496199612953a8dae0d0032d6cea03db2ed4d9:764267362889014046787002522553382167113345405892019120499325896980734935040:BUY",
+    "time": 1798536435901,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump speak to Benjamin Netanyahu by January 31, 2027?",
+    "slug": "will-trump-speak-to-benjamin-netanyahu-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "764267362889014046787002522553382167113345405892019120499325896980734935040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xca51103ceabba949e1110f3c32496199612953a8dae0d0032d6cea03db2ed4d9",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
