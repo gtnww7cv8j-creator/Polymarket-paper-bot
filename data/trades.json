@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0xce9380eecca4c6d5d77dad6e05bdd8060762dbd688e675ab233ff2cac0ce57c7:1192313594430190678879781009328122725301465249396466240506643491715199014145:BUY",
-    "time": 1798555209696,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Zhang Shengmin be the next Politburo member purged by June 30, 2027?",
-    "slug": "will-zhang-shengmin-be-the-next-politburo-member-purged-by-june-30-2027",
-    "outcome": "No",
-    "asset": "1192313594430190678879781009328122725301465249396466240506643491715199014145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xce9380eecca4c6d5d77dad6e05bdd8060762dbd688e675ab233ff2cac0ce57c7",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x74d2268761a3ce9bc4e8d0d203c41680961b7ccc0691da1c9a95e8f2ebcf0965:1192313594430190678879781009328122725301465249396466240506643491715199009537:BUY",
     "time": 1798555209717,
     "status": "SKIPPED",
@@ -16462,5 +16444,23 @@
     "pnl": null,
     "sourceTx": "0xbe0d5889310faa3a25f55793de2e9709de35e3f9a1b52314a2c3ecdb30389cc0",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x20f594967ce0d2b2ff12f767ae2d541c3eba4d2e66ac3d6e5692f6d95ff4c09f:91791489821179638486113599781617491630556854820633164326342867277458227173366:BUY",
+    "time": 1798560654075,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "DeSantis's Republican nomination odds dip to 10% by December 31?",
+    "slug": "desantiss-republican-nomination-odds-dip-to-10-by-december-31",
+    "outcome": "Yes",
+    "asset": "91791489821179638486113599781617491630556854820633164326342867277458227173366",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x20f594967ce0d2b2ff12f767ae2d541c3eba4d2e66ac3d6e5692f6d95ff4c09f",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
