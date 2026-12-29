@@ -11267,24 +11267,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x02ae89016c3378fba8c89b6c33eac0ae402bda083750c530cc63b7e6f6322ad3:108994877508753732289600443121329992854540429966740365339241344944709477275558:BUY",
-    "time": 1798576720076,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Cai Qi be a member of China’s 21st Politburo Standing Committee?",
-    "slug": "will-cai-qi-be-a-member-of-chinas-21st-politburo-standing-committee",
-    "outcome": "No",
-    "asset": "108994877508753732289600443121329992854540429966740365339241344944709477275558",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x02ae89016c3378fba8c89b6c33eac0ae402bda083750c530cc63b7e6f6322ad3",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x99bd870b3bb8d6ecc42d69498f14f1a61c7e9ce053bbd596a3a00329d8f2c6b4:105643374509237307582180862828295211026911704857633815329758016258661398712317:BUY",
     "time": 1798576720278,
     "status": "SKIPPED",
@@ -16830,5 +16812,23 @@
     "pnl": null,
     "sourceTx": "0xda9ce1652280b6a4352e1dba117c7c64bbbaa0ef1b2d2ed116152bb1e5d5419b",
     "reason": "settles 2027-01-02, more than 2 days out"
+  },
+  {
+    "id": "0x616dd8c7b6fa1341b4714ef77483cbcc536401ea2f2d412bb56b806b5c4d4364:998636806963669426232937799233271143522183504418310256876150416183463513600:BUY",
+    "time": 1798583097474,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Rand Paul win the New Hampshire Republican primary?",
+    "slug": "will-rand-paul-win-the-new-hampshire-republican-presidential-primary-2028",
+    "outcome": "Yes",
+    "asset": "998636806963669426232937799233271143522183504418310256876150416183463513600",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x616dd8c7b6fa1341b4714ef77483cbcc536401ea2f2d412bb56b806b5c4d4364",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
