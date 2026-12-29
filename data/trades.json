@@ -10401,24 +10401,6 @@
     "reason": "trader paid 0.54 · trader bet $6 vs usual $5525 (0.0x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 0.01 contracts avg 0.545 · fee $0.00"
   },
   {
-    "id": "0x6d1fe5079130926c23abd14bbcb91db6643b07da5b5da3d20a6c470de5ccd40f:606953839926592667225160353077687016649759996816210645715701952451092414464:BUY",
-    "time": 1798504697567,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
-    "traderName": "sinasinner",
-    "title": "Spread: Lions (-6.5)",
-    "slug": "nfl-nyg-det-2026-12-29-spread-home-6pt5",
-    "outcome": "Lions",
-    "asset": "606953839926592667225160353077687016649759996816210645715701952451092414464",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x6d1fe5079130926c23abd14bbcb91db6643b07da5b5da3d20a6c470de5ccd40f",
-    "reason": "not enough cash ($0.75) for $5.87"
-  },
-  {
     "id": "0x09807ee1d4e7170cf6a0e4d89f63bc1f44709b7db675092f24641e48eaf1d49e:606953839926592667225160353077687016649759996816210645715701952451092414464:BUY",
     "time": 1798504697575,
     "status": "SKIPPED",
@@ -15913,5 +15895,23 @@
     "pnl": null,
     "sourceTx": "0x9d57f1c3cdd9c168c24b32d0978dc9c382fc4b8220a8650e2243c2969ebbfd07",
     "reason": "settles 2026-12-31, more than 2 days out"
+  },
+  {
+    "id": "0xcc0924a30093af6a5e4c64f79242dedfb2132a350cf4e6a8b5767b692b82ca42:79103157239196104747073990413594931391239297146300357721258809255619597918109:BUY",
+    "time": 1798508101766,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+    "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0",
+    "outcome": "No",
+    "asset": "79103157239196104747073990413594931391239297146300357721258809255619597918109",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcc0924a30093af6a5e4c64f79242dedfb2132a350cf4e6a8b5767b692b82ca42",
+    "reason": "settles 2027-01-10, more than 2 days out"
   }
 ]
