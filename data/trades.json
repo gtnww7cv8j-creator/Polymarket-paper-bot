@@ -9988,24 +9988,6 @@
     "reason": "trader paid 0.26 · trader bet $8 vs usual $54 (0.2x) · trimmed to $0.1 by the $34.99 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.37 contracts avg 0.266 · fee $0.00"
   },
   {
-    "id": "0xd310c7e29da50e5ec816ae10ff3a692e2de8d94780aa5f0dfa3b54d3fd35c78a:1251318401687746407532986001193523329524815196304517860155649733139722406401:BUY",
-    "time": 1798495859040,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be greater than $54,000 on December 29?",
-    "slug": "will-the-price-of-bitcoin-be-greater-than-54000-on-december-29-2026",
-    "outcome": "No",
-    "asset": "1251318401687746407532986001193523329524815196304517860155649733139722406401",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd310c7e29da50e5ec816ae10ff3a692e2de8d94780aa5f0dfa3b54d3fd35c78a",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0xb50fb01e416bc13ca862203c6632a6bdfc364bfda169ff5d56ca157f983020fd:976379240090499204403009092651638879053665486764555020574692315508124945408:BUY",
     "time": 1798495920263,
     "status": "SKIPPED",
@@ -15517,5 +15499,23 @@
     "sourceTx": "0xfa718fd91de2bc78e5b6ed10dd6062a2dd649d8bd5450ca0082e0874251db616",
     "fee": 0,
     "reason": "trader paid 0.2600000003 · trader bet $138 vs usual $7 (19.7x) · trimmed to $0.04 by the $36.90 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.15 contracts avg 0.266 · fee $0.00"
+  },
+  {
+    "id": "0x5cc91fcb58ce5598568512d596cd4269decfcacae6f628f442624cd7ef5a2347:694545761591953157949540145992896273014412040537329347087089612966997262336:BUY",
+    "time": 1798502370878,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x9f2fe025f84839ca81dd8e0338892605702d2ca8",
+    "traderName": "surfandturf",
+    "title": "Giants vs. Lions",
+    "slug": "nfl-nyg-det-2026-12-29",
+    "outcome": "Giants",
+    "asset": "694545761591953157949540145992896273014412040537329347087089612966997262336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5cc91fcb58ce5598568512d596cd4269decfcacae6f628f442624cd7ef5a2347",
+    "reason": "bet limit: already $36.90 on this bet (max $36.90 = 25% of the account)"
   }
 ]
