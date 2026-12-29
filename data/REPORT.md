@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 19:20:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 19:21:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.38 | **$4.38** | $73.18 | -$1.66 | $16.27 | 11 | 78 / 63 / 18 |
+| $168.33 | **$3.33** | $73.18 | -$1.66 | $16.27 | 11 | 78 / 63 / 18 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Tue, 29 Dec 2026 19:20:33 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.27 | BreakTheBank |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $10.81 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $5.35 | Sassy-Bucket |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $4.30 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.27 | juice-fruit |
 | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 | $34.09 | xtxpleasecallme |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |

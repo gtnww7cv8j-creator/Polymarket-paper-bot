@@ -5340,7 +5340,7 @@
       "cost": 16.2278,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1798569444357,
-      "lastPrice": 0.165,
+      "lastPrice": 0.1325,
       "game": "cfb-ecar-sc-2026-12-29",
       "crypto": false,
       "question": "cfb-ecar-sc-2026-12-29:spreads",
@@ -5403,7 +5403,7 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798572024182,
+  "updatedAt": 1798572066498,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
