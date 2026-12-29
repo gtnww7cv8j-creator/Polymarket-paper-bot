@@ -11360,24 +11360,6 @@
     "reason": "trader paid 0.56 · trader bet $7329 vs usual $27 (269.4x) · Polymarket US tsc-nba-orl-cha-2026-12-29-201pt5 · 32.98 contracts avg 0.56 · fee $0.17"
   },
   {
-    "id": "0xc6abfa62190645a2fb5fbae4b92a7c90154dc596a46c26d136d9a4815be1d678:1872514119510704710734329806604911899601766045592863397653421319456695529473:BUY",
-    "time": 1798581593777,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will \"Werwulf\" gross at least $12M on its 2nd weekend?",
-    "slug": "werwulf-2nd-weekend-box-office-threshold-48",
-    "outcome": "No",
-    "asset": "1872514119510704710734329806604911899601766045592863397653421319456695529473",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc6abfa62190645a2fb5fbae4b92a7c90154dc596a46c26d136d9a4815be1d678",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0x07ab91ee02392086f2cabe45fb057144e0507dd7351af5e4cf4c60dbe8842afa:862081451599925921725152077344167430754409267887181723080542068657897865217:BUY",
     "time": 1798581596316,
     "status": "FILLED",
@@ -16900,5 +16882,23 @@
     "pnl": null,
     "sourceTx": "0x58668a6358a21c91774249879033d86ab88425a47011138bf8254d8c36494ca6",
     "reason": "price 0.001 outside 0.02-0.98"
+  },
+  {
+    "id": "0xf512076f87e00cd366da508449452ee18074842cd57448b975a682f9c278d461:92410633131463892727424186024240032921884015488093882839140826888166519280236:BUY",
+    "time": 1798586792529,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Next Grok Model (4.8+) released by January 15, 2027?",
+    "slug": "next-grok-model-4pt8-released-by-january-15-2027",
+    "outcome": "No",
+    "asset": "92410633131463892727424186024240032921884015488093882839140826888166519280236",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf512076f87e00cd366da508449452ee18074842cd57448b975a682f9c278d461",
+    "reason": "settles 2027-01-16, more than 2 days out"
   }
 ]
