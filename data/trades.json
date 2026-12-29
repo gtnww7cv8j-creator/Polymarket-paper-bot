@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x8043f7dffe71d66b0b94282a467262cc5c4d50644a6568c79f56542287c835ff:894977450725863594428672151532715265744379862528189301341815864477406461952:BUY",
-    "time": 1798540348088,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Canva's valuation hit (LOW) $20B by December 31, 2027?",
-    "slug": "will-canvas-valuation-hit-low-20b-by-december-31-2027",
-    "outcome": "Yes",
-    "asset": "894977450725863594428672151532715265744379862528189301341815864477406461952",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8043f7dffe71d66b0b94282a467262cc5c4d50644a6568c79f56542287c835ff",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xaf35b7bc4ceec83ce5b2dd035dac9ee4f5d2928c8426dd1e1ec2c94754d0a595:1229819338418123301304505907615740267940915745237760683395253862222933263616:BUY",
     "time": 1798540445081,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x4cc9b45ca90f1c9c8e7f4eab40503705487e62f0cd4eba8da8370dabec3a577b",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xce9f3917c6a486068884d3755fe0d76ced9938be23867f09399d6b912cd86e3f:540310314257519834306998634847492037247051083602454976419647297950431838208:BUY",
+    "time": 1798548284323,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will 9+ ships transit the Strait of Hormuz on any day week of December 28?",
+    "slug": "will-9-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-28",
+    "outcome": "Yes",
+    "asset": "540310314257519834306998634847492037247051083602454976419647297950431838208",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xce9f3917c6a486068884d3755fe0d76ced9938be23867f09399d6b912cd86e3f",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
