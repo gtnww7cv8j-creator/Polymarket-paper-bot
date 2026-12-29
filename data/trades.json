@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x11910421272cffb28daab326916e197acbdb6b6ce29c259b7892eafdc9cf57d8:960316397888830869076230507512245121795352535664050962045830576572794408705:BUY",
-    "time": 1798522989426,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Cem Özdemir be the next Chancellor of Germany?",
-    "slug": "will-cem-ozdemir-be-the-next-chancellor-of-germany-before-2030",
-    "outcome": "No",
-    "asset": "960316397888830869076230507512245121795352535664050962045830576572794408705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x11910421272cffb28daab326916e197acbdb6b6ce29c259b7892eafdc9cf57d8",
-    "reason": "settles 2030-01-01, more than 2 days out"
-  },
-  {
     "id": "0xf1fad72e76cd7c8d2eaf54aa25d69ea9fa4d1c4fb3bbbd5346cf318b4f5c1b8a:505445548730913681731839889069962898168482612878251200757394163882862313473:BUY",
     "time": 1798523095518,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x2c08d90e456e5b8deecc45fee353ed55ad34de9028b2add2a7eeea8e7f16aa0f",
     "reason": "slippage: average fill 0.397 vs trader's 0.37 (7.3% higher, max 3%)"
+  },
+  {
+    "id": "0xc48489b3b26d578655c0bd8f64dc4a0344594955210b29b8f7a8b1f84ef9c239:1108461460916779952517019000757012128890673949132957807206606196678233948416:BUY",
+    "time": 1798528393271,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be 1 US aircraft carrier in CENTCOM on January 31, 2027?",
+    "slug": "will-there-be-1-us-aircraft-carrier-in-centcom-on-january-31-2027",
+    "outcome": "Yes",
+    "asset": "1108461460916779952517019000757012128890673949132957807206606196678233948416",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc48489b3b26d578655c0bd8f64dc4a0344594955210b29b8f7a8b1f84ef9c239",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
