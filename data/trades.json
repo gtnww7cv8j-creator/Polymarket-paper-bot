@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x8422450928032495232f65340acc7bb9266b6f6268eca8177c7e0a948d5e7a9d:1148642212586088525019327060525636485164676709061658669764907389061829755393:BUY",
-    "time": 1798529033474,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Austin be between 62°F and 63°F on December 30?",
-    "slug": "highest-temperature-in-austin-on-december-30-2026-62f-63f",
-    "outcome": "No",
-    "asset": "1148642212586088525019327060525636485164676709061658669764907389061829755393",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8422450928032495232f65340acc7bb9266b6f6268eca8177c7e0a948d5e7a9d",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xa904aafbe41890256cfaf74010977458e09e997e650ee32c42a66a04f3a690ae:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
     "time": 1798529077651,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xb66b7cdb13cb602b8d2f964d100adab09433c55ba6472a7024b04f1570dbb757",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xccb88b0a5b457a2dbca6d35f174b507eb25b496deb6d911f376e54835c901b0a:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
+    "time": 1798537071334,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
+    "outcome": "No",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xccb88b0a5b457a2dbca6d35f174b507eb25b496deb6d911f376e54835c901b0a",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
