@@ -11214,24 +11214,6 @@
     "reason": "trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19"
   },
   {
-    "id": "0x3cce11260a5a39df5f5411e328135732002dce2bee08d966033abdd2994bce82:1161948881913266102212166231639493205641095177041112439107081957203423266305:BUY",
-    "time": 1798572687837,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Dallas be between 58°F and 59°F on December 29?",
-    "slug": "highest-temperature-in-dallas-on-december-29-2026-58f-59f",
-    "outcome": "No",
-    "asset": "1161948881913266102212166231639493205641095177041112439107081957203423266305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3cce11260a5a39df5f5411e328135732002dce2bee08d966033abdd2994bce82",
-    "reason": "not offered on Polymarket US: no Dallas temperature market on Polymarket US"
-  },
-  {
     "id": "0x0265f732821795046118885f1b9b1a530709105c8a5674c39fd17c33870fb6c8:1161948881913266102212166231639493205641095177041112439107081957203423266305:BUY",
     "time": 1798572687843,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0xfe669ce7fb1f6de3cceec4330451406764e2e0558ef36d30de377171292bb7eb",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x88dd3ef0cc10f72196cb6979e62f4d866bb3ab778bcf6ce08518c646e63dcabe:1386432073709491862666053749581757737216382652002039157867047878243381149696:BUY",
+    "time": 1798578637395,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Southampton FC vs. West Ham United FC: 1st Half O/U 0.5 AND Everton FC vs. Manchester City FC: 1st Half O/U 0.5",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1386432073709491862666053749581757737216382652002039157867047878243381149696",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88dd3ef0cc10f72196cb6979e62f4d866bb3ab778bcf6ce08518c646e63dcabe",
+    "reason": "no settle date"
   }
 ]
