@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x7886553332145be58605e0791987a312b72723c389af8718a5fb9afd736af598:505445548730913681731839889069962898168482612878251200757394163882862313472:BUY",
-    "time": 1798526422549,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy - Map 2 Winner",
-    "slug": "cs2-mornin-wxm-2026-12-29-game2",
-    "outcome": "Morningstar",
-    "asset": "505445548730913681731839889069962898168482612878251200757394163882862313472",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7886553332145be58605e0791987a312b72723c389af8718a5fb9afd736af598",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe7640c39aa876f4899d29d793eaecbe5140f41be42de096d6d0a7a0fec2dcb7a:1182654217924649780935023814140100779089216169209020572724516046294640231937:BUY",
     "time": 1798526423176,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0xaa68ae5c50a2756596066b2f282d2e74bd775d73dc6ab45ffec50e33f08c7793",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x6204c636609192dade038b8f77d19d2c5b8c67d9247aa983d6b5e8b602a9039e:43822825859155865368285435037833035791147359196070108499416319430123656290069:BUY",
+    "time": 1798532615948,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
+    "slug": "b200-average-rental-price-in-march-2027-above-10pt50",
+    "outcome": "No",
+    "asset": "43822825859155865368285435037833035791147359196070108499416319430123656290069",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6204c636609192dade038b8f77d19d2c5b8c67d9247aa983d6b5e8b602a9039e",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
