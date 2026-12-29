@@ -11102,24 +11102,6 @@
     "reason": "trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13"
   },
   {
-    "id": "0x06812351e0b65f105e532f5811f6e196dc893d4e668b583d791530956a14ec18:1046890805571130751321884061747129225383443484109571658037831799095106208513:BUY",
-    "time": 1798562861171,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in New York City be between 44°F and 45°F on December 29?",
-    "slug": "highest-temperature-in-nyc-on-december-29-2026-44f-45f",
-    "outcome": "No",
-    "asset": "1046890805571130751321884061747129225383443484109571658037831799095106208513",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x06812351e0b65f105e532f5811f6e196dc893d4e668b583d791530956a14ec18",
-    "reason": "not offered on Polymarket US: different weather station (KLGA vs KNYC on Polymarket US)"
-  },
-  {
     "id": "0xaadbe23c2082591bd302445c60e01782e742b22d8fab732383e72a63580a1d23:97531408855841405410232789703119036119573635076996943730887685044477538494161:BUY",
     "time": 1798562965524,
     "status": "SKIPPED",
@@ -16536,5 +16518,23 @@
     "pnl": null,
     "sourceTx": "0xad9901973de0eb677ae80c4665577b3b7fccf2a7c307afe5e0761469d6dd0388",
     "reason": "overlaps a bet we hold: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 (Over)"
+  },
+  {
+    "id": "0x93bfef13ededcbf15d1ddb8febc722cf678cd07ced5c35224213f3e7a43e4967:1227926172852894338120792445718144657819956027063781591504502559086051590656:BUY",
+    "time": 1798568998095,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+    "traderName": "juice-fruit",
+    "title": "Will Manchester City FC win on 2026-12-29?",
+    "slug": "epl-eve-mac-2026-12-29-mac",
+    "outcome": "Yes",
+    "asset": "1227926172852894338120792445718144657819956027063781591504502559086051590656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x93bfef13ededcbf15d1ddb8febc722cf678cd07ced5c35224213f3e7a43e4967",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
