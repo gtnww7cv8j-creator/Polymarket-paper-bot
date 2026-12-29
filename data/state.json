@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 145.3687,
-  "realizedPnl": 60.1007,
+  "cash": 148.0187,
+  "realizedPnl": 60.5412,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5204,24 +5204,6 @@
     "0x92965a022215a3b14f5b2313459e0002354f341790f224991cbfa7182d7cf31a:632613213731996397220797593411879792593692152958043445524512989575953514497:BUY"
   ],
   "positions": {
-    "840006040043510159810757408357482865565718546560236278187536461758587731969": {
-      "asset": "840006040043510159810757408357482865565718546560236278187536461758587731969",
-      "conditionId": "0x01db6d33b414a02ba2e20172ae6a7cb1b0000000000000000000000000000000",
-      "title": "Will 7+ ships transit the Strait of Hormuz on any day week of December 21?",
-      "slug": "will-7-ships-transit-the-strait-of-hormuz-on-any-day-week-of-december-21",
-      "outcome": "No",
-      "shares": 2.65,
-      "cost": 2.2095,
-      "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-      "openedAt": 1798464432306,
-      "lastPrice": 0.99,
-      "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
-      "crypto": false,
-      "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
-      "usSlug": "stsc-hormuz-highw-2026-12-27-ge7",
-      "usLong": false,
-      "fees": 0.01
-    },
     "1229819338418123301304505907615740267940915745237760683395253862222933263104": {
       "asset": "1229819338418123301304505907615740267940915745237760683395253862222933263104",
       "conditionId": "0x02b80d968afeaa4de1b386509605887632000b00000000000000000000000300",
@@ -5286,7 +5268,7 @@
       "cost": 17.2186,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798556080607,
-      "lastPrice": 0.6856,
+      "lastPrice": 0.69,
       "game": "epl-tot-bri-2026-12-29-more-markets",
       "crypto": false,
       "question": "epl-tot-bri-2026-12-29-more-markets:totals",
@@ -5304,7 +5286,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.49,
+      "lastPrice": 0.4845,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5340,7 +5322,7 @@
       "cost": 16.2278,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1798569444357,
-      "lastPrice": 0.1669,
+      "lastPrice": 0.17,
       "game": "cfb-ecar-sc-2026-12-29",
       "crypto": false,
       "question": "cfb-ecar-sc-2026-12-29:spreads",
@@ -5358,7 +5340,7 @@
       "cost": 16.2425,
       "copiedFrom": "0x4bff30af91642dc7d2b19a8664378fe55c45fc26",
       "openedAt": 1798570486996,
-      "lastPrice": 0.615,
+      "lastPrice": 0.6153,
       "game": "cfb-ecar-sc-2026-12-29",
       "crypto": false,
       "question": "cfb-ecar-sc-2026-12-29:moneyline",
@@ -5403,7 +5385,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798573726972,
+  "updatedAt": 1798573815402,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
