@@ -10798,24 +10798,6 @@
     "reason": "trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00"
   },
   {
-    "id": "0x8b5aec06552f2153e2d3484e4ce2078469d2f891e9df41b5d698b47bb316e5f5:683595992836840409943740587633005180634234248660067408321598187613330604032:BUY",
-    "time": 1798514960583,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
-    "traderName": "ax2026",
-    "title": "Timberwolves Team Total: O/U 112.5",
-    "slug": "nba-min-den-2026-12-28-team-total-min-112pt5",
-    "outcome": "Over",
-    "asset": "683595992836840409943740587633005180634234248660067408321598187613330604032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8b5aec06552f2153e2d3484e4ce2078469d2f891e9df41b5d698b47bb316e5f5",
-    "reason": "not offered on Polymarket US: this kind of bet isn't matched to Polymarket US"
-  },
-  {
     "id": "0x5df4e2eb8074fbc6a64b2d193182730c3fd95389900ccb4a66eb102259326cba:1187021238372232974278143471092294130977447032840320305677875906660708385024:BUY",
     "time": 1798515020056,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "pnl": null,
     "sourceTx": "0x28984550f18e7b0cc1bd36c5349101ab04dc3aa3a9c00d93014ba838ce47afb7",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xf2869d1140fe63c05f5ff74df437235f1abf4304d90ee1612f14dcfd23357ebc:89747628762680667110000650450601781285098915377802266676529175241221175256906:BUY",
+    "time": 1798520263855,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Iran target Bahrain by December 31, 2026?",
+    "slug": "will-iran-target-bahrain-by-december-31-2026-20261124",
+    "outcome": "No",
+    "asset": "89747628762680667110000650450601781285098915377802266676529175241221175256906",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf2869d1140fe63c05f5ff74df437235f1abf4304d90ee1612f14dcfd23357ebc",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
