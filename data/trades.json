@@ -11102,24 +11102,6 @@
     "reason": "trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13"
   },
   {
-    "id": "0xc42bcac1043813024cdd4ce3a24755fcba1f2704817e44ec5ca2f7190fd20da9:952332486099517173587410716137323836876980618625483570024645229736915633409:BUY",
-    "time": 1798563745151,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Paris be 9°C on December 30?",
-    "slug": "highest-temperature-in-paris-on-december-30-2026-9c",
-    "outcome": "No",
-    "asset": "952332486099517173587410716137323836876980618625483570024645229736915633409",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc42bcac1043813024cdd4ce3a24755fcba1f2704817e44ec5ca2f7190fd20da9",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xda1ce68142a09ce60de48c257ff4337ed803355a39ce3752c5cf3fd0957aba70:952332486099517173587410716137323836876980618625483570024645229736915634433:BUY",
     "time": 1798563745169,
     "status": "SKIPPED",
@@ -16555,5 +16537,23 @@
     "pnl": null,
     "sourceTx": "0x784c70e33a660d4598e9f37929d12b2a4bf3f7f7950ebe57e4749485c0ab6458",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x2c40427ffd7f7df2416f541ed0ba2f85da923893013c691e2c3b32783ce56508:575413182520507260928149806395896404855362584197446693489843521537798307840:BUY",
+    "time": 1798569666597,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5",
+    "slug": "epl-tot-bri-2026-12-29-total-2pt5",
+    "outcome": "Over",
+    "asset": "575413182520507260928149806395896404855362584197446693489843521537798307840",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c40427ffd7f7df2416f541ed0ba2f85da923893013c691e2c3b32783ce56508",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
