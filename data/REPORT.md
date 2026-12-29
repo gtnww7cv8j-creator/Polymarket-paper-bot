@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 16:11:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 16:12:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $154.78 | **-$10.22** | $127.68 | -$9.85 | $15.63 | 5 | 77 / 63 / 18 |
+| $154.95 | **-$10.05** | $127.68 | -$9.85 | $15.63 | 5 | 77 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.58 | BreakTheBank |
+| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.74 | BreakTheBank |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.60 | xtxpleasecallme |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.39 | ax2026 |
