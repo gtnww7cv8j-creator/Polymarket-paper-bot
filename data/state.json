@@ -5211,7 +5211,7 @@
       "cost": 34.5699,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798405632230,
-      "lastPrice": 0.5849,
+      "lastPrice": 0.5199,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:spreads",
@@ -5301,7 +5301,7 @@
       "cost": 3.4577,
       "copiedFrom": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
       "openedAt": 1798502192118,
-      "lastPrice": 0.2518,
+      "lastPrice": 0.256,
       "game": "nba-gsw-phx-2026-12-28",
       "crypto": false,
       "question": "nba-gsw-phx-2026-12-28:moneyline",
@@ -5319,7 +5319,7 @@
       "cost": 30.13,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798503093711,
-      "lastPrice": 0.3751,
+      "lastPrice": 0.395,
       "game": "nba-nop-tor-2026-12-28",
       "crypto": false,
       "question": "nba-nop-tor-2026-12-28:spreads",
@@ -5337,7 +5337,7 @@
       "cost": 36.68,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798504278355,
-      "lastPrice": 0.59,
+      "lastPrice": 0.69,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:totals",
@@ -5346,6 +5346,6 @@
       "fees": 0.38
     }
   },
-  "updatedAt": 1798507906022,
+  "updatedAt": 1798507948715,
   "startedAt": 1798025360029
 }
