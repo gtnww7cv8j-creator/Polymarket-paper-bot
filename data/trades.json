@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0xc7b9d49a18a779b21ea049993d7a9956525a3b91566c4083506b89ba419425fc:1282808734249641196671965488885321176235952898244159688955802289237779284480:BUY",
-    "time": 1798543012972,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will two people dissent the March Fed decision?",
-    "slug": "will-two-people-dissent-the-march-fed-decision-2027",
-    "outcome": "Yes",
-    "asset": "1282808734249641196671965488885321176235952898244159688955802289237779284480",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc7b9d49a18a779b21ea049993d7a9956525a3b91566c4083506b89ba419425fc",
-    "reason": "settles 2027-03-18, more than 2 days out"
-  },
-  {
     "id": "0xcc7af510a65a6a0a778e936109849ee57c5b86397c15cee2bcecaa3279e5d059:1282808734249641196671965488885321176235952898244159688955802289237779284480:BUY",
     "time": 1798543012980,
     "status": "SKIPPED",
@@ -16335,5 +16317,23 @@
     "pnl": null,
     "sourceTx": "0xe07f3e0adabe428d70ef74c8f25087e64079f8e93df05c49baa6aeafeee03e5c",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x1eebdc26af0a5c09aa637638901c76d40c84d7cd199bbd038b577b97369c5526:66418201460676121250968879339731340736190440221458894085161592948847101481877:BUY",
+    "time": 1798549889703,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+    "slug": "will-the-30-year-treasury-yield-hit-5pt50-before-2027-readd",
+    "outcome": "Yes",
+    "asset": "66418201460676121250968879339731340736190440221458894085161592948847101481877",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1eebdc26af0a5c09aa637638901c76d40c84d7cd199bbd038b577b97369c5526",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
