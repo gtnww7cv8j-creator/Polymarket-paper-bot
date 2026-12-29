@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x5fec8c2cbf3726c9b3d546df9a0ed4f49ce7a967d80603df57213078bfce5c44:601682077437184177889856570689290762542001916080031142973375634426503888897:BUY",
-    "time": 1798547464092,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Game Handicap: Z10 (-1.5) vs Legends Gaming (+1.5)",
-    "slug": "dota2-z10-legend1-2026-12-29-game-handicap-away-1pt5",
-    "outcome": "Legends Gaming",
-    "asset": "601682077437184177889856570689290762542001916080031142973375634426503888897",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5fec8c2cbf3726c9b3d546df9a0ed4f49ce7a967d80603df57213078bfce5c44",
-    "reason": "not offered on Polymarket US: this kind of bet isn't matched to Polymarket US"
-  },
-  {
     "id": "0xd5d60a69b90ec72b0c48e370369de9ecee7035542dbf7ad8ec6b5f448becd7a1:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
     "time": 1798547464101,
     "status": "SKIPPED",
@@ -16354,5 +16336,23 @@
     "pnl": null,
     "sourceTx": "0x788c0f793fb5489b1b119b00d54e152b05db8d34b47780635840d04648441301",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x14322d260ecc925c84caee06ee00ebb91a025e106aba06dc67ca91975fc27051:76153775459280570807431936489002382646939377949553506735044954984111361508069:BUY",
+    "time": 1798553654223,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Panama Canal be 28+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-panama-canal-be-28-on-december-31",
+    "outcome": "No",
+    "asset": "76153775459280570807431936489002382646939377949553506735044954984111361508069",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x14322d260ecc925c84caee06ee00ebb91a025e106aba06dc67ca91975fc27051",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
