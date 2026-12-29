@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:45:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:46:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $191.87 | **$26.87** | $127.01 | $43.32 | $16.44 | 10 | 80 / 64 / 18 |
+| $191.67 | **$26.67** | $107.82 | $43.32 | $16.64 | 11 | 80 / 64 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $31.72 | xtxpleasecallme |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $18.99 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $11.05 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.46 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $8.46 | juice-fruit |
@@ -25,6 +26,7 @@ _Updated Tue, 29 Dec 2026 21:45:43 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 21:46 | BUY | Spread: 76ers (-8.5) | Kings | $19.19 |  | trader paid 0.49 · trader bet $2914 vs usual $15 (199.3x) · Polymarket US asc-nba-phi-sac-2026-12-29-neg-8pt5 · 38.58 contracts avg 0.4922 over 2 price levels · fee $0.20 |
 | 12-29 21:24 | SETTLED | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $0.00 | -$17.22 | market resolved: lost (Polymarket US) |
 | 12-29 20:53 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 |  | trader paid 0.63 · trader bet $32 vs usual $6 (5.4x) · Polymarket US aec-dota2-yes-z10-2026-12-29 · 34.16 contracts avg 0.61 · fee $0.17 |
 | 12-29 19:49 | SETTLED | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.65 | $0.44 | market resolved: won (Polymarket US) |
@@ -64,4 +66,3 @@ _Updated Tue, 29 Dec 2026 21:45:43 GMT · paper money only · Polymarket US pric
 | 12-29 03:17 | BUY | Timberwolves vs. Nuggets | Nuggets | $3.28 |  | trader paid 0.68 · trader bet $21 vs usual $32 (0.7x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 4.75 contracts avg 0.687 · fee $0.02 |
 | 12-29 03:17 | BUY | Timberwolves vs. Nuggets | Nuggets | $22.34 |  | trader paid 0.68 · trader bet $176860 vs usual $32 (5483.6x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 32.31 contracts avg 0.687 · fee $0.14 |
 | 12-29 03:09 | SETTLED | Spread: Raptors (-4.5) | Raptors | $59.64 | $29.51 | market resolved: won (Polymarket US) |
-| 12-29 03:01 | SELL | Spread: Lions (-6.5) | Lions | $11.73 | $3.09 | sold 25% (mirrors trader) · Polymarket US 15.62 contracts avg 0.755 (book ran out, partial) · fee $0.06 |
