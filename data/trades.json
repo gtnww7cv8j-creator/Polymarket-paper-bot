@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x338e91d7c424c8eb784eb5d37ec5eff52c637ad7c912640d4d52ef87efd63b2f:1187021238372232974278143471092294130977447032840320305677875906660708385280:BUY",
-    "time": 1798527383444,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Claude go down 8-10 times in January 2027?",
-    "slug": "will-claude-go-down-8-10-times-in-january-2027",
-    "outcome": "Yes",
-    "asset": "1187021238372232974278143471092294130977447032840320305677875906660708385280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x338e91d7c424c8eb784eb5d37ec5eff52c637ad7c912640d4d52ef87efd63b2f",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x666415fa7031af49b04e762df3535ffe605c42dd1350dcce00df4dc8c7beaf70:1187021238372232974278143471092294130977447032840320305677875906660708385024:BUY",
     "time": 1798527383450,
     "status": "SKIPPED",
@@ -16298,6 +16280,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x7b38e8ae841963857f32dcaec03401b750031f25f6688082dfc428d1900b08cb",
+    "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5ff4e034e35690ffad88d3af4aeedb1e8beab04a4cee8657b6e7e667991981a8:809723263950695019145988527411264927500707867884395123982912988399236284417:BUY",
+    "time": 1798534298130,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 2-year Treasury yield dip below 4.25% in 2027?",
+    "slug": "will-the-2-year-treasury-yield-dip-below-4-25-in-2027",
+    "outcome": "No",
+    "asset": "809723263950695019145988527411264927500707867884395123982912988399236284417",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5ff4e034e35690ffad88d3af4aeedb1e8beab04a4cee8657b6e7e667991981a8",
     "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
