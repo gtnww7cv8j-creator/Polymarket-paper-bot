@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x9d4c1bd1553cd4c229acc032935a1b10be3704afb0f9486d77358658a87b53a7:1283188467005386470483231095063291555993435233697585192493311617009335665665:BUY",
-    "time": 1798542871712,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Seattle be between 44°F and 45°F on December 30?",
-    "slug": "highest-temperature-in-seattle-on-december-30-2026-44f-45f",
-    "outcome": "No",
-    "asset": "1283188467005386470483231095063291555993435233697585192493311617009335665665",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9d4c1bd1553cd4c229acc032935a1b10be3704afb0f9486d77358658a87b53a7",
-    "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
-  },
-  {
     "id": "0x347a2bf2e79f47ba3d061116679849f99ff0eeb09f9af38a2ee229e5e3e8ba80:969554425460390927439429230034328069695237695178499631206953451436617237505:BUY",
     "time": 1798542872271,
     "status": "SKIPPED",
@@ -16318,5 +16300,40 @@
     "pnl": null,
     "sourceTx": "0x66618abbd4d9d7d1700daebfdec0bfb740dfed6bcc0d1f82b2a447dec4f8a4a6",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x048c9a9b1478a20f290993d3f19d6718c19ea6923de4c1c03591cc3bd66dcc9f:51199274275952007591919642066354870437441526378574453745160353072477519496116:BUY",
+    "time": 1798549704547,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Korea make no change to the base rate at the January meeting?",
+    "slug": "will-the-bank-of-korea-make-no-change-to-the-base-rate-at-the-january-2027-meeting",
+    "outcome": "No",
+    "asset": "51199274275952007591919642066354870437441526378574453745160353072477519496116",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x048c9a9b1478a20f290993d3f19d6718c19ea6923de4c1c03591cc3bd66dcc9f",
+    "reason": "settles 2027-01-14, more than 2 days out"
+  },
+  {
+    "id": "redeem:1190205359127728762896356253688864203450872795977910582456076843618905622017",
+    "time": 1798549707277,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Austin be between 66°F and 67°F on December 28?",
+    "slug": "highest-temperature-in-austin-on-december-28-2026-66f-67f",
+    "outcome": "No",
+    "asset": "1190205359127728762896356253688864203450872795977910582456076843618905622017",
+    "price": 0,
+    "shares": 11.25,
+    "usd": 0,
+    "pnl": -2.7375,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
