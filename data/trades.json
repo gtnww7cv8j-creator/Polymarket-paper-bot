@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x76cfd3ddd1a5c15f0e515b9be431a582227af119fd113c3fc4c1cffbe07e3402:1059479438603677077894230125683543887045583014377858360844577619011824524032:BUY",
-    "time": 1798547141905,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Grok model (4.8+) be released on December 30, 2026?",
-    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
-    "outcome": "Yes",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524032",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x76cfd3ddd1a5c15f0e515b9be431a582227af119fd113c3fc4c1cffbe07e3402",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x8bccb4512ebe09fa25f5496187d0a2e76e2422681f3b0af81711c0d7719a1bf0:1059479438603677077894230125683543887045583014377858360844577619011824524032:BUY",
     "time": 1798547141913,
     "status": "SKIPPED",
@@ -16354,5 +16336,23 @@
     "pnl": null,
     "sourceTx": "0x56a8fd22ce2e1d4c0d139cf7ac0718fa5c93ae10d2983dc60c24f7930196c0ca",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x145fd4766e80cf18083e867e15fae81e6cb2f199c99f452ed6798e64faf0a053:643822880931134737895265075415830434971684039106768427443823331762449154048:BUY",
+    "time": 1798553470973,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Marine Le Pen win more than 50% of the vote in a department of metropolitan France in the first round of the 2027 French presidential election?",
+    "slug": "france-first-round-marine-le-pen-wins-over-50-in-a-metropolitan-department",
+    "outcome": "Yes",
+    "asset": "643822880931134737895265075415830434971684039106768427443823331762449154048",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x145fd4766e80cf18083e867e15fae81e6cb2f199c99f452ed6798e64faf0a053",
+    "reason": "settles 2027-04-12, more than 2 days out"
   }
 ]
