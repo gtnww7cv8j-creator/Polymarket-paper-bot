@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xd5775b71a233f416b7fac9467c4320d8b0b80d73825d97afd13d0b132d8e5da5:1308969652701494800792330332769416224564984243394904617454239855812628449025:BUY",
-    "time": 1798526191407,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Wuhan be 13°C on December 29?",
-    "slug": "highest-temperature-in-wuhan-on-december-29-2026-13c",
-    "outcome": "No",
-    "asset": "1308969652701494800792330332769416224564984243394904617454239855812628449025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd5775b71a233f416b7fac9467c4320d8b0b80d73825d97afd13d0b132d8e5da5",
-    "reason": "price 0.986300407 outside 0.02-0.98"
-  },
-  {
     "id": "0xa696bd9746ca49461bf049998d9257f26a76917bc62f82b8c99ad1e58be90f2a:1308969652701494800792330332769416224564984243394904617454239855812628448513:BUY",
     "time": 1798526191413,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0x9904a0e175fc2575c85e7f17f9bc0a067185c726b5d0bba7b0e5c61126173cb9",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x5edc2fbf02eaa82b5260fd20feb7d1ddfdf3501079e1e9cfd131dcce80647432:697564940620192611043529640387813605357443427928441369760977752221510795265:BUY",
+    "time": 1798532343473,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "traderName": "ax2026",
+    "title": "Sport Lisboa e Benfica vs. Sporting CP: O/U 3.5",
+    "slug": "por-ben-spo-2026-12-29-total-3pt5",
+    "outcome": "Under",
+    "asset": "697564940620192611043529640387813605357443427928441369760977752221510795265",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5edc2fbf02eaa82b5260fd20feb7d1ddfdf3501079e1e9cfd131dcce80647432",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
