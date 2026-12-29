@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:00:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:01:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $188.26 | **$23.26** | $51.54 | $43.32 | $17.16 | 14 | 80 / 64 / 18 |
+| $189.29 | **$24.29** | $51.54 | $43.32 | $17.16 | 14 | 80 / 64 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $31.69 | xtxpleasecallme |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $18.90 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Heat (-2.5) | Mavericks | $18.84 | $18.66 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $33.82 | xtxpleasecallme |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $18.70 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Heat (-2.5) | Mavericks | $18.84 | $18.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $17.97 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $12.67 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $2.11 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $4.71 | juice-fruit |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.14 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $12.10 | Sassy-Bucket |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $2.86 | Sassy-Bucket |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $4.04 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
-| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
+| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.10 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.37 | ax2026 |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.37 | ax2026 |
