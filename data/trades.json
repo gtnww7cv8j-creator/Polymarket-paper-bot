@@ -11214,24 +11214,6 @@
     "reason": "trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19"
   },
   {
-    "id": "0x4102841e2c913c1ff5d3bbea5b12f202ccf3f11d2ac1399c829bac07bc638353:807389420863039990579391291111306353733892331518775368270686569612716277760:BUY",
-    "time": 1798572096747,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 1.5",
-    "slug": "epl-tot-bri-2026-12-29-total-1pt5",
-    "outcome": "Over",
-    "asset": "807389420863039990579391291111306353733892331518775368270686569612716277760",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4102841e2c913c1ff5d3bbea5b12f202ccf3f11d2ac1399c829bac07bc638353",
-    "reason": "overlaps a bet we hold: Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 (Over)"
-  },
-  {
     "id": "0x4dd4b98e20565f34407d4b0832379b2f005d11020d35090e76321b24d7eedaf0:575413182520507260928149806395896404855362584197446693489843521537798307840:BUY",
     "time": 1798572096753,
     "status": "SKIPPED",
@@ -16665,5 +16647,23 @@
     "pnl": null,
     "sourceTx": "0x4796d476f76962c6725d0e8d44f16a3d994f5ebf74fda252cc0dc4e0c560bfed",
     "reason": "settles 2027-02-16, more than 2 days out"
+  },
+  {
+    "id": "0xed32d44174c9a43347b73cf73bae84502dc13cac103a841afd2d47d4bdedd120:503417398309195334646917755735709401654993989271008714743458797255844167680:BUY",
+    "time": 1798577314432,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will at least 20 ships transit the Strait of Hormuz on any day by January 31, 2027?",
+    "slug": "will-at-least-20-ships-transit-the-strait-of-hormuz-on-any-day-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "503417398309195334646917755735709401654993989271008714743458797255844167680",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xed32d44174c9a43347b73cf73bae84502dc13cac103a841afd2d47d4bdedd120",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
