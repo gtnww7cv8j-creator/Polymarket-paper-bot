@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7c4370ee817dcfd62915a45957d27b28c4bcacca1593eabe5da4ae8189ea6af0:976379240090499204403009092651638879053665486764555020574692315508124946433:BUY",
-    "time": 1798523548342,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will no one replace Gadi Eisenkot as Israeli Minister of Religious Services by March 31, 2027?",
-    "slug": "will-no-one-replace-gadi-eisenkot-as-israeli-minister-of-religious-services-by-march-31-2027",
-    "outcome": "No",
-    "asset": "976379240090499204403009092651638879053665486764555020574692315508124946433",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7c4370ee817dcfd62915a45957d27b28c4bcacca1593eabe5da4ae8189ea6af0",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xe988e882c7dd158dbd470138ac9aab40e2cbdc9197be7224ec0d6ef5028d5c00:1108461460916779952517019000757012128890673949132957807206606196678233948928:BUY",
     "time": 1798523548455,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x0db10ffab20c1e7a76b241d70851821f8ba8fc69e7dbaf9e929c7f1b0f4ddbb8",
     "reason": "price 0.9899463651 outside 0.02-0.98"
+  },
+  {
+    "id": "0x66690114efa30de2dbd9e3a625530968f9a1e64a3f334992711e8f8e7724b25c:1058638923119963642036893719420845682327860043359153126265181704006701941760:BUY",
+    "time": 1798528804748,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Fady Qaddoura win the 2027 Indianapolis mayoral election?",
+    "slug": "will-fady-qaddoura-win-the-2027-indianapolis-mayoral-election",
+    "outcome": "Yes",
+    "asset": "1058638923119963642036893719420845682327860043359153126265181704006701941760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x66690114efa30de2dbd9e3a625530968f9a1e64a3f334992711e8f8e7724b25c",
+    "reason": "settles 2027-11-03, more than 2 days out"
   }
 ]
