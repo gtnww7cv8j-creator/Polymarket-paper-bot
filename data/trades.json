@@ -16684,5 +16684,22 @@
     "pnl": null,
     "sourceTx": "0x96b8702fbce72cd635c0c4e91ec3277da419116c97f85f8ae779cdc807a06fbc",
     "reason": "settles 2027-05-25, more than 2 days out"
+  },
+  {
+    "id": "redeem:575413182520507260928149806395896404855362584197446693489843521537798307840",
+    "time": 1798579448928,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5",
+    "slug": "epl-tot-bri-2026-12-29-total-2pt5",
+    "outcome": "Over",
+    "asset": "575413182520507260928149806395896404855362584197446693489843521537798307840",
+    "price": 0,
+    "shares": 31.59,
+    "usd": 0,
+    "pnl": -17.2186,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
