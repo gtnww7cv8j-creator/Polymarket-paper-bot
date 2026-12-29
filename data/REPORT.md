@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:31:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:32:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $188.30 | **$23.30** | $127.01 | $43.32 | $16.44 | 10 | 80 / 64 / 18 |
+| $188.29 | **$23.29** | $127.01 | $43.32 | $16.44 | 10 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Tue, 29 Dec 2026 21:31:12 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.02 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.37 | ax2026 |
-| Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.37 | ax2026 |
+| Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.36 | ax2026 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.33 | ax2026 |
 
 ## Latest trades
