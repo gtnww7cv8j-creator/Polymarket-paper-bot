@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x88841ec6ac2e724b5a51ba070aa835ae31995504c5626770782ba0d637a58562:989867813384580349276954955147877343687574059083329838738581206677491548160:BUY",
-    "time": 1798530678936,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will UMich Consumer Sentiment be below 49.0 in January?",
-    "slug": "will-umich-consumer-sentiment-be-below-49pt0-in-january",
-    "outcome": "Yes",
-    "asset": "989867813384580349276954955147877343687574059083329838738581206677491548160",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x88841ec6ac2e724b5a51ba070aa835ae31995504c5626770782ba0d637a58562",
-    "reason": "settles 2027-01-22, more than 2 days out"
-  },
-  {
     "id": "0xa4fc4907ad4e2309c0a2fc5aa1b4aee3027c0e80381f742915a9ae4152abc2c7:989867813384580349276954955147877343687574059083329838738581206677491548161:BUY",
     "time": 1798530678941,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x8a130e2ae25cc35673f75339c728820292f835da1d549b9cd0f5679f843c89da",
     "reason": "price 0.997 outside 0.02-0.98"
+  },
+  {
+    "id": "0x95eec9f57076e542e308c9d42b7ba4a708ebaba3b4eaa1716f89fb09a0dc0d43:88922749738851827380558996111059612056057561519343608094293469765132530772389:BUY",
+    "time": 1798538117583,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Houthis capture Taiz city by January 31, 2027?",
+    "slug": "houthis-capture-taiz-city-by-january-31-2027",
+    "outcome": "No",
+    "asset": "88922749738851827380558996111059612056057561519343608094293469765132530772389",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x95eec9f57076e542e308c9d42b7ba4a708ebaba3b4eaa1716f89fb09a0dc0d43",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
