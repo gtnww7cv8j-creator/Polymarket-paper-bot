@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0xfd07d610503e57b88582ed98a15825059ac88d7890f25e6efaa4608e02395074:1118739923028053639337282379535066711667950854858650030112973690100531593728:BUY",
-    "time": 1798554065233,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Democratic 2028 presidential odds 66-68% on January 1?",
-    "slug": "democratic-2028-presidential-odds-66-68-on-january-1",
-    "outcome": "Yes",
-    "asset": "1118739923028053639337282379535066711667950854858650030112973690100531593728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfd07d610503e57b88582ed98a15825059ac88d7890f25e6efaa4608e02395074",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x45f38d714ca701f1d18eea95ac97cc2231047004079012b6d7be703a068112c5:1171864706494793846816616905702850606337817949724664002901869188359313688321:BUY",
     "time": 1798554065330,
     "status": "SKIPPED",
@@ -16411,5 +16393,23 @@
     "pnl": null,
     "sourceTx": "0x8ef3ec5f91fab5198aa8e58fd1aa0179a59d40bb9a85900d483cc3f0911771e7",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x63aa86343c26606f5d9e0a6493586471b6728447d6355adda1e02c54785c76e3:545230850037087050459987429421742518110446306860738634830833274284222185473:BUY",
+    "time": 1798559192383,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will it snow in Cleveland on New Year's Eve 2026?",
+    "slug": "will-it-snow-in-cleveland-on-new-years-eve-2026",
+    "outcome": "No",
+    "asset": "545230850037087050459987429421742518110446306860738634830833274284222185473",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x63aa86343c26606f5d9e0a6493586471b6728447d6355adda1e02c54785c76e3",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
