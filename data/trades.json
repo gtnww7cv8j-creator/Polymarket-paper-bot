@@ -11250,24 +11250,6 @@
     "reason": "trader paid 0.5 · trader bet $2 vs usual $30 (0.1x) · Polymarket US asc-cfb-pennst-uk-2026-12-30-pos-3pt5 · 0.68 contracts avg 0.495 · fee $0.00"
   },
   {
-    "id": "0x2f0b09a9483e17afabdbaea7b506cb26f20ebf165aa7653b0c851f37bc30b025:68878176292337897568505953307350191944807531763849344100243094186021415825288:BUY",
-    "time": 1798573559588,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will David Lisnard win the second-most votes in the first round of the 2027 French presidential election?",
-    "slug": "will-david-lisnard-win-the-second-most-votes-in-the-first-round-of-the-2027-french-presidential-election",
-    "outcome": "No",
-    "asset": "68878176292337897568505953307350191944807531763849344100243094186021415825288",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2f0b09a9483e17afabdbaea7b506cb26f20ebf165aa7653b0c851f37bc30b025",
-    "reason": "settles 2027-04-18, more than 2 days out"
-  },
-  {
     "id": "0x188838880596b9fd1f0a56527ba825ab3f5342223cf4a2328c17e2c39671fdb6:810387607114017824464121612424471198407653317715935422567454908526490550272:BUY",
     "time": 1798573559595,
     "status": "SKIPPED",
@@ -16701,5 +16683,23 @@
     "pnl": null,
     "sourceTx": "0x5b981a0af94121029c208ef4cf4822c4bb239fe33730a5d56b8b166ca6630fd8",
     "reason": "settles 2027-03-18, more than 2 days out"
+  },
+  {
+    "id": "0xacdad5d7176817ab6d786dd7bb13cc5912f88e12df46092a454b0de3d368db59:763785774235203283812913996133137675775870043818714653128679471584378880000:BUY",
+    "time": 1798579644586,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Waymo launch in Washington, DC by December 31, 2027?",
+    "slug": "will-waymo-launch-in-washington-dc-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "763785774235203283812913996133137675775870043818714653128679471584378880000",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xacdad5d7176817ab6d786dd7bb13cc5912f88e12df46092a454b0de3d368db59",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
