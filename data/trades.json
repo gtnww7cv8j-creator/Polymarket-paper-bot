@@ -11214,24 +11214,6 @@
     "reason": "trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19"
   },
   {
-    "id": "0xb89800c2adfc899c9aadf599e8c8ffbbb6b0c55007fe5f3e1c2e7de58d4ecfae:1010312590771190316345378773196543352888110014994738029357804149728599868928:BUY",
-    "time": 1798572627061,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Andrew Romanoff be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-andrew-romanoff-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599868928",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb89800c2adfc899c9aadf599e8c8ffbbb6b0c55007fe5f3e1c2e7de58d4ecfae",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0xdc9e4200f5de00f8304e518e58d8d158bd85f99fecd23b42346935025af42644:1010312590771190316345378773196543352888110014994738029357804149728599868928:BUY",
     "time": 1798572627068,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0x6a016850458ff161a12f143ba236afa6836d3fc1b0549595819683d19d36549b",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xae7b2d6c20ba73ceeb541708aedfeba578b276c011b512905b5a0e08a1af5986:2225175534288703244323484964976729313667068348720448470347213348996309327361:BUY",
+    "time": 1798578262643,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"The Angry Birds Movie 3\" gross at least $7.5M on its 2nd weekend?",
+    "slug": "the-angry-birds-movie-3-2nd-weekend-box-office-threshold-30",
+    "outcome": "No",
+    "asset": "2225175534288703244323484964976729313667068348720448470347213348996309327361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xae7b2d6c20ba73ceeb541708aedfeba578b276c011b512905b5a0e08a1af5986",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
