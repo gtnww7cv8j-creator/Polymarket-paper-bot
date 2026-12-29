@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:07:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:08:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $187.81 | **$22.81** | $32.61 | $43.32 | $17.34 | 15 | 80 / 64 / 18 |
+| $190.87 | **$25.87** | $32.61 | $43.32 | $17.34 | 15 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Tue, 29 Dec 2026 22:07:30 GMT · paper money only · Polymarket US pric
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $18.30 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $17.97 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $13.45 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.95 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $2.60 | juice-fruit |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $15.86 | Sassy-Bucket |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $4.70 | Sassy-Bucket |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $0.49 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
