@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x3de9ea17222d4472be14d6e9bf6c53617fcbe0518642f859e4e1b0d11a1c80bc:1321174793110808129497272261340449670789787586776124385706090728378769342721:BUY",
-    "time": 1798528576338,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Republicans win the Kentucky Senate race in 2028?",
-    "slug": "will-the-republicans-win-the-kentucky-senate-race-in-2028",
-    "outcome": "No",
-    "asset": "1321174793110808129497272261340449670789787586776124385706090728378769342721",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3de9ea17222d4472be14d6e9bf6c53617fcbe0518642f859e4e1b0d11a1c80bc",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0xa5bf0bfeccf5afc67c5290b21410649e2c6b6eb1f28aa27d001e76eb1b6c8f48:1201842694800884209094628496987660826209457073189066046545510681410887747328:BUY",
     "time": 1798528712626,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x289e3dc9a4610d61c5d96b77b296c102538f41bc799f61075d0cde37fd13b574",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x154fdf82002addcade265fe52fb3d69a019d0c81dc86d70e13348758e1056186:1497918658225750235301288061664996265107635448260907648104269473212161589249:BUY",
+    "time": 1798536617323,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "West Bromwich Albion FC vs. Preston North End FC: Both Teams to Score AND Will West Bromwich Albion FC win on 2026-12-29?",
+    "slug": "",
+    "outcome": "No",
+    "asset": "1497918658225750235301288061664996265107635448260907648104269473212161589249",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x154fdf82002addcade265fe52fb3d69a019d0c81dc86d70e13348758e1056186",
+    "reason": "no settle date"
   }
 ]
