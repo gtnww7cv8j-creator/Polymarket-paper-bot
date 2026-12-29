@@ -5286,7 +5286,7 @@
       "cost": 17.2186,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798556080607,
-      "lastPrice": 0.5149,
+      "lastPrice": 0.52,
       "game": "epl-tot-bri-2026-12-29-more-markets",
       "crypto": false,
       "question": "epl-tot-bri-2026-12-29-more-markets:totals",
@@ -5304,7 +5304,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.48,
+      "lastPrice": 0.4745,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5349,7 +5349,7 @@
       "fees": 0.17
     }
   },
-  "updatedAt": 1798570138530,
+  "updatedAt": 1798570182598,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
