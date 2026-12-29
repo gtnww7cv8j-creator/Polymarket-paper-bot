@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0x3e658b0ddae6338e921b1d6e11a5fe7e7f480c93d031f7a26a2f4b591051682b:1300780232303850734399920949503830968667465705044489168420846695501602489089:BUY",
-    "time": 1798556630527,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Helsinki be -1°C on December 29?",
-    "slug": "lowest-temperature-in-helsinki-on-december-29-2026-neg-1c",
-    "outcome": "No",
-    "asset": "1300780232303850734399920949503830968667465705044489168420846695501602489089",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3e658b0ddae6338e921b1d6e11a5fe7e7f480c93d031f7a26a2f4b591051682b",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x1395bf3dedd860a2716b31ba2faa486fead2f6f2277d9c5567ed9a9d46358b75:1300780232303850734399920949503830968667465705044489168420846695501602488833:BUY",
     "time": 1798556630546,
     "status": "SKIPPED",
@@ -16500,5 +16482,23 @@
     "pnl": null,
     "sourceTx": "0x3e6290c610d039f6bcb423e67e944d418eb3264caff3f59106f05d51d453d321",
     "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
+  },
+  {
+    "id": "0x11480befb0368ab0f4a888200767d9461bef91bfbc89d36c4bd9cfc061db8547:609943360171081005342705918793694533636561664653454920697901269947101741057:BUY",
+    "time": 1798563323760,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US-Iran Nuclear Deal by December 31, 2027?",
+    "slug": "us-iran-nuclear-deal-by-december-31-2027",
+    "outcome": "No",
+    "asset": "609943360171081005342705918793694533636561664653454920697901269947101741057",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11480befb0368ab0f4a888200767d9461bef91bfbc89d36c4bd9cfc061db8547",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
