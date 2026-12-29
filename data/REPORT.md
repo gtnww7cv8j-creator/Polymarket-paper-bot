@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 01:42:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 01:43:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.65 | **$4.65** | $10.60 | -$20.20 | $14.67 | 8 | 71 / 59 / 17 |
+| $169.62 | **$4.62** | $3.91 | -$20.20 | $14.70 | 9 | 71 / 59 / 17 |
 
 ## Open bets
 
@@ -15,6 +15,7 @@ _Updated Tue, 29 Dec 2026 01:42:40 GMT · paper money only · Polymarket US pric
 | Spread: Raptors (-4.5) | Raptors | $30.13 | $31.90 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
+| Giants vs. Lions | Lions | $6.68 | $6.65 | surfandturf |
 | Warriors vs. Suns | Warriors | $3.46 | $3.59 | skk1ch |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
@@ -23,6 +24,7 @@ _Updated Tue, 29 Dec 2026 01:42:40 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 01:43 | BUY | Giants vs. Lions | Lions | $6.68 |  | trader paid 0.79 · trader bet $185 vs usual $138 (1.3x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 8.35 contracts avg 0.797 · fee $0.03 |
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $10.21 |  | trader paid 0.56 · trader bet $5265 vs usual $87 (60.4x) · trimmed to $10.22 by the $34.58 bet limit · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.4 contracts avg 0.55 · fee $0.09 |
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $13.82 |  | trader paid 0.56 · trader bet $449 vs usual $87 (5.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 24.9 contracts avg 0.55 · fee $0.13 |
 | 12-29 01:14 | SELL | Giants vs. Lions | Giants | $34.52 | -$3.06 | sold 100% (mirrors trader) · Polymarket US 139.71 contracts avg 0.251 · fee $0.55 |
@@ -62,4 +64,3 @@ _Updated Tue, 29 Dec 2026 01:42:40 GMT · paper money only · Polymarket US pric
 | 12-28 21:31 | BUY | Giants vs. Lions | Giants | $13.74 |  | trader paid 0.2600000001 · trader bet $392 vs usual $54 (7.2x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 51.05 contracts avg 0.265 · fee $0.21 |
 | 12-28 21:30 | BUY | Giants vs. Lions | Giants | $0.39 |  | trader paid 0.2600000062 · trader bet $4 vs usual $54 (0.1x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 1.43 contracts avg 0.265 · fee $0.01 |
 | 12-28 21:28 | BUY | Giants vs. Lions | Giants | $0.03 |  | trader paid 0.26 · trader bet $0 vs usual $54 (0.0x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.11 contracts avg 0.265 · fee $0.00 |
-| 12-28 21:26 | BUY | Giants vs. Lions | Giants | $0.19 |  | trader paid 0.2600000222 · trader bet $2 vs usual $54 (0.0x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.71 contracts avg 0.265 · fee $0.00 |
