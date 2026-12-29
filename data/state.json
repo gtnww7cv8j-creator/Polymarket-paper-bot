@@ -5213,7 +5213,7 @@
       "cost": 2.2095,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798464432306,
-      "lastPrice": 0.8762,
+      "lastPrice": 0.88,
       "game": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
       "crypto": false,
       "question": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
@@ -5294,6 +5294,6 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798544305751,
+  "updatedAt": 1798544334582,
   "startedAt": 1798025360029
 }
