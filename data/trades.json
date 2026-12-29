@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4b2bc8dc41d1ca060c8e97c8c18b6edc368da645af00b0d35bf9d17dde07dc5e:1219782983359159115137540567230977376015827543415517283914355743797165426433:BUY",
-    "time": 1798520526876,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Seoul (Incheon) be 4°C on December 29?",
-    "slug": "highest-temperature-in-seoul-on-december-29-2026-4c",
-    "outcome": "No",
-    "asset": "1219782983359159115137540567230977376015827543415517283914355743797165426433",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4b2bc8dc41d1ca060c8e97c8c18b6edc368da645af00b0d35bf9d17dde07dc5e",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x6549f0de9765e86729f426c5fbdad31ea8d329728f46aab6bf96392d804d3980:1219782983359159115137540567230977376015827543415517283914355743797165426689:BUY",
     "time": 1798520526882,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x9f9ecb8a3175b45752b694ce2dff1988f54b906d7e9b4bb75688318915581203",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x5edc0ded7a3b9eff42caa309db961534ca74c206408deb954d3b8592a66226b4:471099897650099092503820342589901705504428824621259182128607074048098172928:BUY",
+    "time": 1798526006826,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Cuban airspace closed by December 31, 2026?",
+    "slug": "cuban-airspace-closed-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "471099897650099092503820342589901705504428824621259182128607074048098172928",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5edc0ded7a3b9eff42caa309db961534ca74c206408deb954d3b8592a66226b4",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
