@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 03:28:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 03:29:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $225.46 | **$60.46** | $42.46 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
+| $224.99 | **$59.99** | $41.99 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Timberwolves vs. Nuggets | Nuggets | $55.97 | $55.16 | BreakTheBank |
+| Timberwolves vs. Nuggets | Nuggets | $56.44 | $55.98 | BreakTheBank |
 | Giants vs. Lions: O/U 50.5 | Under | $36.68 | $71.87 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
 | Giants vs. Lions | Lions | $10.10 | $12.13 | surfandturf |
-| Spread: Lions (-6.5) | Lions | $8.65 | $13.88 | 0x958bdb8a |
+| Spread: Lions (-6.5) | Lions | $8.65 | $13.05 | 0x958bdb8a |
 | Warriors vs. Suns | Warriors | $3.46 | $0.64 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
@@ -24,6 +24,8 @@ _Updated Tue, 29 Dec 2026 03:28:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.23 |  | trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00 |
+| 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.25 |  | trader paid 0.68 · trader bet $6 vs usual $126 (0.1x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.36 contracts avg 0.686 · fee $0.00 |
 | 12-29 03:25 | SELL | Spread: Lions (-6.5) | Lions | $13.72 | $5.08 | sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03 |
 | 12-29 03:19 | SELL | Spread: Lions (-6.5) | Lions | $12.84 | $4.20 | sold 33% (mirrors trader) · Polymarket US 15.62 contracts avg 0.825 (book ran out, partial) · fee $0.05 |
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $11.46 |  | trader paid 0.68 · trader bet $129 vs usual $43 (3.0x) · trimmed to $11.46 by the $55.97 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 16.55 contracts avg 0.688 · fee $0.07 |
@@ -62,5 +64,3 @@ _Updated Tue, 29 Dec 2026 03:28:03 GMT · paper money only · Polymarket US pric
 | 12-28 23:57 | BUY | Giants vs. Lions | Giants | $0.08 |  | trader paid 0.26 · trader bet $2779 vs usual $7 (395.5x) · trimmed to $0.08 by the $36.86 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.3 contracts avg 0.266 · fee $0.00 |
 | 12-28 23:56 | BUY | Warriors vs. Suns | Warriors | $3.46 |  | trader paid 0.25 · trader bet $3113 vs usual $4492 (0.7x) · Polymarket US aec-nba-gs-pho-2026-12-28-v2 · 14.14 contracts avg 0.241 · fee $0.05 |
 | 12-28 23:10 | BUY | Giants vs. Lions | Giants | $0.18 |  | trader paid 0.26 · trader bet $2 vs usual $7 (0.3x) · trimmed to $0.18 by the $36.78 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.67 contracts avg 0.265 · fee $0.00 |
-| 12-28 23:10 | BUY | Giants vs. Lions | Giants | $0.13 |  | trader paid 0.26 · trader bet $1 vs usual $7 (0.2x) · trimmed to $0.13 by the $36.60 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.49 contracts avg 0.265 · fee $0.00 |
-| 12-28 22:58 | BUY | Giants vs. Lions | Giants | $1.49 |  | trader paid 0.26 · trader bet $20 vs usual $7 (2.9x) · trimmed to $1.49 by the $36.48 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 5.54 contracts avg 0.265 · fee $0.02 |
