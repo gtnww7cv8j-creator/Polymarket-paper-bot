@@ -16462,5 +16462,24 @@
     "pnl": null,
     "sourceTx": "0x9a4c5b7c2c596e807d4523aca855b582c63448f6bc311897be025e1af75bd4d6",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xf61559972b59a48be0a4702c74d55cda1fb5047e96c3c199cdb6a19d28e7591a:876853897918166977551972351569096531254311130140028802334680018191317467137:BUY",
+    "time": 1798562127401,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "traderName": "ax2026",
+    "title": "Spread: Spurs (-3.5)",
+    "slug": "nba-sas-mem-2026-12-29-spread-away-3pt5",
+    "outcome": "Grizzlies",
+    "asset": "876853897918166977551972351569096531254311130140028802334680018191317467137",
+    "price": 0.51,
+    "shares": 1.82,
+    "usd": 0.9382,
+    "pnl": null,
+    "sourceTx": "0xf61559972b59a48be0a4702c74d55cda1fb5047e96c3c199cdb6a19d28e7591a",
+    "fee": 0.01,
+    "reason": "trader paid 0.5099999776 · trader bet $5 vs usual $27 (0.2x) · Polymarket US asc-nba-sa-mem-2026-12-29-neg-3pt5 · 1.82 contracts avg 0.51 · fee $0.01"
   }
 ]
