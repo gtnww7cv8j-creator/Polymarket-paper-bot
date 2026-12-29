@@ -16796,5 +16796,22 @@
     "pnl": null,
     "sourceTx": "0x423bcf037e1399c71366b8a34ea852f2bed9d1c29e2f31dd4924404a3f1006e3",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:730749136671122325881919754631268499663482304829173804685079957691751727104",
+    "time": 1798582199253,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
+    "slug": "dota2-yes-z10-2026-12-29",
+    "outcome": "Yellow Submarine",
+    "asset": "730749136671122325881919754631268499663482304829173804685079957691751727104",
+    "price": 1,
+    "shares": 34.16,
+    "usd": 34.16,
+    "pnl": 13.1524,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
