@@ -11064,24 +11064,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbe0d5889310faa3a25f55793de2e9709de35e3f9a1b52314a2c3ecdb30389cc0:1251318401687746407532986001193523329524815196304517860155649733139722405377:BUY",
-    "time": 1798560607964,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $46,000 and $48,000 on December 29?",
-    "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-december-29-2026",
-    "outcome": "No",
-    "asset": "1251318401687746407532986001193523329524815196304517860155649733139722405377",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbe0d5889310faa3a25f55793de2e9709de35e3f9a1b52314a2c3ecdb30389cc0",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x20f594967ce0d2b2ff12f767ae2d541c3eba4d2e66ac3d6e5692f6d95ff4c09f:91791489821179638486113599781617491630556854820633164326342867277458227173366:BUY",
     "time": 1798560654075,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0x89e017ea21f04ca0d32bbef05fbb52c30b435b67524b980bd6485e110dd63cd5",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xef19eefd95dc06bc31e56a9f1bf7f5157a17c8c00393e945f6122ab539962306:736600869399352362230183124334635494340136078825509344383424494660990533633:BUY",
+    "time": 1798567283953,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will at least 8 ships transit the Strait of Hormuz on any day by January 31, 2027?",
+    "slug": "will-at-least-8-ships-transit-the-strait-of-hormuz-on-any-day-by-january-31-2027",
+    "outcome": "No",
+    "asset": "736600869399352362230183124334635494340136078825509344383424494660990533633",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xef19eefd95dc06bc31e56a9f1bf7f5157a17c8c00393e945f6122ab539962306",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
