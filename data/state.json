@@ -5319,7 +5319,7 @@
       "cost": 30.13,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798503093711,
-      "lastPrice": 0.48,
+      "lastPrice": 0.405,
       "game": "nba-nop-tor-2026-12-28",
       "crypto": false,
       "question": "nba-nop-tor-2026-12-28:spreads",
@@ -5337,7 +5337,7 @@
       "cost": 36.68,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798504278355,
-      "lastPrice": 0.4948,
+      "lastPrice": 0.5,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:totals",
@@ -5346,6 +5346,6 @@
       "fees": 0.38
     }
   },
-  "updatedAt": 1798506878706,
+  "updatedAt": 1798506921418,
   "startedAt": 1798025360029
 }
