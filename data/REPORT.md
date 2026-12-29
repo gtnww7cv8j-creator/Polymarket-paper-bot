@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:14:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:15:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $193.24 | **$28.24** | $66.77 | $56.48 | $17.34 | 14 | 81 / 64 / 18 |
+| $193.24 | **$28.24** | $66.77 | $56.48 | $17.34 | 14 | 81 / 65 / 18 |
 
 ## Open bets
 
@@ -29,6 +29,7 @@ _Updated Tue, 29 Dec 2026 22:14:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 22:15 | SETTLED | Will Manchester City FC win on 2026-12-29? | Yes | $0.00 | -$15.53 | market resolved: lost (Polymarket US) |
 | 12-29 22:09 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $34.16 | $13.15 | market resolved: won (Polymarket US) |
 | 12-29 22:01 | BUY | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 |  | trader paid 0.53 · trader bet $335 vs usual $44 (7.7x) · Polymarket US tsc-nba-hou-lal-2026-12-29-223pt5 · 35.37 contracts avg 0.53 · fee $0.18 |
 | 12-29 21:59 | BUY | Spread: Heat (-2.5) | Mavericks | $18.84 |  | trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18 |
@@ -68,4 +69,3 @@ _Updated Tue, 29 Dec 2026 22:14:44 GMT · paper money only · Polymarket US pric
 | 12-29 03:25 | SELL | Spread: Lions (-6.5) | Lions | $13.72 | $5.08 | sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03 |
 | 12-29 03:19 | SELL | Spread: Lions (-6.5) | Lions | $12.84 | $4.20 | sold 33% (mirrors trader) · Polymarket US 15.62 contracts avg 0.825 (book ran out, partial) · fee $0.05 |
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $11.46 |  | trader paid 0.68 · trader bet $129 vs usual $43 (3.0x) · trimmed to $11.46 by the $55.97 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 16.55 contracts avg 0.688 · fee $0.07 |
-| 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $7.71 |  | trader paid 0.68 · trader bet $66 vs usual $43 (1.5x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 11.13 contracts avg 0.688 · fee $0.05 |
