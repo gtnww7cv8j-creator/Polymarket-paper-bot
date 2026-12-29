@@ -10363,24 +10363,6 @@
     "reason": "trader paid 0.4900000224 · trader bet $10 vs usual $5 (1.9x) · trimmed to $3.44 by the $36.68 bet limit · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 6.8 contracts avg 0.5 · fee $0.04"
   },
   {
-    "id": "0x09b0ecc4772876c3a7b9595aca0ac393979e8354332dd08fc826150c64ef2248:977020587735099707842004433294634624302932036676811747113184272066419884800:BUY",
-    "time": 1798504381498,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Luke Bronin be the 2028 Democratic nominee for Senate in Connecticut?",
-    "slug": "will-luke-bronin-be-the-2028-democratic-nominee-for-senate-in-connecticut",
-    "outcome": "Yes",
-    "asset": "977020587735099707842004433294634624302932036676811747113184272066419884800",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x09b0ecc4772876c3a7b9595aca0ac393979e8354332dd08fc826150c64ef2248",
-    "reason": "settles 2028-08-09, more than 2 days out"
-  },
-  {
     "id": "0x684db5759e5d5437f5a9ed4c5be1a9cfcb40437c56b4fae1f0f2735dd186c885:977020587735099707842004433294634624302932036676811747113184272066419885312:BUY",
     "time": 1798504381506,
     "status": "SKIPPED",
@@ -15913,5 +15895,23 @@
     "pnl": null,
     "sourceTx": "0x2bfe1c386cfd7f18aa0d6f795433c7c65756447b38a6e39844839bcafa3bba80",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x45117970014c7b110bd6dc52f112a75266fb3a0c90e4ee4f65efe13b01687807:39853422442981671933382212391593676476366305886323263872601981545443428193005:BUY",
+    "time": 1798507284177,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.6% and 2.8%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-between-2pt6-and-2pt8",
+    "outcome": "Yes",
+    "asset": "39853422442981671933382212391593676476366305886323263872601981545443428193005",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x45117970014c7b110bd6dc52f112a75266fb3a0c90e4ee4f65efe13b01687807",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
