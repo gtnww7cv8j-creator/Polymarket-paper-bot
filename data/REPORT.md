@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 00:35:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 00:36:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.69 | **-$18.31** | $11.02 | -$17.14 | $13.80 | 9 | 71 / 59 / 16 |
+| $146.29 | **-$18.71** | $0.75 | -$17.14 | $13.90 | 9 | 71 / 59 / 16 |
 
 ## Open bets
 
@@ -12,18 +12,19 @@ _Updated Tue, 29 Dec 2026 00:35:34 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Giants vs. Lions | Giants | $36.94 | $35.69 | surfandturf |
 | Giants vs. Lions: O/U 50.5 | Under | $36.68 | $36.30 | BreakTheBank |
-| Spread: Raptors (-4.5) | Raptors | $30.13 | $30.42 | BreakTheBank |
+| Spread: Raptors (-4.5) | Raptors | $30.13 | $30.11 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
+| Spread: Lions (-6.5) | Lions | $10.53 | $10.46 | 0x958bdb8a |
 | Warriors vs. Suns | Warriors | $3.46 | $3.46 | skk1ch |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
-| Spread: Lions (-6.5) | Lions | $0.26 | $0.28 | 0x958bdb8a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 00:36 | BUY | Spread: Lions (-6.5) | Lions | $10.27 |  | trader paid 0.54 · trader bet $6471 vs usual $3152 (2.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.66 contracts avg 0.545 · fee $0.10 |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $3.44 |  | trader paid 0.4900000224 · trader bet $10 vs usual $5 (1.9x) · trimmed to $3.44 by the $36.68 bet limit · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 6.8 contracts avg 0.5 · fee $0.04 |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nfl-nyg-det-2026-12-28-total-50pt5/book -> rate limited |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $1.92 |  | trader paid 0.4900000484 · trader bet $2 vs usual $5 (0.4x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 3.8 contracts avg 0.5 · fee $0.02 |
@@ -63,4 +64,3 @@ _Updated Tue, 29 Dec 2026 00:35:34 GMT · paper money only · Polymarket US pric
 | 12-28 19:02 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $5.12 |  | trader paid 0.95 · trader bet $5 vs usual $5 (1.0x) · Polymarket US tc-temp-sfohigh-2026-12-28-gte58lt59f · 5.57 contracts avg 0.9182 over 2 price levels · fee $0.01 |
 | 12-28 19:02 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner | Yellow Submarine | $16.95 | $4.51 | market resolved: won (Polymarket US) |
 | 12-28 18:45 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 1 Winner | Yellow Submarine | $12.44 |  | trader paid 0.72 · trader bet $36 vs usual $4 (9.5x) · Polymarket US astatc-dota2-yes-z10-2026-12-28-game1 · 16.95 contracts avg 0.73 · fee $0.07 |
-| 12-28 18:32 | BUY | Spread: Minnesota Wild (-1.5) | Vegas Golden Knights | $0.01 |  | trader paid 0.65 · trader bet $44012 vs usual $41 (1069.3x) · trimmed to $0.01 by the $31.32 bet limit · Polymarket US asc-nhl-veg-min-2026-12-28-pos-1pt5 · 0.01 contracts avg 0.64 · fee $0.00 |
