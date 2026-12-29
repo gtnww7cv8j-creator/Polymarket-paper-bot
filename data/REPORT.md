@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 18:59:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 19:00:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.38 | **-$2.62** | $83.94 | -$1.66 | $16.08 | 10 | 78 / 63 / 18 |
+| $162.46 | **-$2.54** | $83.94 | -$1.66 | $16.08 | 10 | 78 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.27 | BreakTheBank |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $16.29 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $16.21 | Sassy-Bucket |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $16.43 | Sassy-Bucket |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $16.38 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.27 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
-| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $2.99 | e46m3 |
+| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $2.76 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.62 | xtxpleasecallme |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.87 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.39 | ax2026 |
