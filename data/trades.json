@@ -11231,24 +11231,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x290a353abe5a0fff141e8570ec421a97e9721f1decef37a11aa7af238faee15b:952371364748836288690967514793140777020610595912878988481838289431333700608:BUY",
-    "time": 1798573185667,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $46,000 and $48,000 on December 31?",
-    "slug": "will-the-price-of-bitcoin-be-between-46000-48000-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "952371364748836288690967514793140777020610595912878988481838289431333700608",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x290a353abe5a0fff141e8570ec421a97e9721f1decef37a11aa7af238faee15b",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xd0df0f252b9c5f2ab936d46d9c68a4684696a4725be098655baa22a664d03de3:952371364748836288690967514793140777020610595912878988481838289431333700352:BUY",
     "time": 1798573185679,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0x6a1e21cb19b3ca2304361f995ec1384d728a663e6f3577d37339604a46e0a396",
     "reason": "settles 2027-01-28, more than 2 days out"
+  },
+  {
+    "id": "0xe6092decdeacecc85f7267415f7f938831b5889ece4fedf49a5211affbe4d927:982947989225951589434397631837581984545413852809900960719852626977002357760:BUY",
+    "time": 1798579160436,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenRouter process 290T or more tokens the week of December 28?",
+    "slug": "will-openrouter-process-290t-or-more-tokens-the-week-of-december-28",
+    "outcome": "Yes",
+    "asset": "982947989225951589434397631837581984545413852809900960719852626977002357760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe6092decdeacecc85f7267415f7f938831b5889ece4fedf49a5211affbe4d927",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
