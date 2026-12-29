@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x96ef6c6a24da9bd8a9883c43b75162def87ab1df0dda70d76456a00891b3a8de:605676965274547582627323145569329539649054326115224274877264870155046879233:BUY",
-    "time": 1798519683544,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
-    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-    "title": "Tampa Bay Lightning vs. Carolina Hurricanes",
-    "slug": "nhl-tb-car-2026-12-28",
-    "outcome": "Carolina Hurricanes",
-    "asset": "605676965274547582627323145569329539649054326115224274877264870155046879233",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x96ef6c6a24da9bd8a9883c43b75162def87ab1df0dda70d76456a00891b3a8de",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x9313384888c04801ce512d66c6f7f13fe38b7409a3790d725f6f0bd32aa3f391:605676965274547582627323145569329539649054326115224274877264870155046879233:BUY",
     "time": 1798519683548,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "pnl": null,
     "sourceTx": "0xadc86457f3612e1697ebfd37a9304a46827cd6e96332fc431f36f7e4383c9426",
     "reason": "price 0.996 outside 0.02-0.98"
+  },
+  {
+    "id": "0xaa7c31b6b4c0ce2294bc88c0313580c1a5b54c86ae608d59a9967e0953dd3441:505445548730913681731839889069962898168482612878251200757394163882862313472:BUY",
+    "time": 1798524797917,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: Morningstar vs Wept Xyloid Melancholy - Map 2 Winner",
+    "slug": "cs2-mornin-wxm-2026-12-29-game2",
+    "outcome": "Morningstar",
+    "asset": "505445548730913681731839889069962898168482612878251200757394163882862313472",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaa7c31b6b4c0ce2294bc88c0313580c1a5b54c86ae608d59a9967e0953dd3441",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
