@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0xad334ffafff8d1068113f4a8244e2fc1ecb2e3a76e34632367c5fcf9a6604dce:1059479438603677077894230125683543887045583014377858360844577619011824523776:BUY",
-    "time": 1798551811043,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Grok model (4.8+) be released on December 29, 2026?",
-    "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
-    "outcome": "Yes",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824523776",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad334ffafff8d1068113f4a8244e2fc1ecb2e3a76e34632367c5fcf9a6604dce",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xc632ad0c584a07143cd0a433be65c25695d204a31696c9daf29f05af10e8612a:92231097738269938164776185433481770476384630818225025765494710612992935867618:BUY",
     "time": 1798551811155,
     "status": "SKIPPED",
@@ -16411,5 +16393,23 @@
     "pnl": null,
     "sourceTx": "0xaef6243e3ae3742ecbf71eca1847234cef59e1e7ecc887fa5ff6a95da207bb69",
     "reason": "settles 2027-01-17, more than 2 days out"
+  },
+  {
+    "id": "0x143e5052fb809b9f7a3cd0fc1d744be03b1fb99dc2a781154e5c7ff92e0ace91:690431379840389643153671177832536539317966736098042276413754969788122136577:BUY",
+    "time": 1798556816161,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "traderName": "ax2026",
+    "title": "Rochdale AFC vs. Salford City FC: Salford City FC O/U 1.5",
+    "slug": "el2-roc-sal-2026-12-29-team-total-away-1pt5",
+    "outcome": "Under",
+    "asset": "690431379840389643153671177832536539317966736098042276413754969788122136577",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x143e5052fb809b9f7a3cd0fc1d744be03b1fb99dc2a781154e5c7ff92e0ace91",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
