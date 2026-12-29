@@ -11214,24 +11214,6 @@
     "reason": "trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19"
   },
   {
-    "id": "0xdc9e4200f5de00f8304e518e58d8d158bd85f99fecd23b42346935025af42644:1010312590771190316345378773196543352888110014994738029357804149728599868928:BUY",
-    "time": 1798572627068,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Andrew Romanoff be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-andrew-romanoff-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599868928",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdc9e4200f5de00f8304e518e58d8d158bd85f99fecd23b42346935025af42644",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0xf322294dd6e22f3622fbdbe233af8bb4dbbacb22ad51b19ea4941807ab064a7f:1161948881913266102212166231639493205641095177041112439107081957203423266305:BUY",
     "time": 1798572627645,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0xae7b2d6c20ba73ceeb541708aedfeba578b276c011b512905b5a0e08a1af5986",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0xfbebf6078c884d3df6d7166416a7fc1e2e212db56745b571cd5acc08383d8cdf:730749136671122325881919754631268499663482304829173804685079957691751727104:BUY",
+    "time": 1798578324456,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs",
+    "slug": "dota2-yes-z10-2026-12-29",
+    "outcome": "Yellow Submarine",
+    "asset": "730749136671122325881919754631268499663482304829173804685079957691751727104",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfbebf6078c884d3df6d7166416a7fc1e2e212db56745b571cd5acc08383d8cdf",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
