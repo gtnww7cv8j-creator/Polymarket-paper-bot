@@ -11121,24 +11121,6 @@
     "reason": "trader paid 0.56 · trader bet $28 vs usual $14 (2.0x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game2 · 18.4 contracts avg 0.55 · fee $0.09"
   },
   {
-    "id": "0xd71561fa12246ec1b9ec8d2e5ed26c29991d855691830ebd31c1de2121956994:1227926172852894338120792445718144657819956027063781591504502559086051590656:BUY",
-    "time": 1798566630210,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-    "traderName": "juice-fruit",
-    "title": "Will Manchester City FC win on 2026-12-29?",
-    "slug": "epl-eve-mac-2026-12-29-mac",
-    "outcome": "Yes",
-    "asset": "1227926172852894338120792445718144657819956027063781591504502559086051590656",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd71561fa12246ec1b9ec8d2e5ed26c29991d855691830ebd31c1de2121956994",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x3db002f92df4ed7b5797af816e90710ab4ebc3b6081a9bb6c3e51a904ce168d5:1227926172852894338120792445718144657819956027063781591504502559086051590656:BUY",
     "time": 1798566630216,
     "status": "SKIPPED",
@@ -16593,5 +16575,23 @@
     "pnl": null,
     "sourceTx": "0xffa98dca5f9e2b54f34400367cac27f21817d70bbdc684377ea2f7d956f3b584",
     "reason": "price 0.988 outside 0.02-0.98"
+  },
+  {
+    "id": "0x44db2d10caa9c957476671e4edc765efb931a2c7cf78c7e121434db8089b3057:658370832665694932090297917376354941341166913831033825458813684625069572096:BUY",
+    "time": 1798571314143,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Pedro Pascal be nominated for Best Actor at the 2027 BAFTA Awards?",
+    "slug": "will-pedro-pascal-be-nominated-for-best-actor-at-the-2027-bafta-awards",
+    "outcome": "Yes",
+    "asset": "658370832665694932090297917376354941341166913831033825458813684625069572096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x44db2d10caa9c957476671e4edc765efb931a2c7cf78c7e121434db8089b3057",
+    "reason": "settles 2027-01-20, more than 2 days out"
   }
 ]
