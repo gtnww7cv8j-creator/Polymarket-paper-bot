@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x97767e5efd4c63fd42342a3de4f5ac2434ca20b90357fdec336071c23fa9bd76:1108200706271437504135495986824786886198371199881422963202225944837352327169:BUY",
-    "time": 1798519684136,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Hong Kong be 22°C on December 29?",
-    "slug": "highest-temperature-in-hong-kong-on-december-29-2026-22c",
-    "outcome": "No",
-    "asset": "1108200706271437504135495986824786886198371199881422963202225944837352327169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x97767e5efd4c63fd42342a3de4f5ac2434ca20b90357fdec336071c23fa9bd76",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x241b30b8bafd6f11e317c451057f6c5946c5e820019b023d876438b8f78e4e7e:1108200706271437504135495986824786886198371199881422963202225944837352327169:BUY",
     "time": 1798519684145,
     "status": "SKIPPED",
@@ -16264,5 +16246,40 @@
     "pnl": null,
     "sourceTx": "0x6b0621fe75987107109c6230badd058ce819e491b1f5ac507f4a5bcc7ec38c39",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xcb821203ec7e7f5d1bc6b5b1f6446ff86c4d52155d4dcfa7467307560852379f:1117395462351374764829076785681703810150152592073824485846515935032417191937:BUY",
+    "time": 1798525134323,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Beijing be 7°C on December 29?",
+    "slug": "highest-temperature-in-beijing-on-december-29-2026-7c",
+    "outcome": "No",
+    "asset": "1117395462351374764829076785681703810150152592073824485846515935032417191937",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcb821203ec7e7f5d1bc6b5b1f6446ff86c4d52155d4dcfa7467307560852379f",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:847972256812893173326171040694221397649072023871249395133373903312185720833",
+    "time": 1798525149820,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Timberwolves vs. Nuggets",
+    "slug": "nba-min-den-2026-12-28",
+    "outcome": "Nuggets",
+    "asset": "847972256812893173326171040694221397649072023871249395133373903312185720833",
+    "price": 0,
+    "shares": 81.61,
+    "usd": 0,
+    "pnl": -56.4431,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

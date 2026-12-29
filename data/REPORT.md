@@ -1,18 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 06:18:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 06:19:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.20 | **$7.20** | $142.79 | $63.60 | $15.20 | 5 | 75 / 60 / 17 |
+| $172.31 | **$7.31** | $142.79 | $7.16 | $15.20 | 4 | 75 / 61 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Timberwolves vs. Nuggets | Nuggets | $56.44 | $0.08 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
-| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
+| Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
 
@@ -20,6 +19,7 @@ _Updated Tue, 29 Dec 2026 06:18:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 06:19 | SETTLED | Timberwolves vs. Nuggets | Nuggets | $0.00 | -$56.44 | market resolved: lost (Polymarket US) |
 | 12-29 04:40 | SETTLED | Giants vs. Lions | Lions | $12.57 | $2.47 | market resolved: won (Polymarket US) |
 | 12-29 04:40 | SETTLED | Warriors vs. Suns | Warriors | $0.00 | -$3.46 | market resolved: lost (Polymarket US) |
 | 12-29 04:39 | SETTLED | Giants vs. Lions: O/U 50.5 | Under | $72.60 | $35.92 | market resolved: won (Polymarket US) |
@@ -59,4 +59,3 @@ _Updated Tue, 29 Dec 2026 06:18:36 GMT · paper money only · Polymarket US pric
 | 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.81 |  | trader paid 0.4900000603 · trader bet $1 vs usual $7 (0.2x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 1.6 contracts avg 0.5 · fee $0.01 |
 | 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-no-tor-2026-12-28-pos-4pt5/book -> rate limited |
 | 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $14.65 |  | trader paid 0.49 · trader bet $588 vs usual $7 (89.9x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 29 contracts avg 0.5 · fee $0.15 |
-| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $14.67 |  | trader paid 0.4900000002 · trader bet $137 vs usual $7 (21.0x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 29.04 contracts avg 0.5 · fee $0.15 |
