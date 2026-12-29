@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0xe98eafb594dd4418f9f9d1cbb329dc5448d1b6d9e74c6e050562fe13f6ddc208:1204152869821969619456265395384097195435189979636560899336857788747463262720:BUY",
-    "time": 1798556446542,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Japan’s December 2026 unemployment rate be 2.5%?",
-    "slug": "will-japans-december-2026-unemployment-rate-be-2pt5",
-    "outcome": "Yes",
-    "asset": "1204152869821969619456265395384097195435189979636560899336857788747463262720",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe98eafb594dd4418f9f9d1cbb329dc5448d1b6d9e74c6e050562fe13f6ddc208",
-    "reason": "settles 2027-01-29, more than 2 days out"
-  },
-  {
     "id": "0xab31827bcb75b9e71f0d83c831176089b786e7adb6d01d983ff757aec9480031:509827567169369121228921731700914880648178213205135685242831138732845826049:BUY",
     "time": 1798556446562,
     "status": "SKIPPED",
@@ -16481,5 +16463,23 @@
     "sourceTx": "0xf61559972b59a48be0a4702c74d55cda1fb5047e96c3c199cdb6a19d28e7591a",
     "fee": 0.01,
     "reason": "trader paid 0.5099999776 · trader bet $5 vs usual $27 (0.2x) · Polymarket US asc-nba-sa-mem-2026-12-29-neg-3pt5 · 1.82 contracts avg 0.51 · fee $0.01"
+  },
+  {
+    "id": "0x6b09c7582d92be1c9d24df40096bd4a04c218e64f2796810e2d65fccb9cbd1ee:764267362889014046787002522553382167113345405892019120499325896980734935040:BUY",
+    "time": 1798562185287,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump speak to Benjamin Netanyahu by January 31, 2027?",
+    "slug": "will-trump-speak-to-benjamin-netanyahu-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "764267362889014046787002522553382167113345405892019120499325896980734935040",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6b09c7582d92be1c9d24df40096bd4a04c218e64f2796810e2d65fccb9cbd1ee",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
