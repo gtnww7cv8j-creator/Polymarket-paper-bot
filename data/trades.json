@@ -10458,24 +10458,6 @@
     "reason": "trader paid 0.2600000014 · trader bet $22 vs usual $7 (3.0x) · trimmed to $0.17 by the $37.58 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.64 contracts avg 0.265 · fee $0.00"
   },
   {
-    "id": "0xa015fec2e63e2bbbafe42cd3b0fb8f4f6229e9efd9fb224dbead68774415a1fc:871776157568296895645246675593763321563825073095265121629797576678794330112:SELL",
-    "time": 1798505720444,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Spread: Celtics (-9.5)",
-    "slug": "nba-cle-bos-2026-12-28-spread-home-9pt5",
-    "outcome": "Celtics",
-    "asset": "871776157568296895645246675593763321563825073095265121629797576678794330112",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa015fec2e63e2bbbafe42cd3b0fb8f4f6229e9efd9fb224dbead68774415a1fc",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4b77905302a7459094d92c7cf9f2c33578d4923caf8c070e39723ce0f2812648:871776157568296895645246675593763321563825073095265121629797576678794330112:SELL",
     "time": 1798505720452,
     "status": "SKIPPED",
@@ -15970,5 +15952,23 @@
     "pnl": null,
     "sourceTx": "0xf75d6242e4077e57b6effee84e93fc4f3584c8269f07e4aedfb9d3102be204e7",
     "reason": "not enough cash ($0.50) for $0.6"
+  },
+  {
+    "id": "0x22b64b9b183050b1af873449216d371b8e2f66769036be1762bd712c192a5fb1:1122245227938984334340890709540465912359597802974218083008973911697112695809:BUY",
+    "time": 1798509336159,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Ankara be 4°C on December 29?",
+    "slug": "highest-temperature-in-ankara-on-december-29-2026-4c",
+    "outcome": "No",
+    "asset": "1122245227938984334340890709540465912359597802974218083008973911697112695809",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x22b64b9b183050b1af873449216d371b8e2f66769036be1762bd712c192a5fb1",
+    "reason": "not enough cash ($0.50) for $2.04"
   }
 ]
