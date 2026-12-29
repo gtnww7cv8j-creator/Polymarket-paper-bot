@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xeabc0ff93c19f63d24bf6fa3dd7128339c8b622e4d7c9606204b4e830cc8afd1:526232090675723702404839116826532237376863570450408695766909201767926333441:BUY",
-    "time": 1798529123737,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. aircraft carrier enters SOUTHCOM by March 31, 2027?",
-    "slug": "us-aircraft-carrier-enters-southcom-by-march-31-2027",
-    "outcome": "No",
-    "asset": "526232090675723702404839116826532237376863570450408695766909201767926333441",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeabc0ff93c19f63d24bf6fa3dd7128339c8b622e4d7c9606204b4e830cc8afd1",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xa9f8e56e04d02637046911f92fe65280b406823eb183a2d00bc1f65d189bba18:1160699745892328425083491438157321796235607268816082404359143618118026266625:BUY",
     "time": 1798529123799,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x962b692eb59e3972a78b260857afa5b1dc7ba84961cd421a3ad655901081005d",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xcab9382d8964c07d5af75987cec0b0b81e01e48006eb7800531c72a70b38e1aa:567024058741211133608154876396895368568701918455142024430059368941302579201:BUY",
+    "time": 1798537297609,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Bitcoin's cryptography be broken by December 31, 2027?",
+    "slug": "bitcoin-cryptography-broken-by-december-31-2027",
+    "outcome": "No",
+    "asset": "567024058741211133608154876396895368568701918455142024430059368941302579201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcab9382d8964c07d5af75987cec0b0b81e01e48006eb7800531c72a70b38e1aa",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
