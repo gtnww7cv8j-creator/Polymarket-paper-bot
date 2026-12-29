@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:01:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:02:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.29 | **$24.29** | $51.54 | $43.32 | $17.16 | 14 | 80 / 64 / 18 |
+| $189.11 | **$24.11** | $32.61 | $43.32 | $17.34 | 15 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -12,6 +12,7 @@ _Updated Tue, 29 Dec 2026 22:01:16 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $33.82 | xtxpleasecallme |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $18.70 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.75 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $18.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.14 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -29,6 +30,7 @@ _Updated Tue, 29 Dec 2026 22:01:16 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 22:01 | BUY | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 |  | trader paid 0.53 · trader bet $335 vs usual $44 (7.7x) · Polymarket US tsc-nba-hou-lal-2026-12-29-223pt5 · 35.37 contracts avg 0.53 · fee $0.18 |
 | 12-29 21:59 | BUY | Spread: Heat (-2.5) | Mavericks | $18.84 |  | trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18 |
 | 12-29 21:57 | BUY | Magic vs. Hornets: O/U 201.5 | Over | $18.64 |  | trader paid 0.56 · trader bet $7329 vs usual $27 (269.4x) · Polymarket US tsc-nba-orl-cha-2026-12-29-201pt5 · 32.98 contracts avg 0.56 · fee $0.17 |
 | 12-29 21:50 | BUY | 76ers vs. Kings: O/U 228.5 | Under | $18.81 |  | trader paid 0.54 · trader bet $957 vs usual $19 (49.4x) · Polymarket US tsc-nba-phi-sac-2026-12-29-228pt5 · 33.89 contracts avg 0.55 over 2 price levels · fee $0.17 |
@@ -68,4 +70,3 @@ _Updated Tue, 29 Dec 2026 22:01:16 GMT · paper money only · Polymarket US pric
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $11.46 |  | trader paid 0.68 · trader bet $129 vs usual $43 (3.0x) · trimmed to $11.46 by the $55.97 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 16.55 contracts avg 0.688 · fee $0.07 |
 | 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $7.71 |  | trader paid 0.68 · trader bet $66 vs usual $43 (1.5x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 11.13 contracts avg 0.688 · fee $0.05 |
 | 12-29 03:18 | BUY | Timberwolves vs. Nuggets | Nuggets | $9.88 |  | trader paid 0.68 · trader bet $61 vs usual $31 (2.0x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 14.29 contracts avg 0.687 · fee $0.06 |
-| 12-29 03:18 | BUY | Timberwolves vs. Nuggets | Nuggets | $1.31 |  | trader paid 0.68 · trader bet $8 vs usual $31 (0.3x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 1.89 contracts avg 0.687 · fee $0.01 |
