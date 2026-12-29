@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3ad225a3329e352390596228585734394bc7af35921e609e93d3af08a74a0786:1702595893700030168574598763415804962376552082827242883972017539295207227392:BUY",
-    "time": 1798524108174,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "W35 Pune: Polina Kuharenko vs Anya Arora AND Timberwolves vs. Nuggets",
-    "slug": "",
-    "outcome": "Yes",
-    "asset": "1702595893700030168574598763415804962376552082827242883972017539295207227392",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3ad225a3329e352390596228585734394bc7af35921e609e93d3af08a74a0786",
-    "reason": "no settle date"
-  },
-  {
     "id": "0x759b1dca43af9a1d5fb25d60f4169c2d486e08592c83b4718a55c48fa564a560:1012319138510397087538991245727370905764823134383345814892743154936947147777:BUY",
     "time": 1798524108431,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0xf623980af0b7e477a5d776a4bd187a7a17a5b039dcc650ef824b79e0f32fe152",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb183f93d8e26b66821e7957bff4c7d38dd05dd1c2559169f6ecaf4c31fe04d3e:938826891450981173014825166987475959413972351743191871208765835452478391553:BUY",
+    "time": 1798529580666,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Cape Town be 24°C on December 29?",
+    "slug": "highest-temperature-in-cape-town-on-december-29-2026-24c",
+    "outcome": "No",
+    "asset": "938826891450981173014825166987475959413972351743191871208765835452478391553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb183f93d8e26b66821e7957bff4c7d38dd05dd1c2559169f6ecaf4c31fe04d3e",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
