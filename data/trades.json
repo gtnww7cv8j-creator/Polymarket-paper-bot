@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x3f8f62cd9157e07a040e841dce3968589a2db9fa92d8964d745f42d43a1c006c:105327610666425915575462754910730522804895706916989789202710846075038896008886:BUY",
-    "time": 1798538163925,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Bank of Russia decrease the key rate by 50+ bps at the March meeting?",
-    "slug": "will-the-bank-of-russia-decrease-the-key-rate-by-50-bps-at-the-march-2027-meeting",
-    "outcome": "No",
-    "asset": "105327610666425915575462754910730522804895706916989789202710846075038896008886",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3f8f62cd9157e07a040e841dce3968589a2db9fa92d8964d745f42d43a1c006c",
-    "reason": "settles 2027-03-19, more than 2 days out"
-  },
-  {
     "id": "0x4ebf30e4fac53264da76939d7a4a516d54d9138985e2c97d57342b2346ac74c0:12844725474694039051219079651558226474420072969216652553781947626366504084029:BUY",
     "time": 1798538163938,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x1d4fbc4fd9e3daa3e8001358cfdd44652aadb9bc3b697f6dde7a6ebd3ab2737a",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0xe748c7f4d930a7ce2ec403c58fd74163cef91f24db38094864978a9a9ac5e550:887700720990738905042920083007914238064741883831879102783874630845277929473:BUY",
+    "time": 1798545905777,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 2-year Treasury yield hit 5.20% in 2027?",
+    "slug": "will-the-2-year-treasury-yield-hit-5-20-in-2027",
+    "outcome": "No",
+    "asset": "887700720990738905042920083007914238064741883831879102783874630845277929473",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe748c7f4d930a7ce2ec403c58fd74163cef91f24db38094864978a9a9ac5e550",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
