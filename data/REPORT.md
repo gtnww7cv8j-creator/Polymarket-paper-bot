@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:31:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:32:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $198.10 | **$33.10** | $66.77 | $40.95 | $17.34 | 13 | 81 / 65 / 18 |
+| $198.09 | **$33.09** | $66.77 | $40.95 | $17.34 | 13 | 81 / 65 / 19 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Tue, 29 Dec 2026 22:31:17 GMT · paper money only · Polymarket US pric
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.10 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.37 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.36 | 0xaa6c296a |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.39 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.29 | 0xaa6c296a |
 
@@ -28,6 +28,8 @@ _Updated Tue, 29 Dec 2026 22:31:17 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
+| 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
 | 12-29 22:15 | SETTLED | Will Manchester City FC win on 2026-12-29? | Yes | $0.00 | -$15.53 | market resolved: lost (Polymarket US) |
 | 12-29 22:09 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $34.16 | $13.15 | market resolved: won (Polymarket US) |
 | 12-29 22:01 | BUY | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 |  | trader paid 0.53 · trader bet $335 vs usual $44 (7.7x) · Polymarket US tsc-nba-hou-lal-2026-12-29-223pt5 · 35.37 contracts avg 0.53 · fee $0.18 |
@@ -66,5 +68,3 @@ _Updated Tue, 29 Dec 2026 22:31:17 GMT · paper money only · Polymarket US pric
 | 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.23 |  | trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00 |
 | 12-29 03:28 | BUY | Timberwolves vs. Nuggets | Nuggets | $0.25 |  | trader paid 0.68 · trader bet $6 vs usual $126 (0.1x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.36 contracts avg 0.686 · fee $0.00 |
 | 12-29 03:25 | SELL | Spread: Lions (-6.5) | Lions | $13.72 | $5.08 | sold 50% (mirrors trader) · Polymarket US 15.63 contracts avg 0.88 · fee $0.03 |
-| 12-29 03:19 | SELL | Spread: Lions (-6.5) | Lions | $12.84 | $4.20 | sold 33% (mirrors trader) · Polymarket US 15.62 contracts avg 0.825 (book ran out, partial) · fee $0.05 |
-| 12-29 03:19 | BUY | Timberwolves vs. Nuggets | Nuggets | $11.46 |  | trader paid 0.68 · trader bet $129 vs usual $43 (3.0x) · trimmed to $11.46 by the $55.97 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 16.55 contracts avg 0.688 · fee $0.07 |
