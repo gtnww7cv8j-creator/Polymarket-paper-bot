@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 01:56:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 01:57:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.11 | **$7.11** | $0.50 | -$20.20 | $14.71 | 9 | 71 / 59 / 17 |
+| $174.55 | **$9.55** | $0.50 | -$20.20 | $14.71 | 9 | 71 / 59 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Giants vs. Lions: O/U 50.5 | Under | $36.68 | $58.81 | BreakTheBank |
-| Spread: Lions (-6.5) | Lions | $34.57 | $37.61 | 0x958bdb8a |
-| Spread: Raptors (-4.5) | Raptors | $30.13 | $31.90 | BreakTheBank |
+| Giants vs. Lions: O/U 50.5 | Under | $36.68 | $62.44 | BreakTheBank |
+| Spread: Lions (-6.5) | Lions | $34.57 | $32.49 | 0x958bdb8a |
+| Spread: Raptors (-4.5) | Raptors | $30.13 | $36.68 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
-| Giants vs. Lions | Lions | $10.10 | $10.13 | surfandturf |
+| Giants vs. Lions | Lions | $10.10 | $9.26 | surfandturf |
 | Warriors vs. Suns | Warriors | $3.46 | $3.65 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
