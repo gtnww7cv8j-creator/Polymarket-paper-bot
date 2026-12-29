@@ -10401,24 +10401,6 @@
     "reason": "trader paid 0.54 · trader bet $6 vs usual $5525 (0.0x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 0.01 contracts avg 0.545 · fee $0.00"
   },
   {
-    "id": "0x2a923a28d7cdc0a69f219337473217bce8eb57f3ba0a0aac1a94024caa74707f:108361654932557974539513842429893473539174488435649448752384579419297186126130:BUY",
-    "time": 1798504818591,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Central Bank of Chile make no change to the monetary policy rate at the January meeting?",
-    "slug": "will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-january-2027-meeting",
-    "outcome": "Yes",
-    "asset": "108361654932557974539513842429893473539174488435649448752384579419297186126130",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2a923a28d7cdc0a69f219337473217bce8eb57f3ba0a0aac1a94024caa74707f",
-    "reason": "settles 2027-01-26, more than 2 days out"
-  },
-  {
     "id": "0xe38d19f1a8b491a21acc90675a286459b1bdac5bdb8414f35434f1a54ab8bbf4:1059479438603677077894230125683543887045583014377858360844577619011824523776:BUY",
     "time": 1798504892889,
     "status": "SKIPPED",
@@ -15913,5 +15895,23 @@
     "pnl": null,
     "sourceTx": "0xec03a41cac157e19fc65c4e0f94fcf31953199797e9c4220ee97f4828ff25b54",
     "reason": "price 0.987342648 outside 0.02-0.98"
+  },
+  {
+    "id": "0x2bb40576583a11e36a559cd84175641003d912c97cd79ff3c9b52cf20c952f18:593717246263933858081756332796418331897674521084074073826439604112673734656:BUY",
+    "time": 1798508298677,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kraken's valuation hit (HIGH) $12.5B by June 30, 2027?",
+    "slug": "will-krakens-valuation-hit-high-125b-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "593717246263933858081756332796418331897674521084074073826439604112673734656",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2bb40576583a11e36a559cd84175641003d912c97cd79ff3c9b52cf20c952f18",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
