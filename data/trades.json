@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xad719e015b79ce0d303a50a7360584ed6f371f3a3aa09f3c11f20c3e5490f27a:919231612757007087467833995154922008685709901022193508665779360594426593280:BUY",
-    "time": 1798521241046,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will NVIDIA be the 2nd largest company by market cap end of February 2027?",
-    "slug": "will-nvidia-be-the-second-largest-company-in-the-world-by-market-cap-on-february-28-2027",
-    "outcome": "Yes",
-    "asset": "919231612757007087467833995154922008685709901022193508665779360594426593280",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad719e015b79ce0d303a50a7360584ed6f371f3a3aa09f3c11f20c3e5490f27a",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0x8c8e1f84e528416638b69eafc90854ca02af2c15371e5aa78e43914934ddfa16:656353040810101916530446848870093510932573642850123953393184357438657134592:BUY",
     "time": 1798521241053,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x43c9522b7ea893b690b36330199185767f62226845cb8d1a19433a927ad95a34",
     "reason": "not offered on Polymarket US: different weather station (KLGA vs KNYC on Polymarket US)"
+  },
+  {
+    "id": "0x74437de2b6a924c3da05b8661bf165ca36411e6accda78dac9e81e4264260489:571254719961491491097172950403011139712360605071917605500223081832459010048:BUY",
+    "time": 1798527245857,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kraken's valuation hit (LOW) $5B by June 30, 2027?",
+    "slug": "will-krakens-valuation-hit-low-5b-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "571254719961491491097172950403011139712360605071917605500223081832459010048",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x74437de2b6a924c3da05b8661bf165ca36411e6accda78dac9e81e4264260489",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
