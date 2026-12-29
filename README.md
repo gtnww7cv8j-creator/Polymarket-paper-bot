@@ -30,6 +30,7 @@ Dec 31, 2026; banker's rounding to the cent per order). Settles from Polymarket 
 maps, weather, crypto and politics are skipped as "not offered on Polymarket US". Turn off with `US_ONLY=0`.
 Bets opened before the switch keep using international prices until they settle.
 
+- **One buy per bet** (Michael, Dec 29): once a bet is bought, later buys of it (any trader, adds, live) are skipped, and a bet that was sold is never bought again. The 25% cap applies to that single buy.
 - **Live trading is not wired up.** `MODE=live` refuses to run.
 
 ## Running on GitHub (Mac can be off)

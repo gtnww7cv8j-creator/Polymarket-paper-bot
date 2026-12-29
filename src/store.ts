@@ -18,6 +18,7 @@ export type State = {
   mode: string; startingCash: number; cash: number; realizedPnl: number;
   followed: Leader[]; lastSeen: Record<string, number>; seenTx: string[];
   positions: Record<string, Position>; updatedAt: number; startedAt: number;
+  bought?: string[]; // every market (conditionId) and outcome token we have ever bought this run: one buy per bet
 };
 export type LogEntry = {
   id: string; time: number; status: "FILLED" | "SKIPPED" | "FAILED" | "REDEEMED";

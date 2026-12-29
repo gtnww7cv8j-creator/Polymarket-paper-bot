@@ -3,7 +3,7 @@
 import { config } from "./config.ts";
 import { getMarketMeta, getBestAsk, getLeaders, getTrades, getMidpoint, getResolution, getTraderPositionSize, type Trade, type Leader } from "./api.ts";
 import { findUsEvent, matchMarket, matchShipping, matchWeather, usQuote, usSettlement, usFill } from "./us.ts";
-import { loadState, saveState, appendTrade, type State, type LogEntry } from "./store.ts";
+import { loadState, saveState, appendTrade, loadTrades, type State, type LogEntry } from "./store.ts";
 
 if (config.mode !== "paper") {
   console.error(`MODE=${config.mode} is not supported. This bot only paper-trades; live trading has not been set up.`);
@@ -46,6 +46,11 @@ import { isCrypto, coinOf, questionOf } from "./rules.ts";
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
+  // One buy per bet (Michael, Dec 29): no adds from any trader, and no buying back a bet we already sold.
+  const held = Object.values(s.positions).find((p) => p.conditionId === t.conditionId);
+  if (held) return appendTrade(entry(t, who, { reason: held.asset === t.asset ? "already bought this bet; one buy per bet, no adds" : `we already hold the other side (${held.outcome})` }));
+  if ((s.bought ??= []).includes(t.conditionId) || s.bought.includes(t.asset))
+    return appendTrade(entry(t, who, { reason: "already bought this bet earlier; one buy per bet, no rebuys" }));
   const meta = await getMarketMeta(t.conditionId);
   const { end, game, kind } = meta;
   if (!end || end - Date.now() > config.maxDaysToSettle * 864e5)
@@ -146,6 +151,7 @@ async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: 
   pos.shares = r4(pos.shares + shares); pos.cost = r4(pos.cost + paid); pos.lastPrice = price;
   if (us) pos.fees = r4((pos.fees ?? 0) + fee);
   s.positions[t.asset] = pos;
+  (s.bought ??= []).push(t.conditionId, t.asset);
   s.cash = r4(s.cash - paid);
   const how = usFillRes ? ` · Polymarket US ${us!.slug} · ${shares} contracts avg ${price}${usFillRes.levels > 1 ? ` over ${usFillRes.levels} price levels` : ""}${usFillRes.partial ? " (book ran out, partial fill)" : ""} · fee $${fee.toFixed(2)}` : "";
   appendTrade(entry(t, who, { status: "FILLED", price, shares, usd: paid, fee: us ? fee : undefined, reason: note + how }));
@@ -254,6 +260,10 @@ async function cycle(s: State) {
 
 async function main() {
   const s = loadState();
+  // Backfill the one-buy-per-bet list from this run's log and open bets.
+  s.bought ??= [];
+  for (const t of loadTrades()) if (t.side === "BUY" && t.status === "FILLED" && !s.bought.includes(t.asset)) s.bought.push(t.asset);
+  for (const p of Object.values(s.positions)) if (!s.bought.includes(p.conditionId)) s.bought.push(p.conditionId, p.asset);
   console.log(`Polymarket copy bot — PAPER mode, base $${config.tradeUsd}/trade ($${config.minStakeUsd}-$${config.maxStakeUsd}, scaled to trader conviction), polling every ${config.pollMs / 1000}s, cash $${s.cash.toFixed(2)}`);
   await refreshLeaders(s);
   saveState(s);
