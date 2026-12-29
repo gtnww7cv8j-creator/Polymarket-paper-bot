@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 08:15:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 08:16:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.31 | **$7.31** | $142.79 | $7.16 | $15.20 | 4 | 75 / 61 / 17 |
+| $172.31 | **$7.31** | $142.79 | $7.16 | $15.20 | 4 | 75 / 61 / 18 |
 
 ## Open bets
 
@@ -19,6 +19,7 @@ _Updated Tue, 29 Dec 2026 08:15:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 08:16 | BUY | Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-laxhigh-2026-12-30-gte60lt61f/book -> rate limited |
 | 12-29 06:19 | SETTLED | Timberwolves vs. Nuggets | Nuggets | $0.00 | -$56.44 | market resolved: lost (Polymarket US) |
 | 12-29 04:40 | SETTLED | Giants vs. Lions | Lions | $12.57 | $2.47 | market resolved: won (Polymarket US) |
 | 12-29 04:40 | SETTLED | Warriors vs. Suns | Warriors | $0.00 | -$3.46 | market resolved: lost (Polymarket US) |
@@ -58,4 +59,3 @@ _Updated Tue, 29 Dec 2026 08:15:53 GMT · paper money only · Polymarket US pric
 | 12-29 00:29 | BUY | Giants vs. Lions | Giants | $0.01 |  | trader paid 0.2600000078 · trader bet $3 vs usual $7 (0.5x) · trimmed to $0.01 by the $36.91 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.03 contracts avg 0.265 · fee $0.00 |
 | 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.81 |  | trader paid 0.4900000603 · trader bet $1 vs usual $7 (0.2x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 1.6 contracts avg 0.5 · fee $0.01 |
 | 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-no-tor-2026-12-28-pos-4pt5/book -> rate limited |
-| 12-29 00:11 | BUY | Spread: Raptors (-4.5) | Raptors | $14.65 |  | trader paid 0.49 · trader bet $588 vs usual $7 (89.9x) · Polymarket US asc-nba-no-tor-2026-12-28-pos-4pt5 · 29 contracts avg 0.5 · fee $0.15 |
