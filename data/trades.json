@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x17fb52967cab4ac58bf6b89ac1caf2dabaa92f9ccdc94ad5091ea736c099660b:1182654217924649780935023814140100779089216169209020572724516046294640232193:BUY",
-    "time": 1798519824776,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Chongqing be 12°C on December 29?",
-    "slug": "highest-temperature-in-chongqing-on-december-29-2026-12c",
-    "outcome": "No",
-    "asset": "1182654217924649780935023814140100779089216169209020572724516046294640232193",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x17fb52967cab4ac58bf6b89ac1caf2dabaa92f9ccdc94ad5091ea736c099660b",
-    "reason": "price 0.995 outside 0.02-0.98"
-  },
-  {
     "id": "0xe8ab2664cc7fa2f263c2a7212079c05b2886f4dd2cb0dbaeaf0946b172ab6124:1251318401687746407532986001193523329524815196304517860155649733139722406400:BUY",
     "time": 1798519871273,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x1c5342a8d1011effd51b889286f0fea9ee7d78d2376cc76871348bd4069940dd",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0x7b2eae3fd1aa37d38c2f7220651d2d8dc3edf6396113733c5a9f07f90282a7b0:1117395462351374764829076785681703810150152592073824485846515935032417191937:BUY",
+    "time": 1798525456072,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Beijing be 7°C on December 29?",
+    "slug": "highest-temperature-in-beijing-on-december-29-2026-7c",
+    "outcome": "No",
+    "asset": "1117395462351374764829076785681703810150152592073824485846515935032417191937",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7b2eae3fd1aa37d38c2f7220651d2d8dc3edf6396113733c5a9f07f90282a7b0",
+    "reason": "too small: would be $0.00, minimum is $0.01"
   }
 ]
