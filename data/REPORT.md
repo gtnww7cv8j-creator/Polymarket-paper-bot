@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 01:59:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 02:00:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $175.48 | **$10.48** | $0.50 | -$20.20 | $14.71 | 9 | 71 / 59 / 17 |
+| $178.61 | **$13.61** | $0.50 | -$20.20 | $14.71 | 9 | 71 / 59 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Giants vs. Lions: O/U 50.5 | Under | $36.68 | $62.44 | BreakTheBank |
-| Spread: Lions (-6.5) | Lions | $34.57 | $33.43 | 0x958bdb8a |
+| Spread: Lions (-6.5) | Lions | $34.57 | $36.56 | 0x958bdb8a |
 | Spread: Raptors (-4.5) | Raptors | $30.13 | $36.68 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
