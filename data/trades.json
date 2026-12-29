@@ -11379,24 +11379,6 @@
     "reason": "trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18"
   },
   {
-    "id": "0x582b4e748d718c918bf519f4f4a4cf97dbf6bdf983993dd69496e5635768a5fb:1283188467005386470483231095063291555993435233697585192493311617009335665153:BUY",
-    "time": 1798581698697,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Seattle be between 40°F and 41°F on December 30?",
-    "slug": "highest-temperature-in-seattle-on-december-30-2026-40f-41f",
-    "outcome": "No",
-    "asset": "1283188467005386470483231095063291555993435233697585192493311617009335665153",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x582b4e748d718c918bf519f4f4a4cf97dbf6bdf983993dd69496e5635768a5fb",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x22519a8cde040aa0b2d73466f80f370ddc982aba44328817cf6a416824241ae8:1283188467005386470483231095063291555993435233697585192493311617009335666945:BUY",
     "time": 1798581698731,
     "status": "SKIPPED",
@@ -16900,5 +16882,23 @@
     "pnl": null,
     "sourceTx": "0x717e26010cc0dcc8953172c364c7d2fe75ce4b1edf142a86327542451ed3f3e4",
     "reason": "settles 2027-04-18, more than 2 days out"
+  },
+  {
+    "id": "0x625a9a8b4b06d4d1b7f758af9434e7579eab08e475df86b9d5892042b17cd7b2:82234004378687716222574319391103443663827419845039274431236575112407593557723:BUY",
+    "time": 1798587354488,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Octane (Don Toliver) win Best Rap Album at the 69th Annual GRAMMY Awards?",
+    "slug": "will-octane-don-toliver-win-best-rap-album-at-the-69th-annual-grammy-awards-20260805190947710",
+    "outcome": "Yes",
+    "asset": "82234004378687716222574319391103443663827419845039274431236575112407593557723",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x625a9a8b4b06d4d1b7f758af9434e7579eab08e475df86b9d5892042b17cd7b2",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
