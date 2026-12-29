@@ -10741,24 +10741,6 @@
     "reason": "sold 33% (mirrors trader) · Polymarket US 15.62 contracts avg 0.825 (book ran out, partial) · fee $0.05"
   },
   {
-    "id": "0x9bb31b99b789996ff35ea76f86e3a871061216bc1337c949a1258223a07c80f8:41643125844230270325633105758339308562064317355327563205497454018940923422351:BUY",
-    "time": 1798514494616,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will ON's Worlds 2026 skin be Alistar?",
-    "slug": "will-ons-worlds-2026-skin-be-alistar",
-    "outcome": "No",
-    "asset": "41643125844230270325633105758339308562064317355327563205497454018940923422351",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9bb31b99b789996ff35ea76f86e3a871061216bc1337c949a1258223a07c80f8",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xe3ea3052515c5924ce3ed91145a0e16deeddc4ca1293d52b9d46d4f1bdf779fe:106083570350323450970842978066793512390700018347743521109645845881390672554813:BUY",
     "time": 1798514494757,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "usd": 12.57,
     "pnl": 2.4737,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x7795c534fa2d9d79b8201ffcd20bf1398aa5f25b5ef811a77919c1e2badc855d:105246735098129196326658815077771273170873052179211269064939429733878979169353:BUY",
+    "time": 1798519330544,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Klitschko out as Kyiv mayor by June 30, 2027?",
+    "slug": "klitschko-out-as-kyiv-mayor-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "105246735098129196326658815077771273170873052179211269064939429733878979169353",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7795c534fa2d9d79b8201ffcd20bf1398aa5f25b5ef811a77919c1e2badc855d",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
