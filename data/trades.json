@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x968f69d8c5ec7eb303977e3773f191fb9dfd7d2fc9468745eb4c4be140d7ebaf:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
-    "time": 1798527337996,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-    "traderName": "ndb1",
-    "title": "Will no Fed rate cuts happen in 2027?",
-    "slug": "will-no-fed-rate-cuts-happen-in-2027",
-    "outcome": "Yes",
-    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x968f69d8c5ec7eb303977e3773f191fb9dfd7d2fc9468745eb4c4be140d7ebaf",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xaf70332ed6b027b80b812f83a4243b85ce75a013ca82299c228163508eb36883:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
     "time": 1798527338001,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0xac5c5dff647f27ef8d3975990a81887e34f5446ebfed40dfd10d033346ce79a2",
     "reason": "price 0.005 outside 0.02-0.98"
+  },
+  {
+    "id": "0xf4599f66ed9f4cac2158bfe7d9d0c1b956b3e9dd0f5a103d533f907316785f7a:18466512388258713328017942536921954469195680551576154095796318442933482743540:BUY",
+    "time": 1798534071389,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Gemini Krypton released by March 31, 2027?",
+    "slug": "gemini-krypton-released-by-march-31-2027-20261110",
+    "outcome": "Yes",
+    "asset": "18466512388258713328017942536921954469195680551576154095796318442933482743540",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf4599f66ed9f4cac2158bfe7d9d0c1b956b3e9dd0f5a103d533f907316785f7a",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
