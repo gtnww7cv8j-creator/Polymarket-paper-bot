@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 18:36:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 18:38:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.34 | **-$2.66** | $119.40 | -$1.66 | $15.86 | 7 | 78 / 63 / 18 |
+| $162.17 | **-$2.83** | $103.18 | -$1.66 | $16.03 | 8 | 78 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $16.27 | BreakTheBank |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $16.06 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.27 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.62 | xtxpleasecallme |
@@ -22,6 +23,7 @@ _Updated Tue, 29 Dec 2026 18:36:58 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 18:37 | BUY | Spread: South Carolina (-14.5) | South Carolina | $16.23 |  | trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17 |
 | 12-29 18:14 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $18.40 | $8.19 | market resolved: won (Polymarket US) |
 | 12-29 17:18 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $10.21 |  | trader paid 0.56 · trader bet $28 vs usual $14 (2.0x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game2 · 18.4 contracts avg 0.55 · fee $0.09 |
 | 12-29 16:46 | BUY | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 |  | trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13 |
@@ -61,4 +63,3 @@ _Updated Tue, 29 Dec 2026 18:36:58 GMT · paper money only · Polymarket US pric
 | 12-29 01:14 | SELL | Giants vs. Lions | Giants | $34.52 | -$3.06 | sold 100% (mirrors trader) · Polymarket US 139.71 contracts avg 0.251 · fee $0.55 |
 | 12-29 00:47 | BUY | Giants vs. Lions | Giants | $0.17 |  | trader paid 0.2600000014 · trader bet $22 vs usual $7 (3.0x) · trimmed to $0.17 by the $37.58 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.64 contracts avg 0.265 · fee $0.00 |
 | 12-29 00:47 | BUY | Giants vs. Lions | Giants | $0.20 |  | trader paid 0.2600000012 · trader bet $35 vs usual $7 (4.7x) · trimmed to $0.2 by the $37.41 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.75 contracts avg 0.265 · fee $0.00 |
-| 12-29 00:46 | BUY | Giants vs. Lions | Giants | $0.27 |  | trader paid 0.2600000012 · trader bet $35 vs usual $7 (4.7x) · trimmed to $0.27 by the $37.21 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 1.01 contracts avg 0.265 · fee $0.00 |
