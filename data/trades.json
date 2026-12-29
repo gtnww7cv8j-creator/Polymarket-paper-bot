@@ -11231,24 +11231,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0dbf995a497c80d2ffcd650dac512bbfe9231a6f32601123cf3af3da70f804df:1010312590771190316345378773196543352888110014994738029357804149728599868416:BUY",
-    "time": 1798573320993,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jena Griswold be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-jena-griswold-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599868416",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0dbf995a497c80d2ffcd650dac512bbfe9231a6f32601123cf3af3da70f804df",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0xb3f9e8142aa296408e50d0c6644b3c655d9f344b1440ca5e937d44cb797c835f:1010312590771190316345378773196543352888110014994738029357804149728599867904:BUY",
     "time": 1798573321026,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0xa321e86edbae1c0ad5c9553847821e297088939d62286304c7e7701531af2391",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x96b8702fbce72cd635c0c4e91ec3277da419116c97f85f8ae779cdc807a06fbc:35830865909371211147986255298921852792719233392142696279821091775574995407642:BUY",
+    "time": 1798579371136,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dallas Mavericks advance to the Western Conference Finals in the 2027 NBA Playoffs?",
+    "slug": "will-dallas-mavericks-advance-to-the-western-conference-finals-in-the-2027-nba-playoffs",
+    "outcome": "No",
+    "asset": "35830865909371211147986255298921852792719233392142696279821091775574995407642",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x96b8702fbce72cd635c0c4e91ec3277da419116c97f85f8ae779cdc807a06fbc",
+    "reason": "settles 2027-05-25, more than 2 days out"
   }
 ]
