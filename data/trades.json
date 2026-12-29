@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0x9758068095709e4f2ffa5fd7968709fd3af571e63603b47ed01cd8dc258c47e3:34108567465278893245761122001959783072215909136239877599598923823560345641615:BUY",
-    "time": 1798557822092,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Parma be relegated from the 2026-27 Serie A?",
-    "slug": "will-parma-be-relegated-from-serie-a-2026-27",
-    "outcome": "No",
-    "asset": "34108567465278893245761122001959783072215909136239877599598923823560345641615",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9758068095709e4f2ffa5fd7968709fd3af571e63603b47ed01cd8dc258c47e3",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x0d0e2b26e6c3b383d333ed087d6276f9cf1ef38c68548c1159eafcef493493b6:781249853867956224644590116922961330253187082259395843937973780753393123329:BUY",
     "time": 1798557822114,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0xd66585529e9ccf200a486fc488fa1eb9e20b260d10d12e096dbac50a002a5801",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0x068a1b74fb9797ef50c8bccd06f0d1e94092776d85bf17892471606963f31ecb:53463783859029318811611263605580812009217542197271002955854180062930736408653:BUY",
+    "time": 1798564836832,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will EU emergency diesel stocks be at least 37M tonnes at end of December 2026?",
+    "slug": "will-eu-emergency-diesel-stocks-be-at-least-37m-tonnes-at-end-of-december-2026",
+    "outcome": "Yes",
+    "asset": "53463783859029318811611263605580812009217542197271002955854180062930736408653",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x068a1b74fb9797ef50c8bccd06f0d1e94092776d85bf17892471606963f31ecb",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
