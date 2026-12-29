@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0x7b08d505bf546fc277d4de4ab1b553673867c28c5967b45b005962cd85bdea8a:542525503373526085041199744090580444877204003110599464215335774104005378049:BUY",
-    "time": 1798553746090,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Epic Games' valuation hit (LOW) $6B by December 31, 2027?",
-    "slug": "will-epic-games-valuation-hit-low-6b-by-december-31-2027",
-    "outcome": "No",
-    "asset": "542525503373526085041199744090580444877204003110599464215335774104005378049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7b08d505bf546fc277d4de4ab1b553673867c28c5967b45b005962cd85bdea8a",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xe8f421e6fb74c150508369db811bb75efbea8c1d69e26d920ba7d5648241e207:1199086533128804950466845896068375492328007455996974147109691004248574132224:BUY",
     "time": 1798553746118,
     "status": "SKIPPED",
@@ -16411,5 +16393,23 @@
     "pnl": null,
     "sourceTx": "0x60b54e0598121b4eea3977781d1913a22103b4e0006ddfeec21ae702f708c4ef",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x58f27e4f36c68396490ac32903c236d25aeb3e3d8b51e6c7fce4da204359aadf:52431896929471929798410098174890267595234933407163210717401662550981128707231:BUY",
+    "time": 1798558370028,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will EU emergency diesel stocks be at least 37M tonnes at end of December 2026?",
+    "slug": "will-eu-emergency-diesel-stocks-be-at-least-37m-tonnes-at-end-of-december-2026",
+    "outcome": "No",
+    "asset": "52431896929471929798410098174890267595234933407163210717401662550981128707231",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x58f27e4f36c68396490ac32903c236d25aeb3e3d8b51e6c7fce4da204359aadf",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
