@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 13:11:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 13:12:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.10 | **$7.10** | $135.52 | $4.42 | $15.30 | 4 | 75 / 62 / 18 |
+| $171.93 | **$6.93** | $118.31 | $4.42 | $15.47 | 5 | 75 / 62 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $17.21 | $17.04 | xtxpleasecallme |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
@@ -19,6 +20,7 @@ _Updated Tue, 29 Dec 2026 13:11:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 13:12 | BUY | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $17.21 |  | trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17 |
 | 12-29 13:08 | SETTLED | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.00 | -$2.74 | market resolved: lost (Polymarket US) |
 | 12-29 09:19 | BUY | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 |  | trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10 |
 | 12-29 08:16 | BUY | Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-laxhigh-2026-12-30-gte60lt61f/book -> rate limited |
@@ -58,4 +60,3 @@ _Updated Tue, 29 Dec 2026 13:11:55 GMT · paper money only · Polymarket US pric
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $14.71 |  | trader paid 0.49 · trader bet $32253 vs usual $5 (6450.5x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 29.12 contracts avg 0.5 · fee $0.15 |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $1.92 |  | trader paid 0.4900000484 · trader bet $2 vs usual $5 (0.4x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 3.8 contracts avg 0.5 · fee $0.02 |
 | 12-29 00:29 | BUY | Giants vs. Lions | Giants | $0.03 |  | trader paid 0.2600000266 · trader bet $2 vs usual $7 (0.3x) · trimmed to $0.03 by the $36.94 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.11 contracts avg 0.265 · fee $0.00 |
-| 12-29 00:29 | BUY | Giants vs. Lions | Giants | $0.01 |  | trader paid 0.2600000078 · trader bet $3 vs usual $7 (0.5x) · trimmed to $0.01 by the $36.91 bet limit · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 0.03 contracts avg 0.265 · fee $0.00 |

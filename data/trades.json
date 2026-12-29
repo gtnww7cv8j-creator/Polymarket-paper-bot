@@ -16335,5 +16335,24 @@
     "pnl": null,
     "sourceTx": "0x1eebdc26af0a5c09aa637638901c76d40c84d7cd199bbd038b577b97369c5526",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x50d6b7246a3cdfcb987156df805e798fa847b13b7b165df424956a38565f7194:726980707822737614773480841826530579864753403328484152287098566960109060097:BUY",
+    "time": 1798549935149,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs",
+    "slug": "dota2-z10-legend1-2026-12-29",
+    "outcome": "Legends Gaming",
+    "asset": "726980707822737614773480841826530579864753403328484152287098566960109060097",
+    "price": 0.5076,
+    "shares": 33.57,
+    "usd": 17.2093,
+    "pnl": null,
+    "sourceTx": "0x50d6b7246a3cdfcb987156df805e798fa847b13b7b165df424956a38565f7194",
+    "fee": 0.17,
+    "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   }
 ]
