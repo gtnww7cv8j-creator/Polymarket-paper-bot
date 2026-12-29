@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xddf5c2f47daa42f01b0c7dd7daffa651db06de0e47ffc1ade099abce0b1a9e68:19711067533928519451143641276418784557422051777106854506148784951443257917778:BUY",
-    "time": 1798527429296,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Ex-Cuba leader Raul Castro in US custody by March 31, 2027?",
-    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-march-31-2027",
-    "outcome": "No",
-    "asset": "19711067533928519451143641276418784557422051777106854506148784951443257917778",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xddf5c2f47daa42f01b0c7dd7daffa651db06de0e47ffc1ade099abce0b1a9e68",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x9fffc49d355871fb73a26408b2f1f35a3741ff44368e77b7106edb336a7a6661:1122245227938984334340890709540465912359597802974218083008973911697112695809:BUY",
     "time": 1798527429990,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0xc90da6786c583b42e791b7b9909392797a4780c7f2227e1c83e324e72f39bac9",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0x96f87f111db65e4c18f1fdfadf274268657b8c875c71cba718f68e8bc4ae6425:55826050039150551405431987608139350512265169246638457091111439917749469990474:BUY",
+    "time": 1798534661406,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Howard Lutnick out as Secretary of Commerce by June 30, 2027?",
+    "slug": "howard-lutnick-out-as-secretary-of-commerce-by-june-30-2027",
+    "outcome": "No",
+    "asset": "55826050039150551405431987608139350512265169246638457091111439917749469990474",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x96f87f111db65e4c18f1fdfadf274268657b8c875c71cba718f68e8bc4ae6425",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
