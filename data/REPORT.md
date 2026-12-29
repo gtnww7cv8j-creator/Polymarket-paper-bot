@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 22:36:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 22:37:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.49 | **$24.49** | $66.77 | $40.95 | $17.34 | 13 | 81 / 65 / 19 |
+| $189.12 | **$24.12** | $66.77 | $40.95 | $17.34 | 13 | 81 / 65 / 19 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Tue, 29 Dec 2026 22:36:28 GMT · paper money only · Polymarket US pric
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $17.97 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $18.48 | 0x4bff30af |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.64 | 0x4bff30af |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.27 | 0x4bff30af |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.02 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | 0xaa6c296a |
