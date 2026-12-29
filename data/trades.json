@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xaf70332ed6b027b80b812f83a4243b85ce75a013ca82299c228163508eb36883:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
-    "time": 1798527338001,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-    "traderName": "ndb1",
-    "title": "Will no Fed rate cuts happen in 2027?",
-    "slug": "will-no-fed-rate-cuts-happen-in-2027",
-    "outcome": "Yes",
-    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf70332ed6b027b80b812f83a4243b85ce75a013ca82299c228163508eb36883",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb9c0813261281ab671bf7341432c8d026709c3425ee8e6cd943cfcd2db2ce0f4:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
     "time": 1798527338007,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0xf4599f66ed9f4cac2158bfe7d9d0c1b956b3e9dd0f5a103d533f907316785f7a",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x6c09504bb52617271caf2b18c21186f98933d1f20226a6ada922e63efc7ff463:684546924299867222180081915694806298769776885467886617716164232868958044160:BUY",
+    "time": 1798534162569,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kraken's valuation hit (LOW) $5B by December 31, 2027?",
+    "slug": "will-krakens-valuation-hit-low-5b-by-december-31-2027",
+    "outcome": "Yes",
+    "asset": "684546924299867222180081915694806298769776885467886617716164232868958044160",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6c09504bb52617271caf2b18c21186f98933d1f20226a6ada922e63efc7ff463",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
