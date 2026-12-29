@@ -10798,24 +10798,6 @@
     "reason": "trader paid 0.68 · trader bet $3859 vs usual $126 (30.6x) · trimmed to $0.23 by the $56.45 bet limit · Polymarket US aec-nba-min-den-2026-12-28-v2 · 0.33 contracts avg 0.686 · fee $0.00"
   },
   {
-    "id": "0xad6ca30b0c58668ba9ff0c21029da9d6e9fa7d2a37fc995c656978d1fa4f5945:525949300904435941267651781263724208657838618190648589502265424814180139009:BUY",
-    "time": 1798514902797,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-    "traderName": "justwins",
-    "title": "San Jose Sharks vs. Winnipeg Jets",
-    "slug": "nhl-sj-wpg-2026-12-28",
-    "outcome": "Winnipeg Jets",
-    "asset": "525949300904435941267651781263724208657838618190648589502265424814180139009",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xad6ca30b0c58668ba9ff0c21029da9d6e9fa7d2a37fc995c656978d1fa4f5945",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0xd88f5ecb7af043422878c078d29a45fdda46ac0fd051c3cf41cc7614c61998c3:525949300904435941267651781263724208657838618190648589502265424814180139009:BUY",
     "time": 1798514902803,
     "status": "SKIPPED",
@@ -16264,5 +16246,23 @@
     "pnl": null,
     "sourceTx": "0x147325771b54221f4dd19935e88b0d7eca5894d2ef09ffd8225d67431707d30c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xb255f272dde9894429fda14cc3e56af432a57ea595a6b01e997ae93210a24091:1175012481206172212841232986486967020082894674928392017579434478722418213377:BUY",
+    "time": 1798520160488,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the lowest temperature in Miami be between 56°F and 57°F on December 28?",
+    "slug": "lowest-temperature-in-miami-on-december-28-2026-56f-57f",
+    "outcome": "No",
+    "asset": "1175012481206172212841232986486967020082894674928392017579434478722418213377",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb255f272dde9894429fda14cc3e56af432a57ea595a6b01e997ae93210a24091",
+    "reason": "price 0.999 outside 0.02-0.98"
   }
 ]
