@@ -5213,7 +5213,7 @@
       "cost": 34.5699,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798405632230,
-      "lastPrice": 0.6805,
+      "lastPrice": 0.6755,
       "game": "nfl-nyg-det-2026-12-29",
       "crypto": false,
       "question": "nfl-nyg-det-2026-12-29:spreads",
@@ -5366,6 +5366,6 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798509981015,
+  "updatedAt": 1798510010665,
   "startedAt": 1798025360029
 }
