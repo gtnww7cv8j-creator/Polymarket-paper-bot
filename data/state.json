@@ -5233,7 +5233,7 @@
       "cost": 0.3772,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555530090,
-      "lastPrice": 0.43,
+      "lastPrice": 0.48,
       "game": "cbb-delst-rutger-2026-12-29",
       "crypto": false,
       "question": "cbb-delst-rutger-2026-12-29:totals",
@@ -5359,7 +5359,7 @@
       "cost": 18.6388,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581444155,
-      "lastPrice": 0.5748,
+      "lastPrice": 0.58,
       "game": "nba-orl-cha-2026-12-29",
       "crypto": false,
       "question": "nba-orl-cha-2026-12-29:totals",
@@ -5404,7 +5404,7 @@
       "fees": 0.18
     }
   },
-  "updatedAt": 1798585391546,
+  "updatedAt": 1798585448988,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
