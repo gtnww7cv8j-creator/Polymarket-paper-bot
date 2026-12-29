@@ -11195,24 +11195,6 @@
     "reason": "trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00"
   },
   {
-    "id": "0x27bb876f18463cac5cd8c6d66e361cf60e4e6103e8c7fef4a289e4ab8e2948f7:109592678904810057002493483716660995296395997473352977641574408716547799045975:BUY",
-    "time": 1798571390540,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-    "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-    "outcome": "No",
-    "asset": "109592678904810057002493483716660995296395997473352977641574408716547799045975",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x27bb876f18463cac5cd8c6d66e361cf60e4e6103e8c7fef4a289e4ab8e2948f7",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x0d88e4d8ffc7f9d50f4efe263a7486b4b857e3ba056231cfcdd7c912c9a0f547:36342864926284644003283595741257595655709757799681943153551982143131732331338:BUY",
     "time": 1798571390546,
     "status": "SKIPPED",
@@ -16665,5 +16647,23 @@
     "pnl": null,
     "sourceTx": "0x92d5b364be841acc3a55c8f2eac27399c93d9394e10f524a553a838d0fe2ffbe",
     "reason": "settles 2027-02-22, more than 2 days out"
+  },
+  {
+    "id": "0x9834d0d11518f79438499adf1562fa9a0bbeef5201cbef791130053cadb8e6b0:40017366714685562392204598960828557771324295274904137592656623132418504296211:BUY",
+    "time": 1798575862988,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Oklahoma City Thunder make the 2027 NBA Playoffs?",
+    "slug": "will-the-oklahoma-city-thunder-make-the-2027-nba-playoffs-20260708210742393",
+    "outcome": "Yes",
+    "asset": "40017366714685562392204598960828557771324295274904137592656623132418504296211",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9834d0d11518f79438499adf1562fa9a0bbeef5201cbef791130053cadb8e6b0",
+    "reason": "settles 2027-05-16, more than 2 days out"
   }
 ]
