@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:13:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:14:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $203.04 | **$38.04** | $127.01 | $60.54 | $16.44 | 11 | 80 / 63 / 18 |
+| $202.10 | **$37.10** | $127.01 | $60.54 | $16.44 | 11 | 80 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $24.60 | xtxpleasecallme |
-| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $8.08 | BreakTheBank |
+| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $7.15 | BreakTheBank |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $13.45 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $5.90 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $11.86 | juice-fruit |
