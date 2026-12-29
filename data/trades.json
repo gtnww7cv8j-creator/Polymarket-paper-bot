@@ -10956,24 +10956,6 @@
     "reason": "trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17"
   },
   {
-    "id": "0x457d9f346937ab4c12e17d4d2dfa11fbb76e05f5cbf439504ca67b5a4f5911ee:920515672605546035053203588985312414376072580639171508117286273744052945665:BUY",
-    "time": 1798550299011,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Miami be between 54°F and 55°F on December 29?",
-    "slug": "lowest-temperature-in-miami-on-december-29-2026-54f-55f",
-    "outcome": "No",
-    "asset": "920515672605546035053203588985312414376072580639171508117286273744052945665",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x457d9f346937ab4c12e17d4d2dfa11fbb76e05f5cbf439504ca67b5a4f5911ee",
-    "reason": "price 0.99 outside 0.02-0.98"
-  },
-  {
     "id": "0x119694e8f1b97f2ac8f82999ff531af29f6a0e3fc138fd35c7755f9ec4733826:938826891450981173014825166987475959413972351743191871208765835452478392065:BUY",
     "time": 1798550299475,
     "status": "SKIPPED",
@@ -16410,6 +16392,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x611ed1b2ec7919c87d2fff6841acafea382e4cfe35b912ed5d5e0e4296070654",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x4f1c04a2ed80fdc42e85f0ed2c5181b6c6f390e96b30248a60a53d7a80aea2fc:24220214640586229105143112397410631094158904425966938502153807332471664346069:BUY",
+    "time": 1798556171300,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 7-day average ship traffic through the Bab el-Mandeb Strait be 26+ on December 31?",
+    "slug": "will-the-7-day-average-ship-traffic-through-the-bab-el-mandeb-strait-be-26-on-december-31",
+    "outcome": "No",
+    "asset": "24220214640586229105143112397410631094158904425966938502153807332471664346069",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4f1c04a2ed80fdc42e85f0ed2c5181b6c6f390e96b30248a60a53d7a80aea2fc",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
