@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x964f45f696e620f353325392644db940440dbec7537d9f3213558054ad5a4dd1:1260618364671266450239547920185358626839534308589488658663164396666093570049:BUY",
-    "time": 1798536662473,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Hong Kong be 20°C on December 30?",
-    "slug": "lowest-temperature-in-hong-kong-on-december-30-2026-20c",
-    "outcome": "No",
-    "asset": "1260618364671266450239547920185358626839534308589488658663164396666093570049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x964f45f696e620f353325392644db940440dbec7537d9f3213558054ad5a4dd1",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0x900dd1257dde3305d38fbb97b82363310fb24081a8545608e36341aa7d250faf:1260618364671266450239547920185358626839534308589488658663164396666093569281:BUY",
     "time": 1798536662899,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x5fa741dd30e7b29ea20fc0368d3c14920a53271f08778d6eafb76e746a9d7ab6",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x724692c294c05bf2c74b64d2299ae40cceb47527e344875832dabb7dd8dad13f:99137272721706337332782830689442736814833420989078362394107626662034662931649:BUY",
+    "time": 1798544012211,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the US Section 232 tariff rate on Canadian primary aluminum be >20-40% on December 31, 2027?",
+    "slug": "section-232-rate-on-canadian-aluminum-end-of-2027-above-20-to-40",
+    "outcome": "Yes",
+    "asset": "99137272721706337332782830689442736814833420989078362394107626662034662931649",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x724692c294c05bf2c74b64d2299ae40cceb47527e344875832dabb7dd8dad13f",
+    "reason": "settles 2027-12-31, more than 2 days out"
   }
 ]
