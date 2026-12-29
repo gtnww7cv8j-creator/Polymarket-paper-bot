@@ -11214,24 +11214,6 @@
     "reason": "trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19"
   },
   {
-    "id": "0xe5a5a18a32ad8e8934140b95407eaf47da13c5c01d02249c4ac01b0e8f93e1e4:1010312590771190316345378773196543352888110014994738029357804149728599867648:BUY",
-    "time": 1798572627021,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Joe Neguse be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-joe-neguse-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599867648",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe5a5a18a32ad8e8934140b95407eaf47da13c5c01d02249c4ac01b0e8f93e1e4",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0x2e1b225c2cf778d4227968da486e03463355f807b9ee3dae6ac6d2f1ac3dd515:1010312590771190316345378773196543352888110014994738029357804149728599867648:BUY",
     "time": 1798572627028,
     "status": "SKIPPED",
@@ -16684,5 +16666,23 @@
     "pnl": null,
     "sourceTx": "0x4890e99fef2b3831e6f3e0080b41ec4965426a4916ec372179107adf83ff821e",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xc6c2dda49a9dce71ab0baaea0995802fb8b163c117ddead5936fb93513d51c37:520859223064914839935604824602999537687258645902839772625487509804795559936:BUY",
+    "time": 1798578112905,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jared Kushner attend a US x Cuba diplomatic meeting by June 30, 2027?",
+    "slug": "will-jared-kushner-attend-a-us-x-cuba-diplomatic-meeting-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "520859223064914839935604824602999537687258645902839772625487509804795559936",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc6c2dda49a9dce71ab0baaea0995802fb8b163c117ddead5936fb93513d51c37",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
