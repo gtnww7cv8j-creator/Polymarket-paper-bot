@@ -5323,7 +5323,7 @@
       "cost": 2.9892,
       "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
       "openedAt": 1798570699723,
-      "lastPrice": 0.96,
+      "lastPrice": 0.6358,
       "game": "highest-temperature-in-austin-on-december-29-2026",
       "crypto": false,
       "question": "highest-temperature-in-austin-on-december-29-2026",
@@ -5341,7 +5341,7 @@
       "cost": 0.3366,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798573323934,
-      "lastPrice": 0.4001,
+      "lastPrice": 0.4,
       "game": "cfb-pennst-uk-2026-12-30",
       "crypto": false,
       "question": "cfb-pennst-uk-2026-12-30:spreads",
@@ -5440,7 +5440,7 @@
       "fees": 0.18
     }
   },
-  "updatedAt": 1798584320998,
+  "updatedAt": 1798584379593,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
