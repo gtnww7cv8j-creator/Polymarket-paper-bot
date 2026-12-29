@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0xf43409fc089741385ef0ac09f65a97061a4d8bb50ba36808b63830d9ba083ab9:616128003595397414441535462391526104435136231233982584719423148366409760768:BUY",
-    "time": 1798557959987,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Serbia snap local elections held by March 31, 2027?",
-    "slug": "serbia-snap-local-elections-held-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "616128003595397414441535462391526104435136231233982584719423148366409760768",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf43409fc089741385ef0ac09f65a97061a4d8bb50ba36808b63830d9ba083ab9",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xb919069e926f767ef779b368d4fb6cc075f4a968197c28c8ce34066800e9800c:1324788573963176970375769707044833874578662695597852009625037885437917530113:BUY",
     "time": 1798557960178,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0xac0310838d13c393972a1adbe94f83428771a9219fd56c4e3ead9c429616d3ce",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x7f94beb1046d380b4ab5082ee690c6d805914f3fc842099946a234e3f08b421e:25432564769339714623199826946929970213421649047024949391124685719777184007703:BUY",
+    "time": 1798565039266,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be between 45 and 55 on April 30?",
+    "slug": "will-the-fear-greed-index-be-45-55-on-april-30-2027",
+    "outcome": "Yes",
+    "asset": "25432564769339714623199826946929970213421649047024949391124685719777184007703",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7f94beb1046d380b4ab5082ee690c6d805914f3fc842099946a234e3f08b421e",
+    "reason": "settles 2027-05-01, more than 2 days out"
   }
 ]
