@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0x99ea6cd76a5ad17e6dfdf2a49f1ff39eb6b7b2567cde05d9d0983fa82741fecb:1010312590771190316345378773196543352888110014994738029357804149728599868672:BUY",
-    "time": 1798558779506,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Julie Gonzales be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-julie-gonzales-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599868672",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x99ea6cd76a5ad17e6dfdf2a49f1ff39eb6b7b2567cde05d9d0983fa82741fecb",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0x2e62eaf5a1226ed676cf350abc93c57ccd0a5df9d4b8069cb6414b3b9a9ab2f2:1010312590771190316345378773196543352888110014994738029357804149728599867904:BUY",
     "time": 1798558779515,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0x4d4f9123ebe1ab512ed09dcfb3935878865174ac2717a08e3d6a451c2c087550",
     "reason": "settles 2027-03-15, more than 2 days out"
+  },
+  {
+    "id": "0xfe00f2a53ca480dc6eb13fbd0419ef1de2d3c337c8360963366dfb8d19bd94d5:607696032173343742794144797331141681557972478869330550608860393659688812545:BUY",
+    "time": 1798565663929,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will John Malkovich be nominated for Best Actor at the 2027 BAFTA Awards?",
+    "slug": "will-john-malkovich-be-nominated-for-best-actor-at-the-2027-bafta-awards",
+    "outcome": "No",
+    "asset": "607696032173343742794144797331141681557972478869330550608860393659688812545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfe00f2a53ca480dc6eb13fbd0419ef1de2d3c337c8360963366dfb8d19bd94d5",
+    "reason": "settles 2027-01-20, more than 2 days out"
   }
 ]
