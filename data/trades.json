@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xab14c1912486c095789b50c3077104dfa21669f45f04d31c09d2f9af78468c00:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
-    "time": 1798527337979,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-    "traderName": "ndb1",
-    "title": "Will no Fed rate cuts happen in 2027?",
-    "slug": "will-no-fed-rate-cuts-happen-in-2027",
-    "outcome": "Yes",
-    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xab14c1912486c095789b50c3077104dfa21669f45f04d31c09d2f9af78468c00",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xed3115ca56d33e73856a4f0b67c4611a791a9b2d50e23c12318cbfff605db8fe:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
     "time": 1798527337984,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0xc6a94fd71850347e818e7745a20aec34b4ea7f86003a3d5fc0ba8072fd7d215e",
     "reason": "settles 2027-01-13, more than 2 days out"
+  },
+  {
+    "id": "0x3eb3273b7ff051733c7fa8a4dda958f9f35fe94316917608aa42f48e7afe6ba3:1342259074050923629821017879754278453245604228069042497668252451864332730625:BUY",
+    "time": 1798533980035,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Dan Meuser be the 2028 Republican nominee for Senate in Pennsylvania?",
+    "slug": "will-dan-meuser-be-the-2028-republican-nominee-for-senate-in-pennsylvania",
+    "outcome": "No",
+    "asset": "1342259074050923629821017879754278453245604228069042497668252451864332730625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3eb3273b7ff051733c7fa8a4dda958f9f35fe94316917608aa42f48e7afe6ba3",
+    "reason": "settles 2028-04-26, more than 2 days out"
   }
 ]
