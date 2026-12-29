@@ -5285,7 +5285,7 @@
       "cost": 56.4431,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798514248464,
-      "lastPrice": 0.1572,
+      "lastPrice": 0.1414,
       "game": "nba-min-den-2026-12-28",
       "crypto": false,
       "question": "nba-min-den-2026-12-28:moneyline",
@@ -5294,6 +5294,6 @@
       "fees": 0.35
     }
   },
-  "updatedAt": 1798521957826,
+  "updatedAt": 1798522003677,
   "startedAt": 1798025360029
 }
