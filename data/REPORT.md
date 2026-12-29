@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 01:44:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 01:45:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $167.75 | **$2.75** | $3.91 | -$20.20 | $14.70 | 9 | 71 / 59 / 17 |
+| $167.74 | **$2.74** | $3.91 | -$20.20 | $14.70 | 9 | 71 / 59 / 17 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Tue, 29 Dec 2026 01:44:44 GMT · paper money only · Polymarket US pric
 | Giants vs. Lions | Lions | $6.68 | $6.69 | surfandturf |
 | Warriors vs. Suns | Warriors | $3.46 | $3.59 | skk1ch |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
-| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.33 | xtxpleasecallme |
+| Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
 
 ## Latest trades
 
