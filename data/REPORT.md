@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:57:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:58:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $186.41 | **$21.41** | $89.01 | $43.32 | $16.81 | 12 | 80 / 64 / 18 |
+| $186.53 | **$21.53** | $70.37 | $43.32 | $16.98 | 13 | 80 / 64 / 18 |
 
 ## Open bets
 
@@ -13,9 +13,10 @@ _Updated Tue, 29 Dec 2026 21:57:07 GMT · paper money only · Polymarket US pric
 | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $29.33 | xtxpleasecallme |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $18.52 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.47 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $12.01 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $2.11 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $5.46 | juice-fruit |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $5.75 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.10 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
@@ -27,6 +28,7 @@ _Updated Tue, 29 Dec 2026 21:57:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 21:57 | BUY | Magic vs. Hornets: O/U 201.5 | Over | $18.64 |  | trader paid 0.56 · trader bet $7329 vs usual $27 (269.4x) · Polymarket US tsc-nba-orl-cha-2026-12-29-201pt5 · 32.98 contracts avg 0.56 · fee $0.17 |
 | 12-29 21:50 | BUY | 76ers vs. Kings: O/U 228.5 | Under | $18.81 |  | trader paid 0.54 · trader bet $957 vs usual $19 (49.4x) · Polymarket US tsc-nba-phi-sac-2026-12-29-228pt5 · 33.89 contracts avg 0.55 over 2 price levels · fee $0.17 |
 | 12-29 21:46 | BUY | Spread: 76ers (-8.5) | Kings | $19.19 |  | trader paid 0.49 · trader bet $2914 vs usual $15 (199.3x) · Polymarket US asc-nba-phi-sac-2026-12-29-neg-8pt5 · 38.58 contracts avg 0.4922 over 2 price levels · fee $0.20 |
 | 12-29 21:24 | SETTLED | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $0.00 | -$17.22 | market resolved: lost (Polymarket US) |
@@ -66,4 +68,3 @@ _Updated Tue, 29 Dec 2026 21:57:07 GMT · paper money only · Polymarket US pric
 | 12-29 03:18 | BUY | Timberwolves vs. Nuggets | Nuggets | $9.88 |  | trader paid 0.68 · trader bet $61 vs usual $31 (2.0x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 14.29 contracts avg 0.687 · fee $0.06 |
 | 12-29 03:18 | BUY | Timberwolves vs. Nuggets | Nuggets | $1.31 |  | trader paid 0.68 · trader bet $8 vs usual $31 (0.3x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 1.89 contracts avg 0.687 · fee $0.01 |
 | 12-29 03:17 | BUY | Timberwolves vs. Nuggets | Nuggets | $3.28 |  | trader paid 0.68 · trader bet $21 vs usual $32 (0.7x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 4.75 contracts avg 0.687 · fee $0.02 |
-| 12-29 03:17 | BUY | Timberwolves vs. Nuggets | Nuggets | $22.34 |  | trader paid 0.68 · trader bet $176860 vs usual $32 (5483.6x) · Polymarket US aec-nba-min-den-2026-12-28-v2 · 32.31 contracts avg 0.687 · fee $0.14 |
