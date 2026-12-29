@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 04:25:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 04:26:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $208.65 | **$43.65** | $41.99 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
+| $206.50 | **$41.50** | $41.99 | $21.68 | $15.20 | 9 | 72 / 59 / 17 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Tue, 29 Dec 2026 04:25:10 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.76 | e46m3 |
 | Giants vs. Lions | Lions | $10.10 | $12.56 | surfandturf |
 | Spread: Lions (-6.5) | Lions | $8.65 | $15.55 | 0x958bdb8a |
-| Warriors vs. Suns | Warriors | $3.46 | $3.12 | 0x349606c1 |
+| Warriors vs. Suns | Warriors | $3.46 | $0.97 | 0x349606c1 |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
 
