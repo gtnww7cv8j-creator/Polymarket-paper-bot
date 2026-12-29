@@ -11064,24 +11064,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4613afa9e85edcd940590ae513176a86179c4ea2c94c76680465bfebc15742db:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
-    "time": 1798560607401,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "outcome": "No",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4613afa9e85edcd940590ae513176a86179c4ea2c94c76680465bfebc15742db",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x1fa19a9a32c5b9a67e27af050cc9c8f22521077092b7f7f78bc932749709b48a:1097802409492078632660399134978715242385350120852553706622219091162676856321:BUY",
     "time": 1798560607762,
     "status": "SKIPPED",
@@ -16519,5 +16501,23 @@
     "pnl": null,
     "sourceTx": "0x45dbd5010cfab53e37ace21808df3c01424e28f45ab7ae69e49a653fcc829e1e",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x6cb4d78686cc1b2ebc0cb9b626d85f641a25f8823ed82ec5e40b539e6a5b751d:1147199294952259747763923018398298668636326859634325567308786235020222138112:BUY",
+    "time": 1798567160282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenAI’s valuation be at least $1.50T at the end of January 2027?",
+    "slug": "will-openais-valuation-be-at-least-1pt50t-at-the-end-of-january-2027",
+    "outcome": "Yes",
+    "asset": "1147199294952259747763923018398298668636326859634325567308786235020222138112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x6cb4d78686cc1b2ebc0cb9b626d85f641a25f8823ed82ec5e40b539e6a5b751d",
+    "reason": "settles 2027-01-30, more than 2 days out"
   }
 ]
