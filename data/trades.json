@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xd22cd0d98851aeb0a9b6959bf42500caf7807669a7b723a7496f8de5f3a5ddf9:920642966223814918308368459764193451622607964601361421358957486719149016577:BUY",
-    "time": 1798530999629,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Guangzhou be 19°C on December 29?",
-    "slug": "highest-temperature-in-guangzhou-on-december-29-2026-19c",
-    "outcome": "No",
-    "asset": "920642966223814918308368459764193451622607964601361421358957486719149016577",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd22cd0d98851aeb0a9b6959bf42500caf7807669a7b723a7496f8de5f3a5ddf9",
-    "reason": "price 0.997 outside 0.02-0.98"
-  },
-  {
     "id": "0x6f5e66c102372bd7365ecee38e2632d564c3e0286dd7ce29aa4ecb027c4083af:920642966223814918308368459764193451622607964601361421358957486719149016321:BUY",
     "time": 1798530999636,
     "status": "SKIPPED",
@@ -16317,6 +16299,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xfe159de2d966010eff6d3ddc696cbcb9222adc430148887f548d407533d12a3f",
+    "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x26cda0c6d27dcfd517a567bc4f510031b54f917b8bb5a5937cccb145cd4a1fd0:80222020791697906795622958063980319927633849693725268430667166552757030444226:BUY",
+    "time": 1798538344198,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 2-year Treasury yield hit 4.90% before 2027?",
+    "slug": "will-the-2-year-treasury-yield-hit-4pt90-before-2027",
+    "outcome": "No",
+    "asset": "80222020791697906795622958063980319927633849693725268430667166552757030444226",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x26cda0c6d27dcfd517a567bc4f510031b54f917b8bb5a5937cccb145cd4a1fd0",
     "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
