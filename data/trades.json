@@ -10005,24 +10005,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7da9a521d279f5f2d4f0e31acfa8bc55458bc5de27729fef5878ab9d59b42141:896537219195520720070778514448245704491896236362211550594473264347057487873:BUY",
-    "time": 1798496495219,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will a Brainpool curve be broken by June 30, 2027?",
-    "slug": "brainpool-curve-broken-by-june-30-2027",
-    "outcome": "No",
-    "asset": "896537219195520720070778514448245704491896236362211550594473264347057487873",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7da9a521d279f5f2d4f0e31acfa8bc55458bc5de27729fef5878ab9d59b42141",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xbc4e742348b7058edb13af85a28f8efa05e129c4357f822891404d7e3c459a42:48176353465236238562357834871573294483343855354228279497947744870581278857380:BUY",
     "time": 1798496556029,
     "status": "SKIPPED",
@@ -15630,5 +15612,23 @@
     "pnl": null,
     "sourceTx": "0x92162b39e0c14784a1035395aa1a304a448afd64478616591f940ef6965273fb",
     "reason": "settles 2027-01-28, more than 2 days out"
+  },
+  {
+    "id": "0xa7a9d88b6df521ba5981f6eb1b670e1bae999d51396766040c14db6e6e36caba:60071930731806811724964715605180151193169313444048493072823986839969990657476:BUY",
+    "time": 1798504217167,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Monster launch a token by June 30, 2027?",
+    "slug": "will-monster-launch-a-token-by-june-30-2027-20260727145113741",
+    "outcome": "Yes",
+    "asset": "60071930731806811724964715605180151193169313444048493072823986839969990657476",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa7a9d88b6df521ba5981f6eb1b670e1bae999d51396766040c14db6e6e36caba",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
