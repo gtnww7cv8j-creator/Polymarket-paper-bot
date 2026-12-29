@@ -10901,24 +10901,6 @@
     "reason": "Polymarket US /markets/tc-temp-laxhigh-2026-12-30-gte60lt61f/book -> rate limited"
   },
   {
-    "id": "0x65c9b543bc1a941718879cb3b997084de26a6d407fc9cd0d094415535ec4b5be:892501513856239082361987762729475210175646547351749842040212809009783111680:BUY",
-    "time": 1798532706409,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Trump talks to Cuba leader Diaz-Canel by December 31, 2026?",
-    "slug": "trump-talks-to-cuba-leader-diaz-canel-by-december-31-2026",
-    "outcome": "Yes",
-    "asset": "892501513856239082361987762729475210175646547351749842040212809009783111680",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x65c9b543bc1a941718879cb3b997084de26a6d407fc9cd0d094415535ec4b5be",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4a878466f573ed6fcf8505e96d5ddadf6d9ad548ca1fefc0cbf1bbff45fc50d4:990722389054399257641298300369267369987948869689003424043535324730722617089:BUY",
     "time": 1798532752913,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x5d2d06dbcd95a165812876383906b6d2c958a94bf2fa8fe61cb160004d013a51",
     "reason": "not offered on Polymarket US: no Game 2 winner market on Polymarket US"
+  },
+  {
+    "id": "0xc799745b9121b2bfa20ebf7b181311dd3dbccf3bf87f4da566cd508f30ec02dd:29400120669099455838229476458569608457736461503310104394686192822484398935492:BUY",
+    "time": 1798540683572,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 10-year Japanese government bond yield on the last reported day of 2026 be between 2.8% and 3.0%?",
+    "slug": "will-the-10-year-japanese-government-bond-yield-on-the-last-reported-day-of-2026-be-between-2pt8-and-3pt0",
+    "outcome": "Yes",
+    "asset": "29400120669099455838229476458569608457736461503310104394686192822484398935492",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc799745b9121b2bfa20ebf7b181311dd3dbccf3bf87f4da566cd508f30ec02dd",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
