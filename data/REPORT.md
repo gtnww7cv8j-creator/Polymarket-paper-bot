@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:11:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:12:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.50 | **$37.50** | $127.01 | $60.54 | $16.44 | 11 | 80 / 63 / 18 |
+| $204.25 | **$39.25** | $127.01 | $60.54 | $16.44 | 11 | 80 / 63 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $21.86 | xtxpleasecallme |
-| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $10.28 | BreakTheBank |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $13.45 | Sassy-Bucket |
+| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $24.60 | xtxpleasecallme |
+| Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $9.34 | BreakTheBank |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $13.53 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $5.90 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $11.86 | juice-fruit |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $11.73 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.05 | e46m3 |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.87 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.36 | ax2026 |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.37 | ax2026 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.33 | ax2026 |
