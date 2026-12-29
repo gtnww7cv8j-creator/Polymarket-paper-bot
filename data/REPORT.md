@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 21:48:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 21:49:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $189.05 | **$24.05** | $107.82 | $43.32 | $16.64 | 11 | 80 / 64 / 18 |
+| $188.74 | **$23.74** | $107.82 | $43.32 | $16.64 | 11 | 80 / 64 / 18 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $30.99 | xtxpleasecallme |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $18.32 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| East Carolina vs. South Carolina | South Carolina | $16.24 | $10.57 | Sassy-Bucket |
-| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.46 | Sassy-Bucket |
-| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $7.71 | juice-fruit |
+| Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 | $31.38 | xtxpleasecallme |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $18.52 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| East Carolina vs. South Carolina | South Carolina | $16.24 | $10.28 | Sassy-Bucket |
+| Spread: South Carolina (-14.5) | South Carolina | $16.23 | $1.43 | Sassy-Bucket |
+| Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $7.07 | juice-fruit |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
-| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
+| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.86 | ax2026 |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.37 | ax2026 |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.37 | ax2026 |

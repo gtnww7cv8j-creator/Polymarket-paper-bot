@@ -11267,24 +11267,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x34017c3ad7b9c00cfd02f239ecb6dd9f2bd53465b1f787b4d749954bb4264912:706899284776438798165648140893385929990107113291805243273972477545834086400:BUY",
-    "time": 1798574317222,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "US recognizes Cuban opposition leader by March 31, 2027?",
-    "slug": "us-recognizes-cuban-opposition-leader-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "706899284776438798165648140893385929990107113291805243273972477545834086400",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x34017c3ad7b9c00cfd02f239ecb6dd9f2bd53465b1f787b4d749954bb4264912",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x31288552df5083e9b8de36c5e9d13aa74b6ea6f6427a95c78903de2d38139861:706899284776438798165648140893385929990107113291805243273972477545834086400:BUY",
     "time": 1798574317229,
     "status": "SKIPPED",
@@ -16720,5 +16702,23 @@
     "pnl": null,
     "sourceTx": "0x94b5124e57ad5af10e97c2de23fc56f35113f8cb274fac65a442567fb6e03ea4",
     "reason": "price 0.996 outside 0.02-0.98"
+  },
+  {
+    "id": "0x4e8bde3a458aa7538f9ced0ceb635ea789030dedc7bda9e38a282d083ee62421:684399467892633842770061456592369003106080783237257432739870672269634174977:BUY",
+    "time": 1798580987611,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Spread: 76ers (-9.5)",
+    "slug": "nba-phi-sac-2026-12-29-spread-away-9pt5",
+    "outcome": "Kings",
+    "asset": "684399467892633842770061456592369003106080783237257432739870672269634174977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4e8bde3a458aa7538f9ced0ceb635ea789030dedc7bda9e38a282d083ee62421",
+    "reason": "overlaps a bet we hold: Spread: 76ers (-8.5) (Kings)"
   }
 ]
