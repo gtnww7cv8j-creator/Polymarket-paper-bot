@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x900dd1257dde3305d38fbb97b82363310fb24081a8545608e36341aa7d250faf:1260618364671266450239547920185358626839534308589488658663164396666093569281:BUY",
-    "time": 1798536662899,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Hong Kong be 17°C on December 30?",
-    "slug": "lowest-temperature-in-hong-kong-on-december-30-2026-17c",
-    "outcome": "No",
-    "asset": "1260618364671266450239547920185358626839534308589488658663164396666093569281",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x900dd1257dde3305d38fbb97b82363310fb24081a8545608e36341aa7d250faf",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe1e2b863c2baa4d223f1a10707948ca60203793f8b4ddded7cab985ef5729405:1260618364671266450239547920185358626839534308589488658663164396666093569281:BUY",
     "time": 1798536662905,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x724692c294c05bf2c74b64d2299ae40cceb47527e344875832dabb7dd8dad13f",
     "reason": "settles 2027-12-31, more than 2 days out"
+  },
+  {
+    "id": "0xc1feb6552ec146a57f3b7cb93888d59f9ae62e10cac4c273dd946acb00380511:49102045509400507099008672628035418371382267780531316950787248505901675973051:BUY",
+    "time": 1798544060401,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will OpenAI have the #1 AI model at the end of December 2026?",
+    "slug": "will-openai-have-the-1-ai-model-at-the-end-of-december-2026",
+    "outcome": "No",
+    "asset": "49102045509400507099008672628035418371382267780531316950787248505901675973051",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1feb6552ec146a57f3b7cb93888d59f9ae62e10cac4c273dd946acb00380511",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
