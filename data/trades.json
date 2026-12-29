@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0x62742418c3194ecbd471545004b4f758eb04e8114a65288081c9dc890ef58eb6:967425967364832777339744217447321241519689315620450173171098737218387183617:BUY",
-    "time": 1798539847994,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Munich be 10°C on December 29?",
-    "slug": "highest-temperature-in-munich-on-december-29-2026-10c",
-    "outcome": "No",
-    "asset": "967425967364832777339744217447321241519689315620450173171098737218387183617",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x62742418c3194ecbd471545004b4f758eb04e8114a65288081c9dc890ef58eb6",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe683df58c299b7a215745e317035ba00f737751429ee9e36912e1972dea4b78d:967425967364832777339744217447321241519689315620450173171098737218387183361:BUY",
     "time": 1798539848009,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x7a1b0ac5a8291da966b2441373c3a439b2c4af6a7ba5011c1a4fe70021ede60c",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0xa16b3ad1ab023e170ebb2b1612338d8e14dcfe7e992f79b84e13683f4612663a:967056825521085889798999533596448052238525935271728177073583114761120253953:BUY",
+    "time": 1798547416951,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Paris be 12°C on December 29?",
+    "slug": "highest-temperature-in-paris-on-december-29-2026-12c",
+    "outcome": "No",
+    "asset": "967056825521085889798999533596448052238525935271728177073583114761120253953",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa16b3ad1ab023e170ebb2b1612338d8e14dcfe7e992f79b84e13683f4612663a",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
