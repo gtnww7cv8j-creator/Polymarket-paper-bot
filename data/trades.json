@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x23c06a8d5aa24f12d3a08c3dfc372ba64711be55602cd18c1d3aac41b91308de:1148642212586088525019327060525636485164676709061658669764907389061829756417:BUY",
-    "time": 1798524368168,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Austin be between 70°F and 71°F on December 30?",
-    "slug": "highest-temperature-in-austin-on-december-30-2026-70f-71f",
-    "outcome": "No",
-    "asset": "1148642212586088525019327060525636485164676709061658669764907389061829756417",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x23c06a8d5aa24f12d3a08c3dfc372ba64711be55602cd18c1d3aac41b91308de",
-    "reason": "no one selling on Polymarket US right now (empty book or below minimum size)"
-  },
-  {
     "id": "0xac888b505346156403ff66f101df445e26e37d3bbfada84c3853a75ff7d316c4:1148642212586088525019327060525636485164676709061658669764907389061829755649:BUY",
     "time": 1798524368181,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0x26c2e0aeb81c5c949beeaa477361a7b2e6a300b299d28f617640b890231d2f45",
     "reason": "price 0.996 outside 0.02-0.98"
+  },
+  {
+    "id": "0xd278c6c073eb000c81115fa6af7fe66896558561cffffbeff0b8d28abb95e622:10727832587909074452678604276890694828406124743870008159666088603690411591711:BUY",
+    "time": 1798530404795,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Eurozone GDP growth in Q4 2026 be between 1.2% and 1.5%?",
+    "slug": "will-eurozone-gdp-growth-in-q4-2026-be-between-1pt2-and-1pt5",
+    "outcome": "No",
+    "asset": "10727832587909074452678604276890694828406124743870008159666088603690411591711",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xd278c6c073eb000c81115fa6af7fe66896558561cffffbeff0b8d28abb95e622",
+    "reason": "settles 2027-01-31, more than 2 days out"
   }
 ]
