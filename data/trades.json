@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x0ba77bf5f553466678ed6a72baf414f8531bc172358b89cb62d95350c3d3d68d:1336048750844210338534456550570651034683414394041406340642777485191420053249:BUY",
-    "time": 1798529443116,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Chengdu be 13°C on December 29?",
-    "slug": "highest-temperature-in-chengdu-on-december-29-2026-13c",
-    "outcome": "No",
-    "asset": "1336048750844210338534456550570651034683414394041406340642777485191420053249",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0ba77bf5f553466678ed6a72baf414f8531bc172358b89cb62d95350c3d3d68d",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xbe11cd841b92e91bfa472ef37237ac6067bbcf25bd23fba3f728f34f45f386af:804672544606332505257782279584042960636090897609129800632410107334960873473:BUY",
     "time": 1798529488935,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0xbd52e81fe89edb0643580ec181f812bd07f226681a63fe6dc78d5f275bfe5f0d",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xb8b4a2325d8eff605f7355968019432faae948dd922eb6233878350b9703e816:1160513753376717659150287953581021024871542296865302087172117706529564524545:BUY",
+    "time": 1798537753145,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the Democrats win the Ohio Senate race in 2028?",
+    "slug": "will-the-democrats-win-the-ohio-senate-race-in-2028",
+    "outcome": "No",
+    "asset": "1160513753376717659150287953581021024871542296865302087172117706529564524545",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb8b4a2325d8eff605f7355968019432faae948dd922eb6233878350b9703e816",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
