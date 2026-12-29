@@ -10883,24 +10883,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xf09a0245d5972919936944bbf40f6709d9cebeb44d5a8f2b02e04109d2eedd29:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
-    "time": 1798527337956,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
-    "traderName": "ndb1",
-    "title": "Will no Fed rate cuts happen in 2027?",
-    "slug": "will-no-fed-rate-cuts-happen-in-2027",
-    "outcome": "Yes",
-    "asset": "1090668195765017598783640964513758995537765949283957928360974105854152278016",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf09a0245d5972919936944bbf40f6709d9cebeb44d5a8f2b02e04109d2eedd29",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x8d16ac8f03ce3333a4358dc31ae935a53e234bc42f0daafe7679daace77006f4:1090668195765017598783640964513758995537765949283957928360974105854152278016:BUY",
     "time": 1798527337962,
     "status": "SKIPPED",
@@ -16299,5 +16281,23 @@
     "pnl": null,
     "sourceTx": "0x646b2d425163cf6495845d86ffdc4c461dd2bdfd59d0fc291c713f5667e58276",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x7b6b78579da59d0840be40a70d997800f0f8d46d58bebb96d434c29e4a302933:938826891450981173014825166987475959413972351743191871208765835452478392065:BUY",
+    "time": 1798533798450,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Cape Town be 26°C on December 29?",
+    "slug": "highest-temperature-in-cape-town-on-december-29-2026-26c",
+    "outcome": "No",
+    "asset": "938826891450981173014825166987475959413972351743191871208765835452478392065",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7b6b78579da59d0840be40a70d997800f0f8d46d58bebb96d434c29e4a302933",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
