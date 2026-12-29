@@ -11013,24 +11013,6 @@
     "reason": "trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16"
   },
   {
-    "id": "0x10b01b8faa4d96a98f4a0f7eec6fa2db9a9e2e52d5363ea46e4f2125d6177389:1125086335120917521792883181982125125591439437175032546587186729228206867969:BUY",
-    "time": 1798556447265,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Busan be 9°C on December 30?",
-    "slug": "highest-temperature-in-busan-on-december-30-2026-9c",
-    "outcome": "No",
-    "asset": "1125086335120917521792883181982125125591439437175032546587186729228206867969",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x10b01b8faa4d96a98f4a0f7eec6fa2db9a9e2e52d5363ea46e4f2125d6177389",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x23627211ea3ed4ce0bd78f2b9fe5423e665c6924e4cb75a922d6beeeff4ec9d8:881135780964191773162391901822255554413190182783417654799581928243408666624:BUY",
     "time": 1798556447583,
     "status": "SKIPPED",
@@ -16481,5 +16463,23 @@
     "pnl": null,
     "sourceTx": "0x2f6e1c0e0a6a5cbe845d82eb9069e6932a166a367aa6195ab3399f0ef0845e65",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x7f08ab549eb66e86f730ac1aff80ff56156003f0172137f8f493a914d990d3c9:876853897918166977551972351569096531254311130140028802334680018191317467137:BUY",
+    "time": 1798562455106,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "traderName": "ax2026",
+    "title": "Spread: Spurs (-3.5)",
+    "slug": "nba-sas-mem-2026-12-29-spread-away-3pt5",
+    "outcome": "Grizzlies",
+    "asset": "876853897918166977551972351569096531254311130140028802334680018191317467137",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7f08ab549eb66e86f730ac1aff80ff56156003f0172137f8f493a914d990d3c9",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
