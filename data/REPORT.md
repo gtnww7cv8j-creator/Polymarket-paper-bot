@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 19:14:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 19:15:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.88 | **-$13.12** | $83.94 | -$1.66 | $16.08 | 10 | 78 / 63 / 18 |
+| $151.69 | **-$13.31** | $73.18 | -$1.66 | $16.27 | 11 | 78 / 63 / 18 |
 
 ## Open bets
 
@@ -14,6 +14,7 @@ _Updated Tue, 29 Dec 2026 19:14:20 GMT · paper money only · Polymarket US pric
 | East Carolina vs. South Carolina | South Carolina | $16.24 | $13.45 | Sassy-Bucket |
 | Spread: South Carolina (-14.5) | South Carolina | $16.23 | $8.60 | Sassy-Bucket |
 | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 | $15.27 | juice-fruit |
+| Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 | $10.58 | xtxpleasecallme |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $2.93 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.62 | xtxpleasecallme |
@@ -25,6 +26,7 @@ _Updated Tue, 29 Dec 2026 19:14:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 19:14 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 |  | trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19 |
 | 12-29 18:58 | BUY | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 |  | trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00 |
 | 12-29 18:54 | BUY | East Carolina vs. South Carolina | South Carolina | $16.24 |  | trader paid 0.85 · trader bet $14903 vs usual $62 (240.8x) · Polymarket US aec-cfb-ecar-sc-2026-12-29 · 19.05 contracts avg 0.85 · fee $0.05 |
 | 12-29 18:37 | BUY | Spread: South Carolina (-14.5) | South Carolina | $16.23 |  | trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17 |
@@ -64,4 +66,3 @@ _Updated Tue, 29 Dec 2026 19:14:20 GMT · paper money only · Polymarket US pric
 | 12-29 01:43 | BUY | Giants vs. Lions | Lions | $6.68 |  | trader paid 0.79 · trader bet $185 vs usual $138 (1.3x) · Polymarket US aec-nfl-nyg-det-2026-12-28-v2 · 8.35 contracts avg 0.797 · fee $0.03 |
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $10.21 |  | trader paid 0.56 · trader bet $5265 vs usual $87 (60.4x) · trimmed to $10.22 by the $34.58 bet limit · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 18.4 contracts avg 0.55 · fee $0.09 |
 | 12-29 01:16 | BUY | Spread: Lions (-6.5) | Lions | $13.82 |  | trader paid 0.56 · trader bet $449 vs usual $87 (5.1x) · Polymarket US asc-nfl-nyg-det-2026-12-28-pos-6pt5 · 24.9 contracts avg 0.55 · fee $0.13 |
-| 12-29 01:14 | SELL | Giants vs. Lions | Giants | $34.52 | -$3.06 | sold 100% (mirrors trader) · Polymarket US 139.71 contracts avg 0.251 · fee $0.55 |
