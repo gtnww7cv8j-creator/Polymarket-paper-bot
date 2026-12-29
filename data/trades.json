@@ -10866,24 +10866,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xb6f5e0979ddce274cef37f9544cc9b46ef8910d2da0ab0f91d007fea580a45b2:47300688234889601488360487069232588218000402666029300525846635972747981801590:BUY",
-    "time": 1798520878931,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
-    "slug": "h100-average-rental-price-in-march-2027-above-2pt60",
-    "outcome": "Yes",
-    "asset": "47300688234889601488360487069232588218000402666029300525846635972747981801590",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb6f5e0979ddce274cef37f9544cc9b46ef8910d2da0ab0f91d007fea580a45b2",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x02a168c7a6040ce3c218a08248e85ba41dd7556341ec48c680c6d4772f6c4163:64156448478828281345941039593532815037314180143238181397270552621908619402089:BUY",
     "time": 1798520878937,
     "status": "SKIPPED",
@@ -16281,5 +16263,23 @@
     "pnl": null,
     "sourceTx": "0xe7640c39aa876f4899d29d793eaecbe5140f41be42de096d6d0a7a0fec2dcb7a",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x72b1603ad9b22e51f6864f5a0b259e7c0c3480cca4ff2673871122674b13efee:41240467655286845241115478005718483021546638707336613866900940995629698757298:BUY",
+    "time": 1798526513972,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jean Silva fight Alexander Volkanovski next?",
+    "slug": "wll-jean-silva-fight-alexander-volkanovski-next",
+    "outcome": "Yes",
+    "asset": "41240467655286845241115478005718483021546638707336613866900940995629698757298",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x72b1603ad9b22e51f6864f5a0b259e7c0c3480cca4ff2673871122674b13efee",
+    "reason": "settles 2027-09-15, more than 2 days out"
   }
 ]
