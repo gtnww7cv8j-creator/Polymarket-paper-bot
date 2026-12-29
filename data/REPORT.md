@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 16:03:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 16:04:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.04 | **$7.04** | $100.32 | $4.42 | $15.63 | 8 | 75 / 62 / 18 |
+| $172.19 | **$7.19** | $114.60 | $4.84 | $15.63 | 7 | 76 / 63 / 18 |
 
 ## Open bets
 
@@ -12,7 +12,6 @@ _Updated Tue, 29 Dec 2026 16:03:18 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 | $17.06 | BreakTheBank |
 | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $17.21 | $17.04 | xtxpleasecallme |
-| Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.60 | xtxpleasecallme |
@@ -23,6 +22,8 @@ _Updated Tue, 29 Dec 2026 16:03:18 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-29 16:04 | SETTLED | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $0.00 | -$17.21 | market resolved: lost (Polymarket US) |
+| 12-29 16:03 | SETTLED | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $14.28 | $0.42 | market resolved: won (Polymarket US) |
 | 12-29 14:54 | BUY | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 |  | trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16 |
 | 12-29 14:46 | BUY | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 |  | trader paid 0.4599999034 · trader bet $2 vs usual $26 (0.1x) · Polymarket US tsc-cbb-drake-indst-2026-12-29-139pt5 · 0.85 contracts avg 0.47 · fee $0.00 |
 | 12-29 14:45 | BUY | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 |  | trader paid 0.4599999034 · trader bet $2 vs usual $27 (0.1x) · Polymarket US tsc-cbb-delst-rutger-2026-12-29-148pt5 · 0.82 contracts avg 0.46 · fee $0.00 |
@@ -61,5 +62,3 @@ _Updated Tue, 29 Dec 2026 16:03:18 GMT · paper money only · Polymarket US pric
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $3.44 |  | trader paid 0.4900000224 · trader bet $10 vs usual $5 (1.9x) · trimmed to $3.44 by the $36.68 bet limit · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 6.8 contracts avg 0.5 · fee $0.04 |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nfl-nyg-det-2026-12-28-total-50pt5/book -> rate limited |
 | 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $1.92 |  | trader paid 0.4900000484 · trader bet $2 vs usual $5 (0.4x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 3.8 contracts avg 0.5 · fee $0.02 |
-| 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $14.69 |  | trader paid 0.4900000006 · trader bet $23 vs usual $5 (4.7x) · Polymarket US tsc-nfl-nyg-det-2026-12-28-total-50pt5 · 29.08 contracts avg 0.5 · fee $0.15 |
-| 12-29 00:31 | BUY | Giants vs. Lions: O/U 50.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nfl-nyg-det-2026-12-28-total-50pt5/book -> rate limited |
