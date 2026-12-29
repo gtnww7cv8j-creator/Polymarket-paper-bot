@@ -10920,24 +10920,6 @@
     "reason": "trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10"
   },
   {
-    "id": "0xd1fd4d9455165d23e43baf36bde3452ade64ebe04cbfd6854e7eead72ad359b4:75301399568132737470451381843880851046930189698509106634195140488968945926301:BUY",
-    "time": 1798540164860,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Vamos win the second most seats in the 2027 Salvadoran legislative election?",
-    "slug": "will-vamos-win-the-second-most-seats-in-the-2027-salvadoran-legislative-election",
-    "outcome": "No",
-    "asset": "75301399568132737470451381843880851046930189698509106634195140488968945926301",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd1fd4d9455165d23e43baf36bde3452ade64ebe04cbfd6854e7eead72ad359b4",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0x7ae12e24ceaa2ebf1fda5a88e74c38550d40411b5332fcc047d010232e9d156d:49645049790674567798769000809836773428156521423498184007243324745458633863803:BUY",
     "time": 1798540164867,
     "status": "SKIPPED",
@@ -16318,5 +16300,23 @@
     "pnl": null,
     "sourceTx": "0x683826674664c0e62c7cb29c2a6a4578de389034d8aa71280e5df453f3288961",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xe3c5dada9944cd620ddc4acc1e868c90d14a5d853ae100f8a0f2a83e05add6bc:982947989225951589434397631837581984545413852809900960719852626977002357760:BUY",
+    "time": 1798547828624,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will OpenRouter process 290T or more tokens the week of December 28?",
+    "slug": "will-openrouter-process-290t-or-more-tokens-the-week-of-december-28",
+    "outcome": "Yes",
+    "asset": "982947989225951589434397631837581984545413852809900960719852626977002357760",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe3c5dada9944cd620ddc4acc1e868c90d14a5d853ae100f8a0f2a83e05add6bc",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
