@@ -11195,24 +11195,6 @@
     "reason": "trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00"
   },
   {
-    "id": "0xc05a664bf20061c09a6effbe8ced940720db68c80c238c8c7ac2b46cf4660f74:575413182520507260928149806395896404855362584197446693489843521537798307840:BUY",
-    "time": 1798570946550,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5",
-    "slug": "epl-tot-bri-2026-12-29-total-2pt5",
-    "outcome": "Over",
-    "asset": "575413182520507260928149806395896404855362584197446693489843521537798307840",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc05a664bf20061c09a6effbe8ced940720db68c80c238c8c7ac2b46cf4660f74",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x7c0756aac113b7f5c2b99b945daa16c3e17a1cb6d93e86ca38a13cd0a70ccd15:575413182520507260928149806395896404855362584197446693489843521537798307840:BUY",
     "time": 1798570946557,
     "status": "SKIPPED",
@@ -16665,5 +16647,23 @@
     "pnl": null,
     "sourceTx": "0x3ed70a4e9be64a1b0b75c68ac60195f2707f9402850daf2ca9f9a4087eb77857",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x3339703bd92fc426871a4eb66d8867d5b6bddd7b6472086ca844ba0f20f49128:65472230833323463640855323540449847627374786867052334266885230515980840539625:BUY",
+    "time": 1798574829202,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will USD be between 3.0M and 3.5M Iranian rials on December 31?",
+    "slug": "will-usd-be-between-3pt0m-and-3pt5m-iranian-rials-on-december-31",
+    "outcome": "Yes",
+    "asset": "65472230833323463640855323540449847627374786867052334266885230515980840539625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3339703bd92fc426871a4eb66d8867d5b6bddd7b6472086ca844ba0f20f49128",
+    "reason": "settles 2026-12-31, more than 2 days out"
   }
 ]
