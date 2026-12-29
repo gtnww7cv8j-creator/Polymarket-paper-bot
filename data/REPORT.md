@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Tue, 29 Dec 2026 01:40:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Tue, 29 Dec 2026 01:41:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $158.26 | **-$6.74** | $10.60 | -$20.20 | $14.67 | 8 | 71 / 59 / 17 |
+| $165.18 | **$0.18** | $10.60 | -$20.20 | $14.67 | 8 | 71 / 59 / 17 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Giants vs. Lions: O/U 50.5 | Under | $36.68 | $52.34 | BreakTheBank |
-| Spread: Lions (-6.5) | Lions | $34.57 | $30.29 | 0x958bdb8a |
+| Giants vs. Lions: O/U 50.5 | Under | $36.68 | $57.35 | BreakTheBank |
+| Spread: Lions (-6.5) | Lions | $34.57 | $32.17 | 0x958bdb8a |
 | Spread: Raptors (-4.5) | Raptors | $30.13 | $31.90 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $13.86 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $10.56 | $12.95 | e46m3 |
-| Warriors vs. Suns | Warriors | $3.46 | $3.62 | skk1ch |
+| Warriors vs. Suns | Warriors | $3.46 | $3.65 | skk1ch |
 | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $2.74 | $0.11 | e46m3 |
 | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.21 | $2.32 | xtxpleasecallme |
 
