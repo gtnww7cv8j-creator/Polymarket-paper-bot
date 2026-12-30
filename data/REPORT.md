@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:18:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:19:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $131.66 | **-$33.34** | $41.89 | -$5.00 | $20.08 | 10 | 98 / 78 / 21 |
+| $131.53 | **-$33.47** | $28.72 | -$5.00 | $20.21 | 11 | 98 / 78 / 21 |
 
 ## Open bets
 
@@ -16,6 +16,7 @@ _Updated Wed, 30 Dec 2026 22:18:11 GMT · paper money only · Polymarket US pric
 | 76ers vs. Suns | Suns | $14.05 | $13.83 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pistons (-10.5) | Pelicans | $13.17 | $13.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $6.82 | xtxpleasecallme |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.95 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -25,6 +26,7 @@ _Updated Wed, 30 Dec 2026 22:18:11 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 22:18 | BUY | Spread: Pistons (-10.5) | Pelicans | $13.17 |  | trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13 |
 | 12-30 22:17 | BUY | Spread: Rockets (-5.5) | Warriors | $5.00 |  | trader paid 0.54 · trader bet $58 vs usual $58 (1.0x) · Polymarket US asc-nba-hou-gs-2026-12-30-neg-5pt5 · 9 contracts avg 0.55 over 2 price levels · fee $0.05 |
 | 12-30 22:15 | BUY | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 |  | trader paid 0.5 · trader bet $757 vs usual $49 (15.5x) · Polymarket US tsc-nba-hou-gs-2026-12-30-219pt5 · 26.24 contracts avg 0.5 · fee $0.14 |
 | 12-30 22:12 | SETTLED | Will Chelsea FC win on 2026-12-30? | Yes | $20.01 | $3.93 | market resolved: won (Polymarket US) |
@@ -64,4 +66,3 @@ _Updated Wed, 30 Dec 2026 22:18:11 GMT · paper money only · Polymarket US pric
 | 12-30 05:27 | BUY | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 |  | trader paid 0.4599999994 · trader bet $367 vs usual $7 (55.0x) · Polymarket US atc-epl-new-not-2026-12-30-new · 50.5 contracts avg 0.46 · fee $0.26 |
 | 12-30 04:07 | SETTLED | Spread: Heat (-2.5) | Mavericks | $35.20 | $16.36 | market resolved: won (Polymarket US) |
 | 12-30 03:51 | BUY | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 |  | trader paid 0.97 · trader bet $11 vs usual $5 (2.1x) · Polymarket US tc-temp-sfohigh-2026-12-30-gte56lt57f · 10.9 contracts avg 0.98 over 2 price levels · fee $0.00 |
-| 12-30 03:35 | SETTLED | Spread: Thunder (-12.5) | Bucks | $38.11 | $18.47 | market resolved: won (Polymarket US) |
