@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7fe0f0d48d86bbd35c2c89f695637233aa0c9488e694d115df96469038e2e9f2:7440505967101149416582554655988916372207498958341439416388751028280910307660:BUY",
-    "time": 1798614597693,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $5.00 and $5.50 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-5pt00-and-5pt50-on-december-31-2026",
-    "outcome": "No",
-    "asset": "7440505967101149416582554655988916372207498958341439416388751028280910307660",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7fe0f0d48d86bbd35c2c89f695637233aa0c9488e694d115df96469038e2e9f2",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x51964d6517b7e5d4f5c1aec8711991d240c7020d24c97337da9a659e62512438:81596443971560447371423853167837871719508078483086435195125128454797627425302:SELL",
     "time": 1798614598364,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xd6e8d2a34a26dd5ebb7a83e48ba3d1318a519a42bc8c4023a7cd2556b2eb2a94",
     "reason": "price 0.995 outside 0.02-0.98"
+  },
+  {
+    "id": "0x5f75b86c71f6df929a6343f7dd1c947830fe1d1437c668982d31f69ecfd0babb:86232753660772182747476083960760802561026557642482743885435627234212505709004:BUY",
+    "time": 1798619979281,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+    "slug": "will-the-30-year-treasury-yield-hit-5pt50-before-2027-readd",
+    "outcome": "No",
+    "asset": "86232753660772182747476083960760802561026557642482743885435627234212505709004",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5f75b86c71f6df929a6343f7dd1c947830fe1d1437c668982d31f69ecfd0babb",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
