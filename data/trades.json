@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x17be6d8002e6ec6549235d70454a082c5cedd746ba9089c209dbb6dbdecae995:953259813055224939631593289614219456615804349596913164547063225106097506049:BUY",
-    "time": 1798635473251,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Munich be 9°C on December 30?",
-    "slug": "highest-temperature-in-munich-on-december-30-2026-9c",
-    "outcome": "No",
-    "asset": "953259813055224939631593289614219456615804349596913164547063225106097506049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x17be6d8002e6ec6549235d70454a082c5cedd746ba9089c209dbb6dbdecae995",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x57322fdfe27d307a816638f2f20019aced864d2daebe85bbe293bc446b2e1cc8:953259813055224939631593289614219456615804349596913164547063225106097506305:BUY",
     "time": 1798635473262,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0x64d843d0f0c634fb4b443e66e602c2c7456cf1bff0330a680a04832d99ad3c1c",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x64d084b7a9569050579d0ea1fbf519f16d0617bba356a7703cea36ccaab207b0:690908210516885631713774982246476659351124635143311224432644680680525004800:BUY",
+    "time": 1798640063960,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US imposes new sanctions on Cuba by January 31, 2027?",
+    "slug": "us-imposes-new-sanctions-on-cuba-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "690908210516885631713774982246476659351124635143311224432644680680525004800",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x64d084b7a9569050579d0ea1fbf519f16d0617bba356a7703cea36ccaab207b0",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
