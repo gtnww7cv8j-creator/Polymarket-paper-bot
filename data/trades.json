@@ -11432,24 +11432,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xf939efe9b18bca9024af2d261f6233c4bf29e1720afac9646e9f291c705c2d03:1116688441891089474439923428360653695609578544918747945694130178692155965440:BUY",
-    "time": 1798582933744,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will no one dissent the June Fed decision?",
-    "slug": "will-no-one-dissent-the-june-fed-decision-2027",
-    "outcome": "Yes",
-    "asset": "1116688441891089474439923428360653695609578544918747945694130178692155965440",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf939efe9b18bca9024af2d261f6233c4bf29e1720afac9646e9f291c705c2d03",
-    "reason": "settles 2027-06-10, more than 2 days out"
-  },
-  {
     "id": "0x697d321fcd9486764cffeaea3dcd47cab6ec58d64074615788f70e6fa640632e:1116688441891089474439923428360653695609578544918747945694130178692155965441:BUY",
     "time": 1798582933751,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0x9009166c6db9924abbc8344df6d7d33f0a820360029b90e92eb1a068bded9115",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x409320ae0dd5d275385283b3d0e84cdc78ddd4584bb8950d8eda401806f090f2:1160010437657843320033668530682166047174338756983782828442220738758790088704:BUY",
+    "time": 1798588791149,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Jamie Ager be the 2028 Democratic nominee for Senate in North Carolina?",
+    "slug": "will-jamie-ager-be-the-2028-democratic-nominee-for-senate-in-north-carolina",
+    "outcome": "Yes",
+    "asset": "1160010437657843320033668530682166047174338756983782828442220738758790088704",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x409320ae0dd5d275385283b3d0e84cdc78ddd4584bb8950d8eda401806f090f2",
+    "reason": "settles 2028-03-08, more than 2 days out"
   }
 ]
