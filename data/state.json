@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 50.7164,
-  "realizedPnl": 18.5781,
+  "cash": 88.8264,
+  "realizedPnl": 37.052,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5271,7 +5271,7 @@
       "cost": 19.1898,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798580762622,
-      "lastPrice": 0.1869,
+      "lastPrice": 0.1769,
       "game": "nba-phi-sac-2026-12-29",
       "crypto": false,
       "question": "nba-phi-sac-2026-12-29:spreads",
@@ -5289,7 +5289,7 @@
       "cost": 18.8094,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581050166,
-      "lastPrice": 0.72,
+      "lastPrice": 0.7565,
       "game": "nba-phi-sac-2026-12-29",
       "crypto": false,
       "question": "nba-phi-sac-2026-12-29:totals",
@@ -5307,7 +5307,7 @@
       "cost": 18.836,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581596316,
-      "lastPrice": 0.7966,
+      "lastPrice": 0.96,
       "game": "nba-mia-dal-2026-12-29",
       "crypto": false,
       "question": "nba-mia-dal-2026-12-29:spreads",
@@ -5325,31 +5325,13 @@
       "cost": 18.9261,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581700716,
-      "lastPrice": 0.5449,
+      "lastPrice": 0.5385,
       "game": "nba-hou-lal-2026-12-29",
       "crypto": false,
       "question": "nba-hou-lal-2026-12-29:totals",
       "usSlug": "tsc-nba-hou-lal-2026-12-29-223pt5",
       "usLong": true,
       "fees": 0.18
-    },
-    "537574144919724856463778678842439755979265018114596496447694819961002262529": {
-      "asset": "537574144919724856463778678842439755979265018114596496447694819961002262529",
-      "conditionId": "0x013041953f7442b94642b377efd738fc22000000000000000000000000000000",
-      "title": "Spread: Thunder (-12.5)",
-      "slug": "nba-mil-okc-2026-12-29-spread-home-12pt5",
-      "outcome": "Bucks",
-      "shares": 38.11,
-      "cost": 19.6361,
-      "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
-      "openedAt": 1798591306302,
-      "lastPrice": 0.99,
-      "game": "nba-mil-okc-2026-12-29",
-      "crypto": false,
-      "question": "nba-mil-okc-2026-12-29:spreads",
-      "usSlug": "asc-nba-mil-okc-2026-12-29-pos-12pt5",
-      "usLong": true,
-      "fees": 0.2
     },
     "818480659660272226230256150675240783839450411082832334697692783922051547137": {
       "asset": "818480659660272226230256150675240783839450411082832334697692783922051547137",
@@ -5424,7 +5406,7 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798601686652,
+  "updatedAt": 1798601759534,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

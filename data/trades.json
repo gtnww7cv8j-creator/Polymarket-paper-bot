@@ -17207,5 +17207,22 @@
     "usd": 0,
     "pnl": -0.9382,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:537574144919724856463778678842439755979265018114596496447694819961002262529",
+    "time": 1798601747141,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "",
+    "title": "Spread: Thunder (-12.5)",
+    "slug": "nba-mil-okc-2026-12-29-spread-home-12pt5",
+    "outcome": "Bucks",
+    "asset": "537574144919724856463778678842439755979265018114596496447694819961002262529",
+    "price": 1,
+    "shares": 38.11,
+    "usd": 38.11,
+    "pnl": 18.4739,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
