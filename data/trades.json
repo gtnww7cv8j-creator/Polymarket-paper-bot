@@ -12038,24 +12038,6 @@
     "reason": "trader paid 0.56 · trader bet $9 vs usual $7 (1.3x) · Polymarket US aec-cs2-spou-wimok-2026-12-30 · 11.86 contracts avg 0.53 · fee $0.06"
   },
   {
-    "id": "0x44edb58f6fbc51bb0eab7bd75d16c5a55110406aa942fe19fc3206d1c1c0a46d:98510419442387454895805766707264980500719881328500989992133076060209252362108:BUY",
-    "time": 1798641168291,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-    "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
-    "outcome": "No",
-    "asset": "98510419442387454895805766707264980500719881328500989992133076060209252362108",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x44edb58f6fbc51bb0eab7bd75d16c5a55110406aa942fe19fc3206d1c1c0a46d",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x52667233a256151953f7f4797cd8c32a555ea24986b37feb13c624142b5967ef:36342864926284644003283595741257595655709757799681943153551982143131732331338:BUY",
     "time": 1798641168302,
     "status": "SKIPPED",
@@ -17454,6 +17436,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x281b82106a04eecc435511db264ca3936d72844fcd59f043083f06e9d0294a6d",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xa95f807e8504fc648affb1858c7f9260474454c85e5768d404563521122a2108:578846385029070130333593639918390950209927857772305484882644593853025222657:SELL",
+    "time": 1798644675304,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 30, 10:30AM-10:35AM ET",
+    "slug": "btc-updown-5m-1798644600",
+    "outcome": "Down",
+    "asset": "578846385029070130333593639918390950209927857772305484882644593853025222657",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa95f807e8504fc648affb1858c7f9260474454c85e5768d404563521122a2108",
     "reason": "no matching position to sell"
   }
 ]
