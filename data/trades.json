@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x677a77ca85cf88e69d19963138f63c2571bb629fe3382e0b2ecbffc7197d3138:43880033239677467046410553569501310079440193336211810619795124265686957521021:BUY",
-    "time": 1798623059679,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Seattle have between 6.75 and 7.75 inches of precipitation in December?",
-    "slug": "will-seattle-have-between-6pt75-and-7pt75-inches-of-precipitation-in-december",
-    "outcome": "No",
-    "asset": "43880033239677467046410553569501310079440193336211810619795124265686957521021",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x677a77ca85cf88e69d19963138f63c2571bb629fe3382e0b2ecbffc7197d3138",
-    "reason": "price 0.997 outside 0.02-0.98"
-  },
-  {
     "id": "0xac75d0be5b1aeec7ef007376df0d8ad0f34ed07a4f41d291176acc38a599ff0c:87527541947948756543995407861105769755337378877659138237652913103535808565590:BUY",
     "time": 1798623060385,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0x18d5d3132dbef18b79ec37606c19ab175efd9f39adff9d2cc53e82c292290c10",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1ee7ce194d04347fccc9e503e5b7c6c3a001d0667b2996d0b7e23197491b0f70:1005895289925130476135207418377899570099048568841035413702143271594903995905:BUY",
+    "time": 1798629495650,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Tel Aviv be 19°C on December 30?",
+    "slug": "highest-temperature-in-tel-aviv-on-december-30-2026-19c",
+    "outcome": "No",
+    "asset": "1005895289925130476135207418377899570099048568841035413702143271594903995905",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1ee7ce194d04347fccc9e503e5b7c6c3a001d0667b2996d0b7e23197491b0f70",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
