@@ -17011,5 +17011,24 @@
     "pnl": null,
     "sourceTx": "0xa3ab3833526187cc89e1dea87faa4fb7e297556c97e5c78a66a75b0f00356ab4",
     "reason": "overlaps a bet we hold: Rockets vs. Lakers: O/U 223.5 (Over)"
+  },
+  {
+    "id": "0xc01edc657699d6fb6477f5c761cad15d309f1ade859d538d8b17231653b95b20:660959626268851527259996375156047072151915964404837803726989270767131164672:BUY",
+    "time": 1798594776421,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+    "traderName": "justwins",
+    "title": "Spread: Trail Blazers (-9.5)",
+    "slug": "nba-bkn-por-2026-12-29-spread-home-9pt5",
+    "outcome": "Trail Blazers",
+    "asset": "660959626268851527259996375156047072151915964404837803726989270767131164672",
+    "price": 0.5,
+    "shares": 5.7,
+    "usd": 2.88,
+    "pnl": null,
+    "sourceTx": "0xc01edc657699d6fb6477f5c761cad15d309f1ade859d538d8b17231653b95b20",
+    "fee": 0.03,
+    "reason": "trader paid 0.4900000234 · trader bet $9 vs usual $16 (0.6x) · Polymarket US asc-nba-bkn-por-2026-12-29-pos-9pt5 · 5.7 contracts avg 0.5 · fee $0.03"
   }
 ]
