@@ -12309,24 +12309,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe016b1d52dff2756133a31d652330140f6a90f0112390136a0222f7e3ed3b83d:95294010673920138358394102870869198974128357253003405867429956072083314958699:BUY",
-    "time": 1798666438620,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Ornn RTX 6000 Index be between $1.50 and $1.75 on December 31, 2026?",
-    "slug": "will-the-ornn-rtx-6000-index-be-between-1pt50-and-1pt75-on-december-31-2026",
-    "outcome": "No",
-    "asset": "95294010673920138358394102870869198974128357253003405867429956072083314958699",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe016b1d52dff2756133a31d652330140f6a90f0112390136a0222f7e3ed3b83d",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x9904962ed80fba152e90ca36623a05921effbc9b74c989deb99e27b46553eca0:108649104877054978994321698750933374386996216083583297165198278847467207807595:BUY",
     "time": 1798666438747,
     "status": "SKIPPED",
@@ -17944,5 +17926,23 @@
     "pnl": null,
     "sourceTx": "0x5b231163ea11d23b5a5279e6efef793c66ce7a9e08923b1906b64a640778a28a",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x9c6a2def4c3d3665a23e9a2e57b4a9bb04f608c24722354d01ea2b99cbb4cc93:596588597771804483319283845679337514165357851882728432147447182792012595201:BUY",
+    "time": 1798669806941,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "76ers vs. Suns",
+    "slug": "nba-phi-phx-2026-12-30",
+    "outcome": "Suns",
+    "asset": "596588597771804483319283845679337514165357851882728432147447182792012595201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9c6a2def4c3d3665a23e9a2e57b4a9bb04f608c24722354d01ea2b99cbb4cc93",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
