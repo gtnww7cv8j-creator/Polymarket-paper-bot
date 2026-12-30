@@ -11502,24 +11502,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3b5cf630711f64c178617c2d2ce56b6953ebb67750b22dfc7211d51efb553605:1156891434628035639858436418157153445774210441964562639814208668863232475393:BUY",
-    "time": 1798587504512,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Mexico’s December unemployment rate be between 2.4% and 2.5%?",
-    "slug": "will-mexicos-december-unemployment-rate-be-between-2pt4-and-2pt5",
-    "outcome": "No",
-    "asset": "1156891434628035639858436418157153445774210441964562639814208668863232475393",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3b5cf630711f64c178617c2d2ce56b6953ebb67750b22dfc7211d51efb553605",
-    "reason": "settles 2027-01-21, more than 2 days out"
-  },
-  {
     "id": "0x6e1c492a511a98e0e7099e6033b7de7ea68e2fe55afb3086a7ea176acefb9ba6:63183900851144669068632840473568903248190855775922665602023225030642855432420:BUY",
     "time": 1798587504530,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0xd07006e6f1fcb664f6f04169b070ca3742f2b61efffd18ec651ed4a94b89a9d2",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x8609e33a5000ca86df3fcf2973e14ff54dbe81f16ebbaa008d9056a26e97690f:898140808986983652149563818383995337769254981204557388919159437403382349825:BUY",
+    "time": 1798591214666,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "DeepSeek V5 released by June 30, 2027?",
+    "slug": "deepseek-v5-released-by-june-30-2027",
+    "outcome": "No",
+    "asset": "898140808986983652149563818383995337769254981204557388919159437403382349825",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8609e33a5000ca86df3fcf2973e14ff54dbe81f16ebbaa008d9056a26e97690f",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
