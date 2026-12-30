@@ -12309,24 +12309,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9576d626b271ec8e17f4d4fddce14cc6c5d71d9ed7211bf91ef61ad3cd4d0489:1349172020971519225377642586560152554277476003103306951767754290801974182401:BUY",
-    "time": 1798666297552,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Motherwell FC win on 2026-12-30?",
-    "slug": "scop-abe-mot-2026-12-30-mot",
-    "outcome": "No",
-    "asset": "1349172020971519225377642586560152554277476003103306951767754290801974182401",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9576d626b271ec8e17f4d4fddce14cc6c5d71d9ed7211bf91ef61ad3cd4d0489",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x045a5c6ce166052108ecf0700df98a8cdfd021855073df53f048db242e4548fb:1148642212586088525019327060525636485164676709061658669764907389061829756161:BUY",
     "time": 1798666298795,
     "status": "SKIPPED",
@@ -17944,5 +17926,23 @@
     "pnl": null,
     "sourceTx": "0x822d904530593aa3f8b9f709d22aa9be9d54c151d8e58017eafabc73c50205a9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x37d6300b0fbb8d2f2692c44855acf77338cfb48725f3118fb3dad674eda5d1c5:596588597771804483319283845679337514165357851882728432147447182792012595201:BUY",
+    "time": 1798669666842,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "76ers vs. Suns",
+    "slug": "nba-phi-phx-2026-12-30",
+    "outcome": "Suns",
+    "asset": "596588597771804483319283845679337514165357851882728432147447182792012595201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x37d6300b0fbb8d2f2692c44855acf77338cfb48725f3118fb3dad674eda5d1c5",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
