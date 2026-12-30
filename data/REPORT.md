@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:11:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:12:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.77 | **-$2.23** | $32.75 | $46.24 | $19.24 | 10 | 93 / 75 / 21 |
+| $163.56 | **-$1.44** | $32.75 | $46.24 | $19.24 | 10 | 93 / 75 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $4.68 | plonker2026 |
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $8.59 | plonker2026 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $9.09 | plonker2026 |
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $14.96 | xtxpleasecallme |
-| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $28.23 | BreakTheBank |
+| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $28.51 | BreakTheBank |
 | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 | $3.39 | xtxpleasecallme |
 | Will Manchester United FC win on 2026-12-30? | Yes | $21.00 | $24.67 | xtxpleasecallme |
 | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $17.85 | xtxpleasecallme |
