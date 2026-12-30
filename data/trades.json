@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x0c038904ec854c93c1f59fea040e93c1527182e1424879e25769d58847d678dc:73952157600669955008334605875649106440041544083743149485246413284253673605214:BUY",
-    "time": 1798659857003,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI IPO in March 2027?",
-    "slug": "will-openais-initial-public-offering-occur-in-march-2027-et",
-    "outcome": "Yes",
-    "asset": "73952157600669955008334605875649106440041544083743149485246413284253673605214",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0c038904ec854c93c1f59fea040e93c1527182e1424879e25769d58847d678dc",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x4706f01462d25986cc429b18243214d37b3192cda0231aa530465961279c8136:68670647665832820538290613993257883610782431845171523950126460572616741398429:BUY",
     "time": 1798659857012,
     "status": "SKIPPED",
@@ -17542,5 +17524,23 @@
     "pnl": null,
     "sourceTx": "0x0bc51f8ce2189a0ab1d2db2ec8a36e6deb3db7fbec804873eb27e3907c8a6baf",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xe50083d41ae65d2f7a6312886074fc38a73e123b2ec52056c8f71e988b096317:847470514739678151068726266944232524586391356322030043517846351097876185089:BUY",
+    "time": 1798661987656,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will it snow in Milwaukee on New Year's Eve 2026?",
+    "slug": "will-it-snow-in-milwaukee-on-new-years-eve-2026",
+    "outcome": "No",
+    "asset": "847470514739678151068726266944232524586391356322030043517846351097876185089",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe50083d41ae65d2f7a6312886074fc38a73e123b2ec52056c8f71e988b096317",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
