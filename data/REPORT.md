@@ -1,19 +1,20 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:56:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:57:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.77 | **$34.77** | $70.56 | $19.52 | $18.03 | 12 | 84 / 70 / 21 |
+| $198.43 | **$33.43** | $50.72 | $19.52 | $18.13 | 13 | 84 / 70 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Nets vs. Trail Blazers | Trail Blazers | $19.85 | $19.75 | ndb1 |
 | Spread: Thunder (-12.5) | Bucks | $19.64 | $27.28 | 0x492442ea |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $15.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $19.81 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Heat (-2.5) | Mavericks | $18.84 | $31.61 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $19.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Heat (-2.5) | Mavericks | $18.84 | $30.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.28 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
@@ -27,6 +28,7 @@ _Updated Wed, 30 Dec 2026 02:56:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 02:56 | BUY | Nets vs. Trail Blazers | Trail Blazers | $19.85 |  | trader paid 0.76 · trader bet $63333 vs usual $180 (351.9x) · Polymarket US aec-nba-bkn-por-2026-12-29-v2 · 25.68 contracts avg 0.769 · fee $0.10 |
 | 12-30 02:48 | SETTLED | Clippers vs. Pacers | Clippers | $0.00 | -$20.98 | market resolved: lost (Polymarket US) |
 | 12-30 02:48 | SETTLED | Magic vs. Hornets | Hornets | $36.66 | $17.88 | market resolved: won (Polymarket US) |
 | 12-30 02:46 | SETTLED | Spread: Pacers (-10.5) | Clippers | $33.33 | $14.50 | market resolved: won (Polymarket US) |
@@ -66,4 +68,3 @@ _Updated Wed, 30 Dec 2026 02:56:06 GMT · paper money only · Polymarket US pric
 | 12-29 17:18 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $10.21 |  | trader paid 0.56 · trader bet $28 vs usual $14 (2.0x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game2 · 18.4 contracts avg 0.55 · fee $0.09 |
 | 12-29 16:46 | BUY | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 |  | trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13 |
 | 12-29 16:35 | BUY | Spread: Spurs (-3.5) | Grizzlies | $0.94 |  | trader paid 0.5099999776 · trader bet $5 vs usual $27 (0.2x) · Polymarket US asc-nba-sa-mem-2026-12-29-neg-3pt5 · 1.82 contracts avg 0.51 · fee $0.01 |
-| 12-29 16:05 | SETTLED | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $13.08 | $2.52 | market resolved: won (Polymarket US) |
