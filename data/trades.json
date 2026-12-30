@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x88f885c542699a2f865768eccc005be02aac8c765ba31c34db30de1a29b51f8a:1310661517279116029593522709134937640713151684189804087244537791924255327745:BUY",
-    "time": 1798612399894,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Wuhan be 13°C on December 30?",
-    "slug": "highest-temperature-in-wuhan-on-december-30-2026-13c",
-    "outcome": "No",
-    "asset": "1310661517279116029593522709134937640713151684189804087244537791924255327745",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x88f885c542699a2f865768eccc005be02aac8c765ba31c34db30de1a29b51f8a",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x97df9b63b3f13ad6a42094c0fe5021a71ea2d93589906379b777b6580eeb6176:859409582045295189536850256636686919492283275275254285034704614017462173697:BUY",
     "time": 1798612459163,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xaa3afa8b7cfb40672071943b4e618a7c5979ee6dc225e6dc54bf8ce9b9275c0a",
     "reason": "not offered on Polymarket US: Polymarket US has no Seattle market with that exact range"
+  },
+  {
+    "id": "0xc953f225129b330245001f74f474541bca30f5e6ea25a5403a67d8b530f4e852:1059479438603677077894230125683543887045583014377858360844577619011824524544:BUY",
+    "time": 1798618779957,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
+    "outcome": "Yes",
+    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524544",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc953f225129b330245001f74f474541bca30f5e6ea25a5403a67d8b530f4e852",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
