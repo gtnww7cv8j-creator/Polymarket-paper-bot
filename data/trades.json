@@ -11540,24 +11540,6 @@
     "reason": "trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19"
   },
   {
-    "id": "0x66481f16f1f39036ea09fa2b1514e60186541378bd347fc1a01f629a5a4cbae1:1311048837552082607500503792035561367929418488497625916229664166012619064065:BUY",
-    "time": 1798590008290,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Hong Kong be 20°C on December 30?",
-    "slug": "highest-temperature-in-hong-kong-on-december-30-2026-20c",
-    "outcome": "No",
-    "asset": "1311048837552082607500503792035561367929418488497625916229664166012619064065",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x66481f16f1f39036ea09fa2b1514e60186541378bd347fc1a01f629a5a4cbae1",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xb492279979afbac54e98cf6321161fac97e828cd041840bca990e5ba700b1078:1311048837552082607500503792035561367929418488497625916229664166012619063809:BUY",
     "time": 1798590008313,
     "status": "SKIPPED",
@@ -16974,5 +16956,23 @@
     "pnl": null,
     "sourceTx": "0xad809e3142f4af7e0e3623eef26b451728ce01c854f46f280fe15beaaa105619",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "0x13ce6a6cd999743804dd618074bb2cf196dceb1f0e01a5444c4088b383341746:660959626268851527259996375156047072151915964404837803726989270767131164672:BUY",
+    "time": 1798593692516,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+    "traderName": "justwins",
+    "title": "Spread: Trail Blazers (-9.5)",
+    "slug": "nba-bkn-por-2026-12-29-spread-home-9pt5",
+    "outcome": "Trail Blazers",
+    "asset": "660959626268851527259996375156047072151915964404837803726989270767131164672",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x13ce6a6cd999743804dd618074bb2cf196dceb1f0e01a5444c4088b383341746",
+    "reason": "slippage: average fill 0.51 vs trader's 0.4900000146 (4.1% higher, max 3%)"
   }
 ]
