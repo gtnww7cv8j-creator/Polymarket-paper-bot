@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 06:52:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 06:53:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.70 | **$77.70** | $199.07 | $78.84 | $18.39 | 5 | 92 / 72 / 21 |
+| $242.96 | **$77.96** | $199.07 | $78.84 | $18.39 | 5 | 92 / 72 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $22.97 | plonker2026 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.13 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
