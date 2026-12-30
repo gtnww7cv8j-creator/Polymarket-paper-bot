@@ -11983,24 +11983,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xe1f094169fbe3c1909f2476e86539def6336c1ad8b03aca84deddf08238d6978:835130365035355579757614572300391081752319036737123229871399706931236962305:BUY",
-    "time": 1798609526210,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: 5star vs Lynn Vision - Map 1 Winner",
-    "slug": "cs2-5s-lvg-2026-12-30-game1",
-    "outcome": "Lynn Vision",
-    "asset": "835130365035355579757614572300391081752319036737123229871399706931236962305",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe1f094169fbe3c1909f2476e86539def6336c1ad8b03aca84deddf08238d6978",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x5d0d8e53f171e59f2fb6982be40156f4f89806647a37b5801ce84f306f5f8663:835130365035355579757614572300391081752319036737123229871399706931236962305:BUY",
     "time": 1798609526226,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xbca3647c3a2a183a5fc683e49e6f35d3dcdc61abd6a5925b434957fd357858b6",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x443545aa2a22e309fa66ba7a26474076a6077b489403b9170b69dde9163900a4:473617790411022313825191964157124491576562851478506080982097465616250175488:BUY",
+    "time": 1798615199550,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Esteban Lazo leave Cuba by June 30, 2027?",
+    "slug": "will-esteban-lazo-leave-cuba-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "473617790411022313825191964157124491576562851478506080982097465616250175488",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x443545aa2a22e309fa66ba7a26474076a6077b489403b9170b69dde9163900a4",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
