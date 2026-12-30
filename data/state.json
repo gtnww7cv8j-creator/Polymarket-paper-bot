@@ -5309,7 +5309,7 @@
       "cost": 18.9261,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581700716,
-      "lastPrice": 0.76,
+      "lastPrice": 0.86,
       "game": "nba-hou-lal-2026-12-29",
       "crypto": false,
       "question": "nba-hou-lal-2026-12-29:totals",
@@ -5327,7 +5327,7 @@
       "cost": 2.4359,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798594188892,
-      "lastPrice": 0.7859,
+      "lastPrice": 0.8825,
       "game": "cfb-hou-ore-2026-12-29",
       "crypto": false,
       "question": "cfb-hou-ore-2026-12-29:totals",
@@ -5408,7 +5408,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798608341007,
+  "updatedAt": 1798608415469,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
