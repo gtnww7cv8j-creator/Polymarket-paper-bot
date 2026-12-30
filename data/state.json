@@ -5289,7 +5289,7 @@
       "cost": 19.1898,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798580762622,
-      "lastPrice": 0.4448,
+      "lastPrice": 0.4348,
       "game": "nba-phi-sac-2026-12-29",
       "crypto": false,
       "question": "nba-phi-sac-2026-12-29:spreads",
@@ -5307,7 +5307,7 @@
       "cost": 18.8094,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581050166,
-      "lastPrice": 0.6253,
+      "lastPrice": 0.595,
       "game": "nba-phi-sac-2026-12-29",
       "crypto": false,
       "question": "nba-phi-sac-2026-12-29:totals",
@@ -5442,7 +5442,7 @@
       "fees": 0.1
     }
   },
-  "updatedAt": 1798600783987,
+  "updatedAt": 1798600843998,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
