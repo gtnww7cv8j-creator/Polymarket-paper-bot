@@ -11468,24 +11468,6 @@
     "reason": "Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited"
   },
   {
-    "id": "0xd8abd6988b7b08ee09b942590d5b9a8175f3d2e0657a1cbceeb3317b19acdb78:63396423986062034636625373404202970920080078602349826866595954726582462497358:BUY",
-    "time": 1798584231659,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-    "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-    "outcome": "No",
-    "asset": "63396423986062034636625373404202970920080078602349826866595954726582462497358",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd8abd6988b7b08ee09b942590d5b9a8175f3d2e0657a1cbceeb3317b19acdb78",
-    "reason": "settles 2027-01-28, more than 2 days out"
-  },
-  {
     "id": "0x5a46bba845f992cc8f793f8018fe27b36f41687f22df4db7137b354ee9142fd7:98510419442387454895805766707264980500719881328500989992133076060209252362108:BUY",
     "time": 1798584231666,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0x3128b8d0d745cbd357b2d05ae8d03bdb2112812b368ce2740a2051b1427a7d19",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x37c0423c3377bcc1adf3fec910fac4ebc3111a5fec1b7d8a780fefb4480b9710:2260661973476470035249756101248233933697204760621267795138344626121607240192:BUY",
+    "time": 1798589797276,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Jumanji: Open World\" gross at least $45M on its 2nd weekend?",
+    "slug": "jumanji-open-world-2nd-weekend-box-office-threshold-90",
+    "outcome": "Yes",
+    "asset": "2260661973476470035249756101248233933697204760621267795138344626121607240192",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x37c0423c3377bcc1adf3fec910fac4ebc3111a5fec1b7d8a780fefb4480b9710",
+    "reason": "settles 2027-01-03, more than 2 days out"
   }
 ]
