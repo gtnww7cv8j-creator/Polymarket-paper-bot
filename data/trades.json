@@ -12546,24 +12546,6 @@
     "reason": "trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13"
   },
   {
-    "id": "0x604ed1fb108d6a5458bc853e00b03805101dc4c8c307a9f9dc378c1d532bf998:804890881902411168938226361888430597888956981065040075281011781532211216385:BUY",
-    "time": 1798670132234,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "US x Cuba effective ceasefire continues through January 31, 2027?",
-    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-    "outcome": "No",
-    "asset": "804890881902411168938226361888430597888956981065040075281011781532211216385",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x604ed1fb108d6a5458bc853e00b03805101dc4c8c307a9f9dc378c1d532bf998",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x59847f0aad53af33bd33a1931f56ba8ba1b99334dc61f3a63e07acd3fac79a11:804890881902411168938226361888430597888956981065040075281011781532211216385:BUY",
     "time": 1798670132246,
     "status": "SKIPPED",
@@ -17978,5 +17960,23 @@
     "pnl": null,
     "sourceTx": "0x49085fc6fa5ce57203b994be280e1eefd5a4b000c14b5745c1d2d7c5754209b9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xde09ff42eb3ff6ac5d2a099f5f72a0572443b191ad9a929aac201f73b5e02a08:539781059532354935708471575050685257443702760553059752884070096085723381761:BUY",
+    "time": 1798673964252,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Spread: Rockets (-5.5)",
+    "slug": "nba-hou-gsw-2026-12-30-spread-away-5pt5",
+    "outcome": "Warriors",
+    "asset": "539781059532354935708471575050685257443702760553059752884070096085723381761",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xde09ff42eb3ff6ac5d2a099f5f72a0572443b191ad9a929aac201f73b5e02a08",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
