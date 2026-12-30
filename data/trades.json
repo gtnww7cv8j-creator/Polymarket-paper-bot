@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x8c5e7f925842b02558710629ce5ad277a98b116d694a2f98be924cec308e9da7:480224276183821703169440954000765794879087219030561293823294819050589257728:BUY",
-    "time": 1798634791817,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump visit Taiwan in 2027?",
-    "slug": "will-donald-trump-visit-taiwan-in-2027",
-    "outcome": "Yes",
-    "asset": "480224276183821703169440954000765794879087219030561293823294819050589257728",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8c5e7f925842b02558710629ce5ad277a98b116d694a2f98be924cec308e9da7",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xb70450d2c6996e3624129f9170cffa67b60e7e686369a98326d9fa78d146a962:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
     "time": 1798634791829,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xc16a9e6b9fbb2985ff87aaaae452260960e8acfb68062308c1ef089d79c35000",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xa245317b992871d2ffeab586f1287431c207359848b1139053b6f3804315aa22:719162572921426775590545482467850614926977113806599311951600877629840818177:SELL",
+    "time": 1798638863438,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 30, 8:50AM-8:55AM ET",
+    "slug": "btc-updown-5m-1798638600",
+    "outcome": "Down",
+    "asset": "719162572921426775590545482467850614926977113806599311951600877629840818177",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa245317b992871d2ffeab586f1287431c207359848b1139053b6f3804315aa22",
+    "reason": "no matching position to sell"
   }
 ]
