@@ -17243,5 +17243,22 @@
     "pnl": null,
     "sourceTx": "0x5a5033ddf7ca322f5559254da2278f5f84d1e8bc3e0f4dd99b1d4a7636ae9042",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "redeem:862081451599925921725152077344167430754409267887181723080542068657897865217",
+    "time": 1798603647857,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Spread: Heat (-2.5)",
+    "slug": "nba-mia-dal-2026-12-29-spread-away-2pt5",
+    "outcome": "Mavericks",
+    "asset": "862081451599925921725152077344167430754409267887181723080542068657897865217",
+    "price": 1,
+    "shares": 35.2,
+    "usd": 35.2,
+    "pnl": 16.364,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
