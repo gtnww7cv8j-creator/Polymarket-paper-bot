@@ -12563,24 +12563,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x8eca1c589f0062963504454dab70359307587f6fe9efa1ff34316defa57bf9b9:1220180061440053392297671773501171855233630700453194362585639757008802416641:BUY",
-    "time": 1798670415301,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Mexico City be 21°C on December 30?",
-    "slug": "highest-temperature-in-mexico-city-on-december-30-2026-21c",
-    "outcome": "No",
-    "asset": "1220180061440053392297671773501171855233630700453194362585639757008802416641",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8eca1c589f0062963504454dab70359307587f6fe9efa1ff34316defa57bf9b9",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x1d335a898353420d40aae6904e5ba864b155e253ab798ca51ba55085cb8de13f:596588597771804483319283845679337514165357851882728432147447182792012595201:BUY",
     "time": 1798670415917,
     "status": "SKIPPED",
@@ -17978,5 +17960,23 @@
     "pnl": null,
     "sourceTx": "0x5123aca72460bd8106724abb86b1bc5b37627a7aab44a44b877bf43a685ad366",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x5494de7777525afa5bd15550a93af2eba3d61377c372adfcefc4da447588b1d2:82671076511580006620082910419078278161268602034141147860129406860368921058816:BUY",
+    "time": 1798674522595,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Paul Giamatti win Best Supporting Actor at the 32nd Critics Choice Awards?",
+    "slug": "will-paul-giamatti-win-best-supporting-actor-at-the-32nd-critics-choice-awards",
+    "outcome": "Yes",
+    "asset": "82671076511580006620082910419078278161268602034141147860129406860368921058816",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5494de7777525afa5bd15550a93af2eba3d61377c372adfcefc4da447588b1d2",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
