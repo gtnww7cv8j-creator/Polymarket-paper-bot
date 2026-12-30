@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x8d99b55757168c9d8df2b364800911826175b4af79b07e54b433034e658e9a5f:3886622979860152659485481040416608395060477540743348716529986057970793863112:BUY",
-    "time": 1798658899856,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Xun's Worlds 2026 skin be Vi?",
-    "slug": "will-xuns-worlds-2026-skin-be-vi",
-    "outcome": "No",
-    "asset": "3886622979860152659485481040416608395060477540743348716529986057970793863112",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8d99b55757168c9d8df2b364800911826175b4af79b07e54b433034e658e9a5f",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x180d38e37f98ae163fe9953ec7d1fe048cf70ad2efe1cac8e2bd5c8a022400ee:842853819369914867915315802702011120143736665000262247081440816043816648704:SELL",
     "time": 1798658900977,
     "status": "SKIPPED",
@@ -17542,5 +17524,23 @@
     "pnl": null,
     "sourceTx": "0xaf83907b6f7aab9c58491193ea9b19b2d875b7f568eb0fd36c845913674f4713",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcdb9b9aadce4b300f9eeaafb045f8c1aa2d8bf8307887d7e8df897e146887065:762025151097633897061590819185477247710451772344068372143695177498713128960:BUY",
+    "time": 1798660469232,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Aston Villa FC vs. Liverpool FC: O/U 2.5",
+    "slug": "epl-ast-liv-2026-12-30-total-2pt5",
+    "outcome": "Over",
+    "asset": "762025151097633897061590819185477247710451772344068372143695177498713128960",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcdb9b9aadce4b300f9eeaafb045f8c1aa2d8bf8307887d7e8df897e146887065",
+    "reason": "overlaps a bet we hold: Aston Villa FC vs. Liverpool FC: O/U 3.5 (Under)"
   }
 ]
