@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:27:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:28:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $156.88 | **-$8.12** | $60.28 | $30.83 | $19.31 | 8 | 95 / 76 / 21 |
+| $156.07 | **-$8.93** | $60.28 | $30.83 | $19.31 | 8 | 95 / 76 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $4.68 | plonker2026 |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $4.22 | plonker2026 |
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $0.51 | plonker2026 |
-| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $14.50 | xtxpleasecallme |
-| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $28.81 | BreakTheBank |
+| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $14.15 | xtxpleasecallme |
+| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $28.80 | BreakTheBank |
 | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $18.04 | xtxpleasecallme |
-| Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $18.99 | xtxpleasecallme |
+| Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $19.01 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.29 | 0xaa6c296a |
 
