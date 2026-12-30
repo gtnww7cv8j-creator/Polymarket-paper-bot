@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x5d7172739880c828d36e627677a49b6145f606fcdd1b81abe66135377152d52b:42271907647626991907554647739396568103041958383739229761610101723594108082351:BUY",
-    "time": 1798660529931,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Gavin Newsom be the first listed Democrat to announce a run for President in 2028?",
-    "slug": "will-gavin-newsom-be-the-first-listed-democrat-to-announce-a-run-for-president-in-2028-20260709150125605",
-    "outcome": "No",
-    "asset": "42271907647626991907554647739396568103041958383739229761610101723594108082351",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x5d7172739880c828d36e627677a49b6145f606fcdd1b81abe66135377152d52b",
-    "reason": "settles 2029-01-01, more than 2 days out"
-  },
-  {
     "id": "0xef9a2370bdc1816367cfd47b9608106ec412c89bf7b70f25d725c70f4578c615:58663390494430851461986393192852542727618617676846380013187421748065295883719:BUY",
     "time": 1798660530055,
     "status": "SKIPPED",
@@ -17599,5 +17581,23 @@
     "pnl": null,
     "sourceTx": "0x5f6f319a0d20cf5c474d8494efb091ed658bd7c39909fbbd58d89ba4a290ec69",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xfeb3b9e70beaded7f681ad935be5ce6dac355b20906ccf751e788b831ec12c1e:1111363329149770692387295359670542747164123804827863522904726679392735987201:BUY",
+    "time": 1798663983746,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 30?",
+    "slug": "highest-temperature-in-san-francisco-on-december-30-2026-58f-59f",
+    "outcome": "No",
+    "asset": "1111363329149770692387295359670542747164123804827863522904726679392735987201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xfeb3b9e70beaded7f681ad935be5ce6dac355b20906ccf751e788b831ec12c1e",
+    "reason": "overlaps a bet we hold: Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? (No)"
   }
 ]
