@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x2fcc913ce34e7d3fd41b0d6b26f47d72516d06c61fbeb61d69845c6d1e4c1c2c:925073976596571067717770729170194614248166951835911589082841242646135964929:BUY",
-    "time": 1798616150857,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of XRP be between $0.80 and $0.90 on December 31?",
-    "slug": "will-the-price-of-xrp-be-between-0pt80-0pt90-on-december-31-2026",
-    "outcome": "No",
-    "asset": "925073976596571067717770729170194614248166951835911589082841242646135964929",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2fcc913ce34e7d3fd41b0d6b26f47d72516d06c61fbeb61d69845c6d1e4c1c2c",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xcea4dd2f5177f613939e062d91236d278e660c01e022c9fd913b29c2af11d04b:837977899108173413083622347209472076038735240195932115394953435359817498624:BUY",
     "time": 1798616150994,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0x99b53f3b379bf63d9cf6af7ea5d21aae541920a879ba7a1dc9b072a74a096d51",
     "reason": "settles 2027-01-02, more than 2 days out"
+  },
+  {
+    "id": "0xaee3733b4f055bd1ceb32f98ba59e530a4377182741b7f6a94fe6b7a276e055c:976516070272463195549034032756240463431037912336119478148210013185710753280:BUY",
+    "time": 1798622999313,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Cape Town be 26°C on December 30?",
+    "slug": "highest-temperature-in-cape-town-on-december-30-2026-26c",
+    "outcome": "Yes",
+    "asset": "976516070272463195549034032756240463431037912336119478148210013185710753280",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xaee3733b4f055bd1ceb32f98ba59e530a4377182741b7f6a94fe6b7a276e055c",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
