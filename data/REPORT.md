@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 23:30:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 23:31:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $138.07 | **-$26.93** | $28.72 | -$36.65 | $20.21 | 9 | 98 / 80 / 21 |
+| $137.83 | **-$27.17** | $28.72 | -$36.65 | $20.21 | 9 | 98 / 80 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Penn State vs. Kentucky | Penn State | $15.62 | $40.81 | juice-fruit |
+| Penn State vs. Kentucky | Penn State | $15.62 | $40.57 | juice-fruit |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.83 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
