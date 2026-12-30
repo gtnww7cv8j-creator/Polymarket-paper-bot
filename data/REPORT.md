@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:52:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:53:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $110.33 | **-$54.67** | $28.72 | -$26.37 | $20.21 | 10 | 98 / 79 / 21 |
+| $109.15 | **-$55.85** | $28.72 | -$26.37 | $20.21 | 10 | 98 / 79 / 21 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 30 Dec 2026 22:52:17 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $12.39 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $1.86 | xtxpleasecallme |
+| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $0.68 | xtxpleasecallme |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.33 | 0xaa6c296a |
 
