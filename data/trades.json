@@ -11540,24 +11540,6 @@
     "reason": "trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19"
   },
   {
-    "id": "0x993121d4ab40c221da0cc65077f654f7699b6aca62746558bc9267bd42b1dcf3:1311048837552082607500503792035561367929418488497625916229664166012619064065:BUY",
-    "time": 1798590008344,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Hong Kong be 20°C on December 30?",
-    "slug": "highest-temperature-in-hong-kong-on-december-30-2026-20c",
-    "outcome": "No",
-    "asset": "1311048837552082607500503792035561367929418488497625916229664166012619064065",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x993121d4ab40c221da0cc65077f654f7699b6aca62746558bc9267bd42b1dcf3",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x8549f9892ec05d77c4250c387f22913a0c6d6087d3e817a524cbbddd84f0c855:1343682206965047058727021154822193045632021220663122641302591132092275360000:BUY",
     "time": 1798590108638,
     "status": "SKIPPED",
@@ -16992,5 +16974,23 @@
     "pnl": null,
     "sourceTx": "0x2999098b4e9be87fdbeb254dfafb102f8f1c9347c74311ced9ae0f0d53018899",
     "reason": "overlaps a bet we hold: Spread: 76ers (-8.5) (Kings)"
+  },
+  {
+    "id": "0x044f4986264ef2f5090c31657d98dc9261eea0b988cbab34ed0acc47ec623a15:1254762943029081469354964801032430405514390577575403959847796798091067131137:BUY",
+    "time": 1798593814383,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 29?",
+    "slug": "highest-temperature-in-los-angeles-on-december-29-2026-62f-63f",
+    "outcome": "No",
+    "asset": "1254762943029081469354964801032430405514390577575403959847796798091067131137",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x044f4986264ef2f5090c31657d98dc9261eea0b988cbab34ed0acc47ec623a15",
+    "reason": "price 0.988 outside 0.02-0.98"
   }
 ]
