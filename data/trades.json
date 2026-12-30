@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbae9d07f6dd789b09fa740213f893d05734622256fdcd1f22b247db7c98d226b:552751652218000396519901289232315528918582641035092217294969869947876933633:BUY",
-    "time": 1798607812678,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be above $44,000 on December 31?",
-    "slug": "bitcoin-above-44k-on-december-31-2026",
-    "outcome": "No",
-    "asset": "552751652218000396519901289232315528918582641035092217294969869947876933633",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbae9d07f6dd789b09fa740213f893d05734622256fdcd1f22b247db7c98d226b",
-    "reason": "too small: would be $0.13, minimum is $1"
-  },
-  {
     "id": "0x3f1c1741dd72b9b58e2670693d247cad13da7258b5da3c9d3a5aeada26d3179e:952371364748836288690967514793140777020610595912878988481838289431333700097:BUY",
     "time": 1798607812686,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xef49d90bca2aed6b5e3b912c0d8f6de46bce49c3aced1cbb97a615c6ec0026ca",
     "reason": "price 0.989 outside 0.02-0.98"
+  },
+  {
+    "id": "0xf6c5936cc7c8da310bc3117af60600c782d378e293a515292c1a58f9f4a79ba7:1201842694800884209094628496987660826209457073189066046545510681410887747585:BUY",
+    "time": 1798614248452,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Denver be between 58°F and 59°F on December 30?",
+    "slug": "highest-temperature-in-denver-on-december-30-2026-58f-59f",
+    "outcome": "No",
+    "asset": "1201842694800884209094628496987660826209457073189066046545510681410887747585",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf6c5936cc7c8da310bc3117af60600c782d378e293a515292c1a58f9f4a79ba7",
+    "reason": "not offered on Polymarket US: no Denver temperature market on Polymarket US"
   }
 ]
