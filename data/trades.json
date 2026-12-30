@@ -11468,24 +11468,6 @@
     "reason": "Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited"
   },
   {
-    "id": "0xaf1868b6cc3b13ea88b6c653604590b0f369844cfa4c6e348c37ee4e8ef8991b:751738447222271020968358773832695488628830040275567233524781604517705678849:BUY",
-    "time": 1798584171495,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
-    "title": "76ers vs. Kings: O/U 228.5",
-    "slug": "nba-phi-sac-2026-12-29-total-228pt5",
-    "outcome": "Under",
-    "asset": "751738447222271020968358773832695488628830040275567233524781604517705678849",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xaf1868b6cc3b13ea88b6c653604590b0f369844cfa4c6e348c37ee4e8ef8991b",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x58710873a13a1cdffb72df1cb524948339d96897717183f4d345561bce0827d8:54892629532396715672060844552184409083592827625930470370999146720346626910259:BUY",
     "time": 1798584231651,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0x99038638fbc80328322a0e4f2523ca70df504eedeb6df439abd8c089311f48e3",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xa83f61c375b5e069161d2ec184cb2177066fa1f5dd375794a0e365053aa51d21:603651223343238218469103983927998110579899414384125154585271044912558637056:BUY",
+    "time": 1798589526739,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Kraken's valuation hit (HIGH) $9B by June 30, 2027?",
+    "slug": "will-krakens-valuation-hit-high-9b-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "603651223343238218469103983927998110579899414384125154585271044912558637056",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa83f61c375b5e069161d2ec184cb2177066fa1f5dd375794a0e365053aa51d21",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
