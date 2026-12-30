@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:22:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:23:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.93 | **$44.93** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
+| $204.40 | **$39.40** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Clippers vs. Pacers | Clippers | $20.98 | $22.12 | xtxpleasecallme |
-| Spread: Thunder (-12.5) | Bucks | $19.64 | $11.64 | 0x492442ea |
+| Clippers vs. Pacers | Clippers | $20.98 | $22.52 | xtxpleasecallme |
+| Spread: Thunder (-12.5) | Bucks | $19.64 | $6.18 | 0x492442ea |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $17.16 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.75 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $34.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -22,10 +22,10 @@ _Updated Wed, 30 Dec 2026 02:22:03 GMT · paper money only · Polymarket US pric
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.85 | justwins |
-| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.57 | BreakTheBank |
-| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.65 | justwins |
+| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.13 | BreakTheBank |
+| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.63 | justwins |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.02 | 0xaa6c296a |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.26 | 0xaa6c296a |
 
 ## Latest trades
 
