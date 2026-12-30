@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x09309f7b248cf7a4448d91ea9c5042f85f12a4d36c7aefc5b92c62f305b1bfdc:716101016830332483659646432731555550713634344110978713587501280405120614401:SELL",
-    "time": 1798660531658,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 30, 2:55PM-3:00PM ET",
-    "slug": "btc-updown-5m-1798660500",
-    "outcome": "Down",
-    "asset": "716101016830332483659646432731555550713634344110978713587501280405120614401",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x09309f7b248cf7a4448d91ea9c5042f85f12a4d36c7aefc5b92c62f305b1bfdc",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x6fe9c58aaef3a9f221068c9e164ed6947b1df7ffa23648308d23d67c35c46de2:21146710760908952297275919590056667991332815477087522192560846134984769822186:BUY",
     "time": 1798660578015,
     "status": "SKIPPED",
@@ -17599,5 +17581,23 @@
     "pnl": null,
     "sourceTx": "0xf3e1c6ae23ef199713e05e504ed9a464661f1ccdd362e8af6532ddb19a38e006",
     "reason": "settles 2027-01-08, more than 2 days out"
+  },
+  {
+    "id": "0x8f71075ae1bc6747d6fd3ec421477cc255a789da04f632ea51ba38846eabb08a:1158544785548907734566312298175999663230442188740134420891007070389162475777:BUY",
+    "time": 1798664118117,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will \"Spider-Man: Brand New Day (Original or Extended Cut)\" be the top US Netflix movie this week?",
+    "slug": "will-spider-man-brand-new-day-original-or-extended-cut-be-the-top-us-netflix-movie-this-week-20270105",
+    "outcome": "No",
+    "asset": "1158544785548907734566312298175999663230442188740134420891007070389162475777",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8f71075ae1bc6747d6fd3ec421477cc255a789da04f632ea51ba38846eabb08a",
+    "reason": "settles 2027-01-06, more than 2 days out"
   }
 ]
