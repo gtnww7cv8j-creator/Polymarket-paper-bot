@@ -11687,24 +11687,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe0161eadfb6504a6d1b06c85b3ccebeec2944922093414f866a6216615259b13:751738447222271020968358773832695488628830040275567233524781604517705678849:BUY",
-    "time": 1798597250981,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
-    "title": "76ers vs. Kings: O/U 228.5",
-    "slug": "nba-phi-sac-2026-12-29-total-228pt5",
-    "outcome": "Under",
-    "asset": "751738447222271020968358773832695488628830040275567233524781604517705678849",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe0161eadfb6504a6d1b06c85b3ccebeec2944922093414f866a6216615259b13",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x66d5feef56f1dec454122158916fdca8ac0f5aa5dcf7b2a38e15177acdb3730e:751738447222271020968358773832695488628830040275567233524781604517705678849:BUY",
     "time": 1798597250991,
     "status": "SKIPPED",
@@ -17190,5 +17172,23 @@
     "pnl": null,
     "sourceTx": "0xedbe6a6711d842d1557dd7d0125eccc6659a87c90e4f54a49beae1ca1d03ed47",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x11f1e34df994ac72b32aa77212bfa6346188fe8792efc709b3cfe47c1d0c6707:1146797849121373603098230464159456861435410897779097544800021891541094108672:BUY",
+    "time": 1798600512938,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Elon Musk post 280-299 tweets from December 25 to January 1, 2027?",
+    "slug": "elon-musk-of-tweets-december-25-january-1-2027-280-299",
+    "outcome": "Yes",
+    "asset": "1146797849121373603098230464159456861435410897779097544800021891541094108672",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x11f1e34df994ac72b32aa77212bfa6346188fe8792efc709b3cfe47c1d0c6707",
+    "reason": "settles 2027-01-01, more than 2 days out"
   }
 ]
