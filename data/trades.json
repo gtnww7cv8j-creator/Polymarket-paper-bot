@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf46c40a1f3a00a85052a144b3a3f80119960fb934c9a3496e7d8da875a997119:106065082540904834081675896681405943688454204868238861916936337386329748516101:BUY",
-    "time": 1798613719625,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "China Chip Manufacturing Export Restrictions become law by June 30, 2027?",
-    "slug": "china-chip-manufacturing-export-restrictions-become-law-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "106065082540904834081675896681405943688454204868238861916936337386329748516101",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf46c40a1f3a00a85052a144b3a3f80119960fb934c9a3496e7d8da875a997119",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xbf811cf28ca3ece2a99a5d099e9705c57da04fe3e586f0cdc11b9bb39a6d2e1b:23327312974117564917091041299842987185200693934149703190282326800852824131718:BUY",
     "time": 1798613719635,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xfb3e26a4c8a2c22366dbc2cb4202308709a8cc585c066571df4cefdca8f8d229",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x0b43667c37ac4a80e2fb159157f6e017068ca7c76a08e98d2bacf3be18fa80b7:1182994979602007221939310686111023867783141554731739234611971941440828737792:BUY",
+    "time": 1798619488506,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ariana Grande have the greatest number of monthly Spotify listeners this month?",
+    "slug": "will-ariana-grande-have-the-greatest-number-of-monthly-spotify-listeners-this-month-20261231",
+    "outcome": "Yes",
+    "asset": "1182994979602007221939310686111023867783141554731739234611971941440828737792",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0b43667c37ac4a80e2fb159157f6e017068ca7c76a08e98d2bacf3be18fa80b7",
+    "reason": "price 0.018 outside 0.02-0.98"
   }
 ]
