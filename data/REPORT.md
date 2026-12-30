@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 23:40:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 23:41:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.08 | **-$19.92** | $28.72 | -$36.65 | $20.21 | 9 | 98 / 80 / 21 |
+| $145.05 | **-$19.95** | $28.72 | -$36.65 | $20.21 | 9 | 98 / 80 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Penn State vs. Kentucky | Penn State | $15.62 | $47.66 | juice-fruit |
+| Penn State vs. Kentucky | Penn State | $15.62 | $47.64 | juice-fruit |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.94 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -18,7 +18,7 @@ _Updated Wed, 30 Dec 2026 23:40:11 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $13.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.01 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.00 | 0xaa6c296a |
 
 ## Latest trades
 
