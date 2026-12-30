@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9623fd4d4bed49ade792db1fe73f734cf5e49b3318b50f457ed214395dbe0daa:605500118726891876585450381080734159756743620460410490294653115215124627456:BUY",
-    "time": 1798603805507,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Russia target Kyiv on December 31, 2026?",
-    "slug": "will-russia-target-kyiv-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "605500118726891876585450381080734159756743620460410490294653115215124627456",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9623fd4d4bed49ade792db1fe73f734cf5e49b3318b50f457ed214395dbe0daa",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x128cf40707d08c087d54ce052da4ad847cbacbce33f7b9ca8262df695e70d87c:15237006998155854949178451953249505665693862492097496092551788284773910865523:BUY",
     "time": 1798603805526,
     "status": "SKIPPED",
@@ -17279,5 +17261,23 @@
     "pnl": null,
     "sourceTx": "0x57535cd46d0652d34cffaa7bd5d42ad10939cb1de49a56bd5c1a09c6fa642b60",
     "reason": "price 0.9822410827 outside 0.02-0.98"
+  },
+  {
+    "id": "0x3f591c69d496f0bfc50be01180d0599ed4ea8b49c04ce9824144a7bfb542289a:1345073153247528710305006550498474897111421618586702155332061594409752331008:BUY",
+    "time": 1798608567655,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Gavin Newsom win the Texas Democratic primary?",
+    "slug": "will-gavin-newsom-win-the-texas-democratic-presidential-primary-2028",
+    "outcome": "Yes",
+    "asset": "1345073153247528710305006550498474897111421618586702155332061594409752331008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3f591c69d496f0bfc50be01180d0599ed4ea8b49c04ce9824144a7bfb542289a",
+    "reason": "settles 2028-03-08, more than 2 days out"
   }
 ]
