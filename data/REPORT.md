@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 05:38:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 05:39:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $237.32 | **$72.32** | $133.11 | $54.09 | $18.39 | 8 | 89 / 72 / 21 |
+| $235.88 | **$70.88** | $133.11 | $54.09 | $18.39 | 8 | 89 / 72 / 21 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Wed, 30 Dec 2026 05:38:26 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
 | Nets vs. Trail Blazers | Trail Blazers | $19.85 | $24.24 | ndb1 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $31.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $29.61 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.25 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
