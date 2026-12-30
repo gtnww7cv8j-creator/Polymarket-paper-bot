@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:17:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:18:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $131.71 | **-$33.29** | $46.89 | -$5.00 | $20.03 | 9 | 98 / 78 / 21 |
+| $131.66 | **-$33.34** | $41.89 | -$5.00 | $20.08 | 10 | 98 / 78 / 21 |
 
 ## Open bets
 
@@ -18,12 +18,14 @@ _Updated Wed, 30 Dec 2026 22:17:08 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $6.82 | xtxpleasecallme |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.95 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.44 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 22:17 | BUY | Spread: Rockets (-5.5) | Warriors | $5.00 |  | trader paid 0.54 · trader bet $58 vs usual $58 (1.0x) · Polymarket US asc-nba-hou-gs-2026-12-30-neg-5pt5 · 9 contracts avg 0.55 over 2 price levels · fee $0.05 |
 | 12-30 22:15 | BUY | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 |  | trader paid 0.5 · trader bet $757 vs usual $49 (15.5x) · Polymarket US tsc-nba-hou-gs-2026-12-30-219pt5 · 26.24 contracts avg 0.5 · fee $0.14 |
 | 12-30 22:12 | SETTLED | Will Chelsea FC win on 2026-12-30? | Yes | $20.01 | $3.93 | market resolved: won (Polymarket US) |
 | 12-30 22:12 | BUY | 76ers vs. Suns | Suns | $14.05 |  | trader paid 0.61 · trader bet $28243 vs usual $27 (1048.0x) · Polymarket US aec-nba-phi-pho-2026-12-30-v2 · 22.92 contracts avg 0.608 · fee $0.11 |
@@ -63,4 +65,3 @@ _Updated Wed, 30 Dec 2026 22:17:08 GMT · paper money only · Polymarket US pric
 | 12-30 04:07 | SETTLED | Spread: Heat (-2.5) | Mavericks | $35.20 | $16.36 | market resolved: won (Polymarket US) |
 | 12-30 03:51 | BUY | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 |  | trader paid 0.97 · trader bet $11 vs usual $5 (2.1x) · Polymarket US tc-temp-sfohigh-2026-12-30-gte56lt57f · 10.9 contracts avg 0.98 over 2 price levels · fee $0.00 |
 | 12-30 03:35 | SETTLED | Spread: Thunder (-12.5) | Bucks | $38.11 | $18.47 | market resolved: won (Polymarket US) |
-| 12-30 03:33 | SETTLED | Spread: Spurs (-3.5) | Grizzlies | $0.00 | -$0.94 | market resolved: lost (Polymarket US) |
