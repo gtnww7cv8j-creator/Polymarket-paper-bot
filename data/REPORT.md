@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:59:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:00:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.67 | **$44.67** | $2.28 | $27.15 | $18.01 | 16 | 82 / 67 / 20 |
+| $209.62 | **$44.62** | $0.57 | $27.15 | $18.03 | 17 | 82 / 67 / 20 |
 
 ## Open bets
 
@@ -23,7 +23,8 @@ _Updated Wed, 30 Dec 2026 01:59:21 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.76 | justwins |
 | Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.41 | BreakTheBank |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.15 | 0xaa6c296a |
+| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.69 | justwins |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.11 | 0xaa6c296a |
 | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.03 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
@@ -31,6 +32,7 @@ _Updated Wed, 30 Dec 2026 01:59:21 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 01:59 | BUY | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 |  | trader paid 0.4500000035 · trader bet $6 vs usual $19 (0.3x) · Polymarket US aec-nhl-phi-sea-2026-12-29 · 3.67 contracts avg 0.46 · fee $0.02 |
 | 12-30 01:50 | BUY | Clippers vs. Pacers | Clippers | $20.98 |  | trader paid 0.88 · trader bet $1358 vs usual $6 (226.3x) · Polymarket US aec-nba-lac-ind-2026-12-29-v2 · 23.38 contracts avg 0.895 · fee $0.05 |
 | 12-30 01:39 | BUY | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 |  | trader paid 0.4900000234 · trader bet $9 vs usual $16 (0.6x) · Polymarket US asc-nba-bkn-por-2026-12-29-pos-9pt5 · 5.7 contracts avg 0.5 · fee $0.03 |
 | 12-30 01:29 | BUY | Houston vs. Oregon: O/U 59.5 | Under | $2.44 |  | trader paid 0.48 · trader bet $11 vs usual $22 (0.5x) · Polymarket US tsc-cfb-hou-ore-2026-12-29-total-59pt5 · 4.91 contracts avg 0.49 · fee $0.03 |
@@ -70,4 +72,3 @@ _Updated Wed, 30 Dec 2026 01:59:21 GMT · paper money only · Polymarket US pric
 | 12-29 14:46 | BUY | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 |  | trader paid 0.4599999034 · trader bet $2 vs usual $26 (0.1x) · Polymarket US tsc-cbb-drake-indst-2026-12-29-139pt5 · 0.85 contracts avg 0.47 · fee $0.00 |
 | 12-29 14:45 | BUY | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 |  | trader paid 0.4599999034 · trader bet $2 vs usual $27 (0.1x) · Polymarket US tsc-cbb-delst-rutger-2026-12-29-148pt5 · 0.82 contracts avg 0.46 · fee $0.00 |
 | 12-29 13:12 | BUY | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $17.21 |  | trader paid 0.5 · trader bet $25 vs usual $2 (11.1x) · Polymarket US aec-dota2-z10-lge-2026-12-29 · 33.57 contracts avg 0.5076 over 2 price levels · fee $0.17 |
-| 12-29 13:08 | SETTLED | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.00 | -$2.74 | market resolved: lost (Polymarket US) |
