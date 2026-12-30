@@ -1,26 +1,28 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 20:41:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 20:42:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $213.49 | **$48.49** | $109.66 | $46.24 | $19.08 | 6 | 93 / 75 / 21 |
+| $213.76 | **$48.76** | $88.29 | $46.24 | $19.12 | 7 | 93 / 75 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $13.28 | plonker2026 |
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $35.85 | plonker2026 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $36.15 | plonker2026 |
+| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $21.33 | xtxpleasecallme |
 | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $22.41 | BreakTheBank |
 | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 | $21.30 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.20 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.22 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 20:42 | BUY | Will Liverpool FC win on 2026-12-30? | No | $21.37 |  | trader paid 0.9099999986 · trader bet $470 vs usual $18 (26.6x) · Polymarket US atc-epl-ast-liv-2026-12-30-liv · 23.19 contracts avg 0.92 · fee $0.04 |
 | 12-30 20:41 | BUY | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 |  | trader paid 0.8799999992 · trader bet $85 vs usual $15 (5.7x) · Polymarket US tsc-cbb-templ-rice-2026-12-30-128pt5 · 24.2 contracts avg 0.88 · fee $0.05 |
 | 12-30 19:13 | BUY | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 |  | trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12 |
 | 12-30 16:32 | SETTLED | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $0.00 | -$6.35 | market resolved: lost (Polymarket US) |
@@ -60,4 +62,3 @@ _Updated Wed, 30 Dec 2026 20:41:54 GMT · paper money only · Polymarket US pric
 | 12-29 23:39 | BUY | Spread: Pacers (-10.5) | Clippers | $18.83 |  | trader paid 0.55 · trader bet $7569 vs usual $80 (94.5x) · Polymarket US asc-nba-lac-ind-2026-12-29-pos-10pt5 · 33.33 contracts avg 0.56 · fee $0.17 |
 | 12-29 22:52 | SETTLED | East Carolina vs. South Carolina | South Carolina | $19.05 | $2.81 | market resolved: won (Polymarket US) |
 | 12-29 22:49 | SETTLED | Spread: South Carolina (-14.5) | South Carolina | $0.00 | -$16.23 | market resolved: lost (Polymarket US) |
-| 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
