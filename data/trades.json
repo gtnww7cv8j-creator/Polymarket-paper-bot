@@ -11687,24 +11687,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe162d613d69f3d4bf7779892ab216d65b8b8c4576a627238eb17d64327def331:705806764822382159278267446607751995896520032610117215030073916803858300928:BUY",
-    "time": 1798597590501,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
-    "title": "Rockets vs. Lakers",
-    "slug": "nba-hou-lal-2026-12-29",
-    "outcome": "Rockets",
-    "asset": "705806764822382159278267446607751995896520032610117215030073916803858300928",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe162d613d69f3d4bf7779892ab216d65b8b8c4576a627238eb17d64327def331",
-    "reason": "not enough cash ($0.57) for $20.28"
-  },
-  {
     "id": "0x5d4666b39694a8ca5e4e38859a5b687e99b41bb86c074774e912019baa37b1c5:705806764822382159278267446607751995896520032610117215030073916803858300928:BUY",
     "time": 1798597590511,
     "status": "SKIPPED",
@@ -17224,5 +17206,23 @@
     "pnl": null,
     "sourceTx": "0x9d9787acdb6e9fa614bf1410d2156281368d5349aa09c7524be0b3866b816478",
     "reason": "settles 2027-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x5ba905905d375eaa202d24c4fcbf894a217f7bae9561407dfccc10efaf595d13:1201042042630676625172720017443978091993249774613478582222081987605965047553:BUY",
+    "time": 1798602409704,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Tokyo be 11°C on December 30?",
+    "slug": "highest-temperature-in-tokyo-on-december-30-2026-11c",
+    "outcome": "No",
+    "asset": "1201042042630676625172720017443978091993249774613478582222081987605965047553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x5ba905905d375eaa202d24c4fcbf894a217f7bae9561407dfccc10efaf595d13",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
