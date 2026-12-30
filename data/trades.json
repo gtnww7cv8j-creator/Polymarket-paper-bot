@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x4a621ca3b733b20776de10c37a830d31a90cf61b90234f7cdc023d758b5c47c9:512441763339430757511919774071705405653035451506585848487457853164104974337:SELL",
-    "time": 1798660412113,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x556401ae030c6b699b5613827fb72095ad5a924d",
-    "traderName": "0x3F7e03e23520fA94488aD1acd971894bC79823dD-1779887489748",
-    "title": "Bitcoin Up or Down - December 30, 2:50PM-2:55PM ET",
-    "slug": "btc-updown-5m-1798660200",
-    "outcome": "Down",
-    "asset": "512441763339430757511919774071705405653035451506585848487457853164104974337",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4a621ca3b733b20776de10c37a830d31a90cf61b90234f7cdc023d758b5c47c9",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x4843170bf10a987e921e9674fc8ae6824e312c885630021083ac5565b3398a1c:512441763339430757511919774071705405653035451506585848487457853164104974336:SELL",
     "time": 1798660412120,
     "status": "SKIPPED",
@@ -17599,5 +17581,23 @@
     "pnl": null,
     "sourceTx": "0xb50a3711f508678d96963ecae3e1ead9352839e79c03d02af47c0057b31a6da1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x1a8d1534ad19cc44960289a184ad22d13ae4e1e7e56f2bde7190e36fee9c328f:769930228117490732226471497187602427869405385200730508424240080212419674113:BUY",
+    "time": 1798663607627,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Iran target a Gulf State by January 15, 2027?",
+    "slug": "will-iran-target-a-gulf-state-by-january-15-2027-20261214",
+    "outcome": "No",
+    "asset": "769930228117490732226471497187602427869405385200730508424240080212419674113",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x1a8d1534ad19cc44960289a184ad22d13ae4e1e7e56f2bde7190e36fee9c328f",
+    "reason": "settles 2027-01-16, more than 2 days out"
   }
 ]
