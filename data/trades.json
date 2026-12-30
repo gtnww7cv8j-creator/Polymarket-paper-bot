@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x46f559e1731f3e1448c480dbd7867b916e393cdc51139c56cfa02a2c2c304c00:701330716714814955084802100292789249647877561095410777612326064832976519169:SELL",
-    "time": 1798637768718,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-    "title": "Bitcoin Up or Down - December 30, 8:35AM-8:40AM ET",
-    "slug": "btc-updown-5m-1798637700",
-    "outcome": "Down",
-    "asset": "701330716714814955084802100292789249647877561095410777612326064832976519169",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x46f559e1731f3e1448c480dbd7867b916e393cdc51139c56cfa02a2c2c304c00",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xe3caca26f766da9252b799a8ccfc915668397226f7359aafa7d064fd593d170b:701330716714814955084802100292789249647877561095410777612326064832976519169:SELL",
     "time": 1798637768731,
     "status": "SKIPPED",
@@ -17435,6 +17417,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x2a6fc54fece5eda4ebfc1b45057bf446d8b69711bfb651804bc0559960bef0a8",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x9afdffe3d86998a42b2f4b5e1199cd3e71ac0341a3573d6aa175a13b2a285d9f:632101309319024015144836028659760896891948635471365166007933039133126033409:SELL",
+    "time": 1798642574589,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - December 30, 9:55AM-10:00AM ET",
+    "slug": "btc-updown-5m-1798642500",
+    "outcome": "Down",
+    "asset": "632101309319024015144836028659760896891948635471365166007933039133126033409",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9afdffe3d86998a42b2f4b5e1199cd3e71ac0341a3573d6aa175a13b2a285d9f",
     "reason": "no matching position to sell"
   }
 ]
