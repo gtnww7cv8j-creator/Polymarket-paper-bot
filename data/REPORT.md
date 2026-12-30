@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 14:22:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 14:23:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $244.93 | **$79.93** | $168.37 | $78.84 | $18.70 | 7 | 92 / 72 / 21 |
+| $245.41 | **$80.41** | $168.37 | $78.84 | $18.70 | 7 | 92 / 72 / 21 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Wed, 30 Dec 2026 14:22:32 GMT · paper money only · Polymarket US pric
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.48 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
-| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $6.94 | xtxpleasecallme |
+| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $7.41 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.28 | 0xaa6c296a |
 
