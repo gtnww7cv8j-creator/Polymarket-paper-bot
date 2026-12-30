@@ -11687,24 +11687,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x26ddb28fdbc46c954cf56acc77dd9b42c5622133b5d53b0c661ff2cee4e986de:845180835505383341267095893098344567723120553456007237891163301839487631360:BUY",
-    "time": 1798597650544,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Iran be accused of the Google hack by January 31, 2027?",
-    "slug": "will-iran-be-accused-of-the-google-hack-by-january-31-2027",
-    "outcome": "Yes",
-    "asset": "845180835505383341267095893098344567723120553456007237891163301839487631360",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x26ddb28fdbc46c954cf56acc77dd9b42c5622133b5d53b0c661ff2cee4e986de",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0x510555c17743d5231ca304dd98a598afc34ecabf08496a78885a8d77befcddce:845180835505383341267095893098344567723120553456007237891163301839487631361:BUY",
     "time": 1798597650555,
     "status": "SKIPPED",
@@ -17224,5 +17206,23 @@
     "pnl": null,
     "sourceTx": "0x77ee5f8ac26038f19c797d79ca0dc324c3a98c2d0b1f1a4174d0acc78a448613",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x761bcc0a5818cc2c5364fa9e5ce658aef87f04a16cde49e840685c122fecd6ce:920027088349160830529928180524022761236363307199906549955096987694106937089:BUY",
+    "time": 1798602557428,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the highest temperature in Denver be between 62°F and 63°F on December 31?",
+    "slug": "highest-temperature-in-denver-on-december-31-2026-62f-63f",
+    "outcome": "No",
+    "asset": "920027088349160830529928180524022761236363307199906549955096987694106937089",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x761bcc0a5818cc2c5364fa9e5ce658aef87f04a16cde49e840685c122fecd6ce",
+    "reason": "not offered on Polymarket US: no Denver temperature market on Polymarket US"
   }
 ]
