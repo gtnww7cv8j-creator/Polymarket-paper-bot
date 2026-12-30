@@ -12546,24 +12546,6 @@
     "reason": "trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13"
   },
   {
-    "id": "0x3b0b4d3cca6f52421c9ef77fb7b7b49c757a9ad40fe512bd6c7826a030069a3e:109327336242900111489374106476178896281080742558089234534508688376936591295130:BUY",
-    "time": 1798669293323,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Mexico’s 2026 Annual Inflation be between 4.50% and 4.99%?",
-    "slug": "will-mexicos-2026-annual-inflation-be-between-4pt50-and-4pt99",
-    "outcome": "Yes",
-    "asset": "109327336242900111489374106476178896281080742558089234534508688376936591295130",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3b0b4d3cca6f52421c9ef77fb7b7b49c757a9ad40fe512bd6c7826a030069a3e",
-    "reason": "settles 2027-01-09, more than 2 days out"
-  },
-  {
     "id": "0x4f9d2416af086165c2517c946b4e6eb1aec550b5a70bfbad3c9d079fd44845d2:90545939746008069219229494138137297357336784435002348231049868776871455446323:BUY",
     "time": 1798669293748,
     "status": "SKIPPED",
@@ -17960,6 +17942,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x2da39675ef1f85db4d0a72dfb940f282cb34eac938a618cafda44e23018e7e55",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xb4e60294f620934216eb5a44ce993ca7730e46dcb2ab4e4def816daace2e29ba:771795417772776273993093948203550856879825686496902916108012833553529176064:SELL",
+    "time": 1798672170635,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x1f4ce554d7343db49c35e450df2643ca10bfacc4",
+    "traderName": "0x20e5e881c81fE92370d5841757AafF6332Ec1140-1779887383670",
+    "title": "Bitcoin Up or Down - December 30, 6:05PM-6:10PM ET",
+    "slug": "btc-updown-5m-1798671900",
+    "outcome": "Up",
+    "asset": "771795417772776273993093948203550856879825686496902916108012833553529176064",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb4e60294f620934216eb5a44ce993ca7730e46dcb2ab4e4def816daace2e29ba",
     "reason": "no matching position to sell"
   }
 ]
