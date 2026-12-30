@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xb28f5031d40f35bf1ae3e05f41f5ebdb0db45984d0d7abd69ffa6993887298d3:925073976596571067717770729170194614248166951835911589082841242646135965441:BUY",
-    "time": 1798616150196,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of XRP be between $1.00 and $1.10 on December 31?",
-    "slug": "will-the-price-of-xrp-be-between-1pt00-1pt10-on-december-31-2026",
-    "outcome": "No",
-    "asset": "925073976596571067717770729170194614248166951835911589082841242646135965441",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb28f5031d40f35bf1ae3e05f41f5ebdb0db45984d0d7abd69ffa6993887298d3",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0x2fcc913ce34e7d3fd41b0d6b26f47d72516d06c61fbeb61d69845c6d1e4c1c2c:925073976596571067717770729170194614248166951835911589082841242646135964929:BUY",
     "time": 1798616150857,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xc7eea63bd9dc1687fc2a2019b35d792c2e3526b06fd16422011bd8feb790f463",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x99b53f3b379bf63d9cf6af7ea5d21aae541920a879ba7a1dc9b072a74a096d51:483101472566138893037354987279640109875904838335537310577962627929032622081:BUY",
+    "time": 1798622939333,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Houthis target Riyadh on January 1, 2027?",
+    "slug": "houthis-target-riyadh-on-january-1-2027",
+    "outcome": "No",
+    "asset": "483101472566138893037354987279640109875904838335537310577962627929032622081",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99b53f3b379bf63d9cf6af7ea5d21aae541920a879ba7a1dc9b072a74a096d51",
+    "reason": "settles 2027-01-02, more than 2 days out"
   }
 ]
