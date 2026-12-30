@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 23:54:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 23:55:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.09 | **-$18.91** | $28.72 | -$36.65 | $20.21 | 9 | 98 / 80 / 21 |
+| $146.03 | **-$18.97** | $14.11 | -$36.65 | $20.27 | 10 | 98 / 80 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Penn State vs. Kentucky | Penn State | $15.62 | $48.64 | juice-fruit |
+| Pelicans vs. Pistons | Pistons | $14.61 | $14.55 | BreakTheBank |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.73 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -24,6 +25,7 @@ _Updated Wed, 30 Dec 2026 23:54:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 23:55 | BUY | Pelicans vs. Pistons | Pistons | $14.61 |  | trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06 |
 | 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
 | 12-30 22:39 | SETTLED | Will Liverpool FC win on 2026-12-30? | No | $0.00 | -$21.37 | market resolved: lost (Polymarket US) |
 | 12-30 22:18 | BUY | Spread: Pistons (-10.5) | Pelicans | $13.17 |  | trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13 |
@@ -63,4 +65,3 @@ _Updated Wed, 30 Dec 2026 23:54:37 GMT · paper money only · Polymarket US pric
 | 12-30 05:36 | SETTLED | Spread: Trail Blazers (-9.5) | Trail Blazers | $5.70 | $2.82 | market resolved: won (Polymarket US) |
 | 12-30 05:35 | SETTLED | Spread: 76ers (-8.5) | Kings | $0.00 | -$19.19 | market resolved: lost (Polymarket US) |
 | 12-30 05:32 | SETTLED | 76ers vs. Kings: O/U 228.5 | Under | $33.89 | $15.08 | market resolved: won (Polymarket US) |
-| 12-30 05:27 | BUY | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 |  | trader paid 0.4599999994 · trader bet $367 vs usual $7 (55.0x) · Polymarket US atc-epl-new-not-2026-12-30-new · 50.5 contracts avg 0.46 · fee $0.26 |

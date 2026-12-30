@@ -12563,24 +12563,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x1c668481f1fc5d633a2f3dc7a7edb80c67d1db7f0c750463a691c970e345d27b:32666981509893827183247852015726858448725941951692038247944912699780179652905:BUY",
-    "time": 1798670925180,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest-magnitude earthquake in 2026 be 8.6 – 8.7?",
-    "slug": "will-the-highest-magnitude-earthquake-in-2026-be-8pt6-8pt7",
-    "outcome": "No",
-    "asset": "32666981509893827183247852015726858448725941951692038247944912699780179652905",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1c668481f1fc5d633a2f3dc7a7edb80c67d1db7f0c750463a691c970e345d27b",
-    "reason": "settles 2027-01-07, more than 2 days out"
-  },
-  {
     "id": "0xec27b99792d4a92aa07569bc7ecf99c07f203e49716b35e9cc92cfa228f56b7b:32605035107810628045198354808031511712905953296496386115436313591718370013250:BUY",
     "time": 1798670925316,
     "status": "SKIPPED",
@@ -17978,5 +17960,42 @@
     "pnl": null,
     "sourceTx": "0x302039f8408f24996d130566d141b33c0aab96dcb1355d2dfff0c53d4a7b1212",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xcb6cefb3c7c5ee65a16ef39bbc3c5122d40b1171744f9f518fdd64cf7857e432:490163110038834995117779853655465331583507039262573934088397477506495545345:BUY",
+    "time": 1798674924639,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Pelicans vs. Pistons",
+    "slug": "nba-nop-det-2026-12-30",
+    "outcome": "Pistons",
+    "asset": "490163110038834995117779853655465331583507039262573934088397477506495545345",
+    "price": 0.788,
+    "shares": 18.46,
+    "usd": 14.6065,
+    "pnl": null,
+    "sourceTx": "0xcb6cefb3c7c5ee65a16ef39bbc3c5122d40b1171744f9f518fdd64cf7857e432",
+    "fee": 0.06,
+    "reason": "trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06"
+  },
+  {
+    "id": "0xcdd1bb17faefc9a906ac1a39e5729b894dee080b292fbbd22f6c7ef32c897392:490163110038834995117779853655465331583507039262573934088397477506495545345:BUY",
+    "time": 1798674924651,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Pelicans vs. Pistons",
+    "slug": "nba-nop-det-2026-12-30",
+    "outcome": "Pistons",
+    "asset": "490163110038834995117779853655465331583507039262573934088397477506495545345",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcdd1bb17faefc9a906ac1a39e5729b894dee080b292fbbd22f6c7ef32c897392",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
