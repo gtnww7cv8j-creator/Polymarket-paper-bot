@@ -11468,24 +11468,6 @@
     "reason": "Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited"
   },
   {
-    "id": "0x35b8dff3a920fbf487e3c28ab4841a53521c37bc67527685a3539b845ed34848:899274794603898756237094091149440314350527548115616929634151979960116445185:BUY",
-    "time": 1798583780255,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the next Grok model (4.8+) debut with an HLE-Diamond score of 25% or higher?",
-    "slug": "will-the-next-grok-model-4pt8-debut-with-an-hle-diamond-score-of-25-or-higher",
-    "outcome": "No",
-    "asset": "899274794603898756237094091149440314350527548115616929634151979960116445185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x35b8dff3a920fbf487e3c28ab4841a53521c37bc67527685a3539b845ed34848",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0xeb10bbd5c92f61eea90d2aa0fc999c55782363a9ca92774108dc20c9e1dd1265:799350821894796693929765904644491490396397505194935929189892259078029180928:BUY",
     "time": 1798583781215,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0x9a1e9a1caeb66e6d3a28fc6b6c1c3e4bd2302986d183b8a6f20aea840bca7369",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xddc8cfc4ad335a0009d86fbd40a96687b121ce565f1a0fdb6d97586947f1a799:1018471401333172805291128117373680836130976104525982161450548520965183112705:BUY",
+    "time": 1798589301275,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will MrBeast's next video get at least 110 million views on week 1?",
+    "slug": "will-mrbeasts-next-video-get-110m-views-on-week-1-20261223",
+    "outcome": "No",
+    "asset": "1018471401333172805291128117373680836130976104525982161450548520965183112705",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xddc8cfc4ad335a0009d86fbd40a96687b121ce565f1a0fdb6d97586947f1a799",
+    "reason": "settles 2027-01-07, more than 2 days out"
   }
 ]
