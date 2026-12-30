@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x987685201ec4e7a6b3ca7f913d9d8483b08d583a759ad67a457e92fd0599ba6b:952371364748836288690967514793140777020610595912878988481838289431333699841:BUY",
-    "time": 1798626955361,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $40,000 and $42,000 on December 31?",
-    "slug": "will-the-price-of-bitcoin-be-between-40000-42000-on-december-31-2026",
-    "outcome": "No",
-    "asset": "952371364748836288690967514793140777020610595912878988481838289431333699841",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x987685201ec4e7a6b3ca7f913d9d8483b08d583a759ad67a457e92fd0599ba6b",
-    "reason": "price 0.998 outside 0.02-0.98"
-  },
-  {
     "id": "0xda7b3a2848ef1357e9bb4dd11605c8e5ca7f757848ef41cf8fecb21c6bde263b:952371364748836288690967514793140777020610595912878988481838289431333700353:BUY",
     "time": 1798626956067,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xf722504432611703ea2ec107b5e10b48c306dae4ff86311fa043c3f771f40b02",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0xa629d57e6a0870a07c0f8bc3be0547f744206e11f3c20514e9ca2c2c3ae7815a:1051831794099681891775782931218741168541275250261848158344054726994367087361:BUY",
+    "time": 1798632128319,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.5% and -0.3%?",
+    "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt5-and-negative-0pt3",
+    "outcome": "No",
+    "asset": "1051831794099681891775782931218741168541275250261848158344054726994367087361",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa629d57e6a0870a07c0f8bc3be0547f744206e11f3c20514e9ca2c2c3ae7815a",
+    "reason": "settles 2027-03-02, more than 2 days out"
   }
 ]
