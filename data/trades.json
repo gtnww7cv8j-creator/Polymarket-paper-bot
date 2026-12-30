@@ -12258,24 +12258,6 @@
     "reason": "trader paid 0.8 · trader bet $109 vs usual $9 (12.2x) · Polymarket US atc-epl-ips-cfc-2026-12-30-cfc · 20.01 contracts avg 0.8 · fee $0.07"
   },
   {
-    "id": "0x3ab0e50b38c277ac50535a5d75378a7f3e1677ce15ab380f7899fa307a2a5782:608904481458221864291581515356215960844049342631757417143560919075711352832:BUY",
-    "time": 1798665655330,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Israel x Iran ceasefire continues through February 28, 2027?",
-    "slug": "israel-x-iran-ceasefire-continues-through-february-28-2027",
-    "outcome": "Yes",
-    "asset": "608904481458221864291581515356215960844049342631757417143560919075711352832",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3ab0e50b38c277ac50535a5d75378a7f3e1677ce15ab380f7899fa307a2a5782",
-    "reason": "settles 2027-03-01, more than 2 days out"
-  },
-  {
     "id": "0x7b70ce73bd0ee0f3d02032bfb7112439f30abd3c262163a885394a82c8d60888:608904481458221864291581515356215960844049342631757417143560919075711352832:BUY",
     "time": 1798665655340,
     "status": "SKIPPED",
@@ -17944,5 +17926,23 @@
     "pnl": null,
     "sourceTx": "0xdb6e170f749f2374a75c42bd3d76e18d4f114d7c2769a553dd5537fe0dbf61b5",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcab69e6d76fbb0de10ecaf426f072cd6dea1b02708b43db7b7f938437d24f1ba:596588597771804483319283845679337514165357851882728432147447182792012595201:BUY",
+    "time": 1798669247745,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "76ers vs. Suns",
+    "slug": "nba-phi-phx-2026-12-30",
+    "outcome": "Suns",
+    "asset": "596588597771804483319283845679337514165357851882728432147447182792012595201",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcab69e6d76fbb0de10ecaf426f072cd6dea1b02708b43db7b7f938437d24f1ba",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
