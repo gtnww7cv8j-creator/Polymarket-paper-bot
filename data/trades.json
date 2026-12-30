@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0xc4614bfce28bee1a10eef29dada585bea064e7b316e45332611301ea32a7deab:901924958619070862294432613827737085579530035539429570930814363089057611777:SELL",
-    "time": 1798635525274,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-    "title": "Bitcoin Up or Down - December 30, 7:00AM-7:05AM ET",
-    "slug": "btc-updown-5m-1798632000",
-    "outcome": "Down",
-    "asset": "901924958619070862294432613827737085579530035539429570930814363089057611777",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc4614bfce28bee1a10eef29dada585bea064e7b316e45332611301ea32a7deab",
-    "reason": "trade too old to copy"
-  },
-  {
     "id": "0x5cd3b85b9dd497d94bdfe39f672b4b33089ed216b0ca8ba7bbfc2847fb6eea7a:901924958619070862294432613827737085579530035539429570930814363089057611777:SELL",
     "time": 1798635525282,
     "status": "SKIPPED",
@@ -17435,6 +17417,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xd9a0ebbf8a22c504f1ccd45523936dc3f9e7209031a2f9f120bab6d6a0ee62f9",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xf8a8fca5f42d39f1770fff96d66c5d781929a2bc25ba1114bd61f4b19315dc8b:1308821094661000570821207805393131250742552853812129893763116370031194145281:BUY",
+    "time": 1798640363626,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?",
+    "slug": "elon-musk-of-tweets-december-28-december-30-2026-65-89",
+    "outcome": "No",
+    "asset": "1308821094661000570821207805393131250742552853812129893763116370031194145281",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8a8fca5f42d39f1770fff96d66c5d781929a2bc25ba1114bd61f4b19315dc8b",
     "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
