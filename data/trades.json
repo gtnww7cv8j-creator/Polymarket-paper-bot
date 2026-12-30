@@ -11576,24 +11576,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x2345dd1990cbe70c3058d9d2976f25ebbdaa0906c7938354d52e253b41716724:86208333404883110423778131805418630364218791953182752525644384743861088636536:BUY",
-    "time": 1798593541774,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI’s valuation be between $850B and $1.00T at the end of December 2026?",
-    "slug": "will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026",
-    "outcome": "Yes",
-    "asset": "86208333404883110423778131805418630364218791953182752525644384743861088636536",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2345dd1990cbe70c3058d9d2976f25ebbdaa0906c7938354d52e253b41716724",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x1ce8259eabe869b39717a9765556bff820ccff897f0bdd58b09eb5db7298517c:21575452230707313561485187526362975936855391313074447390258586806901709036007:BUY",
     "time": 1798593630365,
     "status": "SKIPPED",
@@ -17085,5 +17067,23 @@
     "pnl": null,
     "sourceTx": "0xdcd0703dad2e2bbdb80b41821d06589bae1297e0dba52ff079edad36bd47abcf",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x7c3947643c74100cdcf8b66dcef90b4fe8de56bf8702d526b48e6be908999124:17289649453276708291415638613577976605671638066467452344964908739251219919895:BUY",
+    "time": 1798596862942,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Fear & Greed Index be 24 or below on March 31?",
+    "slug": "will-the-fear-greed-index-be-0-24-on-march-31-2027",
+    "outcome": "No",
+    "asset": "17289649453276708291415638613577976605671638066467452344964908739251219919895",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x7c3947643c74100cdcf8b66dcef90b4fe8de56bf8702d526b48e6be908999124",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
