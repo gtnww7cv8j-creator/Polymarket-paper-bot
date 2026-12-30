@@ -17398,5 +17398,24 @@
     "pnl": null,
     "sourceTx": "0xbc0514b0c0a0e02a8c8b4946b4c31b8a39eca2c7e3624231c562345eea680fb1",
     "reason": "settles 2028-03-08, more than 2 days out"
+  },
+  {
+    "id": "0x8d9a9a156b25ff0afcf9e8ce4ad5605e260bf5511b1879047071111b4708dc37:893616529471605638216054585291334334025260286474204128788280912594031607809:BUY",
+    "time": 1798624080193,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x0a39b3b29ab3b7dd753aa96fde4ecab3f2dbb0b9",
+    "traderName": "plonker2026",
+    "title": "Aston Villa FC vs. Liverpool FC: O/U 3.5",
+    "slug": "epl-ast-liv-2026-12-30-total-3pt5",
+    "outcome": "Under",
+    "asset": "893616529471605638216054585291334334025260286474204128788280912594031607809",
+    "price": 0.505,
+    "shares": 47.74,
+    "usd": 24.3573,
+    "pnl": null,
+    "sourceTx": "0x8d9a9a156b25ff0afcf9e8ce4ad5605e260bf5511b1879047071111b4708dc37",
+    "fee": 0.25,
+    "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   }
 ]

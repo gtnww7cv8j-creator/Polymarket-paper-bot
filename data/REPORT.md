@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 09:47:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 09:48:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $243.63 | **$78.63** | $199.07 | $78.84 | $18.39 | 5 | 92 / 72 / 21 |
+| $243.38 | **$78.38** | $174.72 | $78.84 | $18.64 | 6 | 92 / 72 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.11 | plonker2026 |
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
@@ -20,6 +21,7 @@ _Updated Wed, 30 Dec 2026 09:47:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 09:48 | BUY | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 |  | trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25 |
 | 12-30 06:17 | SETTLED | Rockets vs. Lakers: O/U 223.5 | Over | $35.37 | $16.44 | market resolved: won (Polymarket US) |
 | 12-30 05:40 | SETTLED | Nets vs. Trail Blazers | Trail Blazers | $25.68 | $5.83 | market resolved: won (Polymarket US) |
 | 12-30 05:39 | SETTLED | Houston vs. Oregon: O/U 59.5 | Under | $4.91 | $2.47 | market resolved: won (Polymarket US) |
@@ -59,4 +61,3 @@ _Updated Wed, 30 Dec 2026 09:47:20 GMT · paper money only · Polymarket US pric
 | 12-29 21:57 | BUY | Magic vs. Hornets: O/U 201.5 | Over | $18.64 |  | trader paid 0.56 · trader bet $7329 vs usual $27 (269.4x) · Polymarket US tsc-nba-orl-cha-2026-12-29-201pt5 · 32.98 contracts avg 0.56 · fee $0.17 |
 | 12-29 21:50 | BUY | 76ers vs. Kings: O/U 228.5 | Under | $18.81 |  | trader paid 0.54 · trader bet $957 vs usual $19 (49.4x) · Polymarket US tsc-nba-phi-sac-2026-12-29-228pt5 · 33.89 contracts avg 0.55 over 2 price levels · fee $0.17 |
 | 12-29 21:46 | BUY | Spread: 76ers (-8.5) | Kings | $19.19 |  | trader paid 0.49 · trader bet $2914 vs usual $15 (199.3x) · Polymarket US asc-nba-phi-sac-2026-12-29-neg-8pt5 · 38.58 contracts avg 0.4922 over 2 price levels · fee $0.20 |
-| 12-29 21:24 | SETTLED | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $0.00 | -$17.22 | market resolved: lost (Polymarket US) |
