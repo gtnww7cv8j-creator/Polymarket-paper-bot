@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0xc6af0e8d2289cf6391202d7135e59f4131d18a2cbb37ce38ea42c4d2e305b28a:804890881902411168938226361888430597888956981065040075281011781532211216384:BUY",
-    "time": 1798633435637,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "US x Cuba effective ceasefire continues through January 31, 2027?",
-    "slug": "us-x-cuba-effective-ceasefire-continues-through-january-31-2027",
-    "outcome": "Yes",
-    "asset": "804890881902411168938226361888430597888956981065040075281011781532211216384",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc6af0e8d2289cf6391202d7135e59f4131d18a2cbb37ce38ea42c4d2e305b28a",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xdce5075a0f07a41b94e566fbb49734f3a5c3d07832e8ef1a8e1bdf33d9fddb79:804890881902411168938226361888430597888956981065040075281011781532211216385:BUY",
     "time": 1798633435649,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xe3caca26f766da9252b799a8ccfc915668397226f7359aafa7d064fd593d170b",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf5d7b7b72f6b1d5789b8de82210620c59b36e1052b203a440a21189e21ff01bf:955555523902642315552037389123826581188472335802007575694573984657327522561:BUY",
+    "time": 1798637827112,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will Jean-Luc Mélenchon win the most votes in the first round of the 2027 French presidential election from Isère?",
+    "slug": "will-jean-luc-melenchon-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-isere",
+    "outcome": "No",
+    "asset": "955555523902642315552037389123826581188472335802007575694573984657327522561",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf5d7b7b72f6b1d5789b8de82210620c59b36e1052b203a440a21189e21ff01bf",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
