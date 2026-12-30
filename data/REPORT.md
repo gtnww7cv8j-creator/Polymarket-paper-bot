@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:33:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:34:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $156.02 | **-$8.98** | $60.28 | $30.83 | $19.31 | 8 | 95 / 76 / 21 |
+| $156.03 | **-$8.97** | $60.28 | $30.83 | $19.31 | 8 | 95 / 76 / 21 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 30 Dec 2026 21:33:38 GMT · paper money only · Polymarket US pric
 | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $18.04 | xtxpleasecallme |
 | Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $19.01 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.24 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.25 | 0xaa6c296a |
 
 ## Latest trades
 
