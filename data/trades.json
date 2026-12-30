@@ -11792,24 +11792,6 @@
     "reason": "trader paid 0.76 · trader bet $63333 vs usual $180 (351.9x) · Polymarket US aec-nba-bkn-por-2026-12-29-v2 · 25.68 contracts avg 0.769 · fee $0.10"
   },
   {
-    "id": "0xadd805b6fdac8c04cc1806e6350cc3bd8a30f0aeda4bea14e0c0a5c3a15b170b:989869172492114647890896098594640020617742799827431435481025996560537747713:BUY",
-    "time": 1798600272594,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will \"Phantom Blade Zero\" win Game of the Year at the 2026 Steam Awards?",
-    "slug": "will-phantom-blade-zero-win-game-of-the-year-steam-awards-20270102",
-    "outcome": "No",
-    "asset": "989869172492114647890896098594640020617742799827431435481025996560537747713",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xadd805b6fdac8c04cc1806e6350cc3bd8a30f0aeda4bea14e0c0a5c3a15b170b",
-    "reason": "settles 2027-01-03, more than 2 days out"
-  },
-  {
     "id": "0xeb79cb15fae28a10e77888ac887f1170260bafe21bc47c393f1c768357066a6a:989869172492114647890896098594640020617742799827431435481025996560537749761:BUY",
     "time": 1798600272613,
     "status": "SKIPPED",
@@ -17259,6 +17241,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0x597e0088d2f7593bf5de79afc02778476a7f4ba34785cdb45bca8593ece2ce62",
+    "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x02c973c37fab80d30967c90766ff469c1200e762f84dd285361e53d924e3cf40:1201042042630676625172720017443978091993249774613478582222081987605965047553:BUY",
+    "time": 1798605811635,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Tokyo be 11°C on December 30?",
+    "slug": "highest-temperature-in-tokyo-on-december-30-2026-11c",
+    "outcome": "No",
+    "asset": "1201042042630676625172720017443978091993249774613478582222081987605965047553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x02c973c37fab80d30967c90766ff469c1200e762f84dd285361e53d924e3cf40",
     "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
