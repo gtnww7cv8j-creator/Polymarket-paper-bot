@@ -1,19 +1,18 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 05:40:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 05:41:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $234.86 | **$69.86** | $138.02 | $56.56 | $18.39 | 7 | 90 / 72 / 21 |
+| $234.15 | **$69.15** | $163.70 | $62.39 | $18.39 | 6 | 91 / 72 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
-| Nets vs. Trail Blazers | Trail Blazers | $19.85 | $24.24 | ndb1 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $28.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.25 | e46m3 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $22.97 | plonker2026 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $26.75 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.14 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
@@ -22,6 +21,7 @@ _Updated Wed, 30 Dec 2026 05:40:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 05:40 | SETTLED | Nets vs. Trail Blazers | Trail Blazers | $25.68 | $5.83 | market resolved: won (Polymarket US) |
 | 12-30 05:39 | SETTLED | Houston vs. Oregon: O/U 59.5 | Under | $4.91 | $2.47 | market resolved: won (Polymarket US) |
 | 12-30 05:36 | SETTLED | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $3.67 | $1.96 | market resolved: won (Polymarket US) |
 | 12-30 05:36 | SETTLED | Spread: Trail Blazers (-9.5) | Trail Blazers | $5.70 | $2.82 | market resolved: won (Polymarket US) |
@@ -61,4 +61,3 @@ _Updated Wed, 30 Dec 2026 05:40:30 GMT · paper money only · Polymarket US pric
 | 12-29 21:46 | BUY | Spread: 76ers (-8.5) | Kings | $19.19 |  | trader paid 0.49 · trader bet $2914 vs usual $15 (199.3x) · Polymarket US asc-nba-phi-sac-2026-12-29-neg-8pt5 · 38.58 contracts avg 0.4922 over 2 price levels · fee $0.20 |
 | 12-29 21:24 | SETTLED | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $0.00 | -$17.22 | market resolved: lost (Polymarket US) |
 | 12-29 20:53 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 |  | trader paid 0.63 · trader bet $32 vs usual $6 (5.4x) · Polymarket US aec-dota2-yes-z10-2026-12-29 · 34.16 contracts avg 0.61 · fee $0.17 |
-| 12-29 19:49 | SETTLED | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.65 | $0.44 | market resolved: won (Polymarket US) |
