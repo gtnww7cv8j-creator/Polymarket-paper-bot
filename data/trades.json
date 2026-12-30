@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8b38bddc3a90538ce8bde847e950a72fc2c695e3326aa78755f63cba58beeaa1:1111363329149770692387295359670542747164123804827863522904726679392735987713:BUY",
-    "time": 1798619199938,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in San Francisco be between 62°F and 63°F on December 30?",
-    "slug": "highest-temperature-in-san-francisco-on-december-30-2026-62f-63f",
-    "outcome": "No",
-    "asset": "1111363329149770692387295359670542747164123804827863522904726679392735987713",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8b38bddc3a90538ce8bde847e950a72fc2c695e3326aa78755f63cba58beeaa1",
-    "reason": "overlaps a bet we hold: Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? (No)"
-  },
-  {
     "id": "0x431eefef98c6cd96df015e402c765675dd58c9053a92892de7a0238782754990:928794281369653374756617892662840306020447295895864344514172228405636891393:BUY",
     "time": 1798619200077,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xff3a84c9e847a2173df1b26160087031e361288db28a71fc22d100d1d259201d",
     "reason": "settles 2027-04-12, more than 2 days out"
+  },
+  {
+    "id": "0xf272216c5a76fc2aaa5c9bac9ccb6210f6a000db4c308df9bab1168703a30c16:1036065951075023850542416484262708253312194371970099002393917208121166530048:BUY",
+    "time": 1798625624767,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Eden Bar represent Israel at Eurovision 2027?",
+    "slug": "will-eden-bar-represent-israel-at-eurovision-2027",
+    "outcome": "Yes",
+    "asset": "1036065951075023850542416484262708253312194371970099002393917208121166530048",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf272216c5a76fc2aaa5c9bac9ccb6210f6a000db4c308df9bab1168703a30c16",
+    "reason": "settles 2027-02-16, more than 2 days out"
   }
 ]
