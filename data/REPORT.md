@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 23:56:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 23:57:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.02 | **-$18.98** | $14.11 | -$36.99 | $20.27 | 9 | 98 / 81 / 21 |
+| $146.02 | **-$18.98** | $14.11 | -$36.99 | $20.27 | 9 | 99 / 81 / 21 |
 
 ## Open bets
 
@@ -24,6 +24,7 @@ _Updated Wed, 30 Dec 2026 23:56:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 23:57 | SETTLED | Penn State vs. Kentucky | Penn State | $48.88 | $33.26 | market resolved: won (Polymarket US) |
 | 12-30 23:56 | SETTLED | Spread: Kentucky (-3.5) | Kentucky | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-30 23:55 | BUY | Pelicans vs. Pistons | Pistons | $14.61 |  | trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06 |
 | 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
@@ -63,4 +64,3 @@ _Updated Wed, 30 Dec 2026 23:56:41 GMT · paper money only · Polymarket US pric
 | 12-30 05:39 | SETTLED | Houston vs. Oregon: O/U 59.5 | Under | $4.91 | $2.47 | market resolved: won (Polymarket US) |
 | 12-30 05:36 | SETTLED | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $3.67 | $1.96 | market resolved: won (Polymarket US) |
 | 12-30 05:36 | SETTLED | Spread: Trail Blazers (-9.5) | Trail Blazers | $5.70 | $2.82 | market resolved: won (Polymarket US) |
-| 12-30 05:35 | SETTLED | Spread: 76ers (-8.5) | Kings | $0.00 | -$19.19 | market resolved: lost (Polymarket US) |
