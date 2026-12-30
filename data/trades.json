@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8d3e8750854c58b4840e8e27f7277808d7d19ecf71c34b591be192047cc47a98:987980096440702228280285500165863353204069432520077686665187699455061655553:BUY",
-    "time": 1798617039390,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Anthropic be the best AI lab on the Vals RSI Index at the end of January 2027?",
-    "slug": "will-anthropic-be-the-best-ai-lab-on-the-vals-rsi-index-at-the-end-of-january-2027",
-    "outcome": "No",
-    "asset": "987980096440702228280285500165863353204069432520077686665187699455061655553",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8d3e8750854c58b4840e8e27f7277808d7d19ecf71c34b591be192047cc47a98",
-    "reason": "settles 2027-02-01, more than 2 days out"
-  },
-  {
     "id": "0xd2efd995b55ca52573d74bb4dddd3fbf6d4bbeb7a09510758331cb857787d432:1153558998194599808588109198719394781823801737788271404678312408961278542848:BUY",
     "time": 1798617098997,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0x68e78c981e71e56f5dacc38470dc874ffd89dc97f30bf6aaad7fe6e699f1f9f9",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x57e0e261fd6d4c6e439edadc54eba746626408983746f5da2c1a4cd33b4f8b9f:479435546057039549838195446651408103683174624740502076152629988921914163200:BUY",
+    "time": 1798623541542,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Counter-Strike: TOOBISIE vs BALU TEAM - Map 2 Winner",
+    "slug": "cs2-toobis-balute-2026-12-30-game2",
+    "outcome": "TOOBISIE",
+    "asset": "479435546057039549838195446651408103683174624740502076152629988921914163200",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x57e0e261fd6d4c6e439edadc54eba746626408983746f5da2c1a4cd33b4f8b9f",
+    "reason": "slippage: average fill 0.8496 vs trader's 0.8 (6.2% higher, max 3%)"
   }
 ]
