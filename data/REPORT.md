@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:45:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:46:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $191.35 | **$26.35** | $0.57 | $8.11 | $18.03 | 15 | 82 / 69 / 21 |
+| $191.35 | **$26.35** | $0.57 | $8.11 | $18.03 | 15 | 83 / 69 / 21 |
 
 ## Open bets
 
@@ -30,6 +30,7 @@ _Updated Wed, 30 Dec 2026 02:45:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 02:46 | SETTLED | Spread: Pacers (-10.5) | Clippers | $33.33 | $14.50 | market resolved: won (Polymarket US) |
 | 12-30 02:42 | SETTLED | Magic vs. Hornets: O/U 201.5 | Over | $0.00 | -$18.64 | market resolved: lost (Polymarket US) |
 | 12-30 02:37 | BUY | 76ers vs. Kings | Kings | $0.00 |  | Polymarket US /markets/aec-nba-phi-sac-2026-12-29-v2/book -> rate limited |
 | 12-30 02:06 | SETTLED | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.00 | -$0.40 | market resolved: lost (Polymarket US) |
@@ -69,4 +70,3 @@ _Updated Wed, 30 Dec 2026 02:45:47 GMT · paper money only · Polymarket US pric
 | 12-29 16:05 | SETTLED | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $13.08 | $2.52 | market resolved: won (Polymarket US) |
 | 12-29 16:04 | SETTLED | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $0.00 | -$17.21 | market resolved: lost (Polymarket US) |
 | 12-29 16:03 | SETTLED | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $14.28 | $0.42 | market resolved: won (Polymarket US) |
-| 12-29 14:54 | BUY | Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5 | Over | $17.22 |  | trader paid 0.5300000013 · trader bet $117 vs usual $32 (3.6x) · Polymarket US tsc-epl-tot-bha-2026-12-29-2pt5 · 31.59 contracts avg 0.54 · fee $0.16 |
