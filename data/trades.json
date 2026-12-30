@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xf4fce1b67f21166223ef7737ae97c1006c92ee629f2ed34637b7b12081e0a72d:1251726805804858810535506329564279721655292326848284693994901472299769136385:BUY",
-    "time": 1798607363592,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Qingdao be 9°C on December 30?",
-    "slug": "highest-temperature-in-qingdao-on-december-30-2026-9c",
-    "outcome": "No",
-    "asset": "1251726805804858810535506329564279721655292326848284693994901472299769136385",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf4fce1b67f21166223ef7737ae97c1006c92ee629f2ed34637b7b12081e0a72d",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x74cff256b7db093b01e89c214d76c820682410c06f7d86dd30f30698262a1eb3:1283188467005386470483231095063291555993435233697585192493311617009335666177:BUY",
     "time": 1798607424625,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xb785f92334c1a55606bba275b726346834b23192c38d8c77841f7cd22c6a7032",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x3b2ffffc307d3b2db52c5a78a17c846ed39773d0b861ad692831acc136d1f767:1010061478479232221207131791931321285379643566449970877730550585303349855233:BUY",
+    "time": 1798613839388,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Chongqing be 11°C on December 30?",
+    "slug": "highest-temperature-in-chongqing-on-december-30-2026-11c",
+    "outcome": "No",
+    "asset": "1010061478479232221207131791931321285379643566449970877730550585303349855233",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3b2ffffc307d3b2db52c5a78a17c846ed39773d0b861ad692831acc136d1f767",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
