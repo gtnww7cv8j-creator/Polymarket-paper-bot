@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:16:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:17:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $132.70 | **-$32.30** | $46.89 | -$5.00 | $20.03 | 9 | 98 / 78 / 21 |
+| $131.71 | **-$33.29** | $46.89 | -$5.00 | $20.03 | 9 | 98 / 78 / 21 |
 
 ## Open bets
 
@@ -13,11 +13,11 @@ _Updated Wed, 30 Dec 2026 22:16:06 GMT · paper money only · Polymarket US pric
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $2.50 | xtxpleasecallme |
 | Penn State vs. Kentucky | Penn State | $15.62 | $10.34 | juice-fruit |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $14.14 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $13.94 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $13.83 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $7.34 | xtxpleasecallme |
+| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $6.82 | xtxpleasecallme |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.44 | 0xaa6c296a |
 
 ## Latest trades
