@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 00:48:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 00:49:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $195.95 | **$30.95** | $28.57 | $27.53 | $17.90 | 14 | 82 / 66 / 19 |
+| $195.30 | **$30.30** | $28.57 | $27.53 | $17.90 | 14 | 82 / 66 / 19 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Thunder (-12.5) | Bucks | $19.64 | $19.24 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
+| Spread: Thunder (-12.5) | Bucks | $19.64 | $19.44 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $18.32 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.39 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $17.07 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pacers (-10.5) | Clippers | $18.83 | $21.17 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.96 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Magic vs. Hornets | Hornets | $18.78 | $21.26 | BreakTheBank |
-| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $21.95 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Magic vs. Hornets | Hornets | $18.78 | $19.79 | BreakTheBank |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $22.76 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.74 | 0xaa6c296a |
