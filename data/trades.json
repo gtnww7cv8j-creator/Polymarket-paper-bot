@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x564c65fe723390dbeb434fde5fac4787d9f4ea3935e8167ff9f76990e1629d48:1347747928118602928199432880720409512370316415427969926227886540297819129344:BUY",
-    "time": 1798619248884,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the highest temperature in Istanbul be 12°C on December 31?",
-    "slug": "highest-temperature-in-istanbul-on-december-31-2026-12c",
-    "outcome": "Yes",
-    "asset": "1347747928118602928199432880720409512370316415427969926227886540297819129344",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x564c65fe723390dbeb434fde5fac4787d9f4ea3935e8167ff9f76990e1629d48",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xe8323e26aa76dc8101a74a69e6ff9de0c23fdf62e110ca456e8b727bcec8528f:510289453593419797101189151737621170079819683791277822934236225656498159617:BUY",
     "time": 1798619249029,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0x65939fd63bc952c77a889c36428738d05914f15e1b8f46266cba16a4813b450e",
     "reason": "settles 2027-03-14, more than 2 days out"
+  },
+  {
+    "id": "0x8164f072fb5243625d3786b7709bb02517b03171e5c448ebea00582e8a4ba60a:1446048813914674013240456954724410706982390791945571889075512110707279659008:BUY",
+    "time": 1798625794472,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Honor of Kings: Team WE vs Douyu Gaming (BO5) - King Pro League Stage 1 Group 3 AND W35 Pune: Ella Seidel vs Anchisa Chanta AND W35 Pune: Anya Arora vs Alyssa Reguer",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1446048813914674013240456954724410706982390791945571889075512110707279659008",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8164f072fb5243625d3786b7709bb02517b03171e5c448ebea00582e8a4ba60a",
+    "reason": "no settle date"
   }
 ]
