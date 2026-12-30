@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x98d0d5768761b17fe77dc541931757316d8384eb9de5407e1e49f864d3ff34bf:7549574700536201876042329258435607405073442523083378803263082198621068977705:BUY",
-    "time": 1798614718156,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will the Ornn H200 Index be between $5.00 and $5.50 on December 31, 2026?",
-    "slug": "will-the-ornn-h200-index-be-between-5pt00-and-5pt50-on-december-31-2026-20260709164949066",
-    "outcome": "No",
-    "asset": "7549574700536201876042329258435607405073442523083378803263082198621068977705",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x98d0d5768761b17fe77dc541931757316d8384eb9de5407e1e49f864d3ff34bf",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x8355382256be153e7ce52f48313e6bc3d8e1b5cd779129d5d0aa21719df33339:87029399829337082403177221826770402111201023259574548674506166145427072807726:BUY",
     "time": 1798614718736,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xa78035fa11fbf5ceb3900c1bf49860ae756b517626711ab4ec75d4bee5470d80",
     "reason": "settles 2027-01-16, more than 2 days out"
+  },
+  {
+    "id": "0xafce8c11975c35f6b2b317ff7321ba88ad9c51174375e13c0df576c7a0cc8bd0:843284742181343537975464299001252918021710651216330990352259128866885337089:BUY",
+    "time": 1798620290179,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next DeepSeek Pro model debut with an HLE-Diamond score of 25% or higher?",
+    "slug": "will-the-next-deepseek-pro-model-debut-with-an-hle-diamond-score-of-25-or-higher",
+    "outcome": "No",
+    "asset": "843284742181343537975464299001252918021710651216330990352259128866885337089",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xafce8c11975c35f6b2b317ff7321ba88ad9c51174375e13c0df576c7a0cc8bd0",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
