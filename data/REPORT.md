@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 00:06:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 00:07:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $187.62 | **$22.62** | $48.21 | $27.53 | $17.70 | 13 | 82 / 66 / 19 |
+| $187.50 | **$22.50** | $48.21 | $27.53 | $17.70 | 13 | 82 / 66 / 19 |
 
 ## Open bets
 
@@ -19,8 +19,8 @@ _Updated Wed, 30 Dec 2026 00:06:57 GMT · paper money only · Polymarket US pric
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $18.14 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.72 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.43 | 0xaa6c296a |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.70 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.33 | 0xaa6c296a |
 | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.38 | $0.53 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
