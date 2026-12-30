@@ -1,28 +1,28 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:34:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 01:35:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $198.19 | **$33.19** | $26.14 | $27.15 | $17.93 | 14 | 82 / 67 / 20 |
+| $199.32 | **$34.32** | $26.14 | $27.15 | $17.93 | 14 | 82 / 67 / 20 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Thunder (-12.5) | Bucks | $19.64 | $17.91 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $18.32 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $18.52 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.21 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $23.43 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pacers (-10.5) | Clippers | $18.83 | $31.66 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Magic vs. Hornets | Hornets | $18.78 | $25.72 | BreakTheBank |
-| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $5.19 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $6.16 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.28 | BreakTheBank |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.38 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.59 | 0xaa6c296a |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.36 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.57 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
