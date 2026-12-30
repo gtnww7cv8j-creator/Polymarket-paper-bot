@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x8717380c0c1dfa0cd594e5070474ab44a91e2b42cd018c66611c75758fd51da0:97531408855841405410232789703119036119573635076996943730887685044477538494161:BUY",
-    "time": 1798628925867,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
-    "slug": "will-raphal-glucksmann-win-the-2027-french-presidential-election",
-    "outcome": "Yes",
-    "asset": "97531408855841405410232789703119036119573635076996943730887685044477538494161",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8717380c0c1dfa0cd594e5070474ab44a91e2b42cd018c66611c75758fd51da0",
-    "reason": "settles 2027-04-19, more than 2 days out"
-  },
-  {
     "id": "0x1e9d3d95a55cf632fcb462ba21a4de75518c9404bdcef09a0af32d10ae441b2d:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
     "time": 1798628926034,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xabdaa7c01feaea2c8e4882a7b5d6f1ed533d0ad8f77b17a51fce794800ff2c8d",
     "reason": "settles 2028-11-08, more than 2 days out"
+  },
+  {
+    "id": "0xc455b650cb1097b7d34b1a45a8bcbcf3072270f7162b42e9ce8fd46106ae8db9:19052863478273362554032686182701950911385254246318349339823352177943397548986:BUY",
+    "time": 1798634742850,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
+    "outcome": "Yes",
+    "asset": "19052863478273362554032686182701950911385254246318349339823352177943397548986",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc455b650cb1097b7d34b1a45a8bcbcf3072270f7162b42e9ce8fd46106ae8db9",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
