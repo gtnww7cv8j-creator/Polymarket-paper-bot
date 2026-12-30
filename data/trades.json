@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x4ca33cc5f026673aae843c189f5c51c89228dad18039c1653faacdc89c38214b:94719524626356336713695952635505795583414980625227040278961167803287169075187:BUY",
-    "time": 1798659629612,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will OpenAI IPO in May 2027?",
-    "slug": "will-openais-initial-public-offering-occur-in-may-2027-et",
-    "outcome": "No",
-    "asset": "94719524626356336713695952635505795583414980625227040278961167803287169075187",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4ca33cc5f026673aae843c189f5c51c89228dad18039c1653faacdc89c38214b",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x601fccf25489d63920292742ba8a8e41b3f1dc88e549705bc022bac0c3e7b2d5:30536578590389169424281697493641556756632729317830366697254590609584754762985:BUY",
     "time": 1798659629622,
     "status": "SKIPPED",
@@ -17542,5 +17524,23 @@
     "pnl": null,
     "sourceTx": "0x42289231ce52e9339a2a4df2e1674f1e62564362a1c4491e93ae68b637c0b480",
     "reason": "not offered on Polymarket US: no Dallas temperature market on Polymarket US"
+  },
+  {
+    "id": "0x68bbc29aea782a7e2e1bd33ca7c3407b897a00975a9945093d95f45aff8b7fe5:19711067533928519451143641276418784557422051777106854506148784951443257917778:BUY",
+    "time": 1798661675905,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Ex-Cuba leader Raul Castro in US custody by March 31, 2027?",
+    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-march-31-2027",
+    "outcome": "No",
+    "asset": "19711067533928519451143641276418784557422051777106854506148784951443257917778",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x68bbc29aea782a7e2e1bd33ca7c3407b897a00975a9945093d95f45aff8b7fe5",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
