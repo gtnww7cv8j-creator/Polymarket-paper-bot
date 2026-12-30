@@ -12546,24 +12546,6 @@
     "reason": "trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13"
   },
   {
-    "id": "0x1d7bc4f6fc373f258710a036efb14267d842d102c4eb1c3905d6216168b795ed:864025387706979445012451642242227004485711472023186578351896248009931882496:SELL",
-    "time": 1798670274446,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-    "title": "Bitcoin Up or Down - December 30, 5:35PM-5:40PM ET",
-    "slug": "btc-updown-5m-1798670100",
-    "outcome": "Up",
-    "asset": "864025387706979445012451642242227004485711472023186578351896248009931882496",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x1d7bc4f6fc373f258710a036efb14267d842d102c4eb1c3905d6216168b795ed",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x72a004a712f68513a52b70ed39c3e4e5ad98f963cb3b571d87fd8638f81a3ca1:801550137798813395102380142360988724163629902390446099889963246622812930049:BUY",
     "time": 1798670319699,
     "status": "SKIPPED",
@@ -17978,5 +17960,23 @@
     "pnl": null,
     "sourceTx": "0xc7a88502d2460f74742f5c4215d5e6a84a8fd0564f1f2a22b652bbc1ff9afe59",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x055aa6822c5194abb6110b2847fed30b1e1520789f9c3c8791c0ffc18b4026bd:1246704992065353380247163256117151215204591256064857156170645871612290662400:BUY",
+    "time": 1798674229961,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ognjen Pribićević be the next Serbian Minister of Foreign Affairs?",
+    "slug": "will-ognjen-pribicevic-be-the-next-serbian-minister-of-foreign-affairs",
+    "outcome": "Yes",
+    "asset": "1246704992065353380247163256117151215204591256064857156170645871612290662400",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x055aa6822c5194abb6110b2847fed30b1e1520789f9c3c8791c0ffc18b4026bd",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
