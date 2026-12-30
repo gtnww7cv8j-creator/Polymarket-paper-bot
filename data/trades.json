@@ -12309,24 +12309,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x78b753680e071cc2561ba30e4a86f0bc67252868a279bd1079eab9588382ab89:952371364748836288690967514793140777020610595912878988481838289431333701120:BUY",
-    "time": 1798666035634,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the price of Bitcoin be between $50,000 and $52,000 on December 31?",
-    "slug": "will-the-price-of-bitcoin-be-between-50000-52000-on-december-31-2026",
-    "outcome": "Yes",
-    "asset": "952371364748836288690967514793140777020610595912878988481838289431333701120",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x78b753680e071cc2561ba30e4a86f0bc67252868a279bd1079eab9588382ab89",
-    "reason": "too small: would be $0.62, minimum is $1"
-  },
-  {
     "id": "0x12041ca586f7de78ab28b72e3d5fd3c8699208f3cf6d577da2966ef1e419298d:490129163076883218006964744945313432023154445389027029092874599668958363648:SELL",
     "time": 1798666036889,
     "status": "SKIPPED",
@@ -17944,5 +17926,23 @@
     "pnl": null,
     "sourceTx": "0xae4774435783555bdfa25c8d74eb22d72431bb57bf62942630f16ebd7a0bf2c3",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x3721eb91f43785a1069ae681f9b0058238246265d94eaf97961befe8171dff60:801550137798813395102380142360988724163629902390446099889963246622812930049:BUY",
+    "time": 1798669434247,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Spread: Pistons (-10.5)",
+    "slug": "nba-nop-det-2026-12-30-spread-home-10pt5",
+    "outcome": "Pelicans",
+    "asset": "801550137798813395102380142360988724163629902390446099889963246622812930049",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3721eb91f43785a1069ae681f9b0058238246265d94eaf97961befe8171dff60",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
