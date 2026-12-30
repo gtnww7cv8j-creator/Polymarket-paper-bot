@@ -5309,7 +5309,7 @@
       "cost": 24.3573,
       "copiedFrom": "0x0a39b3b29ab3b7dd753aa96fde4ecab3f2dbb0b9",
       "openedAt": 1798624080192,
-      "lastPrice": 0.5148,
+      "lastPrice": 0.52,
       "game": "epl-ast-liv-2026-12-30-more-markets",
       "crypto": false,
       "question": "epl-ast-liv-2026-12-30-more-markets:totals",
@@ -5327,7 +5327,7 @@
       "cost": 6.3458,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798640129936,
-      "lastPrice": 0.6349,
+      "lastPrice": 0.5967,
       "game": "cs2-southp-wimok-2026-12-30",
       "crypto": false,
       "question": "cs2-southp-wimok-2026-12-30:moneyline",
@@ -5345,7 +5345,7 @@
       "cost": 19.1792,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798642943888,
-      "lastPrice": 0.2758,
+      "lastPrice": 0.28,
       "game": "cs2-southp-wimok-2026-12-30",
       "crypto": false,
       "question": "cs2-southp-wimok-2026-12-30:child_moneyline",
@@ -5354,7 +5354,7 @@
       "fees": 0.21
     }
   },
-  "updatedAt": 1798643143865,
+  "updatedAt": 1798643217756,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
