@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x3654b804b7d04234c292738ff3e64bf85fd12e532576b36b0c83d527e4ae13ab:1345073153247528710305006550498474897111421618586702155332061594409752330752:BUY",
-    "time": 1798603717522,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Jon Ossoff win the Texas Democratic primary?",
-    "slug": "will-jon-ossoff-win-the-texas-democratic-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "1345073153247528710305006550498474897111421618586702155332061594409752330752",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x3654b804b7d04234c292738ff3e64bf85fd12e532576b36b0c83d527e4ae13ab",
-    "reason": "settles 2028-03-08, more than 2 days out"
-  },
-  {
     "id": "0x5a0904f8d73d10943e370279ea6aa6a47b4c41928795aa3097433a91205a4c26:1345073153247528710305006550498474897111421618586702155332061594409752333056:BUY",
     "time": 1798603717539,
     "status": "SKIPPED",
@@ -17260,5 +17242,23 @@
     "pnl": null,
     "sourceTx": "0xce8670b2fd3db0d3c025d0b105be17565fdb037d13c492158f7fa9c84f207843",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xdb12fa915ed81716513850a309a184251262fc46339865068e6c794ad8b92721:1574723934158498188956663316146607327269084831215925432325768987718587514880:BUY",
+    "time": 1798608251053,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Nets vs. Trail Blazers AND Houston vs. Oregon: O/U 69.5",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1574723934158498188956663316146607327269084831215925432325768987718587514880",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdb12fa915ed81716513850a309a184251262fc46339865068e6c794ad8b92721",
+    "reason": "no settle date"
   }
 ]
