@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 05:35:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 05:36:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $235.13 | **$70.13** | $123.74 | $68.50 | $18.39 | 11 | 87 / 71 / 21 |
+| $237.32 | **$72.32** | $133.11 | $54.09 | $18.39 | 8 | 89 / 72 / 21 |
 
 ## Open bets
 
@@ -12,20 +12,20 @@ _Updated Wed, 30 Dec 2026 05:35:20 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
 | Nets vs. Trail Blazers | Trail Blazers | $19.85 | $24.24 | ndb1 |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $0.00 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $31.05 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $31.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.25 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
-| Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $4.60 | justwins |
-| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $3.81 | BreakTheBank |
-| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $3.63 | justwins |
+| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $4.86 | BreakTheBank |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 05:36 | SETTLED | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $3.67 | $1.96 | market resolved: won (Polymarket US) |
+| 12-30 05:36 | SETTLED | Spread: Trail Blazers (-9.5) | Trail Blazers | $5.70 | $2.82 | market resolved: won (Polymarket US) |
+| 12-30 05:35 | SETTLED | Spread: 76ers (-8.5) | Kings | $0.00 | -$19.19 | market resolved: lost (Polymarket US) |
 | 12-30 05:32 | SETTLED | 76ers vs. Kings: O/U 228.5 | Under | $33.89 | $15.08 | market resolved: won (Polymarket US) |
 | 12-30 05:27 | BUY | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 |  | trader paid 0.4599999994 · trader bet $367 vs usual $7 (55.0x) · Polymarket US atc-epl-new-not-2026-12-30-new · 50.5 contracts avg 0.46 · fee $0.26 |
 | 12-30 04:07 | SETTLED | Spread: Heat (-2.5) | Mavericks | $35.20 | $16.36 | market resolved: won (Polymarket US) |
@@ -63,6 +63,3 @@ _Updated Wed, 30 Dec 2026 05:35:20 GMT · paper money only · Polymarket US pric
 | 12-29 20:53 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $21.01 |  | trader paid 0.63 · trader bet $32 vs usual $6 (5.4x) · Polymarket US aec-dota2-yes-z10-2026-12-29 · 34.16 contracts avg 0.61 · fee $0.17 |
 | 12-29 19:49 | SETTLED | Will 7+ ships transit the Strait of Hormuz on any day week of December 21? | No | $2.65 | $0.44 | market resolved: won (Polymarket US) |
 | 12-29 19:42 | BUY | Spread: Kentucky (-3.5) | Kentucky | $0.34 |  | trader paid 0.5 · trader bet $2 vs usual $30 (0.1x) · Polymarket US asc-cfb-pennst-uk-2026-12-30-pos-3pt5 · 0.68 contracts avg 0.495 · fee $0.00 |
-| 12-29 19:37 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $72.53 | $61.76 | market resolved: won (Polymarket US) |
-| 12-29 19:14 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 |  | trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19 |
-| 12-29 18:58 | BUY | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 |  | trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00 |
