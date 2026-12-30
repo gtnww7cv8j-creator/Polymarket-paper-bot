@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 19:47:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 19:48:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ _Updated Wed, 30 Dec 2026 19:47:05 GMT · paper money only · Polymarket US pric
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $33.33 | plonker2026 |
 | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $21.24 | BreakTheBank |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.30 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.29 | 0xaa6c296a |
 
 ## Latest trades
 
