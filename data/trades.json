@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0x877fc886227d7932b86a5ca182baa61ed07fc9ba6c66ba4c7e49a402ce40b37b:605136197943114148033419727997417463984084678760519171471590896290580398080:SELL",
-    "time": 1798634299141,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
-    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
-    "title": "Bitcoin Up or Down - December 30, 7:35AM-7:40AM ET",
-    "slug": "btc-updown-5m-1798634100",
-    "outcome": "Up",
-    "asset": "605136197943114148033419727997417463984084678760519171471590896290580398080",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x877fc886227d7932b86a5ca182baa61ed07fc9ba6c66ba4c7e49a402ce40b37b",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0x55f34aa7b622aedb219c6a714ab28108bc5618803bed9415339aa99be45ab3de:523167160804659999953940798253532793600486752977387278058595404961950990337:SELL",
     "time": 1798634528508,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xa47194af50e765719652b72f4f54d2067ed0a9154450001a2516e418bc007423",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xf843b5a9eeb526e517ab97a92532179a69beee4caec20a27d799864e837632d1:97531408855841405410232789703119036119573635076996943730887685044477538494161:BUY",
+    "time": 1798638701463,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Will Raphaël Glucksmann win the 2027 French presidential election?",
+    "slug": "will-raphal-glucksmann-win-the-2027-french-presidential-election",
+    "outcome": "Yes",
+    "asset": "97531408855841405410232789703119036119573635076996943730887685044477538494161",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf843b5a9eeb526e517ab97a92532179a69beee4caec20a27d799864e837632d1",
+    "reason": "settles 2027-04-19, more than 2 days out"
   }
 ]
