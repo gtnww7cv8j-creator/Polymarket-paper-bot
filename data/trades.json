@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x0f208e4526750f86f22833539bdcfac56ef73ad133d8df18aa313c0c3d3348d5:1192435372504966760327093818577463977352490020220184732502652655641502418945:BUY",
-    "time": 1798605661391,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Shanghai be 15°C on December 30?",
-    "slug": "highest-temperature-in-shanghai-on-december-30-2026-15c",
-    "outcome": "No",
-    "asset": "1192435372504966760327093818577463977352490020220184732502652655641502418945",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x0f208e4526750f86f22833539bdcfac56ef73ad133d8df18aa313c0c3d3348d5",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x8a9b02c37cd820ef07912cd9e02920a84288f8dccae8a71fa486b9080f80b7f3:1192435372504966760327093818577463977352490020220184732502652655641502418689:BUY",
     "time": 1798605661402,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "usd": 35.37,
     "pnl": 16.4439,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0xc1c14d1fb3491fb5ba55d6bc0d4a638bc9a962f6efb93e6bc0b1106b25cc6277:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
+    "time": 1798611499091,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Houthis capture Taiz city by December 31?",
+    "slug": "houthis-capture-taiz-city-by-december-31",
+    "outcome": "No",
+    "asset": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc1c14d1fb3491fb5ba55d6bc0d4a638bc9a962f6efb93e6bc0b1106b25cc6277",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
