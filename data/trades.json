@@ -11432,24 +11432,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x616dd8c7b6fa1341b4714ef77483cbcc536401ea2f2d412bb56b806b5c4d4364:998636806963669426232937799233271143522183504418310256876150416183463513600:BUY",
-    "time": 1798583097474,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Rand Paul win the New Hampshire Republican primary?",
-    "slug": "will-rand-paul-win-the-new-hampshire-republican-presidential-primary-2028",
-    "outcome": "Yes",
-    "asset": "998636806963669426232937799233271143522183504418310256876150416183463513600",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x616dd8c7b6fa1341b4714ef77483cbcc536401ea2f2d412bb56b806b5c4d4364",
-    "reason": "settles 2028-11-08, more than 2 days out"
-  },
-  {
     "id": "0xa0d3e8dc177f430156b83c3d99183614b279cbce765b105a317309d5e5d800a3:1093319801679690039713097312761465675366696213714397215089209237629044786432:BUY",
     "time": 1798583198773,
     "status": "SKIPPED",
@@ -16938,5 +16920,23 @@
     "pnl": null,
     "sourceTx": "0x969496931555a3f0ab1bfacfb0b161e01fa735f3108a538d31e27ec9b7c7035f",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0xc04b1c4395ea926e6ea9ea26aa65c8b17f9ad35c2a7e4d3f2dde1bccca28c199:103454927800790479962723113953735354775117882073000232750990891498926363774482:BUY",
+    "time": 1798589001212,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Ex-Cuba leader Raul Castro in US custody by December 31, 2027?",
+    "slug": "ex-cuba-leader-raul-castro-in-us-custody-by-december-31-2027",
+    "outcome": "No",
+    "asset": "103454927800790479962723113953735354775117882073000232750990891498926363774482",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc04b1c4395ea926e6ea9ea26aa65c8b17f9ad35c2a7e4d3f2dde1bccca28c199",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
