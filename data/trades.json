@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x21c1853cc71cc8443c94a2b0de54a09cdad418b57a107d228162a3bf95b3867a:777177926060529850289964757230264749919860754721113770355682241266856230912:BUY",
-    "time": 1798615798072,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Donald Trump be named in newly released Epstein files by March 31, 2027?",
-    "slug": "will-donald-trump-be-named-in-newly-released-epstein-files-by-march-31-2027",
-    "outcome": "Yes",
-    "asset": "777177926060529850289964757230264749919860754721113770355682241266856230912",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x21c1853cc71cc8443c94a2b0de54a09cdad418b57a107d228162a3bf95b3867a",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x168f87e1520216fa50cbc1c6243670523ae5f32a1269a0291ab8190d69f04012:1345073153247528710305006550498474897111421618586702155332061594409752332544:BUY",
     "time": 1798615858383,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xb6e6effdb4594d481a9bdfe017cc7e4cef59eb2a6b2d48c1562a805316f2172d",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x812c5066360ff7bd49c256071c756e64e81962b81c6de0acc2a1add2ecb7025e:91912622071349091086244224808265891137686710107597567232795455120081016352510:BUY",
+    "time": 1798622147282,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+    "outcome": "Yes",
+    "asset": "91912622071349091086244224808265891137686710107597567232795455120081016352510",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x812c5066360ff7bd49c256071c756e64e81962b81c6de0acc2a1add2ecb7025e",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
