@@ -5219,7 +5219,7 @@
       "cost": 0.3366,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798573323934,
-      "lastPrice": 0.38,
+      "lastPrice": 0.3507,
       "game": "cfb-pennst-uk-2026-12-30",
       "crypto": false,
       "question": "cfb-pennst-uk-2026-12-30:spreads",
@@ -5255,7 +5255,7 @@
       "cost": 15.6172,
       "copiedFrom": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
       "openedAt": 1798666771556,
-      "lastPrice": 0.295,
+      "lastPrice": 0.315,
       "game": "cfb-pennst-uk-2026-12-30",
       "crypto": false,
       "question": "cfb-pennst-uk-2026-12-30:moneyline",
@@ -5390,7 +5390,7 @@
       "fees": 0.13
     }
   },
-  "updatedAt": 1798671378643,
+  "updatedAt": 1798671419839,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
