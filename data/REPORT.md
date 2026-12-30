@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:39:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:40:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.96 | **-$9.04** | $44.66 | $30.83 | $19.53 | 9 | 95 / 77 / 21 |
+| $159.21 | **-$5.79** | $44.66 | $7.34 | $19.53 | 8 | 96 / 77 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $4.22 | plonker2026 |
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $0.51 | plonker2026 |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $7.98 | plonker2026 |
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $14.15 | xtxpleasecallme |
 | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $28.80 | BreakTheBank |
 | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $18.04 | xtxpleasecallme |
@@ -24,6 +23,7 @@ _Updated Wed, 30 Dec 2026 21:39:51 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 21:40 | SETTLED | Will Crystal Palace FC win on 2026-12-30? | No | $29.10 | $7.74 | market resolved: won (Polymarket US) |
 | 12-30 21:39 | SETTLED | Will Newcastle United FC win on 2026-12-30? | Yes | $0.00 | -$23.49 | market resolved: lost (Polymarket US) |
 | 12-30 21:39 | BUY | Penn State vs. Kentucky | Penn State | $15.62 |  | trader paid 0.3207458592 · trader bet $11121 vs usual $372 (29.9x) · Polymarket US aec-cfb-pennst-uk-2026-12-30 · 48.88 contracts avg 0.315 · fee $0.22 |
 | 12-30 21:26 | SETTLED | Will Fulham FC vs. Arsenal FC end in a draw? | No | $18.69 | $2.02 | market resolved: won (Polymarket US) |
@@ -63,4 +63,3 @@ _Updated Wed, 30 Dec 2026 21:39:51 GMT · paper money only · Polymarket US pric
 | 12-30 02:37 | BUY | 76ers vs. Kings | Kings | $0.00 |  | Polymarket US /markets/aec-nba-phi-sac-2026-12-29-v2/book -> rate limited |
 | 12-30 02:06 | SETTLED | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.00 | -$0.40 | market resolved: lost (Polymarket US) |
 | 12-30 01:59 | BUY | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 |  | trader paid 0.4500000035 · trader bet $6 vs usual $19 (0.3x) · Polymarket US aec-nhl-phi-sea-2026-12-29 · 3.67 contracts avg 0.46 · fee $0.02 |
-| 12-30 01:50 | BUY | Clippers vs. Pacers | Clippers | $20.98 |  | trader paid 0.88 · trader bet $1358 vs usual $6 (226.3x) · Polymarket US aec-nba-lac-ind-2026-12-29-v2 · 23.38 contracts avg 0.895 · fee $0.05 |
