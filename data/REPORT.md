@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:14:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:15:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.47 | **$45.47** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
+| $210.27 | **$45.27** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Wed, 30 Dec 2026 02:14:50 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Clippers vs. Pacers | Clippers | $20.98 | $22.31 | xtxpleasecallme |
 | Spread: Thunder (-12.5) | Bucks | $19.64 | $11.64 | 0x492442ea |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $18.13 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $17.93 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $18.57 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $33.44 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pacers (-10.5) | Clippers | $18.83 | $32.99 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
