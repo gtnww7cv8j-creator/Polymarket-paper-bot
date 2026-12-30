@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:29:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 01:30:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $194.47 | **$29.47** | $28.57 | $27.15 | $17.90 | 13 | 82 / 67 / 20 |
+| $194.38 | **$29.38** | $26.14 | $27.15 | $17.93 | 14 | 82 / 67 / 20 |
 
 ## Open bets
 
@@ -20,14 +20,16 @@ _Updated Wed, 30 Dec 2026 01:29:26 GMT · paper money only · Polymarket US pric
 | Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $9.89 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
+| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.41 | BreakTheBank |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.30 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.62 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.56 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 01:29 | BUY | Houston vs. Oregon: O/U 59.5 | Under | $2.44 |  | trader paid 0.48 · trader bet $11 vs usual $22 (0.5x) · Polymarket US tsc-cfb-hou-ore-2026-12-29-total-59pt5 · 4.91 contracts avg 0.49 · fee $0.03 |
 | 12-30 01:22 | BUY | Will the highest temperature in Atlanta be between 52°F and 53°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-atlhigh-2026-12-30-gte52lt53f/book -> rate limited |
 | 12-30 00:54 | SETTLED | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.00 | -$0.38 | market resolved: lost (Polymarket US) |
 | 12-30 00:41 | BUY | Spread: Thunder (-12.5) | Bucks | $19.64 |  | trader paid 0.5 · trader bet $58866 vs usual $14867 (4.0x) · Polymarket US asc-nba-mil-okc-2026-12-29-pos-12pt5 · 38.11 contracts avg 0.51 · fee $0.20 |
@@ -67,4 +69,3 @@ _Updated Wed, 30 Dec 2026 01:29:26 GMT · paper money only · Polymarket US pric
 | 12-29 13:08 | SETTLED | Will the highest temperature in Austin be between 66°F and 67°F on December 28? | No | $0.00 | -$2.74 | market resolved: lost (Polymarket US) |
 | 12-29 09:19 | BUY | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 |  | trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10 |
 | 12-29 08:16 | BUY | Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-laxhigh-2026-12-30-gte60lt61f/book -> rate limited |
-| 12-29 06:19 | SETTLED | Timberwolves vs. Nuggets | Nuggets | $0.00 | -$56.44 | market resolved: lost (Polymarket US) |
