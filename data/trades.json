@@ -11540,24 +11540,6 @@
     "reason": "trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19"
   },
   {
-    "id": "0xff01c80dc70c398d6f0d2ed5237bef2165b27722f6b127482616785334c68585:1059479438603677077894230125683543887045583014377858360844577619011824524545:BUY",
-    "time": 1798588292420,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-    "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-    "outcome": "No",
-    "asset": "1059479438603677077894230125683543887045583014377858360844577619011824524545",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xff01c80dc70c398d6f0d2ed5237bef2165b27722f6b127482616785334c68585",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x262419fec96e84d856ecf715915556bf61b5373a66c222c0b0d4384152052c27:1059479438603677077894230125683543887045583014377858360844577619011824524289:BUY",
     "time": 1798588292442,
     "status": "SKIPPED",
@@ -16974,5 +16956,23 @@
     "pnl": null,
     "sourceTx": "0x48974174edf6494bf8f87c8e3be52a54d7422fc222f0b7c60ada86526092a008",
     "reason": "price moved: average fill 0.6 vs trader's 0.8801873521 (31.8% lower, max 10%)"
+  },
+  {
+    "id": "0xc007174273edf2a56c75292a48fadc40cbb1a0ecf354bd0a21079a34f13f0de1:799350821894796693929765904644491490396397505194935929189892259078029180928:BUY",
+    "time": 1798592359001,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Rockets vs. Lakers: O/U 223.5",
+    "slug": "nba-hou-lal-2026-12-29-total-223pt5",
+    "outcome": "Over",
+    "asset": "799350821894796693929765904644491490396397505194935929189892259078029180928",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc007174273edf2a56c75292a48fadc40cbb1a0ecf354bd0a21079a34f13f0de1",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
