@@ -5327,7 +5327,7 @@
       "cost": 6.3458,
       "copiedFrom": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
       "openedAt": 1798640129936,
-      "lastPrice": 0.6449,
+      "lastPrice": 0.5449,
       "game": "cs2-southp-wimok-2026-12-30",
       "crypto": false,
       "question": "cs2-southp-wimok-2026-12-30:moneyline",
@@ -5336,7 +5336,7 @@
       "fees": 0.06
     }
   },
-  "updatedAt": 1798640673664,
+  "updatedAt": 1798640735205,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
