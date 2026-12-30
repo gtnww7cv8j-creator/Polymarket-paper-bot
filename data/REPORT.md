@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 16:04:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 16:05:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $221.26 | **$56.26** | $149.19 | $59.66 | $18.91 | 7 | 92 / 73 / 21 |
+| $221.26 | **$56.26** | $149.19 | $59.66 | $18.91 | 7 | 92 / 74 / 21 |
 
 ## Open bets
 
@@ -22,6 +22,7 @@ _Updated Wed, 30 Dec 2026 16:04:48 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 16:05 | SETTLED | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $0.00 | -$7.27 | market resolved: lost (Polymarket US) |
 | 12-30 15:40 | SETTLED | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $0.00 | -$19.18 | market resolved: lost (Polymarket US) |
 | 12-30 15:02 | BUY | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $19.18 |  | trader paid 0.49 · trader bet $25 vs usual $6 (3.8x) · Polymarket US astatc-cs2-spou-wimok-2026-12-30-map2 · 40.36 contracts avg 0.47 · fee $0.21 |
 | 12-30 14:15 | BUY | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 |  | trader paid 0.56 · trader bet $9 vs usual $7 (1.3x) · Polymarket US aec-cs2-spou-wimok-2026-12-30 · 11.86 contracts avg 0.53 · fee $0.06 |
@@ -61,4 +62,3 @@ _Updated Wed, 30 Dec 2026 16:04:48 GMT · paper money only · Polymarket US pric
 | 12-29 22:15 | SETTLED | Will Manchester City FC win on 2026-12-29? | Yes | $0.00 | -$15.53 | market resolved: lost (Polymarket US) |
 | 12-29 22:09 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $34.16 | $13.15 | market resolved: won (Polymarket US) |
 | 12-29 22:01 | BUY | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 |  | trader paid 0.53 · trader bet $335 vs usual $44 (7.7x) · Polymarket US tsc-nba-hou-lal-2026-12-29-223pt5 · 35.37 contracts avg 0.53 · fee $0.18 |
-| 12-29 21:59 | BUY | Spread: Heat (-2.5) | Mavericks | $18.84 |  | trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18 |
