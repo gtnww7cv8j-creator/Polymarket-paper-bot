@@ -157,7 +157,7 @@
 "2026-12-29 01:43","Giants vs. Lions","Lions","NFL","surfandturf",10.10,12.57,12.57,2.47,"Won"
 "2026-12-29 03:17","Timberwolves vs. Nuggets","Nuggets","NBA","BreakTheBank",56.44,81.61,0.00,-56.44,"Lost"
 "2026-12-29 08:16","Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-29 09:19","Will the lowest temperature in Austin be between 30°F and 31°F on December 29?","Yes","Weather","xtxpleasecallme",7.27,20.07,7.17,-0.10,"Lost"
+"2026-12-29 09:19","Will the lowest temperature in Austin be between 30°F and 31°F on December 29?","Yes","Weather","xtxpleasecallme",7.27,20.07,0.00,-7.27,"Lost"
 "2026-12-29 13:12","Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs","Legends Gaming","Esports","xtxpleasecallme",17.21,33.57,0.00,-17.21,"Lost"
 "2026-12-29 14:45","Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5","Under","Sports (other)","ax2026",0.38,0.82,0.00,-0.38,"Lost"
 "2026-12-29 14:46","Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5","Under","Sports (other)","ax2026",0.40,0.85,0.00,-0.40,"Lost"
@@ -189,12 +189,12 @@
 "2026-12-30 02:56","Nets vs. Trail Blazers","Trail Blazers","NBA","ndb1",19.85,25.68,25.68,5.83,"Won"
 "2026-12-30 03:51","Will the highest temperature in San Francisco be between 56°F and 57°F on December 30?","No","Weather","e46m3",10.68,10.90,10.79,0.11,"Open"
 "2026-12-30 05:27","Will Newcastle United FC win on 2026-12-30?","Yes","Soccer","plonker2026",23.49,50.50,23.48,-0.01,"Open"
-"2026-12-30 09:48","Aston Villa FC vs. Liverpool FC: O/U 3.5","Under","Soccer","plonker2026",24.36,47.74,24.58,0.22,"Open"
-"2026-12-30 14:15","Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs","South Park","Sports (other)","xtxpleasecallme",6.35,11.86,2.69,-3.66,"Open"
+"2026-12-30 09:48","Aston Villa FC vs. Liverpool FC: O/U 3.5","Under","Soccer","plonker2026",24.36,47.74,24.82,0.47,"Open"
+"2026-12-30 14:15","Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs","South Park","Sports (other)","xtxpleasecallme",6.35,11.86,2.21,-4.13,"Open"
 "2026-12-30 15:02","Counter-Strike: South Park vs WIMOK - Map 2 Winner","South Park","Sports (other)","xtxpleasecallme",19.18,40.36,0.00,-19.18,"Lost"
 
-"TOTAL (all bets)",,,,,1947.42,,2003.68,56.26,
+"TOTAL (all bets)",,,,,1947.42,,1996.29,48.86,
 "Fees paid (already in P&L)",,,,,,,18.91,,
 "Cash on hand",,,,,,,149.19,,
-"Account value",,,,,165.00,,221.26,56.26,"P&L vs $165 start"
-"Updated 2026-12-30 16:05 UTC · paper money only"
+"Account value",,,,,165.00,,213.86,48.86,"P&L vs $165 start"
+"Updated 2026-12-30 16:06 UTC · paper money only"
