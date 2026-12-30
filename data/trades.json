@@ -12019,24 +12019,6 @@
     "reason": "trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25"
   },
   {
-    "id": "0xdf9d66b305f9bac108b9474da1e34f243496ca583bc3326a642314fc52b6bcd2:1308821094661000570821207805393131250742552853812129893763116370031194145025:BUY",
-    "time": 1798635225686,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?",
-    "slug": "elon-musk-of-tweets-december-28-december-30-2026-40-64",
-    "outcome": "No",
-    "asset": "1308821094661000570821207805393131250742552853812129893763116370031194145025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdf9d66b305f9bac108b9474da1e34f243496ca583bc3326a642314fc52b6bcd2",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0xd8edd48a034f0cb47b47dfdb48142aa2dbdae8f8b18b1bce79b39059533632b0:1118739923028053639337282379535066711667950854858650030112973690100531593729:BUY",
     "time": 1798635286069,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0xe5d29e8a6def695281cf17b08e248181921a6028a74d1fe8c9a358b2b76c11ec",
     "reason": "settles 2027-01-28, more than 2 days out"
+  },
+  {
+    "id": "0xabb502af32dbe279c77eaadfda73eb4d4a7b007510527914712de18cadc67bfb:51405367599717869401266868496811597538485546649224919211555294466236137111668:BUY",
+    "time": 1798639603985,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the June meeting?",
+    "slug": "will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-june-2027-meeting",
+    "outcome": "Yes",
+    "asset": "51405367599717869401266868496811597538485546649224919211555294466236137111668",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xabb502af32dbe279c77eaadfda73eb4d4a7b007510527914712de18cadc67bfb",
+    "reason": "settles 2027-06-24, more than 2 days out"
   }
 ]
