@@ -5233,7 +5233,7 @@
       "cost": 0.3772,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555530090,
-      "lastPrice": 0.41,
+      "lastPrice": 0.21,
       "game": "cbb-delst-rutger-2026-12-29",
       "crypto": false,
       "question": "cbb-delst-rutger-2026-12-29:totals",
@@ -5251,7 +5251,7 @@
       "cost": 0.3995,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555576625,
-      "lastPrice": 0.43,
+      "lastPrice": 0.48,
       "game": "cbb-drake-indst-2026-12-29",
       "crypto": false,
       "question": "cbb-drake-indst-2026-12-29:totals",
@@ -5269,7 +5269,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.3845,
+      "lastPrice": 0.3945,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5440,7 +5440,7 @@
       "fees": 0.19
     }
   },
-  "updatedAt": 1798589706638,
+  "updatedAt": 1798589766702,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
