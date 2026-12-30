@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 05:27:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 05:28:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $234.94 | **$69.94** | $113.34 | $53.42 | $18.13 | 11 | 86 / 71 / 21 |
+| $234.68 | **$69.68** | $89.85 | $53.42 | $18.39 | 12 | 86 / 71 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.23 | plonker2026 |
 | Nets vs. Trail Blazers | Trail Blazers | $19.85 | $24.24 | ndb1 |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $0.00 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $30.42 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -26,6 +27,7 @@ _Updated Wed, 30 Dec 2026 05:27:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 05:27 | BUY | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 |  | trader paid 0.4599999994 · trader bet $367 vs usual $7 (55.0x) · Polymarket US atc-epl-new-not-2026-12-30-new · 50.5 contracts avg 0.46 · fee $0.26 |
 | 12-30 04:07 | SETTLED | Spread: Heat (-2.5) | Mavericks | $35.20 | $16.36 | market resolved: won (Polymarket US) |
 | 12-30 03:51 | BUY | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 |  | trader paid 0.97 · trader bet $11 vs usual $5 (2.1x) · Polymarket US tc-temp-sfohigh-2026-12-30-gte56lt57f · 10.9 contracts avg 0.98 over 2 price levels · fee $0.00 |
 | 12-30 03:35 | SETTLED | Spread: Thunder (-12.5) | Bucks | $38.11 | $18.47 | market resolved: won (Polymarket US) |
@@ -65,4 +67,3 @@ _Updated Wed, 30 Dec 2026 05:27:06 GMT · paper money only · Polymarket US pric
 | 12-29 19:14 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 3 Winner | Yellow Submarine | $10.77 |  | trader paid 0.16 · trader bet $8 vs usual $4 (2.2x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game3 · 72.53 contracts avg 0.1459 over 2 price levels · fee $0.19 |
 | 12-29 18:58 | BUY | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 |  | trader paid 0.94 · trader bet $5 vs usual $8 (0.6x) · Polymarket US tc-temp-aushigh-2026-12-29-gte60lt61f · 3.18 contracts avg 0.94 · fee $0.00 |
 | 12-29 18:54 | BUY | East Carolina vs. South Carolina | South Carolina | $16.24 |  | trader paid 0.85 · trader bet $14903 vs usual $62 (240.8x) · Polymarket US aec-cfb-ecar-sc-2026-12-29 · 19.05 contracts avg 0.85 · fee $0.05 |
-| 12-29 18:37 | BUY | Spread: South Carolina (-14.5) | South Carolina | $16.23 |  | trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17 |
