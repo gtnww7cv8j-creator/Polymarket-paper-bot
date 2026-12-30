@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:58:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:59:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $198.43 | **$33.43** | $50.72 | $19.52 | $18.13 | 13 | 84 / 70 / 21 |
+| $195.90 | **$30.90** | $50.72 | $19.52 | $18.13 | 13 | 84 / 70 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Nets vs. Trail Blazers | Trail Blazers | $19.85 | $19.75 | ndb1 |
-| Spread: Thunder (-12.5) | Bucks | $19.64 | $27.28 | 0x492442ea |
+| Nets vs. Trail Blazers | Trail Blazers | $19.85 | $19.65 | ndb1 |
+| Spread: Thunder (-12.5) | Bucks | $19.64 | $23.82 | 0x492442ea |
 | Spread: 76ers (-8.5) | Kings | $19.19 | $15.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $19.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Heat (-2.5) | Mavericks | $18.84 | $30.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $19.81 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Heat (-2.5) | Mavericks | $18.84 | $30.90 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.28 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
-| Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.85 | justwins |
-| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.48 | BreakTheBank |
+| Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.91 | justwins |
+| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.93 | BreakTheBank |
 | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.63 | justwins |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.05 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
