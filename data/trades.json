@@ -12546,24 +12546,6 @@
     "reason": "trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13"
   },
   {
-    "id": "0xe17aa99796990543d8b50e66a304cd5542e6589b9b609a975d32339f4af7402c:801550137798813395102380142360988724163629902390446099889963246622812930049:BUY",
-    "time": 1798669900454,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
-    "title": "Spread: Pistons (-10.5)",
-    "slug": "nba-nop-det-2026-12-30-spread-home-10pt5",
-    "outcome": "Pelicans",
-    "asset": "801550137798813395102380142360988724163629902390446099889963246622812930049",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe17aa99796990543d8b50e66a304cd5542e6589b9b609a975d32339f4af7402c",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x3f53fedef8314ec6a23294a36cec42dbb71d8d1b098b2aaccbffb70b10eabb79:607994416036062310593354605321178464446867446743210207321850400978468077568:SELL",
     "time": 1798669901750,
     "status": "SKIPPED",
@@ -17978,5 +17960,23 @@
     "pnl": null,
     "sourceTx": "0xa8272366c88cda5b0848dbc7e3f8a1004f4473be4f39365893d92f243a716201",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xcf2e242d3c5d8c92b256aa104d9f0f89ce1643ec33711f1d65a79f11363770db:616022455911246020646932411873192167255784272956563187601786296717998555137:BUY",
+    "time": 1798673184397,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Miami (FL) vs. Utah: O/U 57.5",
+    "slug": "cfb-mia-utah-2026-12-30-total-57pt5",
+    "outcome": "Under",
+    "asset": "616022455911246020646932411873192167255784272956563187601786296717998555137",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcf2e242d3c5d8c92b256aa104d9f0f89ce1643ec33711f1d65a79f11363770db",
+    "reason": "slippage: average fill 0.42 vs trader's 0.4000000002 (5% higher, max 3%)"
   }
 ]
