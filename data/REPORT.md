@@ -1,34 +1,34 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:47:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:48:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $192.61 | **$27.61** | $33.90 | $22.61 | $18.03 | 14 | 83 / 69 / 21 |
+| $194.96 | **$29.96** | $70.56 | $19.52 | $18.03 | 12 | 84 / 70 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Clippers vs. Pacers | Clippers | $20.98 | $0.02 | xtxpleasecallme |
-| Spread: Thunder (-12.5) | Bucks | $19.64 | $18.48 | 0x492442ea |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $15.43 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $19.98 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Heat (-2.5) | Mavericks | $18.84 | $33.79 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Thunder (-12.5) | Bucks | $19.64 | $20.38 | 0x492442ea |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $15.82 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $20.16 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Heat (-2.5) | Mavericks | $18.84 | $33.41 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Magic vs. Hornets | Hornets | $18.78 | $36.62 | BreakTheBank |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.82 | justwins |
-| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.21 | BreakTheBank |
-| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.65 | justwins |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.02 | 0xaa6c296a |
+| Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.46 | BreakTheBank |
+| Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.63 | justwins |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.04 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 02:48 | SETTLED | Clippers vs. Pacers | Clippers | $0.00 | -$20.98 | market resolved: lost (Polymarket US) |
+| 12-30 02:48 | SETTLED | Magic vs. Hornets | Hornets | $36.66 | $17.88 | market resolved: won (Polymarket US) |
 | 12-30 02:46 | SETTLED | Spread: Pacers (-10.5) | Clippers | $33.33 | $14.50 | market resolved: won (Polymarket US) |
 | 12-30 02:42 | SETTLED | Magic vs. Hornets: O/U 201.5 | Over | $0.00 | -$18.64 | market resolved: lost (Polymarket US) |
 | 12-30 02:37 | BUY | 76ers vs. Kings | Kings | $0.00 |  | Polymarket US /markets/aec-nba-phi-sac-2026-12-29-v2/book -> rate limited |
@@ -67,5 +67,3 @@ _Updated Wed, 30 Dec 2026 02:47:51 GMT · paper money only · Polymarket US pric
 | 12-29 16:46 | BUY | Will Manchester City FC win on 2026-12-29? | Yes | $15.53 |  | trader paid 0.6 · trader bet $69902 vs usual $41 (1698.3x) · Polymarket US atc-epl-eve-mnc-2026-12-29-mnc · 25.24 contracts avg 0.61 · fee $0.13 |
 | 12-29 16:35 | BUY | Spread: Spurs (-3.5) | Grizzlies | $0.94 |  | trader paid 0.5099999776 · trader bet $5 vs usual $27 (0.2x) · Polymarket US asc-nba-sa-mem-2026-12-29-neg-3pt5 · 1.82 contracts avg 0.51 · fee $0.01 |
 | 12-29 16:05 | SETTLED | Will the highest temperature in San Francisco be between 58°F and 59°F on December 28? | No | $13.08 | $2.52 | market resolved: won (Polymarket US) |
-| 12-29 16:04 | SETTLED | Dota 2: Zero Tenacity vs Legends Gaming (BO3) - CIS Battle Playoffs | Legends Gaming | $0.00 | -$17.21 | market resolved: lost (Polymarket US) |
-| 12-29 16:03 | SETTLED | Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28? | No | $14.28 | $0.42 | market resolved: won (Polymarket US) |
