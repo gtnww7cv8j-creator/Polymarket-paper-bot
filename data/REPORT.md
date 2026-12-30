@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:02:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:03:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $171.91 | **$6.91** | $67.29 | $46.24 | $19.19 | 8 | 93 / 75 / 21 |
+| $173.97 | **$8.97** | $67.29 | $46.24 | $19.19 | 8 | 93 / 75 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $9.22 | plonker2026 |
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $14.14 | plonker2026 |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $9.68 | plonker2026 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $15.65 | plonker2026 |
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $18.71 | xtxpleasecallme |
-| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $23.77 | BreakTheBank |
+| Will Crystal Palace FC win on 2026-12-30? | No | $21.36 | $23.86 | BreakTheBank |
 | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 | $3.39 | xtxpleasecallme |
 | Will Manchester United FC win on 2026-12-30? | Yes | $21.00 | $24.42 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.18 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.17 | 0xaa6c296a |
 
 ## Latest trades
 
