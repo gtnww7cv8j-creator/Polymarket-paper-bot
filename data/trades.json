@@ -11862,24 +11862,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9d8f1c7a257b1891f5693ddd52af57bbba5aae40f23ab25b33b73d57ea7428bc:976516070272463195549034032756240463431037912336119478148210013185710753025:BUY",
-    "time": 1798603895269,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Cape Town be 25°C on December 30?",
-    "slug": "highest-temperature-in-cape-town-on-december-30-2026-25c",
-    "outcome": "No",
-    "asset": "976516070272463195549034032756240463431037912336119478148210013185710753025",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9d8f1c7a257b1891f5693ddd52af57bbba5aae40f23ab25b33b73d57ea7428bc",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x0908f44b7b358252d77d0fd80606a8b2ae7f701a6eeb6e6e21f1c9374cf02d16:976516070272463195549034032756240463431037912336119478148210013185710752513:BUY",
     "time": 1798603895463,
     "status": "SKIPPED",
@@ -17347,5 +17329,23 @@
     "usd": 3.67,
     "pnl": 1.9618,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0x88371de19a3a858513b351b315c4b2283fa37c8342e8d8451dc2850b997aafc5:1251726805804858810535506329564279721655292326848284693994901472299769136385:BUY",
+    "time": 1798609007787,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in Qingdao be 9°C on December 30?",
+    "slug": "highest-temperature-in-qingdao-on-december-30-2026-9c",
+    "outcome": "No",
+    "asset": "1251726805804858810535506329564279721655292326848284693994901472299769136385",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x88371de19a3a858513b351b315c4b2283fa37c8342e8d8451dc2850b997aafc5",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
