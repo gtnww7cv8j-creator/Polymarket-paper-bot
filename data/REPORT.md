@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 15:09:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 15:10:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $235.33 | **$70.33** | $149.19 | $78.84 | $18.91 | 8 | 92 / 72 / 21 |
+| $232.71 | **$67.71** | $149.19 | $78.84 | $18.91 | 8 | 92 / 72 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.58 | plonker2026 |
-| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.73 | plonker2026 |
-| Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $19.18 | $9.69 | xtxpleasecallme |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.82 | plonker2026 |
+| Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.48 | plonker2026 |
+| Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $19.18 | $7.67 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
-| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $6.82 | xtxpleasecallme |
+| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $6.23 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.28 | 0xaa6c296a |
 
