@@ -12038,24 +12038,6 @@
     "reason": "trader paid 0.56 · trader bet $9 vs usual $7 (1.3x) · Polymarket US aec-cs2-spou-wimok-2026-12-30 · 11.86 contracts avg 0.53 · fee $0.06"
   },
   {
-    "id": "0xa06f143cafa254d73d512e0565c1c655ae0958ef996c40e294ad98626cfe217d:474304740303716236263438710376117027595489681589798274333162043528689221632:BUY",
-    "time": 1798642079231,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs",
-    "slug": "cs2-southp-wimok-2026-12-30",
-    "outcome": "South Park",
-    "asset": "474304740303716236263438710376117027595489681589798274333162043528689221632",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa06f143cafa254d73d512e0565c1c655ae0958ef996c40e294ad98626cfe217d",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x5d6316dd9f15842e3874cbcf8b2371dbafaac5736501cf95be930bc29a86d5a7:1018471401333172805291128117373680836130976104525982161450548520965183112448:BUY",
     "time": 1798642140326,
     "status": "SKIPPED",
@@ -17472,5 +17454,23 @@
     "pnl": null,
     "sourceTx": "0x9caa6a8a9e8a094e67c49847e999508761d22a2a0b9a8a6bec856e4cd5cf6df6",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x99a32fc940765a761c74baf3cfdfc7a7e0255113564a85f309a21bdfc9211157:1267110971300851478987274132204341099816682545411290727851690020581972903424:BUY",
+    "time": 1798646429309,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Ellie Cohanim be the next nominee for US Ambassador to the UN?",
+    "slug": "will-ellie-cohanim-be-the-next-nominee-for-us-ambassador-to-the-un",
+    "outcome": "Yes",
+    "asset": "1267110971300851478987274132204341099816682545411290727851690020581972903424",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x99a32fc940765a761c74baf3cfdfc7a7e0255113564a85f309a21bdfc9211157",
+    "reason": "settles 2029-01-20, more than 2 days out"
   }
 ]
