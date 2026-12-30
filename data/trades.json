@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8e25f73f7d60dbd619a816f5aada47d369f694e5de9f4a92548bef5f55a39e79:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
-    "time": 1798614717483,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Houthis capture Taiz city by December 31?",
-    "slug": "houthis-capture-taiz-city-by-december-31",
-    "outcome": "No",
-    "asset": "85494289623077932570542779353538752434810038211698982640294597360130202318185",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8e25f73f7d60dbd619a816f5aada47d369f694e5de9f4a92548bef5f55a39e79",
-    "reason": "not offered on Polymarket US (no such game there)"
-  },
-  {
     "id": "0x5e22e73700f3a19b83ebda20d728cca764ef7febdf3e52aa69fd3ab3955f2e89:85494289623077932570542779353538752434810038211698982640294597360130202318185:BUY",
     "time": 1798614717500,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0x521218125229f134e424aff0559dace4536e32a9a9204ad25a96d83020555bce",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0xa19238aaea8cb8c065da66f1daabdaa6638ab7e8097a162ca577c7af0b7426e8:39916100554735599778744890348986201802140175322270014043336189205177629731012:BUY",
+    "time": 1798620194219,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Fetterman leaves the Democrats by June 30, 2027?",
+    "slug": "fetterman-leaves-the-democrats-by-june-30-2027",
+    "outcome": "Yes",
+    "asset": "39916100554735599778744890348986201802140175322270014043336189205177629731012",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xa19238aaea8cb8c065da66f1daabdaa6638ab7e8097a162ca577c7af0b7426e8",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
