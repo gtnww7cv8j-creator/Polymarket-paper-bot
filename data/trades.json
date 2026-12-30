@@ -11540,24 +11540,6 @@
     "reason": "trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19"
   },
   {
-    "id": "0xa83f61c375b5e069161d2ec184cb2177066fa1f5dd375794a0e365053aa51d21:603651223343238218469103983927998110579899414384125154585271044912558637056:BUY",
-    "time": 1798589526739,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Kraken's valuation hit (HIGH) $9B by June 30, 2027?",
-    "slug": "will-krakens-valuation-hit-high-9b-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "603651223343238218469103983927998110579899414384125154585271044912558637056",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xa83f61c375b5e069161d2ec184cb2177066fa1f5dd375794a0e365053aa51d21",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x3128b8d0d745cbd357b2d05ae8d03bdb2112812b368ce2740a2051b1427a7d19:67607282024196597899360192349319976910921730987046729932301408657494150448193:BUY",
     "time": 1798589663170,
     "status": "SKIPPED",
@@ -16974,5 +16956,23 @@
     "pnl": null,
     "sourceTx": "0x245292ad84bfc56ede16d7366efa923fc3690d022e190cae9b194a7707449368",
     "reason": "settles 2027-06-09, more than 2 days out"
+  },
+  {
+    "id": "0xb97004b7fe36f75cb35be2233f647257e14ff3047823950b32d03c8c299d2d86:581379357330676180389110656445392609797679132677471249251264391321644695553:BUY",
+    "time": 1798593392094,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "76ers vs. Kings: O/U 227.5",
+    "slug": "nba-phi-sac-2026-12-29-total-227pt5",
+    "outcome": "Under",
+    "asset": "581379357330676180389110656445392609797679132677471249251264391321644695553",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xb97004b7fe36f75cb35be2233f647257e14ff3047823950b32d03c8c299d2d86",
+    "reason": "overlaps a bet we hold: 76ers vs. Kings: O/U 228.5 (Under)"
   }
 ]
