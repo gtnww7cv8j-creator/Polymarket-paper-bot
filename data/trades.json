@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8355382256be153e7ce52f48313e6bc3d8e1b5cd779129d5d0aa21719df33339:87029399829337082403177221826770402111201023259574548674506166145427072807726:BUY",
-    "time": 1798614718736,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Rockstar release GTA VI on PC after March 2027?",
-    "slug": "will-rockstar-release-gta-vi-on-pc-after-march-2027-20261021185317733",
-    "outcome": "No",
-    "asset": "87029399829337082403177221826770402111201023259574548674506166145427072807726",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8355382256be153e7ce52f48313e6bc3d8e1b5cd779129d5d0aa21719df33339",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0xd9b22b7e50f09e812fa3bea451b43248537286c4f6f6990d7f7f81ce17cd5789:77604727299328845581847964480260945018996883928253914233985565975659515833903:BUY",
     "time": 1798614718866,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xafce8c11975c35f6b2b317ff7321ba88ad9c51174375e13c0df576c7a0cc8bd0",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "0x399798cf2e36bd5e4a24ee43aa5ae428ce43be358fed6ce28648e0dedc009b2c:98460806506766299678318915982052233379383870854572459031831022049315057025976:BUY",
+    "time": 1798620338013,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
+    "slug": "how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
+    "outcome": "No",
+    "asset": "98460806506766299678318915982052233379383870854572459031831022049315057025976",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x399798cf2e36bd5e4a24ee43aa5ae428ce43be358fed6ce28648e0dedc009b2c",
+    "reason": "settles 2027-03-01, more than 2 days out"
   }
 ]
