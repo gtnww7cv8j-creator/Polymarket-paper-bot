@@ -172,10 +172,10 @@
 "2026-12-29 19:42","Spread: Kentucky (-3.5)","Kentucky","College Football","ax2026",0.34,0.68,0.26,-0.07,"Open"
 "2026-12-29 20:53","Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs","Yellow Submarine","Esports","xtxpleasecallme",21.01,34.16,34.16,13.15,"Won"
 "2026-12-29 21:46","Spread: 76ers (-8.5)","Kings","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",19.19,38.58,15.26,-3.93,"Open"
-"2026-12-29 21:50","76ers vs. Kings: O/U 228.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.81,33.89,16.43,-2.38,"Open"
+"2026-12-29 21:50","76ers vs. Kings: O/U 228.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.81,33.89,16.61,-2.20,"Open"
 "2026-12-29 21:57","Magic vs. Hornets: O/U 201.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.64,32.98,0.32,-18.32,"Open"
-"2026-12-29 21:59","Spread: Heat (-2.5)","Mavericks","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.84,35.20,33.79,14.96,"Open"
-"2026-12-29 22:01","Rockets vs. Lakers: O/U 223.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.93,35.37,19.98,1.05,"Open"
+"2026-12-29 21:59","Spread: Heat (-2.5)","Mavericks","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.84,35.20,32.69,13.85,"Open"
+"2026-12-29 22:01","Rockets vs. Lakers: O/U 223.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.93,35.37,20.16,1.23,"Open"
 "2026-12-29 22:31","Oklahoma State vs. Clemson","Clemson","College Football","S-Works",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-29 23:39","Spread: Pacers (-10.5)","Clippers","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.83,33.33,33.00,14.16,"Open"
 "2026-12-29 23:43","Magic vs. Hornets","Hornets","NBA","BreakTheBank",18.78,36.66,36.62,17.85,"Open"
@@ -187,8 +187,8 @@
 "2026-12-30 01:59","Philadelphia Flyers vs. Seattle Kraken","Seattle Kraken","NHL","justwins",1.71,3.67,1.65,-0.06,"Open"
 "2026-12-30 02:37","76ers vs. Kings","Kings","NBA","BreakTheBank",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,1843.52,,1870.29,26.77,
+"TOTAL (all bets)",,,,,1843.52,,1869.55,26.02,
 "Fees paid (already in P&L)",,,,,,,18.03,,
 "Cash on hand",,,,,,,0.57,,
-"Account value",,,,,165.00,,191.77,26.77,"P&L vs $165 start"
-"Updated 2026-12-30 02:38 UTC · paper money only"
+"Account value",,,,,165.00,,191.02,26.02,"P&L vs $165 start"
+"Updated 2026-12-30 02:39 UTC · paper money only"
