@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:45:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:46:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $149.07 | **-$15.93** | $81.70 | $15.43 | $19.62 | 7 | 97 / 77 / 21 |
+| $149.32 | **-$15.68** | $81.70 | $15.43 | $19.62 | 7 | 97 / 77 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $1.43 | plonker2026 |
-| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $10.08 | xtxpleasecallme |
+| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $10.55 | xtxpleasecallme |
 | Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $19.60 | xtxpleasecallme |
-| Penn State vs. Kentucky | Penn State | $15.62 | $15.15 | juice-fruit |
+| Penn State vs. Kentucky | Penn State | $15.62 | $14.93 | juice-fruit |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $9.93 | xtxpleasecallme |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.38 | 0xaa6c296a |
