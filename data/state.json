@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 0.5743,
-  "realizedPnl": 26.7516,
+  "realizedPnl": 8.1128,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5271,7 +5271,7 @@
       "cost": 0.3366,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798573323934,
-      "lastPrice": 0.385,
+      "lastPrice": 0.39,
       "game": "cfb-pennst-uk-2026-12-30",
       "crypto": false,
       "question": "cfb-pennst-uk-2026-12-30:spreads",
@@ -5315,24 +5315,6 @@
       "usLong": false,
       "fees": 0.17
     },
-    "508586265508333756377250580018030181816617928642801768743230702779885420544": {
-      "asset": "508586265508333756377250580018030181816617928642801768743230702779885420544",
-      "conditionId": "0x011fd9810ab28665ee357c102a7d470748000000000000000000000000000000",
-      "title": "Magic vs. Hornets: O/U 201.5",
-      "slug": "nba-orl-cha-2026-12-29-total-201pt5",
-      "outcome": "Over",
-      "shares": 32.98,
-      "cost": 18.6388,
-      "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
-      "openedAt": 1798581444155,
-      "lastPrice": 0.0097,
-      "game": "nba-orl-cha-2026-12-29",
-      "crypto": false,
-      "question": "nba-orl-cha-2026-12-29:totals",
-      "usSlug": "tsc-nba-orl-cha-2026-12-29-201pt5",
-      "usLong": true,
-      "fees": 0.17
-    },
     "862081451599925921725152077344167430754409267887181723080542068657897865217": {
       "asset": "862081451599925921725152077344167430754409267887181723080542068657897865217",
       "conditionId": "0x01e7ebba3a07b0f088ead393c49f08e77d000000000000000000000000000000",
@@ -5343,7 +5325,7 @@
       "cost": 18.836,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581596316,
-      "lastPrice": 0.9286,
+      "lastPrice": 0.94,
       "game": "nba-mia-dal-2026-12-29",
       "crypto": false,
       "question": "nba-mia-dal-2026-12-29:spreads",
@@ -5361,7 +5343,7 @@
       "cost": 18.9261,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581700716,
-      "lastPrice": 0.57,
+      "lastPrice": 0.5649,
       "game": "nba-hou-lal-2026-12-29",
       "crypto": false,
       "question": "nba-hou-lal-2026-12-29:totals",
@@ -5496,7 +5478,7 @@
       "fees": 0.02
     }
   },
-  "updatedAt": 1798598544966,
+  "updatedAt": 1798598601783,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

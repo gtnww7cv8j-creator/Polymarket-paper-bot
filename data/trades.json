@@ -17103,5 +17103,22 @@
     "pnl": null,
     "sourceTx": "0x6d6f5f770cc8552b7aa4e9d0b4b917a27c1067b60cb30a49f561d660cd05a2d0",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:508586265508333756377250580018030181816617928642801768743230702779885420544",
+    "time": 1798598575324,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
+    "traderName": "0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",
+    "title": "Magic vs. Hornets: O/U 201.5",
+    "slug": "nba-orl-cha-2026-12-29-total-201pt5",
+    "outcome": "Over",
+    "asset": "508586265508333756377250580018030181816617928642801768743230702779885420544",
+    "price": 0,
+    "shares": 32.98,
+    "usd": 0,
+    "pnl": -18.6388,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
