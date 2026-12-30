@@ -175,7 +175,7 @@
 "2026-12-29 21:50","76ers vs. Kings: O/U 228.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.81,33.89,33.89,15.08,"Won"
 "2026-12-29 21:57","Magic vs. Hornets: O/U 201.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.64,32.98,0.00,-18.64,"Lost"
 "2026-12-29 21:59","Spread: Heat (-2.5)","Mavericks","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.84,35.20,35.20,16.36,"Won"
-"2026-12-29 22:01","Rockets vs. Lakers: O/U 223.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.93,35.37,33.21,14.28,"Open"
+"2026-12-29 22:01","Rockets vs. Lakers: O/U 223.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.93,35.37,33.93,15.00,"Open"
 "2026-12-29 22:31","Oklahoma State vs. Clemson","Clemson","College Football","S-Works",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-29 23:39","Spread: Pacers (-10.5)","Clippers","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",18.83,33.33,33.33,14.50,"Won"
 "2026-12-29 23:43","Magic vs. Hornets","Hornets","NBA","BreakTheBank",18.78,36.66,36.66,17.88,"Won"
@@ -188,10 +188,10 @@
 "2026-12-30 02:37","76ers vs. Kings","Kings","NBA","BreakTheBank",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-30 02:56","Nets vs. Trail Blazers","Trail Blazers","NBA","ndb1",19.85,25.68,25.68,5.83,"Won"
 "2026-12-30 03:51","Will the highest temperature in San Francisco be between 56°F and 57°F on December 30?","No","Weather","e46m3",10.68,10.90,10.13,-0.55,"Open"
-"2026-12-30 05:27","Will Newcastle United FC win on 2026-12-30?","Yes","Soccer","plonker2026",23.49,50.50,22.97,-0.52,"Open"
+"2026-12-30 05:27","Will Newcastle United FC win on 2026-12-30?","Yes","Soccer","plonker2026",23.49,50.50,23.23,-0.26,"Open"
 
-"TOTAL (all bets)",,,,,1897.54,,1973.14,75.60,
+"TOTAL (all bets)",,,,,1897.54,,1974.11,76.57,
 "Fees paid (already in P&L)",,,,,,,18.39,,
 "Cash on hand",,,,,,,163.70,,
-"Account value",,,,,165.00,,240.60,75.60,"P&L vs $165 start"
-"Updated 2026-12-30 05:50 UTC · paper money only"
+"Account value",,,,,165.00,,241.57,76.57,"P&L vs $165 start"
+"Updated 2026-12-30 05:51 UTC · paper money only"
