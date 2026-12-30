@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 16:06:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 16:07:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $213.86 | **$48.86** | $149.19 | $52.39 | $18.91 | 6 | 92 / 74 / 21 |
+| $212.68 | **$47.68** | $152.37 | $52.58 | $18.91 | 5 | 93 / 74 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.82 | plonker2026 |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.58 | plonker2026 |
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.48 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $2.21 | xtxpleasecallme |
-| Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
+| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $1.19 | xtxpleasecallme |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.28 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 16:07 | SETTLED | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $3.18 | $0.19 | market resolved: won (Polymarket US) |
 | 12-30 16:05 | SETTLED | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $0.00 | -$7.27 | market resolved: lost (Polymarket US) |
 | 12-30 15:40 | SETTLED | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $0.00 | -$19.18 | market resolved: lost (Polymarket US) |
 | 12-30 15:02 | BUY | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $19.18 |  | trader paid 0.49 · trader bet $25 vs usual $6 (3.8x) · Polymarket US astatc-cs2-spou-wimok-2026-12-30-map2 · 40.36 contracts avg 0.47 · fee $0.21 |
@@ -60,4 +60,3 @@ _Updated Wed, 30 Dec 2026 16:06:52 GMT · paper money only · Polymarket US pric
 | 12-29 22:31 | BUY | Oklahoma State vs. Clemson | Clemson | $0.00 |  | Polymarket US /markets/aec-cfb-okst-clmsn-2026-12-29/book -> rate limited |
 | 12-29 22:15 | SETTLED | Will Manchester City FC win on 2026-12-29? | Yes | $0.00 | -$15.53 | market resolved: lost (Polymarket US) |
 | 12-29 22:09 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity (BO5) - CIS Battle Playoffs | Yellow Submarine | $34.16 | $13.15 | market resolved: won (Polymarket US) |
-| 12-29 22:01 | BUY | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 |  | trader paid 0.53 · trader bet $335 vs usual $44 (7.7x) · Polymarket US tsc-nba-hou-lal-2026-12-29-223pt5 · 35.37 contracts avg 0.53 · fee $0.18 |
