@@ -12201,24 +12201,6 @@
     "reason": "trader paid 0.8299999994 · trader bet $496 vs usual $18 (27.6x) · Polymarket US atc-epl-mnu-sun-2026-12-30-mnu · 24.92 contracts avg 0.84 · fee $0.07"
   },
   {
-    "id": "0xdfe63ce29b0b1b4d02e183512a6f491738da4964625154715b7f9e48373e54d0:1221279578403091583695288087931611007717411249804305792810022216508303737601:BUY",
-    "time": 1798664464775,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the lowest temperature in Jeddah be 20°C on December 30?",
-    "slug": "lowest-temperature-in-jeddah-on-december-30-2026-20c",
-    "outcome": "No",
-    "asset": "1221279578403091583695288087931611007717411249804305792810022216508303737601",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xdfe63ce29b0b1b4d02e183512a6f491738da4964625154715b7f9e48373e54d0",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x3ed7b97c5176b3bc6ee042f31ff62ef99613e14c5b40953b7b8b71cf1b24d3c8:1221279578403091583695288087931611007717411249804305792810022216508303738113:BUY",
     "time": 1798664464905,
     "status": "SKIPPED",
@@ -17796,5 +17778,23 @@
     "pnl": null,
     "sourceTx": "0x1f1cb81a258cc67c94f51aeb79d2be6c464779c73ad1d6da48499a37e249eac2",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0xcdfce7866bfe9f42912f67b77fa0dc273970948f93ece9501806994a20f90e90:749942156651129122560314179570903772949805600490727283671289279511554686977:SELL",
+    "time": 1798667425457,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 30, 4:50PM-4:55PM ET",
+    "slug": "btc-updown-5m-1798667400",
+    "outcome": "Down",
+    "asset": "749942156651129122560314179570903772949805600490727283671289279511554686977",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcdfce7866bfe9f42912f67b77fa0dc273970948f93ece9501806994a20f90e90",
+    "reason": "no matching position to sell"
   }
 ]
