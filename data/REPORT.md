@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 16:17:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 16:18:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $212.01 | **$47.01** | $152.37 | $52.58 | $18.91 | 5 | 93 / 74 / 21 |
+| $212.46 | **$47.46** | $152.37 | $52.58 | $18.91 | 5 | 93 / 74 / 21 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Wed, 30 Dec 2026 16:17:13 GMT · paper money only · Polymarket US pric
 | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.58 | plonker2026 |
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.73 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $0.26 | xtxpleasecallme |
+| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $0.71 | xtxpleasecallme |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.28 | 0xaa6c296a |
 
 ## Latest trades
