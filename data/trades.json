@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8622501fe4926d5e5a4861f8b1e7294d2f9ef2d38fb45d498e0fd8fc9a33d354:1146797849121373603098230464159456861435410897779097544800021891541094110209:BUY",
-    "time": 1798611788164,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 400-419 tweets from December 25 to January 1, 2027?",
-    "slug": "elon-musk-of-tweets-december-25-january-1-2027-400-419",
-    "outcome": "No",
-    "asset": "1146797849121373603098230464159456861435410897779097544800021891541094110209",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8622501fe4926d5e5a4861f8b1e7294d2f9ef2d38fb45d498e0fd8fc9a33d354",
-    "reason": "settles 2027-01-01, more than 2 days out"
-  },
-  {
     "id": "0x14fe837580157e1c687cf30790bea4cab3f52948027d7c03ec4e9ff41a218d27:640965344961417962724241516154322686673332231142423780741415801507859660800:BUY",
     "time": 1798611847148,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0x5cdcd3bbb3eca9d64bac5a2c56c33af69a5aa00e7e51434fd56b6026a0be7e91",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x32a37943f27e18763196e1529c3e0573fb03b55e1f8cba49f5cdd032772affd3:1048616803383574191977850477674078312595488178200680967112885896384566264065:BUY",
+    "time": 1798618250156,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Republicans win the North Carolina governor race in 2028?",
+    "slug": "will-the-republicans-win-the-north-carolina-governor-race-in-2028",
+    "outcome": "No",
+    "asset": "1048616803383574191977850477674078312595488178200680967112885896384566264065",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x32a37943f27e18763196e1529c3e0573fb03b55e1f8cba49f5cdd032772affd3",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
