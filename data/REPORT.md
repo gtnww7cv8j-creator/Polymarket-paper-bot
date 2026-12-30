@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 15:47:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 15:48:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $223.74 | **$58.74** | $149.19 | $59.66 | $18.91 | 7 | 92 / 73 / 21 |
+| $223.49 | **$58.49** | $149.19 | $59.66 | $18.91 | 7 | 92 / 73 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.82 | plonker2026 |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $24.58 | plonker2026 |
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.48 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
