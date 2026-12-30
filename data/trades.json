@@ -12038,24 +12038,6 @@
     "reason": "trader paid 0.56 · trader bet $9 vs usual $7 (1.3x) · Polymarket US aec-cs2-spou-wimok-2026-12-30 · 11.86 contracts avg 0.53 · fee $0.06"
   },
   {
-    "id": "0xe936730c9b753c3f5a8a726921f4c8806845d573e6313e8b1ed5d867ead86f4f:1156891434628035639858436418157153445774210441964562639814208668863232475649:BUY",
-    "time": 1798640130146,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Mexico’s December unemployment rate be between 2.6% and 2.7%?",
-    "slug": "will-mexicos-december-unemployment-rate-be-between-2pt6-and-2pt7",
-    "outcome": "No",
-    "asset": "1156891434628035639858436418157153445774210441964562639814208668863232475649",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe936730c9b753c3f5a8a726921f4c8806845d573e6313e8b1ed5d867ead86f4f",
-    "reason": "settles 2027-01-21, more than 2 days out"
-  },
-  {
     "id": "0x0e561c155b8afa7cc9cfc3d17360e5e403b43b3e13ee81114fd60864d693f595:81206837721142711193666570092083726778742946118087843770496684596681813205464:BUY",
     "time": 1798640130327,
     "status": "SKIPPED",
@@ -17455,5 +17437,23 @@
     "pnl": null,
     "sourceTx": "0x216f36e2960c0442e2059ebb43ec56528ecd7c0883ee74a9ad3add3104cb5f22",
     "reason": "settles 2027-04-01, more than 2 days out"
+  },
+  {
+    "id": "0x92863fda4e91dfea4bc14c3cedeba45a1f8927009e67da23be02ad65138ec675:739339728761105941917197801631133163002727581543254837291608040069541134337:SELL",
+    "time": 1798643870439,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - December 30, 10:15AM-10:20AM ET",
+    "slug": "btc-updown-5m-1798643700",
+    "outcome": "Down",
+    "asset": "739339728761105941917197801631133163002727581543254837291608040069541134337",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x92863fda4e91dfea4bc14c3cedeba45a1f8927009e67da23be02ad65138ec675",
+    "reason": "no matching position to sell"
   }
 ]
