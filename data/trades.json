@@ -12144,24 +12144,6 @@
     "reason": "trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12"
   },
   {
-    "id": "0x4120dd395a0680379cd150354d475d17e21b680f827638c66082d52faea29ee4:1088947925580161931933101294992142760279468196749201195540305948435409797121:BUY",
-    "time": 1798658055252,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Will Crystal Palace FC win on 2026-12-30?",
-    "slug": "epl-cry-bou-2026-12-30-cry",
-    "outcome": "No",
-    "asset": "1088947925580161931933101294992142760279468196749201195540305948435409797121",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4120dd395a0680379cd150354d475d17e21b680f827638c66082d52faea29ee4",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0x5d885e846e91e49369f4ab05dc777e52beffbaa34ea934e88158e269d6fc8a47:1088947925580161931933101294992142760279468196749201195540305948435409797121:BUY",
     "time": 1798658055262,
     "status": "SKIPPED",
@@ -17542,5 +17524,23 @@
     "pnl": null,
     "sourceTx": "0x524a0daa933b6517b4d6349b59af9249be78aac38479731d5199ea2631aaceb3",
     "reason": "settles 2027-05-04, more than 2 days out"
+  },
+  {
+    "id": "0x9450888aaf0bd56eb9f175392c2f94ed5d9c9f6e7e9b602088099840830cc5b4:598592322321337259152865057080072693488736503863134172696275917938486149120:SELL",
+    "time": 1798659129668,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x976dcfd80d80e2e8359af7d01cc9250867af8b63",
+    "traderName": "0x8edb6bc0E3bD8455B952d59d367BD2D8Bc5499DF-1779888578794",
+    "title": "Bitcoin Up or Down - December 30, 2:30PM-2:35PM ET",
+    "slug": "btc-updown-5m-1798659000",
+    "outcome": "Up",
+    "asset": "598592322321337259152865057080072693488736503863134172696275917938486149120",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9450888aaf0bd56eb9f175392c2f94ed5d9c9f6e7e9b602088099840830cc5b4",
+    "reason": "no matching position to sell"
   }
 ]
