@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:19:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:20:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $131.53 | **-$33.47** | $28.72 | -$5.00 | $20.21 | 11 | 98 / 78 / 21 |
+| $114.08 | **-$50.92** | $28.72 | -$5.00 | $20.21 | 11 | 98 / 78 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $2.50 | xtxpleasecallme |
-| Penn State vs. Kentucky | Penn State | $15.62 | $10.34 | juice-fruit |
-| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $14.14 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $13.83 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Penn State vs. Kentucky | Penn State | $15.62 | $8.89 | juice-fruit |
+| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
+| 76ers vs. Suns | Suns | $14.05 | $13.94 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $12.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $13.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $6.82 | xtxpleasecallme |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.95 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.44 | 0xaa6c296a |
+| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $5.35 | xtxpleasecallme |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.45 | 0xaa6c296a |
 
 ## Latest trades
 
