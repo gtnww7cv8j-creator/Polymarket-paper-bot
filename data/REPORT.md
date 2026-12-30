@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 03:51:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 03:52:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $213.11 | **$48.11** | $88.83 | $37.05 | $18.13 | 11 | 85 / 71 / 21 |
+| $213.11 | **$48.11** | $78.14 | $37.05 | $18.13 | 12 | 85 / 71 / 21 |
 
 ## Open bets
 
@@ -15,6 +15,7 @@ _Updated Wed, 30 Dec 2026 03:51:47 GMT · paper money only · Polymarket US pric
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $13.61 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $34.84 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $29.48 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.68 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $3.85 | justwins |
@@ -26,6 +27,7 @@ _Updated Wed, 30 Dec 2026 03:51:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 03:51 | BUY | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 |  | trader paid 0.97 · trader bet $11 vs usual $5 (2.1x) · Polymarket US tc-temp-sfohigh-2026-12-30-gte56lt57f · 10.9 contracts avg 0.98 over 2 price levels · fee $0.00 |
 | 12-30 03:35 | SETTLED | Spread: Thunder (-12.5) | Bucks | $38.11 | $18.47 | market resolved: won (Polymarket US) |
 | 12-30 03:33 | SETTLED | Spread: Spurs (-3.5) | Grizzlies | $0.00 | -$0.94 | market resolved: lost (Polymarket US) |
 | 12-30 02:56 | BUY | Nets vs. Trail Blazers | Trail Blazers | $19.85 |  | trader paid 0.76 · trader bet $63333 vs usual $180 (351.9x) · Polymarket US aec-nba-bkn-por-2026-12-29-v2 · 25.68 contracts avg 0.769 · fee $0.10 |
@@ -65,4 +67,3 @@ _Updated Wed, 30 Dec 2026 03:51:47 GMT · paper money only · Polymarket US pric
 | 12-29 18:54 | BUY | East Carolina vs. South Carolina | South Carolina | $16.24 |  | trader paid 0.85 · trader bet $14903 vs usual $62 (240.8x) · Polymarket US aec-cfb-ecar-sc-2026-12-29 · 19.05 contracts avg 0.85 · fee $0.05 |
 | 12-29 18:37 | BUY | Spread: South Carolina (-14.5) | South Carolina | $16.23 |  | trader paid 0.5 · trader bet $22038 vs usual $62 (356.1x) · Polymarket US asc-cfb-ecar-sc-2026-12-29-pos-14pt5 · 32.44 contracts avg 0.495 · fee $0.17 |
 | 12-29 18:14 | SETTLED | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $18.40 | $8.19 | market resolved: won (Polymarket US) |
-| 12-29 17:18 | BUY | Dota 2: Yellow Submarine vs Zero Tenacity - Game 2 Winner | Yellow Submarine | $10.21 |  | trader paid 0.56 · trader bet $28 vs usual $14 (2.0x) · Polymarket US astatc-dota2-yes-z10-2026-12-29-game2 · 18.4 contracts avg 0.55 · fee $0.09 |
