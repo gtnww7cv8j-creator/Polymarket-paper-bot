@@ -11687,24 +11687,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xc527b14cf3f91411ef8facc430b0c93799e3e7720e10eede305129ba9933cd14:73952157600669955008334605875649106440041544083743149485246413284253673605214:BUY",
-    "time": 1798598049939,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will OpenAI IPO in March 2027?",
-    "slug": "will-openais-initial-public-offering-occur-in-march-2027-et",
-    "outcome": "Yes",
-    "asset": "73952157600669955008334605875649106440041544083743149485246413284253673605214",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc527b14cf3f91411ef8facc430b0c93799e3e7720e10eede305129ba9933cd14",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0xc08304669e026e506a5fbecd4731ad474c476284f82c1c7738db67e30c266a76:1059479438603677077894230125683543887045583014377858360844577619011824524033:BUY",
     "time": 1798598050603,
     "status": "SKIPPED",
@@ -17243,5 +17225,23 @@
     "pnl": null,
     "sourceTx": "0xecacbd115b4738bbbd056a86104ee4b6b890764d8b0ba5827c1c3f48df34dbb7",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x0c4c0c50ed54ba89c76de1a06ad7c1dfa68388138364bbb43649c8bc950b1b8d:899274794603898756237094091149440314350527548115616929634151979960116445184:BUY",
+    "time": 1798603494097,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the next Grok model (4.8+) debut with an HLE-Diamond score of 25% or higher?",
+    "slug": "will-the-next-grok-model-4pt8-debut-with-an-hle-diamond-score-of-25-or-higher",
+    "outcome": "Yes",
+    "asset": "899274794603898756237094091149440314350527548115616929634151979960116445184",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0c4c0c50ed54ba89c76de1a06ad7c1dfa68388138364bbb43649c8bc950b1b8d",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
