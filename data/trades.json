@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x7e4223a2babdf1cfab7a4db496211dc53797ff34c8e46b4b258c2369d5e15e1c:1308821094661000570821207805393131250742552853812129893763116370031194145537:BUY",
-    "time": 1798618060333,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 90-114 tweets from December 28 to December 30, 2026?",
-    "slug": "elon-musk-of-tweets-december-28-december-30-2026-90-114",
-    "outcome": "No",
-    "asset": "1308821094661000570821207805393131250742552853812129893763116370031194145537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x7e4223a2babdf1cfab7a4db496211dc53797ff34c8e46b4b258c2369d5e15e1c",
-    "reason": "price 0.992 outside 0.02-0.98"
-  },
-  {
     "id": "0x5dd0ef76bad612d2bb65caefeb6828be494edf6f79b4bac421ec3d97ff1de2e7:1308821094661000570821207805393131250742552853812129893763116370031194145025:BUY",
     "time": 1798618060344,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0x3ea5a4c729210e0890982a4c5c10fc144c29d56210dd57a24cd9435e1dbeaf18",
     "reason": "settles 2027-05-01, more than 2 days out"
+  },
+  {
+    "id": "0xc31de9f1c92f37a1481949ea7234bc7d17174c2eb2e71db117c1a420163be836:52591544206427528955504221770451351479765262791863677724060783005937805121388:BUY",
+    "time": 1798624307438,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Seattle have between 5.25 and 6 inches of precipitation in December?",
+    "slug": "will-seattle-have-between-5pt25-and-6-inches-of-precipitation-in-december",
+    "outcome": "Yes",
+    "asset": "52591544206427528955504221770451351479765262791863677724060783005937805121388",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xc31de9f1c92f37a1481949ea7234bc7d17174c2eb2e71db117c1a420163be836",
+    "reason": "not offered on Polymarket US (no such game there)"
   }
 ]
