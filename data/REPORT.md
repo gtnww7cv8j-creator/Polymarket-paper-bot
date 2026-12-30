@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:07:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:08:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $208.66 | **$43.66** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
+| $208.64 | **$43.64** | $0.57 | $26.75 | $18.03 | 16 | 82 / 68 / 20 |
 
 ## Open bets
 
@@ -24,7 +24,7 @@ _Updated Wed, 30 Dec 2026 02:07:37 GMT · paper money only · Polymarket US pric
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.76 | justwins |
 | Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.31 | BreakTheBank |
 | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $1.71 | $1.63 | justwins |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.04 | 0xaa6c296a |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.02 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
