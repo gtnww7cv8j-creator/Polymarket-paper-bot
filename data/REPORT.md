@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:22:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 01:23:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $194.90 | **$29.90** | $28.57 | $27.15 | $17.90 | 13 | 82 / 67 / 19 |
+| $194.90 | **$29.90** | $28.57 | $27.15 | $17.90 | 13 | 82 / 67 / 20 |
 
 ## Open bets
 
@@ -28,6 +28,7 @@ _Updated Wed, 30 Dec 2026 01:22:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 01:22 | BUY | Will the highest temperature in Atlanta be between 52°F and 53°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-atlhigh-2026-12-30-gte52lt53f/book -> rate limited |
 | 12-30 00:54 | SETTLED | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.00 | -$0.38 | market resolved: lost (Polymarket US) |
 | 12-30 00:41 | BUY | Spread: Thunder (-12.5) | Bucks | $19.64 |  | trader paid 0.5 · trader bet $58866 vs usual $14867 (4.0x) · Polymarket US asc-nba-mil-okc-2026-12-29-pos-12pt5 · 38.11 contracts avg 0.51 · fee $0.20 |
 | 12-29 23:43 | BUY | Magic vs. Hornets | Hornets | $18.78 |  | trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19 |
@@ -67,4 +68,3 @@ _Updated Wed, 30 Dec 2026 01:22:13 GMT · paper money only · Polymarket US pric
 | 12-29 09:19 | BUY | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 |  | trader paid 0.39 · trader bet $6 vs usual $4 (1.5x) · Polymarket US tc-temp-auslow-2026-12-29-gte30lt31f · 20.07 contracts avg 0.3571 over 3 price levels · fee $0.10 |
 | 12-29 08:16 | BUY | Will the highest temperature in Los Angeles be between 60°F and 61°F on December 30? | No | $0.00 |  | Polymarket US /markets/tc-temp-laxhigh-2026-12-30-gte60lt61f/book -> rate limited |
 | 12-29 06:19 | SETTLED | Timberwolves vs. Nuggets | Nuggets | $0.00 | -$56.44 | market resolved: lost (Polymarket US) |
-| 12-29 04:40 | SETTLED | Giants vs. Lions | Lions | $12.57 | $2.47 | market resolved: won (Polymarket US) |
