@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:10:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:11:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $133.42 | **-$31.58** | $67.52 | -$8.93 | $19.66 | 7 | 97 / 78 / 21 |
+| $140.47 | **-$24.53** | $54.18 | -$8.93 | $19.78 | 8 | 97 / 78 / 21 |
 
 ## Open bets
 
@@ -12,16 +12,18 @@ _Updated Wed, 30 Dec 2026 22:10:55 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Will Liverpool FC win on 2026-12-30? | No | $21.37 | $2.50 | xtxpleasecallme |
 | Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $19.81 | xtxpleasecallme |
-| Penn State vs. Kentucky | Penn State | $15.62 | $9.29 | juice-fruit |
+| Penn State vs. Kentucky | Penn State | $15.62 | $16.62 | juice-fruit |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $14.14 | e46m3 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $8.89 | xtxpleasecallme |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.48 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.32 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 22:10 | BUY | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 |  | trader paid 0.5500000027 · trader bet $82 vs usual $15 (5.5x) · Polymarket US tsc-nba-ny-uta-2026-12-30-226pt5 · 24.03 contracts avg 0.55 · fee $0.12 |
 | 12-30 22:10 | SETTLED | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $0.00 | -$24.36 | market resolved: lost (Polymarket US) |
 | 12-30 21:55 | BUY | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 |  | trader paid 0.8468378103 · trader bet $25 vs usual $5 (5.0x) · Polymarket US tc-temp-laxhigh-2026-12-30-gte64lt65f · 16.48 contracts avg 0.8582 over 2 price levels · fee $0.04 |
 | 12-30 21:42 | BUY | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 |  | trader paid 0.579999994 · trader bet $26 vs usual $13 (2.1x) · Polymarket US tsc-cbb-cah-ncar-2026-12-30-155pt5 · 17.27 contracts avg 0.59 · fee $0.09 |
@@ -61,4 +63,3 @@ _Updated Wed, 30 Dec 2026 22:10:55 GMT · paper money only · Polymarket US pric
 | 12-30 02:56 | BUY | Nets vs. Trail Blazers | Trail Blazers | $19.85 |  | trader paid 0.76 · trader bet $63333 vs usual $180 (351.9x) · Polymarket US aec-nba-bkn-por-2026-12-29-v2 · 25.68 contracts avg 0.769 · fee $0.10 |
 | 12-30 02:48 | SETTLED | Clippers vs. Pacers | Clippers | $0.00 | -$20.98 | market resolved: lost (Polymarket US) |
 | 12-30 02:48 | SETTLED | Magic vs. Hornets | Hornets | $36.66 | $17.88 | market resolved: won (Polymarket US) |
-| 12-30 02:46 | SETTLED | Spread: Pacers (-10.5) | Clippers | $33.33 | $14.50 | market resolved: won (Polymarket US) |
