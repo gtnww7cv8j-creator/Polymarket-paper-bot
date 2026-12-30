@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 14:15:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 14:16:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $244.34 | **$79.34** | $174.72 | $78.84 | $18.64 | 6 | 92 / 72 / 21 |
+| $244.28 | **$79.28** | $168.37 | $78.84 | $18.70 | 7 | 92 / 72 / 21 |
 
 ## Open bets
 
@@ -14,6 +14,7 @@ _Updated Wed, 30 Dec 2026 14:15:19 GMT · paper money only · Polymarket US pric
 | Will Newcastle United FC win on 2026-12-30? | Yes | $23.49 | $23.48 | plonker2026 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
+| Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 | $6.29 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.08 | e46m3 |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.28 | 0xaa6c296a |
 
@@ -21,6 +22,7 @@ _Updated Wed, 30 Dec 2026 14:15:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 14:15 | BUY | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $6.35 |  | trader paid 0.56 · trader bet $9 vs usual $7 (1.3x) · Polymarket US aec-cs2-spou-wimok-2026-12-30 · 11.86 contracts avg 0.53 · fee $0.06 |
 | 12-30 09:48 | BUY | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 |  | trader paid 0.5 · trader bet $2336 vs usual $7 (350.4x) · Polymarket US tsc-epl-ast-liv-2026-12-30-3pt5 · 47.74 contracts avg 0.505 over 2 price levels · fee $0.25 |
 | 12-30 06:17 | SETTLED | Rockets vs. Lakers: O/U 223.5 | Over | $35.37 | $16.44 | market resolved: won (Polymarket US) |
 | 12-30 05:40 | SETTLED | Nets vs. Trail Blazers | Trail Blazers | $25.68 | $5.83 | market resolved: won (Polymarket US) |
@@ -60,4 +62,3 @@ _Updated Wed, 30 Dec 2026 14:15:19 GMT · paper money only · Polymarket US pric
 | 12-29 21:59 | BUY | Spread: Heat (-2.5) | Mavericks | $18.84 |  | trader paid 0.53 · trader bet $23995 vs usual $40 (597.1x) · Polymarket US asc-nba-mia-dal-2026-12-29-neg-2pt5 · 35.2 contracts avg 0.53 · fee $0.18 |
 | 12-29 21:57 | BUY | Magic vs. Hornets: O/U 201.5 | Over | $18.64 |  | trader paid 0.56 · trader bet $7329 vs usual $27 (269.4x) · Polymarket US tsc-nba-orl-cha-2026-12-29-201pt5 · 32.98 contracts avg 0.56 · fee $0.17 |
 | 12-29 21:50 | BUY | 76ers vs. Kings: O/U 228.5 | Under | $18.81 |  | trader paid 0.54 · trader bet $957 vs usual $19 (49.4x) · Polymarket US tsc-nba-phi-sac-2026-12-29-228pt5 · 33.89 contracts avg 0.55 over 2 price levels · fee $0.17 |
-| 12-29 21:46 | BUY | Spread: 76ers (-8.5) | Kings | $19.19 |  | trader paid 0.49 · trader bet $2914 vs usual $15 (199.3x) · Polymarket US asc-nba-phi-sac-2026-12-29-neg-8pt5 · 38.58 contracts avg 0.4922 over 2 price levels · fee $0.20 |
