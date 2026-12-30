@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:13:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:14:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $137.98 | **-$27.02** | $60.15 | -$5.00 | $19.89 | 8 | 98 / 78 / 21 |
+| $138.01 | **-$26.99** | $60.15 | -$5.00 | $19.89 | 8 | 98 / 78 / 21 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 30 Dec 2026 22:13:00 GMT · paper money only · Polymarket US pric
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $8.03 | xtxpleasecallme |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.31 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.34 | 0xaa6c296a |
 
 ## Latest trades
 
