@@ -1,27 +1,28 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:41:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:42:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $159.94 | **-$5.06** | $73.76 | $15.07 | $19.53 | 7 | 97 / 77 / 21 |
+| $161.79 | **-$3.21** | $81.70 | $15.43 | $19.62 | 7 | 97 / 77 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $5.25 | plonker2026 |
-| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $17.30 | xtxpleasecallme |
-| Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $18.04 | xtxpleasecallme |
+| Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $24.36 | $8.12 | plonker2026 |
+| Will Liverpool FC win on 2026-12-30? | No | $21.37 | $16.19 | xtxpleasecallme |
 | Will Chelsea FC win on 2026-12-30? | Yes | $16.08 | $19.01 | xtxpleasecallme |
 | Penn State vs. Kentucky | Penn State | $15.62 | $15.40 | juice-fruit |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
+| California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $10.19 | xtxpleasecallme |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.39 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 21:42 | BUY | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 |  | trader paid 0.579999994 · trader bet $26 vs usual $13 (2.1x) · Polymarket US tsc-cbb-cah-ncar-2026-12-30-155pt5 · 17.27 contracts avg 0.59 · fee $0.09 |
 | 12-30 21:41 | SETTLED | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $18.22 | $0.35 | market resolved: won (Polymarket US) |
 | 12-30 21:40 | SETTLED | Will Crystal Palace FC win on 2026-12-30? | No | $29.10 | $7.74 | market resolved: won (Polymarket US) |
 | 12-30 21:39 | SETTLED | Will Newcastle United FC win on 2026-12-30? | Yes | $0.00 | -$23.49 | market resolved: lost (Polymarket US) |
@@ -61,4 +62,3 @@ _Updated Wed, 30 Dec 2026 21:41:56 GMT · paper money only · Polymarket US pric
 | 12-30 02:46 | SETTLED | Spread: Pacers (-10.5) | Clippers | $33.33 | $14.50 | market resolved: won (Polymarket US) |
 | 12-30 02:42 | SETTLED | Magic vs. Hornets: O/U 201.5 | Over | $0.00 | -$18.64 | market resolved: lost (Polymarket US) |
 | 12-30 02:37 | BUY | 76ers vs. Kings | Kings | $0.00 |  | Polymarket US /markets/aec-nba-phi-sac-2026-12-29-v2/book -> rate limited |
-| 12-30 02:06 | SETTLED | Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.00 | -$0.40 | market resolved: lost (Polymarket US) |
