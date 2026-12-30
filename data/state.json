@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 0.5743,
-  "realizedPnl": 27.1511,
+  "realizedPnl": 26.7516,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5225,24 +5225,6 @@
       "usLong": true,
       "fees": 0.1
     },
-    "829752675391032506966502171015777349149900127147142656120451985903290679297": {
-      "asset": "829752675391032506966502171015777349149900127147142656120451985903290679297",
-      "conditionId": "0x01d59f954566a7300053733582aadcc14a000000000000000000000000000000",
-      "title": "Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5",
-      "slug": "cbb-drake-indst-2026-12-29-total-139pt5",
-      "outcome": "Under",
-      "shares": 0.85,
-      "cost": 0.3995,
-      "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
-      "openedAt": 1798555576625,
-      "lastPrice": 0.04,
-      "game": "cbb-drake-indst-2026-12-29",
-      "crypto": false,
-      "question": "cbb-drake-indst-2026-12-29:totals",
-      "usSlug": "tsc-cbb-drake-indst-2026-12-29-139pt5",
-      "usLong": false,
-      "fees": 0
-    },
     "876853897918166977551972351569096531254311130140028802334680018191317467137": {
       "asset": "876853897918166977551972351569096531254311130140028802334680018191317467137",
       "conditionId": "0x01f0481eb6d0c4b4ba87574d02b08ecbc7000000000000000000000000000000",
@@ -5253,7 +5235,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.03,
+      "lastPrice": 0.02,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5307,7 +5289,7 @@
       "cost": 19.1898,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798580762622,
-      "lastPrice": 0.47,
+      "lastPrice": 0.4648,
       "game": "nba-phi-sac-2026-12-29",
       "crypto": false,
       "question": "nba-phi-sac-2026-12-29:spreads",
@@ -5361,7 +5343,7 @@
       "cost": 18.836,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581596316,
-      "lastPrice": 0.9186,
+      "lastPrice": 0.9389,
       "game": "nba-mia-dal-2026-12-29",
       "crypto": false,
       "question": "nba-mia-dal-2026-12-29:spreads",
@@ -5415,7 +5397,7 @@
       "cost": 18.7766,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798587805286,
-      "lastPrice": 0.994,
+      "lastPrice": 0.997,
       "game": "nba-orl-cha-2026-12-29",
       "crypto": false,
       "question": "nba-orl-cha-2026-12-29:moneyline",
@@ -5433,7 +5415,7 @@
       "cost": 19.6361,
       "copiedFrom": "0x492442eab586f242b53bda933fd5de859c8a3782",
       "openedAt": 1798591306302,
-      "lastPrice": 0.3453,
+      "lastPrice": 0.3055,
       "game": "nba-mil-okc-2026-12-29",
       "crypto": false,
       "question": "nba-mil-okc-2026-12-29:spreads",
@@ -5514,7 +5496,7 @@
       "fees": 0.02
     }
   },
-  "updatedAt": 1798596369658,
+  "updatedAt": 1798596439717,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
