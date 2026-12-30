@@ -11983,24 +11983,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x4046f94ae24975cf477cf63c40bc4c8d09400d8fff5b146d18c6ffb0965c62e8:1125086335120917521792883181982125125591439437175032546587186729228206868481:BUY",
-    "time": 1798609648132,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Busan be 11°C on December 30?",
-    "slug": "highest-temperature-in-busan-on-december-30-2026-11c",
-    "outcome": "No",
-    "asset": "1125086335120917521792883181982125125591439437175032546587186729228206868481",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4046f94ae24975cf477cf63c40bc4c8d09400d8fff5b146d18c6ffb0965c62e8",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xa8224f9d8d801e8d466ef957c87959ac448bd3c41c9adb3c14d6b040d14668d5:1125086335120917521792883181982125125591439437175032546587186729228206867713:BUY",
     "time": 1798609648141,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xbafe7268bd20eaea16b5e6fa1761ca9f7258262e0bc5ff62ee3da5978d77ee0c",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0x612ce48b8aa7e460e64b46e79352d5951a0e91f88c6036e1e9e9cb8be56da89d:1321174793110808129497272261340449670789787586776124385706090728378769342465:BUY",
+    "time": 1798615581833,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Democrats win the Kentucky Senate race in 2028?",
+    "slug": "will-the-democrats-win-the-kentucky-senate-race-in-2028",
+    "outcome": "No",
+    "asset": "1321174793110808129497272261340449670789787586776124385706090728378769342465",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x612ce48b8aa7e460e64b46e79352d5951a0e91f88c6036e1e9e9cb8be56da89d",
+    "reason": "settles 2028-11-08, more than 2 days out"
   }
 ]
