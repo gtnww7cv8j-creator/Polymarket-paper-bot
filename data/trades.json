@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0xbf811cf28ca3ece2a99a5d099e9705c57da04fe3e586f0cdc11b9bb39a6d2e1b:23327312974117564917091041299842987185200693934149703190282326800852824131718:BUY",
-    "time": 1798613719635,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "U.S. diplomat expelled by June 30, 2027?",
-    "slug": "us-diplomat-expelled-by-june-30-2027",
-    "outcome": "Yes",
-    "asset": "23327312974117564917091041299842987185200693934149703190282326800852824131718",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xbf811cf28ca3ece2a99a5d099e9705c57da04fe3e586f0cdc11b9bb39a6d2e1b",
-    "reason": "settles 2027-07-01, more than 2 days out"
-  },
-  {
     "id": "0x7f38090dd73ab6d70e7a934714334af7608c752b084a7d7b7afc6f1f05bbc065:23327312974117564917091041299842987185200693934149703190282326800852824131718:BUY",
     "time": 1798613719644,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0x0b43667c37ac4a80e2fb159157f6e017068ca7c76a08e98d2bacf3be18fa80b7",
     "reason": "price 0.018 outside 0.02-0.98"
+  },
+  {
+    "id": "0x824bdd31b45368a094945e1204164a5c9a1435cab69b3eec272acf9e96ddfd51:86161275677362146523884729285254087194269406720346597621561776557698327854096:BUY",
+    "time": 1798619549137,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+    "traderName": "ndb1",
+    "title": "Will Justin Herbert have 27.5+ passing touchdowns in the 2026-27 NFL regular season?",
+    "slug": "justin-herbert-27pt5-passing-touchdowns-2026-27",
+    "outcome": "No",
+    "asset": "86161275677362146523884729285254087194269406720346597621561776557698327854096",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x824bdd31b45368a094945e1204164a5c9a1435cab69b3eec272acf9e96ddfd51",
+    "reason": "settles 2027-01-27, more than 2 days out"
   }
 ]
