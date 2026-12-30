@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 04:34:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 04:35:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $230.96 | **$65.96** | $113.34 | $53.42 | $18.13 | 11 | 86 / 71 / 21 |
+| $230.58 | **$65.58** | $113.34 | $53.42 | $18.13 | 11 | 86 / 71 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Nets vs. Trail Blazers | Trail Blazers | $19.85 | $23.66 | ndb1 |
-| Spread: 76ers (-8.5) | Kings | $19.19 | $1.14 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: 76ers (-8.5) | Kings | $19.19 | $0.75 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $28.18 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $32.87 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.25 | e46m3 |
