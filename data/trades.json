@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x8f8bd10e36c5d78d758949012606e603528e9e74c686dafebd9a5f1dade58a03:1010312590771190316345378773196543352888110014994738029357804149728599867648:BUY",
-    "time": 1798616088764,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Joe Neguse be the 2028 Democratic nominee for Senate in Colorado?",
-    "slug": "will-joe-neguse-be-the-2028-democratic-nominee-for-senate-in-colorado",
-    "outcome": "Yes",
-    "asset": "1010312590771190316345378773196543352888110014994738029357804149728599867648",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8f8bd10e36c5d78d758949012606e603528e9e74c686dafebd9a5f1dade58a03",
-    "reason": "settles 2028-06-28, more than 2 days out"
-  },
-  {
     "id": "0xa0e769e1864344483e5e7eb27e1e3283bde46f316626bc148f2d9f9685b1ee44:1323295700228918066573607124356756060643257408180002150907422473389109936385:BUY",
     "time": 1798616088801,
     "status": "SKIPPED",
@@ -17398,5 +17380,23 @@
     "pnl": null,
     "sourceTx": "0xb3da57895559f8387f5c49cee0435542c11cfbee54d017867d6e9cd28c50f46e",
     "reason": "settles 2027-01-16, more than 2 days out"
+  },
+  {
+    "id": "0xdbcd199eb2a1d4f4fc33412510609f5cf5fef4f1335d3cc4f50b7b2910640eb0:85846847856417734473237199549605077330274095077284926409767512988717806735375:BUY",
+    "time": 1798622578068,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Surf FDV above $300M one day after launch?",
+    "slug": "surf-fdv-above-300m-one-day-after-launch",
+    "outcome": "Yes",
+    "asset": "85846847856417734473237199549605077330274095077284926409767512988717806735375",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdbcd199eb2a1d4f4fc33412510609f5cf5fef4f1335d3cc4f50b7b2910640eb0",
+    "reason": "settles 2028-01-01, more than 2 days out"
   }
 ]
