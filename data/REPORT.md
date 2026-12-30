@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 02:53:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 02:54:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.16 | **$34.16** | $70.56 | $19.52 | $18.03 | 12 | 84 / 70 / 21 |
+| $198.98 | **$33.98** | $70.56 | $19.52 | $18.03 | 12 | 84 / 70 / 21 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Wed, 30 Dec 2026 02:53:00 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-8.5) | Kings | $19.19 | $15.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $20.16 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $32.33 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.28 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.85 | justwins |
