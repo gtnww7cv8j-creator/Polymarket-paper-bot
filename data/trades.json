@@ -12074,24 +12074,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x80a5296951cbb4ec282b152a5ca2e9203f017e0cb9017955af24bd9f8bf77de4:63857328239303296638226139887958378751368754138416753791505391522124854746738:BUY",
-    "time": 1798645326118,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the next US-Iran senior diplomatic meeting take place in another country by December 31, 2026?",
-    "slug": "will-the-next-diplomatic-us-iran-meeting-be-in-another-country-by-september-30-2026-20260622185050781-copy",
-    "outcome": "No",
-    "asset": "63857328239303296638226139887958378751368754138416753791505391522124854746738",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x80a5296951cbb4ec282b152a5ca2e9203f017e0cb9017955af24bd9f8bf77de4",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0xf3494256c51f122099ea420d1065c15285e516cee005aff4417d87b4491b231b:84510993539586849897711787477077504310906435368175307831772657906388626109409:BUY",
     "time": 1798645326130,
     "status": "SKIPPED",
@@ -17522,6 +17504,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xe392ed29cede3734ddef63d101683b4348452b12ca0002a7271643d3f32ef6de",
+    "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x80a5b214464417e021129a270a66ccf43475d1b5a81463ce9928efe696d6f288:706124971944107783619623116567705649479906022305930610657703963050450616321:SELL",
+    "time": 1798648974857,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - December 30, 11:40AM-11:45AM ET",
+    "slug": "btc-updown-5m-1798648800",
+    "outcome": "Down",
+    "asset": "706124971944107783619623116567705649479906022305930610657703963050450616321",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x80a5b214464417e021129a270a66ccf43475d1b5a81463ce9928efe696d6f288",
     "reason": "no matching position to sell"
   }
 ]
