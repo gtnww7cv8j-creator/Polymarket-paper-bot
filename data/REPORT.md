@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:08:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 01:09:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $194.42 | **$29.42** | $28.57 | $27.15 | $17.90 | 13 | 82 / 67 / 19 |
+| $197.33 | **$32.33** | $28.57 | $27.15 | $17.90 | 13 | 82 / 67 / 19 |
 
 ## Open bets
 
@@ -16,12 +16,12 @@ _Updated Wed, 30 Dec 2026 01:08:49 GMT · paper money only · Polymarket US pric
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $17.95 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pacers (-10.5) | Clippers | $18.83 | $31.66 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $17.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Magic vs. Hornets | Hornets | $18.78 | $21.37 | BreakTheBank |
-| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $9.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Magic vs. Hornets | Hornets | $18.78 | $23.25 | BreakTheBank |
+| Magic vs. Hornets: O/U 201.5 | Over | $18.64 | $10.15 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.75 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.70 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.67 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
