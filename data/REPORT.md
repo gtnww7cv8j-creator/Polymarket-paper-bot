@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 03:55:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 03:56:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $212.26 | **$47.26** | $78.14 | $37.05 | $18.13 | 12 | 85 / 71 / 21 |
+| $211.92 | **$46.92** | $78.14 | $37.05 | $18.13 | 12 | 85 / 71 / 21 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Wed, 30 Dec 2026 03:55:54 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-8.5) | Kings | $19.19 | $3.79 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Lakers: O/U 223.5 | Over | $18.93 | $13.61 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Heat (-2.5) | Mavericks | $18.84 | $34.84 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $29.40 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Kings: O/U 228.5 | Under | $18.81 | $29.05 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.68 | e46m3 |
 | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $7.27 | $7.17 | xtxpleasecallme |
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
