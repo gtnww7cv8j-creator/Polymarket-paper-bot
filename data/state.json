@@ -5273,7 +5273,7 @@
       "cost": 24.3573,
       "copiedFrom": "0x0a39b3b29ab3b7dd753aa96fde4ecab3f2dbb0b9",
       "openedAt": 1798624080192,
-      "lastPrice": 0.595,
+      "lastPrice": 0.585,
       "game": "epl-ast-liv-2026-12-30-more-markets",
       "crypto": false,
       "question": "epl-ast-liv-2026-12-30-more-markets:totals",
@@ -5291,7 +5291,7 @@
       "cost": 21.363,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798658008900,
-      "lastPrice": 0.7562,
+      "lastPrice": 0.76,
       "game": "epl-cry-bou-2026-12-30",
       "crypto": false,
       "question": "epl-cry-bou-2026-12-30:moneyline",
@@ -5300,7 +5300,7 @@
       "fees": 0.12
     }
   },
-  "updatedAt": 1798662558076,
+  "updatedAt": 1798662587454,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
