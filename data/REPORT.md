@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 01:55:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 01:56:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $214.49 | **$49.49** | $2.28 | $27.15 | $18.01 | 16 | 82 / 67 / 20 |
+| $214.41 | **$49.41** | $2.28 | $27.15 | $18.01 | 16 | 82 / 67 / 20 |
 
 ## Open bets
 
@@ -23,8 +23,8 @@ _Updated Wed, 30 Dec 2026 01:55:14 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $2.99 | $3.15 | e46m3 |
 | Spread: Trail Blazers (-9.5) | Trail Blazers | $2.88 | $2.76 | justwins |
 | Houston vs. Oregon: O/U 59.5 | Under | $2.44 | $2.36 | BreakTheBank |
-| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.20 | 0xaa6c296a |
-| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.06 | 0xaa6c296a |
+| Spread: Spurs (-3.5) | Grizzlies | $0.94 | $0.15 | 0xaa6c296a |
+| Drake Bulldogs vs. Indiana State Sycamores: O/U 139.5 | Under | $0.40 | $0.03 | 0xaa6c296a |
 | Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.27 | 0xaa6c296a |
 
 ## Latest trades
