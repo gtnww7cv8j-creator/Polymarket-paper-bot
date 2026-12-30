@@ -12000,24 +12000,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x9990823e0ebaf0f79ce7c9d9bea88f2cd1c2efda6a4036f78255dff651aee86a:550923733896689403240266722957339042406992494247212801362790976720952360960:BUY",
-    "time": 1798618359063,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Anthropic (ANT) FY2028 revenue be above $325B?",
-    "slug": "will-anthropic-ant-2028-revenue-be-above-325b",
-    "outcome": "Yes",
-    "asset": "550923733896689403240266722957339042406992494247212801362790976720952360960",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x9990823e0ebaf0f79ce7c9d9bea88f2cd1c2efda6a4036f78255dff651aee86a",
-    "reason": "settles 2029-02-23, more than 2 days out"
-  },
-  {
     "id": "0x18601ddd7edea336bc3a7fe7abb8763fa232d2e36bd6eff6c8e3c4ad22ec17ad:1222713847576033882521499870331075016278932627423216094473000243825452515329:BUY",
     "time": 1798618359086,
     "status": "SKIPPED",
@@ -17417,5 +17399,23 @@
     "pnl": null,
     "sourceTx": "0x6d5d9d54b9b39354d4500515744616e0477fc2c138945e680b2678dcfb2ed388",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "0x4b1d97ed1a237ecff5c979c32b1236d14fc3d97281713b8da374f4a4c4177617:706899284776438798165648140893385929990107113291805243273972477545834086401:BUY",
+    "time": 1798624874278,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "US recognizes Cuban opposition leader by March 31, 2027?",
+    "slug": "us-recognizes-cuban-opposition-leader-by-march-31-2027",
+    "outcome": "No",
+    "asset": "706899284776438798165648140893385929990107113291805243273972477545834086401",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x4b1d97ed1a237ecff5c979c32b1236d14fc3d97281713b8da374f4a4c4177617",
+    "reason": "settles 2027-04-01, more than 2 days out"
   }
 ]
