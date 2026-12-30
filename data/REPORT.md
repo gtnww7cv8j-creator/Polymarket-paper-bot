@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 23:55:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 23:56:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.03 | **-$18.97** | $14.11 | -$36.65 | $20.27 | 10 | 98 / 80 / 21 |
+| $146.02 | **-$18.98** | $14.11 | -$36.99 | $20.27 | 9 | 98 / 81 / 21 |
 
 ## Open bets
 
@@ -19,12 +19,12 @@ _Updated Wed, 30 Dec 2026 23:55:39 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $13.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.00 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 23:56 | SETTLED | Spread: Kentucky (-3.5) | Kentucky | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-30 23:55 | BUY | Pelicans vs. Pistons | Pistons | $14.61 |  | trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06 |
 | 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
 | 12-30 22:39 | SETTLED | Will Liverpool FC win on 2026-12-30? | No | $0.00 | -$21.37 | market resolved: lost (Polymarket US) |
@@ -64,4 +64,3 @@ _Updated Wed, 30 Dec 2026 23:55:39 GMT · paper money only · Polymarket US pric
 | 12-30 05:36 | SETTLED | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $3.67 | $1.96 | market resolved: won (Polymarket US) |
 | 12-30 05:36 | SETTLED | Spread: Trail Blazers (-9.5) | Trail Blazers | $5.70 | $2.82 | market resolved: won (Polymarket US) |
 | 12-30 05:35 | SETTLED | Spread: 76ers (-8.5) | Kings | $0.00 | -$19.19 | market resolved: lost (Polymarket US) |
-| 12-30 05:32 | SETTLED | 76ers vs. Kings: O/U 228.5 | Under | $33.89 | $15.08 | market resolved: won (Polymarket US) |
