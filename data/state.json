@@ -5235,7 +5235,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.01,
+      "lastPrice": 0.04,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5424,7 +5424,7 @@
       "fees": 0.02
     }
   },
-  "updatedAt": 1798599033054,
+  "updatedAt": 1798599063850,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
