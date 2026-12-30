@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 21:09:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 21:10:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $166.76 | **$1.76** | $49.42 | $46.24 | $19.20 | 9 | 93 / 75 / 21 |
+| $166.80 | **$1.80** | $32.75 | $46.24 | $19.24 | 10 | 93 / 75 / 21 |
 
 ## Open bets
 
@@ -17,13 +17,15 @@ _Updated Wed, 30 Dec 2026 21:09:50 GMT · paper money only · Polymarket US pric
 | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 | $3.39 | xtxpleasecallme |
 | Will Manchester United FC win on 2026-12-30? | Yes | $21.00 | $24.66 | xtxpleasecallme |
 | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 | $17.85 | xtxpleasecallme |
+| Will Fulham FC vs. Arsenal FC end in a draw? | No | $16.67 | $16.63 | xtxpleasecallme |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.16 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.24 | 0xaa6c296a |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-30 21:10 | BUY | Will Fulham FC vs. Arsenal FC end in a draw? | No | $16.67 |  | trader paid 0.8899999999 · trader bet $812 vs usual $9 (94.4x) · Polymarket US atc-epl-ful-ars-2026-12-30-draw · 18.69 contracts avg 0.89 · fee $0.04 |
 | 12-30 21:08 | BUY | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 |  | trader paid 0.9699999995 · trader bet $63 vs usual $9 (6.8x) · Polymarket US tsc-epl-cov-bre-2026-12-30-5pt5 · 18.22 contracts avg 0.98 · fee $0.01 |
 | 12-30 20:44 | BUY | Will Manchester United FC win on 2026-12-30? | Yes | $21.00 |  | trader paid 0.8299999994 · trader bet $496 vs usual $18 (27.6x) · Polymarket US atc-epl-mnu-sun-2026-12-30-mnu · 24.92 contracts avg 0.84 · fee $0.07 |
 | 12-30 20:42 | BUY | Will Liverpool FC win on 2026-12-30? | No | $21.37 |  | trader paid 0.9099999986 · trader bet $470 vs usual $18 (26.6x) · Polymarket US atc-epl-ast-liv-2026-12-30-liv · 23.19 contracts avg 0.92 · fee $0.04 |
@@ -63,4 +65,3 @@ _Updated Wed, 30 Dec 2026 21:09:50 GMT · paper money only · Polymarket US pric
 | 12-30 00:54 | SETTLED | Delaware State Hornets vs. Rutgers Scarlet Knights: O/U 148.5 | Under | $0.00 | -$0.38 | market resolved: lost (Polymarket US) |
 | 12-30 00:41 | BUY | Spread: Thunder (-12.5) | Bucks | $19.64 |  | trader paid 0.5 · trader bet $58866 vs usual $14867 (4.0x) · Polymarket US asc-nba-mil-okc-2026-12-29-pos-12pt5 · 38.11 contracts avg 0.51 · fee $0.20 |
 | 12-29 23:43 | BUY | Magic vs. Hornets | Hornets | $18.78 |  | trader paid 0.5 · trader bet $275000 vs usual $25 (11036.8x) · Polymarket US aec-nba-orl-cha-2026-12-29-v2 · 36.66 contracts avg 0.507 · fee $0.19 |
-| 12-29 23:39 | BUY | Spread: Pacers (-10.5) | Clippers | $18.83 |  | trader paid 0.55 · trader bet $7569 vs usual $80 (94.5x) · Polymarket US asc-nba-lac-ind-2026-12-29-pos-10pt5 · 33.33 contracts avg 0.56 · fee $0.17 |
