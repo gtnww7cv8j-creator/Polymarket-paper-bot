@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Wed, 30 Dec 2026 22:07:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Wed, 30 Dec 2026 22:08:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $134.85 | **-$30.15** | $67.52 | $15.43 | $19.66 | 8 | 97 / 77 / 21 |
+| $134.87 | **-$30.13** | $67.52 | $15.43 | $19.66 | 8 | 97 / 77 / 21 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Wed, 30 Dec 2026 22:07:49 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $14.14 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 | $8.89 | xtxpleasecallme |
-| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.47 | 0xaa6c296a |
+| Spread: Kentucky (-3.5) | Kentucky | $0.34 | $0.49 | 0xaa6c296a |
 
 ## Latest trades
 
