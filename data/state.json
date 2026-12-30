@@ -5233,7 +5233,7 @@
       "cost": 0.3995,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798555576625,
-      "lastPrice": 0.47,
+      "lastPrice": 0.49,
       "game": "cbb-drake-indst-2026-12-29",
       "crypto": false,
       "question": "cbb-drake-indst-2026-12-29:totals",
@@ -5251,7 +5251,7 @@
       "cost": 0.9382,
       "copiedFrom": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
       "openedAt": 1798562127401,
-      "lastPrice": 0.13,
+      "lastPrice": 0.12,
       "game": "nba-sas-mem-2026-12-29",
       "crypto": false,
       "question": "nba-sas-mem-2026-12-29:spreads",
@@ -5341,7 +5341,7 @@
       "cost": 18.6388,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798581444155,
-      "lastPrice": 0.13,
+      "lastPrice": 0.0982,
       "game": "nba-orl-cha-2026-12-29",
       "crypto": false,
       "question": "nba-orl-cha-2026-12-29:totals",
@@ -5476,7 +5476,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798595215973,
+  "updatedAt": 1798595259893,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
