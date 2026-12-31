@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:23:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:24:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $207.53 | **$42.53** | $4.14 | $61.00 | $23.53 | 59 | 140 / 107 / 76 |
+| $207.53 | **$42.53** | $4.14 | $61.00 | $23.53 | 59 | 141 / 108 / 76 |
 
 ## Open bets
 
@@ -74,6 +74,8 @@ _Updated Thu, 31 Dec 2026 23:23:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:24 | SETTLED | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $0.00 | -$9.91 | market resolved: lost (Polymarket US) |
+| 12-31 23:24 | SETTLED | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.57 | $0.29 | market resolved: won (Polymarket US) |
 | 12-31 23:20 | BUY | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $3.73 |  | trader paid 0.85 · trader bet $14 vs usual $19 (0.7x) · Polymarket US aec-cbb-ucirv-lbst-2026-12-31 · 4.38 contracts avg 0.85 · fee $0.01 |
 | 12-31 23:19 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks | Middle Tennessee Blue Raiders | $0.00 |  | Polymarket US /markets/aec-cbb-mtnst-jaxst-2026-12-31/book -> rate limited |
 | 12-31 23:19 | BUY | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 |  | trader paid 0.86 · trader bet $448 vs usual $22 (20.7x) · Polymarket US aec-cbb-calpol-ucrvs-2026-12-31 · 23.56 contracts avg 0.88 · fee $0.05 |
@@ -112,5 +114,3 @@ _Updated Thu, 31 Dec 2026 23:23:47 GMT · paper money only · Polymarket US pric
 | 12-31 22:34 | SETTLED | Magic vs. Pacers: O/U 202.5 | Over | $1.02 | $0.19 | market resolved: won (Polymarket US) |
 | 12-31 22:26 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 |  | trader paid 0.05 · trader bet $0 vs usual $38 (0.0x) · Polymarket US aec-cbb-csu-utahv-2026-12-31 · 0.8 contracts avg 0.05 · fee $0.00 |
 | 12-31 22:24 | BUY | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 |  | trader paid 0.04 · trader bet $1 vs usual $40 (0.0x) · Polymarket US aec-cbb-portst-monst-2026-12-31 · 2 contracts avg 0.04 · fee $0.00 |
-| 12-31 22:22 | SETTLED | Bucks vs. Hawks: O/U 228.5 | Over | $0.21 | $0.10 | market resolved: won (Polymarket US) |
-| 12-31 22:09 | BUY | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 |  | trader paid 0.04 · trader bet $1 vs usual $61 (0.0x) · Polymarket US asc-cbb-semst-eill-2026-12-31-neg-4pt5 · 2.5 contracts avg 0.04 · fee $0.00 |

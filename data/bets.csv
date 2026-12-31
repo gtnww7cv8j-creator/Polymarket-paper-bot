@@ -274,11 +274,11 @@
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.91,0.50,"Won"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
-"2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.56,0.28,"Open"
+"2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,1.13,0.85,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.67,0.00,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
-"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,1.60,-8.30,"Open"
+"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,1.60,-8.30,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.70,0.64,"Won"
@@ -382,8 +382,8 @@
 "2026-12-31 23:19","Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks","Middle Tennessee Blue Raiders","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 23:20","UC Irvine Anteaters vs. Long Beach State Beach","UC Irvine Anteaters","Sports (other)","Flaznorp",3.73,4.38,3.72,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2718.44,,2760.97,42.53,
+"TOTAL (all bets)",,,,,2718.44,,2761.54,43.10,
 "Fees paid (already in P&L)",,,,,,,23.53,,
 "Cash on hand",,,,,,,4.14,,
 "Account value",,,,,165.00,,207.53,42.53,"P&L vs $165 start"
-"Updated 2026-12-31 23:23 UTC · paper money only"
+"Updated 2026-12-31 23:24 UTC · paper money only"
