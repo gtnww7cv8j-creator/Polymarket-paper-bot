@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.0483,
-  "realizedPnl": 83.3588,
+  "cash": 10.9483,
+  "realizedPnl": 83.5769,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5213,24 +5213,6 @@
     "0x9fdca8288bc3692c1eca9e6171762b636c340b011e43a02f4b912d2f8f08401e:800766371501536783979488368736848894237961029667094752297861574562762719233:SELL"
   ],
   "positions": {
-    "1111363329149770692387295359670542747164123804827863522904726679392735986945": {
-      "asset": "1111363329149770692387295359670542747164123804827863522904726679392735986945",
-      "conditionId": "0x02750264f61844601c24b981629f76e772000b00000000000000000000000500",
-      "title": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 30?",
-      "slug": "highest-temperature-in-san-francisco-on-december-30-2026-56f-57f",
-      "outcome": "No",
-      "shares": 10.9,
-      "cost": 10.6819,
-      "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-      "openedAt": 1798602708273,
-      "lastPrice": 0.99,
-      "game": "highest-temperature-in-san-francisco-on-december-30-2026",
-      "crypto": false,
-      "question": "highest-temperature-in-san-francisco-on-december-30-2026",
-      "usSlug": "tc-temp-sfohigh-2026-12-30-gte56lt57f",
-      "usLong": false,
-      "fees": 0
-    },
     "511326573661375314692032970185908427247575126258077584967561241802435461121": {
       "asset": "511326573661375314692032970185908427247575126258077584967561241802435461121",
       "conditionId": "0x0121668cb868a8e79884eb5a7d97f14110000000000000000000000000000000",
@@ -5385,7 +5367,7 @@
       "cost": 0.2793,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798690094386,
-      "lastPrice": 0.56,
+      "lastPrice": 0.54,
       "game": "cbb-flint-nmxst-2026-12-31",
       "crypto": false,
       "question": "cbb-flint-nmxst-2026-12-31:totals",
@@ -5826,7 +5808,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798733121183,
+  "updatedAt": 1798733229833,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
