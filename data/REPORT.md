@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:59:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:00:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $247.54 | **$82.54** | $92.37 | $80.83 | $21.83 | 29 | 115 / 92 / 44 |
+| $247.54 | **$82.54** | $92.37 | $80.83 | $21.83 | 29 | 115 / 92 / 45 |
 
 ## Open bets
 
@@ -44,6 +44,7 @@ _Updated Thu, 31 Dec 2026 04:59:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:00 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-tenst-usi-2026-12-31-137pt5/book -> rate limited |
 | 12-31 04:57 | BUY | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 |  | trader paid 0.48 · trader bet $108 vs usual $54 (2.0x) · Polymarket US tsc-cbb-portst-monst-2026-12-31-148pt5 · 20.41 contracts avg 0.48 · fee $0.11 |
 | 12-31 04:49 | SETTLED | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.92 | $0.55 | market resolved: won (Polymarket US) |
 | 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
@@ -83,4 +84,3 @@ _Updated Thu, 31 Dec 2026 04:59:36 GMT · paper money only · Polymarket US pric
 | 12-31 03:35 | SETTLED | Celtics vs. Bulls: O/U 224.5 | Over | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
 | 12-31 03:31 | BUY | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 |  | trader paid 0.359999989 · trader bet $1 vs usual $26 (0.1x) · Polymarket US tsc-cbb-ecar-mphs-2026-12-30-160pt5 · 0.74 contracts avg 0.35 · fee $0.00 |
 | 12-31 03:28 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 |  | trader paid 0.5700000175 · trader bet $12 vs usual $29 (0.4x) · Polymarket US tsc-cbb-jac-siue-2026-12-30-145pt5 · 3.67 contracts avg 0.55 · fee $0.02 |
-| 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
