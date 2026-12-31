@@ -1,28 +1,27 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:19:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:20:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $234.14 | **$69.14** | $49.51 | $60.48 | $21.72 | 33 | 111 / 89 / 43 |
+| $228.46 | **$63.46** | $77.73 | $74.44 | $21.72 | 32 | 112 / 89 / 44 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
-| Rockets vs. Warriors | Warriors | $14.35 | $17.26 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $28.08 | sinasinner |
+| Rockets vs. Warriors | Warriors | $14.35 | $18.02 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $18.30 | 0xf5592765 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $11.77 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $17.72 | 0xf5592765 |
+| 76ers vs. Suns | Suns | $14.05 | $14.63 | 0xf5592765 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $9.61 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $16.95 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.69 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.63 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.67 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
 | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 | $2.02 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
@@ -48,6 +47,8 @@ _Updated Thu, 31 Dec 2026 04:19:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:20 | SETTLED | Miami (FL) vs. Utah | Utah | $28.22 | $13.96 | market resolved: won (Polymarket US) |
+| 12-31 04:19 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 3.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-3pt5/book -> rate limited |
 | 12-31 04:15 | SETTLED | Miami (FL) vs. Utah: O/U 59.5 | Under | $30.74 | $16.13 | market resolved: won (Polymarket US) |
 | 12-31 04:11 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.55 | $0.04 | market resolved: won (Polymarket US) |
 | 12-31 04:09 | SETTLED | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.00 | -$0.21 | market resolved: lost (Polymarket US) |
@@ -86,5 +87,3 @@ _Updated Thu, 31 Dec 2026 04:19:55 GMT · paper money only · Polymarket US pric
 | 12-31 03:18 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 167.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-167pt5/book -> rate limited |
 | 12-31 03:18 | BUY | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 |  | trader paid 0.52 · trader bet $69 vs usual $26 (2.6x) · Polymarket US tsc-nhl-tor-la-2026-12-30-5pt5 · 25.68 contracts avg 0.51 · fee $0.13 |
 | 12-31 03:16 | SETTLED | Wizards vs. Raptors | Raptors | $20.41 | $6.05 | market resolved: won (Polymarket US) |
-| 12-31 03:10 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 |  | trader paid 0.2299999644 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-nhl-sea-van-2026-12-30 · 2.65 contracts avg 0.23 · fee $0.01 |
-| 12-31 03:10 | BUY | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.51 |  | trader paid 0.169999987 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-cbb-lou-vtech-2026-12-30 · 2.94 contracts avg 0.17 · fee $0.01 |
