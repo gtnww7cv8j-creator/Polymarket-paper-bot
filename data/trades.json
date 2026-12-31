@@ -19221,5 +19221,39 @@
     "pnl": null,
     "sourceTx": "0x361a8839880f1b0daac5acaf2b710effc44b3679f1d80ab5021c586bafc1aee9",
     "reason": "price 0.998 outside 0.02-0.98"
+  },
+  {
+    "id": "redeem:782845024703090467297766390199805478242498092672440820921821466908178776064",
+    "time": 1798688106101,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Celtics vs. Bulls: O/U 224.5",
+    "slug": "nba-bos-chi-2026-12-30-total-224pt5",
+    "outcome": "Over",
+    "asset": "782845024703090467297766390199805478242498092672440820921821466908178776064",
+    "price": 0,
+    "shares": 0.27,
+    "usd": 0,
+    "pnl": -0.0999,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:802096145333027999713484442345760018487670030771312877757883590410137239552",
+    "time": 1798688119905,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Celtics (-10.5)",
+    "slug": "nba-bos-chi-2026-12-30-spread-away-10pt5",
+    "outcome": "Celtics",
+    "asset": "802096145333027999713484442345760018487670030771312877757883590410137239552",
+    "price": 1,
+    "shares": 2.56,
+    "usd": 2.56,
+    "pnl": 1.6028,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

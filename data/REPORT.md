@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:34:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:35:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $183.10 | **$18.10** | $0.16 | -$6.77 | $21.42 | 28 | 107 / 85 / 38 |
+| $183.10 | **$18.10** | $0.16 | -$6.77 | $21.42 | 28 | 108 / 86 / 38 |
 
 ## Open bets
 
@@ -43,6 +43,8 @@ _Updated Thu, 31 Dec 2026 03:34:29 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:35 | SETTLED | Spread: Celtics (-10.5) | Celtics | $2.56 | $1.60 | market resolved: won (Polymarket US) |
+| 12-31 03:35 | SETTLED | Celtics vs. Bulls: O/U 224.5 | Over | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
 | 12-31 03:31 | BUY | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 |  | trader paid 0.359999989 · trader bet $1 vs usual $26 (0.1x) · Polymarket US tsc-cbb-ecar-mphs-2026-12-30-160pt5 · 0.74 contracts avg 0.35 · fee $0.00 |
 | 12-31 03:28 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 |  | trader paid 0.5700000175 · trader bet $12 vs usual $29 (0.4x) · Polymarket US tsc-cbb-jac-siue-2026-12-30-145pt5 · 3.67 contracts avg 0.55 · fee $0.02 |
 | 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
@@ -81,5 +83,3 @@ _Updated Thu, 31 Dec 2026 03:34:29 GMT · paper money only · Polymarket US pric
 | 12-31 02:36 | BUY | Buffalo Sabres vs. Florida Panthers | Florida Panthers | $0.18 |  | trader paid 0.5700000009 · trader bet $13 vs usual $364 (0.0x) · Polymarket US aec-nhl-buf-fla-2026-12-30 · 0.31 contracts avg 0.58 · fee $0.00 |
 | 12-31 02:30 | BUY | Spread: Celtics (-10.5) | Celtics | $0.96 |  | trader paid 0.41 · trader bet $9 vs usual $49 (0.2x) · Polymarket US asc-nba-bos-chi-2026-12-30-neg-10pt5 · 2.56 contracts avg 0.37 · fee $0.01 |
 | 12-31 02:28 | BUY | Spread: Suns (-3.5) | Suns | $0.54 |  | trader paid 0.43 · trader bet $2 vs usual $20 (0.1x) · Polymarket US asc-nba-phi-pho-2026-12-30-pos-3pt5 · 1.2 contracts avg 0.44 · fee $0.01 |
-| 12-31 02:28 | BUY | Spread: Pacers (-18.5) | Pacers | $0.00 |  | Polymarket US /markets/asc-nba-orl-ind-2026-12-31-pos-18pt5/book -> rate limited |
-| 12-31 02:27 | BUY | George Washington Revolutionaries vs. Loyola Chicago Ramblers | Loyola Chicago Ramblers | $0.00 |  | Polymarket US /markets/aec-cbb-geows-loych-2026-12-30/book -> rate limited |
