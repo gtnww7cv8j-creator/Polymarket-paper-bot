@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:42:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:44:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.34 | **$34.34** | $2.14 | $43.63 | $23.10 | 52 | 133 / 102 / 63 |
+| $199.34 | **$34.34** | $2.14 | $43.63 | $23.10 | 52 | 133 / 102 / 64 |
 
 ## Open bets
 
@@ -67,6 +67,7 @@ _Updated Thu, 31 Dec 2026 21:42:59 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:43 | BUY | Bucks vs. Hawks | Bucks | $0.00 |  | Polymarket US /markets/aec-nba-mil-atl-2026-12-31-v2/book -> rate limited |
 | 12-31 21:41 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.70 | $0.64 | market resolved: won (Polymarket US) |
 | 12-31 21:40 | SETTLED | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.36 | $0.03 | market resolved: won (Polymarket US) |
 | 12-31 21:23 | BUY | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 |  | trader paid 0.14 · trader bet $1 vs usual $11 (0.1x) · Polymarket US aec-cbb-jax-txa-2026-12-31 · 5 contracts avg 0.13 · fee $0.01 |
@@ -106,4 +107,3 @@ _Updated Thu, 31 Dec 2026 21:42:59 GMT · paper money only · Polymarket US pric
 | 12-31 20:14 | BUY | Magic vs. Pacers | Pacers | $0.04 |  | trader paid 0.41 · trader bet $2 vs usual $185 (0.0x) · Polymarket US aec-nba-orl-ind-2026-12-31-v2 · 0.09 contracts avg 0.409 · fee $0.00 |
 | 12-31 20:13 | BUY | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 |  | trader paid 0.4 · trader bet $4 vs usual $14 (0.3x) · Polymarket US aec-cbb-camp-ncw-2026-12-31 · 3.52 contracts avg 0.4 · fee $0.02 |
 | 12-31 20:12 | BUY | Nuggets vs. Timberwolves | Nuggets | $0.00 |  | Polymarket US /markets/aec-nba-den-min-2026-12-31-v2/book -> rate limited |
-| 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
