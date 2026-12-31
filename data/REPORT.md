@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:41:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:42:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.69 | **$44.69** | $7.09 | $55.25 | $23.64 | 57 | 143 / 110 / 79 |
+| $209.69 | **$44.69** | $6.73 | $55.25 | $23.64 | 58 | 143 / 110 / 79 |
 
 ## Open bets
 
@@ -51,6 +51,7 @@ _Updated Thu, 31 Dec 2026 23:41:19 GMT · paper money only · Polymarket US pric
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | justwins |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
+| Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 | $0.37 | Flaznorp |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
 | Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
@@ -72,6 +73,7 @@ _Updated Thu, 31 Dec 2026 23:41:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:41 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 |  | trader paid 0.59 · trader bet $3 vs usual $40 (0.1x) · Polymarket US tsc-cbb-tenst-usi-2026-12-31-145pt5 · 0.61 contracts avg 0.6 · fee $0.00 |
 | 12-31 23:40 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 |  | trader paid 0.6100000027 · trader bet $73 vs usual $40 (1.8x) · Polymarket US tsc-cbb-sutah-ewash-2026-12-31-171pt5 · 14.58 contracts avg 0.62 · fee $0.07 |
 | 12-31 23:39 | BUY | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 |  | trader paid 0.84 · trader bet $21 vs usual $26 (0.8x) · Polymarket US asc-cbb-marq-creigh-2026-12-31-pos-7pt5 · 4.74 contracts avg 0.86 · fee $0.01 |
 | 12-31 23:39 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 177.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-177pt5/book -> rate limited |
@@ -111,4 +113,3 @@ _Updated Thu, 31 Dec 2026 23:41:19 GMT · paper money only · Polymarket US pric
 | 12-31 22:42 | BUY | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 |  | trader paid 0.8599999985 · trader bet $47 vs usual $29 (1.6x) · Polymarket US aec-cbb-marq-creigh-2026-12-31 · 9.47 contracts avg 0.8568 over 2 price levels · fee $0.02 |
 | 12-31 22:42 | BUY | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 |  | trader paid 0.1399999996 · trader bet $8 vs usual $29 (0.3x) · Polymarket US aec-cbb-nfl-abchr-2026-12-31 · 9.28 contracts avg 0.14 · fee $0.02 |
 | 12-31 22:42 | BUY | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 |  | Polymarket US /markets/aec-cbb-nfl-abchr-2026-12-31/bbo -> rate limited |
-| 12-31 22:41 | BUY | Spread: Montana State Bobcats (-8.5) | Montana State Bobcats | $0.00 |  | Polymarket US /markets/asc-cbb-portst-monst-2026-12-31-pos-8pt5/bbo -> rate limited |
