@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:57:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:58:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $262.43 | **$97.43** | $124.35 | $84.41 | $21.90 | 22 | 122 / 96 / 46 |
+| $262.46 | **$97.46** | $162.62 | $108.33 | $21.90 | 21 | 123 / 96 / 46 |
 
 ## Open bets
 
@@ -12,7 +12,6 @@ _Updated Thu, 31 Dec 2026 05:57:11 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.19 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
-| Rockets vs. Warriors | Warriors | $14.35 | $38.23 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $15.28 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
@@ -37,6 +36,7 @@ _Updated Thu, 31 Dec 2026 05:57:11 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:57 | SETTLED | Rockets vs. Warriors | Warriors | $38.27 | $23.92 | market resolved: won (Polymarket US) |
 | 12-31 05:46 | SETTLED | Spread: Rockets (-5.5) | Warriors | $9.00 | $4.00 | market resolved: won (Polymarket US) |
 | 12-31 05:46 | BUY | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 |  | trader paid 0.7400000104 · trader bet $3 vs usual $11 (0.3x) · Polymarket US atc-spl-nsr-hil-2027-01-01-nsr · 1.74 contracts avg 0.75 · fee $0.01 |
 | 12-31 05:41 | SETTLED | Rockets vs. Warriors: O/U 219.5 | Over | $0.00 | -$13.26 | market resolved: lost (Polymarket US) |
@@ -76,4 +76,3 @@ _Updated Thu, 31 Dec 2026 05:57:11 GMT · paper money only · Polymarket US pric
 | 12-31 03:57 | BUY | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 |  | trader paid 0.4899999911 · trader bet $10 vs usual $29 (0.3x) · Polymarket US asc-cbb-cornel-gnzg-2026-12-31-pos-32pt5 · 3.28 contracts avg 0.5 · fee $0.02 |
 | 12-31 03:56 | BUY | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 |  | trader paid 0.3500000328 · trader bet $3 vs usual $30 (0.1x) · Polymarket US atc-spl-ith-taa-2026-12-31-ith · 1.19 contracts avg 0.36 · fee $0.01 |
 | 12-31 03:56 | BUY | Will Leeds United FC win on 2027-01-01? | No | $0.16 |  | trader paid 0.4600000853 · trader bet $1 vs usual $30 (0.0x) · Polymarket US atc-epl-lee-eve-2027-01-01-lee · 0.34 contracts avg 0.46 · fee $0.00 |
-| 12-31 03:53 | SETTLED | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.00 | -$0.51 | market resolved: lost (Polymarket US) |
