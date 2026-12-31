@@ -19112,5 +19112,39 @@
     "pnl": null,
     "sourceTx": "0x9f1fcb32739fc0437451700f892e32e8d596bc56f71e614e6a74347d95cbdc3b",
     "reason": "too small: would be $0.61, minimum is $1"
+  },
+  {
+    "id": "redeem:526998526056024730609238496700459773923193001575470693115217778005621342208",
+    "time": 1798687606730,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Wisconsin Badgers (-11.5)",
+    "slug": "cbb-colst-wisc-2026-12-30-spread-home-11pt5",
+    "outcome": "Wisconsin Badgers",
+    "asset": "526998526056024730609238496700459773923193001575470693115217778005621342208",
+    "price": 0,
+    "shares": 3.84,
+    "usd": 0,
+    "pnl": -0.7396,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:767096135966986405992047003648774996210917655373860537767310641012349599744",
+    "time": 1798687607431,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Raptors (-6.5)",
+    "slug": "nba-was-tor-2026-12-30-spread-home-6pt5",
+    "outcome": "Raptors",
+    "asset": "767096135966986405992047003648774996210917655373860537767310641012349599744",
+    "price": 1,
+    "shares": 1.94,
+    "usd": 1.94,
+    "pnl": 0.1358,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
