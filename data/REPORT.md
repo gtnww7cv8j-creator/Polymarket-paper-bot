@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 11:18:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 11:19:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.84 | **$77.84** | $0.52 | $97.54 | $22.64 | 30 | 124 / 98 / 48 |
+| $242.76 | **$77.76** | $0.52 | $97.54 | $22.64 | 30 | 124 / 98 / 48 |
 
 ## Open bets
 
@@ -22,7 +22,7 @@ _Updated Thu, 31 Dec 2026 11:18:29 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.28 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.47 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
