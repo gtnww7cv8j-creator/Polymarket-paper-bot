@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 07:18:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 07:19:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $241.78 | **$76.78** | $59.62 | $97.54 | $22.42 | 25 | 124 / 98 / 47 |
+| $241.75 | **$76.75** | $57.38 | $97.54 | $22.43 | 26 | 124 / 98 / 47 |
 
 ## Open bets
 
@@ -22,9 +22,10 @@ _Updated Thu, 31 Dec 2026 07:18:52 GMT · paper money only · Polymarket US pric
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.64 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.81 | Flaznorp |
+| Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.71 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.35 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.04 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.76 | Flaznorp |
@@ -40,6 +41,7 @@ _Updated Thu, 31 Dec 2026 07:18:52 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 07:19 | BUY | Spread: Kings (-4.5) | Nets | $2.24 |  | trader paid 0.72 · trader bet $4 vs usual $8 (0.5x) · Polymarket US asc-nba-bkn-sac-2026-12-31-pos-4pt5 · 3.02 contracts avg 0.74 · fee $0.01 |
 | 12-31 07:14 | BUY | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 |  | trader paid 0.63 · trader bet $67 vs usual $8 (8.9x) · Polymarket US aec-cbb-narz-webst-2026-12-31 · 37.51 contracts avg 0.64 · fee $0.18 |
 | 12-31 06:58 | BUY | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 |  | trader paid 0.78 · trader bet $44 vs usual $28 (1.6x) · Polymarket US asc-cbb-troy-applst-2026-12-31-pos-17pt5 · 9.98 contracts avg 0.8 · fee $0.03 |
 | 12-31 06:53 | BUY | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 |  | trader paid 0.45 · trader bet $135 vs usual $20 (6.6x) · Polymarket US tsc-nba-sa-cha-2026-12-31-209pt5 · 52.71 contracts avg 0.46 · fee $0.27 |
@@ -79,4 +81,3 @@ _Updated Thu, 31 Dec 2026 07:18:52 GMT · paper money only · Polymarket US pric
 | 12-31 04:28 | SETTLED | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $0.00 | -$2.04 | market resolved: lost (Polymarket US) |
 | 12-31 04:28 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.00 | -$0.42 | market resolved: lost (Polymarket US) |
 | 12-31 04:20 | SETTLED | Miami (FL) vs. Utah | Utah | $28.22 | $13.96 | market resolved: won (Polymarket US) |
-| 12-31 04:19 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 3.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-3pt5/book -> rate limited |
