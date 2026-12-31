@@ -1,26 +1,27 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:56:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:57:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $221.50 | **$56.50** | $102.28 | $80.83 | $21.72 | 28 | 115 / 92 / 44 |
+| $242.21 | **$77.21** | $92.37 | $80.83 | $21.83 | 29 | 115 / 92 / 44 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
-| Rockets vs. Warriors | Warriors | $14.35 | $9.34 | skk1ch |
+| Rockets vs. Warriors | Warriors | $14.35 | $13.52 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $7.93 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.61 | 0xf5592765 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $23.79 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.36 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $10.40 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.80 | Flaznorp |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.90 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.32 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.35 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $7.61 | Multicoloured-Serf |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $1.29 | bobobobooo |
@@ -43,6 +44,7 @@ _Updated Thu, 31 Dec 2026 04:56:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:57 | BUY | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 |  | trader paid 0.48 · trader bet $108 vs usual $54 (2.0x) · Polymarket US tsc-cbb-portst-monst-2026-12-31-148pt5 · 20.41 contracts avg 0.48 · fee $0.11 |
 | 12-31 04:49 | SETTLED | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.92 | $0.55 | market resolved: won (Polymarket US) |
 | 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
 | 12-31 04:45 | SETTLED | Spread: Suns (-3.5) | Suns | $1.20 | $0.66 | market resolved: won (Polymarket US) |
@@ -82,4 +84,3 @@ _Updated Thu, 31 Dec 2026 04:56:30 GMT · paper money only · Polymarket US pric
 | 12-31 03:31 | BUY | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 |  | trader paid 0.359999989 · trader bet $1 vs usual $26 (0.1x) · Polymarket US tsc-cbb-ecar-mphs-2026-12-30-160pt5 · 0.74 contracts avg 0.35 · fee $0.00 |
 | 12-31 03:28 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 |  | trader paid 0.5700000175 · trader bet $12 vs usual $29 (0.4x) · Polymarket US tsc-cbb-jac-siue-2026-12-30-145pt5 · 3.67 contracts avg 0.55 · fee $0.02 |
 | 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
-| 12-31 03:27 | BUY | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 |  | trader paid 0.5999999557 · trader bet $3 vs usual $32 (0.1x) · Polymarket US tsc-cbb-mhst-tmrt-2026-12-30-141pt5 · 0.72 contracts avg 0.59 · fee $0.00 |
