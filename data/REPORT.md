@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:52:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:53:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $222.91 | **$57.91** | $0.15 | $66.37 | $23.02 | 51 | 130 / 101 / 60 |
+| $222.91 | **$57.91** | $0.08 | $66.37 | $23.02 | 52 | 130 / 101 / 60 |
 
 ## Open bets
 
@@ -36,14 +36,14 @@ _Updated Thu, 31 Dec 2026 20:52:28 GMT · paper money only · Polymarket US pric
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.94 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.33 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.34 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
@@ -55,6 +55,7 @@ _Updated Thu, 31 Dec 2026 20:52:28 GMT · paper money only · Polymarket US pric
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.07 | Multicoloured-Serf |
+| Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
 | Magic vs. Pacers | Pacers | $0.04 | $0.04 | Multicoloured-Serf |
@@ -66,6 +67,7 @@ _Updated Thu, 31 Dec 2026 20:52:28 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:52 | BUY | Nuggets vs. Timberwolves | Timberwolves | $0.07 |  | trader paid 0.4400000672 · trader bet $2 vs usual $107 (0.0x) · Polymarket US aec-nba-den-min-2026-12-31-v2 · 0.15 contracts avg 0.447 · fee $0.00 |
 | 12-31 20:51 | BUY | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 |  | trader paid 0.07 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cbb-loutch-coast-2026-12-31-neg-3pt5 · 2.71 contracts avg 0.07 · fee $0.00 |
 | 12-31 20:45 | BUY | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 |  | trader paid 0.73 · trader bet $4 vs usual $42 (0.1x) · Polymarket US asc-nhl-was-cbj-2026-12-31-neg-2pt5 · 0.58 contracts avg 0.75 · fee $0.00 |
 | 12-31 20:45 | BUY | St. Louis Blues vs. Vegas Golden Knights | St. Louis Blues | $0.00 |  | Polymarket US /markets/aec-nhl-stl-veg-2026-12-31/book -> rate limited |
@@ -105,4 +107,3 @@ _Updated Thu, 31 Dec 2026 20:52:28 GMT · paper money only · Polymarket US pric
 | 12-31 20:01 | BUY | Florida vs. Nebraska | Nebraska | $0.17 |  | trader paid 0.109 · trader bet $9 vs usual $271 (0.0x) · Polymarket US aec-cfb-fl-nebr-2026-12-31 · 1.54 contracts avg 0.11 · fee $0.00 |
 | 12-31 20:01 | BUY | Spread: Knicks (-2.5) | Knicks | $0.04 |  | trader paid 0.47 · trader bet $2 vs usual $271 (0.0x) · Polymarket US asc-nba-ny-pho-2026-12-31-neg-2pt5 · 0.09 contracts avg 0.43 · fee $0.00 |
 | 12-31 19:53 | BUY | Florida vs. Nebraska | Nebraska | $0.00 |  | Polymarket US /markets/aec-cfb-fl-nebr-2026-12-31/book -> rate limited |
-| 12-31 19:46 | BUY | Heat vs. Thunder | Thunder | $0.69 |  | trader paid 0.5500000562 · trader bet $2 vs usual $18 (0.1x) · Polymarket US aec-nba-mia-okc-2026-12-31-v2 · 1.24 contracts avg 0.547 · fee $0.01 |
