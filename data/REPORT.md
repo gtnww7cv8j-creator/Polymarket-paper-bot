@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 19:17:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 19:18:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $234.48 | **$69.48** | $0.00 | $83.58 | $22.72 | 39 | 125 / 99 / 50 |
+| $235.37 | **$70.37** | $0.00 | $83.58 | $22.72 | 39 | 125 / 99 / 50 |
 
 ## Open bets
 
@@ -16,11 +16,11 @@ _Updated Thu, 31 Dec 2026 19:17:22 GMT · paper money only · Polymarket US pric
 | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 | $17.10 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $23.83 | Flaznorp |
-| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $21.37 | Flaznorp |
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $22.18 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.68 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $8.88 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.71 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.10 | Flaznorp |
