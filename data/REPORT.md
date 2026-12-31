@@ -1,29 +1,29 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:59:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:00:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $214.08 | **$49.08** | $20.22 | $44.51 | $21.70 | 33 | 109 / 88 / 41 |
+| $220.63 | **$55.63** | $20.22 | $44.51 | $21.70 | 33 | 109 / 88 / 41 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $17.05 | BreakTheBank |
-| Rockets vs. Warriors | Warriors | $14.35 | $16.92 | skk1ch |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $18.60 | BreakTheBank |
+| Rockets vs. Warriors | Warriors | $14.35 | $17.63 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $28.08 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $16.52 | 0xf5592765 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $8.54 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $16.79 | 0xf5592765 |
+| 76ers vs. Suns | Suns | $14.05 | $19.42 | 0xf5592765 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $11.05 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.89 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.69 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.63 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.40 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
 | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 | $2.02 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
