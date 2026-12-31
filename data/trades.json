@@ -13785,24 +13785,6 @@
     "reason": "Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited"
   },
   {
-    "id": "0x4681531f2e14b040a9f372d338076c9a3c81b8daca4c5ff1b5cb376189773d1c:91091929202810947571211882061246969173182417884323672103787661087419145274701:BUY",
-    "time": 1798687710907,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Next Grok Model (4.8+) released by January 7, 2027?",
-    "slug": "next-grok-model-4pt8-released-by-january-7-2027",
-    "outcome": "Yes",
-    "asset": "91091929202810947571211882061246969173182417884323672103787661087419145274701",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4681531f2e14b040a9f372d338076c9a3c81b8daca4c5ff1b5cb376189773d1c",
-    "reason": "settles 2027-01-08, more than 2 days out"
-  },
-  {
     "id": "0x5ad85922eb4b4696caa2dea9cf85e5839a8dcda2c2403744e69b21fa0e238c67:820049247789816820471682673604382365956180030332448510330445975825852399617:BUY",
     "time": 1798687711067,
     "status": "SKIPPED",
@@ -19310,5 +19292,23 @@
     "pnl": null,
     "sourceTx": "0xaaa399e9dc23af2850766560e424a922d900e97abfd09bc19bfa5ca97e89aad2",
     "reason": "trade too old to copy"
+  },
+  {
+    "id": "0x9eacae3279611c6faba7a36af2934425ec5e44de69986c1d06b36bb48532ff67:29349980554500836169473096049414782353080671988264543583175080755468685330452:BUY",
+    "time": 1798688440683,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Everton be relegated from the 2026-27 Premier League?",
+    "slug": "will-everton-be-relegated-from-premier-league-2026-27",
+    "outcome": "No",
+    "asset": "29349980554500836169473096049414782353080671988264543583175080755468685330452",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x9eacae3279611c6faba7a36af2934425ec5e44de69986c1d06b36bb48532ff67",
+    "reason": "settles 2027-07-01, more than 2 days out"
   }
 ]
