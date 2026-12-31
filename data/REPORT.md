@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 08:09:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 08:10:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.15 | **$77.15** | $51.68 | $97.54 | $22.49 | 27 | 124 / 98 / 47 |
+| $242.03 | **$77.03** | $3.25 | $97.54 | $22.61 | 29 | 124 / 98 / 47 |
 
 ## Open bets
 
@@ -13,6 +13,8 @@ _Updated Thu, 31 Dec 2026 08:09:27 GMT · paper money only · Polymarket US pric
 | Spread: Pacers (-26.5) | Magic | $24.55 | $24.24 | Flaznorp |
 | Spread: Hornets (-17.5) | Spurs | $24.53 | $24.27 | Flaznorp |
 | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $21.87 | Flaznorp |
+| Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 | $24.13 | Flaznorp |
+| North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $24.17 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.01 | Flaznorp |
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.10 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
@@ -42,6 +44,8 @@ _Updated Thu, 31 Dec 2026 08:09:27 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 08:09 | BUY | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 |  | trader paid 0.89 · trader bet $178 vs usual $7 (26.1x) · Polymarket US tsc-cbb-ntx-wichst-2026-12-31-127pt5 · 26.51 contracts avg 0.9117 over 2 price levels · fee $0.04 |
+| 12-31 08:09 | BUY | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 |  | trader paid 0.82 · trader bet $131 vs usual $7 (19.2x) · Polymarket US tsc-cbb-monm-stbr-2026-12-31-122pt5 · 28.73 contracts avg 0.84 · fee $0.08 |
 | 12-31 07:19 | BUY | Spread: Hawks (-11.5) | Hawks | $5.70 |  | trader paid 0.45 · trader bet $9 vs usual $8 (1.1x) · Polymarket US asc-nba-mil-atl-2026-12-31-pos-11pt5 · 12.26 contracts avg 0.46 · fee $0.06 |
 | 12-31 07:19 | BUY | Spread: Kings (-4.5) | Nets | $2.24 |  | trader paid 0.72 · trader bet $4 vs usual $8 (0.5x) · Polymarket US asc-nba-bkn-sac-2026-12-31-pos-4pt5 · 3.02 contracts avg 0.74 · fee $0.01 |
 | 12-31 07:14 | BUY | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 |  | trader paid 0.63 · trader bet $67 vs usual $8 (8.9x) · Polymarket US aec-cbb-narz-webst-2026-12-31 · 37.51 contracts avg 0.64 · fee $0.18 |
@@ -80,5 +84,3 @@ _Updated Thu, 31 Dec 2026 08:09:27 GMT · paper money only · Polymarket US pric
 | 12-31 04:44 | SETTLED | 76ers vs. Suns: O/U 221.5 | Under | $0.00 | -$1.23 | market resolved: lost (Polymarket US) |
 | 12-31 04:43 | SETTLED | 76ers vs. Suns | Suns | $22.92 | $8.87 | market resolved: won (Polymarket US) |
 | 12-31 04:33 | BUY | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 |  | trader paid 0.75 · trader bet $4 vs usual $28 (0.1x) · Polymarket US tsc-cbb-uconn-butl-2026-12-31-155pt5 · 0.88 contracts avg 0.76 · fee $0.00 |
-| 12-31 04:28 | SETTLED | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $0.00 | -$2.04 | market resolved: lost (Polymarket US) |
-| 12-31 04:28 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.00 | -$0.42 | market resolved: lost (Polymarket US) |
