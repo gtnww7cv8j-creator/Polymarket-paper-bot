@@ -1,47 +1,50 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:45:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:46:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.75 | **$37.75** | $0.61 | -$5.54 | $21.44 | 27 | 109 / 87 / 38 |
+| $205.26 | **$40.26** | $59.78 | $45.02 | $21.50 | 28 | 109 / 87 / 38 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 | $64.71 | Flaznorp |
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $24.90 | BreakTheBank |
-| Rockets vs. Warriors | Warriors | $14.35 | $13.33 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $19.63 | sinasinner |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $18.60 | BreakTheBank |
+| Rockets vs. Warriors | Warriors | $14.35 | $15.31 | skk1ch |
+| Miami (FL) vs. Utah | Utah | $14.26 | $23.91 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $9.16 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $7.12 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $10.33 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.49 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $19.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.69 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.72 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.81 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
 | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 | $2.02 | Flaznorp |
 | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.37 | $1.36 | Flaznorp |
-| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $0.73 | Multicoloured-Serf |
-| Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.71 | Flaznorp |
+| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $0.47 | Multicoloured-Serf |
+| Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 | $1.19 | Flaznorp |
+| Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.54 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.73 | Flaznorp |
 | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 | $0.61 | Flaznorp |
-| Spread: Suns (-3.5) | Suns | $0.54 | $0.25 | Flaznorp |
+| Spread: Suns (-3.5) | Suns | $0.54 | $0.37 | Flaznorp |
 | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.51 | $0.50 | Flaznorp |
 | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 | $0.54 | Flaznorp |
-| Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 | $0.52 | Flaznorp |
+| Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 | $0.53 | Flaznorp |
 | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 | $0.42 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 | $0.26 | Flaznorp |
-| Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 | $0.03 | Flaznorp |
-| Spread: Knicks (-6.5) | Jazz | $0.16 | $0.14 | Multicoloured-Serf |
+| Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 | $0.01 | Flaznorp |
+| Spread: Knicks (-6.5) | Jazz | $0.16 | $0.18 | Multicoloured-Serf |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:46 | BUY | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 |  | trader paid 0.21 · trader bet $12 vs usual $50 (0.2x) · Polymarket US asc-nhl-tor-la-2026-12-30-neg-3pt5 · 5.95 contracts avg 0.2 · fee $0.02 |
+| 12-31 03:46 | BUY | Knicks vs. Jazz | Knicks | $5.00 |  | trader paid 0.66 · trader bet $236 vs usual $236 (1.0x) · Polymarket US aec-nba-ny-uta-2026-12-30-v2 · 7.7 contracts avg 0.644 · fee $0.04 |
 | 12-31 03:45 | SETTLED | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $65.38 | $50.56 | market resolved: won (Polymarket US) |
 | 12-31 03:39 | BUY | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.37 |  | trader paid 0.6899999818 · trader bet $11 vs usual $39 (0.3x) · Polymarket US asc-cbb-mhst-tmrt-2026-12-30-pos-17pt5 · 1.92 contracts avg 0.71 · fee $0.01 |
 | 12-31 03:39 | BUY | Spread: Lakers (-14.5) | Lakers | $0.74 |  | trader paid 0.4000000139 · trader bet $6 vs usual $39 (0.1x) · Polymarket US asc-nba-lal-no-2026-12-31-neg-14pt5 · 1.78 contracts avg 0.41 · fee $0.01 |
@@ -80,5 +83,3 @@ _Updated Thu, 31 Dec 2026 03:45:51 GMT · paper money only · Polymarket US pric
 | 12-31 02:50 | BUY | Spread: Raptors (-11.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-was-tor-2026-12-30-pos-11pt5/book -> rate limited |
 | 12-31 02:50 | BUY | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 |  | trader paid 0.22 · trader bet $48 vs usual $15 (3.1x) · Polymarket US aec-cbb-sfl-tulsa-2026-12-30 · 65.38 contracts avg 0.223 over 2 price levels · fee $0.24 |
 | 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
-| 12-31 02:48 | SETTLED | Spread: Pistons (-10.5) | Pelicans | $0.00 | -$13.17 | market resolved: lost (Polymarket US) |
-| 12-31 02:40 | BUY | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 |  | trader paid 0.26 · trader bet $1 vs usual $33 (0.0x) · Polymarket US asc-cbb-geows-loych-2026-12-30-pos-2pt5 · 0.8 contracts avg 0.26 · fee $0.00 |
