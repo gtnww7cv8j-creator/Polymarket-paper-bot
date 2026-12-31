@@ -12580,24 +12580,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x563b7b45c5a176c8d6195f25f6f3062177075d7e0c107d7409bdf0e6c0a1e26a:72696404831181994802255223544754943689585388948348039118881988232851636319135:BUY",
-    "time": 1798673402360,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Tom Holland be the #1 searched actor on Google this year?",
-    "slug": "will-tom-holland-be-the-1-searched-actor-on-google-this-year-20260717224316134",
-    "outcome": "No",
-    "asset": "72696404831181994802255223544754943689585388948348039118881988232851636319135",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x563b7b45c5a176c8d6195f25f6f3062177075d7e0c107d7409bdf0e6c0a1e26a",
-    "reason": "settles 2027-04-01, more than 2 days out"
-  },
-  {
     "id": "0x3067b79e2bc37bd5a56fd665d7eeb47c48e533a38264543647272cd27a880250:13171725603356304293370967218013911298299351514665167565966659580114873945644:BUY",
     "time": 1798673402384,
     "status": "SKIPPED",
@@ -18050,5 +18032,23 @@
     "pnl": null,
     "sourceTx": "0x40e15ba7251903af6d84ae45a0d9d6e59f8d2b2c85dac061107153973400dcc0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x10b1c352f9b2d28e52bf73911bf6685c3de322589a275d335cc37345c2722c14:1460287295845460856145941610903707585460813556689314876373027669203365134336:BUY",
+    "time": 1798676572308,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x349606c1b77f3ba668879cbc9347f15a44cf8fc4",
+    "traderName": "skk1ch",
+    "title": "Pelicans vs. Pistons AND Rockets vs. Warriors AND Celtics vs. Bulls AND Spurs vs. Hornets",
+    "slug": "",
+    "outcome": "Yes",
+    "asset": "1460287295845460856145941610903707585460813556689314876373027669203365134336",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x10b1c352f9b2d28e52bf73911bf6685c3de322589a275d335cc37345c2722c14",
+    "reason": "no settle date"
   }
 ]
