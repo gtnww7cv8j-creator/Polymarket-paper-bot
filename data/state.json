@@ -5223,7 +5223,7 @@
       "cost": 0.3276,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798683918935,
-      "lastPrice": 0.93,
+      "lastPrice": 0.97,
       "game": "cbb-arkst-jmad-2026-12-31",
       "crypto": false,
       "question": "cbb-arkst-jmad-2026-12-31:spreads",
@@ -5349,7 +5349,7 @@
       "cost": 0.8262,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798692492036,
-      "lastPrice": 0.89,
+      "lastPrice": 0.8801,
       "game": "nba-orl-ind-2026-12-31",
       "crypto": false,
       "question": "nba-orl-ind-2026-12-31:totals",
@@ -6150,7 +6150,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798750524425,
+  "updatedAt": 1798750566319,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
