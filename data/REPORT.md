@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:25:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:26:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $149.41 | **-$15.59** | $2.34 | -$2.00 | $20.92 | 19 | 100 / 81 / 26 |
+| $149.41 | **-$15.59** | $2.01 | -$2.00 | $20.92 | 20 | 100 / 81 / 26 |
 
 ## Open bets
 
@@ -26,6 +26,7 @@ _Updated Thu, 31 Dec 2026 02:25:17 GMT · paper money only · Polymarket US pric
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.20 | Multicoloured-Serf |
 | Pelicans vs. Pistons: O/U 217.5 | Under | $0.82 | $0.82 | Flaznorp |
 | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.88 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.33 | Flaznorp |
 | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 | $0.35 | Flaznorp |
 | Spread: Knicks (-6.5) | Jazz | $0.16 | $0.15 | Multicoloured-Serf |
 | Celtics vs. Bulls: O/U 224.5 | Over | $0.10 | $0.10 | Flaznorp |
@@ -34,6 +35,7 @@ _Updated Thu, 31 Dec 2026 02:25:17 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:25 | BUY | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 |  | trader paid 0.889999986 · trader bet $4 vs usual $68 (0.1x) · Polymarket US asc-cbb-arkst-jmad-2026-12-31-neg-12pt5 · 0.36 contracts avg 0.91 · fee $0.00 |
 | 12-31 02:25 | BUY | Colorado State Rams vs. Wisconsin Badgers: O/U 144.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-colst-wisc-2026-12-30-144pt5/book -> rate limited |
 | 12-31 02:24 | BUY | Spread: Celtics (-15.5) | Celtics | $0.00 |  | Polymarket US /markets/asc-nba-bos-chi-2026-12-30-neg-15pt5/book -> rate limited |
 | 12-31 02:23 | BUY | Celtics vs. Bulls: O/U 224.5 | Over | $0.10 |  | trader paid 0.36 · trader bet $1 vs usual $29 (0.0x) · Polymarket US tsc-nba-bos-chi-2026-12-30-224pt5 · 0.27 contracts avg 0.37 · fee $0.00 |
@@ -73,4 +75,3 @@ _Updated Thu, 31 Dec 2026 02:25:17 GMT · paper money only · Polymarket US pric
 | 12-30 21:40 | SETTLED | Will Crystal Palace FC win on 2026-12-30? | No | $29.10 | $7.74 | market resolved: won (Polymarket US) |
 | 12-30 21:39 | SETTLED | Will Newcastle United FC win on 2026-12-30? | Yes | $0.00 | -$23.49 | market resolved: lost (Polymarket US) |
 | 12-30 21:39 | BUY | Penn State vs. Kentucky | Penn State | $15.62 |  | trader paid 0.3207458592 · trader bet $11121 vs usual $372 (29.9x) · Polymarket US aec-cfb-pennst-uk-2026-12-30 · 48.88 contracts avg 0.315 · fee $0.22 |
-| 12-30 21:26 | SETTLED | Will Fulham FC vs. Arsenal FC end in a draw? | No | $18.69 | $2.02 | market resolved: won (Polymarket US) |
