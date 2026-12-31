@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:56:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:57:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $201.59 | **$36.59** | $0.21 | $43.63 | $23.10 | 54 | 133 / 102 / 64 |
+| $201.59 | **$36.59** | $0.21 | $43.63 | $23.10 | 54 | 134 / 103 / 64 |
 
 ## Open bets
 
@@ -69,6 +69,8 @@ _Updated Thu, 31 Dec 2026 21:56:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:57 | SETTLED | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.03 | $0.01 | market resolved: won (Polymarket US) |
+| 12-31 21:57 | SETTLED | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.00 | -$0.25 | market resolved: lost (Polymarket US) |
 | 12-31 21:45 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 |  | trader paid 0.9389999976 · trader bet $11 vs usual $50 (0.2x) · Polymarket US tsc-nhl-stl-veg-2026-12-31-5pt5 · 1.19 contracts avg 0.94 · fee $0.00 |
 | 12-31 21:45 | BUY | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 |  | trader paid 0.8899999901 · trader bet $8 vs usual $50 (0.2x) · Polymarket US tsc-cbb-cornel-gnzg-2026-12-31-189pt5 · 0.89 contracts avg 0.91 · fee $0.00 |
 | 12-31 21:43 | BUY | Bucks vs. Hawks | Bucks | $0.00 |  | Polymarket US /markets/aec-nba-mil-atl-2026-12-31-v2/book -> rate limited |
@@ -107,5 +109,3 @@ _Updated Thu, 31 Dec 2026 21:56:44 GMT · paper money only · Polymarket US pric
 | 12-31 20:37 | SETTLED | Spread: Hornets (-17.5) | Spurs | $25.02 | $0.49 | market resolved: won (Polymarket US) |
 | 12-31 20:37 | SETTLED | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.00 | -$0.80 | market resolved: lost (Polymarket US) |
 | 12-31 20:18 | BUY | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 |  | trader paid 0.039 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-cbb-drexel-wm-2026-12-31 · 1.5 contracts avg 0.04 · fee $0.00 |
-| 12-31 20:16 | BUY | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 |  | trader paid 0.38 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-loutch-coast-2026-12-31 · 0.75 contracts avg 0.37 · fee $0.00 |
-| 12-31 20:14 | BUY | Magic vs. Pacers | Pacers | $0.04 |  | trader paid 0.41 · trader bet $2 vs usual $185 (0.0x) · Polymarket US aec-nba-orl-ind-2026-12-31-v2 · 0.09 contracts avg 0.409 · fee $0.00 |

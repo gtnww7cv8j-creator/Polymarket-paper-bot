@@ -21875,5 +21875,39 @@
     "pnl": null,
     "sourceTx": "0x5ebd69522252e63b4935e1e451d6d0c0d3da5145c395387d977a1cf38ec66a66",
     "reason": "too small: would be $0.27, minimum is $1"
+  },
+  {
+    "id": "redeem:1180380085642093949128247187984504238022020444255589346141515821347690775040",
+    "time": 1798754256959,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Will Al Fayha Saudi Club win on 2026-12-31?",
+    "slug": "spl-ett-fay-2026-12-31-fay",
+    "outcome": "Yes",
+    "asset": "1180380085642093949128247187984504238022020444255589346141515821347690775040",
+    "price": 0,
+    "shares": 1.08,
+    "usd": 0,
+    "pnl": -0.2484,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:633797910618367508553012025886812889730439639204226177751807242591920979968",
+    "time": 1798754257651,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "Montreal Canadiens vs. Tampa Bay Lightning",
+    "slug": "nhl-mon-tb-2026-12-31",
+    "outcome": "Montreal Canadiens",
+    "asset": "633797910618367508553012025886812889730439639204226177751807242591920979968",
+    "price": 1,
+    "shares": 0.03,
+    "usd": 0.03,
+    "pnl": 0.0144,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
