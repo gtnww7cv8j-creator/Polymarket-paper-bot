@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:14:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:15:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.93 | **$44.93** | $37.61 | $61.00 | $23.36 | 52 | 140 / 107 / 69 |
+| $209.89 | **$44.89** | $33.22 | $61.00 | $23.40 | 53 | 140 / 107 / 71 |
 
 ## Open bets
 
@@ -21,6 +21,7 @@ _Updated Thu, 31 Dec 2026 23:14:28 GMT · paper money only · Polymarket US pric
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $2.39 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
+| Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.63 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
@@ -67,6 +68,10 @@ _Updated Thu, 31 Dec 2026 23:14:28 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:15 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-158pt5/book -> rate limited |
+| 12-31 23:15 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
+| 12-31 23:14 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
+| 12-31 23:14 | BUY | Nets vs. Kings: O/U 222.5 | Over | $4.40 |  | trader paid 0.54 · trader bet $11 vs usual $13 (0.9x) · Polymarket US tsc-nba-bkn-sac-2026-12-31-222pt5 · 8.54 contracts avg 0.51 · fee $0.04 |
 | 12-31 23:13 | SETTLED | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $37.51 | $13.32 | market resolved: won (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Florida (-1.5) | Florida | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
@@ -103,7 +108,3 @@ _Updated Thu, 31 Dec 2026 23:14:28 GMT · paper money only · Polymarket US pric
 | 12-31 21:23 | BUY | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 |  | trader paid 0.14 · trader bet $1 vs usual $11 (0.1x) · Polymarket US aec-cbb-jax-txa-2026-12-31 · 5 contracts avg 0.13 · fee $0.01 |
 | 12-31 21:22 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 |  | trader paid 0.3899999632 · trader bet $4 vs usual $10 (0.4x) · Polymarket US aec-nhl-car-det-2026-12-31 · 4.89 contracts avg 0.39 · fee $0.02 |
 | 12-31 21:22 | BUY | Spread: Southern Indiana Screaming Eagles (-8.5) | Southern Indiana Screaming Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-pos-8pt5/book -> rate limited |
-| 12-31 21:22 | BUY | USC vs. Ole Miss | Ole Miss | $0.41 |  | trader paid 0.4300000238 · trader bet $6 vs usual $77 (0.1x) · Polymarket US aec-cfb-usc-miss-2026-12-31 · 0.93 contracts avg 0.44 · fee $0.00 |
-| 12-31 21:21 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 7.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-7pt5/book -> rate limited |
-| 12-31 21:20 | BUY | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 |  | trader paid 0.2 · trader bet $10 vs usual $17 (0.6x) · Polymarket US asc-nhl-car-det-2026-12-31-neg-1pt5 · 13.8 contracts avg 0.2 · fee $0.05 |
-| 12-31 21:20 | BUY | Northeastern Huskies vs. Charleston Cougars | Northeastern Huskies | $0.00 |  | Polymarket US /markets/aec-cbb-neast-char-2026-12-31/bbo -> rate limited |
