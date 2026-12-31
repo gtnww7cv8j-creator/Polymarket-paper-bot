@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.1116,
-  "realizedPnl": 42.4913,
+  "cash": 1.1316,
+  "realizedPnl": 42.6851,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5241,7 +5241,7 @@
       "cost": 7.7081,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798688875971,
-      "lastPrice": 0.5051,
+      "lastPrice": 0.4451,
       "game": "nba-den-min-2026-12-31",
       "crypto": false,
       "question": "nba-den-min-2026-12-31:spreads",
@@ -5295,7 +5295,7 @@
       "cost": 0.2793,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798690094386,
-      "lastPrice": 0.43,
+      "lastPrice": 0.5,
       "game": "cbb-flint-nmxst-2026-12-31",
       "crypto": false,
       "question": "cbb-flint-nmxst-2026-12-31:totals",
@@ -5313,30 +5313,12 @@
       "cost": 0.6688,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798691639137,
-      "lastPrice": 0.75,
+      "lastPrice": 0.76,
       "game": "cbb-uconn-butl-2026-12-31",
       "crypto": false,
       "question": "cbb-uconn-butl-2026-12-31:totals",
       "usSlug": "tsc-cbb-uconn-butl-2026-12-31-155pt5",
       "usLong": false,
-      "fees": 0
-    },
-    "821479599509504694545435130260257238502307054426488258941443091206795952128": {
-      "asset": "821479599509504694545435130260257238502307054426488258941443091206795952128",
-      "conditionId": "0x01d0f0e3d4e6f1f9ff9b806abddd3bfd36000000000000000000000000000000",
-      "title": "Magic vs. Pacers: O/U 202.5",
-      "slug": "nba-orl-ind-2026-12-31-total-202pt5",
-      "outcome": "Over",
-      "shares": 1.02,
-      "cost": 0.8262,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798692492036,
-      "lastPrice": 0.99,
-      "game": "nba-orl-ind-2026-12-31",
-      "crypto": false,
-      "question": "nba-orl-ind-2026-12-31:totals",
-      "usSlug": "tsc-nba-orl-ind-2026-12-31-202pt5",
-      "usLong": true,
       "fees": 0
     },
     "805756316106690322317182083549606197894669152109760078801262153923175645185": {
@@ -5367,7 +5349,7 @@
       "cost": 19.086,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693947582,
-      "lastPrice": 0.88,
+      "lastPrice": 0.8777,
       "game": "epl-lee-eve-2027-01-01-more-markets",
       "crypto": false,
       "question": "epl-lee-eve-2027-01-01-more-markets:spreads",
@@ -5385,7 +5367,7 @@
       "cost": 1.315,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798696001247,
-      "lastPrice": 0.7343,
+      "lastPrice": 0.7243,
       "game": "spl-nsr-hil-2027-01-01",
       "crypto": false,
       "question": "spl-nsr-hil-2027-01-01:moneyline",
@@ -6186,7 +6168,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798756420509,
+  "updatedAt": 1798756475090,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
