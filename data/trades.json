@@ -21000,5 +21000,22 @@
     "pnl": null,
     "sourceTx": "0xd2a5dddfb513cff655f8e3df054deb2e4386c4ece06b7d7e3991d5f2bc0f4a0a",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:683226269384111295758903254397022209908501977072166685796614832500907180033",
+    "time": 1798747813243,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Stony Brook Seawolves (-6.5)",
+    "slug": "cbb-monm-stbr-2026-12-31-spread-home-6pt5",
+    "outcome": "Monmouth Hawks",
+    "asset": "683226269384111295758903254397022209908501977072166685796614832500907180033",
+    "price": 1,
+    "shares": 0.91,
+    "usd": 0.91,
+    "pnl": 0.5005,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

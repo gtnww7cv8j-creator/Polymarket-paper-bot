@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:10:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:11:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $229.86 | **$64.86** | $1.94 | $88.73 | $22.78 | 43 | 127 / 99 / 52 |
+| $229.86 | **$64.86** | $1.94 | $88.73 | $22.78 | 43 | 128 / 99 / 52 |
 
 ## Open bets
 
@@ -58,6 +58,7 @@ _Updated Thu, 31 Dec 2026 20:10:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:10 | SETTLED | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.91 | $0.50 | market resolved: won (Polymarket US) |
 | 12-31 20:09 | BUY | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 |  | trader paid 0.89 · trader bet $211 vs usual $32 (6.6x) · Polymarket US aec-cbb-lamon-old-2026-12-31 · 25.77 contracts avg 0.89 · fee $0.05 |
 | 12-31 20:08 | SETTLED | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $24.92 | $4.41 | market resolved: won (Polymarket US) |
 | 12-31 20:06 | BUY | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 |  | trader paid 0.4900001785 · trader bet $1 vs usual $18 (0.1x) · Polymarket US tsc-cbb-loutch-coast-2026-12-31-135pt5 · 0.52 contracts avg 0.5 · fee $0.00 |
@@ -97,4 +98,3 @@ _Updated Thu, 31 Dec 2026 20:10:03 GMT · paper money only · Polymarket US pric
 | 12-31 06:45 | BUY | Spread: Clippers (-10.5) | Cavaliers | $1.36 |  | trader paid 0.95 · trader bet $5 vs usual $18 (0.3x) · Polymarket US asc-nba-lac-cle-2026-12-31-neg-10pt5 · 1.42 contracts avg 0.96 · fee $0.00 |
 | 12-31 06:43 | BUY | Spread: Pacers (-26.5) | Magic | $24.55 |  | trader paid 0.9589999997 · trader bet $136 vs usual $7 (18.2x) · Polymarket US asc-nba-orl-ind-2026-12-31-pos-26pt5 · 25.55 contracts avg 0.96 · fee $0.02 |
 | 12-31 06:41 | BUY | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 |  | trader paid 0.4599999879 · trader bet $2 vs usual $15 (0.2x) · Polymarket US tsc-cbb-troy-applst-2026-12-31-134pt5 · 1.68 contracts avg 0.47 · fee $0.01 |
-| 12-31 06:31 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $4.96 | $3.65 | market resolved: won (Polymarket US) |
