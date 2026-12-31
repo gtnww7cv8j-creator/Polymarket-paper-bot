@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:55:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:56:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.26 | **$45.26** | $1.03 | $47.90 | $23.74 | 56 | 145 / 113 / 79 |
+| $210.21 | **$45.21** | $1.03 | $47.90 | $23.74 | 56 | 145 / 113 / 79 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Thu, 31 Dec 2026 23:55:47 GMT · paper money only · Polymarket US pric
 | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
