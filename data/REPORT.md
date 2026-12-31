@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:39:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:40:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $222.08 | **$57.08** | $24.11 | $64.41 | $22.82 | 46 | 129 / 101 / 56 |
+| $221.94 | **$56.94** | $1.91 | $64.41 | $22.96 | 47 | 129 / 101 / 57 |
 
 ## Open bets
 
@@ -15,6 +15,7 @@ _Updated Thu, 31 Dec 2026 20:39:01 GMT · paper money only · Polymarket US pric
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.20 | Flaznorp |
 | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 | $22.94 | Flaznorp |
+| Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.06 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $9.88 | Flaznorp |
@@ -61,6 +62,9 @@ _Updated Thu, 31 Dec 2026 20:39:01 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:39 | BUY | Clippers vs. Cavaliers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-lac-cle-2026-12-31-v2/bbo -> rate limited |
+| 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 |  | trader paid 0.7072293284 · trader bet $265 vs usual $36 (7.3x) · Polymarket US aec-cbb-loulaf-gas-2026-12-31 · 31.52 contracts avg 0.7 · fee $0.14 |
+| 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $0.00 |  | Polymarket US /markets/aec-cbb-loulaf-gas-2026-12-31/book -> rate limited |
 | 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 |  | trader paid 0.7799999862 · trader bet $7 vs usual $36 (0.2x) · Polymarket US aec-cbb-arkst-jmad-2026-12-31 · 1.21 contracts avg 0.78 · fee $0.00 |
 | 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | Arkansas State Red Wolves | $0.00 |  | Polymarket US /markets/aec-cbb-arkst-jmad-2026-12-31/book -> rate limited |
 | 12-31 20:37 | SETTLED | Spurs vs. Hornets: O/U 209.5 | Over | $0.00 | -$24.52 | market resolved: lost (Polymarket US) |
@@ -98,6 +102,3 @@ _Updated Thu, 31 Dec 2026 20:39:01 GMT · paper money only · Polymarket US pric
 | 12-31 16:07 | BUY | Will Al Hazem SC win on 2026-12-31? | No | $1.01 |  | trader paid 0.4800000291 · trader bet $3 vs usual $16 (0.2x) · Polymarket US atc-spl-kho-haz-2026-12-31-haz · 2.04 contracts avg 0.49 · fee $0.01 |
 | 12-31 16:05 | SETTLED | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.90 | $0.22 | market resolved: won (Polymarket US) |
 | 12-31 15:00 | BUY | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 |  | trader paid 0.47 · trader bet $4 vs usual $286 (0.0x) · Polymarket US tsc-nba-den-min-2026-12-31-229pt5 · 0.14 contracts avg 0.48 · fee $0.00 |
-| 12-31 13:48 | BUY | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 |  | trader paid 0.5100001617 · trader bet $1 vs usual $341 (0.0x) · Polymarket US aec-nhl-mon-tb-2026-12-31 · 0.03 contracts avg 0.52 · fee $0.00 |
-| 12-31 13:19 | SETTLED | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $0.00 | -$14.18 | market resolved: lost (Polymarket US) |
-| 12-31 13:00 | BUY | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 |  | trader paid 0.2300000205 · trader bet $1 vs usual $18 (0.0x) · Polymarket US atc-spl-ett-fay-2026-12-31-fay · 1.08 contracts avg 0.23 · fee $0.00 |
