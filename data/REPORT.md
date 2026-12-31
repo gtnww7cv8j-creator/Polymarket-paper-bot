@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:41:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:42:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $221.71 | **$56.71** | $1.70 | $64.41 | $22.96 | 48 | 129 / 101 / 58 |
+| $221.70 | **$56.70** | $0.87 | $64.41 | $22.97 | 49 | 129 / 101 / 59 |
 
 ## Open bets
 
@@ -33,6 +33,7 @@ _Updated Thu, 31 Dec 2026 20:41:06 GMT · paper money only · Polymarket US pric
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.68 | Flaznorp |
 | Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 | $0.94 | Flaznorp |
+| Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.78 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
@@ -63,6 +64,10 @@ _Updated Thu, 31 Dec 2026 20:41:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 |  | trader paid 0.3699999991 · trader bet $9 vs usual $53 (0.2x) · Polymarket US tsc-nhl-car-det-2026-12-31-8pt5 · 2.21 contracts avg 0.37 · fee $0.01 |
+| 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $0.00 |  | Polymarket US /markets/aec-nhl-car-det-2026-12-31/book -> rate limited |
+| 12-31 20:41 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/book -> rate limited |
+| 12-31 20:41 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/book -> rate limited |
 | 12-31 20:40 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/bbo -> rate limited |
 | 12-31 20:40 | BUY | USC vs. Ole Miss: O/U 69.5 | Under | $0.21 |  | trader paid 0.45 · trader bet $2 vs usual $53 (0.0x) · Polymarket US tsc-cfb-usc-miss-2026-12-31-total-69pt5 · 0.45 contracts avg 0.46 · fee $0.00 |
 | 12-31 20:39 | BUY | Clippers vs. Cavaliers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-lac-cle-2026-12-31-v2/bbo -> rate limited |
@@ -99,7 +104,3 @@ _Updated Thu, 31 Dec 2026 20:41:06 GMT · paper money only · Polymarket US pric
 | 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
 | 12-31 17:14 | BUY | Will Brentford FC win on 2027-01-02? | Yes | $6.50 |  | trader paid 0.6 · trader bet $26 vs usual $20 (1.3x) · Polymarket US atc-epl-bre-cry-2027-01-02-bre · 10.57 contracts avg 0.61 · fee $0.05 |
 | 12-31 16:58 | BUY | Spread: Florida (-1.5) | Florida | $0.34 |  | trader paid 0.47 · trader bet $7 vs usual $103 (0.1x) · Polymarket US asc-cfb-fl-nebr-2026-12-31-neg-1pt5 · 0.71 contracts avg 0.475 · fee $0.00 |
-| 12-31 16:17 | BUY | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 |  | trader paid 0.66 · trader bet $3 vs usual $8 (0.4x) · Polymarket US tsc-cbb-ausp-queen-2026-12-31-157pt5 · 3.01 contracts avg 0.67 · fee $0.01 |
-| 12-31 16:17 | BUY | Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ausp-queen-2026-12-31-175pt5/book -> rate limited |
-| 12-31 16:07 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 149.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ncol-mont-2026-12-31-149pt5/book -> rate limited |
-| 12-31 16:07 | BUY | Will Al Hazem SC win on 2026-12-31? | No | $1.01 |  | trader paid 0.4800000291 · trader bet $3 vs usual $16 (0.2x) · Polymarket US atc-spl-kho-haz-2026-12-31-haz · 2.04 contracts avg 0.49 · fee $0.01 |
