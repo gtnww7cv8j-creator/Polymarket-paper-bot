@@ -1,29 +1,30 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:49:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:50:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $245.60 | **$80.60** | $140.87 | $97.54 | $21.93 | 21 | 124 / 98 / 47 |
+| $245.33 | **$80.33** | $116.34 | $97.54 | $21.94 | 22 | 124 / 98 / 47 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Pacers (-26.5) | Magic | $24.55 | $24.53 | Flaznorp |
+| Spread: Pacers (-26.5) | Magic | $24.55 | $24.24 | Flaznorp |
+| Spread: Hornets (-17.5) | Spurs | $24.53 | $24.52 | Flaznorp |
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.19 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.18 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.77 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.69 | Flaznorp |
-| Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.36 | Flaznorp |
+| Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.35 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.04 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
-| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.79 | Flaznorp |
+| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.77 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.74 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.42 | Flaznorp |
@@ -36,6 +37,7 @@ _Updated Thu, 31 Dec 2026 06:49:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 06:50 | BUY | Spread: Hornets (-17.5) | Spurs | $24.53 |  | trader paid 0.9779999999 · trader bet $218 vs usual $31 (7.0x) · Polymarket US asc-nba-sa-cha-2026-12-31-pos-17pt5 · 25.02 contracts avg 0.98 · fee $0.01 |
 | 12-31 06:45 | BUY | Spread: Clippers (-10.5) | Cavaliers | $1.36 |  | trader paid 0.95 · trader bet $5 vs usual $18 (0.3x) · Polymarket US asc-nba-lac-cle-2026-12-31-neg-10pt5 · 1.42 contracts avg 0.96 · fee $0.00 |
 | 12-31 06:43 | BUY | Spread: Pacers (-26.5) | Magic | $24.55 |  | trader paid 0.9589999997 · trader bet $136 vs usual $7 (18.2x) · Polymarket US asc-nba-orl-ind-2026-12-31-pos-26pt5 · 25.55 contracts avg 0.96 · fee $0.02 |
 | 12-31 06:41 | BUY | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 |  | trader paid 0.4599999879 · trader bet $2 vs usual $15 (0.2x) · Polymarket US tsc-cbb-troy-applst-2026-12-31-134pt5 · 1.68 contracts avg 0.47 · fee $0.01 |
@@ -75,4 +77,3 @@ _Updated Thu, 31 Dec 2026 06:49:36 GMT · paper money only · Polymarket US pric
 | 12-31 04:15 | SETTLED | Miami (FL) vs. Utah: O/U 59.5 | Under | $30.74 | $16.13 | market resolved: won (Polymarket US) |
 | 12-31 04:11 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.55 | $0.04 | market resolved: won (Polymarket US) |
 | 12-31 04:09 | SETTLED | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.00 | -$0.21 | market resolved: lost (Polymarket US) |
-| 12-31 04:08 | BUY | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 |  | trader paid 0.48 · trader bet $2 vs usual $33 (0.1x) · Polymarket US tsc-cbb-flint-nmxst-2026-12-31-155pt5 · 0.57 contracts avg 0.49 · fee $0.00 |
