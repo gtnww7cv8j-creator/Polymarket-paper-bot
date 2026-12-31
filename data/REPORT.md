@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:48:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:50:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.10 | **$40.10** | $31.56 | $45.02 | $21.66 | 30 | 109 / 87 / 40 |
+| $205.10 | **$40.10** | $31.56 | $45.02 | $21.66 | 30 | 109 / 87 / 41 |
 
 ## Open bets
 
@@ -45,6 +45,7 @@ _Updated Thu, 31 Dec 2026 03:48:58 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:49 | BUY | Bucks vs. Hawks: O/U 239.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mil-atl-2026-12-31-239pt5/book -> rate limited |
 | 12-31 03:48 | BUY | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-lamon-old-2026-12-31-156pt5/book -> rate limited |
 | 12-31 03:48 | BUY | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 |  | trader paid 0.8 · trader bet $132 vs usual $23 (5.8x) · Polymarket US tsc-cbb-soumis-gast-2026-12-31-136pt5 · 24.92 contracts avg 0.82 · fee $0.08 |
 | 12-31 03:47 | BUY | Spread: Nuggets (-1.5) | Timberwolves | $7.71 |  | trader paid 0.4600000026 · trader bet $77 vs usual $50 (1.5x) · Polymarket US asc-nba-den-min-2026-12-31-neg-1pt5 · 16.23 contracts avg 0.47 · fee $0.08 |
@@ -84,4 +85,3 @@ _Updated Thu, 31 Dec 2026 03:48:58 GMT · paper money only · Polymarket US pric
 | 12-31 02:57 | BUY | Spread: Raptors (-6.5) | Raptors | $1.80 |  | trader paid 0.9299999967 · trader bet $14 vs usual $39 (0.4x) · Polymarket US asc-nba-was-tor-2026-12-30-pos-6pt5 · 1.94 contracts avg 0.93 · fee $0.00 |
 | 12-31 02:57 | SETTLED | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $2.94 | $1.39 | market resolved: won (Polymarket US) |
 | 12-31 02:57 | SETTLED | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.89 | $0.23 | market resolved: won (Polymarket US) |
-| 12-31 02:53 | BUY | Spread: Wisconsin Badgers (-11.5) | Wisconsin Badgers | $0.74 |  | trader paid 0.1899999912 · trader bet $1 vs usual $9 (0.1x) · Polymarket US asc-cbb-colst-wisc-2026-12-30-pos-11pt5 · 3.84 contracts avg 0.19 · fee $0.01 |
