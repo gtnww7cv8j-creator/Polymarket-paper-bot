@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:13:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:14:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $245.92 | **$80.92** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 46 |
+| $246.01 | **$81.01** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.10 | Flaznorp |
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.19 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
@@ -34,6 +34,7 @@ _Updated Thu, 31 Dec 2026 06:13:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 06:14 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-csu-utahv-2026-12-31-136pt5/book -> rate limited |
 | 12-31 05:59 | SETTLED | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $0.00 | -$1.21 | market resolved: lost (Polymarket US) |
 | 12-31 05:59 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $0.00 | -$13.23 | market resolved: lost (Polymarket US) |
 | 12-31 05:57 | SETTLED | Rockets vs. Warriors | Warriors | $38.27 | $23.92 | market resolved: won (Polymarket US) |
@@ -73,4 +74,3 @@ _Updated Thu, 31 Dec 2026 06:13:37 GMT · paper money only · Polymarket US pric
 | 12-31 04:02 | BUY | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-flint-nmxst-2026-12-31-176pt5/book -> rate limited |
 | 12-31 04:00 | BUY | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 |  | trader paid 0.4399999759 · trader bet $2 vs usual $28 (0.1x) · Polymarket US asc-cbb-monm-stbr-2026-12-31-pos-6pt5 · 0.91 contracts avg 0.45 · fee $0.00 |
 | 12-31 04:00 | BUY | Heat vs. Thunder: O/U 236.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mia-okc-2026-12-31-236pt5/book -> rate limited |
-| 12-31 03:57 | BUY | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 |  | trader paid 0.4899999911 · trader bet $10 vs usual $29 (0.3x) · Polymarket US asc-cbb-cornel-gnzg-2026-12-31-pos-32pt5 · 3.28 contracts avg 0.5 · fee $0.02 |
