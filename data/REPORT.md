@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:46:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:47:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.26 | **$40.26** | $59.78 | $45.02 | $21.50 | 28 | 109 / 87 / 38 |
+| $205.26 | **$40.26** | $59.78 | $45.02 | $21.50 | 28 | 109 / 87 / 39 |
 
 ## Open bets
 
@@ -43,6 +43,7 @@ _Updated Thu, 31 Dec 2026 03:46:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:47 | BUY | Bucks vs. Hawks: O/U 241.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mil-atl-2026-12-31-241pt5/book -> rate limited |
 | 12-31 03:46 | BUY | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 |  | trader paid 0.21 · trader bet $12 vs usual $50 (0.2x) · Polymarket US asc-nhl-tor-la-2026-12-30-neg-3pt5 · 5.95 contracts avg 0.2 · fee $0.02 |
 | 12-31 03:46 | BUY | Knicks vs. Jazz | Knicks | $5.00 |  | trader paid 0.66 · trader bet $236 vs usual $236 (1.0x) · Polymarket US aec-nba-ny-uta-2026-12-30-v2 · 7.7 contracts avg 0.644 · fee $0.04 |
 | 12-31 03:45 | SETTLED | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $65.38 | $50.56 | market resolved: won (Polymarket US) |
@@ -82,4 +83,3 @@ _Updated Thu, 31 Dec 2026 03:46:53 GMT · paper money only · Polymarket US pric
 | 12-31 02:52 | BUY | Colorado State Rams vs. Wisconsin Badgers | Colorado State Rams | $2.39 |  | trader paid 0.05 · trader bet $9 vs usual $19 (0.5x) · Polymarket US aec-cbb-colst-wisc-2026-12-30 · 46.8 contracts avg 0.05 · fee $0.05 |
 | 12-31 02:50 | BUY | Spread: Raptors (-11.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-was-tor-2026-12-30-pos-11pt5/book -> rate limited |
 | 12-31 02:50 | BUY | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 |  | trader paid 0.22 · trader bet $48 vs usual $15 (3.1x) · Polymarket US aec-cbb-sfl-tulsa-2026-12-30 · 65.38 contracts avg 0.223 over 2 price levels · fee $0.24 |
-| 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
