@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 14:59:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 15:00:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.87 | **$74.87** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
+| $239.97 | **$74.97** | $0.05 | $83.36 | $22.64 | 34 | 124 / 99 / 48 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Thu, 31 Dec 2026 14:59:26 GMT · paper money only · Polymarket US pric
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $18.44 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.01 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.88 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.98 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.71 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.58 | Flaznorp |
@@ -41,6 +41,7 @@ _Updated Thu, 31 Dec 2026 14:59:26 GMT · paper money only · Polymarket US pric
 | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
+| Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.07 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
 | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 | $0.02 | taylorsversion |
 
@@ -48,6 +49,7 @@ _Updated Thu, 31 Dec 2026 14:59:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 15:00 | BUY | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 |  | trader paid 0.47 · trader bet $4 vs usual $286 (0.0x) · Polymarket US tsc-nba-den-min-2026-12-31-229pt5 · 0.14 contracts avg 0.48 · fee $0.00 |
 | 12-31 13:48 | BUY | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 |  | trader paid 0.5100001617 · trader bet $1 vs usual $341 (0.0x) · Polymarket US aec-nhl-mon-tb-2026-12-31 · 0.03 contracts avg 0.52 · fee $0.00 |
 | 12-31 13:19 | SETTLED | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $0.00 | -$14.18 | market resolved: lost (Polymarket US) |
 | 12-31 13:00 | BUY | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 |  | trader paid 0.2300000205 · trader bet $1 vs usual $18 (0.0x) · Polymarket US atc-spl-ett-fay-2026-12-31-fay · 1.08 contracts avg 0.23 · fee $0.00 |
@@ -87,4 +89,3 @@ _Updated Thu, 31 Dec 2026 14:59:26 GMT · paper money only · Polymarket US pric
 | 12-31 05:09 | SETTLED | Knicks vs. Jazz: O/U 226.5 | Under | $24.03 | $10.69 | market resolved: won (Polymarket US) |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 |  | trader paid 0.61 · trader bet $3 vs usual $15 (0.2x) · Polymarket US tsc-cbb-arkst-jmad-2026-12-31-157pt5 · 1.7 contracts avg 0.62 · fee $0.01 |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-arkst-jmad-2026-12-31-165pt5/book -> rate limited |
-| 12-31 05:00 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-tenst-usi-2026-12-31-137pt5/book -> rate limited |
