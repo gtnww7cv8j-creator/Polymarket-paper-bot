@@ -5241,7 +5241,7 @@
       "cost": 0.3276,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798683918935,
-      "lastPrice": 0.89,
+      "lastPrice": 0.88,
       "game": "cbb-arkst-jmad-2026-12-31",
       "crypto": false,
       "question": "cbb-arkst-jmad-2026-12-31:spreads",
@@ -5331,7 +5331,7 @@
       "cost": 0.4384,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798689394018,
-      "lastPrice": 0.3216,
+      "lastPrice": 0.3116,
       "game": "spl-ith-taa-2026-12-31",
       "crypto": false,
       "question": "spl-ith-taa-2026-12-31:moneyline",
@@ -5826,7 +5826,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798730681408,
+  "updatedAt": 1798730749432,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
