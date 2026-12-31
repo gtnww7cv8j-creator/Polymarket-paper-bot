@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:03:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:04:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.66 | **-$12.34** | $0.03 | -$3.73 | $20.92 | 18 | 99 / 81 / 23 |
+| $152.25 | **-$12.75** | $0.03 | -$3.73 | $20.92 | 18 | 99 / 81 / 23 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $24.49 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $18.06 | BreakTheBank |
+| Pelicans vs. Pistons | Pistons | $14.61 | $18.15 | BreakTheBank |
 | Wizards vs. Raptors | Raptors | $14.36 | $16.36 | ndb1 |
 | Rockets vs. Warriors | Warriors | $14.35 | $13.67 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $11.99 | sinasinner |
@@ -19,7 +19,7 @@ _Updated Thu, 31 Dec 2026 02:03:36 GMT · paper money only · Polymarket US pric
 | 76ers vs. Suns | Suns | $14.05 | $13.43 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.98 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Pistons (-10.5) | Pelicans | $13.17 | $6.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pistons (-10.5) | Pelicans | $13.17 | $5.53 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $2.65 | Flaznorp |
