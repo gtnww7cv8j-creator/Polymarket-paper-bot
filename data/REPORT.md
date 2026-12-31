@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 08:55:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 08:56:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $241.85 | **$76.85** | $3.25 | $97.54 | $22.61 | 29 | 124 / 98 / 48 |
+| $241.94 | **$76.94** | $0.52 | $97.54 | $22.64 | 30 | 124 / 98 / 48 |
 
 ## Open bets
 
@@ -17,21 +17,22 @@ _Updated Thu, 31 Dec 2026 08:55:57 GMT · paper money only · Polymarket US pric
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $24.17 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.01 | Flaznorp |
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $18.94 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.01 | Flaznorp |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.28 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.39 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
-| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.76 | Flaznorp |
+| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.81 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.71 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.35 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.04 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.82 | Flaznorp |
-| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.77 | Flaznorp |
+| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.76 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.74 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.39 | Flaznorp |
@@ -44,6 +45,7 @@ _Updated Thu, 31 Dec 2026 08:55:57 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 08:56 | BUY | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 |  | trader paid 0.5300000211 · trader bet $9 vs usual $17 (0.5x) · Polymarket US atc-spl-neo-ahl-2027-01-01-ahl · 5.01 contracts avg 0.54 · fee $0.03 |
 | 12-31 08:21 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-152pt5/book -> rate limited |
 | 12-31 08:09 | BUY | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 |  | trader paid 0.89 · trader bet $178 vs usual $7 (26.1x) · Polymarket US tsc-cbb-ntx-wichst-2026-12-31-127pt5 · 26.51 contracts avg 0.9117 over 2 price levels · fee $0.04 |
 | 12-31 08:09 | BUY | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 |  | trader paid 0.82 · trader bet $131 vs usual $7 (19.2x) · Polymarket US tsc-cbb-monm-stbr-2026-12-31-122pt5 · 28.73 contracts avg 0.84 · fee $0.08 |
@@ -83,4 +85,3 @@ _Updated Thu, 31 Dec 2026 08:55:57 GMT · paper money only · Polymarket US pric
 | 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
 | 12-31 04:45 | SETTLED | Spread: Suns (-3.5) | Suns | $1.20 | $0.66 | market resolved: won (Polymarket US) |
 | 12-31 04:44 | SETTLED | 76ers vs. Suns: O/U 221.5 | Under | $0.00 | -$1.23 | market resolved: lost (Polymarket US) |
-| 12-31 04:43 | SETTLED | 76ers vs. Suns | Suns | $22.92 | $8.87 | market resolved: won (Polymarket US) |
