@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 00:23:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 00:24:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.50 | **-$21.50** | $48.39 | -$3.73 | $20.43 | 9 | 99 / 81 / 21 |
+| $143.31 | **-$21.69** | $34.04 | -$3.73 | $20.62 | 10 | 99 / 81 / 21 |
 
 ## Open bets
 
@@ -12,6 +12,7 @@ _Updated Thu, 31 Dec 2026 00:23:32 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $13.98 | BreakTheBank |
 | Pelicans vs. Pistons | Pistons | $14.61 | $16.39 | BreakTheBank |
+| Rockets vs. Warriors | Warriors | $14.35 | $14.16 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.57 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -24,6 +25,7 @@ _Updated Thu, 31 Dec 2026 00:23:32 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 00:23 | BUY | Rockets vs. Warriors | Warriors | $14.35 |  | trader paid 0.37 · trader bet $9541 vs usual $1771 (5.4x) · Polymarket US aec-nba-hou-gs-2026-12-30-v2 · 38.27 contracts avg 0.37 · fee $0.19 |
 | 12-31 00:07 | BUY | Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 |  | trader paid 0.46 · trader bet $85185 vs usual $6 (14944.8x) · Polymarket US tsc-cfb-mia-utah-2026-12-30-total-59pt5 · 30.74 contracts avg 0.47 · fee $0.16 |
 | 12-30 23:57 | SETTLED | Penn State vs. Kentucky | Penn State | $48.88 | $33.26 | market resolved: won (Polymarket US) |
 | 12-30 23:56 | SETTLED | Spread: Kentucky (-3.5) | Kentucky | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
@@ -63,4 +65,3 @@ _Updated Thu, 31 Dec 2026 00:23:32 GMT · paper money only · Polymarket US pric
 | 12-30 06:17 | SETTLED | Rockets vs. Lakers: O/U 223.5 | Over | $35.37 | $16.44 | market resolved: won (Polymarket US) |
 | 12-30 05:40 | SETTLED | Nets vs. Trail Blazers | Trail Blazers | $25.68 | $5.83 | market resolved: won (Polymarket US) |
 | 12-30 05:39 | SETTLED | Houston vs. Oregon: O/U 59.5 | Under | $4.91 | $2.47 | market resolved: won (Polymarket US) |
-| 12-30 05:36 | SETTLED | Philadelphia Flyers vs. Seattle Kraken | Seattle Kraken | $3.67 | $1.96 | market resolved: won (Polymarket US) |
