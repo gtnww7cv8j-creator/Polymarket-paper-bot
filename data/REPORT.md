@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 17:26:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 17:27:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $238.24 | **$73.24** | $1.08 | $83.58 | $22.71 | 37 | 125 / 99 / 50 |
+| $238.24 | **$73.24** | $0.26 | $83.58 | $22.72 | 38 | 125 / 99 / 50 |
 
 ## Open bets
 
@@ -33,10 +33,11 @@ _Updated Thu, 31 Dec 2026 17:26:47 GMT · paper money only · Polymarket US pric
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.08 | Flaznorp |
 | Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.84 | Flaznorp |
-| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
+| Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.77 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.67 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
-| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.44 | Flaznorp |
+| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.45 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
@@ -52,6 +53,7 @@ _Updated Thu, 31 Dec 2026 17:26:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
 | 12-31 17:14 | BUY | Will Brentford FC win on 2027-01-02? | Yes | $6.50 |  | trader paid 0.6 · trader bet $26 vs usual $20 (1.3x) · Polymarket US atc-epl-bre-cry-2027-01-02-bre · 10.57 contracts avg 0.61 · fee $0.05 |
 | 12-31 16:58 | BUY | Spread: Florida (-1.5) | Florida | $0.34 |  | trader paid 0.47 · trader bet $7 vs usual $103 (0.1x) · Polymarket US asc-cfb-fl-nebr-2026-12-31-neg-1pt5 · 0.71 contracts avg 0.475 · fee $0.00 |
 | 12-31 16:17 | BUY | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 |  | trader paid 0.66 · trader bet $3 vs usual $8 (0.4x) · Polymarket US tsc-cbb-ausp-queen-2026-12-31-157pt5 · 3.01 contracts avg 0.67 · fee $0.01 |
@@ -91,4 +93,3 @@ _Updated Thu, 31 Dec 2026 17:26:47 GMT · paper money only · Polymarket US pric
 | 12-31 05:16 | SETTLED | Knicks vs. Jazz | Knicks | $7.70 | $2.70 | market resolved: won (Polymarket US) |
 | 12-31 05:16 | SETTLED | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
 | 12-31 05:15 | SETTLED | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.97 | $0.27 | market resolved: won (Polymarket US) |
-| 12-31 05:15 | SETTLED | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 | -$0.62 | market resolved: lost (Polymarket US) |
