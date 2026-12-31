@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:10:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:11:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $255.77 | **$90.77** | $115.34 | $91.52 | $21.84 | 29 | 116 / 92 / 46 |
+| $255.57 | **$90.57** | $115.64 | $91.66 | $21.84 | 28 | 117 / 92 / 46 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
-| Rockets vs. Warriors | Warriors | $14.35 | $29.02 | skk1ch |
+| Rockets vs. Warriors | Warriors | $14.35 | $28.82 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $9.71 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $10.40 | Flaznorp |
@@ -37,13 +37,13 @@ _Updated Thu, 31 Dec 2026 05:10:56 GMT · paper money only · Polymarket US pric
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.28 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 | $0.35 | Flaznorp |
-| Spread: Knicks (-6.5) | Jazz | $0.16 | $0.30 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:11 | SETTLED | Spread: Knicks (-6.5) | Jazz | $0.30 | $0.14 | market resolved: won (Polymarket US) |
 | 12-31 05:09 | SETTLED | Knicks vs. Jazz: O/U 226.5 | Under | $24.03 | $10.69 | market resolved: won (Polymarket US) |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 |  | trader paid 0.61 · trader bet $3 vs usual $15 (0.2x) · Polymarket US tsc-cbb-arkst-jmad-2026-12-31-157pt5 · 1.7 contracts avg 0.62 · fee $0.01 |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-arkst-jmad-2026-12-31-165pt5/book -> rate limited |
@@ -83,4 +83,3 @@ _Updated Thu, 31 Dec 2026 05:10:56 GMT · paper money only · Polymarket US pric
 | 12-31 03:39 | BUY | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.37 |  | trader paid 0.6899999818 · trader bet $11 vs usual $39 (0.3x) · Polymarket US asc-cbb-mhst-tmrt-2026-12-30-pos-17pt5 · 1.92 contracts avg 0.71 · fee $0.01 |
 | 12-31 03:39 | BUY | Spread: Lakers (-14.5) | Lakers | $0.74 |  | trader paid 0.4000000139 · trader bet $6 vs usual $39 (0.1x) · Polymarket US asc-nba-lal-no-2026-12-31-neg-14pt5 · 1.78 contracts avg 0.41 · fee $0.01 |
 | 12-31 03:35 | SETTLED | Wizards vs. Raptors: O/U 218.5 | Over | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
-| 12-31 03:35 | SETTLED | Spread: Celtics (-10.5) | Celtics | $2.56 | $1.60 | market resolved: won (Polymarket US) |
