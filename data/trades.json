@@ -12580,24 +12580,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x2de952dd142d52296cd6861066952e637b6e55e258d95c4eb23be9837ba30af1:21655272876931298910308664750464179881549733960354611818618680234554054987771:BUY",
-    "time": 1798674037362,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will USD be between 2.0M and 2.5M Iranian rials on December 31?",
-    "slug": "will-usd-be-between-2pt0m-and-2pt5m-iranian-rials-on-december-31",
-    "outcome": "No",
-    "asset": "21655272876931298910308664750464179881549733960354611818618680234554054987771",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2de952dd142d52296cd6861066952e637b6e55e258d95c4eb23be9837ba30af1",
-    "reason": "price 0.999 outside 0.02-0.98"
-  },
-  {
     "id": "0x7c3b487020b3810d041773232be723a2747a342e0e30312dc21b9f81869c7f6f:43065119752092015217487765231672101634549696439027840695890322965867235522990:BUY",
     "time": 1798674037802,
     "status": "SKIPPED",
@@ -18088,5 +18070,23 @@
     "pnl": null,
     "sourceTx": "0xe604c81172b6460e4f70691e974d7e4af51266c58b1b11aeaadd4e60019d693a",
     "reason": "settles 2027-01-27, more than 2 days out"
+  },
+  {
+    "id": "0xf3adf76a1f5674cec539758849b4f3590319096c617caf5e8975cf29cc42467f:820049247789816820471682673604382365956180030332448510330445975825852399617:BUY",
+    "time": 1798676996319,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Miami (FL) vs. Utah",
+    "slug": "cfb-mia-utah-2026-12-30",
+    "outcome": "Utah",
+    "asset": "820049247789816820471682673604382365956180030332448510330445975825852399617",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf3adf76a1f5674cec539758849b4f3590319096c617caf5e8975cf29cc42467f",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
