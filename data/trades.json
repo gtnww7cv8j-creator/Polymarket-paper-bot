@@ -13259,24 +13259,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x2903f3179a4650f563c7348c97c0f680342341a176b73f7bebc0a6e1a93f9cdc:107954983479664494197139997515012063483604326983477711581093441389004525148806:BUY",
-    "time": 1798685440282,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Putin and Zelenskyy meet next in Vatican City?",
-    "slug": "will-putin-and-zelenskyy-meet-next-in-vatican-city",
-    "outcome": "No",
-    "asset": "107954983479664494197139997515012063483604326983477711581093441389004525148806",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x2903f3179a4650f563c7348c97c0f680342341a176b73f7bebc0a6e1a93f9cdc",
-    "reason": "settles 2028-01-01, more than 2 days out"
-  },
-  {
     "id": "0x76e9e6b74cf6ba65e5cceb9b5fe01874357ed3120b8849469413dc39e121ea86:51947975533630034098998023752560046440075462592852679608239044507931255471180:BUY",
     "time": 1798685440290,
     "status": "SKIPPED",
@@ -18840,5 +18822,40 @@
     "pnl": null,
     "sourceTx": "0x0c5f270e83da227dbc3df7a8330f5ebf988d294f76cd867386b33786cc42d715",
     "reason": "too small: would be $0.48, minimum is $1"
+  },
+  {
+    "id": "0x585cfce08f023475a2e12ea76e93b2980681ab791fd58f4f43ff42fecff1352f:589584736092761742904045839208393544793777736510191649158525360373837594625:BUY",
+    "time": 1798685902064,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "slug": "will-bitcoin-dip-to-48k-december-28-january-3-2027-from-december-30",
+    "outcome": "No",
+    "asset": "589584736092761742904045839208393544793777736510191649158525360373837594625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x585cfce08f023475a2e12ea76e93b2980681ab791fd58f4f43ff42fecff1352f",
+    "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "redeem:528484529207360799792763830724520504759957734933769515712625530890780409857",
+    "time": 1798685957531,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Robert Morris Colonials vs. Purdue Fort Wayne Mastodons",
+    "slug": "cbb-robms-ipfw-2026-12-30",
+    "outcome": "Purdue Fort Wayne Mastodons",
+    "asset": "528484529207360799792763830724520504759957734933769515712625530890780409857",
+    "price": 0,
+    "shares": 2.54,
+    "usd": 0,
+    "pnl": -0.2894,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

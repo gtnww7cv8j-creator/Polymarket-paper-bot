@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:58:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:59:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $161.64 | **-$3.36** | $2.39 | -$9.69 | $21.24 | 25 | 103 / 82 / 35 |
+| $161.64 | **-$3.36** | $2.39 | -$9.69 | $21.24 | 25 | 103 / 83 / 35 |
 
 ## Open bets
 
@@ -40,6 +40,7 @@ _Updated Thu, 31 Dec 2026 02:58:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:59 | SETTLED | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.00 | -$0.29 | market resolved: lost (Polymarket US) |
 | 12-31 02:58 | BUY | East Carolina Pirates vs. Memphis Tigers: O/U 170.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ecar-mphs-2026-12-30-170pt5/bbo -> rate limited |
 | 12-31 02:58 | BUY | Spread: Seattle Kraken (-1.5) | Seattle Kraken | $0.00 |  | Polymarket US /markets/asc-nhl-sea-van-2026-12-30-neg-1pt5/book -> rate limited |
 | 12-31 02:57 | BUY | Wizards vs. Raptors: O/U 218.5 | Over | $0.27 |  | trader paid 0.3099999572 · trader bet $2 vs usual $39 (0.1x) · Polymarket US tsc-nba-was-tor-2026-12-30-218pt5 · 0.93 contracts avg 0.29 · fee $0.00 |
@@ -79,4 +80,3 @@ _Updated Thu, 31 Dec 2026 02:58:22 GMT · paper money only · Polymarket US pric
 | 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-cita-ncg-2026-12-30-142pt5/book -> rate limited |
 | 12-31 01:23 | BUY | Spread: Fordham Rams (-4.5) | Fordham Rams | $0.00 |  | Polymarket US /markets/asc-cbb-stlou-fordm-2026-12-30-pos-4pt5/book -> rate limited |
 | 12-31 01:22 | BUY | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 |  | trader paid 0.8 · trader bet $4 vs usual $31 (0.1x) · Polymarket US aec-cbb-stlou-fordm-2026-12-30 · 0.89 contracts avg 0.74 · fee $0.00 |
-| 12-31 01:22 | BUY | 76ers vs. Suns: O/U 221.5 | Under | $1.23 |  | trader paid 0.5 · trader bet $10 vs usual $41 (0.2x) · Polymarket US tsc-nba-phi-pho-2026-12-30-221pt5 · 2.39 contracts avg 0.51 · fee $0.01 |
