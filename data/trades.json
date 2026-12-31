@@ -21964,5 +21964,22 @@
     "pnl": null,
     "sourceTx": "0x83dcd9b739ff62ee8d2d609f0d97826292c5cfaefad042a689329b764bfad78e",
     "reason": "too small: would be $0.54, minimum is $1"
+  },
+  {
+    "id": "redeem:841829545651315283625571049466922213723789081554039642579470285116037660672",
+    "time": 1798755737221,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Bucks vs. Hawks: O/U 228.5",
+    "slug": "nba-mil-atl-2026-12-31-total-228pt5",
+    "outcome": "Over",
+    "asset": "841829545651315283625571049466922213723789081554039642579470285116037660672",
+    "price": 1,
+    "shares": 0.21,
+    "usd": 0.21,
+    "pnl": 0.1029,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
