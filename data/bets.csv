@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.63,-0.11,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.64,-0.10,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -269,7 +269,7 @@
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
 "2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,1.19,0.75,"Won"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.91,0.50,"Won"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -378,9 +378,11 @@
 "2026-12-31 23:17","New York Rangers vs. Dallas Stars","Dallas Stars","NHL","justwins",1.12,1.98,1.11,-0.01,"Open"
 "2026-12-31 23:18","Baylor vs. Missouri","Baylor","College Football","Multicoloured-Serf",0.31,0.79,0.31,0.00,"Open"
 "2026-12-31 23:18","Southern Utah Thunderbirds vs. Eastern Washington Eagles","Southern Utah Thunderbirds","Sports (other)","Flaznorp",2.55,50.00,2.50,-0.05,"Open"
+"2026-12-31 23:19","Cal Poly Mustangs vs. UC Riverside Highlanders","UC Riverside Highlanders","Sports (other)","Flaznorp",20.78,23.56,20.73,-0.05,"Open"
+"2026-12-31 23:19","Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks","Middle Tennessee Blue Raiders","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,2693.92,,2736.83,42.91,
-"Fees paid (already in P&L)",,,,,,,23.47,,
-"Cash on hand",,,,,,,28.65,,
-"Account value",,,,,165.00,,207.91,42.91,"P&L vs $165 start"
-"Updated 2026-12-31 23:18 UTC · paper money only"
+"TOTAL (all bets)",,,,,2714.71,,2757.59,42.89,
+"Fees paid (already in P&L)",,,,,,,23.52,,
+"Cash on hand",,,,,,,7.87,,
+"Account value",,,,,165.00,,207.89,42.89,"P&L vs $165 start"
+"Updated 2026-12-31 23:19 UTC · paper money only"
