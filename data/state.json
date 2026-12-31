@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 0.1311,
-  "realizedPnl": 97.5416,
+  "realizedPnl": 83.3588,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5231,24 +5231,6 @@
       "usLong": false,
       "fees": 0
     },
-    "1019376444081986474067135827579394470209938533584109062423700270917464622593": {
-      "asset": "1019376444081986474067135827579394470209938533584109062423700270917464622593",
-      "conditionId": "0x0240f255c336549061b0b7feac7cdee873000b00000000000000000000000600",
-      "title": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?",
-      "slug": "highest-temperature-in-los-angeles-on-december-30-2026-64f-65f",
-      "outcome": "No",
-      "shares": 16.48,
-      "cost": 14.1828,
-      "copiedFrom": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-      "openedAt": 1798667729070,
-      "lastPrice": 0.0073,
-      "game": "highest-temperature-in-los-angeles-on-december-30-2026",
-      "crypto": false,
-      "question": "highest-temperature-in-los-angeles-on-december-30-2026",
-      "usSlug": "tc-temp-laxhigh-2026-12-30-gte64lt65f",
-      "usLong": false,
-      "fees": 0.04
-    },
     "511326573661375314692032970185908427247575126258077584967561241802435461121": {
       "asset": "511326573661375314692032970185908427247575126258077584967561241802435461121",
       "conditionId": "0x0121668cb868a8e79884eb5a7d97f14110000000000000000000000000000000",
@@ -5259,7 +5241,7 @@
       "cost": 0.3276,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798683918935,
-      "lastPrice": 0.89,
+      "lastPrice": 0.88,
       "game": "cbb-arkst-jmad-2026-12-31",
       "crypto": false,
       "question": "cbb-arkst-jmad-2026-12-31:spreads",
@@ -5808,7 +5790,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798723141087,
+  "updatedAt": 1798723236226,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
