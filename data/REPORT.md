@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:35:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:36:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $230.20 | **$65.20** | $0.03 | $89.23 | $22.82 | 48 | 128 / 99 / 55 |
+| $229.97 | **$64.97** | $0.03 | $89.23 | $22.82 | 48 | 128 / 99 / 55 |
 
 ## Open bets
 
@@ -23,7 +23,7 @@ _Updated Thu, 31 Dec 2026 20:35:56 GMT · paper money only · Polymarket US pric
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.95 | Flaznorp |
-| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $5.21 | Flaznorp |
+| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.91 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
@@ -31,9 +31,9 @@ _Updated Thu, 31 Dec 2026 20:35:56 GMT · paper money only · Polymarket US pric
 | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
-| Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.67 | Flaznorp |
+| Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.68 | Flaznorp |
 | Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
-| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.72 | Flaznorp |
+| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.78 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.02 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
@@ -42,7 +42,7 @@ _Updated Thu, 31 Dec 2026 20:35:56 GMT · paper money only · Polymarket US pric
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.34 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.35 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
