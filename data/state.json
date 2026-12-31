@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.1038,
-  "realizedPnl": 47.6807,
+  "cash": 37.6138,
+  "realizedPnl": 61.0043,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5375,24 +5375,6 @@
       "usLong": false,
       "fees": 0.01
     },
-    "615142372584428031786291390626840501890496955648505850716161172187037827072": {
-      "asset": "615142372584428031786291390626840501890496955648505850716161172187037827072",
-      "conditionId": "0x015c2882b829b0a2fe9f11dbc0fc781eb7000000000000000000000000000000",
-      "title": "Northern Arizona Lumberjacks vs. Weber State Wildcats",
-      "slug": "cbb-narz-webst-2026-12-31",
-      "outcome": "Northern Arizona Lumberjacks",
-      "shares": 37.51,
-      "cost": 24.1864,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798701271241,
-      "lastPrice": 0.99,
-      "game": "cbb-narz-webst-2026-12-31",
-      "crypto": false,
-      "question": "cbb-narz-webst-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-narz-webst-2026-12-31",
-      "usLong": true,
-      "fees": 0.18
-    },
     "524688420280237027457986838299948829070648217731715151507991417685253554177": {
       "asset": "524688420280237027457986838299948829070648217731715151507991417685253554177",
       "conditionId": "0x0128f68f282fca45c2a1c20a2e9b5e06bc000000000000000000000000000000",
@@ -5403,7 +5385,7 @@
       "cost": 2.2448,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798701593623,
-      "lastPrice": 0.74,
+      "lastPrice": 0.66,
       "game": "nba-bkn-sac-2026-12-31",
       "crypto": false,
       "question": "nba-bkn-sac-2026-12-31:spreads",
@@ -5475,7 +5457,7 @@
       "cost": 0.0672,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798729201267,
-      "lastPrice": 0.18,
+      "lastPrice": 0.15,
       "game": "nba-den-min-2026-12-31",
       "crypto": false,
       "question": "nba-den-min-2026-12-31:totals",
@@ -6168,7 +6150,7 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798758742245,
+  "updatedAt": 1798758839474,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
