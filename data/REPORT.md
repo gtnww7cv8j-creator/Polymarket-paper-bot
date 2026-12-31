@@ -1,49 +1,49 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:49:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:50:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.16 | **$74.16** | $100.36 | $80.28 | $21.72 | 29 | 114 / 92 / 44 |
+| $234.23 | **$69.23** | $102.28 | $80.83 | $21.72 | 28 | 115 / 92 / 44 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
-| Rockets vs. Warriors | Warriors | $14.35 | $10.17 | skk1ch |
+| Rockets vs. Warriors | Warriors | $14.35 | $11.01 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $20.67 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $19.58 | 0xf5592765 |
-| Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.74 | Flaznorp |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $18.11 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $18.26 | 0xf5592765 |
+| Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $10.40 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.90 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $3.57 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.77 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
-| Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.37 | $1.36 | Flaznorp |
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $1.29 | bobobobooo |
 | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 | $1.19 | Flaznorp |
-| Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.12 | Flaznorp |
+| Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.10 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.72 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.67 | Flaznorp |
-| Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 | $0.47 | Flaznorp |
+| Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 | $0.42 | Flaznorp |
 | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 | $0.36 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.43 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.28 | Flaznorp |
-| East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 | $0.64 | Flaznorp |
-| Spread: Knicks (-6.5) | Jazz | $0.16 | $0.29 | Multicoloured-Serf |
+| East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 | $0.38 | Flaznorp |
+| Spread: Knicks (-6.5) | Jazz | $0.16 | $0.30 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:49 | SETTLED | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.92 | $0.55 | market resolved: won (Polymarket US) |
 | 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
 | 12-31 04:45 | SETTLED | Spread: Suns (-3.5) | Suns | $1.20 | $0.66 | market resolved: won (Polymarket US) |
 | 12-31 04:44 | SETTLED | 76ers vs. Suns: O/U 221.5 | Under | $0.00 | -$1.23 | market resolved: lost (Polymarket US) |
@@ -83,4 +83,3 @@ _Updated Thu, 31 Dec 2026 04:49:06 GMT · paper money only · Polymarket US pric
 | 12-31 03:28 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 |  | trader paid 0.5700000175 · trader bet $12 vs usual $29 (0.4x) · Polymarket US tsc-cbb-jac-siue-2026-12-30-145pt5 · 3.67 contracts avg 0.55 · fee $0.02 |
 | 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
 | 12-31 03:27 | BUY | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 |  | trader paid 0.5999999557 · trader bet $3 vs usual $32 (0.1x) · Polymarket US tsc-cbb-mhst-tmrt-2026-12-30-141pt5 · 0.72 contracts avg 0.59 · fee $0.00 |
-| 12-31 03:26 | SETTLED | Spread: Raptors (-6.5) | Raptors | $1.94 | $0.14 | market resolved: won (Polymarket US) |
