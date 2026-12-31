@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:21:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:22:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $207.68 | **$42.68** | $4.14 | $61.00 | $23.53 | 59 | 140 / 107 / 76 |
+| $207.53 | **$42.53** | $4.14 | $61.00 | $23.53 | 59 | 140 / 107 / 76 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Thu, 31 Dec 2026 23:21:43 GMT · paper money only · Polymarket US pric
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $1.60 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $0.31 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $0.16 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
