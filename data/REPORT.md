@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:06:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:07:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $157.68 | **-$7.32** | $0.44 | -$9.98 | $21.24 | 27 | 103 / 83 / 36 |
+| $157.68 | **-$7.32** | $0.44 | -$9.98 | $21.24 | 27 | 103 / 83 / 37 |
 
 ## Open bets
 
@@ -42,6 +42,7 @@ _Updated Thu, 31 Dec 2026 03:06:38 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:07 | BUY | Morehead State Eagles vs. UT Martin Skyhawks: O/U 133.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-mhst-tmrt-2026-12-30-133pt5/book -> rate limited |
 | 12-31 03:06 | BUY | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 |  | trader paid 0.91 · trader bet $5 vs usual $45 (0.1x) · Polymarket US aec-cbb-mhst-tmrt-2026-12-30 · 0.55 contracts avg 0.92 · fee $0.00 |
 | 12-31 03:06 | BUY | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 |  | trader paid 0.5599999898 · trader bet $4 vs usual $45 (0.1x) · Polymarket US asc-nhl-sea-van-2026-12-30-pos-1pt5 · 0.89 contracts avg 0.56 · fee $0.00 |
 | 12-31 03:01 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 |  | Polymarket US /markets/aec-nhl-sea-van-2026-12-30/book -> rate limited |
@@ -81,4 +82,3 @@ _Updated Thu, 31 Dec 2026 03:06:38 GMT · paper money only · Polymarket US pric
 | 12-31 01:48 | BUY | Spread: Knicks (-6.5) | Jazz | $0.16 |  | trader paid 0.5200000384 · trader bet $2 vs usual $66 (0.0x) · Polymarket US asc-nba-ny-uta-2026-12-30-neg-6pt5 · 0.3 contracts avg 0.53 · fee $0.00 |
 | 12-31 01:35 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 |  | trader paid 0.1199999976 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-robms-ipfw-2026-12-30 · 2.54 contracts avg 0.11 · fee $0.01 |
 | 12-31 01:28 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons: O/U 131.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-robms-ipfw-2026-12-30-131pt5/book -> rate limited |
-| 12-31 01:25 | BUY | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 |  | trader paid 0.5099999889 · trader bet $10 vs usual $33 (0.3x) · Polymarket US aec-cbb-ri-stjoe-2026-12-30 · 2.94 contracts avg 0.52 · fee $0.02 |
