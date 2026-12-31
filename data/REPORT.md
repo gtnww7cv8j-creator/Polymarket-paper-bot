@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:08:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $195.99 | **$30.99** | $0.12 | $42.39 | $23.10 | 52 | 134 / 104 / 64 |
+| $196.66 | **$31.66** | $0.12 | $42.39 | $23.10 | 52 | 134 / 104 / 64 |
 
 ## Open bets
 
@@ -12,18 +12,18 @@ _Updated Thu, 31 Dec 2026 22:08:05 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Pacers (-26.5) | Magic | $24.55 | $25.29 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.27 | Flaznorp |
-| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $20.87 | Flaznorp |
+| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $21.94 | Flaznorp |
 | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 | $22.94 | Flaznorp |
 | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $0.20 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.55 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.87 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
-| Spread: Hawks (-11.5) | Hawks | $5.70 | $8.41 | Flaznorp |
+| Spread: Hawks (-11.5) | Hawks | $5.70 | $7.66 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.61 | Flaznorp |
-| Spread: Kings (-4.5) | Nets | $2.24 | $2.20 | Flaznorp |
+| Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.59 | Flaznorp |
@@ -54,7 +54,7 @@ _Updated Thu, 31 Dec 2026 22:08:05 GMT · paper money only · Polymarket US pric
 | Florida vs. Nebraska | Nebraska | $0.17 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
-| Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.18 | Multicoloured-Serf |
+| Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.17 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.10 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
