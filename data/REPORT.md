@@ -1,36 +1,38 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:34:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:35:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $153.68 | **-$11.32** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 23 |
+| $158.81 | **-$6.19** | $0.19 | -$3.73 | $20.92 | 17 | 99 / 81 / 23 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $17.67 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $12.63 | BreakTheBank |
-| Wizards vs. Raptors | Raptors | $14.36 | $17.28 | ndb1 |
-| Rockets vs. Warriors | Warriors | $14.35 | $13.75 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $13.55 | sinasinner |
-| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.10 | e46m3 |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $18.91 | BreakTheBank |
+| Pelicans vs. Pistons | Pistons | $14.61 | $13.53 | BreakTheBank |
+| Wizards vs. Raptors | Raptors | $14.36 | $18.87 | ndb1 |
+| Rockets vs. Warriors | Warriors | $14.35 | $13.97 | skk1ch |
+| Miami (FL) vs. Utah | Utah | $14.26 | $15.94 | sinasinner |
+| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.16 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Pistons (-10.5) | Pelicans | $13.17 | $18.81 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.38 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pistons (-10.5) | Pelicans | $13.17 | $17.26 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.61 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $1.09 | Flaznorp |
-| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $0.99 | Flaznorp |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $1.15 | Flaznorp |
+| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $1.27 | Flaznorp |
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.20 | Multicoloured-Serf |
-| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.74 | Flaznorp |
+| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.64 | Flaznorp |
+| Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 | $0.28 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 01:35 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 |  | trader paid 0.1199999976 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-robms-ipfw-2026-12-30 · 2.54 contracts avg 0.11 · fee $0.01 |
 | 12-31 01:28 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons: O/U 131.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-robms-ipfw-2026-12-30-131pt5/book -> rate limited |
 | 12-31 01:25 | BUY | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 |  | trader paid 0.5099999889 · trader bet $10 vs usual $33 (0.3x) · Polymarket US aec-cbb-ri-stjoe-2026-12-30 · 2.94 contracts avg 0.52 · fee $0.02 |
 | 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 |  | trader paid 0.4599772541 · trader bet $9 vs usual $31 (0.3x) · Polymarket US tsc-cbb-cita-ncg-2026-12-30-142pt5 · 3.23 contracts avg 0.46 · fee $0.02 |
@@ -70,4 +72,3 @@ _Updated Thu, 31 Dec 2026 01:34:44 GMT · paper money only · Polymarket US pric
 | 12-30 20:42 | BUY | Will Liverpool FC win on 2026-12-30? | No | $21.37 |  | trader paid 0.9099999986 · trader bet $470 vs usual $18 (26.6x) · Polymarket US atc-epl-ast-liv-2026-12-30-liv · 23.19 contracts avg 0.92 · fee $0.04 |
 | 12-30 20:41 | BUY | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 |  | trader paid 0.8799999992 · trader bet $85 vs usual $15 (5.7x) · Polymarket US tsc-cbb-templ-rice-2026-12-30-128pt5 · 24.2 contracts avg 0.88 · fee $0.05 |
 | 12-30 19:13 | BUY | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 |  | trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12 |
-| 12-30 16:32 | SETTLED | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $0.00 | -$6.35 | market resolved: lost (Polymarket US) |
