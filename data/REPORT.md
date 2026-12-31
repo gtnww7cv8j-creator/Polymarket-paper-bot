@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:24:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:25:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $153.09 | **-$11.91** | $3.53 | -$3.73 | $20.87 | 14 | 99 / 81 / 22 |
+| $153.05 | **-$11.95** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 22 |
 
 ## Open bets
 
@@ -22,6 +22,8 @@ _Updated Thu, 31 Dec 2026 01:24:24 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $18.55 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $1.53 | Flaznorp |
+| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $1.49 | Flaznorp |
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.22 | Multicoloured-Serf |
 | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.66 | Flaznorp |
 
@@ -29,6 +31,9 @@ _Updated Thu, 31 Dec 2026 01:24:24 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 01:25 | BUY | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 |  | trader paid 0.5099999889 · trader bet $10 vs usual $33 (0.3x) · Polymarket US aec-cbb-ri-stjoe-2026-12-30 · 2.94 contracts avg 0.52 · fee $0.02 |
+| 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 |  | trader paid 0.4599772541 · trader bet $9 vs usual $31 (0.3x) · Polymarket US tsc-cbb-cita-ncg-2026-12-30-142pt5 · 3.23 contracts avg 0.46 · fee $0.02 |
+| 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-cita-ncg-2026-12-30-142pt5/book -> rate limited |
 | 12-31 01:23 | BUY | Spread: Fordham Rams (-4.5) | Fordham Rams | $0.00 |  | Polymarket US /markets/asc-cbb-stlou-fordm-2026-12-30-pos-4pt5/book -> rate limited |
 | 12-31 01:22 | BUY | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 |  | trader paid 0.8 · trader bet $4 vs usual $31 (0.1x) · Polymarket US aec-cbb-stlou-fordm-2026-12-30 · 0.89 contracts avg 0.74 · fee $0.00 |
 | 12-31 01:22 | BUY | 76ers vs. Suns: O/U 221.5 | Under | $1.23 |  | trader paid 0.5 · trader bet $10 vs usual $41 (0.2x) · Polymarket US tsc-nba-phi-pho-2026-12-30-221pt5 · 2.39 contracts avg 0.51 · fee $0.01 |
@@ -66,6 +71,3 @@ _Updated Thu, 31 Dec 2026 01:24:24 GMT · paper money only · Polymarket US pric
 | 12-30 19:13 | BUY | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 |  | trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12 |
 | 12-30 16:32 | SETTLED | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $0.00 | -$6.35 | market resolved: lost (Polymarket US) |
 | 12-30 16:07 | SETTLED | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $3.18 | $0.19 | market resolved: won (Polymarket US) |
-| 12-30 16:05 | SETTLED | Will the lowest temperature in Austin be between 30°F and 31°F on December 29? | Yes | $0.00 | -$7.27 | market resolved: lost (Polymarket US) |
-| 12-30 15:40 | SETTLED | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $0.00 | -$19.18 | market resolved: lost (Polymarket US) |
-| 12-30 15:02 | BUY | Counter-Strike: South Park vs WIMOK - Map 2 Winner | South Park | $19.18 |  | trader paid 0.49 · trader bet $25 vs usual $6 (3.8x) · Polymarket US astatc-cs2-spou-wimok-2026-12-30-map2 · 40.36 contracts avg 0.47 · fee $0.21 |
