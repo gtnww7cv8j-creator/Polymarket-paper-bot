@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:39:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:40:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.06 | **-$21.94** | $0.33 | -$2.00 | $20.94 | 23 | 100 / 81 / 32 |
+| $143.24 | **-$21.76** | $0.13 | -$2.00 | $20.94 | 24 | 100 / 81 / 32 |
 
 ## Open bets
 
@@ -16,8 +16,8 @@ _Updated Thu, 31 Dec 2026 02:39:45 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors | Warriors | $14.35 | $12.74 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $11.99 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $9.60 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $5.45 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $9.46 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $5.77 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $14.29 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $0.26 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
@@ -30,6 +30,7 @@ _Updated Thu, 31 Dec 2026 02:39:45 GMT · paper money only · Polymarket US pric
 | Spread: Suns (-3.5) | Suns | $0.54 | $0.53 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.33 | Flaznorp |
 | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 | $0.35 | Flaznorp |
+| Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 | $0.21 | Flaznorp |
 | Buffalo Sabres vs. Florida Panthers | Florida Panthers | $0.18 | $0.18 | Multicoloured-Serf |
 | Spread: Knicks (-6.5) | Jazz | $0.16 | $0.15 | Multicoloured-Serf |
 | Celtics vs. Bulls: O/U 224.5 | Over | $0.10 | $0.10 | Flaznorp |
@@ -38,6 +39,7 @@ _Updated Thu, 31 Dec 2026 02:39:45 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:40 | BUY | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 |  | trader paid 0.26 · trader bet $1 vs usual $33 (0.0x) · Polymarket US asc-cbb-geows-loych-2026-12-30-pos-2pt5 · 0.8 contracts avg 0.26 · fee $0.00 |
 | 12-31 02:38 | BUY | VCU Rams vs. St. Bonaventure Bonnies | VCU Rams | $0.00 |  | Polymarket US /markets/aec-cbb-vcu-stbon-2026-12-30/book -> rate limited |
 | 12-31 02:36 | BUY | Buffalo Sabres vs. Florida Panthers | Florida Panthers | $0.18 |  | trader paid 0.5700000009 · trader bet $13 vs usual $364 (0.0x) · Polymarket US aec-nhl-buf-fla-2026-12-30 · 0.31 contracts avg 0.58 · fee $0.00 |
 | 12-31 02:30 | BUY | Spread: Celtics (-10.5) | Celtics | $0.96 |  | trader paid 0.41 · trader bet $9 vs usual $49 (0.2x) · Polymarket US asc-nba-bos-chi-2026-12-30-neg-10pt5 · 2.56 contracts avg 0.37 · fee $0.01 |
@@ -77,4 +79,3 @@ _Updated Thu, 31 Dec 2026 02:39:45 GMT · paper money only · Polymarket US pric
 | 12-30 22:18 | BUY | Spread: Pistons (-10.5) | Pelicans | $13.17 |  | trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13 |
 | 12-30 22:17 | BUY | Spread: Rockets (-5.5) | Warriors | $5.00 |  | trader paid 0.54 · trader bet $58 vs usual $58 (1.0x) · Polymarket US asc-nba-hou-gs-2026-12-30-neg-5pt5 · 9 contracts avg 0.55 over 2 price levels · fee $0.05 |
 | 12-30 22:15 | BUY | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 |  | trader paid 0.5 · trader bet $757 vs usual $49 (15.5x) · Polymarket US tsc-nba-hou-gs-2026-12-30-219pt5 · 26.24 contracts avg 0.5 · fee $0.14 |
-| 12-30 22:12 | SETTLED | Will Chelsea FC win on 2026-12-30? | Yes | $20.01 | $3.93 | market resolved: won (Polymarket US) |
