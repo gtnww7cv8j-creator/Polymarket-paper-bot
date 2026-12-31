@@ -1,32 +1,31 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:48:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:49:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $217.32 | **$52.32** | $0.10 | $50.30 | $23.36 | 56 | 139 / 104 / 69 |
+| $219.89 | **$54.89** | $0.10 | $48.28 | $23.36 | 55 | 139 / 105 / 69 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.27 | Flaznorp |
-| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $35.98 | Flaznorp |
+| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $36.37 | Flaznorp |
 | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 | $22.94 | Flaznorp |
 | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $5.62 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.89 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $4.31 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
-| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.66 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.63 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
-| Spread: Kings (-4.5) | Nets | $2.24 | $2.22 | Flaznorp |
-| Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
+| Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
@@ -58,7 +57,7 @@ _Updated Thu, 31 Dec 2026 22:48:42 GMT · paper money only · Polymarket US pric
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
-| Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.10 | Multicoloured-Serf |
+| Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.05 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
 | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 | $0.04 | Flaznorp |
@@ -71,6 +70,7 @@ _Updated Thu, 31 Dec 2026 22:48:42 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:48 | SETTLED | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $0.00 | -$2.03 | market resolved: lost (Polymarket US) |
 | 12-31 22:45 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 |  | trader paid 0.37 · trader bet $19 vs usual $35 (0.5x) · Polymarket US tsc-cbb-mtnst-jaxst-2026-12-31-131pt5 · 7.51 contracts avg 0.35 · fee $0.04 |
 | 12-31 22:42 | BUY | Spread: Creighton Bluejays (-13.5) | Creighton Bluejays | $0.00 |  | Polymarket US /markets/asc-cbb-marq-creigh-2026-12-31-pos-13pt5/bbo -> rate limited |
 | 12-31 22:42 | BUY | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 |  | trader paid 0.8599999985 · trader bet $47 vs usual $29 (1.6x) · Polymarket US aec-cbb-marq-creigh-2026-12-31 · 9.47 contracts avg 0.8568 over 2 price levels · fee $0.02 |
@@ -110,4 +110,3 @@ _Updated Thu, 31 Dec 2026 22:48:42 GMT · paper money only · Polymarket US pric
 | 12-31 21:20 | BUY | Spread: Detroit Red Wings (-1.5) | Detroit Red Wings | $0.00 |  | Polymarket US /markets/asc-nhl-car-det-2026-12-31-pos-1pt5/book -> rate limited |
 | 12-31 21:19 | SETTLED | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.80 | $0.80 | market resolved: won (Polymarket US) |
 | 12-31 21:09 | SETTLED | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $0.00 | -$24.21 | market resolved: lost (Polymarket US) |
-| 12-31 20:52 | BUY | Nuggets vs. Timberwolves | Timberwolves | $0.07 |  | trader paid 0.4400000672 · trader bet $2 vs usual $107 (0.0x) · Polymarket US aec-nba-den-min-2026-12-31-v2 · 0.15 contracts avg 0.447 · fee $0.00 |
