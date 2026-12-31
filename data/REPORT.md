@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 14:38:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 14:39:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $240.13 | **$75.13** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
+| $240.14 | **$75.14** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
 
 ## Open bets
 
@@ -37,7 +37,7 @@ _Updated Thu, 31 Dec 2026 14:38:51 GMT · paper money only · Polymarket US pric
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.38 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
-| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
+| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.33 | Flaznorp |
 | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
