@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:21:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $206.27 | **$41.27** | $3.07 | $42.96 | $23.07 | 51 | 131 / 102 / 63 |
+| $206.12 | **$41.12** | $2.66 | $42.96 | $23.07 | 52 | 131 / 102 / 63 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Thu, 31 Dec 2026 21:21:19 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $7.55 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $7.05 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
@@ -40,9 +40,10 @@ _Updated Thu, 31 Dec 2026 21:21:19 GMT · paper money only · Polymarket US pric
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.66 | Flaznorp |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
+| USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.34 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.35 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.22 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
@@ -66,6 +67,7 @@ _Updated Thu, 31 Dec 2026 21:21:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:22 | BUY | USC vs. Ole Miss | Ole Miss | $0.41 |  | trader paid 0.4300000238 · trader bet $6 vs usual $77 (0.1x) · Polymarket US aec-cfb-usc-miss-2026-12-31 · 0.93 contracts avg 0.44 · fee $0.00 |
 | 12-31 21:21 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 7.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-7pt5/book -> rate limited |
 | 12-31 21:20 | BUY | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 |  | trader paid 0.2 · trader bet $10 vs usual $17 (0.6x) · Polymarket US asc-nhl-car-det-2026-12-31-neg-1pt5 · 13.8 contracts avg 0.2 · fee $0.05 |
 | 12-31 21:20 | BUY | Northeastern Huskies vs. Charleston Cougars | Northeastern Huskies | $0.00 |  | Polymarket US /markets/aec-cbb-neast-char-2026-12-31/bbo -> rate limited |
@@ -105,4 +107,3 @@ _Updated Thu, 31 Dec 2026 21:21:19 GMT · paper money only · Polymarket US pric
 | 12-31 20:11 | BUY | Spread: Vegas Golden Knights (-1.5) | St. Louis Blues | $0.00 |  | Polymarket US /markets/asc-nhl-stl-veg-2026-12-31-pos-1pt5/book -> rate limited |
 | 12-31 20:11 | BUY | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 |  | trader paid 0.1799999839 · trader bet $2 vs usual $25 (0.1x) · Polymarket US asc-cbb-jax-txa-2026-12-31-neg-7pt5 · 1.77 contracts avg 0.18 · fee $0.01 |
 | 12-31 20:10 | SETTLED | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.91 | $0.50 | market resolved: won (Polymarket US) |
-| 12-31 20:09 | BUY | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 |  | trader paid 0.89 · trader bet $211 vs usual $32 (6.6x) · Polymarket US aec-cbb-lamon-old-2026-12-31 · 25.77 contracts avg 0.89 · fee $0.05 |
