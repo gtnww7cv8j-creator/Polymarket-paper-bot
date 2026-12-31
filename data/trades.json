@@ -20798,5 +20798,22 @@
     "pnl": null,
     "sourceTx": "0xe1f740d249672d1c1776119f15aabb26464f36033b6aa7532b70bebfad1539e1",
     "reason": "not enough cash ($0.00) for $11.9"
+  },
+  {
+    "id": "redeem:1032739972776767289498181833860491644270127893931584017047473953636440080385",
+    "time": 1798746218105,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Will Al Ittihad Saudi Club win on 2026-12-31?",
+    "slug": "spl-ith-taa-2026-12-31-ith",
+    "outcome": "No",
+    "asset": "1032739972776767289498181833860491644270127893931584017047473953636440080385",
+    "price": 1,
+    "shares": 1.19,
+    "usd": 1.19,
+    "pnl": 0.7516,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

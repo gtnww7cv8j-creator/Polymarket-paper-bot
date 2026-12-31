@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 19:43:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 19:44:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $226.02 | **$61.02** | $0.00 | $83.58 | $22.72 | 39 | 125 / 99 / 50 |
+| $226.02 | **$61.02** | $0.00 | $83.58 | $22.72 | 39 | 126 / 99 / 50 |
 
 ## Open bets
 
@@ -54,6 +54,7 @@ _Updated Thu, 31 Dec 2026 19:43:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 19:43 | SETTLED | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $1.19 | $0.75 | market resolved: won (Polymarket US) |
 | 12-31 17:33 | BUY | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 |  | trader paid 0.43 · trader bet $2 vs usual $42 (0.1x) · Polymarket US asc-cbb-ncat-elon-2026-12-31-pos-7pt5 · 0.59 contracts avg 0.44 · fee $0.00 |
 | 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
 | 12-31 17:14 | BUY | Will Brentford FC win on 2027-01-02? | Yes | $6.50 |  | trader paid 0.6 · trader bet $26 vs usual $20 (1.3x) · Polymarket US atc-epl-bre-cry-2027-01-02-bre · 10.57 contracts avg 0.61 · fee $0.05 |
@@ -93,4 +94,3 @@ _Updated Thu, 31 Dec 2026 19:43:13 GMT · paper money only · Polymarket US pric
 | 12-31 05:34 | BUY | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 |  | trader paid 0.84 · trader bet $60 vs usual $60 (1.0x) · Polymarket US tsc-cbb-ncat-elon-2026-12-31-163pt5 · 5.8 contracts avg 0.86 · fee $0.01 |
 | 12-31 05:17 | SETTLED | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.55 | $0.47 | market resolved: won (Polymarket US) |
 | 12-31 05:16 | SETTLED | Knicks vs. Jazz | Knicks | $7.70 | $2.70 | market resolved: won (Polymarket US) |
-| 12-31 05:16 | SETTLED | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
