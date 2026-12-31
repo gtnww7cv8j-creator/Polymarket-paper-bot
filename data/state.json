@@ -5345,7 +5345,7 @@
       "cost": 14.6065,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798674924639,
-      "lastPrice": 0.821,
+      "lastPrice": 0.8207,
       "game": "nba-nop-det-2026-12-30",
       "crypto": false,
       "question": "nba-nop-det-2026-12-30:moneyline",
@@ -5363,7 +5363,7 @@
       "cost": 14.6078,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798675663944,
-      "lastPrice": 0.4048,
+      "lastPrice": 0.43,
       "game": "cfb-mia-utah-2026-12-30",
       "crypto": false,
       "question": "cfb-mia-utah-2026-12-30:totals",
@@ -5399,7 +5399,7 @@
       "cost": 14.26,
       "copiedFrom": "0x8a260ebadf8ef07e693dd1b0be120b3330dd73c3",
       "openedAt": 1798676851247,
-      "lastPrice": 0.41,
+      "lastPrice": 0.375,
       "game": "cfb-mia-utah-2026-12-30",
       "crypto": false,
       "question": "cfb-mia-utah-2026-12-30:moneyline",
@@ -5426,7 +5426,7 @@
       "fees": 0.09
     }
   },
-  "updatedAt": 1798678612484,
+  "updatedAt": 1798678699585,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
