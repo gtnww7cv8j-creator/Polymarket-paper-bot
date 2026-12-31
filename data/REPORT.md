@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:33:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:34:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $207.35 | **$42.35** | $6.25 | $52.73 | $23.53 | 55 | 142 / 109 / 76 |
+| $207.35 | **$42.35** | $6.25 | $52.73 | $23.53 | 55 | 142 / 109 / 77 |
 
 ## Open bets
 
@@ -70,6 +70,7 @@ _Updated Thu, 31 Dec 2026 23:33:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:33 | BUY | Eastern Kentucky Colonels vs. West Florida Argonauts | Eastern Kentucky Colonels | $0.00 |  | Polymarket US /markets/aec-cbb-ekent-uwfl-2026-12-31/book -> rate limited |
 | 12-31 23:32 | SETTLED | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.00 | -$0.03 | market resolved: lost (Polymarket US) |
 | 12-31 23:32 | SETTLED | Florida vs. Nebraska | Nebraska | $1.54 | $1.37 | market resolved: won (Polymarket US) |
 | 12-31 23:24 | SETTLED | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $0.00 | -$9.91 | market resolved: lost (Polymarket US) |
@@ -109,4 +110,3 @@ _Updated Thu, 31 Dec 2026 23:33:03 GMT · paper money only · Polymarket US pric
 | 12-31 22:38 | BUY | Spread: Utah Valley Wolverines (-17.5) | Utah Valley Wolverines | $0.00 |  | Polymarket US /markets/asc-cbb-csu-utahv-2026-12-31-pos-17pt5/book -> rate limited |
 | 12-31 22:37 | SETTLED | Spread: Clippers (-10.5) | Cavaliers | $1.42 | $0.06 | market resolved: won (Polymarket US) |
 | 12-31 22:37 | SETTLED | Spread: Pacers (-26.5) | Magic | $25.55 | $1.00 | market resolved: won (Polymarket US) |
-| 12-31 22:34 | SETTLED | Magic vs. Pacers: O/U 202.5 | Over | $1.02 | $0.19 | market resolved: won (Polymarket US) |
