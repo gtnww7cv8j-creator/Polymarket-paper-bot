@@ -1,23 +1,23 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:29:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:30:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $245.92 | **$80.92** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
+| $246.07 | **$81.07** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.10 | Flaznorp |
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.19 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.48 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.99 | Flaznorp |
-| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
+| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.69 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.30 | Flaznorp |
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $4.61 | bobobobooo |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.01 | Flaznorp |

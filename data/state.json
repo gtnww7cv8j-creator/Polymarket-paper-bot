@@ -5313,7 +5313,7 @@
       "cost": 20.5144,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798688922753,
-      "lastPrice": 0.7664,
+      "lastPrice": 0.77,
       "game": "cbb-soumis-gast-2026-12-31",
       "crypto": false,
       "question": "cbb-soumis-gast-2026-12-31:totals",
@@ -5367,7 +5367,7 @@
       "cost": 1.66,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798689469628,
-      "lastPrice": 0.4939,
+      "lastPrice": 0.5139,
       "game": "cbb-cornel-gnzg-2026-12-31",
       "crypto": false,
       "question": "cbb-cornel-gnzg-2026-12-31:spreads",
@@ -5556,7 +5556,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798698526723,
+  "updatedAt": 1798698582825,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
