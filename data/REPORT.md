@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:01:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:02:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $220.63 | **$55.63** | $19.81 | $44.51 | $21.70 | 34 | 109 / 88 / 42 |
+| $222.13 | **$57.13** | $19.81 | $44.51 | $21.70 | 34 | 109 / 88 / 43 |
 
 ## Open bets
 
@@ -15,15 +15,15 @@ _Updated Thu, 31 Dec 2026 04:01:22 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors | Warriors | $14.35 | $17.63 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $28.08 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $19.42 | 0xf5592765 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $11.05 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.89 | 0xf5592765 |
+| 76ers vs. Suns | Suns | $14.05 | $19.25 | 0xf5592765 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $10.93 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $17.73 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.69 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.40 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $5.35 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
 | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 | $2.02 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
@@ -49,6 +49,7 @@ _Updated Thu, 31 Dec 2026 04:01:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:02 | BUY | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-flint-nmxst-2026-12-31-176pt5/book -> rate limited |
 | 12-31 04:00 | BUY | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 |  | trader paid 0.4399999759 · trader bet $2 vs usual $28 (0.1x) · Polymarket US asc-cbb-monm-stbr-2026-12-31-pos-6pt5 · 0.91 contracts avg 0.45 · fee $0.00 |
 | 12-31 04:00 | BUY | Heat vs. Thunder: O/U 236.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mia-okc-2026-12-31-236pt5/book -> rate limited |
 | 12-31 03:57 | BUY | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 |  | trader paid 0.4899999911 · trader bet $10 vs usual $29 (0.3x) · Polymarket US asc-cbb-cornel-gnzg-2026-12-31-pos-32pt5 · 3.28 contracts avg 0.5 · fee $0.02 |
@@ -88,4 +89,3 @@ _Updated Thu, 31 Dec 2026 04:01:22 GMT · paper money only · Polymarket US pric
 | 12-31 03:06 | BUY | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 |  | trader paid 0.91 · trader bet $5 vs usual $45 (0.1x) · Polymarket US aec-cbb-mhst-tmrt-2026-12-30 · 0.55 contracts avg 0.92 · fee $0.00 |
 | 12-31 03:06 | BUY | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 |  | trader paid 0.5599999898 · trader bet $4 vs usual $45 (0.1x) · Polymarket US asc-nhl-sea-van-2026-12-30-pos-1pt5 · 0.89 contracts avg 0.56 · fee $0.00 |
 | 12-31 03:01 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 |  | Polymarket US /markets/aec-nhl-sea-van-2026-12-30/book -> rate limited |
-| 12-31 03:01 | BUY | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 |  | trader paid 0.7499999785 · trader bet $9 vs usual $47 (0.2x) · Polymarket US tsc-nhl-sea-van-2026-12-30-5pt5 · 1.23 contracts avg 0.77 · fee $0.00 |
