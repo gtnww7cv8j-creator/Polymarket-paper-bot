@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 19:06:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 19:07:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.42 | **$71.42** | $0.00 | $83.58 | $22.72 | 39 | 125 / 99 / 50 |
+| $236.28 | **$71.28** | $0.00 | $83.58 | $22.72 | 39 | 125 / 99 / 50 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Thu, 31 Dec 2026 19:06:01 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.68 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $8.88 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.71 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.10 | Flaznorp |
@@ -35,12 +35,12 @@ _Updated Thu, 31 Dec 2026 19:06:01 GMT · paper money only · Polymarket US pric
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.02 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.72 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $1.06 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.35 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.30 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.28 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
 | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
