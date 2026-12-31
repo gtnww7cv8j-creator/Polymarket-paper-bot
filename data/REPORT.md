@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:42:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:43:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $221.70 | **$56.70** | $0.87 | $64.41 | $22.97 | 49 | 129 / 101 / 59 |
+| $221.71 | **$56.71** | $0.87 | $64.41 | $22.97 | 49 | 129 / 101 / 59 |
 
 ## Open bets
 
@@ -42,7 +42,7 @@ _Updated Thu, 31 Dec 2026 20:42:08 GMT · paper money only · Polymarket US pric
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.34 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.35 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
@@ -64,6 +64,7 @@ _Updated Thu, 31 Dec 2026 20:42:08 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:43 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/book -> rate limited |
 | 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 |  | trader paid 0.3699999991 · trader bet $9 vs usual $53 (0.2x) · Polymarket US tsc-nhl-car-det-2026-12-31-8pt5 · 2.21 contracts avg 0.37 · fee $0.01 |
 | 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $0.00 |  | Polymarket US /markets/aec-nhl-car-det-2026-12-31/book -> rate limited |
 | 12-31 20:41 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/book -> rate limited |
@@ -103,4 +104,3 @@ _Updated Thu, 31 Dec 2026 20:42:08 GMT · paper money only · Polymarket US pric
 | 12-31 17:33 | BUY | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 |  | trader paid 0.43 · trader bet $2 vs usual $42 (0.1x) · Polymarket US asc-cbb-ncat-elon-2026-12-31-pos-7pt5 · 0.59 contracts avg 0.44 · fee $0.00 |
 | 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
 | 12-31 17:14 | BUY | Will Brentford FC win on 2027-01-02? | Yes | $6.50 |  | trader paid 0.6 · trader bet $26 vs usual $20 (1.3x) · Polymarket US atc-epl-bre-cry-2027-01-02-bre · 10.57 contracts avg 0.61 · fee $0.05 |
-| 12-31 16:58 | BUY | Spread: Florida (-1.5) | Florida | $0.34 |  | trader paid 0.47 · trader bet $7 vs usual $103 (0.1x) · Polymarket US asc-cfb-fl-nebr-2026-12-31-neg-1pt5 · 0.71 contracts avg 0.475 · fee $0.00 |
