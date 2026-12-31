@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:49:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:50:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.21 | **-$19.79** | $0.13 | -$15.17 | $20.94 | 23 | 100 / 82 / 32 |
+| $145.21 | **-$19.79** | $0.13 | -$15.17 | $20.94 | 23 | 101 / 82 / 32 |
 
 ## Open bets
 
@@ -38,6 +38,7 @@ _Updated Thu, 31 Dec 2026 02:49:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
 | 12-31 02:48 | SETTLED | Spread: Pistons (-10.5) | Pelicans | $0.00 | -$13.17 | market resolved: lost (Polymarket US) |
 | 12-31 02:40 | BUY | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 |  | trader paid 0.26 · trader bet $1 vs usual $33 (0.0x) · Polymarket US asc-cbb-geows-loych-2026-12-30-pos-2pt5 · 0.8 contracts avg 0.26 · fee $0.00 |
 | 12-31 02:38 | BUY | VCU Rams vs. St. Bonaventure Bonnies | VCU Rams | $0.00 |  | Polymarket US /markets/aec-cbb-vcu-stbon-2026-12-30/book -> rate limited |
@@ -77,4 +78,3 @@ _Updated Thu, 31 Dec 2026 02:49:03 GMT · paper money only · Polymarket US pric
 | 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
 | 12-30 22:39 | SETTLED | Will Liverpool FC win on 2026-12-30? | No | $0.00 | -$21.37 | market resolved: lost (Polymarket US) |
 | 12-30 22:18 | BUY | Spread: Pistons (-10.5) | Pelicans | $13.17 |  | trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13 |
-| 12-30 22:17 | BUY | Spread: Rockets (-5.5) | Warriors | $5.00 |  | trader paid 0.54 · trader bet $58 vs usual $58 (1.0x) · Polymarket US asc-nba-hou-gs-2026-12-30-neg-5pt5 · 9 contracts avg 0.55 over 2 price levels · fee $0.05 |
