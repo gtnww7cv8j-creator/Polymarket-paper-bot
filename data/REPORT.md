@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:24:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.80 | **$40.80** | $0.23 | $42.49 | $23.10 | 52 | 135 / 104 / 64 |
+| $205.88 | **$40.88** | $0.15 | $42.49 | $23.10 | 53 | 135 / 104 / 64 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Pacers (-26.5) | Magic | $24.55 | $25.29 | Flaznorp |
+| Spread: Pacers (-26.5) | Magic | $24.55 | $25.28 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.27 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $26.85 | Flaznorp |
 | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 | $22.94 | Flaznorp |
@@ -29,7 +29,7 @@ _Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US pric
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.59 | Flaznorp |
 | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.41 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 | $0.94 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
@@ -45,7 +45,7 @@ _Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US pric
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.11 | Flaznorp |
+| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.19 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
@@ -55,6 +55,7 @@ _Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US pric
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.10 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
@@ -67,6 +68,7 @@ _Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:24 | BUY | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 |  | trader paid 0.04 · trader bet $1 vs usual $40 (0.0x) · Polymarket US aec-cbb-portst-monst-2026-12-31 · 2 contracts avg 0.04 · fee $0.00 |
 | 12-31 22:22 | SETTLED | Bucks vs. Hawks: O/U 228.5 | Over | $0.21 | $0.10 | market resolved: won (Polymarket US) |
 | 12-31 22:09 | BUY | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 |  | trader paid 0.04 · trader bet $1 vs usual $61 (0.0x) · Polymarket US asc-cbb-semst-eill-2026-12-31-neg-4pt5 · 2.5 contracts avg 0.04 · fee $0.00 |
 | 12-31 22:02 | SETTLED | Will Al Hazem SC win on 2026-12-31? | No | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
@@ -106,4 +108,3 @@ _Updated Thu, 31 Dec 2026 22:23:35 GMT · paper money only · Polymarket US pric
 | 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 |  | trader paid 0.7072293284 · trader bet $265 vs usual $36 (7.3x) · Polymarket US aec-cbb-loulaf-gas-2026-12-31 · 31.52 contracts avg 0.7 · fee $0.14 |
 | 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $0.00 |  | Polymarket US /markets/aec-cbb-loulaf-gas-2026-12-31/book -> rate limited |
 | 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 |  | trader paid 0.7799999862 · trader bet $7 vs usual $36 (0.2x) · Polymarket US aec-cbb-arkst-jmad-2026-12-31 · 1.21 contracts avg 0.78 · fee $0.00 |
-| 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | Arkansas State Red Wolves | $0.00 |  | Polymarket US /markets/aec-cbb-arkst-jmad-2026-12-31/book -> rate limited |
