@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 00:34:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 00:35:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $143.28 | **-$21.72** | $19.78 | -$3.73 | $20.77 | 11 | 99 / 81 / 21 |
+| $143.31 | **-$21.69** | $19.78 | -$3.73 | $20.77 | 11 | 99 / 81 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $13.98 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $16.00 | BreakTheBank |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $14.14 | BreakTheBank |
+| Pelicans vs. Pistons | Pistons | $14.61 | $16.02 | BreakTheBank |
 | Rockets vs. Warriors | Warriors | $14.35 | $14.01 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $13.97 | sinasinner |
+| Miami (FL) vs. Utah | Utah | $14.26 | $13.83 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.11 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.57 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
