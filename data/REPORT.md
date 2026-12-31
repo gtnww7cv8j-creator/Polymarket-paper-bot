@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:10:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $196.66 | **$31.66** | $0.12 | $42.39 | $23.10 | 52 | 134 / 104 / 64 |
+| $198.03 | **$33.03** | $0.02 | $42.39 | $23.10 | 53 | 134 / 104 / 64 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $0.20 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.87 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $9.25 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $7.66 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
@@ -55,6 +55,7 @@ _Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US pric
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.17 | Multicoloured-Serf |
+| Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.10 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
@@ -67,6 +68,7 @@ _Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:09 | BUY | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 |  | trader paid 0.04 · trader bet $1 vs usual $61 (0.0x) · Polymarket US asc-cbb-semst-eill-2026-12-31-neg-4pt5 · 2.5 contracts avg 0.04 · fee $0.00 |
 | 12-31 22:02 | SETTLED | Will Al Hazem SC win on 2026-12-31? | No | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
 | 12-31 21:58 | BUY | Nets vs. Kings | Kings | $0.12 |  | trader paid 0.3500000243 · trader bet $1 vs usual $31 (0.0x) · Polymarket US aec-nba-bkn-sac-2026-12-31-v2 · 0.33 contracts avg 0.356 · fee $0.00 |
 | 12-31 21:57 | SETTLED | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.03 | $0.01 | market resolved: won (Polymarket US) |
@@ -106,4 +108,3 @@ _Updated Thu, 31 Dec 2026 22:09:07 GMT · paper money only · Polymarket US pric
 | 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 |  | trader paid 0.7799999862 · trader bet $7 vs usual $36 (0.2x) · Polymarket US aec-cbb-arkst-jmad-2026-12-31 · 1.21 contracts avg 0.78 · fee $0.00 |
 | 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | Arkansas State Red Wolves | $0.00 |  | Polymarket US /markets/aec-cbb-arkst-jmad-2026-12-31/book -> rate limited |
 | 12-31 20:37 | SETTLED | Spurs vs. Hornets: O/U 209.5 | Over | $0.00 | -$24.52 | market resolved: lost (Polymarket US) |
-| 12-31 20:37 | SETTLED | Spread: Hornets (-17.5) | Spurs | $25.02 | $0.49 | market resolved: won (Polymarket US) |
