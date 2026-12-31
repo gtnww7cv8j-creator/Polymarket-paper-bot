@@ -21785,5 +21785,39 @@
     "pnl": null,
     "sourceTx": "0x459fe2f592ba8386898d87191592a3f8588b539c8bed13369443bd7ef917ba8d",
     "reason": "overlaps a bet we hold: Spread: Nuggets (-1.5) (Timberwolves)"
+  },
+  {
+    "id": "redeem:511326573661375314692032970185908427247575126258077584967561241802435461121",
+    "time": 1798753257523,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Arkansas State Red Wolves (-12.5)",
+    "slug": "cbb-arkst-jmad-2026-12-31-spread-away-12pt5",
+    "outcome": "James Madison Dukes",
+    "asset": "511326573661375314692032970185908427247575126258077584967561241802435461121",
+    "price": 1,
+    "shares": 0.36,
+    "usd": 0.36,
+    "pnl": 0.0324,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:787286682483616652614325158191628459323921413106155885647176347635721175040",
+    "time": 1798753298903,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5",
+    "slug": "cbb-arkst-jmad-2026-12-31-total-157pt5",
+    "outcome": "Over",
+    "asset": "787286682483616652614325158191628459323921413106155885647176347635721175040",
+    "price": 1,
+    "shares": 1.7,
+    "usd": 1.7,
+    "pnl": 0.636,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

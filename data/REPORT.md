@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:40:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:41:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $201.99 | **$36.99** | $0.08 | $42.96 | $23.10 | 54 | 131 / 102 / 63 |
+| $201.99 | **$36.99** | $0.08 | $42.96 | $23.10 | 54 | 133 / 102 / 63 |
 
 ## Open bets
 
@@ -69,6 +69,8 @@ _Updated Thu, 31 Dec 2026 21:40:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:41 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.70 | $0.64 | market resolved: won (Polymarket US) |
+| 12-31 21:40 | SETTLED | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.36 | $0.03 | market resolved: won (Polymarket US) |
 | 12-31 21:23 | BUY | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 |  | trader paid 0.14 · trader bet $1 vs usual $11 (0.1x) · Polymarket US aec-cbb-jax-txa-2026-12-31 · 5 contracts avg 0.13 · fee $0.01 |
 | 12-31 21:22 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 |  | trader paid 0.3899999632 · trader bet $4 vs usual $10 (0.4x) · Polymarket US aec-nhl-car-det-2026-12-31 · 4.89 contracts avg 0.39 · fee $0.02 |
 | 12-31 21:22 | BUY | Spread: Southern Indiana Screaming Eagles (-8.5) | Southern Indiana Screaming Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-pos-8pt5/book -> rate limited |
@@ -107,5 +109,3 @@ _Updated Thu, 31 Dec 2026 21:40:55 GMT · paper money only · Polymarket US pric
 | 12-31 20:13 | BUY | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 |  | trader paid 0.4 · trader bet $4 vs usual $14 (0.3x) · Polymarket US aec-cbb-camp-ncw-2026-12-31 · 3.52 contracts avg 0.4 · fee $0.02 |
 | 12-31 20:12 | BUY | Nuggets vs. Timberwolves | Nuggets | $0.00 |  | Polymarket US /markets/aec-nba-den-min-2026-12-31-v2/book -> rate limited |
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
-| 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
-| 12-31 20:11 | BUY | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 |  | trader paid 0.6599999448 · trader bet $3 vs usual $25 (0.1x) · Polymarket US asc-nhl-stl-veg-2026-12-31-pos-2pt5 · 1.09 contracts avg 0.62 · fee $0.01 |
