@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 16:44:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 16:45:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -31,11 +31,11 @@ _Updated Thu, 31 Dec 2026 16:44:33 GMT · paper money only · Polymarket US pric
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.29 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.06 | Flaznorp |
 | Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
-| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.84 | Flaznorp |
+| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.66 | Flaznorp |
-| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.39 | Flaznorp |
+| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.40 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.40 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |

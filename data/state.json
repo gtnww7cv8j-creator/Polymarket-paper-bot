@@ -5313,7 +5313,7 @@
       "cost": 0.4384,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798689394018,
-      "lastPrice": 0.3316,
+      "lastPrice": 0.34,
       "game": "spl-ith-taa-2026-12-31",
       "crypto": false,
       "question": "spl-ith-taa-2026-12-31:moneyline",
@@ -5403,7 +5403,7 @@
       "cost": 0.8262,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798692492036,
-      "lastPrice": 0.82,
+      "lastPrice": 0.8109,
       "game": "nba-orl-ind-2026-12-31",
       "crypto": false,
       "question": "nba-orl-ind-2026-12-31:totals",
@@ -5844,7 +5844,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798735464595,
+  "updatedAt": 1798735519800,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
