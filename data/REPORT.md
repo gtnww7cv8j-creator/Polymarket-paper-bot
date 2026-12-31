@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 16:16:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 16:17:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $238.71 | **$73.71** | $9.94 | $83.58 | $22.65 | 34 | 125 / 99 / 49 |
+| $238.70 | **$73.70** | $7.91 | $83.58 | $22.66 | 35 | 125 / 99 / 50 |
 
 ## Open bets
 
@@ -25,6 +25,7 @@ _Updated Thu, 31 Dec 2026 16:16:43 GMT · paper money only · Polymarket US pric
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.74 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
+| Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.29 | Flaznorp |
@@ -49,6 +50,8 @@ _Updated Thu, 31 Dec 2026 16:16:43 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 16:17 | BUY | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 |  | trader paid 0.66 · trader bet $3 vs usual $8 (0.4x) · Polymarket US tsc-cbb-ausp-queen-2026-12-31-157pt5 · 3.01 contracts avg 0.67 · fee $0.01 |
+| 12-31 16:17 | BUY | Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ausp-queen-2026-12-31-175pt5/book -> rate limited |
 | 12-31 16:07 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 149.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ncol-mont-2026-12-31-149pt5/book -> rate limited |
 | 12-31 16:07 | BUY | Will Al Hazem SC win on 2026-12-31? | No | $1.01 |  | trader paid 0.4800000291 · trader bet $3 vs usual $16 (0.2x) · Polymarket US atc-spl-kho-haz-2026-12-31-haz · 2.04 contracts avg 0.49 · fee $0.01 |
 | 12-31 16:05 | SETTLED | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.90 | $0.22 | market resolved: won (Polymarket US) |
@@ -87,5 +90,3 @@ _Updated Thu, 31 Dec 2026 16:16:43 GMT · paper money only · Polymarket US pric
 | 12-31 05:15 | SETTLED | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 | -$0.62 | market resolved: lost (Polymarket US) |
 | 12-31 05:15 | SETTLED | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.89 | $0.39 | market resolved: won (Polymarket US) |
 | 12-31 05:12 | SETTLED | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.00 | -$0.95 | market resolved: lost (Polymarket US) |
-| 12-31 05:12 | BUY | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 |  | trader paid 0.88 · trader bet $19 vs usual $5 (3.8x) · Polymarket US asc-epl-lee-eve-2027-01-01-neg-2pt5 · 21.4 contracts avg 0.89 · fee $0.04 |
-| 12-31 05:11 | SETTLED | Spread: Knicks (-6.5) | Jazz | $0.30 | $0.14 | market resolved: won (Polymarket US) |
