@@ -262,16 +262,16 @@
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.71,0.00,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.79,0.08,"Open"
 "2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,18.09,-2.42,"Open"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
-"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.42,-0.02,"Open"
+"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.43,-0.01,"Open"
 "2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.40,-0.01,"Open"
+"2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.41,0.00,"Open"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.31,0.03,"Open"
@@ -291,7 +291,7 @@
 "2026-12-31 06:45","Spread: Clippers (-10.5)","Cavaliers","NBA","Flaznorp",1.36,1.42,1.33,-0.03,"Open"
 "2026-12-31 06:50","Spread: Hornets (-17.5)","Spurs","NBA","Flaznorp",24.53,25.02,24.25,-0.28,"Open"
 "2026-12-31 06:53","Spurs vs. Hornets: O/U 209.5","Over","NBA","Flaznorp",24.52,52.71,21.34,-3.17,"Open"
-"2026-12-31 06:58","Spread: Appalachian State Mountaineers (-17.5)","Troy Trojans","Sports (other)","Flaznorp",8.01,9.98,7.98,-0.03,"Open"
+"2026-12-31 06:58","Spread: Appalachian State Mountaineers (-17.5)","Troy Trojans","Sports (other)","Flaznorp",8.01,9.98,7.88,-0.13,"Open"
 "2026-12-31 07:14","Northern Arizona Lumberjacks vs. Weber State Wildcats","Northern Arizona Lumberjacks","Sports (other)","Flaznorp",24.19,37.51,24.20,0.02,"Open"
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,2.19,-0.05,"Open"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,5.58,-0.12,"Open"
@@ -309,9 +309,10 @@
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5","Over","Politics","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5","Over","Politics","Flaznorp",2.03,3.01,2.02,-0.01,"Open"
 "2026-12-31 16:58","Spread: Florida (-1.5)","Florida","College Football","Multicoloured-Serf",0.34,0.71,0.34,-0.00,"Open"
+"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.45,-0.05,"Open"
 
-"TOTAL (all bets)",,,,,2567.12,,2640.65,73.53,
-"Fees paid (already in P&L)",,,,,,,22.66,,
-"Cash on hand",,,,,,,7.57,,
-"Account value",,,,,165.00,,238.53,73.53,"P&L vs $165 start"
-"Updated 2026-12-31 17:13 UTC · paper money only"
+"TOTAL (all bets)",,,,,2573.62,,2647.10,73.48,
+"Fees paid (already in P&L)",,,,,,,22.71,,
+"Cash on hand",,,,,,,1.08,,
+"Account value",,,,,165.00,,238.48,73.48,"P&L vs $165 start"
+"Updated 2026-12-31 17:14 UTC · paper money only"
