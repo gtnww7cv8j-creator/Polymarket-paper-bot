@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:18:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:19:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $207.10 | **$42.10** | $0.08 | $42.16 | $23.02 | 51 | 130 / 102 / 60 |
+| $207.10 | **$42.10** | $0.08 | $42.16 | $23.02 | 51 | 131 / 102 / 60 |
 
 ## Open bets
 
@@ -66,6 +66,7 @@ _Updated Thu, 31 Dec 2026 21:18:14 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:19 | SETTLED | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.80 | $0.80 | market resolved: won (Polymarket US) |
 | 12-31 21:09 | SETTLED | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $0.00 | -$24.21 | market resolved: lost (Polymarket US) |
 | 12-31 20:52 | BUY | Nuggets vs. Timberwolves | Timberwolves | $0.07 |  | trader paid 0.4400000672 · trader bet $2 vs usual $107 (0.0x) · Polymarket US aec-nba-den-min-2026-12-31-v2 · 0.15 contracts avg 0.447 · fee $0.00 |
 | 12-31 20:51 | BUY | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 |  | trader paid 0.07 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cbb-loutch-coast-2026-12-31-neg-3pt5 · 2.71 contracts avg 0.07 · fee $0.00 |
@@ -105,4 +106,3 @@ _Updated Thu, 31 Dec 2026 21:18:14 GMT · paper money only · Polymarket US pric
 | 12-31 20:06 | BUY | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 |  | trader paid 0.4900001785 · trader bet $1 vs usual $18 (0.1x) · Polymarket US tsc-cbb-loutch-coast-2026-12-31-135pt5 · 0.52 contracts avg 0.5 · fee $0.00 |
 | 12-31 20:04 | BUY | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.03 |  | trader paid 0.4900000484 · trader bet $2 vs usual $372 (0.0x) · Polymarket US tsc-nba-lac-cle-2026-12-31-230pt5 · 0.06 contracts avg 0.5 · fee $0.00 |
 | 12-31 20:01 | BUY | Florida vs. Nebraska | Nebraska | $0.17 |  | trader paid 0.109 · trader bet $9 vs usual $271 (0.0x) · Polymarket US aec-cfb-fl-nebr-2026-12-31 · 1.54 contracts avg 0.11 · fee $0.00 |
-| 12-31 20:01 | BUY | Spread: Knicks (-2.5) | Knicks | $0.04 |  | trader paid 0.47 · trader bet $2 vs usual $271 (0.0x) · Polymarket US asc-nba-ny-pho-2026-12-31-neg-2pt5 · 0.09 contracts avg 0.43 · fee $0.00 |

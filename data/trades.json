@@ -21620,5 +21620,22 @@
     "pnl": null,
     "sourceTx": "0x5121dd2d8e96edd801f2cd2fe93e9ae739c4fc72c9256a2c66a799c2bb7e095d",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:558603482495236514080566368059831603415378918865974434993676824810748903425",
+    "time": 1798751948841,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5",
+    "slug": "cbb-ncat-elon-2026-12-31-total-163pt5",
+    "outcome": "Under",
+    "asset": "558603482495236514080566368059831603415378918865974434993676824810748903425",
+    "price": 1,
+    "shares": 5.8,
+    "usd": 5.8,
+    "pnl": 0.802,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
