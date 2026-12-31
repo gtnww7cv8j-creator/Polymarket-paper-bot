@@ -225,7 +225,7 @@
 "2026-12-31 02:23","Celtics vs. Bulls: O/U 224.5","Over","NBA","Flaznorp",0.10,0.27,0.00,-0.10,"Lost"
 "2026-12-31 02:24","Spread: Celtics (-15.5)","Celtics","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:25","Colorado State Rams vs. Wisconsin Badgers: O/U 144.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 02:25","Spread: Arkansas State Red Wolves (-12.5)","James Madison Dukes","Sports (other)","Flaznorp",0.33,0.36,0.32,-0.01,"Open"
+"2026-12-31 02:25","Spread: Arkansas State Red Wolves (-12.5)","James Madison Dukes","Sports (other)","Flaznorp",0.33,0.36,0.33,0.01,"Open"
 "2026-12-31 02:26","Knicks vs. Jazz","Jazz","NBA","Multicoloured-Serf",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:26","Wizards vs. Raptors: O/U 229.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:26","Lindenwood Lions vs. SIUE Cougars","SIUE Cougars","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -262,8 +262,8 @@
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.71,0.00,"Open"
-"2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,22.13,1.61,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.79,0.08,"Open"
+"2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,23.00,2.48,"Open"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
@@ -313,8 +313,8 @@
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,0.80,-0.01,"Open"
 "2026-12-31 17:33","Spread: Elon Phoenix (-7.5)","Elon Phoenix","Sports (other)","Flaznorp",0.26,0.59,0.26,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2574.69,,2644.92,70.22,
+"TOTAL (all bets)",,,,,2574.69,,2645.88,71.19,
 "Fees paid (already in P&L)",,,,,,,22.72,,
 "Cash on hand",,,,,,,0.00,,
-"Account value",,,,,165.00,,235.22,70.22,"P&L vs $165 start"
-"Updated 2026-12-31 19:25 UTC · paper money only"
+"Account value",,,,,165.00,,236.19,71.19,"P&L vs $165 start"
+"Updated 2026-12-31 19:26 UTC · paper money only"
