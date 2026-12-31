@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:50:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:51:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.21 | **-$19.79** | $0.13 | -$15.17 | $20.94 | 23 | 101 / 82 / 32 |
+| $147.95 | **-$17.05** | $3.77 | -$11.31 | $21.18 | 23 | 101 / 82 / 33 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $26.98 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $18.44 | BreakTheBank |
-| Wizards vs. Raptors | Raptors | $14.36 | $19.63 | ndb1 |
-| Rockets vs. Warriors | Warriors | $14.35 | $12.74 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $11.99 | sinasinner |
+| South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 | $14.58 | Flaznorp |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $25.73 | BreakTheBank |
+| Wizards vs. Raptors | Raptors | $14.36 | $20.05 | ndb1 |
+| Rockets vs. Warriors | Warriors | $14.35 | $13.01 | skk1ch |
+| Miami (FL) vs. Utah | Utah | $14.26 | $14.38 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $12.88 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $4.09 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $14.69 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $12.65 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $5.53 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $14.56 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.45 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $4.50 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $2.65 | Flaznorp |
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.14 | Multicoloured-Serf |
 | Spread: Celtics (-10.5) | Celtics | $0.96 | $0.95 | Flaznorp |
@@ -38,6 +38,8 @@ _Updated Thu, 31 Dec 2026 02:50:05 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:50 | BUY | Spread: Raptors (-11.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-was-tor-2026-12-30-pos-11pt5/book -> rate limited |
+| 12-31 02:50 | BUY | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 |  | trader paid 0.22 · trader bet $48 vs usual $15 (3.1x) · Polymarket US aec-cbb-sfl-tulsa-2026-12-30 · 65.38 contracts avg 0.223 over 2 price levels · fee $0.24 |
 | 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
 | 12-31 02:48 | SETTLED | Spread: Pistons (-10.5) | Pelicans | $0.00 | -$13.17 | market resolved: lost (Polymarket US) |
 | 12-31 02:40 | BUY | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 |  | trader paid 0.26 · trader bet $1 vs usual $33 (0.0x) · Polymarket US asc-cbb-geows-loych-2026-12-30-pos-2pt5 · 0.8 contracts avg 0.26 · fee $0.00 |
@@ -76,5 +78,3 @@ _Updated Thu, 31 Dec 2026 02:50:05 GMT · paper money only · Polymarket US pric
 | 12-30 23:56 | SETTLED | Spread: Kentucky (-3.5) | Kentucky | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-30 23:55 | BUY | Pelicans vs. Pistons | Pistons | $14.61 |  | trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06 |
 | 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
-| 12-30 22:39 | SETTLED | Will Liverpool FC win on 2026-12-30? | No | $0.00 | -$21.37 | market resolved: lost (Polymarket US) |
-| 12-30 22:18 | BUY | Spread: Pistons (-10.5) | Pelicans | $13.17 |  | trader paid 0.5 · trader bet $7830 vs usual $61 (129.4x) · Polymarket US asc-nba-no-det-2026-12-30-pos-10pt5 · 25.56 contracts avg 0.51 · fee $0.13 |
