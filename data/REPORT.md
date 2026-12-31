@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:30:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:31:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.83 | **-$18.17** | $1.47 | -$2.00 | $20.93 | 21 | 100 / 81 / 31 |
+| $146.82 | **-$18.18** | $0.51 | -$2.00 | $20.94 | 22 | 100 / 81 / 31 |
 
 ## Open bets
 
@@ -24,6 +24,7 @@ _Updated Thu, 31 Dec 2026 02:30:28 GMT · paper money only · Polymarket US pric
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $2.65 | Flaznorp |
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.23 | Multicoloured-Serf |
+| Spread: Celtics (-10.5) | Celtics | $0.96 | $0.95 | Flaznorp |
 | Pelicans vs. Pistons: O/U 217.5 | Under | $0.82 | $0.82 | Flaznorp |
 | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.88 | Flaznorp |
 | Spread: Suns (-3.5) | Suns | $0.54 | $0.53 | Flaznorp |
@@ -36,6 +37,7 @@ _Updated Thu, 31 Dec 2026 02:30:28 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:30 | BUY | Spread: Celtics (-10.5) | Celtics | $0.96 |  | trader paid 0.41 · trader bet $9 vs usual $49 (0.2x) · Polymarket US asc-nba-bos-chi-2026-12-30-neg-10pt5 · 2.56 contracts avg 0.37 · fee $0.01 |
 | 12-31 02:28 | BUY | Spread: Suns (-3.5) | Suns | $0.54 |  | trader paid 0.43 · trader bet $2 vs usual $20 (0.1x) · Polymarket US asc-nba-phi-pho-2026-12-30-pos-3pt5 · 1.2 contracts avg 0.44 · fee $0.01 |
 | 12-31 02:28 | BUY | Spread: Pacers (-18.5) | Pacers | $0.00 |  | Polymarket US /markets/asc-nba-orl-ind-2026-12-31-pos-18pt5/book -> rate limited |
 | 12-31 02:27 | BUY | George Washington Revolutionaries vs. Loyola Chicago Ramblers | Loyola Chicago Ramblers | $0.00 |  | Polymarket US /markets/aec-cbb-geows-loych-2026-12-30/book -> rate limited |
@@ -75,4 +77,3 @@ _Updated Thu, 31 Dec 2026 02:30:28 GMT · paper money only · Polymarket US pric
 | 12-30 22:12 | SETTLED | Will Chelsea FC win on 2026-12-30? | Yes | $20.01 | $3.93 | market resolved: won (Polymarket US) |
 | 12-30 22:12 | BUY | 76ers vs. Suns | Suns | $14.05 |  | trader paid 0.61 · trader bet $28243 vs usual $27 (1048.0x) · Polymarket US aec-nba-phi-pho-2026-12-30-v2 · 22.92 contracts avg 0.608 · fee $0.11 |
 | 12-30 22:10 | BUY | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 |  | trader paid 0.5500000027 · trader bet $82 vs usual $15 (5.5x) · Polymarket US tsc-nba-ny-uta-2026-12-30-226pt5 · 24.03 contracts avg 0.55 · fee $0.12 |
-| 12-30 22:10 | SETTLED | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $0.00 | -$24.36 | market resolved: lost (Polymarket US) |
