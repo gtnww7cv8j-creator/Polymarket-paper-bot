@@ -18950,5 +18950,22 @@
     "pnl": null,
     "sourceTx": "0x3223d287b9454195deb51f92c25113b1f6e5ceffece9b56bcdad608816c78c60",
     "reason": "settles 2027-01-06, more than 2 days out"
+  },
+  {
+    "id": "redeem:656560766601938013379478900510425808758306229563923160515223227618803318785",
+    "time": 1798686493229,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Pelicans vs. Pistons: O/U 217.5",
+    "slug": "nba-nop-det-2026-12-30-total-217pt5",
+    "outcome": "Under",
+    "asset": "656560766601938013379478900510425808758306229563923160515223227618803318785",
+    "price": 1,
+    "shares": 0.84,
+    "usd": 0.84,
+    "pnl": 0.0168,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
