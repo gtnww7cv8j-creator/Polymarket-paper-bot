@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:51:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:52:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $211.37 | **$46.37** | $2.89 | $49.32 | $23.72 | 55 | 145 / 112 / 79 |
+| $211.35 | **$46.35** | $1.03 | $49.32 | $23.74 | 57 | 145 / 112 / 79 |
 
 ## Open bets
 
@@ -37,6 +37,7 @@ _Updated Thu, 31 Dec 2026 23:51:39 GMT · paper money only · Polymarket US pric
 | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
+| Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
 | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 | $1.11 | justwins |
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 | $0.94 | Flaznorp |
@@ -48,6 +49,7 @@ _Updated Thu, 31 Dec 2026 23:51:39 GMT · paper money only · Polymarket US pric
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.68 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | justwins |
+| Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 | $0.37 | Flaznorp |
@@ -70,6 +72,8 @@ _Updated Thu, 31 Dec 2026 23:51:39 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:51 | BUY | Knicks vs. Suns: O/U 208.5 | Over | $1.31 |  | trader paid 0.6199999822 · trader bet $5 vs usual $19 (0.3x) · Polymarket US tsc-nba-ny-pho-2026-12-31-208pt5 · 2.06 contracts avg 0.63 · fee $0.01 |
+| 12-31 23:51 | BUY | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 |  | trader paid 0.29 · trader bet $2 vs usual $19 (0.1x) · Polymarket US aec-cbb-ekent-uwfl-2026-12-31 · 1.86 contracts avg 0.29 · fee $0.01 |
 | 12-31 23:46 | BUY | Spread: Thunder (-5.5) | Thunder | $6.70 |  | trader paid 0.379999997 · trader bet $18 vs usual $14 (1.3x) · Polymarket US asc-nba-mia-okc-2026-12-31-pos-5pt5 · 16.97 contracts avg 0.39 · fee $0.08 |
 | 12-31 23:45 | SETTLED | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $1.09 | $0.40 | market resolved: won (Polymarket US) |
 | 12-31 23:45 | SETTLED | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $1.77 | $1.44 | market resolved: won (Polymarket US) |
@@ -108,5 +112,3 @@ _Updated Thu, 31 Dec 2026 23:51:39 GMT · paper money only · Polymarket US pric
 | 12-31 23:14 | BUY | Nets vs. Kings: O/U 222.5 | Over | $4.40 |  | trader paid 0.54 · trader bet $11 vs usual $13 (0.9x) · Polymarket US tsc-nba-bkn-sac-2026-12-31-222pt5 · 8.54 contracts avg 0.51 · fee $0.04 |
 | 12-31 23:13 | SETTLED | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $37.51 | $13.32 | market resolved: won (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
-| 12-31 22:55 | SETTLED | Spread: Florida (-1.5) | Florida | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
-| 12-31 22:48 | SETTLED | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $0.00 | -$2.03 | market resolved: lost (Polymarket US) |
