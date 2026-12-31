@@ -225,7 +225,7 @@
 "2026-12-31 02:23","Celtics vs. Bulls: O/U 224.5","Over","NBA","Flaznorp",0.10,0.27,0.00,-0.10,"Lost"
 "2026-12-31 02:24","Spread: Celtics (-15.5)","Celtics","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:25","Colorado State Rams vs. Wisconsin Badgers: O/U 144.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 02:25","Spread: Arkansas State Red Wolves (-12.5)","James Madison Dukes","Sports (other)","Flaznorp",0.33,0.36,0.33,0.00,"Open"
+"2026-12-31 02:25","Spread: Arkansas State Red Wolves (-12.5)","James Madison Dukes","Sports (other)","Flaznorp",0.33,0.36,0.35,0.02,"Open"
 "2026-12-31 02:26","Knicks vs. Jazz","Jazz","NBA","Multicoloured-Serf",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:26","Wizards vs. Raptors: O/U 229.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:26","Lindenwood Lions vs. SIUE Cougars","SIUE Cougars","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.69,-0.05,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.68,-0.06,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -341,8 +341,8 @@
 "2026-12-31 20:45","Clippers vs. Cavaliers","Cavaliers","NBA","Flaznorp",10.08,13.14,10.03,-0.05,"Open"
 "2026-12-31 20:45","Spread: Washington Capitals (-2.5)","Washington Capitals","NHL","Flaznorp",0.43,0.58,0.43,-0.00,"Open"
 
-"TOTAL (all bets)",,,,,2636.38,,2693.73,57.36,
+"TOTAL (all bets)",,,,,2636.38,,2693.74,57.37,
 "Fees paid (already in P&L)",,,,,,,23.02,,
 "Cash on hand",,,,,,,0.34,,
-"Account value",,,,,165.00,,222.36,57.36,"P&L vs $165 start"
-"Updated 2026-12-31 20:48 UTC · paper money only"
+"Account value",,,,,165.00,,222.37,57.37,"P&L vs $165 start"
+"Updated 2026-12-31 20:49 UTC · paper money only"
