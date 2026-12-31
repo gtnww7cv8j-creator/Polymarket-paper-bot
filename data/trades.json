@@ -23066,5 +23066,22 @@
     "pnl": null,
     "sourceTx": "0xbe07a2c52f5d78fbc3a9342d6fb682e2517433e225d041f92c823e7426d5661e",
     "reason": "not enough cash ($1.03) for $9.74"
+  },
+  {
+    "id": "redeem:696836993546929197022586133238856678917686034390221007620869745959594098688",
+    "time": 1798761309481,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Campbell Fighting Camels vs. UNCW Seahawks",
+    "slug": "cbb-camp-ncw-2026-12-31",
+    "outcome": "Campbell Fighting Camels",
+    "asset": "696836993546929197022586133238856678917686034390221007620869745959594098688",
+    "price": 0,
+    "shares": 3.52,
+    "usd": 0,
+    "pnl": -1.428,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
