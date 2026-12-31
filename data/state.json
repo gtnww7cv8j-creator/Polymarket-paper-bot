@@ -5259,7 +5259,7 @@
       "cost": 13.3365,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798668658015,
-      "lastPrice": 0.535,
+      "lastPrice": 0.54,
       "game": "nba-nyk-uta-2026-12-30",
       "crypto": false,
       "question": "nba-nyk-uta-2026-12-30:totals",
@@ -5331,7 +5331,7 @@
       "cost": 13.1656,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798669114085,
-      "lastPrice": 0.2657,
+      "lastPrice": 0.2362,
       "game": "nba-nop-det-2026-12-30",
       "crypto": false,
       "question": "nba-nop-det-2026-12-30:spreads",
@@ -5349,7 +5349,7 @@
       "cost": 14.6065,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798674924639,
-      "lastPrice": 0.974,
+      "lastPrice": 0.9785,
       "game": "nba-nop-det-2026-12-30",
       "crypto": false,
       "question": "nba-nop-det-2026-12-30:moneyline",
@@ -5538,7 +5538,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798682544921,
+  "updatedAt": 1798682586319,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
