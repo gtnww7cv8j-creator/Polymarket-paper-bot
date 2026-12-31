@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 14:10:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 14:11:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.45 | **$74.45** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
+| $239.57 | **$74.57** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Pacers (-26.5) | Magic | $24.55 | $24.27 | Flaznorp |
+| Spread: Pacers (-26.5) | Magic | $24.55 | $24.53 | Flaznorp |
 | Spread: Hornets (-17.5) | Spurs | $24.53 | $24.25 | Flaznorp |
 | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $22.92 | Flaznorp |
 | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 | $23.27 | Flaznorp |
@@ -19,17 +19,17 @@ _Updated Thu, 31 Dec 2026 14:10:02 GMT · paper money only · Polymarket US pric
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $18.44 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.07 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.98 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.55 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.58 | Flaznorp |
-| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.79 | Flaznorp |
+| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
-| Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.10 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
+| Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.08 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.84 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.73 | Flaznorp |
