@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 17:04:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 17:05:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $238.43 | **$73.43** | $7.57 | $83.58 | $22.66 | 36 | 125 / 99 / 50 |
+| $238.57 | **$73.57** | $7.57 | $83.58 | $22.66 | 36 | 125 / 99 / 50 |
 
 ## Open bets
 
@@ -22,7 +22,7 @@ _Updated Thu, 31 Dec 2026 17:04:08 GMT · paper money only · Polymarket US pric
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.98 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.58 | Flaznorp |
-| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.58 | Flaznorp |
+| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.74 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
@@ -33,9 +33,9 @@ _Updated Thu, 31 Dec 2026 17:04:08 GMT · paper money only · Polymarket US pric
 | Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.84 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
-| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.64 | Flaznorp |
-| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.39 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.67 | Flaznorp |
+| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
+| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.38 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.40 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
