@@ -19799,5 +19799,39 @@
     "pnl": null,
     "sourceTx": "0x523b04c71f828cc67b4fb69d286e976af45aa2239eaf08dddc61fd0f4f07b452",
     "reason": "settles 2027-01-07, more than 2 days out"
+  },
+  {
+    "id": "redeem:806195894245203862846939809083284885913919311446479714708635633719166631937",
+    "time": 1798692289797,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "76ers vs. Suns: O/U 221.5",
+    "slug": "nba-phi-phx-2026-12-30-total-221pt5",
+    "outcome": "Under",
+    "asset": "806195894245203862846939809083284885913919311446479714708635633719166631937",
+    "price": 0,
+    "shares": 2.39,
+    "usd": 0,
+    "pnl": -1.2289,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:644678153573652792980794999259741922121156499333810218626563308210186354688",
+    "time": 1798692303606,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Suns (-3.5)",
+    "slug": "nba-phi-phx-2026-12-30-spread-home-3pt5",
+    "outcome": "Suns",
+    "asset": "644678153573652792980794999259741922121156499333810218626563308210186354688",
+    "price": 1,
+    "shares": 1.2,
+    "usd": 1.2,
+    "pnl": 0.662,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
