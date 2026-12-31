@@ -22125,5 +22125,22 @@
     "pnl": null,
     "sourceTx": "0xe8ea76be604a80009f8224a26e1021e80fac6ffcd420c4b1f343e08c1b251694",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:508154435526579689494972262499345728215975785044548667632617131648529465344",
+    "time": 1798756763911,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Hawks (-11.5)",
+    "slug": "nba-mil-atl-2026-12-31-spread-home-11pt5",
+    "outcome": "Hawks",
+    "asset": "508154435526579689494972262499345728215975785044548667632617131648529465344",
+    "price": 1,
+    "shares": 12.26,
+    "usd": 12.26,
+    "pnl": 6.5604,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
