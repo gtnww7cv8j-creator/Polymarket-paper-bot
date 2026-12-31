@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:10:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:11:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $156.55 | **-$8.45** | $0.03 | -$3.73 | $20.92 | 18 | 99 / 81 / 23 |
+| $156.90 | **-$8.10** | $0.03 | -$3.73 | $20.92 | 18 | 99 / 81 / 23 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Thu, 31 Dec 2026 02:10:50 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors | Warriors | $14.35 | $13.75 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $12.28 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $13.29 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $13.78 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.98 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.38 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $6.29 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
