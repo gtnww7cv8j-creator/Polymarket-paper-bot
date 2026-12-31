@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:14:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:15:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $230.49 | **$65.49** | $0.41 | $89.23 | $22.82 | 45 | 128 / 99 / 55 |
+| $230.49 | **$65.49** | $0.37 | $89.23 | $22.82 | 46 | 128 / 99 / 55 |
 
 ## Open bets
 
@@ -52,6 +52,7 @@ _Updated Thu, 31 Dec 2026 20:14:16 GMT · paper money only · Polymarket US pric
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.07 | Multicoloured-Serf |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
+| Magic vs. Pacers | Pacers | $0.04 | $0.04 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
 | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 | $0.02 | 0xb9c7d35d |
@@ -60,6 +61,7 @@ _Updated Thu, 31 Dec 2026 20:14:16 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:14 | BUY | Magic vs. Pacers | Pacers | $0.04 |  | trader paid 0.41 · trader bet $2 vs usual $185 (0.0x) · Polymarket US aec-nba-orl-ind-2026-12-31-v2 · 0.09 contracts avg 0.409 · fee $0.00 |
 | 12-31 20:13 | BUY | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 |  | trader paid 0.4 · trader bet $4 vs usual $14 (0.3x) · Polymarket US aec-cbb-camp-ncw-2026-12-31 · 3.52 contracts avg 0.4 · fee $0.02 |
 | 12-31 20:12 | BUY | Nuggets vs. Timberwolves | Nuggets | $0.00 |  | Polymarket US /markets/aec-nba-den-min-2026-12-31-v2/book -> rate limited |
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
@@ -99,4 +101,3 @@ _Updated Thu, 31 Dec 2026 20:14:16 GMT · paper money only · Polymarket US pric
 | 12-31 08:09 | BUY | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 |  | trader paid 0.89 · trader bet $178 vs usual $7 (26.1x) · Polymarket US tsc-cbb-ntx-wichst-2026-12-31-127pt5 · 26.51 contracts avg 0.9117 over 2 price levels · fee $0.04 |
 | 12-31 08:09 | BUY | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 |  | trader paid 0.82 · trader bet $131 vs usual $7 (19.2x) · Polymarket US tsc-cbb-monm-stbr-2026-12-31-122pt5 · 28.73 contracts avg 0.84 · fee $0.08 |
 | 12-31 07:19 | BUY | Spread: Hawks (-11.5) | Hawks | $5.70 |  | trader paid 0.45 · trader bet $9 vs usual $8 (1.1x) · Polymarket US asc-nba-mil-atl-2026-12-31-pos-11pt5 · 12.26 contracts avg 0.46 · fee $0.06 |
-| 12-31 07:19 | BUY | Spread: Kings (-4.5) | Nets | $2.24 |  | trader paid 0.72 · trader bet $4 vs usual $8 (0.5x) · Polymarket US asc-nba-bkn-sac-2026-12-31-pos-4pt5 · 3.02 contracts avg 0.74 · fee $0.01 |
