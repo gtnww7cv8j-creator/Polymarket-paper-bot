@@ -262,7 +262,7 @@
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.79,0.08,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.71,0.00,"Open"
 "2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,17.84,-2.67,"Open"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -312,8 +312,8 @@
 "2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.45,-0.05,"Open"
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,0.80,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2574.43,,2647.22,72.78,
+"TOTAL (all bets)",,,,,2574.43,,2647.14,72.70,
 "Fees paid (already in P&L)",,,,,,,22.72,,
 "Cash on hand",,,,,,,0.26,,
-"Account value",,,,,165.00,,237.78,72.78,"P&L vs $165 start"
-"Updated 2026-12-31 17:31 UTC · paper money only"
+"Account value",,,,,165.00,,237.70,72.70,"P&L vs $165 start"
+"Updated 2026-12-31 17:32 UTC · paper money only"
