@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 13:00:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 13:01:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $240.17 | **$75.17** | $0.38 | $97.54 | $22.64 | 32 | 124 / 98 / 48 |
+| $240.17 | **$75.17** | $0.13 | $97.54 | $22.64 | 33 | 124 / 98 / 48 |
 
 ## Open bets
 
@@ -39,6 +39,7 @@ _Updated Thu, 31 Dec 2026 13:00:02 GMT · paper money only · Polymarket US pric
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
+| Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
@@ -47,6 +48,7 @@ _Updated Thu, 31 Dec 2026 13:00:02 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 13:00 | BUY | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 |  | trader paid 0.2300000205 · trader bet $1 vs usual $18 (0.0x) · Polymarket US atc-spl-ett-fay-2026-12-31-fay · 1.08 contracts avg 0.23 · fee $0.00 |
 | 12-31 12:50 | BUY | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 |  | trader paid 0.5 · trader bet $5 vs usual $227 (0.0x) · Polymarket US tsc-nba-mil-atl-2026-12-31-228pt5 · 0.21 contracts avg 0.51 · fee $0.00 |
 | 12-31 11:23 | BUY | Heat vs. Thunder: O/U 244.5 | Under | $0.03 |  | trader paid 0.790000672 · trader bet $0 vs usual $24 (0.0x) · Polymarket US tsc-nba-mia-okc-2026-12-31-244pt5 · 0.04 contracts avg 0.81 · fee $0.00 |
 | 12-31 08:56 | BUY | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 |  | trader paid 0.5300000211 · trader bet $9 vs usual $17 (0.5x) · Polymarket US atc-spl-neo-ahl-2027-01-01-ahl · 5.01 contracts avg 0.54 · fee $0.03 |
@@ -86,4 +88,3 @@ _Updated Thu, 31 Dec 2026 13:00:02 GMT · paper money only · Polymarket US pric
 | 12-31 05:00 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-tenst-usi-2026-12-31-137pt5/book -> rate limited |
 | 12-31 04:57 | BUY | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 |  | trader paid 0.48 · trader bet $108 vs usual $54 (2.0x) · Polymarket US tsc-cbb-portst-monst-2026-12-31-148pt5 · 20.41 contracts avg 0.48 · fee $0.11 |
 | 12-31 04:49 | SETTLED | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.92 | $0.55 | market resolved: won (Polymarket US) |
-| 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
