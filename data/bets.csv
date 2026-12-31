@@ -286,11 +286,11 @@
 "2026-12-31 05:34","North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5","Under","Sports (other)","Flaznorp",5.00,5.80,4.91,-0.09,"Open"
 "2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.28,-0.04,"Open"
 "2026-12-31 06:14","Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 06:41","Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5","Under","Sports (other)","Flaznorp",0.80,1.68,0.02,-0.78,"Open"
+"2026-12-31 06:41","Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5","Under","Sports (other)","Flaznorp",0.80,1.68,0.02,-0.78,"Lost"
 "2026-12-31 06:43","Spread: Pacers (-26.5)","Magic","NBA","Flaznorp",24.55,25.55,24.51,-0.04,"Open"
 "2026-12-31 06:45","Spread: Clippers (-10.5)","Cavaliers","NBA","Flaznorp",1.36,1.42,1.33,-0.03,"Open"
-"2026-12-31 06:50","Spread: Hornets (-17.5)","Spurs","NBA","Flaznorp",24.53,25.02,24.76,0.23,"Open"
-"2026-12-31 06:53","Spurs vs. Hornets: O/U 209.5","Over","NBA","Flaznorp",24.52,52.71,8.96,-15.56,"Open"
+"2026-12-31 06:50","Spread: Hornets (-17.5)","Spurs","NBA","Flaznorp",24.53,25.02,49.78,25.25,"Won"
+"2026-12-31 06:53","Spurs vs. Hornets: O/U 209.5","Over","NBA","Flaznorp",24.52,52.71,8.96,-15.56,"Lost"
 "2026-12-31 06:58","Spread: Appalachian State Mountaineers (-17.5)","Troy Trojans","Sports (other)","Flaznorp",8.01,9.98,9.88,1.87,"Open"
 "2026-12-31 07:14","Northern Arizona Lumberjacks vs. Weber State Wildcats","Northern Arizona Lumberjacks","Sports (other)","Flaznorp",24.19,37.51,24.20,0.02,"Open"
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,2.19,-0.05,"Open"
@@ -330,8 +330,8 @@
 "2026-12-31 20:16","Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers","Coastal Carolina Chanticleers","Sports (other)","Flaznorp",0.28,0.75,0.28,-0.00,"Open"
 "2026-12-31 20:18","Drexel Dragons vs. William & Mary Tribe","Drexel Dragons","Sports (other)","Flaznorp",0.06,1.50,0.06,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2601.68,,2666.66,64.97,
+"TOTAL (all bets)",,,,,2601.68,,2691.68,89.99,
 "Fees paid (already in P&L)",,,,,,,22.82,,
 "Cash on hand",,,,,,,0.03,,
 "Account value",,,,,165.00,,229.97,64.97,"P&L vs $165 start"
-"Updated 2026-12-31 20:36 UTC · paper money only"
+"Updated 2026-12-31 20:37 UTC · paper money only"

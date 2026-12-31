@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:36:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:37:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $229.97 | **$64.97** | $0.03 | $89.23 | $22.82 | 48 | 128 / 99 / 55 |
+| $229.97 | **$64.97** | $0.03 | $89.23 | $22.82 | 48 | 129 / 101 / 55 |
 
 ## Open bets
 
@@ -63,6 +63,9 @@ _Updated Thu, 31 Dec 2026 20:36:58 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:37 | SETTLED | Spurs vs. Hornets: O/U 209.5 | Over | $0.00 | -$24.52 | market resolved: lost (Polymarket US) |
+| 12-31 20:37 | SETTLED | Spread: Hornets (-17.5) | Spurs | $25.02 | $0.49 | market resolved: won (Polymarket US) |
+| 12-31 20:37 | SETTLED | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.00 | -$0.80 | market resolved: lost (Polymarket US) |
 | 12-31 20:18 | BUY | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 |  | trader paid 0.039 · trader bet $1 vs usual $53 (0.0x) · Polymarket US aec-cbb-drexel-wm-2026-12-31 · 1.5 contracts avg 0.04 · fee $0.00 |
 | 12-31 20:16 | BUY | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 |  | trader paid 0.38 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-loutch-coast-2026-12-31 · 0.75 contracts avg 0.37 · fee $0.00 |
 | 12-31 20:14 | BUY | Magic vs. Pacers | Pacers | $0.04 |  | trader paid 0.41 · trader bet $2 vs usual $185 (0.0x) · Polymarket US aec-nba-orl-ind-2026-12-31-v2 · 0.09 contracts avg 0.409 · fee $0.00 |
@@ -100,6 +103,3 @@ _Updated Thu, 31 Dec 2026 20:36:58 GMT · paper money only · Polymarket US pric
 | 12-31 13:00 | BUY | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 |  | trader paid 0.2300000205 · trader bet $1 vs usual $18 (0.0x) · Polymarket US atc-spl-ett-fay-2026-12-31-fay · 1.08 contracts avg 0.23 · fee $0.00 |
 | 12-31 12:50 | BUY | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 |  | trader paid 0.5 · trader bet $5 vs usual $227 (0.0x) · Polymarket US tsc-nba-mil-atl-2026-12-31-228pt5 · 0.21 contracts avg 0.51 · fee $0.00 |
 | 12-31 11:23 | BUY | Heat vs. Thunder: O/U 244.5 | Under | $0.03 |  | trader paid 0.790000672 · trader bet $0 vs usual $24 (0.0x) · Polymarket US tsc-nba-mia-okc-2026-12-31-244pt5 · 0.04 contracts avg 0.81 · fee $0.00 |
-| 12-31 08:56 | BUY | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 |  | trader paid 0.5300000211 · trader bet $9 vs usual $17 (0.5x) · Polymarket US atc-spl-neo-ahl-2027-01-01-ahl · 5.01 contracts avg 0.54 · fee $0.03 |
-| 12-31 08:21 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-152pt5/book -> rate limited |
-| 12-31 08:09 | BUY | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 |  | trader paid 0.89 · trader bet $178 vs usual $7 (26.1x) · Polymarket US tsc-cbb-ntx-wichst-2026-12-31-127pt5 · 26.51 contracts avg 0.9117 over 2 price levels · fee $0.04 |
