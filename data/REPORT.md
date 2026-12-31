@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:05:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:06:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $158.37 | **-$6.63** | $1.45 | -$9.98 | $21.24 | 25 | 103 / 83 / 36 |
+| $157.68 | **-$7.32** | $0.44 | -$9.98 | $21.24 | 27 | 103 / 83 / 36 |
 
 ## Open bets
 
@@ -15,9 +15,9 @@ _Updated Thu, 31 Dec 2026 03:05:35 GMT · paper money only · Polymarket US pric
 | Wizards vs. Raptors | Raptors | $14.36 | $20.39 | ndb1 |
 | Rockets vs. Warriors | Warriors | $14.35 | $13.06 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $20.63 | sinasinner |
-| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.33 | e46m3 |
+| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $11.23 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $8.06 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $7.58 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $14.56 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -29,6 +29,8 @@ _Updated Thu, 31 Dec 2026 03:05:35 GMT · paper money only · Polymarket US pric
 | Pelicans vs. Pistons: O/U 217.5 | Under | $0.82 | $0.82 | Flaznorp |
 | Spread: Wisconsin Badgers (-11.5) | Wisconsin Badgers | $0.74 | $0.73 | Flaznorp |
 | Spread: Suns (-3.5) | Suns | $0.54 | $0.53 | Flaznorp |
+| Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 | $0.51 | Flaznorp |
+| Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 | $0.50 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.33 | Flaznorp |
 | Wizards vs. Raptors: O/U 218.5 | Over | $0.27 | $0.27 | Flaznorp |
 | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 | $0.21 | Flaznorp |
@@ -40,6 +42,8 @@ _Updated Thu, 31 Dec 2026 03:05:35 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:06 | BUY | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 |  | trader paid 0.91 · trader bet $5 vs usual $45 (0.1x) · Polymarket US aec-cbb-mhst-tmrt-2026-12-30 · 0.55 contracts avg 0.92 · fee $0.00 |
+| 12-31 03:06 | BUY | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 |  | trader paid 0.5599999898 · trader bet $4 vs usual $45 (0.1x) · Polymarket US asc-nhl-sea-van-2026-12-30-pos-1pt5 · 0.89 contracts avg 0.56 · fee $0.00 |
 | 12-31 03:01 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 |  | Polymarket US /markets/aec-nhl-sea-van-2026-12-30/book -> rate limited |
 | 12-31 03:01 | BUY | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 |  | trader paid 0.7499999785 · trader bet $9 vs usual $47 (0.2x) · Polymarket US tsc-nhl-sea-van-2026-12-30-5pt5 · 1.23 contracts avg 0.77 · fee $0.00 |
 | 12-31 02:59 | SETTLED | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.00 | -$0.29 | market resolved: lost (Polymarket US) |
@@ -78,5 +82,3 @@ _Updated Thu, 31 Dec 2026 03:05:35 GMT · paper money only · Polymarket US pric
 | 12-31 01:35 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 |  | trader paid 0.1199999976 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-robms-ipfw-2026-12-30 · 2.54 contracts avg 0.11 · fee $0.01 |
 | 12-31 01:28 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons: O/U 131.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-robms-ipfw-2026-12-30-131pt5/book -> rate limited |
 | 12-31 01:25 | BUY | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 |  | trader paid 0.5099999889 · trader bet $10 vs usual $33 (0.3x) · Polymarket US aec-cbb-ri-stjoe-2026-12-30 · 2.94 contracts avg 0.52 · fee $0.02 |
-| 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 |  | trader paid 0.4599772541 · trader bet $9 vs usual $31 (0.3x) · Polymarket US tsc-cbb-cita-ncg-2026-12-30-142pt5 · 3.23 contracts avg 0.46 · fee $0.02 |
-| 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-cita-ncg-2026-12-30-142pt5/book -> rate limited |
