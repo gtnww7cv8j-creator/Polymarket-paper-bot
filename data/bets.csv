@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.74,-0.00,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.75,0.01,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -287,17 +287,17 @@
 "2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.26,-0.05,"Open"
 "2026-12-31 06:14","Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 06:41","Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5","Under","Sports (other)","Flaznorp",0.80,1.68,0.76,-0.04,"Open"
-"2026-12-31 06:43","Spread: Pacers (-26.5)","Magic","NBA","Flaznorp",24.55,25.55,24.24,-0.31,"Open"
+"2026-12-31 06:43","Spread: Pacers (-26.5)","Magic","NBA","Flaznorp",24.55,25.55,24.27,-0.28,"Open"
 "2026-12-31 06:45","Spread: Clippers (-10.5)","Cavaliers","NBA","Flaznorp",1.36,1.42,1.35,-0.01,"Open"
-"2026-12-31 06:50","Spread: Hornets (-17.5)","Spurs","NBA","Flaznorp",24.53,25.02,24.27,-0.26,"Open"
+"2026-12-31 06:50","Spread: Hornets (-17.5)","Spurs","NBA","Flaznorp",24.53,25.02,24.25,-0.28,"Open"
 "2026-12-31 06:53","Spurs vs. Hornets: O/U 209.5","Over","NBA","Flaznorp",24.52,52.71,21.34,-3.17,"Open"
 "2026-12-31 06:58","Spread: Appalachian State Mountaineers (-17.5)","Troy Trojans","Sports (other)","Flaznorp",8.01,9.98,7.64,-0.37,"Open"
 "2026-12-31 07:14","Northern Arizona Lumberjacks vs. Weber State Wildcats","Northern Arizona Lumberjacks","Sports (other)","Flaznorp",24.19,37.51,24.01,-0.18,"Open"
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,2.23,-0.01,"Open"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,5.64,-0.06,"Open"
 
-"TOTAL (all bets)",,,,,2512.12,,2588.81,76.69,
+"TOTAL (all bets)",,,,,2512.12,,2588.83,76.72,
 "Fees paid (already in P&L)",,,,,,,22.49,,
 "Cash on hand",,,,,,,51.68,,
-"Account value",,,,,165.00,,241.69,76.69,"P&L vs $165 start"
-"Updated 2026-12-31 07:21 UTC · paper money only"
+"Account value",,,,,165.00,,241.72,76.72,"P&L vs $165 start"
+"Updated 2026-12-31 07:22 UTC · paper money only"

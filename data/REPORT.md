@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 07:21:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 07:22:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $241.69 | **$76.69** | $51.68 | $97.54 | $22.49 | 27 | 124 / 98 / 47 |
+| $241.72 | **$76.72** | $51.68 | $97.54 | $22.49 | 27 | 124 / 98 / 47 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Pacers (-26.5) | Magic | $24.55 | $24.24 | Flaznorp |
-| Spread: Hornets (-17.5) | Spurs | $24.53 | $24.27 | Flaznorp |
+| Spread: Pacers (-26.5) | Magic | $24.55 | $24.27 | Flaznorp |
+| Spread: Hornets (-17.5) | Spurs | $24.53 | $24.25 | Flaznorp |
 | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $21.34 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.01 | Flaznorp |
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.19 | Flaznorp |
@@ -30,7 +30,7 @@ _Updated Thu, 31 Dec 2026 07:21:58 GMT · paper money only · Polymarket US pric
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.04 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.76 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.74 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.75 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.41 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
