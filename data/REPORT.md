@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:57:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:58:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $224.58 | **$59.58** | $0.08 | $66.37 | $23.02 | 52 | 130 / 101 / 60 |
+| $224.65 | **$59.65** | $0.08 | $66.37 | $23.02 | 52 | 130 / 101 / 60 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Thu, 31 Dec 2026 20:57:37 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.06 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.47 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $8.28 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $5.15 | Flaznorp |
@@ -43,7 +43,7 @@ _Updated Thu, 31 Dec 2026 20:57:37 GMT · paper money only · Polymarket US pric
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.35 | Flaznorp |
+| Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.34 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
