@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:46:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:47:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.36 | **-$9.64** | $0.19 | -$3.73 | $20.92 | 17 | 99 / 81 / 23 |
+| $155.30 | **-$9.70** | $0.19 | -$3.73 | $20.92 | 17 | 99 / 81 / 23 |
 
 ## Open bets
 
@@ -15,9 +15,9 @@ _Updated Thu, 31 Dec 2026 01:46:04 GMT · paper money only · Polymarket US pric
 | Wizards vs. Raptors | Raptors | $14.36 | $17.54 | ndb1 |
 | Rockets vs. Warriors | Warriors | $14.35 | $13.89 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $13.11 | sinasinner |
-| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.16 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $13.59 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.10 | e46m3 |
+| 76ers vs. Suns | Suns | $14.05 | $13.47 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.22 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $14.57 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
