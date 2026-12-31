@@ -209,7 +209,7 @@
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
 "2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.46,3.85,"Won"
 "2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,30.74,16.13,"Won"
-"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,26.62,12.27,"Open"
+"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,26.74,12.39,"Open"
 "2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,28.22,13.96,"Won"
 "2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,20.41,6.05,"Won"
 "2026-12-31 01:22","76ers vs. Suns: O/U 221.5","Under","NBA","Multicoloured-Serf",1.23,2.39,0.00,-1.23,"Lost"
@@ -250,7 +250,7 @@
 "2026-12-31 03:06","Morehead State Eagles vs. UT Martin Skyhawks","UT Martin Skyhawks","Sports (other)","Flaznorp",0.51,0.55,0.55,0.04,"Won"
 "2026-12-31 03:07","Morehead State Eagles vs. UT Martin Skyhawks: O/U 133.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:10","Louisville Cardinals vs. Virginia Tech Hokies","Virginia Tech Hokies","Sports (other)","Flaznorp",0.51,2.94,0.00,-0.51,"Lost"
-"2026-12-31 03:18","Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5","Over","NHL","Flaznorp",13.23,25.68,9.12,-4.10,"Open"
+"2026-12-31 03:18","Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5","Over","NHL","Flaznorp",13.23,25.68,7.35,-5.88,"Open"
 "2026-12-31 03:18","Lindenwood Lions vs. SIUE Cougars: O/U 167.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:23","East Carolina Pirates vs. Memphis Tigers","Memphis Tigers","Sports (other)","Flaznorp",6.70,6.97,6.97,0.27,"Won"
 "2026-12-31 03:27","Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5","Under","Sports (other)","Flaznorp",0.42,0.72,0.00,-0.42,"Lost"
@@ -263,13 +263,13 @@
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,1.19,-0.02,"Open"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.39,-0.32,"Open"
-"2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,19.10,-1.42,"Open"
+"2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,19.19,-1.33,"Open"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
-"2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
-"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.43,-0.01,"Open"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
+"2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.15,-0.00,"Open"
+"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.41,-0.03,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.41,0.00,"Open"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -284,8 +284,8 @@
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.05,-0.01,"Open"
 "2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
 
-"TOTAL (all bets)",,,,,2389.90,,2472.54,82.63,
+"TOTAL (all bets)",,,,,2389.90,,2470.92,81.02,
 "Fees paid (already in P&L)",,,,,,,21.88,,
 "Cash on hand",,,,,,,121.66,,
-"Account value",,,,,165.00,,247.63,82.63,"P&L vs $165 start"
-"Updated 2026-12-31 05:21 UTC · paper money only"
+"Account value",,,,,165.00,,246.02,81.02,"P&L vs $165 start"
+"Updated 2026-12-31 05:22 UTC · paper money only"
