@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:26:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:27:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $262.07 | **$97.07** | $121.66 | $93.67 | $21.88 | 22 | 121 / 95 / 46 |
+| $257.66 | **$92.66** | $121.66 | $93.67 | $21.88 | 22 | 121 / 95 / 46 |
 
 ## Open bets
 
@@ -14,12 +14,12 @@ _Updated Thu, 31 Dec 2026 05:26:22 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
 | Rockets vs. Warriors | Warriors | $14.35 | $31.07 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $4.99 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $1.57 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $17.61 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.48 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $8.72 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $7.73 | 0xf5592765 |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $4.36 | bobobobooo |
 | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 | $1.19 | Flaznorp |
