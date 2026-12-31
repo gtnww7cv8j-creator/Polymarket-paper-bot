@@ -5439,7 +5439,7 @@
       "cost": 9.9068,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693027179,
-      "lastPrice": 0.4351,
+      "lastPrice": 0.44,
       "game": "cbb-portst-monst-2026-12-31",
       "crypto": false,
       "question": "cbb-portst-monst-2026-12-31:totals",
@@ -5457,7 +5457,7 @@
       "cost": 1.064,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693293490,
-      "lastPrice": 0.62,
+      "lastPrice": 0.6141,
       "game": "cbb-arkst-jmad-2026-12-31",
       "crypto": false,
       "question": "cbb-arkst-jmad-2026-12-31:totals",
@@ -5493,7 +5493,7 @@
       "cost": 4.998,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798695266383,
-      "lastPrice": 0.8266,
+      "lastPrice": 0.83,
       "game": "cbb-ncat-elon-2026-12-31",
       "crypto": false,
       "question": "cbb-ncat-elon-2026-12-31:totals",
@@ -5826,7 +5826,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798731461031,
+  "updatedAt": 1798731569963,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
