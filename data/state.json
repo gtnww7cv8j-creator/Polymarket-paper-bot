@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 0.0839,
-  "realizedPnl": 42.1616,
+  "cash": 5.8839,
+  "realizedPnl": 42.9636,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5313,7 +5313,7 @@
       "cost": 0.2793,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798690094386,
-      "lastPrice": 0.37,
+      "lastPrice": 0.38,
       "game": "cbb-flint-nmxst-2026-12-31",
       "crypto": false,
       "question": "cbb-flint-nmxst-2026-12-31:totals",
@@ -5367,7 +5367,7 @@
       "cost": 9.9068,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693027179,
-      "lastPrice": 0.3,
+      "lastPrice": 0.37,
       "game": "cbb-portst-monst-2026-12-31",
       "crypto": false,
       "question": "cbb-portst-monst-2026-12-31:totals",
@@ -5410,24 +5410,6 @@
       "usSlug": "asc-epl-lee-eve-2027-01-01-neg-2pt5",
       "usLong": false,
       "fees": 0.04
-    },
-    "558603482495236514080566368059831603415378918865974434993676824810748903425": {
-      "asset": "558603482495236514080566368059831603415378918865974434993676824810748903425",
-      "conditionId": "0x013c288abb0d0590fb8dee1152d2b68a61000000000000000000000000000000",
-      "title": "North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5",
-      "slug": "cbb-ncat-elon-2026-12-31-total-163pt5",
-      "outcome": "Under",
-      "shares": 5.8,
-      "cost": 4.998,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798695266383,
-      "lastPrice": 0.99,
-      "game": "cbb-ncat-elon-2026-12-31",
-      "crypto": false,
-      "question": "cbb-ncat-elon-2026-12-31:totals",
-      "usSlug": "tsc-cbb-ncat-elon-2026-12-31-163pt5",
-      "usLong": false,
-      "fees": 0.01
     },
     "1302010846792565677088513064742333430571692885155969502497470130656456474625": {
       "asset": "1302010846792565677088513064742333430571692885155969502497470130656456474625",
@@ -5493,7 +5475,7 @@
       "cost": 24.1864,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798701271241,
-      "lastPrice": 0.7057,
+      "lastPrice": 0.6452,
       "game": "cbb-narz-webst-2026-12-31",
       "crypto": false,
       "question": "cbb-narz-webst-2026-12-31:moneyline",
@@ -6132,7 +6114,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798751893544,
+  "updatedAt": 1798751989485,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
