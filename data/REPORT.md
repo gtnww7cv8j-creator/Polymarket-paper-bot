@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:24:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:25:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $203.52 | **$38.52** | $0.08 | $42.96 | $23.10 | 54 | 131 / 102 / 63 |
+| $202.92 | **$37.92** | $0.08 | $42.96 | $23.10 | 54 | 131 / 102 / 63 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Thu, 31 Dec 2026 21:24:25 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $4.04 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $8.52 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.95 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $7.05 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
@@ -26,7 +26,7 @@ _Updated Thu, 31 Dec 2026 21:24:25 GMT · paper money only · Polymarket US pric
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.20 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
-| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
+| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
 | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.36 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
@@ -36,7 +36,7 @@ _Updated Thu, 31 Dec 2026 21:24:25 GMT · paper money only · Polymarket US pric
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.85 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.66 | Flaznorp |
