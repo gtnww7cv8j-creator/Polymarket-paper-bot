@@ -1,31 +1,31 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:26:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:27:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $153.05 | **-$11.95** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 22 |
+| $153.88 | **-$11.12** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 22 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $21.39 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $12.57 | BreakTheBank |
-| Wizards vs. Raptors | Raptors | $14.36 | $17.51 | ndb1 |
-| Rockets vs. Warriors | Warriors | $14.35 | $13.71 | skk1ch |
-| Miami (FL) vs. Utah | Utah | $14.26 | $8.90 | sinasinner |
-| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.16 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $13.45 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.86 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $17.67 | BreakTheBank |
+| Pelicans vs. Pistons | Pistons | $14.61 | $12.48 | BreakTheBank |
+| Wizards vs. Raptors | Raptors | $14.36 | $16.96 | ndb1 |
+| Rockets vs. Warriors | Warriors | $14.35 | $13.89 | skk1ch |
+| Miami (FL) vs. Utah | Utah | $14.26 | $13.40 | sinasinner |
+| Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.10 | e46m3 |
+| 76ers vs. Suns | Suns | $14.05 | $13.50 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $13.10 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.38 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Pistons (-10.5) | Pelicans | $13.17 | $18.55 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.54 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $1.53 | Flaznorp |
-| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $1.49 | Flaznorp |
-| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.22 | Multicoloured-Serf |
-| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.66 | Flaznorp |
+| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $1.55 | Flaznorp |
+| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.20 | Multicoloured-Serf |
+| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.77 | Flaznorp |
 
 ## Latest trades
 
