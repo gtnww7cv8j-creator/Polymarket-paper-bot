@@ -201,14 +201,14 @@
 "2026-12-30 21:18","Will Chelsea FC win on 2026-12-30?","Yes","Soccer","xtxpleasecallme",16.08,20.01,20.01,3.93,"Won"
 "2026-12-30 21:39","Penn State vs. Kentucky","Penn State","College Football","juice-fruit",15.62,48.88,48.88,33.26,"Won"
 "2026-12-30 21:42","California Golden Bears vs. North Carolina Tar Heels: O/U 155.5","Over","Sports (other)","xtxpleasecallme",10.28,17.27,0.00,-10.28,"Lost"
-"2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.12,-14.06,"Open"
-"2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,7.93,-5.41,"Open"
-"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,12.49,-1.56,"Open"
-"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,14.56,1.30,"Open"
-"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.50,-0.50,"Open"
+"2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.33,-13.85,"Open"
+"2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,6.87,-6.47,"Open"
+"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,12.69,-1.35,"Open"
+"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,14.69,1.43,"Open"
+"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.45,-0.55,"Open"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
 "2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.46,3.85,"Won"
-"2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,25.73,11.12,"Open"
+"2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,27.30,12.69,"Open"
 "2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,13.01,-1.34,"Open"
 "2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,14.38,0.12,"Open"
 "2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,20.05,5.70,"Open"
@@ -239,9 +239,10 @@
 "2026-12-31 02:50","South Florida Bulls vs. Tulsa Golden Hurricane","South Florida Bulls","Weather","Flaznorp",14.82,65.38,14.58,-0.24,"Open"
 "2026-12-31 02:50","Spread: Raptors (-11.5)","Raptors","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:52","Colorado State Rams vs. Wisconsin Badgers","Colorado State Rams","Sports (other)","Flaznorp",2.39,46.80,2.34,-0.05,"Open"
+"2026-12-31 02:53","Spread: Wisconsin Badgers (-11.5)","Wisconsin Badgers","Sports (other)","Flaznorp",0.74,3.84,0.73,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2279.93,,2265.07,-14.85,
-"Fees paid (already in P&L)",,,,,,,21.23,,
-"Cash on hand",,,,,,,1.38,,
-"Account value",,,,,165.00,,150.15,-14.85,"P&L vs $165 start"
-"Updated 2026-12-31 02:53 UTC · paper money only"
+"TOTAL (all bets)",,,,,2280.67,,2266.80,-13.86,
+"Fees paid (already in P&L)",,,,,,,21.24,,
+"Cash on hand",,,,,,,0.64,,
+"Account value",,,,,165.00,,151.14,-13.86,"P&L vs $165 start"
+"Updated 2026-12-31 02:54 UTC · paper money only"
