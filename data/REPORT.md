@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:26:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:27:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $149.41 | **-$15.59** | $2.01 | -$2.00 | $20.92 | 20 | 100 / 81 / 26 |
+| $149.41 | **-$15.59** | $2.01 | -$2.00 | $20.92 | 20 | 100 / 81 / 30 |
 
 ## Open bets
 
@@ -35,6 +35,10 @@ _Updated Thu, 31 Dec 2026 02:26:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:27 | BUY | George Washington Revolutionaries vs. Loyola Chicago Ramblers | Loyola Chicago Ramblers | $0.00 |  | Polymarket US /markets/aec-cbb-geows-loych-2026-12-30/book -> rate limited |
+| 12-31 02:26 | BUY | Lindenwood Lions vs. SIUE Cougars | SIUE Cougars | $0.00 |  | Polymarket US /markets/aec-cbb-jac-siue-2026-12-30/book -> rate limited |
+| 12-31 02:26 | BUY | Wizards vs. Raptors: O/U 229.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-was-tor-2026-12-30-229pt5/bbo -> rate limited |
+| 12-31 02:26 | BUY | Knicks vs. Jazz | Jazz | $0.00 |  | Polymarket US /markets/aec-nba-ny-uta-2026-12-30-v2/book -> rate limited |
 | 12-31 02:25 | BUY | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 |  | trader paid 0.889999986 · trader bet $4 vs usual $68 (0.1x) · Polymarket US asc-cbb-arkst-jmad-2026-12-31-neg-12pt5 · 0.36 contracts avg 0.91 · fee $0.00 |
 | 12-31 02:25 | BUY | Colorado State Rams vs. Wisconsin Badgers: O/U 144.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-colst-wisc-2026-12-30-144pt5/book -> rate limited |
 | 12-31 02:24 | BUY | Spread: Celtics (-15.5) | Celtics | $0.00 |  | Polymarket US /markets/asc-nba-bos-chi-2026-12-30-neg-15pt5/book -> rate limited |
@@ -71,7 +75,3 @@ _Updated Thu, 31 Dec 2026 02:26:20 GMT · paper money only · Polymarket US pric
 | 12-30 22:10 | SETTLED | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $0.00 | -$24.36 | market resolved: lost (Polymarket US) |
 | 12-30 21:55 | BUY | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 |  | trader paid 0.8468378103 · trader bet $25 vs usual $5 (5.0x) · Polymarket US tc-temp-laxhigh-2026-12-30-gte64lt65f · 16.48 contracts avg 0.8582 over 2 price levels · fee $0.04 |
 | 12-30 21:42 | BUY | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 |  | trader paid 0.579999994 · trader bet $26 vs usual $13 (2.1x) · Polymarket US tsc-cbb-cah-ncar-2026-12-30-155pt5 · 17.27 contracts avg 0.59 · fee $0.09 |
-| 12-30 21:41 | SETTLED | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $18.22 | $0.35 | market resolved: won (Polymarket US) |
-| 12-30 21:40 | SETTLED | Will Crystal Palace FC win on 2026-12-30? | No | $29.10 | $7.74 | market resolved: won (Polymarket US) |
-| 12-30 21:39 | SETTLED | Will Newcastle United FC win on 2026-12-30? | Yes | $0.00 | -$23.49 | market resolved: lost (Polymarket US) |
-| 12-30 21:39 | BUY | Penn State vs. Kentucky | Penn State | $15.62 |  | trader paid 0.3207458592 · trader bet $11121 vs usual $372 (29.9x) · Polymarket US aec-cfb-pennst-uk-2026-12-30 · 48.88 contracts avg 0.315 · fee $0.22 |
