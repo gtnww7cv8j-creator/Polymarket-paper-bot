@@ -12563,24 +12563,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xfc0e7f02ef61a148ce745987c8e5d8ef24c60e04a1d671036fb986ac2b31d04e:736707001886461017616442397598209753566906516986293588195970665015458922496:SELL",
-    "time": 1798671772827,
-    "status": "SKIPPED",
-    "side": "SELL",
-    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
-    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
-    "title": "Bitcoin Up or Down - December 30, 6:00PM-6:05PM ET",
-    "slug": "btc-updown-5m-1798671600",
-    "outcome": "Up",
-    "asset": "736707001886461017616442397598209753566906516986293588195970665015458922496",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xfc0e7f02ef61a148ce745987c8e5d8ef24c60e04a1d671036fb986ac2b31d04e",
-    "reason": "no matching position to sell"
-  },
-  {
     "id": "0xfc98ea4687d061205c75d2589a4734f9fe3e9f4ce7ae7f40bc6540737d4ac8a9:917839346301281104196191824555619813930000098039680103378247596097578991617:BUY",
     "time": 1798671905862,
     "status": "SKIPPED",
@@ -18050,5 +18032,23 @@
     "pnl": null,
     "sourceTx": "0xaaa399e9dc23af2850766560e424a922d900e97abfd09bc19bfa5ca97e89aad2",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x70230d853c285e85c091d53755fd782f185a3f1760baee52d3386f16806c32d9:714541880789191613896962447240534187515265068228061410328466223484551299073:BUY",
+    "time": 1798675809539,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "Miami (FL) vs. Utah: O/U 59.5",
+    "slug": "cfb-mia-utah-2026-12-30-total-59pt5",
+    "outcome": "Under",
+    "asset": "714541880789191613896962447240534187515265068228061410328466223484551299073",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x70230d853c285e85c091d53755fd782f185a3f1760baee52d3386f16806c32d9",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
