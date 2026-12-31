@@ -1,25 +1,25 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:17:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:18:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.27 | **-$12.73** | $5.42 | -$3.73 | $20.86 | 12 | 99 / 81 / 21 |
+| $152.77 | **-$12.23** | $5.42 | -$3.73 | $20.86 | 12 | 99 / 81 / 21 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $20.60 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $12.81 | BreakTheBank |
-| Wizards vs. Raptors | Raptors | $14.36 | $17.52 | ndb1 |
+| Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $20.76 | BreakTheBank |
+| Pelicans vs. Pistons | Pistons | $14.61 | $12.61 | BreakTheBank |
+| Wizards vs. Raptors | Raptors | $14.36 | $17.54 | ndb1 |
 | Rockets vs. Warriors | Warriors | $14.35 | $13.71 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $9.03 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.10 | e46m3 |
 | 76ers vs. Suns | Suns | $14.05 | $13.45 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $12.98 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Pistons (-10.5) | Pelicans | $13.17 | $18.04 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pistons (-10.5) | Pelicans | $13.17 | $18.55 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.59 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 
