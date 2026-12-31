@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:00:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:01:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $247.54 | **$82.54** | $92.37 | $80.83 | $21.83 | 29 | 115 / 92 / 45 |
+| $242.71 | **$77.71** | $91.31 | $80.83 | $21.84 | 30 | 115 / 92 / 46 |
 
 ## Open bets
 
@@ -14,18 +14,19 @@ _Updated Thu, 31 Dec 2026 05:00:38 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors | Warriors | $14.35 | $17.03 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $23.79 | 0xf5592765 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $15.61 | 0xf5592765 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $11.15 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $10.40 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.80 | Flaznorp |
 | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.08 | $9.07 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.90 | Flaznorp |
-| Spread: Rockets (-5.5) | Warriors | $5.00 | $6.53 | 0xf5592765 |
+| Spread: Rockets (-5.5) | Warriors | $5.00 | $6.17 | 0xf5592765 |
 | Knicks vs. Jazz | Knicks | $5.00 | $7.61 | Multicoloured-Serf |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $1.29 | bobobobooo |
 | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 | $1.19 | Flaznorp |
+| Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.05 | Flaznorp |
 | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.04 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.72 | Flaznorp |
@@ -44,6 +45,8 @@ _Updated Thu, 31 Dec 2026 05:00:38 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 |  | trader paid 0.61 · trader bet $3 vs usual $15 (0.2x) · Polymarket US tsc-cbb-arkst-jmad-2026-12-31-157pt5 · 1.7 contracts avg 0.62 · fee $0.01 |
+| 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-arkst-jmad-2026-12-31-165pt5/book -> rate limited |
 | 12-31 05:00 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-tenst-usi-2026-12-31-137pt5/book -> rate limited |
 | 12-31 04:57 | BUY | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 |  | trader paid 0.48 · trader bet $108 vs usual $54 (2.0x) · Polymarket US tsc-cbb-portst-monst-2026-12-31-148pt5 · 20.41 contracts avg 0.48 · fee $0.11 |
 | 12-31 04:49 | SETTLED | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.92 | $0.55 | market resolved: won (Polymarket US) |
@@ -82,5 +85,3 @@ _Updated Thu, 31 Dec 2026 05:00:38 GMT · paper money only · Polymarket US pric
 | 12-31 03:35 | SETTLED | Wizards vs. Raptors: O/U 218.5 | Over | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-31 03:35 | SETTLED | Spread: Celtics (-10.5) | Celtics | $2.56 | $1.60 | market resolved: won (Polymarket US) |
 | 12-31 03:35 | SETTLED | Celtics vs. Bulls: O/U 224.5 | Over | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
-| 12-31 03:31 | BUY | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.26 |  | trader paid 0.359999989 · trader bet $1 vs usual $26 (0.1x) · Polymarket US tsc-cbb-ecar-mphs-2026-12-30-160pt5 · 0.74 contracts avg 0.35 · fee $0.00 |
-| 12-31 03:28 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 145.5 | Over | $2.04 |  | trader paid 0.5700000175 · trader bet $12 vs usual $29 (0.4x) · Polymarket US tsc-cbb-jac-siue-2026-12-30-145pt5 · 3.67 contracts avg 0.55 · fee $0.02 |
