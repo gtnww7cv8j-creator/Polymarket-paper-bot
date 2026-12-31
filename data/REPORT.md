@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:16:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:17:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $246.01 | **$81.01** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
+| $246.00 | **$81.00** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
 
 ## Open bets
 
@@ -24,7 +24,7 @@ _Updated Thu, 31 Dec 2026 06:16:42 GMT · paper money only · Polymarket US pric
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.74 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.66 | Flaznorp |
-| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.42 | Flaznorp |
+| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.41 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.42 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.31 | Flaznorp |
