@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:05:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:06:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $229.58 | **$64.58** | $0.27 | $84.33 | $22.73 | 42 | 126 / 99 / 52 |
+| $229.58 | **$64.58** | $0.01 | $84.33 | $22.73 | 43 | 126 / 99 / 52 |
 
 ## Open bets
 
@@ -42,6 +42,7 @@ _Updated Thu, 31 Dec 2026 20:05:56 GMT · paper money only · Polymarket US pric
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.35 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.30 | Flaznorp |
+| Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
 | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
 | Florida vs. Nebraska | Nebraska | $0.17 | $0.17 | Multicoloured-Serf |
@@ -57,6 +58,7 @@ _Updated Thu, 31 Dec 2026 20:05:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:06 | BUY | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 |  | trader paid 0.4900001785 · trader bet $1 vs usual $18 (0.1x) · Polymarket US tsc-cbb-loutch-coast-2026-12-31-135pt5 · 0.52 contracts avg 0.5 · fee $0.00 |
 | 12-31 20:04 | BUY | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.03 |  | trader paid 0.4900000484 · trader bet $2 vs usual $372 (0.0x) · Polymarket US tsc-nba-lac-cle-2026-12-31-230pt5 · 0.06 contracts avg 0.5 · fee $0.00 |
 | 12-31 20:01 | BUY | Florida vs. Nebraska | Nebraska | $0.17 |  | trader paid 0.109 · trader bet $9 vs usual $271 (0.0x) · Polymarket US aec-cfb-fl-nebr-2026-12-31 · 1.54 contracts avg 0.11 · fee $0.00 |
 | 12-31 20:01 | BUY | Spread: Knicks (-2.5) | Knicks | $0.04 |  | trader paid 0.47 · trader bet $2 vs usual $271 (0.0x) · Polymarket US asc-nba-ny-pho-2026-12-31-neg-2pt5 · 0.09 contracts avg 0.43 · fee $0.00 |
@@ -96,4 +98,3 @@ _Updated Thu, 31 Dec 2026 20:05:56 GMT · paper money only · Polymarket US pric
 | 12-31 06:31 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $4.96 | $3.65 | market resolved: won (Polymarket US) |
 | 12-31 06:14 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-csu-utahv-2026-12-31-136pt5/book -> rate limited |
 | 12-31 05:59 | SETTLED | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $0.00 | -$1.21 | market resolved: lost (Polymarket US) |
-| 12-31 05:59 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $0.00 | -$13.23 | market resolved: lost (Polymarket US) |
