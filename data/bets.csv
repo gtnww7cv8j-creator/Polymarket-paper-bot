@@ -204,16 +204,16 @@
 "2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.11,-14.07,"Open"
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,13.22,-0.12,"Open"
 "2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,13.57,-0.47,"Open"
-"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,13.24,-0.02,"Open"
-"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.77,-0.23,"Open"
+"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,13.38,0.12,"Open"
+"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.72,-0.28,"Open"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,9.84,-3.33,"Open"
-"2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,15.98,1.38,"Open"
+"2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,16.02,1.42,"Open"
 "2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,13.98,-0.63,"Open"
-"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,14.20,-0.15,"Open"
-"2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,13.82,-0.44,"Open"
+"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,14.01,-0.34,"Open"
+"2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,13.97,-0.29,"Open"
 
-"TOTAL (all bets)",,,,,2239.84,,2218.14,-21.70,
+"TOTAL (all bets)",,,,,2239.84,,2218.23,-21.61,
 "Fees paid (already in P&L)",,,,,,,20.77,,
 "Cash on hand",,,,,,,19.78,,
-"Account value",,,,,165.00,,143.30,-21.70,"P&L vs $165 start"
-"Updated 2026-12-31 00:31 UTC · paper money only"
+"Account value",,,,,165.00,,143.39,-21.61,"P&L vs $165 start"
+"Updated 2026-12-31 00:32 UTC · paper money only"
