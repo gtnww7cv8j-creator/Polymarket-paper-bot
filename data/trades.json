@@ -19660,5 +19660,22 @@
     "pnl": null,
     "sourceTx": "0xf2cc1ded8e40e77c6250c8125d3805f436541506a1781b67ac8b6cb4a1c8dd2e",
     "reason": "overlaps a bet we hold: Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 (Over)"
+  },
+  {
+    "id": "redeem:796938542912888803250478936999825213766257742085031055532371423576069242881",
+    "time": 1798690277467,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Morehead State Eagles vs. UT Martin Skyhawks",
+    "slug": "cbb-mhst-tmrt-2026-12-30",
+    "outcome": "UT Martin Skyhawks",
+    "asset": "796938542912888803250478936999825213766257742085031055532371423576069242881",
+    "price": 1,
+    "shares": 0.55,
+    "usd": 0.55,
+    "pnl": 0.044,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
