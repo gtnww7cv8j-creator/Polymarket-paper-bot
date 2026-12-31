@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:27:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:28:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $180.71 | **$15.71** | $2.89 | -$6.77 | $21.40 | 25 | 107 / 85 / 37 |
+| $180.71 | **$15.71** | $2.46 | -$6.77 | $21.40 | 26 | 107 / 85 / 38 |
 
 ## Open bets
 
@@ -30,6 +30,7 @@ _Updated Thu, 31 Dec 2026 03:27:16 GMT · paper money only · Polymarket US pric
 | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.51 | $0.50 | Flaznorp |
 | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.51 | $0.51 | Flaznorp |
 | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.50 | $0.50 | Flaznorp |
+| Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 | $0.42 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Wizards vs. Raptors: O/U 218.5 | Over | $0.27 | $0.27 | Flaznorp |
 | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 | $0.57 | Flaznorp |
@@ -40,6 +41,8 @@ _Updated Thu, 31 Dec 2026 03:27:16 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
+| 12-31 03:27 | BUY | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 |  | trader paid 0.5999999557 · trader bet $3 vs usual $32 (0.1x) · Polymarket US tsc-cbb-mhst-tmrt-2026-12-30-141pt5 · 0.72 contracts avg 0.59 · fee $0.00 |
 | 12-31 03:26 | SETTLED | Spread: Raptors (-6.5) | Raptors | $1.94 | $0.14 | market resolved: won (Polymarket US) |
 | 12-31 03:26 | SETTLED | Spread: Wisconsin Badgers (-11.5) | Wisconsin Badgers | $0.00 | -$0.74 | market resolved: lost (Polymarket US) |
 | 12-31 03:24 | SETTLED | Colorado State Rams vs. Wisconsin Badgers | Colorado State Rams | $0.00 | -$2.39 | market resolved: lost (Polymarket US) |
@@ -78,5 +81,3 @@ _Updated Thu, 31 Dec 2026 03:27:16 GMT · paper money only · Polymarket US pric
 | 12-31 02:27 | BUY | George Washington Revolutionaries vs. Loyola Chicago Ramblers | Loyola Chicago Ramblers | $0.00 |  | Polymarket US /markets/aec-cbb-geows-loych-2026-12-30/book -> rate limited |
 | 12-31 02:26 | BUY | Lindenwood Lions vs. SIUE Cougars | SIUE Cougars | $0.00 |  | Polymarket US /markets/aec-cbb-jac-siue-2026-12-30/book -> rate limited |
 | 12-31 02:26 | BUY | Wizards vs. Raptors: O/U 229.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-was-tor-2026-12-30-229pt5/bbo -> rate limited |
-| 12-31 02:26 | BUY | Knicks vs. Jazz | Jazz | $0.00 |  | Polymarket US /markets/aec-nba-ny-uta-2026-12-30-v2/book -> rate limited |
-| 12-31 02:25 | BUY | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 |  | trader paid 0.889999986 · trader bet $4 vs usual $68 (0.1x) · Polymarket US asc-cbb-arkst-jmad-2026-12-31-neg-12pt5 · 0.36 contracts avg 0.91 · fee $0.00 |
