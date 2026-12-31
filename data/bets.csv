@@ -244,7 +244,7 @@
 "2026-12-31 02:57","Wizards vs. Raptors: O/U 218.5","Over","NBA","Flaznorp",0.27,0.93,0.00,-0.27,"Lost"
 "2026-12-31 02:58","Spread: Seattle Kraken (-1.5)","Seattle Kraken","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 02:58","East Carolina Pirates vs. Memphis Tigers: O/U 170.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:01","Seattle Kraken vs. Vancouver Canucks: O/U 5.5","Over","NHL","Flaznorp",0.95,1.23,0.04,-0.91,"Open"
+"2026-12-31 03:01","Seattle Kraken vs. Vancouver Canucks: O/U 5.5","Over","NHL","Flaznorp",0.95,1.23,0.04,-0.91,"Lost"
 "2026-12-31 03:01","Seattle Kraken vs. Vancouver Canucks","Seattle Kraken","NHL","Flaznorp",0.62,2.65,0.08,-0.54,"Open"
 "2026-12-31 03:06","Spread: Vancouver Canucks (-1.5)","Vancouver Canucks","NHL","Flaznorp",0.50,0.89,0.77,0.27,"Open"
 "2026-12-31 03:06","Morehead State Eagles vs. UT Martin Skyhawks","UT Martin Skyhawks","Sports (other)","Flaznorp",0.51,0.55,0.55,0.04,"Won"
@@ -282,9 +282,10 @@
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.05,-0.01,"Open"
+"2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
 
-"TOTAL (all bets)",,,,,2370.82,,2461.39,90.57,
-"Fees paid (already in P&L)",,,,,,,21.84,,
-"Cash on hand",,,,,,,115.64,,
-"Account value",,,,,165.00,,255.57,90.57,"P&L vs $165 start"
-"Updated 2026-12-31 05:11 UTC · paper money only"
+"TOTAL (all bets)",,,,,2389.90,,2480.44,90.53,
+"Fees paid (already in P&L)",,,,,,,21.88,,
+"Cash on hand",,,,,,,96.55,,
+"Account value",,,,,165.00,,255.53,90.53,"P&L vs $165 start"
+"Updated 2026-12-31 05:12 UTC · paper money only"
