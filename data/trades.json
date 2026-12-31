@@ -12580,24 +12580,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xcf2e242d3c5d8c92b256aa104d9f0f89ce1643ec33711f1d65a79f11363770db:616022455911246020646932411873192167255784272956563187601786296717998555137:BUY",
-    "time": 1798673184397,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
-    "traderName": "BreakTheBank",
-    "title": "Miami (FL) vs. Utah: O/U 57.5",
-    "slug": "cfb-mia-utah-2026-12-30-total-57pt5",
-    "outcome": "Under",
-    "asset": "616022455911246020646932411873192167255784272956563187601786296717998555137",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xcf2e242d3c5d8c92b256aa104d9f0f89ce1643ec33711f1d65a79f11363770db",
-    "reason": "slippage: average fill 0.42 vs trader's 0.4000000002 (5% higher, max 3%)"
-  },
-  {
     "id": "0x34f83cd441f783b6b0bec030c72079a1729c4609318a186ebc0abb80d98039ef:1156891434628035639858436418157153445774210441964562639814208668863232475648:BUY",
     "time": 1798673256602,
     "status": "SKIPPED",
@@ -18050,5 +18032,23 @@
     "pnl": null,
     "sourceTx": "0xd6bc3e2b3232481e93b0c3856445533377599166688dedaa6950cff710629ff4",
     "reason": "settles 2027-03-01, more than 2 days out"
+  },
+  {
+    "id": "0x93a349c13c1d5ec378476dc0333253ee76d43f3290ffae5938be09ff2966bf8d:874241109247861991346613518871000365624453808970887645617168167880030683136:BUY",
+    "time": 1798676425838,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will Trump speak to Flávio Bolsonaro by January 31, 2027?",
+    "slug": "will-trump-speak-to-flavio-bolsonaro-by-january-31-2027",
+    "outcome": "Yes",
+    "asset": "874241109247861991346613518871000365624453808970887645617168167880030683136",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x93a349c13c1d5ec378476dc0333253ee76d43f3290ffae5938be09ff2966bf8d",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
