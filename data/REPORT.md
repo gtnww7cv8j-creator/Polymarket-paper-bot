@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:15:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:16:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.89 | **$44.89** | $33.22 | $61.00 | $23.40 | 53 | 140 / 107 / 71 |
+| $209.88 | **$44.88** | $32.63 | $61.00 | $23.41 | 54 | 140 / 107 / 72 |
 
 ## Open bets
 
@@ -42,6 +42,7 @@ _Updated Thu, 31 Dec 2026 23:15:30 GMT · paper money only · Polymarket US pric
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.67 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
+| Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | justwins |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
@@ -68,6 +69,9 @@ _Updated Thu, 31 Dec 2026 23:15:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:15 | BUY | Spread: Bengals (-10.5) | Ravens | $0.59 |  | trader paid 0.4900000555 · trader bet $3 vs usual $29 (0.1x) · Polymarket US asc-nfl-bal-cin-2026-12-31-pos-10pt5 · 1.17 contracts avg 0.495 · fee $0.01 |
+| 12-31 23:15 | BUY | Cal Poly Mustangs vs. UC Riverside Highlanders | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/aec-cbb-calpol-ucrvs-2026-12-31/bbo -> rate limited |
+| 12-31 23:15 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-158pt5/book -> rate limited |
 | 12-31 23:15 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-158pt5/book -> rate limited |
 | 12-31 23:15 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
 | 12-31 23:14 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
@@ -105,6 +109,3 @@ _Updated Thu, 31 Dec 2026 23:15:30 GMT · paper money only · Polymarket US pric
 | 12-31 21:43 | BUY | Bucks vs. Hawks | Bucks | $0.00 |  | Polymarket US /markets/aec-nba-mil-atl-2026-12-31-v2/book -> rate limited |
 | 12-31 21:41 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.70 | $0.64 | market resolved: won (Polymarket US) |
 | 12-31 21:40 | SETTLED | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.36 | $0.03 | market resolved: won (Polymarket US) |
-| 12-31 21:23 | BUY | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 |  | trader paid 0.14 · trader bet $1 vs usual $11 (0.1x) · Polymarket US aec-cbb-jax-txa-2026-12-31 · 5 contracts avg 0.13 · fee $0.01 |
-| 12-31 21:22 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 |  | trader paid 0.3899999632 · trader bet $4 vs usual $10 (0.4x) · Polymarket US aec-nhl-car-det-2026-12-31 · 4.89 contracts avg 0.39 · fee $0.02 |
-| 12-31 21:22 | BUY | Spread: Southern Indiana Screaming Eagles (-8.5) | Southern Indiana Screaming Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-pos-8pt5/book -> rate limited |
