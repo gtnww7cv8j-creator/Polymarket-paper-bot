@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 16:07:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 16:08:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $240.03 | **$75.03** | $10.95 | $83.58 | $22.64 | 33 | 125 / 99 / 48 |
+| $240.02 | **$75.02** | $9.94 | $83.58 | $22.65 | 34 | 125 / 99 / 49 |
 
 ## Open bets
 
@@ -29,6 +29,7 @@ _Updated Thu, 31 Dec 2026 16:07:26 GMT · paper money only · Polymarket US pric
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.06 | Flaznorp |
+| Will Al Hazem SC win on 2026-12-31? | No | $1.01 | $1.00 | Flaznorp |
 | Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
@@ -48,6 +49,8 @@ _Updated Thu, 31 Dec 2026 16:07:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 16:07 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 149.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-ncol-mont-2026-12-31-149pt5/book -> rate limited |
+| 12-31 16:07 | BUY | Will Al Hazem SC win on 2026-12-31? | No | $1.01 |  | trader paid 0.4800000291 · trader bet $3 vs usual $16 (0.2x) · Polymarket US atc-spl-kho-haz-2026-12-31-haz · 2.04 contracts avg 0.49 · fee $0.01 |
 | 12-31 16:05 | SETTLED | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.90 | $0.22 | market resolved: won (Polymarket US) |
 | 12-31 15:00 | BUY | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 |  | trader paid 0.47 · trader bet $4 vs usual $286 (0.0x) · Polymarket US tsc-nba-den-min-2026-12-31-229pt5 · 0.14 contracts avg 0.48 · fee $0.00 |
 | 12-31 13:48 | BUY | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 |  | trader paid 0.5100001617 · trader bet $1 vs usual $341 (0.0x) · Polymarket US aec-nhl-mon-tb-2026-12-31 · 0.03 contracts avg 0.52 · fee $0.00 |
@@ -86,5 +89,3 @@ _Updated Thu, 31 Dec 2026 16:07:26 GMT · paper money only · Polymarket US pric
 | 12-31 05:12 | SETTLED | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.00 | -$0.95 | market resolved: lost (Polymarket US) |
 | 12-31 05:12 | BUY | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 |  | trader paid 0.88 · trader bet $19 vs usual $5 (3.8x) · Polymarket US asc-epl-lee-eve-2027-01-01-neg-2pt5 · 21.4 contracts avg 0.89 · fee $0.04 |
 | 12-31 05:11 | SETTLED | Spread: Knicks (-6.5) | Jazz | $0.30 | $0.14 | market resolved: won (Polymarket US) |
-| 12-31 05:09 | SETTLED | Knicks vs. Jazz: O/U 226.5 | Under | $24.03 | $10.69 | market resolved: won (Polymarket US) |
-| 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 |  | trader paid 0.61 · trader bet $3 vs usual $15 (0.2x) · Polymarket US tsc-cbb-arkst-jmad-2026-12-31-157pt5 · 1.7 contracts avg 0.62 · fee $0.01 |
