@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 01:27:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 01:28:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $153.88 | **-$11.12** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 22 |
+| $153.88 | **-$11.12** | $0.48 | -$3.73 | $20.91 | 16 | 99 / 81 / 23 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Thu, 31 Dec 2026 01:27:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 01:28 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons: O/U 131.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-robms-ipfw-2026-12-30-131pt5/book -> rate limited |
 | 12-31 01:25 | BUY | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 |  | trader paid 0.5099999889 · trader bet $10 vs usual $33 (0.3x) · Polymarket US aec-cbb-ri-stjoe-2026-12-30 · 2.94 contracts avg 0.52 · fee $0.02 |
 | 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 |  | trader paid 0.4599772541 · trader bet $9 vs usual $31 (0.3x) · Polymarket US tsc-cbb-cita-ncg-2026-12-30-142pt5 · 3.23 contracts avg 0.46 · fee $0.02 |
 | 12-31 01:24 | BUY | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-cita-ncg-2026-12-30-142pt5/book -> rate limited |
@@ -70,4 +71,3 @@ _Updated Thu, 31 Dec 2026 01:27:30 GMT · paper money only · Polymarket US pric
 | 12-30 20:41 | BUY | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 |  | trader paid 0.8799999992 · trader bet $85 vs usual $15 (5.7x) · Polymarket US tsc-cbb-templ-rice-2026-12-30-128pt5 · 24.2 contracts avg 0.88 · fee $0.05 |
 | 12-30 19:13 | BUY | Will Crystal Palace FC win on 2026-12-30? | No | $21.36 |  | trader paid 0.73 · trader bet $138 vs usual $29 (4.8x) · Polymarket US atc-epl-cry-bor-2026-12-30-cry · 29.1 contracts avg 0.73 · fee $0.12 |
 | 12-30 16:32 | SETTLED | Counter-Strike: South Park vs WIMOK (BO3) - United21 Christmas Cup Playoffs | South Park | $0.00 | -$6.35 | market resolved: lost (Polymarket US) |
-| 12-30 16:07 | SETTLED | Will the highest temperature in Austin be between 60°F and 61°F on December 29? | No | $3.18 | $0.19 | market resolved: won (Polymarket US) |
