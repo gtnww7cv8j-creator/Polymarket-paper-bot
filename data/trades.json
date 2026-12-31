@@ -22326,5 +22326,39 @@
     "pnl": null,
     "sourceTx": "0x110a88588cee13e5fde1ebb26d07d1e2b9c7a5e39e0a060cc083dd074e282fa6",
     "reason": "not enough cash ($0.10) for $0.49"
+  },
+  {
+    "id": "redeem:769267545157579941718695984861105129504321714751592337870390730052687888384",
+    "time": 1798757713632,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Spread: Florida (-1.5)",
+    "slug": "cfb-fl-nebr-2026-12-31-spread-away-1pt5",
+    "outcome": "Florida",
+    "asset": "769267545157579941718695984861105129504321714751592337870390730052687888384",
+    "price": 0,
+    "shares": 0.71,
+    "usd": 0,
+    "pnl": -0.3373,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:462975268327544533412965733704614397146392782587532538699341758613854093312",
+    "time": 1798757727821,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Elon Phoenix (-7.5)",
+    "slug": "cbb-ncat-elon-2026-12-31-spread-home-7pt5",
+    "outcome": "Elon Phoenix",
+    "asset": "462975268327544533412965733704614397146392782587532538699341758613854093312",
+    "price": 0,
+    "shares": 0.59,
+    "usd": 0,
+    "pnl": -0.2596,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:55:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $218.22 | **$53.22** | $0.10 | $48.28 | $23.36 | 55 | 139 / 105 / 69 |
+| $216.54 | **$51.54** | $0.10 | $47.68 | $23.36 | 53 | 139 / 107 / 69 |
 
 ## Open bets
 
@@ -17,15 +17,15 @@ _Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US pric
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $7.91 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $6.85 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $4.00 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.63 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
-| Spread: Kings (-4.5) | Nets | $2.24 | $2.22 | Flaznorp |
+| Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
@@ -35,7 +35,7 @@ _Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US pric
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 | $0.94 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
@@ -44,12 +44,10 @@ _Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US pric
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
-| Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.23 | Flaznorp |
+| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
-| Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
 | USC vs. Ole Miss: O/U 69.5 | Under | $0.21 | $0.21 | BreakTheBank |
 | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 | $0.19 | Flaznorp |
 | Florida vs. Nebraska | Nebraska | $0.17 | $0.17 | Multicoloured-Serf |
@@ -70,6 +68,8 @@ _Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:55 | SETTLED | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
+| 12-31 22:55 | SETTLED | Spread: Florida (-1.5) | Florida | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-31 22:48 | SETTLED | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $0.00 | -$2.03 | market resolved: lost (Polymarket US) |
 | 12-31 22:45 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 |  | trader paid 0.37 · trader bet $19 vs usual $35 (0.5x) · Polymarket US tsc-cbb-mtnst-jaxst-2026-12-31-131pt5 · 7.51 contracts avg 0.35 · fee $0.04 |
 | 12-31 22:42 | BUY | Spread: Creighton Bluejays (-13.5) | Creighton Bluejays | $0.00 |  | Polymarket US /markets/asc-cbb-marq-creigh-2026-12-31-pos-13pt5/bbo -> rate limited |
@@ -108,5 +108,3 @@ _Updated Thu, 31 Dec 2026 22:54:53 GMT · paper money only · Polymarket US pric
 | 12-31 21:20 | BUY | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 |  | trader paid 0.2 · trader bet $10 vs usual $17 (0.6x) · Polymarket US asc-nhl-car-det-2026-12-31-neg-1pt5 · 13.8 contracts avg 0.2 · fee $0.05 |
 | 12-31 21:20 | BUY | Northeastern Huskies vs. Charleston Cougars | Northeastern Huskies | $0.00 |  | Polymarket US /markets/aec-cbb-neast-char-2026-12-31/bbo -> rate limited |
 | 12-31 21:20 | BUY | Spread: Detroit Red Wings (-1.5) | Detroit Red Wings | $0.00 |  | Polymarket US /markets/asc-nhl-car-det-2026-12-31-pos-1pt5/book -> rate limited |
-| 12-31 21:19 | SETTLED | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.80 | $0.80 | market resolved: won (Polymarket US) |
-| 12-31 21:09 | SETTLED | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $0.00 | -$24.21 | market resolved: lost (Polymarket US) |
