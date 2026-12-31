@@ -203,7 +203,7 @@
 "2026-12-30 21:42","California Golden Bears vs. North Carolina Tar Heels: O/U 155.5","Over","Sports (other)","xtxpleasecallme",10.28,17.27,0.00,-10.28,"Lost"
 "2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.33,-13.85,"Open"
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,10.45,-2.88,"Open"
-"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,13.40,-0.64,"Open"
+"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,14.31,0.26,"Open"
 "2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,14.69,1.43,"Open"
 "2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.45,-0.55,"Open"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
@@ -241,8 +241,8 @@
 "2026-12-31 02:52","Colorado State Rams vs. Wisconsin Badgers","Colorado State Rams","Sports (other)","Flaznorp",2.39,46.80,2.34,-0.05,"Open"
 "2026-12-31 02:53","Spread: Wisconsin Badgers (-11.5)","Wisconsin Badgers","Sports (other)","Flaznorp",0.74,3.84,0.73,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2280.67,,2271.41,-9.26,
+"TOTAL (all bets)",,,,,2280.67,,2272.31,-8.36,
 "Fees paid (already in P&L)",,,,,,,21.24,,
 "Cash on hand",,,,,,,0.64,,
-"Account value",,,,,165.00,,155.74,-9.26,"P&L vs $165 start"
-"Updated 2026-12-31 02:55 UTC · paper money only"
+"Account value",,,,,165.00,,156.64,-8.36,"P&L vs $165 start"
+"Updated 2026-12-31 02:56 UTC · paper money only"
