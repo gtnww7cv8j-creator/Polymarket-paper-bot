@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:42:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:43:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $215.71 | **$50.71** | $2.77 | $50.30 | $23.32 | 55 | 139 / 104 / 68 |
+| $214.44 | **$49.44** | $2.77 | $50.30 | $23.32 | 55 | 139 / 104 / 69 |
 
 ## Open bets
 
@@ -17,9 +17,9 @@ _Updated Thu, 31 Dec 2026 22:42:21 GMT · paper money only · Polymarket US pric
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $2.86 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $4.05 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.30 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $4.87 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
@@ -46,7 +46,7 @@ _Updated Thu, 31 Dec 2026 22:42:21 GMT · paper money only · Polymarket US pric
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
+| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.30 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
@@ -70,6 +70,7 @@ _Updated Thu, 31 Dec 2026 22:42:21 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:42 | BUY | Spread: Creighton Bluejays (-13.5) | Creighton Bluejays | $0.00 |  | Polymarket US /markets/asc-cbb-marq-creigh-2026-12-31-pos-13pt5/bbo -> rate limited |
 | 12-31 22:42 | BUY | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 |  | trader paid 0.8599999985 · trader bet $47 vs usual $29 (1.6x) · Polymarket US aec-cbb-marq-creigh-2026-12-31 · 9.47 contracts avg 0.8568 over 2 price levels · fee $0.02 |
 | 12-31 22:42 | BUY | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 |  | trader paid 0.1399999996 · trader bet $8 vs usual $29 (0.3x) · Polymarket US aec-cbb-nfl-abchr-2026-12-31 · 9.28 contracts avg 0.14 · fee $0.02 |
 | 12-31 22:42 | BUY | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 |  | Polymarket US /markets/aec-cbb-nfl-abchr-2026-12-31/bbo -> rate limited |
@@ -109,4 +110,3 @@ _Updated Thu, 31 Dec 2026 22:42:21 GMT · paper money only · Polymarket US pric
 | 12-31 21:09 | SETTLED | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $0.00 | -$24.21 | market resolved: lost (Polymarket US) |
 | 12-31 20:52 | BUY | Nuggets vs. Timberwolves | Timberwolves | $0.07 |  | trader paid 0.4400000672 · trader bet $2 vs usual $107 (0.0x) · Polymarket US aec-nba-den-min-2026-12-31-v2 · 0.15 contracts avg 0.447 · fee $0.00 |
 | 12-31 20:51 | BUY | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 |  | trader paid 0.07 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cbb-loutch-coast-2026-12-31-neg-3pt5 · 2.71 contracts avg 0.07 · fee $0.00 |
-| 12-31 20:45 | BUY | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 |  | trader paid 0.73 · trader bet $4 vs usual $42 (0.1x) · Polymarket US asc-nhl-was-cbj-2026-12-31-neg-2pt5 · 0.58 contracts avg 0.75 · fee $0.00 |
