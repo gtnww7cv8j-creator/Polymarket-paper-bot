@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:42:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:43:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.69 | **$44.69** | $6.73 | $55.25 | $23.64 | 58 | 143 / 110 / 79 |
+| $209.71 | **$44.71** | $6.73 | $55.25 | $23.64 | 58 | 143 / 110 / 79 |
 
 ## Open bets
 
@@ -43,7 +43,7 @@ _Updated Thu, 31 Dec 2026 23:42:21 GMT · paper money only · Polymarket US pric
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.63 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.65 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.67 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.67 | Flaznorp |
