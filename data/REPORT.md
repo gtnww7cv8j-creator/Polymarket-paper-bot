@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:17:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:18:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $234.14 | **$69.14** | $49.51 | $60.48 | $21.72 | 33 | 111 / 89 / 43 |
+| $233.80 | **$68.80** | $49.51 | $60.48 | $21.72 | 33 | 111 / 89 / 43 |
 
 ## Open bets
 
@@ -14,8 +14,8 @@ _Updated Thu, 31 Dec 2026 04:17:52 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors | Warriors | $14.35 | $17.26 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $28.08 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $19.50 | 0xf5592765 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $10.57 | 0xf5592765 |
+| 76ers vs. Suns | Suns | $14.05 | $18.69 | 0xf5592765 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $11.05 | 0xf5592765 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $17.72 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
