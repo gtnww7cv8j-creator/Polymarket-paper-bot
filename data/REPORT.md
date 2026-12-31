@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 19:45:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 19:46:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $223.60 | **$58.60** | $1.19 | $84.33 | $22.72 | 38 | 126 / 99 / 50 |
+| $223.59 | **$58.59** | $0.50 | $84.33 | $22.73 | 39 | 126 / 99 / 52 |
 
 ## Open bets
 
@@ -36,6 +36,7 @@ _Updated Thu, 31 Dec 2026 19:45:17 GMT · paper money only · Polymarket US pric
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.02 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
+| Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.79 | Flaznorp |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
@@ -53,6 +54,9 @@ _Updated Thu, 31 Dec 2026 19:45:17 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 19:46 | BUY | Heat vs. Thunder | Thunder | $0.69 |  | trader paid 0.5500000562 · trader bet $2 vs usual $18 (0.1x) · Polymarket US aec-nba-mia-okc-2026-12-31-v2 · 1.24 contracts avg 0.547 · fee $0.01 |
+| 12-31 19:46 | BUY | Spread: Portland State Vikings (-7.5) | Montana State Bobcats | $0.00 |  | Polymarket US /markets/asc-cbb-portst-monst-2026-12-31-neg-7pt5/book -> rate limited |
+| 12-31 19:45 | BUY | Troy Trojans vs. Appalachian State Mountaineers | Appalachian State Mountaineers | $0.00 |  | Polymarket US /markets/aec-cbb-troy-applst-2026-12-31/book -> rate limited |
 | 12-31 19:43 | SETTLED | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $1.19 | $0.75 | market resolved: won (Polymarket US) |
 | 12-31 17:33 | BUY | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 |  | trader paid 0.43 · trader bet $2 vs usual $42 (0.1x) · Polymarket US asc-cbb-ncat-elon-2026-12-31-pos-7pt5 · 0.59 contracts avg 0.44 · fee $0.00 |
 | 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
@@ -90,6 +94,3 @@ _Updated Thu, 31 Dec 2026 19:45:17 GMT · paper money only · Polymarket US pric
 | 12-31 05:46 | SETTLED | Spread: Rockets (-5.5) | Warriors | $9.00 | $4.00 | market resolved: won (Polymarket US) |
 | 12-31 05:46 | BUY | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 |  | trader paid 0.7400000104 · trader bet $3 vs usual $11 (0.3x) · Polymarket US atc-spl-nsr-hil-2027-01-01-nsr · 1.74 contracts avg 0.75 · fee $0.01 |
 | 12-31 05:41 | SETTLED | Rockets vs. Warriors: O/U 219.5 | Over | $0.00 | -$13.26 | market resolved: lost (Polymarket US) |
-| 12-31 05:34 | BUY | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 |  | trader paid 0.84 · trader bet $60 vs usual $60 (1.0x) · Polymarket US tsc-cbb-ncat-elon-2026-12-31-163pt5 · 5.8 contracts avg 0.86 · fee $0.01 |
-| 12-31 05:17 | SETTLED | Spread: Memphis Tigers (-31.5) | East Carolina Pirates | $9.55 | $0.47 | market resolved: won (Polymarket US) |
-| 12-31 05:16 | SETTLED | Knicks vs. Jazz | Knicks | $7.70 | $2.70 | market resolved: won (Polymarket US) |
