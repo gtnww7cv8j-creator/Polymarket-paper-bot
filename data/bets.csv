@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.73,-0.01,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.72,-0.02,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -305,8 +305,8 @@
 "2026-12-31 13:48","Montreal Canadiens vs. Tampa Bay Lightning","Montreal Canadiens","NHL","taylorsversion",0.02,0.03,0.02,0.00,"Open"
 "2026-12-31 15:00","Nuggets vs. Timberwolves: O/U 229.5","Under","NBA","Multicoloured-Serf",0.07,0.14,0.07,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2563.75,,2638.72,74.97,
+"TOTAL (all bets)",,,,,2563.75,,2638.71,74.96,
 "Fees paid (already in P&L)",,,,,,,22.64,,
 "Cash on hand",,,,,,,0.05,,
-"Account value",,,,,165.00,,239.97,74.97,"P&L vs $165 start"
-"Updated 2026-12-31 15:00 UTC · paper money only"
+"Account value",,,,,165.00,,239.96,74.96,"P&L vs $165 start"
+"Updated 2026-12-31 15:01 UTC · paper money only"
