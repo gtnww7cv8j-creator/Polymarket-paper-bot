@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:47:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:48:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.26 | **$40.26** | $59.78 | $45.02 | $21.50 | 28 | 109 / 87 / 39 |
+| $205.10 | **$40.10** | $31.56 | $45.02 | $21.66 | 30 | 109 / 87 / 40 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
 | Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $18.60 | BreakTheBank |
 | Rockets vs. Warriors | Warriors | $14.35 | $15.31 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $23.91 | sinasinner |
@@ -19,6 +20,7 @@ _Updated Thu, 31 Dec 2026 03:47:56 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $19.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $13.10 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.63 | Flaznorp |
 | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.70 | $6.69 | Flaznorp |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.81 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Knicks vs. Jazz | Knicks | $5.00 | $4.96 | Multicoloured-Serf |
@@ -43,6 +45,9 @@ _Updated Thu, 31 Dec 2026 03:47:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:48 | BUY | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-lamon-old-2026-12-31-156pt5/book -> rate limited |
+| 12-31 03:48 | BUY | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 |  | trader paid 0.8 · trader bet $132 vs usual $23 (5.8x) · Polymarket US tsc-cbb-soumis-gast-2026-12-31-136pt5 · 24.92 contracts avg 0.82 · fee $0.08 |
+| 12-31 03:47 | BUY | Spread: Nuggets (-1.5) | Timberwolves | $7.71 |  | trader paid 0.4600000026 · trader bet $77 vs usual $50 (1.5x) · Polymarket US asc-nba-den-min-2026-12-31-neg-1pt5 · 16.23 contracts avg 0.47 · fee $0.08 |
 | 12-31 03:47 | BUY | Bucks vs. Hawks: O/U 241.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mil-atl-2026-12-31-241pt5/book -> rate limited |
 | 12-31 03:46 | BUY | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 |  | trader paid 0.21 · trader bet $12 vs usual $50 (0.2x) · Polymarket US asc-nhl-tor-la-2026-12-30-neg-3pt5 · 5.95 contracts avg 0.2 · fee $0.02 |
 | 12-31 03:46 | BUY | Knicks vs. Jazz | Knicks | $5.00 |  | trader paid 0.66 · trader bet $236 vs usual $236 (1.0x) · Polymarket US aec-nba-ny-uta-2026-12-30-v2 · 7.7 contracts avg 0.644 · fee $0.04 |
@@ -80,6 +85,3 @@ _Updated Thu, 31 Dec 2026 03:47:56 GMT · paper money only · Polymarket US pric
 | 12-31 02:57 | SETTLED | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $2.94 | $1.39 | market resolved: won (Polymarket US) |
 | 12-31 02:57 | SETTLED | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.89 | $0.23 | market resolved: won (Polymarket US) |
 | 12-31 02:53 | BUY | Spread: Wisconsin Badgers (-11.5) | Wisconsin Badgers | $0.74 |  | trader paid 0.1899999912 · trader bet $1 vs usual $9 (0.1x) · Polymarket US asc-cbb-colst-wisc-2026-12-30-pos-11pt5 · 3.84 contracts avg 0.19 · fee $0.01 |
-| 12-31 02:52 | BUY | Colorado State Rams vs. Wisconsin Badgers | Colorado State Rams | $2.39 |  | trader paid 0.05 · trader bet $9 vs usual $19 (0.5x) · Polymarket US aec-cbb-colst-wisc-2026-12-30 · 46.8 contracts avg 0.05 · fee $0.05 |
-| 12-31 02:50 | BUY | Spread: Raptors (-11.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-was-tor-2026-12-30-pos-11pt5/book -> rate limited |
-| 12-31 02:50 | BUY | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 |  | trader paid 0.22 · trader bet $48 vs usual $15 (3.1x) · Polymarket US aec-cbb-sfl-tulsa-2026-12-30 · 65.38 contracts avg 0.223 over 2 price levels · fee $0.24 |
