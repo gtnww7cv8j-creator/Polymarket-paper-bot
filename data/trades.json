@@ -19643,5 +19643,22 @@
     "pnl": null,
     "sourceTx": "0x9da6ef018cc866c71bbe76f56a73211e430135574aa431c27e8a6921b77a9a84",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "redeem:856630394982144356065177069184797227398340205299014891754007273063772585984",
+    "time": 1798690163146,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Loyola Chicago Ramblers (-2.5)",
+    "slug": "cbb-geows-loych-2026-12-30-spread-home-2pt5",
+    "outcome": "Loyola Chicago Ramblers",
+    "asset": "856630394982144356065177069184797227398340205299014891754007273063772585984",
+    "price": 0,
+    "shares": 0.8,
+    "usd": 0,
+    "pnl": -0.208,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
