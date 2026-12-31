@@ -5421,7 +5421,7 @@
       "cost": 0.8262,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798692492036,
-      "lastPrice": 0.8002,
+      "lastPrice": 0.8012,
       "game": "nba-orl-ind-2026-12-31",
       "crypto": false,
       "question": "nba-orl-ind-2026-12-31:totals",
@@ -5439,7 +5439,7 @@
       "cost": 9.9068,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693027179,
-      "lastPrice": 0.4446,
+      "lastPrice": 0.45,
       "game": "cbb-portst-monst-2026-12-31",
       "crypto": false,
       "question": "cbb-portst-monst-2026-12-31:totals",
@@ -5808,7 +5808,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798725280484,
+  "updatedAt": 1798725389910,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
