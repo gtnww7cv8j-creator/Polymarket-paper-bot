@@ -205,7 +205,7 @@
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,24.03,10.69,"Won"
 "2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,22.92,8.87,"Won"
 "2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,0.00,-13.26,"Lost"
-"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,8.91,3.91,"Open"
+"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,9.00,4.00,"Won"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
 "2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.46,3.85,"Won"
 "2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,30.74,16.13,"Won"
@@ -286,8 +286,8 @@
 "2026-12-31 05:34","North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5","Under","Sports (other)","Flaznorp",5.00,5.80,4.99,-0.01,"Open"
 "2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.30,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2396.22,,2493.55,97.34,
+"TOTAL (all bets)",,,,,2396.22,,2493.64,97.43,
 "Fees paid (already in P&L)",,,,,,,21.90,,
-"Cash on hand",,,,,,,115.35,,
-"Account value",,,,,165.00,,262.34,97.34,"P&L vs $165 start"
-"Updated 2026-12-31 05:46 UTC · paper money only"
+"Cash on hand",,,,,,,124.35,,
+"Account value",,,,,165.00,,262.43,97.43,"P&L vs $165 start"
+"Updated 2026-12-31 05:47 UTC · paper money only"
