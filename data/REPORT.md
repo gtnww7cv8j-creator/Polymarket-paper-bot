@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:23:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $206.12 | **$41.12** | $2.66 | $42.96 | $23.07 | 52 | 131 / 102 / 63 |
+| $206.09 | **$41.09** | $0.08 | $42.96 | $23.10 | 54 | 131 / 102 / 63 |
 
 ## Open bets
 
@@ -25,6 +25,7 @@ _Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US pric
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.20 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
+| Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
 | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.36 | Flaznorp |
@@ -39,6 +40,7 @@ _Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US pric
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 | $0.68 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.66 | Flaznorp |
+| Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
@@ -67,6 +69,9 @@ _Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 21:23 | BUY | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 |  | trader paid 0.14 · trader bet $1 vs usual $11 (0.1x) · Polymarket US aec-cbb-jax-txa-2026-12-31 · 5 contracts avg 0.13 · fee $0.01 |
+| 12-31 21:22 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 |  | trader paid 0.3899999632 · trader bet $4 vs usual $10 (0.4x) · Polymarket US aec-nhl-car-det-2026-12-31 · 4.89 contracts avg 0.39 · fee $0.02 |
+| 12-31 21:22 | BUY | Spread: Southern Indiana Screaming Eagles (-8.5) | Southern Indiana Screaming Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-pos-8pt5/book -> rate limited |
 | 12-31 21:22 | BUY | USC vs. Ole Miss | Ole Miss | $0.41 |  | trader paid 0.4300000238 · trader bet $6 vs usual $77 (0.1x) · Polymarket US aec-cfb-usc-miss-2026-12-31 · 0.93 contracts avg 0.44 · fee $0.00 |
 | 12-31 21:21 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 7.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-7pt5/book -> rate limited |
 | 12-31 21:20 | BUY | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 |  | trader paid 0.2 · trader bet $10 vs usual $17 (0.6x) · Polymarket US asc-nhl-car-det-2026-12-31-neg-1pt5 · 13.8 contracts avg 0.2 · fee $0.05 |
@@ -104,6 +109,3 @@ _Updated Thu, 31 Dec 2026 21:22:21 GMT · paper money only · Polymarket US pric
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
 | 12-31 20:11 | BUY | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $0.69 |  | trader paid 0.6599999448 · trader bet $3 vs usual $25 (0.1x) · Polymarket US asc-nhl-stl-veg-2026-12-31-pos-2pt5 · 1.09 contracts avg 0.62 · fee $0.01 |
-| 12-31 20:11 | BUY | Spread: Vegas Golden Knights (-1.5) | St. Louis Blues | $0.00 |  | Polymarket US /markets/asc-nhl-stl-veg-2026-12-31-pos-1pt5/book -> rate limited |
-| 12-31 20:11 | BUY | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 |  | trader paid 0.1799999839 · trader bet $2 vs usual $25 (0.1x) · Polymarket US asc-cbb-jax-txa-2026-12-31-neg-7pt5 · 1.77 contracts avg 0.18 · fee $0.01 |
-| 12-31 20:10 | SETTLED | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.91 | $0.50 | market resolved: won (Polymarket US) |
