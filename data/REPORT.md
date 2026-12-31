@@ -1,29 +1,29 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:00:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:01:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.44 | **$71.44** | $0.50 | $84.33 | $22.73 | 39 | 126 / 99 / 53 |
+| $230.96 | **$65.96** | $0.30 | $84.33 | $22.73 | 41 | 126 / 99 / 52 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Pacers (-26.5) | Magic | $24.55 | $24.53 | Flaznorp |
-| Spread: Hornets (-17.5) | Spurs | $24.53 | $24.76 | Flaznorp |
-| Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $16.62 | Flaznorp |
+| Spread: Pacers (-26.5) | Magic | $24.55 | $24.51 | Flaznorp |
+| Spread: Hornets (-17.5) | Spurs | $24.53 | $24.77 | Flaznorp |
+| Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $9.33 | Flaznorp |
 | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 | $17.10 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
-| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $23.83 | Flaznorp |
+| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.38 | Flaznorp |
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $24.66 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.27 | Flaznorp |
-| Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $8.88 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.37 | Flaznorp |
+| Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $9.78 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
-| Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
-| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $5.33 | Flaznorp |
+| Spread: Hawks (-11.5) | Hawks | $5.70 | $5.95 | Flaznorp |
+| North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $5.34 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
@@ -44,9 +44,11 @@ _Updated Thu, 31 Dec 2026 20:00:46 GMT · paper money only · Polymarket US pric
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.30 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |
 | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.25 | $0.25 | Flaznorp |
+| Florida vs. Nebraska | Nebraska | $0.17 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Bucks vs. Hawks: O/U 228.5 | Over | $0.11 | $0.11 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.07 | Multicoloured-Serf |
+| Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
 | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 | $0.02 | 0xb9c7d35d |
 
@@ -54,6 +56,8 @@ _Updated Thu, 31 Dec 2026 20:00:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:01 | BUY | Florida vs. Nebraska | Nebraska | $0.17 |  | trader paid 0.109 · trader bet $9 vs usual $271 (0.0x) · Polymarket US aec-cfb-fl-nebr-2026-12-31 · 1.54 contracts avg 0.11 · fee $0.00 |
+| 12-31 20:01 | BUY | Spread: Knicks (-2.5) | Knicks | $0.04 |  | trader paid 0.47 · trader bet $2 vs usual $271 (0.0x) · Polymarket US asc-nba-ny-pho-2026-12-31-neg-2pt5 · 0.09 contracts avg 0.43 · fee $0.00 |
 | 12-31 19:53 | BUY | Florida vs. Nebraska | Nebraska | $0.00 |  | Polymarket US /markets/aec-cfb-fl-nebr-2026-12-31/book -> rate limited |
 | 12-31 19:46 | BUY | Heat vs. Thunder | Thunder | $0.69 |  | trader paid 0.5500000562 · trader bet $2 vs usual $18 (0.1x) · Polymarket US aec-nba-mia-okc-2026-12-31-v2 · 1.24 contracts avg 0.547 · fee $0.01 |
 | 12-31 19:46 | BUY | Spread: Portland State Vikings (-7.5) | Montana State Bobcats | $0.00 |  | Polymarket US /markets/asc-cbb-portst-monst-2026-12-31-neg-7pt5/book -> rate limited |
@@ -92,5 +96,3 @@ _Updated Thu, 31 Dec 2026 20:00:46 GMT · paper money only · Polymarket US pric
 | 12-31 05:59 | SETTLED | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $0.00 | -$1.21 | market resolved: lost (Polymarket US) |
 | 12-31 05:59 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $0.00 | -$13.23 | market resolved: lost (Polymarket US) |
 | 12-31 05:57 | SETTLED | Rockets vs. Warriors | Warriors | $38.27 | $23.92 | market resolved: won (Polymarket US) |
-| 12-31 05:46 | SETTLED | Spread: Rockets (-5.5) | Warriors | $9.00 | $4.00 | market resolved: won (Polymarket US) |
-| 12-31 05:46 | BUY | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 |  | trader paid 0.7400000104 · trader bet $3 vs usual $11 (0.3x) · Polymarket US atc-spl-nsr-hil-2027-01-01-nsr · 1.74 contracts avg 0.75 · fee $0.01 |
