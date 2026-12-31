@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:39:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:40:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.77 | **$44.77** | $20.29 | $55.25 | $23.56 | 55 | 143 / 110 / 78 |
+| $209.76 | **$44.76** | $16.20 | $55.25 | $23.57 | 56 | 143 / 110 / 80 |
 
 ## Open bets
 
@@ -22,6 +22,7 @@ _Updated Thu, 31 Dec 2026 23:39:15 GMT · paper money only · Polymarket US pric
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
+| Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $3.73 | $3.72 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 | $3.27 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
@@ -70,6 +71,9 @@ _Updated Thu, 31 Dec 2026 23:39:15 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:39 | BUY | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 |  | trader paid 0.84 · trader bet $21 vs usual $26 (0.8x) · Polymarket US asc-cbb-marq-creigh-2026-12-31-pos-7pt5 · 4.74 contracts avg 0.86 · fee $0.01 |
+| 12-31 23:39 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 177.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-177pt5/book -> rate limited |
+| 12-31 23:39 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-171pt5/book -> rate limited |
 | 12-31 23:39 | BUY | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 |  | trader paid 0.9679553166 · trader bet $44 vs usual $26 (1.7x) · Polymarket US asc-cbb-sutah-ewash-2026-12-31-pos-28pt5 · 8.69 contracts avg 0.97 · fee $0.01 |
 | 12-31 23:39 | BUY | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 |  | trader paid 0.67 · trader bet $17 vs usual $26 (0.7x) · Polymarket US tsc-cbb-marq-creigh-2026-12-31-169pt5 · 4.95 contracts avg 0.66 · fee $0.02 |
 | 12-31 23:38 | SETTLED | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $25.77 | $2.78 | market resolved: won (Polymarket US) |
@@ -107,6 +111,3 @@ _Updated Thu, 31 Dec 2026 23:39:15 GMT · paper money only · Polymarket US pric
 | 12-31 22:42 | BUY | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 |  | Polymarket US /markets/aec-cbb-nfl-abchr-2026-12-31/bbo -> rate limited |
 | 12-31 22:41 | BUY | Spread: Montana State Bobcats (-8.5) | Montana State Bobcats | $0.00 |  | Polymarket US /markets/asc-cbb-portst-monst-2026-12-31-pos-8pt5/bbo -> rate limited |
 | 12-31 22:41 | BUY | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 |  | trader paid 0.44 · trader bet $10 vs usual $29 (0.4x) · Polymarket US tsc-cbb-sala-marsh-2026-12-31-142pt5 · 3.93 contracts avg 0.44 · fee $0.02 |
-| 12-31 22:41 | BUY | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 |  | trader paid 0.7399999996 · trader bet $336 vs usual $29 (11.6x) · Polymarket US aec-cbb-ucsd-csufl-2026-12-31 · 31.54 contracts avg 0.68 · fee $0.14 |
-| 12-31 22:41 | BUY | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 145.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sala-marsh-2026-12-31-145pt5/book -> rate limited |
-| 12-31 22:39 | SETTLED | Spread: Hawks (-11.5) | Hawks | $12.26 | $6.56 | market resolved: won (Polymarket US) |
