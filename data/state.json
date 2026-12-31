@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 162.6186,
-  "realizedPnl": 108.328,
+  "realizedPnl": 93.8912,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5267,24 +5267,6 @@
       "usLong": false,
       "fees": 0
     },
-    "827683831903264806654857380371844842954619346034375014213109706097950720000": {
-      "asset": "827683831903264806654857380371844842954619346034375014213109706097950720000",
-      "conditionId": "0x01d473d399e852fe9de948a058b5cab2e0000000000000000000000000000000",
-      "title": "Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5",
-      "slug": "nhl-tor-lak-2026-12-30-total-5pt5",
-      "outcome": "Over",
-      "shares": 25.68,
-      "cost": 13.2268,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798687113049,
-      "lastPrice": 0.5949,
-      "game": "nhl-tor-lak-2026-12-30",
-      "crypto": false,
-      "question": "nhl-tor-lak-2026-12-30:totals",
-      "usSlug": "tsc-nhl-tor-la-2026-12-30-5pt5",
-      "usLong": true,
-      "fees": 0.13
-    },
     "679645004473997279714676885702706639286600969011606189828786469929501065216": {
       "asset": "679645004473997279714676885702706639286600969011606189828786469929501065216",
       "conditionId": "0x0180aa5a4f0cd0e874d24f39f607944298000000000000000000000000000000",
@@ -5295,31 +5277,13 @@
       "cost": 0.7398,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798688353247,
-      "lastPrice": 0.41,
+      "lastPrice": 0.42,
       "game": "nba-lal-nop-2026-12-31",
       "crypto": false,
       "question": "nba-lal-nop-2026-12-31:spreads",
       "usSlug": "asc-nba-lal-no-2026-12-31-neg-14pt5",
       "usLong": true,
       "fees": 0.01
-    },
-    "785220887762650357826864697153279232980800997461805488799206239123531628544": {
-      "asset": "785220887762650357826864697153279232980800997461805488799206239123531628544",
-      "conditionId": "0x01bc6b557722ca32c0c4d7776680a4fc87000000000000000000000000000000",
-      "title": "Spread: Toronto Maple Leafs (-3.5)",
-      "slug": "nhl-tor-lak-2026-12-30-spread-away-3pt5",
-      "outcome": "Toronto Maple Leafs",
-      "shares": 5.95,
-      "cost": 1.21,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798688812775,
-      "lastPrice": 0.2,
-      "game": "nhl-tor-lak-2026-12-30",
-      "crypto": false,
-      "question": "nhl-tor-lak-2026-12-30:spreads",
-      "usSlug": "asc-nhl-tor-la-2026-12-30-neg-3pt5",
-      "usLong": true,
-      "fees": 0.02
     },
     "691965401658482833295948238994677373793890784727517502546455557068350816257": {
       "asset": "691965401658482833295948238994677373793890784727517502546455557068350816257",
@@ -5385,7 +5349,7 @@
       "cost": 0.4384,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798689394018,
-      "lastPrice": 0.35,
+      "lastPrice": 0.3416,
       "game": "spl-ith-taa-2026-12-31",
       "crypto": false,
       "question": "spl-ith-taa-2026-12-31:moneyline",
@@ -5403,7 +5367,7 @@
       "cost": 1.66,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798689469628,
-      "lastPrice": 0.4939,
+      "lastPrice": 0.5,
       "game": "cbb-cornel-gnzg-2026-12-31",
       "crypto": false,
       "question": "cbb-cornel-gnzg-2026-12-31:spreads",
@@ -5592,7 +5556,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798696739941,
+  "updatedAt": 1798696808242,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

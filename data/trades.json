@@ -20204,5 +20204,39 @@
     "pnl": null,
     "sourceTx": "0xf5c87443ca301c94b2557e6fc09bcbbc3cafe30889454d2609e1746c23503cb7",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:827683831903264806654857380371844842954619346034375014213109706097950720000",
+    "time": 1798696754846,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5",
+    "slug": "nhl-tor-lak-2026-12-30-total-5pt5",
+    "outcome": "Over",
+    "asset": "827683831903264806654857380371844842954619346034375014213109706097950720000",
+    "price": 0,
+    "shares": 25.68,
+    "usd": 0,
+    "pnl": -13.2268,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:785220887762650357826864697153279232980800997461805488799206239123531628544",
+    "time": 1798696767958,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Toronto Maple Leafs (-3.5)",
+    "slug": "nhl-tor-lak-2026-12-30-spread-away-3pt5",
+    "outcome": "Toronto Maple Leafs",
+    "asset": "785220887762650357826864697153279232980800997461805488799206239123531628544",
+    "price": 0,
+    "shares": 5.95,
+    "usd": 0,
+    "pnl": -1.21,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
