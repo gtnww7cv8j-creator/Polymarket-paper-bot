@@ -5475,7 +5475,7 @@
       "cost": 1.064,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693293490,
-      "lastPrice": 0.6241,
+      "lastPrice": 0.6141,
       "game": "cbb-arkst-jmad-2026-12-31",
       "crypto": false,
       "question": "cbb-arkst-jmad-2026-12-31:totals",
@@ -5754,7 +5754,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798711632940,
+  "updatedAt": 1798711730061,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
