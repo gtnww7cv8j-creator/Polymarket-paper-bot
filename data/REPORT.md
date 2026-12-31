@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:28:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:29:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.72 | **-$17.28** | $2.01 | -$2.00 | $20.92 | 20 | 100 / 81 / 30 |
+| $147.71 | **-$17.29** | $1.47 | -$2.00 | $20.93 | 21 | 100 / 81 / 31 |
 
 ## Open bets
 
@@ -26,6 +26,7 @@ _Updated Thu, 31 Dec 2026 02:28:24 GMT · paper money only · Polymarket US pric
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.20 | Multicoloured-Serf |
 | Pelicans vs. Pistons: O/U 217.5 | Under | $0.82 | $0.82 | Flaznorp |
 | Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.88 | Flaznorp |
+| Spread: Suns (-3.5) | Suns | $0.54 | $0.53 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.33 | Flaznorp |
 | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 | $0.35 | Flaznorp |
 | Spread: Knicks (-6.5) | Jazz | $0.16 | $0.15 | Multicoloured-Serf |
@@ -35,6 +36,8 @@ _Updated Thu, 31 Dec 2026 02:28:24 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:28 | BUY | Spread: Suns (-3.5) | Suns | $0.54 |  | trader paid 0.43 · trader bet $2 vs usual $20 (0.1x) · Polymarket US asc-nba-phi-pho-2026-12-30-pos-3pt5 · 1.2 contracts avg 0.44 · fee $0.01 |
+| 12-31 02:28 | BUY | Spread: Pacers (-18.5) | Pacers | $0.00 |  | Polymarket US /markets/asc-nba-orl-ind-2026-12-31-pos-18pt5/book -> rate limited |
 | 12-31 02:27 | BUY | George Washington Revolutionaries vs. Loyola Chicago Ramblers | Loyola Chicago Ramblers | $0.00 |  | Polymarket US /markets/aec-cbb-geows-loych-2026-12-30/book -> rate limited |
 | 12-31 02:26 | BUY | Lindenwood Lions vs. SIUE Cougars | SIUE Cougars | $0.00 |  | Polymarket US /markets/aec-cbb-jac-siue-2026-12-30/book -> rate limited |
 | 12-31 02:26 | BUY | Wizards vs. Raptors: O/U 229.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-was-tor-2026-12-30-229pt5/bbo -> rate limited |
@@ -73,5 +76,3 @@ _Updated Thu, 31 Dec 2026 02:28:24 GMT · paper money only · Polymarket US pric
 | 12-30 22:12 | BUY | 76ers vs. Suns | Suns | $14.05 |  | trader paid 0.61 · trader bet $28243 vs usual $27 (1048.0x) · Polymarket US aec-nba-phi-pho-2026-12-30-v2 · 22.92 contracts avg 0.608 · fee $0.11 |
 | 12-30 22:10 | BUY | Knicks vs. Jazz: O/U 226.5 | Under | $13.34 |  | trader paid 0.5500000027 · trader bet $82 vs usual $15 (5.5x) · Polymarket US tsc-nba-ny-uta-2026-12-30-226pt5 · 24.03 contracts avg 0.55 · fee $0.12 |
 | 12-30 22:10 | SETTLED | Aston Villa FC vs. Liverpool FC: O/U 3.5 | Under | $0.00 | -$24.36 | market resolved: lost (Polymarket US) |
-| 12-30 21:55 | BUY | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 |  | trader paid 0.8468378103 · trader bet $25 vs usual $5 (5.0x) · Polymarket US tc-temp-laxhigh-2026-12-30-gte64lt65f · 16.48 contracts avg 0.8582 over 2 price levels · fee $0.04 |
-| 12-30 21:42 | BUY | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $10.28 |  | trader paid 0.579999994 · trader bet $26 vs usual $13 (2.1x) · Polymarket US tsc-cbb-cah-ncar-2026-12-30-155pt5 · 17.27 contracts avg 0.59 · fee $0.09 |
