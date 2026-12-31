@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:30:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:31:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $246.07 | **$81.07** | $162.62 | $93.89 | $21.90 | 19 | 123 / 98 / 47 |
+| $246.07 | **$81.07** | $162.62 | $93.89 | $21.90 | 19 | 124 / 98 / 47 |
 
 ## Open bets
 
@@ -34,6 +34,7 @@ _Updated Thu, 31 Dec 2026 06:30:04 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 06:31 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $4.96 | $3.65 | market resolved: won (Polymarket US) |
 | 12-31 06:14 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-csu-utahv-2026-12-31-136pt5/book -> rate limited |
 | 12-31 05:59 | SETTLED | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $0.00 | -$1.21 | market resolved: lost (Polymarket US) |
 | 12-31 05:59 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $0.00 | -$13.23 | market resolved: lost (Polymarket US) |
@@ -73,4 +74,3 @@ _Updated Thu, 31 Dec 2026 06:30:04 GMT · paper money only · Polymarket US pric
 | 12-31 04:05 | BUY | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 |  | trader paid 0.26 · trader bet $203 vs usual $776 (0.3x) · Polymarket US aec-nhl-tor-la-2026-12-30 · 4.96 contracts avg 0.26 · fee $0.02 |
 | 12-31 04:02 | BUY | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-flint-nmxst-2026-12-31-176pt5/book -> rate limited |
 | 12-31 04:00 | BUY | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 |  | trader paid 0.4399999759 · trader bet $2 vs usual $28 (0.1x) · Polymarket US asc-cbb-monm-stbr-2026-12-31-pos-6pt5 · 0.91 contracts avg 0.45 · fee $0.00 |
-| 12-31 04:00 | BUY | Heat vs. Thunder: O/U 236.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mia-okc-2026-12-31-236pt5/book -> rate limited |
