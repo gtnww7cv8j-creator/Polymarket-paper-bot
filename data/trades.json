@@ -18732,5 +18732,39 @@
     "pnl": null,
     "sourceTx": "0x9b90ae665d4496d06b31fbdfd54cb1f8e1bf093bc6667199b522914513f74d1d",
     "reason": "not enough cash ($0.64) for $3.13"
+  },
+  {
+    "id": "redeem:636349729899133324016873783314937217159148155996712204229037055408892542977",
+    "time": 1798685826852,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Saint Louis Billikens vs. Fordham Rams",
+    "slug": "cbb-stlou-fordm-2026-12-30",
+    "outcome": "Fordham Rams",
+    "asset": "636349729899133324016873783314937217159148155996712204229037055408892542977",
+    "price": 1,
+    "shares": 0.89,
+    "usd": 0.89,
+    "pnl": 0.2314,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:828321912260600131644889625480789750252234674005364680594218510190506934273",
+    "time": 1798685827549,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Rhode Island Rams vs. Saint Joseph's Hawks",
+    "slug": "cbb-ri-stjoe-2026-12-30",
+    "outcome": "Saint Josephs Hawks",
+    "asset": "828321912260600131644889625480789750252234674005364680594218510190506934273",
+    "price": 1,
+    "shares": 2.94,
+    "usd": 2.94,
+    "pnl": 1.3912,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
