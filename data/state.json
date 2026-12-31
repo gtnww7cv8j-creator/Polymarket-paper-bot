@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 4.1366,
-  "realizedPnl": 61.0043,
+  "cash": 4.7066,
+  "realizedPnl": 51.3882,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5285,24 +5285,6 @@
       "usLong": true,
       "fees": 0.02
     },
-    "462922174150359947520934534950585384233458743585515572221385065732186832897": {
-      "asset": "462922174150359947520934534950585384233458743585515572221385065732186832897",
-      "conditionId": "0x01060131c1a8be9a9e657c31d4af9812a0000000000000000000000000000000",
-      "title": "Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5",
-      "slug": "cbb-flint-nmxst-2026-12-31-total-155pt5",
-      "outcome": "Under",
-      "shares": 0.57,
-      "cost": 0.2793,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798690094386,
-      "lastPrice": 0.99,
-      "game": "cbb-flint-nmxst-2026-12-31",
-      "crypto": false,
-      "question": "cbb-flint-nmxst-2026-12-31:totals",
-      "usSlug": "tsc-cbb-flint-nmxst-2026-12-31-155pt5",
-      "usLong": false,
-      "fees": 0
-    },
     "835483010195801608039965478980138374995218907476066045429751411747089022977": {
       "asset": "835483010195801608039965478980138374995218907476066045429751411747089022977",
       "conditionId": "0x01d8dddb33bedcf1813ec25923563bba4d000000000000000000000000000000",
@@ -5321,24 +5303,6 @@
       "usLong": false,
       "fees": 0
     },
-    "805756316106690322317182083549606197894669152109760078801262153923175645185": {
-      "asset": "805756316106690322317182083549606197894669152109760078801262153923175645185",
-      "conditionId": "0x01c80abad62a388a6d29fc5d63283562c0000000000000000000000000000000",
-      "title": "Portland State Vikings vs. Montana State Bobcats: O/U 148.5",
-      "slug": "cbb-portst-monst-2026-12-31-total-148pt5",
-      "outcome": "Under",
-      "shares": 20.41,
-      "cost": 9.9068,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798693027179,
-      "lastPrice": 0.0785,
-      "game": "cbb-portst-monst-2026-12-31",
-      "crypto": false,
-      "question": "cbb-portst-monst-2026-12-31:totals",
-      "usSlug": "tsc-cbb-portst-monst-2026-12-31-148pt5",
-      "usLong": false,
-      "fees": 0.11
-    },
     "743417034431050686491862361192455001787334934328983196542361859469476888577": {
       "asset": "743417034431050686491862361192455001787334934328983196542361859469476888577",
       "conditionId": "0x01a4c2565dcab9157cc3d795d6f973e410000000000000000000000000000000",
@@ -5349,7 +5313,7 @@
       "cost": 19.086,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693947582,
-      "lastPrice": 0.8777,
+      "lastPrice": 0.88,
       "game": "epl-lee-eve-2027-01-01-more-markets",
       "crypto": false,
       "question": "epl-lee-eve-2027-01-01-more-markets:spreads",
@@ -5367,7 +5331,7 @@
       "cost": 1.315,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798696001247,
-      "lastPrice": 0.73,
+      "lastPrice": 0.7243,
       "game": "spl-nsr-hil-2027-01-01",
       "crypto": false,
       "question": "spl-nsr-hil-2027-01-01:moneyline",
@@ -5385,7 +5349,7 @@
       "cost": 2.2448,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798701593623,
-      "lastPrice": 0.66,
+      "lastPrice": 0.7467,
       "game": "nba-bkn-sac-2026-12-31",
       "crypto": false,
       "question": "nba-bkn-sac-2026-12-31:spreads",
@@ -5403,7 +5367,7 @@
       "cost": 24.2092,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798704595252,
-      "lastPrice": 0.8777,
+      "lastPrice": 0.88,
       "game": "cbb-ntx-wichst-2026-12-31",
       "crypto": false,
       "question": "cbb-ntx-wichst-2026-12-31:totals",
@@ -5457,7 +5421,7 @@
       "cost": 0.0672,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798729201267,
-      "lastPrice": 0.15,
+      "lastPrice": 0.33,
       "game": "nba-den-min-2026-12-31",
       "crypto": false,
       "question": "nba-den-min-2026-12-31:totals",
@@ -6276,7 +6240,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798759446257,
+  "updatedAt": 1798759542209,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
