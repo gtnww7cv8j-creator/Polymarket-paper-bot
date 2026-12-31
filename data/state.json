@@ -5277,7 +5277,7 @@
       "cost": 0.7398,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798688353247,
-      "lastPrice": 0.4144,
+      "lastPrice": 0.4044,
       "game": "nba-lal-nop-2026-12-31",
       "crypto": false,
       "question": "nba-lal-nop-2026-12-31:spreads",
@@ -5772,7 +5772,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798718403409,
+  "updatedAt": 1798718499795,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
