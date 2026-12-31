@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 06:56:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 06:59:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $244.95 | **$79.95** | $91.82 | $97.54 | $22.21 | 23 | 124 / 98 / 47 |
+| $244.85 | **$79.85** | $83.81 | $97.54 | $22.24 | 24 | 124 / 98 / 47 |
 
 ## Open bets
 
@@ -18,7 +18,8 @@ _Updated Thu, 31 Dec 2026 06:56:49 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.07 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.47 | Flaznorp |
+| Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.98 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.78 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.69 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.35 | Flaznorp |
@@ -38,6 +39,7 @@ _Updated Thu, 31 Dec 2026 06:56:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 06:58 | BUY | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 |  | trader paid 0.78 · trader bet $44 vs usual $28 (1.6x) · Polymarket US asc-cbb-troy-applst-2026-12-31-pos-17pt5 · 9.98 contracts avg 0.8 · fee $0.03 |
 | 12-31 06:53 | BUY | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 |  | trader paid 0.45 · trader bet $135 vs usual $20 (6.6x) · Polymarket US tsc-nba-sa-cha-2026-12-31-209pt5 · 52.71 contracts avg 0.46 · fee $0.27 |
 | 12-31 06:50 | BUY | Spread: Hornets (-17.5) | Spurs | $24.53 |  | trader paid 0.9779999999 · trader bet $218 vs usual $31 (7.0x) · Polymarket US asc-nba-sa-cha-2026-12-31-pos-17pt5 · 25.02 contracts avg 0.98 · fee $0.01 |
 | 12-31 06:45 | BUY | Spread: Clippers (-10.5) | Cavaliers | $1.36 |  | trader paid 0.95 · trader bet $5 vs usual $18 (0.3x) · Polymarket US asc-nba-lac-cle-2026-12-31-neg-10pt5 · 1.42 contracts avg 0.96 · fee $0.00 |
@@ -77,4 +79,3 @@ _Updated Thu, 31 Dec 2026 06:56:49 GMT · paper money only · Polymarket US pric
 | 12-31 04:20 | SETTLED | Miami (FL) vs. Utah | Utah | $28.22 | $13.96 | market resolved: won (Polymarket US) |
 | 12-31 04:19 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 3.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-3pt5/book -> rate limited |
 | 12-31 04:15 | SETTLED | Miami (FL) vs. Utah: O/U 59.5 | Under | $30.74 | $16.13 | market resolved: won (Polymarket US) |
-| 12-31 04:11 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.55 | $0.04 | market resolved: won (Polymarket US) |
