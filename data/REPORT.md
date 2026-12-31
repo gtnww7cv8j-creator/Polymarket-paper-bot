@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 14:03:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 14:04:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.59 | **$74.59** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
+| $239.70 | **$74.70** | $0.12 | $83.36 | $22.64 | 33 | 124 / 99 / 48 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Thu, 31 Dec 2026 14:03:52 GMT · paper money only · Polymarket US pric
 | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 | $23.27 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $23.63 | Flaznorp |
-| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $18.59 | Flaznorp |
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $18.69 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.07 | Flaznorp |
@@ -30,7 +30,7 @@ _Updated Thu, 31 Dec 2026 14:03:52 GMT · paper money only · Polymarket US pric
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.10 | Flaznorp |
-| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
+| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.84 | Flaznorp |
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.73 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
