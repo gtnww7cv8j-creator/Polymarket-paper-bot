@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:17:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:18:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $207.96 | **$42.96** | $31.51 | $61.00 | $23.42 | 55 | 140 / 107 / 75 |
+| $207.91 | **$42.91** | $28.65 | $61.00 | $23.47 | 57 | 140 / 107 / 75 |
 
 ## Open bets
 
@@ -25,6 +25,7 @@ _Updated Thu, 31 Dec 2026 23:17:35 GMT · paper money only · Polymarket US pric
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.63 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
+| Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 | $2.50 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $1.99 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
@@ -47,6 +48,7 @@ _Updated Thu, 31 Dec 2026 23:17:35 GMT · paper money only · Polymarket US pric
 | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
+| Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.56 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
@@ -70,6 +72,8 @@ _Updated Thu, 31 Dec 2026 23:17:35 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:18 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 |  | trader paid 0.05 · trader bet $11 vs usual $22 (0.5x) · Polymarket US aec-cbb-sutah-ewash-2026-12-31 · 50 contracts avg 0.05 · fee $0.05 |
+| 12-31 23:18 | BUY | Baylor vs. Missouri | Baylor | $0.31 |  | trader paid 0.3900000244 · trader bet $3 vs usual $52 (0.1x) · Polymarket US aec-cfb-bayl-missr-2026-12-31 · 0.79 contracts avg 0.39 · fee $0.00 |
 | 12-31 23:17 | BUY | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 |  | trader paid 0.550000036 · trader bet $6 vs usual $27 (0.2x) · Polymarket US aec-nhl-nyr-dal-2026-12-31 · 1.98 contracts avg 0.56 · fee $0.01 |
 | 12-31 23:17 | BUY | Charlotte 49ers vs. Florida Atlantic Owls: O/U 149.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-charlt-flatl-2026-12-31-149pt5/book -> rate limited |
 | 12-31 23:17 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks | Jacksonville State Gamecocks | $0.00 |  | Polymarket US /markets/aec-cbb-mtnst-jaxst-2026-12-31/book -> rate limited |
@@ -108,5 +112,3 @@ _Updated Thu, 31 Dec 2026 23:17:35 GMT · paper money only · Polymarket US pric
 | 12-31 22:02 | SETTLED | Will Al Hazem SC win on 2026-12-31? | No | $0.00 | -$1.01 | market resolved: lost (Polymarket US) |
 | 12-31 21:58 | BUY | Nets vs. Kings | Kings | $0.12 |  | trader paid 0.3500000243 · trader bet $1 vs usual $31 (0.0x) · Polymarket US aec-nba-bkn-sac-2026-12-31-v2 · 0.33 contracts avg 0.356 · fee $0.00 |
 | 12-31 21:57 | SETTLED | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.03 | $0.01 | market resolved: won (Polymarket US) |
-| 12-31 21:57 | SETTLED | Will Al Fayha Saudi Club win on 2026-12-31? | Yes | $0.00 | -$0.25 | market resolved: lost (Polymarket US) |
-| 12-31 21:45 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 |  | trader paid 0.9389999976 · trader bet $11 vs usual $50 (0.2x) · Polymarket US tsc-nhl-stl-veg-2026-12-31-5pt5 · 1.19 contracts avg 0.94 · fee $0.00 |
