@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:12:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:13:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $209.80 | **$44.80** | $0.10 | $47.68 | $23.36 | 53 | 139 / 107 / 69 |
+| $209.80 | **$44.80** | $0.10 | $47.68 | $23.36 | 53 | 140 / 107 / 69 |
 
 ## Open bets
 
@@ -68,6 +68,7 @@ _Updated Thu, 31 Dec 2026 23:12:25 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:13 | SETTLED | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $37.51 | $13.32 | market resolved: won (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Florida (-1.5) | Florida | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-31 22:48 | SETTLED | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $0.00 | -$2.03 | market resolved: lost (Polymarket US) |
@@ -107,4 +108,3 @@ _Updated Thu, 31 Dec 2026 23:12:25 GMT · paper money only · Polymarket US pric
 | 12-31 21:21 | BUY | St. Louis Blues vs. Vegas Golden Knights: O/U 7.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-stl-veg-2026-12-31-7pt5/book -> rate limited |
 | 12-31 21:20 | BUY | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 |  | trader paid 0.2 · trader bet $10 vs usual $17 (0.6x) · Polymarket US asc-nhl-car-det-2026-12-31-neg-1pt5 · 13.8 contracts avg 0.2 · fee $0.05 |
 | 12-31 21:20 | BUY | Northeastern Huskies vs. Charleston Cougars | Northeastern Huskies | $0.00 |  | Polymarket US /markets/aec-cbb-neast-char-2026-12-31/bbo -> rate limited |
-| 12-31 21:20 | BUY | Spread: Detroit Red Wings (-1.5) | Detroit Red Wings | $0.00 |  | Polymarket US /markets/asc-nhl-car-det-2026-12-31-pos-1pt5/book -> rate limited |

@@ -22360,5 +22360,22 @@
     "pnl": null,
     "sourceTx": "0x2c96bc3f7feb0153cf940241d5bcbcdd0014be5a3e7c93829366edfa6072b390",
     "reason": "not enough cash ($0.10) for $20.8"
+  },
+  {
+    "id": "redeem:615142372584428031786291390626840501890496955648505850716161172187037827072",
+    "time": 1798758785662,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Northern Arizona Lumberjacks vs. Weber State Wildcats",
+    "slug": "cbb-narz-webst-2026-12-31",
+    "outcome": "Northern Arizona Lumberjacks",
+    "asset": "615142372584428031786291390626840501890496955648505850716161172187037827072",
+    "price": 1,
+    "shares": 37.51,
+    "usd": 37.51,
+    "pnl": 13.3236,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
