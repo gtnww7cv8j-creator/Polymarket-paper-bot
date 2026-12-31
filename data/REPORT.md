@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:03:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:04:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $230.34 | **$65.34** | $0.30 | $84.33 | $22.73 | 41 | 126 / 99 / 52 |
+| $230.34 | **$65.34** | $0.27 | $84.33 | $22.73 | 42 | 126 / 99 / 52 |
 
 ## Open bets
 
@@ -50,12 +50,14 @@ _Updated Thu, 31 Dec 2026 20:03:52 GMT · paper money only · Polymarket US pric
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.07 | Multicoloured-Serf |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
+| Clippers vs. Cavaliers: O/U 230.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Montreal Canadiens vs. Tampa Bay Lightning | Montreal Canadiens | $0.02 | $0.02 | 0xb9c7d35d |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:04 | BUY | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.03 |  | trader paid 0.4900000484 · trader bet $2 vs usual $372 (0.0x) · Polymarket US tsc-nba-lac-cle-2026-12-31-230pt5 · 0.06 contracts avg 0.5 · fee $0.00 |
 | 12-31 20:01 | BUY | Florida vs. Nebraska | Nebraska | $0.17 |  | trader paid 0.109 · trader bet $9 vs usual $271 (0.0x) · Polymarket US aec-cfb-fl-nebr-2026-12-31 · 1.54 contracts avg 0.11 · fee $0.00 |
 | 12-31 20:01 | BUY | Spread: Knicks (-2.5) | Knicks | $0.04 |  | trader paid 0.47 · trader bet $2 vs usual $271 (0.0x) · Polymarket US asc-nba-ny-pho-2026-12-31-neg-2pt5 · 0.09 contracts avg 0.43 · fee $0.00 |
 | 12-31 19:53 | BUY | Florida vs. Nebraska | Nebraska | $0.00 |  | Polymarket US /markets/aec-cfb-fl-nebr-2026-12-31/book -> rate limited |
@@ -95,4 +97,3 @@ _Updated Thu, 31 Dec 2026 20:03:52 GMT · paper money only · Polymarket US pric
 | 12-31 06:14 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-csu-utahv-2026-12-31-136pt5/book -> rate limited |
 | 12-31 05:59 | SETTLED | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $0.00 | -$1.21 | market resolved: lost (Polymarket US) |
 | 12-31 05:59 | SETTLED | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $0.00 | -$13.23 | market resolved: lost (Polymarket US) |
-| 12-31 05:57 | SETTLED | Rockets vs. Warriors | Warriors | $38.27 | $23.92 | market resolved: won (Polymarket US) |
