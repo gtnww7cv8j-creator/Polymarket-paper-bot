@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 22:26:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 22:27:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $205.91 | **$40.91** | $0.15 | $42.49 | $23.10 | 53 | 135 / 104 / 64 |
+| $205.91 | **$40.91** | $0.11 | $42.49 | $23.10 | 54 | 135 / 104 / 64 |
 
 ## Open bets
 
@@ -59,6 +59,7 @@ _Updated Thu, 31 Dec 2026 22:26:41 GMT · paper money only · Polymarket US pric
 | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.07 | $0.10 | Multicoloured-Serf |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
+| Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 | $0.04 | Flaznorp |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
 | Magic vs. Pacers | Pacers | $0.04 | $0.04 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
@@ -68,6 +69,7 @@ _Updated Thu, 31 Dec 2026 22:26:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 22:26 | BUY | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 |  | trader paid 0.05 · trader bet $0 vs usual $38 (0.0x) · Polymarket US aec-cbb-csu-utahv-2026-12-31 · 0.8 contracts avg 0.05 · fee $0.00 |
 | 12-31 22:24 | BUY | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 |  | trader paid 0.04 · trader bet $1 vs usual $40 (0.0x) · Polymarket US aec-cbb-portst-monst-2026-12-31 · 2 contracts avg 0.04 · fee $0.00 |
 | 12-31 22:22 | SETTLED | Bucks vs. Hawks: O/U 228.5 | Over | $0.21 | $0.10 | market resolved: won (Polymarket US) |
 | 12-31 22:09 | BUY | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 |  | trader paid 0.04 · trader bet $1 vs usual $61 (0.0x) · Polymarket US asc-cbb-semst-eill-2026-12-31-neg-4pt5 · 2.5 contracts avg 0.04 · fee $0.00 |
@@ -107,4 +109,3 @@ _Updated Thu, 31 Dec 2026 22:26:41 GMT · paper money only · Polymarket US pric
 | 12-31 20:39 | BUY | Clippers vs. Cavaliers | Clippers | $0.00 |  | Polymarket US /markets/aec-nba-lac-cle-2026-12-31-v2/bbo -> rate limited |
 | 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 |  | trader paid 0.7072293284 · trader bet $265 vs usual $36 (7.3x) · Polymarket US aec-cbb-loulaf-gas-2026-12-31 · 31.52 contracts avg 0.7 · fee $0.14 |
 | 12-31 20:39 | BUY | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $0.00 |  | Polymarket US /markets/aec-cbb-loulaf-gas-2026-12-31/book -> rate limited |
-| 12-31 20:38 | BUY | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $0.94 |  | trader paid 0.7799999862 · trader bet $7 vs usual $36 (0.2x) · Polymarket US aec-cbb-arkst-jmad-2026-12-31 · 1.21 contracts avg 0.78 · fee $0.00 |
