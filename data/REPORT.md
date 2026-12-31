@@ -1,31 +1,30 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:22:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:23:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $149.11 | **-$15.89** | $0.03 | -$3.73 | $20.92 | 18 | 99 / 81 / 23 |
+| $151.66 | **-$13.34** | $3.26 | -$2.00 | $20.92 | 17 | 100 / 81 / 23 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Miami (FL) vs. Utah: O/U 59.5 | Under | $14.61 | $26.98 | BreakTheBank |
-| Pelicans vs. Pistons | Pistons | $14.61 | $18.42 | BreakTheBank |
-| Wizards vs. Raptors | Raptors | $14.36 | $18.43 | ndb1 |
-| Rockets vs. Warriors | Warriors | $14.35 | $13.67 | skk1ch |
+| Pelicans vs. Pistons | Pistons | $14.61 | $18.44 | BreakTheBank |
+| Wizards vs. Raptors | Raptors | $14.36 | $19.16 | ndb1 |
+| Rockets vs. Warriors | Warriors | $14.35 | $13.52 | skk1ch |
 | Miami (FL) vs. Utah | Utah | $14.26 | $12.13 | sinasinner |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| 76ers vs. Suns | Suns | $14.05 | $15.11 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $6.49 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.24 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
-| Spread: Pistons (-10.5) | Pelicans | $13.17 | $2.26 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| 76ers vs. Suns | Suns | $14.05 | $15.06 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $7.45 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $13.38 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Spread: Pistons (-10.5) | Pelicans | $13.17 | $1.50 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.63 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $2.65 | Flaznorp |
-| The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $1.51 | $1.82 | Flaznorp |
-| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.21 | Multicoloured-Serf |
-| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.62 | Flaznorp |
+| 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.20 | Multicoloured-Serf |
+| Saint Louis Billikens vs. Fordham Rams | Fordham Rams | $0.66 | $0.88 | Flaznorp |
 | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 | $0.35 | Flaznorp |
 | Spread: Knicks (-6.5) | Jazz | $0.16 | $0.15 | Multicoloured-Serf |
 
@@ -33,6 +32,7 @@ _Updated Thu, 31 Dec 2026 02:22:11 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:22 | SETTLED | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $3.23 | $1.72 | market resolved: won (Polymarket US) |
 | 12-31 01:48 | BUY | Spread: Knicks (-6.5) | Jazz | $0.16 |  | trader paid 0.5200000384 · trader bet $2 vs usual $66 (0.0x) · Polymarket US asc-nba-ny-uta-2026-12-30-neg-6pt5 · 0.3 contracts avg 0.53 · fee $0.00 |
 | 12-31 01:35 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons | Purdue Fort Wayne Mastodons | $0.29 |  | trader paid 0.1199999976 · trader bet $2 vs usual $35 (0.1x) · Polymarket US aec-cbb-robms-ipfw-2026-12-30 · 2.54 contracts avg 0.11 · fee $0.01 |
 | 12-31 01:28 | BUY | Robert Morris Colonials vs. Purdue Fort Wayne Mastodons: O/U 131.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-robms-ipfw-2026-12-30-131pt5/book -> rate limited |
@@ -72,4 +72,3 @@ _Updated Thu, 31 Dec 2026 02:22:11 GMT · paper money only · Polymarket US pric
 | 12-30 21:08 | BUY | Coventry City FC vs. Brentford FC: O/U 5.5 | Under | $17.87 |  | trader paid 0.9699999995 · trader bet $63 vs usual $9 (6.8x) · Polymarket US tsc-epl-cov-bre-2026-12-30-5pt5 · 18.22 contracts avg 0.98 · fee $0.01 |
 | 12-30 20:44 | BUY | Will Manchester United FC win on 2026-12-30? | Yes | $21.00 |  | trader paid 0.8299999994 · trader bet $496 vs usual $18 (27.6x) · Polymarket US atc-epl-mnu-sun-2026-12-30-mnu · 24.92 contracts avg 0.84 · fee $0.07 |
 | 12-30 20:42 | BUY | Will Liverpool FC win on 2026-12-30? | No | $21.37 |  | trader paid 0.9099999986 · trader bet $470 vs usual $18 (26.6x) · Polymarket US atc-epl-ast-liv-2026-12-30-liv · 23.19 contracts avg 0.92 · fee $0.04 |
-| 12-30 20:41 | BUY | Temple Owls vs. Rice Owls: O/U 128.5 | Over | $21.35 |  | trader paid 0.8799999992 · trader bet $85 vs usual $15 (5.7x) · Polymarket US tsc-cbb-templ-rice-2026-12-30-128pt5 · 24.2 contracts avg 0.88 · fee $0.05 |
