@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:53:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:54:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $201.65 | **$36.65** | $0.21 | $43.63 | $23.10 | 54 | 133 / 102 / 64 |
+| $201.92 | **$36.92** | $0.21 | $43.63 | $23.10 | 54 | 133 / 102 / 64 |
 
 ## Open bets
 
@@ -12,12 +12,12 @@ _Updated Thu, 31 Dec 2026 21:53:38 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Pacers (-26.5) | Magic | $24.55 | $25.29 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
-| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $27.01 | Flaznorp |
+| Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $26.85 | Flaznorp |
 | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $22.99 | $22.94 | Flaznorp |
 | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $0.20 | Flaznorp |
+| Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $0.61 | Flaznorp |
 | Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $5.93 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $8.78 | Flaznorp |
@@ -46,7 +46,7 @@ _Updated Thu, 31 Dec 2026 21:53:38 GMT · paper money only · Polymarket US pric
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Spread: Florida (-1.5) | Florida | $0.34 | $0.34 | Multicoloured-Serf |
 | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $0.33 | $0.32 | Flaznorp |
-| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.19 | Flaznorp |
+| Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.21 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.28 | $0.28 | Flaznorp |
 | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.26 | $0.26 | Flaznorp |
 | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 | $0.26 | Flaznorp |

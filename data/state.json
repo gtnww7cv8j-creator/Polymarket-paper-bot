@@ -5295,7 +5295,7 @@
       "cost": 0.2793,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798690094386,
-      "lastPrice": 0.33,
+      "lastPrice": 0.37,
       "game": "cbb-flint-nmxst-2026-12-31",
       "crypto": false,
       "question": "cbb-flint-nmxst-2026-12-31:totals",
@@ -5349,7 +5349,7 @@
       "cost": 9.9068,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798693027179,
-      "lastPrice": 0.01,
+      "lastPrice": 0.03,
       "game": "cbb-portst-monst-2026-12-31",
       "crypto": false,
       "question": "cbb-portst-monst-2026-12-31:totals",
@@ -5439,7 +5439,7 @@
       "cost": 24.1864,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798701271241,
-      "lastPrice": 0.72,
+      "lastPrice": 0.7157,
       "game": "cbb-narz-webst-2026-12-31",
       "crypto": false,
       "question": "cbb-narz-webst-2026-12-31:moneyline",
@@ -6186,7 +6186,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798753997608,
+  "updatedAt": 1798754066343,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
