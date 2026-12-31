@@ -12580,24 +12580,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xeeea7aff6994394bc960ed943944b2aad281c76e9574adf84610f20c7262e0d6:1146797849121373603098230464159456861435410897779097544800021891541094109441:BUY",
-    "time": 1798674670737,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will Elon Musk post 340-359 tweets from December 25 to January 1, 2027?",
-    "slug": "elon-musk-of-tweets-december-25-january-1-2027-340-359",
-    "outcome": "No",
-    "asset": "1146797849121373603098230464159456861435410897779097544800021891541094109441",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xeeea7aff6994394bc960ed943944b2aad281c76e9574adf84610f20c7262e0d6",
-    "reason": "price 0.981 outside 0.02-0.98"
-  },
-  {
     "id": "0xb1e4b2f0a1aef2b1dd19b040daab5c7a9a0e2ce81e7ee9a3ea8614b299c5eebb:1146797849121373603098230464159456861435410897779097544800021891541094108929:BUY",
     "time": 1798674671303,
     "status": "SKIPPED",
@@ -18106,6 +18088,24 @@
     "usd": 0,
     "pnl": null,
     "sourceTx": "0xc326d41b0385bf2506269d0b68af4f1148b9d6d21faa61a2ab4fda6ccbfd6bb9",
+    "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "0x0a979db7d629012f16f3e957927ec57ccf145959cbdd395fb47c32103954c2a1:622590269678198819577919369433224029975370548777552082704823937721612369921:BUY",
+    "time": 1798677606986,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+    "traderName": "ndb1",
+    "title": "Wizards vs. Raptors",
+    "slug": "nba-was-tor-2026-12-30",
+    "outcome": "Raptors",
+    "asset": "622590269678198819577919369433224029975370548777552082704823937721612369921",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0a979db7d629012f16f3e957927ec57ccf145959cbdd395fb47c32103954c2a1",
     "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
