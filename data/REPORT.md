@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:43:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:44:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $221.71 | **$56.71** | $0.87 | $64.41 | $22.97 | 49 | 129 / 101 / 59 |
+| $221.71 | **$56.71** | $0.87 | $64.41 | $22.97 | 49 | 129 / 101 / 60 |
 
 ## Open bets
 
@@ -64,6 +64,7 @@ _Updated Thu, 31 Dec 2026 20:43:10 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:43 | BUY | St. Louis Blues vs. Vegas Golden Knights | St. Louis Blues | $0.00 |  | Polymarket US /markets/aec-nhl-stl-veg-2026-12-31/book -> rate limited |
 | 12-31 20:43 | BUY | USC vs. Ole Miss | USC | $0.00 |  | Polymarket US /markets/aec-cfb-usc-miss-2026-12-31/book -> rate limited |
 | 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 |  | trader paid 0.3699999991 · trader bet $9 vs usual $53 (0.2x) · Polymarket US tsc-nhl-car-det-2026-12-31-8pt5 · 2.21 contracts avg 0.37 · fee $0.01 |
 | 12-31 20:41 | BUY | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $0.00 |  | Polymarket US /markets/aec-nhl-car-det-2026-12-31/book -> rate limited |
@@ -103,4 +104,3 @@ _Updated Thu, 31 Dec 2026 20:43:10 GMT · paper money only · Polymarket US pric
 | 12-31 19:43 | SETTLED | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $1.19 | $0.75 | market resolved: won (Polymarket US) |
 | 12-31 17:33 | BUY | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.26 |  | trader paid 0.43 · trader bet $2 vs usual $42 (0.1x) · Polymarket US asc-cbb-ncat-elon-2026-12-31-pos-7pt5 · 0.59 contracts avg 0.44 · fee $0.00 |
 | 12-31 17:27 | BUY | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 |  | trader paid 0.68 · trader bet $3 vs usual $21 (0.2x) · Polymarket US atc-spl-abh-fat-2027-01-01-fat · 1.15 contracts avg 0.7 · fee $0.01 |
-| 12-31 17:14 | BUY | Will Brentford FC win on 2027-01-02? | Yes | $6.50 |  | trader paid 0.6 · trader bet $26 vs usual $20 (1.3x) · Polymarket US atc-epl-bre-cry-2027-01-02-bre · 10.57 contracts avg 0.61 · fee $0.05 |

@@ -21474,5 +21474,23 @@
     "pnl": null,
     "sourceTx": "0x40a71b2a907fc2cd92db731f226d26c0a40c8ff36df5629d79509b123a4bbbe6",
     "reason": "overlaps a bet we hold: Spread: Hawks (-11.5) (Hawks)"
+  },
+  {
+    "id": "0xcac0b6f68de96ce1d8b205184076a3aef31cf02eaeec7fa498f82f00a769e944:857571950521575769165805690226175966884021421806154903499040923659169431552:BUY",
+    "time": 1798749802743,
+    "status": "FAILED",
+    "side": "BUY",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "St. Louis Blues vs. Vegas Golden Knights",
+    "slug": "nhl-stl-las-2026-12-31",
+    "outcome": "St. Louis Blues",
+    "asset": "857571950521575769165805690226175966884021421806154903499040923659169431552",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xcac0b6f68de96ce1d8b205184076a3aef31cf02eaeec7fa498f82f00a769e944",
+    "reason": "Polymarket US /markets/aec-nhl-stl-veg-2026-12-31/book -> rate limited"
   }
 ]
