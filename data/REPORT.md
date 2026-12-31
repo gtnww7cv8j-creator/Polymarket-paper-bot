@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:15:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:16:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $158.77 | **-$6.23** | $0.15 | -$9.96 | $21.26 | 28 | 104 / 83 / 36 |
+| $158.77 | **-$6.23** | $0.15 | -$9.96 | $21.26 | 28 | 105 / 83 / 36 |
 
 ## Open bets
 
@@ -43,6 +43,7 @@ _Updated Thu, 31 Dec 2026 03:15:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:16 | SETTLED | Wizards vs. Raptors | Raptors | $20.41 | $6.05 | market resolved: won (Polymarket US) |
 | 12-31 03:10 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 |  | trader paid 0.2299999644 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-nhl-sea-van-2026-12-30 · 2.65 contracts avg 0.23 · fee $0.01 |
 | 12-31 03:10 | BUY | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.51 |  | trader paid 0.169999987 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-cbb-lou-vtech-2026-12-30 · 2.94 contracts avg 0.17 · fee $0.01 |
 | 12-31 03:08 | SETTLED | Pelicans vs. Pistons: O/U 217.5 | Under | $0.84 | $0.02 | market resolved: won (Polymarket US) |
@@ -82,4 +83,3 @@ _Updated Thu, 31 Dec 2026 03:15:55 GMT · paper money only · Polymarket US pric
 | 12-31 02:23 | BUY | Pelicans vs. Pistons: O/U 206.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-no-det-2026-12-30-206pt5/book -> rate limited |
 | 12-31 02:23 | BUY | Pelicans vs. Pistons: O/U 206.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-no-det-2026-12-30-206pt5/book -> rate limited |
 | 12-31 02:23 | BUY | Pelicans vs. Pistons: O/U 206.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nba-no-det-2026-12-30-206pt5/book -> rate limited |
-| 12-31 02:22 | SETTLED | The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5 | Over | $3.23 | $1.72 | market resolved: won (Polymarket US) |

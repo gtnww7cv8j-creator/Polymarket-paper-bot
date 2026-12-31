@@ -19005,5 +19005,22 @@
     "pnl": null,
     "sourceTx": "0x2c9304764587d280c7b595f22298378bd041eda6a05cb1a343b9b812c5b8c060",
     "reason": "overlaps a bet we hold: Spread: Celtics (-10.5) (Celtics)"
+  },
+  {
+    "id": "redeem:622590269678198819577919369433224029975370548777552082704823937721612369921",
+    "time": 1798686993737,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xfea31bc088000ff909be1dfd8d0e3f2c7ef2d227",
+    "traderName": "ndb1",
+    "title": "Wizards vs. Raptors",
+    "slug": "nba-was-tor-2026-12-30",
+    "outcome": "Raptors",
+    "asset": "622590269678198819577919369433224029975370548777552082704823937721612369921",
+    "price": 1,
+    "shares": 20.41,
+    "usd": 20.41,
+    "pnl": 6.0534,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
