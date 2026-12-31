@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 15:47:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 15:48:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.56 | **$74.56** | $0.05 | $83.36 | $22.64 | 34 | 124 / 99 / 48 |
+| $239.73 | **$74.73** | $0.05 | $83.36 | $22.64 | 34 | 124 / 99 / 48 |
 
 ## Open bets
 
@@ -21,7 +21,7 @@ _Updated Thu, 31 Dec 2026 15:47:53 GMT · paper money only · Polymarket US pric
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.88 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.55 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.71 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.58 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.81 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.71 | Flaznorp |
@@ -34,7 +34,7 @@ _Updated Thu, 31 Dec 2026 15:47:53 GMT · paper money only · Polymarket US pric
 | Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5 | Under | $0.80 | $0.78 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.65 | Flaznorp |
-| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.36 | Flaznorp |
+| Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.37 | Flaznorp |
 | Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
