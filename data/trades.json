@@ -21492,5 +21492,22 @@
     "pnl": null,
     "sourceTx": "0xcac0b6f68de96ce1d8b205184076a3aef31cf02eaeec7fa498f82f00a769e944",
     "reason": "Polymarket US /markets/aec-nhl-stl-veg-2026-12-31/book -> rate limited"
+  },
+  {
+    "id": "redeem:797747047249087139032934223012085260332872516838632834242228131682983084033",
+    "time": 1798749873604,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Appalachian State Mountaineers (-17.5)",
+    "slug": "cbb-troy-applst-2026-12-31-spread-home-17pt5",
+    "outcome": "Troy Trojans",
+    "asset": "797747047249087139032934223012085260332872516838632834242228131682983084033",
+    "price": 1,
+    "shares": 9.98,
+    "usd": 9.98,
+    "pnl": 1.966,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
