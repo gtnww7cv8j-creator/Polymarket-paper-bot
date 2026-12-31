@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:08:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:09:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $240.20 | **$75.20** | $91.31 | $80.83 | $21.84 | 30 | 115 / 92 / 46 |
+| $240.44 | **$75.44** | $115.34 | $91.52 | $21.84 | 29 | 116 / 92 / 46 |
 
 ## Open bets
 
@@ -13,7 +13,6 @@ _Updated Thu, 31 Dec 2026 05:08:52 GMT · paper money only · Polymarket US pric
 | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $20.43 | Flaznorp |
 | Rockets vs. Warriors | Warriors | $14.35 | $14.27 | skk1ch |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
-| Knicks vs. Jazz: O/U 226.5 | Under | $13.34 | $23.79 | 0xf5592765 |
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $11.36 | 0xf5592765 |
 | Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5 | Over | $13.23 | $10.40 | Flaznorp |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
@@ -45,6 +44,7 @@ _Updated Thu, 31 Dec 2026 05:08:52 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:09 | SETTLED | Knicks vs. Jazz: O/U 226.5 | Under | $24.03 | $10.69 | market resolved: won (Polymarket US) |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 |  | trader paid 0.61 · trader bet $3 vs usual $15 (0.2x) · Polymarket US tsc-cbb-arkst-jmad-2026-12-31-157pt5 · 1.7 contracts avg 0.62 · fee $0.01 |
 | 12-31 05:01 | BUY | Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-arkst-jmad-2026-12-31-165pt5/book -> rate limited |
 | 12-31 05:00 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-tenst-usi-2026-12-31-137pt5/book -> rate limited |
@@ -84,4 +84,3 @@ _Updated Thu, 31 Dec 2026 05:08:52 GMT · paper money only · Polymarket US pric
 | 12-31 03:39 | BUY | Spread: Lakers (-14.5) | Lakers | $0.74 |  | trader paid 0.4000000139 · trader bet $6 vs usual $39 (0.1x) · Polymarket US asc-nba-lal-no-2026-12-31-neg-14pt5 · 1.78 contracts avg 0.41 · fee $0.01 |
 | 12-31 03:35 | SETTLED | Wizards vs. Raptors: O/U 218.5 | Over | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
 | 12-31 03:35 | SETTLED | Spread: Celtics (-10.5) | Celtics | $2.56 | $1.60 | market resolved: won (Polymarket US) |
-| 12-31 03:35 | SETTLED | Celtics vs. Bulls: O/U 224.5 | Over | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
