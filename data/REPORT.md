@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:46:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 23:47:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $211.73 | **$46.73** | $9.59 | $49.32 | $23.64 | 54 | 145 / 112 / 79 |
+| $211.65 | **$46.65** | $2.89 | $49.32 | $23.72 | 55 | 145 / 112 / 79 |
 
 ## Open bets
 
@@ -19,6 +19,7 @@ _Updated Thu, 31 Dec 2026 23:46:29 GMT · paper money only · Polymarket US pric
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
+| Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
@@ -69,6 +70,7 @@ _Updated Thu, 31 Dec 2026 23:46:29 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 23:46 | BUY | Spread: Thunder (-5.5) | Thunder | $6.70 |  | trader paid 0.379999997 · trader bet $18 vs usual $14 (1.3x) · Polymarket US asc-nba-mia-okc-2026-12-31-pos-5pt5 · 16.97 contracts avg 0.39 · fee $0.08 |
 | 12-31 23:45 | SETTLED | Spread: Vegas Golden Knights (-2.5) | St. Louis Blues | $1.09 | $0.40 | market resolved: won (Polymarket US) |
 | 12-31 23:45 | SETTLED | Spread: Jacksonville Dolphins (-7.5) | Jacksonville Dolphins | $1.77 | $1.44 | market resolved: won (Polymarket US) |
 | 12-31 23:44 | SETTLED | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
@@ -108,4 +110,3 @@ _Updated Thu, 31 Dec 2026 23:46:29 GMT · paper money only · Polymarket US pric
 | 12-31 22:55 | SETTLED | Spread: Elon Phoenix (-7.5) | Elon Phoenix | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
 | 12-31 22:55 | SETTLED | Spread: Florida (-1.5) | Florida | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-31 22:48 | SETTLED | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $0.00 | -$2.03 | market resolved: lost (Polymarket US) |
-| 12-31 22:45 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 |  | trader paid 0.37 · trader bet $19 vs usual $35 (0.5x) · Polymarket US tsc-cbb-mtnst-jaxst-2026-12-31-131pt5 · 7.51 contracts avg 0.35 · fee $0.04 |
