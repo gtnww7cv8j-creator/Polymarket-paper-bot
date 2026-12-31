@@ -15121,24 +15121,6 @@
     "reason": "trader paid 0.5300000211 · trader bet $9 vs usual $17 (0.5x) · Polymarket US atc-spl-neo-ahl-2027-01-01-ahl · 5.01 contracts avg 0.54 · fee $0.03"
   },
   {
-    "id": "0xb44d250d8f7821c226354d015b404329436e1188a49d4485e8b5e6a4fa1140be:511594686236141232058954374833238422668045369282311685599395229626091438081:BUY",
-    "time": 1798709483034,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "Central Coast Mariners FC vs. Melbourne City FC: O/U 5.5",
-    "slug": "aus-ccm-mct-2026-12-31-total-5pt5",
-    "outcome": "Under",
-    "asset": "511594686236141232058954374833238422668045369282311685599395229626091438081",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xb44d250d8f7821c226354d015b404329436e1188a49d4485e8b5e6a4fa1140be",
-    "reason": "not enough cash ($0.52) for $0.59"
-  },
-  {
     "id": "0x9e3f52752e09090dd729c9b2ff13135722872aa9787e218aedb7acbbea37cbac:511594686236141232058954374833238422668045369282311685599395229626091438081:BUY",
     "time": 1798709483040,
     "status": "SKIPPED",
@@ -20519,5 +20501,23 @@
     "pnl": null,
     "sourceTx": "0x8c4a96bd84d3c6649a87af713af2172caec2d913e4555a24f6e36afdbd2688c0",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0x15f36a0c624df200a7f3da874dfc020583b9ce9fd17365d8c8256807680cadbb:1283241177341269815942967942419411787514726725270646940326229041909344502272:BUY",
+    "time": 1798710520230,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Will the Bank of Korea make no change to the base rate at the May meeting?",
+    "slug": "will-the-bank-of-korea-make-no-change-to-the-base-rate-at-the-may-2027-meeting",
+    "outcome": "Yes",
+    "asset": "1283241177341269815942967942419411787514726725270646940326229041909344502272",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x15f36a0c624df200a7f3da874dfc020583b9ce9fd17365d8c8256807680cadbb",
+    "reason": "settles 2027-05-27, more than 2 days out"
   }
 ]
