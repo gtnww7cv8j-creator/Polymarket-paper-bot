@@ -203,16 +203,16 @@
 "2026-12-30 21:42","California Golden Bears vs. North Carolina Tar Heels: O/U 155.5","Over","Sports (other)","xtxpleasecallme",10.28,17.27,0.00,-10.28,"Lost"
 "2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.12,-14.06,"Open"
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,12.98,-0.36,"Open"
-"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,13.31,-0.73,"Open"
-"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,13.24,-0.02,"Open"
+"2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,13.29,-0.76,"Open"
+"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,13.38,0.12,"Open"
 "2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,4.63,-0.37,"Open"
-"2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,6.03,-7.13,"Open"
-"2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.15,3.54,"Open"
-"2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,26.36,11.75,"Open"
-"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,13.71,-0.64,"Open"
-"2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,12.13,-2.13,"Open"
-"2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,17.83,3.47,"Open"
-"2026-12-31 01:22","76ers vs. Suns: O/U 221.5","Under","NBA","Multicoloured-Serf",1.23,2.39,1.18,-0.04,"Open"
+"2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,6.29,-6.88,"Open"
+"2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.18,3.58,"Open"
+"2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,26.67,12.07,"Open"
+"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,13.75,-0.60,"Open"
+"2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,12.28,-1.98,"Open"
+"2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,17.36,3.00,"Open"
+"2026-12-31 01:22","76ers vs. Suns: O/U 221.5","Under","NBA","Multicoloured-Serf",1.23,2.39,1.21,-0.02,"Open"
 "2026-12-31 01:22","Saint Louis Billikens vs. Fordham Rams","Fordham Rams","Sports (other)","Flaznorp",0.66,0.89,0.62,-0.04,"Open"
 "2026-12-31 01:23","Spread: Fordham Rams (-4.5)","Fordham Rams","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 01:24","The Citadel Bulldogs vs. UNCG Spartans: O/U 142.5","Over","Sports (other)","Flaznorp",1.51,3.23,1.82,0.32,"Open"
@@ -221,8 +221,8 @@
 "2026-12-31 01:35","Robert Morris Colonials vs. Purdue Fort Wayne Mastodons","Purdue Fort Wayne Mastodons","Sports (other)","Flaznorp",0.29,2.54,0.35,0.06,"Open"
 "2026-12-31 01:48","Spread: Knicks (-6.5)","Jazz","NBA","Multicoloured-Serf",0.16,0.30,0.15,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2259.59,,2250.68,-8.91,
+"TOTAL (all bets)",,,,,2259.59,,2251.13,-8.45,
 "Fees paid (already in P&L)",,,,,,,20.92,,
 "Cash on hand",,,,,,,0.03,,
-"Account value",,,,,165.00,,156.09,-8.91,"P&L vs $165 start"
-"Updated 2026-12-31 02:09 UTC · paper money only"
+"Account value",,,,,165.00,,156.55,-8.45,"P&L vs $165 start"
+"Updated 2026-12-31 02:10 UTC · paper money only"
