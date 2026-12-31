@@ -262,7 +262,7 @@
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.79,0.08,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.71,0.00,"Open"
 "2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,24.92,4.41,"Won"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -325,9 +325,10 @@
 "2026-12-31 20:11","Spread: Vegas Golden Knights (-2.5)","St. Louis Blues","NHL","Flaznorp",0.69,1.09,0.68,-0.01,"Open"
 "2026-12-31 20:12","Spurs vs. Hornets","Hornets","NBA","skk1ch",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 20:12","Nuggets vs. Timberwolves","Nuggets","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",0.00,0.00,0.00,0.00,"Sold"
+"2026-12-31 20:13","Campbell Fighting Camels vs. UNCW Seahawks","Campbell Fighting Camels","Sports (other)","Flaznorp",1.43,3.52,1.41,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,2599.88,,2665.47,65.59,
-"Fees paid (already in P&L)",,,,,,,22.80,,
-"Cash on hand",,,,,,,1.84,,
-"Account value",,,,,165.00,,230.59,65.59,"P&L vs $165 start"
-"Updated 2026-12-31 20:13 UTC · paper money only"
+"TOTAL (all bets)",,,,,2601.31,,2666.79,65.49,
+"Fees paid (already in P&L)",,,,,,,22.82,,
+"Cash on hand",,,,,,,0.41,,
+"Account value",,,,,165.00,,230.49,65.49,"P&L vs $165 start"
+"Updated 2026-12-31 20:14 UTC · paper money only"

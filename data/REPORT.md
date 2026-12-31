@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 20:13:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 20:14:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $230.59 | **$65.59** | $1.84 | $89.23 | $22.80 | 44 | 128 / 99 / 55 |
+| $230.49 | **$65.49** | $0.41 | $89.23 | $22.82 | 45 | 128 / 99 / 55 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Thu, 31 Dec 2026 20:13:14 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $8.27 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $9.88 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.79 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.71 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.95 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $5.33 | Flaznorp |
@@ -28,6 +28,7 @@ _Updated Thu, 31 Dec 2026 20:13:14 GMT · paper money only · Polymarket US pric
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.19 | Flaznorp |
 | Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5 | Over | $2.03 | $2.02 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
+| Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 | $1.41 | Flaznorp |
 | Spread: Clippers (-10.5) | Cavaliers | $1.36 | $1.33 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.28 | Flaznorp |
 | Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5 | Over | $1.06 | $1.63 | Flaznorp |
@@ -59,6 +60,7 @@ _Updated Thu, 31 Dec 2026 20:13:14 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 20:13 | BUY | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $1.43 |  | trader paid 0.4 · trader bet $4 vs usual $14 (0.3x) · Polymarket US aec-cbb-camp-ncw-2026-12-31 · 3.52 contracts avg 0.4 · fee $0.02 |
 | 12-31 20:12 | BUY | Nuggets vs. Timberwolves | Nuggets | $0.00 |  | Polymarket US /markets/aec-nba-den-min-2026-12-31-v2/book -> rate limited |
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
 | 12-31 20:12 | BUY | Spurs vs. Hornets | Hornets | $0.00 |  | Polymarket US /markets/aec-nba-sa-cha-2026-12-31-v2/bbo -> rate limited |
@@ -98,4 +100,3 @@ _Updated Thu, 31 Dec 2026 20:13:14 GMT · paper money only · Polymarket US pric
 | 12-31 08:09 | BUY | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 |  | trader paid 0.82 · trader bet $131 vs usual $7 (19.2x) · Polymarket US tsc-cbb-monm-stbr-2026-12-31-122pt5 · 28.73 contracts avg 0.84 · fee $0.08 |
 | 12-31 07:19 | BUY | Spread: Hawks (-11.5) | Hawks | $5.70 |  | trader paid 0.45 · trader bet $9 vs usual $8 (1.1x) · Polymarket US asc-nba-mil-atl-2026-12-31-pos-11pt5 · 12.26 contracts avg 0.46 · fee $0.06 |
 | 12-31 07:19 | BUY | Spread: Kings (-4.5) | Nets | $2.24 |  | trader paid 0.72 · trader bet $4 vs usual $8 (0.5x) · Polymarket US asc-nba-bkn-sac-2026-12-31-pos-4pt5 · 3.02 contracts avg 0.74 · fee $0.01 |
-| 12-31 07:14 | BUY | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 |  | trader paid 0.63 · trader bet $67 vs usual $8 (8.9x) · Polymarket US aec-cbb-narz-webst-2026-12-31 · 37.51 contracts avg 0.64 · fee $0.18 |
