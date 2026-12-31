@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 02:52:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 02:53:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $150.20 | **-$14.80** | $3.77 | -$11.31 | $21.18 | 23 | 101 / 82 / 33 |
+| $150.15 | **-$14.85** | $1.38 | -$11.31 | $21.23 | 24 | 101 / 82 / 33 |
 
 ## Open bets
 
@@ -21,6 +21,7 @@ _Updated Thu, 31 Dec 2026 02:52:09 GMT · paper money only · Polymarket US pric
 | Rockets vs. Warriors: O/U 219.5 | Over | $13.26 | $14.56 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Spread: Rockets (-5.5) | Warriors | $5.00 | $4.50 | 0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740 |
+| Colorado State Rams vs. Wisconsin Badgers | Colorado State Rams | $2.39 | $2.34 | Flaznorp |
 | Rhode Island Rams vs. Saint Joseph's Hawks | Saint Josephs Hawks | $1.55 | $2.65 | Flaznorp |
 | 76ers vs. Suns: O/U 221.5 | Under | $1.23 | $1.14 | Multicoloured-Serf |
 | Spread: Celtics (-10.5) | Celtics | $0.96 | $0.95 | Flaznorp |
@@ -38,6 +39,7 @@ _Updated Thu, 31 Dec 2026 02:52:09 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 02:52 | BUY | Colorado State Rams vs. Wisconsin Badgers | Colorado State Rams | $2.39 |  | trader paid 0.05 · trader bet $9 vs usual $19 (0.5x) · Polymarket US aec-cbb-colst-wisc-2026-12-30 · 46.8 contracts avg 0.05 · fee $0.05 |
 | 12-31 02:50 | BUY | Spread: Raptors (-11.5) | Raptors | $0.00 |  | Polymarket US /markets/asc-nba-was-tor-2026-12-30-pos-11pt5/book -> rate limited |
 | 12-31 02:50 | BUY | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $14.82 |  | trader paid 0.22 · trader bet $48 vs usual $15 (3.1x) · Polymarket US aec-cbb-sfl-tulsa-2026-12-30 · 65.38 contracts avg 0.223 over 2 price levels · fee $0.24 |
 | 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
@@ -77,4 +79,3 @@ _Updated Thu, 31 Dec 2026 02:52:09 GMT · paper money only · Polymarket US pric
 | 12-30 23:57 | SETTLED | Penn State vs. Kentucky | Penn State | $48.88 | $33.26 | market resolved: won (Polymarket US) |
 | 12-30 23:56 | SETTLED | Spread: Kentucky (-3.5) | Kentucky | $0.00 | -$0.34 | market resolved: lost (Polymarket US) |
 | 12-30 23:55 | BUY | Pelicans vs. Pistons | Pistons | $14.61 |  | trader paid 0.79 · trader bet $88067 vs usual $9 (10338.2x) · Polymarket US aec-nba-no-det-2026-12-30-v2 · 18.46 contracts avg 0.788 · fee $0.06 |
-| 12-30 23:16 | SETTLED | California Golden Bears vs. North Carolina Tar Heels: O/U 155.5 | Over | $0.00 | -$10.28 | market resolved: lost (Polymarket US) |
