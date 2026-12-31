@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:14:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:15:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $231.75 | **$66.75** | $18.77 | $44.35 | $21.72 | 34 | 110 / 89 / 43 |
+| $231.75 | **$66.75** | $18.77 | $44.35 | $21.72 | 34 | 111 / 89 / 43 |
 
 ## Open bets
 
@@ -49,6 +49,7 @@ _Updated Thu, 31 Dec 2026 04:14:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:15 | SETTLED | Miami (FL) vs. Utah: O/U 59.5 | Under | $30.74 | $16.13 | market resolved: won (Polymarket US) |
 | 12-31 04:11 | SETTLED | Morehead State Eagles vs. UT Martin Skyhawks | UT Martin Skyhawks | $0.55 | $0.04 | market resolved: won (Polymarket US) |
 | 12-31 04:09 | SETTLED | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.00 | -$0.21 | market resolved: lost (Polymarket US) |
 | 12-31 04:08 | BUY | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 |  | trader paid 0.48 · trader bet $2 vs usual $33 (0.1x) · Polymarket US tsc-cbb-flint-nmxst-2026-12-31-155pt5 · 0.57 contracts avg 0.49 · fee $0.00 |
@@ -88,4 +89,3 @@ _Updated Thu, 31 Dec 2026 04:14:46 GMT · paper money only · Polymarket US pric
 | 12-31 03:16 | SETTLED | Wizards vs. Raptors | Raptors | $20.41 | $6.05 | market resolved: won (Polymarket US) |
 | 12-31 03:10 | BUY | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 |  | trader paid 0.2299999644 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-nhl-sea-van-2026-12-30 · 2.65 contracts avg 0.23 · fee $0.01 |
 | 12-31 03:10 | BUY | Louisville Cardinals vs. Virginia Tech Hokies | Virginia Tech Hokies | $0.51 |  | trader paid 0.169999987 · trader bet $1 vs usual $12 (0.1x) · Polymarket US aec-cbb-lou-vtech-2026-12-30 · 2.94 contracts avg 0.17 · fee $0.01 |
-| 12-31 03:08 | SETTLED | Pelicans vs. Pistons: O/U 217.5 | Under | $0.84 | $0.02 | market resolved: won (Polymarket US) |
