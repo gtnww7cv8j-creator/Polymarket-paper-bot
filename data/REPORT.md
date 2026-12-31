@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 07:55:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 07:56:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.26 | **$77.26** | $51.68 | $97.54 | $22.49 | 27 | 124 / 98 / 47 |
+| $242.20 | **$77.20** | $51.68 | $97.54 | $22.49 | 27 | 124 / 98 / 47 |
 
 ## Open bets
 
@@ -14,13 +14,13 @@ _Updated Thu, 31 Dec 2026 07:55:00 GMT · paper money only · Polymarket US pric
 | Spread: Hornets (-17.5) | Spurs | $24.53 | $24.27 | Flaznorp |
 | Spurs vs. Hornets: O/U 209.5 | Over | $24.52 | $21.87 | Flaznorp |
 | Northern Arizona Lumberjacks vs. Weber State Wildcats | Northern Arizona Lumberjacks | $24.19 | $24.01 | Flaznorp |
-| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.10 | Flaznorp |
+| Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 | $19.11 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.01 | Flaznorp |
 | Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30? | No | $14.18 | $0.12 | e46m3 |
 | Will the highest temperature in San Francisco be between 56°F and 57°F on December 30? | No | $10.68 | $10.79 | e46m3 |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $9.39 | Flaznorp |
 | Spread: Appalachian State Mountaineers (-17.5) | Troy Trojans | $8.01 | $7.74 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.47 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $7.39 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $5.64 | Flaznorp |
 | North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5 | Under | $5.00 | $4.81 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.23 | Flaznorp |
