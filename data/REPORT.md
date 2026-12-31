@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 04:47:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 04:49:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $239.16 | **$74.16** | $101.18 | $80.28 | $21.72 | 28 | 114 / 92 / 44 |
+| $239.16 | **$74.16** | $100.36 | $80.28 | $21.72 | 29 | 114 / 92 / 44 |
 
 ## Open bets
 
@@ -27,6 +27,7 @@ _Updated Thu, 31 Dec 2026 04:47:49 GMT · paper money only · Polymarket US pric
 | Toronto Maple Leafs vs. Los Angeles Kings | Los Angeles Kings | $1.31 | $1.29 | bobobobooo |
 | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 | $1.19 | Flaznorp |
 | Seattle Kraken vs. Vancouver Canucks: O/U 5.5 | Over | $0.95 | $0.12 | Flaznorp |
+| Magic vs. Pacers: O/U 202.5 | Over | $0.83 | $0.83 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.72 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.67 | Flaznorp |
 | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.62 | $0.47 | Flaznorp |
@@ -43,6 +44,7 @@ _Updated Thu, 31 Dec 2026 04:47:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 04:48 | BUY | Magic vs. Pacers: O/U 202.5 | Over | $0.83 |  | trader paid 0.7900000105 · trader bet $4 vs usual $23 (0.2x) · Polymarket US tsc-nba-orl-ind-2026-12-31-202pt5 · 1.02 contracts avg 0.81 · fee $0.00 |
 | 12-31 04:45 | SETTLED | Spread: Suns (-3.5) | Suns | $1.20 | $0.66 | market resolved: won (Polymarket US) |
 | 12-31 04:44 | SETTLED | 76ers vs. Suns: O/U 221.5 | Under | $0.00 | -$1.23 | market resolved: lost (Polymarket US) |
 | 12-31 04:43 | SETTLED | 76ers vs. Suns | Suns | $22.92 | $8.87 | market resolved: won (Polymarket US) |
@@ -82,4 +84,3 @@ _Updated Thu, 31 Dec 2026 04:47:49 GMT · paper money only · Polymarket US pric
 | 12-31 03:27 | BUY | Lindenwood Lions vs. SIUE Cougars: O/U 147.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-jac-siue-2026-12-30-147pt5/book -> rate limited |
 | 12-31 03:27 | BUY | Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5 | Under | $0.42 |  | trader paid 0.5999999557 · trader bet $3 vs usual $32 (0.1x) · Polymarket US tsc-cbb-mhst-tmrt-2026-12-30-141pt5 · 0.72 contracts avg 0.59 · fee $0.00 |
 | 12-31 03:26 | SETTLED | Spread: Raptors (-6.5) | Raptors | $1.94 | $0.14 | market resolved: won (Polymarket US) |
-| 12-31 03:26 | SETTLED | Spread: Wisconsin Badgers (-11.5) | Wisconsin Badgers | $0.00 | -$0.74 | market resolved: lost (Polymarket US) |
