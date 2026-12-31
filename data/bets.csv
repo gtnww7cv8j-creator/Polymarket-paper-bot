@@ -204,12 +204,12 @@
 "2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.12,-14.06,"Open"
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,23.79,10.45,"Open"
 "2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,22.92,8.87,"Won"
-"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,11.15,-2.11,"Open"
-"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,6.17,1.17,"Open"
+"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,11.36,-1.90,"Open"
+"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,6.21,1.21,"Open"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
 "2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.46,3.85,"Won"
 "2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,30.74,16.13,"Won"
-"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,17.03,2.68,"Open"
+"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,14.27,-0.08,"Open"
 "2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,28.22,13.96,"Won"
 "2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,20.41,6.05,"Won"
 "2026-12-31 01:22","76ers vs. Suns: O/U 221.5","Under","NBA","Multicoloured-Serf",1.23,2.39,0.00,-1.23,"Lost"
@@ -283,8 +283,8 @@
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.05,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2370.82,,2448.53,77.71,
+"TOTAL (all bets)",,,,,2370.82,,2446.02,75.20,
 "Fees paid (already in P&L)",,,,,,,21.84,,
 "Cash on hand",,,,,,,91.31,,
-"Account value",,,,,165.00,,242.71,77.71,"P&L vs $165 start"
-"Updated 2026-12-31 05:01 UTC · paper money only"
+"Account value",,,,,165.00,,240.20,75.20,"P&L vs $165 start"
+"Updated 2026-12-31 05:02 UTC · paper money only"
