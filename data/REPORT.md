@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 05:16:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 05:17:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $253.45 | **$88.45** | $104.41 | $90.76 | $21.88 | 25 | 119 / 94 / 46 |
+| $253.45 | **$88.45** | $104.41 | $90.76 | $21.88 | 25 | 120 / 95 / 46 |
 
 ## Open bets
 
@@ -40,6 +40,8 @@ _Updated Thu, 31 Dec 2026 05:16:05 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 05:16 | SETTLED | Knicks vs. Jazz | Knicks | $7.70 | $2.70 | market resolved: won (Polymarket US) |
+| 12-31 05:16 | SETTLED | East Carolina Pirates vs. Memphis Tigers: O/U 160.5 | Under | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
 | 12-31 05:15 | SETTLED | East Carolina Pirates vs. Memphis Tigers | Memphis Tigers | $6.97 | $0.27 | market resolved: won (Polymarket US) |
 | 12-31 05:15 | SETTLED | Seattle Kraken vs. Vancouver Canucks | Seattle Kraken | $0.00 | -$0.62 | market resolved: lost (Polymarket US) |
 | 12-31 05:15 | SETTLED | Spread: Vancouver Canucks (-1.5) | Vancouver Canucks | $0.89 | $0.39 | market resolved: won (Polymarket US) |
@@ -78,5 +80,3 @@ _Updated Thu, 31 Dec 2026 05:16:05 GMT · paper money only · Polymarket US pric
 | 12-31 03:48 | BUY | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-lamon-old-2026-12-31-156pt5/book -> rate limited |
 | 12-31 03:48 | BUY | Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5 | Over | $20.51 |  | trader paid 0.8 · trader bet $132 vs usual $23 (5.8x) · Polymarket US tsc-cbb-soumis-gast-2026-12-31-136pt5 · 24.92 contracts avg 0.82 · fee $0.08 |
 | 12-31 03:47 | BUY | Spread: Nuggets (-1.5) | Timberwolves | $7.71 |  | trader paid 0.4600000026 · trader bet $77 vs usual $50 (1.5x) · Polymarket US asc-nba-den-min-2026-12-31-neg-1pt5 · 16.23 contracts avg 0.47 · fee $0.08 |
-| 12-31 03:47 | BUY | Bucks vs. Hawks: O/U 241.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-mil-atl-2026-12-31-241pt5/book -> rate limited |
-| 12-31 03:46 | BUY | Spread: Toronto Maple Leafs (-3.5) | Toronto Maple Leafs | $1.21 |  | trader paid 0.21 · trader bet $12 vs usual $50 (0.2x) · Polymarket US asc-nhl-tor-la-2026-12-30-neg-3pt5 · 5.95 contracts avg 0.2 · fee $0.02 |
