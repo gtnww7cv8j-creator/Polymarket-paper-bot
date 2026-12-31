@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 03:44:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 03:45:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $202.75 | **$37.75** | $0.61 | -$5.54 | $21.44 | 27 | 108 / 87 / 38 |
+| $202.75 | **$37.75** | $0.61 | -$5.54 | $21.44 | 27 | 109 / 87 / 38 |
 
 ## Open bets
 
@@ -42,6 +42,7 @@ _Updated Thu, 31 Dec 2026 03:44:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 03:45 | SETTLED | South Florida Bulls vs. Tulsa Golden Hurricane | South Florida Bulls | $65.38 | $50.56 | market resolved: won (Polymarket US) |
 | 12-31 03:39 | BUY | Spread: UT Martin Skyhawks (-17.5) | Morehead State Eagles | $1.37 |  | trader paid 0.6899999818 · trader bet $11 vs usual $39 (0.3x) · Polymarket US asc-cbb-mhst-tmrt-2026-12-30-pos-17pt5 · 1.92 contracts avg 0.71 · fee $0.01 |
 | 12-31 03:39 | BUY | Spread: Lakers (-14.5) | Lakers | $0.74 |  | trader paid 0.4000000139 · trader bet $6 vs usual $39 (0.1x) · Polymarket US asc-nba-lal-no-2026-12-31-neg-14pt5 · 1.78 contracts avg 0.41 · fee $0.01 |
 | 12-31 03:35 | SETTLED | Wizards vs. Raptors: O/U 218.5 | Over | $0.00 | -$0.27 | market resolved: lost (Polymarket US) |
@@ -81,4 +82,3 @@ _Updated Thu, 31 Dec 2026 03:44:49 GMT · paper money only · Polymarket US pric
 | 12-31 02:49 | SETTLED | Pelicans vs. Pistons | Pistons | $18.46 | $3.85 | market resolved: won (Polymarket US) |
 | 12-31 02:48 | SETTLED | Spread: Pistons (-10.5) | Pelicans | $0.00 | -$13.17 | market resolved: lost (Polymarket US) |
 | 12-31 02:40 | BUY | Spread: Loyola Chicago Ramblers (-2.5) | Loyola Chicago Ramblers | $0.21 |  | trader paid 0.26 · trader bet $1 vs usual $33 (0.0x) · Polymarket US asc-cbb-geows-loych-2026-12-30-pos-2pt5 · 0.8 contracts avg 0.26 · fee $0.00 |
-| 12-31 02:38 | BUY | VCU Rams vs. St. Bonaventure Bonnies | VCU Rams | $0.00 |  | Polymarket US /markets/aec-cbb-vcu-stbon-2026-12-30/book -> rate limited |

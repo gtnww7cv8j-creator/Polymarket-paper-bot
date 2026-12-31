@@ -19310,5 +19310,22 @@
     "pnl": null,
     "sourceTx": "0xb32a3f7b70a9b23e698bb74c50289d858796835b1692dd2ff79d7c35835e6726",
     "reason": "overlaps a bet we hold: Seattle Kraken vs. Vancouver Canucks: O/U 5.5 (Over)"
+  },
+  {
+    "id": "redeem:635568551829836460462251574127097525809738762171029777096014847048333393920",
+    "time": 1798688750018,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "South Florida Bulls vs. Tulsa Golden Hurricane",
+    "slug": "cbb-sfl-tulsa-2026-12-30",
+    "outcome": "South Florida Bulls",
+    "asset": "635568551829836460462251574127097525809738762171029777096014847048333393920",
+    "price": 1,
+    "shares": 65.38,
+    "usd": 65.38,
+    "pnl": 50.5618,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
