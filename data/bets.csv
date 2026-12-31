@@ -250,7 +250,7 @@
 "2026-12-31 03:06","Morehead State Eagles vs. UT Martin Skyhawks","UT Martin Skyhawks","Sports (other)","Flaznorp",0.51,0.55,0.55,0.04,"Won"
 "2026-12-31 03:07","Morehead State Eagles vs. UT Martin Skyhawks: O/U 133.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:10","Louisville Cardinals vs. Virginia Tech Hokies","Virginia Tech Hokies","Sports (other)","Flaznorp",0.51,2.94,0.00,-0.51,"Lost"
-"2026-12-31 03:18","Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5","Over","NHL","Flaznorp",13.23,25.68,17.08,3.86,"Open"
+"2026-12-31 03:18","Toronto Maple Leafs vs. Los Angeles Kings: O/U 5.5","Over","NHL","Flaznorp",13.23,25.68,15.28,2.05,"Open"
 "2026-12-31 03:18","Lindenwood Lions vs. SIUE Cougars: O/U 167.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:23","East Carolina Pirates vs. Memphis Tigers","Memphis Tigers","Sports (other)","Flaznorp",6.70,6.97,6.97,0.27,"Won"
 "2026-12-31 03:27","Morehead State Eagles vs. UT Martin Skyhawks: O/U 141.5","Under","Sports (other)","Flaznorp",0.42,0.72,0.00,-0.42,"Lost"
@@ -268,12 +268,12 @@
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.15,-0.00,"Open"
-"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.41,-0.03,"Open"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
+"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.42,-0.02,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.42,0.01,"Open"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.50,3.19,"Open"
+"2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.61,3.30,"Open"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.31,0.03,"Open"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.66,-0.01,"Open"
@@ -283,9 +283,10 @@
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.01,-0.05,"Open"
 "2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
+"2026-12-31 05:34","North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5","Under","Sports (other)","Flaznorp",5.00,5.80,4.99,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2389.90,,2490.02,100.11,
-"Fees paid (already in P&L)",,,,,,,21.88,,
-"Cash on hand",,,,,,,121.66,,
-"Account value",,,,,165.00,,265.11,100.11,"P&L vs $165 start"
-"Updated 2026-12-31 05:33 UTC · paper money only"
+"TOTAL (all bets)",,,,,2394.90,,2493.30,98.40,
+"Fees paid (already in P&L)",,,,,,,21.89,,
+"Cash on hand",,,,,,,116.66,,
+"Account value",,,,,165.00,,263.40,98.40,"P&L vs $165 start"
+"Updated 2026-12-31 05:34 UTC · paper money only"
