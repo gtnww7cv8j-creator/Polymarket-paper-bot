@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 08:20:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 08:21:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.08 | **$77.08** | $3.25 | $97.54 | $22.61 | 29 | 124 / 98 / 47 |
+| $242.08 | **$77.08** | $3.25 | $97.54 | $22.61 | 29 | 124 / 98 / 48 |
 
 ## Open bets
 
@@ -44,6 +44,7 @@ _Updated Thu, 31 Dec 2026 08:20:48 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 08:21 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-152pt5/book -> rate limited |
 | 12-31 08:09 | BUY | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 |  | trader paid 0.89 · trader bet $178 vs usual $7 (26.1x) · Polymarket US tsc-cbb-ntx-wichst-2026-12-31-127pt5 · 26.51 contracts avg 0.9117 over 2 price levels · fee $0.04 |
 | 12-31 08:09 | BUY | Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5 | Over | $24.21 |  | trader paid 0.82 · trader bet $131 vs usual $7 (19.2x) · Polymarket US tsc-cbb-monm-stbr-2026-12-31-122pt5 · 28.73 contracts avg 0.84 · fee $0.08 |
 | 12-31 07:19 | BUY | Spread: Hawks (-11.5) | Hawks | $5.70 |  | trader paid 0.45 · trader bet $9 vs usual $8 (1.1x) · Polymarket US asc-nba-mil-atl-2026-12-31-pos-11pt5 · 12.26 contracts avg 0.46 · fee $0.06 |
@@ -83,4 +84,3 @@ _Updated Thu, 31 Dec 2026 08:20:48 GMT · paper money only · Polymarket US pric
 | 12-31 04:45 | SETTLED | Spread: Suns (-3.5) | Suns | $1.20 | $0.66 | market resolved: won (Polymarket US) |
 | 12-31 04:44 | SETTLED | 76ers vs. Suns: O/U 221.5 | Under | $0.00 | -$1.23 | market resolved: lost (Polymarket US) |
 | 12-31 04:43 | SETTLED | 76ers vs. Suns | Suns | $22.92 | $8.87 | market resolved: won (Polymarket US) |
-| 12-31 04:33 | BUY | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 |  | trader paid 0.75 · trader bet $4 vs usual $28 (0.1x) · Polymarket US tsc-cbb-uconn-butl-2026-12-31-155pt5 · 0.88 contracts avg 0.76 · fee $0.00 |
