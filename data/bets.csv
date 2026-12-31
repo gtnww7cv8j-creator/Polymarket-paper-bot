@@ -204,12 +204,12 @@
 "2026-12-30 21:55","Will the highest temperature in Los Angeles be between 64°F and 65°F on December 30?","No","Weather","e46m3",14.18,16.48,0.12,-14.06,"Open"
 "2026-12-30 22:10","Knicks vs. Jazz: O/U 226.5","Under","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.34,24.03,24.03,10.69,"Won"
 "2026-12-30 22:12","76ers vs. Suns","Suns","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",14.05,22.92,22.92,8.87,"Won"
-"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,1.84,-11.42,"Open"
-"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,8.45,3.45,"Open"
+"2026-12-30 22:15","Rockets vs. Warriors: O/U 219.5","Over","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.26,26.24,1.05,-12.21,"Open"
+"2026-12-30 22:17","Spread: Rockets (-5.5)","Warriors","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",5.00,9.00,8.91,3.91,"Open"
 "2026-12-30 22:18","Spread: Pistons (-10.5)","Pelicans","NBA","0xf5592765133941c40C77e52Bc56bbe7EC167F462-1755612447740",13.17,25.56,0.00,-13.17,"Lost"
 "2026-12-30 23:55","Pelicans vs. Pistons","Pistons","NBA","BreakTheBank",14.61,18.46,18.46,3.85,"Won"
 "2026-12-31 00:07","Miami (FL) vs. Utah: O/U 59.5","Under","College Football","BreakTheBank",14.61,30.74,30.74,16.13,"Won"
-"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,28.06,13.71,"Open"
+"2026-12-31 00:23","Rockets vs. Warriors","Warriors","NBA","skk1ch",14.35,38.27,38.23,23.88,"Open"
 "2026-12-31 00:27","Miami (FL) vs. Utah","Utah","College Football","sinasinner",14.26,28.22,28.22,13.96,"Won"
 "2026-12-31 00:39","Wizards vs. Raptors","Raptors","NBA","ndb1",14.36,20.41,20.41,6.05,"Won"
 "2026-12-31 01:22","76ers vs. Suns: O/U 221.5","Under","NBA","Multicoloured-Serf",1.23,2.39,0.00,-1.23,"Lost"
@@ -284,8 +284,8 @@
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.01,-0.05,"Open"
 "2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
 
-"TOTAL (all bets)",,,,,2389.90,,2480.17,90.27,
+"TOTAL (all bets)",,,,,2389.90,,2490.02,100.11,
 "Fees paid (already in P&L)",,,,,,,21.88,,
 "Cash on hand",,,,,,,121.66,,
-"Account value",,,,,165.00,,255.27,90.27,"P&L vs $165 start"
-"Updated 2026-12-31 05:29 UTC · paper money only"
+"Account value",,,,,165.00,,265.11,100.11,"P&L vs $165 start"
+"Updated 2026-12-31 05:30 UTC · paper money only"
