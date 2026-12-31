@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 11:38:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 11:39:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $242.65 | **$77.65** | $0.49 | $97.54 | $22.64 | 31 | 124 / 98 / 48 |
+| $242.64 | **$77.64** | $0.49 | $97.54 | $22.64 | 31 | 124 / 98 / 48 |
 
 ## Open bets
 
@@ -36,7 +36,7 @@ _Updated Thu, 31 Dec 2026 11:38:06 GMT · paper money only · Polymarket US pric
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.74 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.64 | Flaznorp |
 | Will Al Ittihad Saudi Club win on 2026-12-31? | No | $0.44 | $0.39 | Flaznorp |
-| Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.41 | Flaznorp |
+| Spread: Stony Brook Seawolves (-6.5) | Monmouth Hawks | $0.41 | $0.40 | Flaznorp |
 | Spread: Arkansas State Red Wolves (-12.5) | James Madison Dukes | $0.33 | $0.32 | Flaznorp |
 | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.28 | $0.32 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
