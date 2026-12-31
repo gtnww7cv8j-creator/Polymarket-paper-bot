@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 21:54:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 21:55:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $201.92 | **$36.92** | $0.21 | $43.63 | $23.10 | 54 | 133 / 102 / 64 |
+| $201.59 | **$36.59** | $0.21 | $43.63 | $23.10 | 54 | 133 / 102 / 64 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Thu, 31 Dec 2026 21:54:40 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $9.91 | $0.61 | Flaznorp |
-| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $5.93 | Flaznorp |
+| Spread: Nuggets (-1.5) | Timberwolves | $7.71 | $5.60 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.45 | Flaznorp |
 | Spread: Hawks (-11.5) | Hawks | $5.70 | $8.78 | Flaznorp |
 | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $2.81 | $2.76 | Flaznorp |
