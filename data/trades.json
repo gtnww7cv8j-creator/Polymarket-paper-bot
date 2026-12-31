@@ -19078,5 +19078,39 @@
     "pnl": null,
     "sourceTx": "0x11b62fe03f480a6d0001c8b0c183529f2ff9e2e92c60ef5ca5ee0bb177a5c19e",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "redeem:653307296918281465717870343256330006357778786228735781106396240386105278465",
+    "time": 1798687463760,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Buffalo Sabres vs. Florida Panthers",
+    "slug": "nhl-buf-fla-2026-12-30",
+    "outcome": "Florida Panthers",
+    "asset": "653307296918281465717870343256330006357778786228735781106396240386105278465",
+    "price": 1,
+    "shares": 0.31,
+    "usd": 0.31,
+    "pnl": 0.1302,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:853809544657921886630450975770917761843605547004977200203373766627779674112",
+    "time": 1798687477567,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Colorado State Rams vs. Wisconsin Badgers",
+    "slug": "cbb-colst-wisc-2026-12-30",
+    "outcome": "Colorado State Rams",
+    "asset": "853809544657921886630450975770917761843605547004977200203373766627779674112",
+    "price": 0,
+    "shares": 46.8,
+    "usd": 0,
+    "pnl": -2.39,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
