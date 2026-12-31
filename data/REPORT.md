@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 19:53:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Thu, 31 Dec 2026 19:54:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.39 | **$71.39** | $0.50 | $84.33 | $22.73 | 39 | 126 / 99 / 52 |
+| $236.39 | **$71.39** | $0.50 | $84.33 | $22.73 | 39 | 126 / 99 / 53 |
 
 ## Open bets
 
@@ -54,6 +54,7 @@ _Updated Thu, 31 Dec 2026 19:53:32 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 12-31 19:53 | BUY | Florida vs. Nebraska | Nebraska | $0.00 |  | Polymarket US /markets/aec-cfb-fl-nebr-2026-12-31/book -> rate limited |
 | 12-31 19:46 | BUY | Heat vs. Thunder | Thunder | $0.69 |  | trader paid 0.5500000562 · trader bet $2 vs usual $18 (0.1x) · Polymarket US aec-nba-mia-okc-2026-12-31-v2 · 1.24 contracts avg 0.547 · fee $0.01 |
 | 12-31 19:46 | BUY | Spread: Portland State Vikings (-7.5) | Montana State Bobcats | $0.00 |  | Polymarket US /markets/asc-cbb-portst-monst-2026-12-31-neg-7pt5/book -> rate limited |
 | 12-31 19:45 | BUY | Troy Trojans vs. Appalachian State Mountaineers | Appalachian State Mountaineers | $0.00 |  | Polymarket US /markets/aec-cbb-troy-applst-2026-12-31/book -> rate limited |
@@ -93,4 +94,3 @@ _Updated Thu, 31 Dec 2026 19:53:32 GMT · paper money only · Polymarket US pric
 | 12-31 05:57 | SETTLED | Rockets vs. Warriors | Warriors | $38.27 | $23.92 | market resolved: won (Polymarket US) |
 | 12-31 05:46 | SETTLED | Spread: Rockets (-5.5) | Warriors | $9.00 | $4.00 | market resolved: won (Polymarket US) |
 | 12-31 05:46 | BUY | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 |  | trader paid 0.7400000104 · trader bet $3 vs usual $11 (0.3x) · Polymarket US atc-spl-nsr-hil-2027-01-01-nsr · 1.74 contracts avg 0.75 · fee $0.01 |
-| 12-31 05:41 | SETTLED | Rockets vs. Warriors: O/U 219.5 | Over | $0.00 | -$13.26 | market resolved: lost (Polymarket US) |
