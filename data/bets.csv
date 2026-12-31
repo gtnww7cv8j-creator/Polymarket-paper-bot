@@ -257,18 +257,18 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.68,-0.06,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.67,-0.07,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.71,0.00,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,7.79,0.08,"Open"
 "2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,17.84,-2.67,"Open"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
-"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.45,0.01,"Open"
+"2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.44,0.00,"Open"
 "2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.41,0.00,"Open"
@@ -278,7 +278,7 @@
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.65,-0.02,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,0.84,0.01,"Open"
-"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,8.88,-1.03,"Open"
+"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,8.67,-1.23,"Open"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.08,0.01,"Open"
@@ -312,8 +312,8 @@
 "2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.45,-0.05,"Open"
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,0.80,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2574.43,,2647.60,73.17,
+"TOTAL (all bets)",,,,,2574.43,,2647.46,73.02,
 "Fees paid (already in P&L)",,,,,,,22.72,,
 "Cash on hand",,,,,,,0.26,,
-"Account value",,,,,165.00,,238.17,73.17,"P&L vs $165 start"
-"Updated 2026-12-31 17:28 UTC · paper money only"
+"Account value",,,,,165.00,,238.02,73.02,"P&L vs $165 start"
+"Updated 2026-12-31 17:29 UTC · paper money only"
