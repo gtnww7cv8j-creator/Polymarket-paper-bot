@@ -269,7 +269,7 @@
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
 "2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,0.38,-0.06,"Open"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.67,0.01,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.41,0.00,"Open"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -278,7 +278,7 @@
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.65,-0.02,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,0.82,-0.01,"Open"
-"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,9.18,-0.72,"Open"
+"2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,9.07,-0.83,"Open"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.09,0.03,"Open"
@@ -304,8 +304,8 @@
 "2026-12-31 13:00","Will Al Fayha Saudi Club win on 2026-12-31?","Yes","Other","Flaznorp",0.25,1.08,0.25,0.00,"Open"
 "2026-12-31 13:48","Montreal Canadiens vs. Tampa Bay Lightning","Montreal Canadiens","NHL","taylorsversion",0.02,0.03,0.02,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2563.68,,2638.50,74.82,
+"TOTAL (all bets)",,,,,2563.68,,2638.36,74.67,
 "Fees paid (already in P&L)",,,,,,,22.64,,
 "Cash on hand",,,,,,,0.12,,
-"Account value",,,,,165.00,,239.82,74.82,"P&L vs $165 start"
-"Updated 2026-12-31 13:53 UTC · paper money only"
+"Account value",,,,,165.00,,239.67,74.67,"P&L vs $165 start"
+"Updated 2026-12-31 13:54 UTC · paper money only"
