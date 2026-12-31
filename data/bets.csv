@@ -262,7 +262,7 @@
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
 "2026-12-31 03:47","Bucks vs. Hawks: O/U 241.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,2.39,-5.31,"Open"
+"2026-12-31 03:47","Spread: Nuggets (-1.5)","Timberwolves","NBA","Flaznorp",7.71,16.23,0.48,-7.23,"Open"
 "2026-12-31 03:48","Southern Miss Golden Eagles vs. Georgia State Panthers: O/U 136.5","Over","Sports (other)","Flaznorp",20.51,24.92,24.92,4.41,"Won"
 "2026-12-31 03:48","Louisiana-Monroe Warhawks vs. Old Dominion Monarchs: O/U 156.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:49","Bucks vs. Hawks: O/U 239.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -372,9 +372,13 @@
 "2026-12-31 23:15","Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 23:15","Cal Poly Mustangs vs. UC Riverside Highlanders","Cal Poly Mustangs","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 23:15","Spread: Bengals (-10.5)","Ravens","NFL","justwins",0.59,1.17,0.58,-0.01,"Open"
+"2026-12-31 23:16","UC Irvine Anteaters vs. Long Beach State Beach","Long Beach State Beach","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
+"2026-12-31 23:17","Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks","Jacksonville State Gamecocks","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
+"2026-12-31 23:17","Charlotte 49ers vs. Florida Atlantic Owls: O/U 149.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
+"2026-12-31 23:17","New York Rangers vs. Dallas Stars","Dallas Stars","NHL","justwins",1.12,1.98,1.11,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2689.95,,2734.83,44.88,
-"Fees paid (already in P&L)",,,,,,,23.41,,
-"Cash on hand",,,,,,,32.63,,
-"Account value",,,,,165.00,,209.88,44.88,"P&L vs $165 start"
-"Updated 2026-12-31 23:16 UTC · paper money only"
+"TOTAL (all bets)",,,,,2691.07,,2734.02,42.96,
+"Fees paid (already in P&L)",,,,,,,23.42,,
+"Cash on hand",,,,,,,31.51,,
+"Account value",,,,,165.00,,207.96,42.96,"P&L vs $165 start"
+"Updated 2026-12-31 23:17 UTC · paper money only"
