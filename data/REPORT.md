@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 23:51:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 23:52:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.54 | **$9.54** | $21.48 | $15.05 | $27.67 | 36 | 191 / 153 / 93 |
+| $174.48 | **$9.48** | $21.48 | $15.05 | $27.67 | 36 | 191 / 153 / 93 |
 
 ## Open bets
 
@@ -23,7 +23,7 @@ _Updated Fri, 01 Jan 2027 23:51:28 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.81 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.93 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.86 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.42 | Multicoloured-Serf |
