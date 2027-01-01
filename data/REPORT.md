@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:07:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.32 | **$5.32** | $1.77 | $9.44 | $26.67 | 38 | 182 / 151 / 91 |
+| $170.47 | **$5.47** | $1.31 | $9.44 | $26.67 | 39 | 182 / 151 / 91 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.27 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.55 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.72 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.61 | Flaznorp |
@@ -39,13 +39,14 @@ _Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US pric
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.56 | Flaznorp |
 | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 | $0.48 | taylorsversion |
+| Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.37 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.21 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.18 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.16 | Multicoloured-Serf |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
@@ -53,6 +54,7 @@ _Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 19:07 | BUY | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 |  | trader paid 0.9 · trader bet $5 vs usual $49 (0.1x) · Polymarket US tsc-epl-lee-eve-2027-01-01-fh-2pt5 · 0.5 contracts avg 0.91 · fee $0.00 |
 | 01-01 19:06 | BUY | Merrimack College Warriors vs. Manhattan Jaspers | Merrimack College Warriors | $0.00 |  | Polymarket US /markets/aec-cbb-merri-manh-2027-01-01/book -> rate limited |
 | 01-01 19:04 | SETTLED | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.74 | $0.42 | market resolved: won (Polymarket US) |
 | 01-01 17:13 | BUY | Spread: Texas (-3.5) | Texas | $1.47 |  | trader paid 0.4800000208 · trader bet $5 vs usual $16 (0.3x) · Polymarket US asc-cfb-tx-wake-2027-01-01-neg-3pt5 · 2.92 contracts avg 0.485 · fee $0.05 |
@@ -92,4 +94,3 @@ _Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US pric
 | 01-01 05:58 | SETTLED | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.84 | $0.03 | market resolved: won (Polymarket US) |
 | 01-01 05:58 | SETTLED | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
 | 01-01 05:52 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $4.77 | $1.55 | market resolved: won (Polymarket US) |
-| 01-01 05:52 | SETTLED | Ravens vs. Bengals | Ravens | $0.00 | -$0.78 | market resolved: lost (Polymarket US) |
