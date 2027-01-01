@@ -24374,5 +24374,22 @@
     "pnl": null,
     "sourceTx": "0xeaabe6527bd70a5a00e8d717370d22dd90845efd722f1be74afd8e75aacae1b3",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "redeem:559081608935929827836121103719682171836145471635816818138667282594615263233",
+    "time": 1798778443108,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Marquette Golden Eagles vs. Creighton Bluejays",
+    "slug": "cbb-marq-creigh-2026-12-31",
+    "outcome": "Creighton Bluejays",
+    "asset": "559081608935929827836121103719682171836145471635816818138667282594615263233",
+    "price": 1,
+    "shares": 9.47,
+    "usd": 9.47,
+    "pnl": 1.3358,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
