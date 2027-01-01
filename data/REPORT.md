@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:53:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:54:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $222.28 | **$57.28** | $18.91 | $59.58 | $23.91 | 58 | 149 / 117 / 83 |
+| $222.31 | **$57.31** | $19.49 | $59.54 | $23.91 | 56 | 150 / 118 / 83 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Fri, 01 Jan 2027 00:53:52 GMT · paper money only · Polymarket US pric
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
@@ -49,15 +49,13 @@ _Updated Fri, 01 Jan 2027 00:53:52 GMT · paper money only · Polymarket US pric
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.70 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765 |
-| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.73 | Flaznorp |
+| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.76 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
-| Spread: Washington Capitals (-2.5) | Washington Capitals | $0.43 | $0.43 | Flaznorp |
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 | $0.37 | Flaznorp |
 | Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
-| Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 | $0.19 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
@@ -73,6 +71,8 @@ _Updated Fri, 01 Jan 2027 00:53:52 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:53 | SETTLED | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
+| 01-01 00:53 | SETTLED | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.58 | $0.14 | market resolved: won (Polymarket US) |
 | 01-01 00:48 | SETTLED | Clippers vs. Cavaliers | Cavaliers | $13.14 | $3.06 | market resolved: won (Polymarket US) |
 | 01-01 00:48 | SETTLED | USC vs. Ole Miss: O/U 69.5 | Under | $0.45 | $0.24 | market resolved: won (Polymarket US) |
 | 01-01 00:43 | BUY | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 |  | trader paid 0.16 · trader bet $2 vs usual $7 (0.2x) · Polymarket US aec-cbb-uconn-butl-2026-12-31 · 7.31 contracts avg 0.16 · fee $0.02 |
@@ -111,5 +111,3 @@ _Updated Fri, 01 Jan 2027 00:53:52 GMT · paper money only · Polymarket US pric
 | 12-31 23:39 | BUY | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 |  | trader paid 0.9679553166 · trader bet $44 vs usual $26 (1.7x) · Polymarket US asc-cbb-sutah-ewash-2026-12-31-pos-28pt5 · 8.69 contracts avg 0.97 · fee $0.01 |
 | 12-31 23:39 | BUY | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 |  | trader paid 0.67 · trader bet $17 vs usual $26 (0.7x) · Polymarket US tsc-cbb-marq-creigh-2026-12-31-169pt5 · 4.95 contracts avg 0.66 · fee $0.02 |
 | 12-31 23:38 | SETTLED | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $25.77 | $2.78 | market resolved: won (Polymarket US) |
-| 12-31 23:38 | SETTLED | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers: O/U 135.5 | Under | $0.00 | -$0.26 | market resolved: lost (Polymarket US) |
-| 12-31 23:34 | BUY | Marquette Golden Eagles vs. Creighton Bluejays: O/U 178.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-marq-creigh-2026-12-31-178pt5/bbo -> rate limited |
