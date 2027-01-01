@@ -24323,5 +24323,22 @@
     "pnl": null,
     "sourceTx": "0xf65216bc793457b34672735f3d161355af595be6dc8233e378e6ed753b2a35df",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:604939322787918687646720912908591950913509457162442270144400853695798968321",
+    "time": 1798777323959,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "California-San Diego Tritons vs. Cal State Fullerton Titans",
+    "slug": "cbb-ucsd-csufl-2026-12-31",
+    "outcome": "Cal State Fullerton Titans",
+    "asset": "604939322787918687646720912908591950913509457162442270144400853695798968321",
+    "price": 0,
+    "shares": 31.54,
+    "usd": 0,
+    "pnl": -21.5872,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

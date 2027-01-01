@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.6223,
-  "realizedPnl": 64.8563,
+  "realizedPnl": 43.2691,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.6,
+      "lastPrice": 0.5953,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.6713,
+      "lastPrice": 0.68,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
@@ -5338,24 +5338,6 @@
       "usSlug": "asc-nba-ny-pho-2026-12-31-neg-2pt5",
       "usLong": true,
       "fees": 0
-    },
-    "604939322787918687646720912908591950913509457162442270144400853695798968321": {
-      "asset": "604939322787918687646720912908591950913509457162442270144400853695798968321",
-      "conditionId": "0x0156622e919b53120eeeaf52aa36afb83d000000000000000000000000000000",
-      "title": "California-San Diego Tritons vs. Cal State Fullerton Titans",
-      "slug": "cbb-ucsd-csufl-2026-12-31",
-      "outcome": "Cal State Fullerton Titans",
-      "shares": 31.54,
-      "cost": 21.5872,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798756900379,
-      "lastPrice": 0.68,
-      "game": "cbb-ucsd-csufl-2026-12-31",
-      "crypto": false,
-      "question": "cbb-ucsd-csufl-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-ucsd-csufl-2026-12-31",
-      "usLong": false,
-      "fees": 0.14
     },
     "521601305854387388879771386466356534565021253747485403015500435491070672897": {
       "asset": "521601305854387388879771386466356534565021253747485403015500435491070672897",
@@ -6186,7 +6168,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798777261850,
+  "updatedAt": 1798777336221,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

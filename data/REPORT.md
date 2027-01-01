@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:21:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:22:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $227.83 | **$62.83** | $3.62 | $64.86 | $24.40 | 54 | 159 / 128 / 88 |
+| $206.34 | **$41.34** | $3.62 | $43.27 | $24.40 | 53 | 159 / 129 / 88 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
-| California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
@@ -21,7 +20,7 @@ _Updated Fri, 01 Jan 2027 04:21:30 GMT · paper money only · Polymarket US pric
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
@@ -49,7 +48,7 @@ _Updated Fri, 01 Jan 2027 04:21:30 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
@@ -69,6 +68,7 @@ _Updated Fri, 01 Jan 2027 04:21:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:22 | SETTLED | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $0.00 | -$21.59 | market resolved: lost (Polymarket US) |
 | 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
 | 01-01 04:02 | SETTLED | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
 | 01-01 03:58 | SETTLED | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.00 | -$0.08 | market resolved: lost (Polymarket US) |
@@ -108,4 +108,3 @@ _Updated Fri, 01 Jan 2027 04:21:30 GMT · paper money only · Polymarket US pric
 | 01-01 03:02 | BUY | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 |  | trader paid 0.1700000003 · trader bet $81 vs usual $48 (1.7x) · Polymarket US tsc-nfl-bal-cin-2026-12-31-total-52pt5 · 52.18 contracts avg 0.16 · fee $0.15 |
 | 01-01 01:32 | BUY | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 |  | trader paid 0.09 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-cbb-ntx-wichst-2026-12-31 · 9.44 contracts avg 0.09 · fee $0.02 |
 | 01-01 01:31 | BUY | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 |  | trader paid 0.9099999977 · trader bet $16 vs usual $10 (1.6x) · Polymarket US tsc-nba-dal-hou-2027-01-01-246pt5 · 8.44 contracts avg 0.93 · fee $0.01 |
-| 01-01 01:30 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
