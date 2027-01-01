@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:28:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:29:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $195.60 | **$30.60** | $74.43 | $32.12 | $24.45 | 30 | 174 / 140 / 88 |
+| $195.42 | **$30.42** | $74.43 | $32.12 | $24.45 | 30 | 174 / 140 / 88 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Fri, 01 Jan 2027 05:28:18 GMT · paper money only · Polymarket US pric
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 | $8.35 | sinasinner |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
