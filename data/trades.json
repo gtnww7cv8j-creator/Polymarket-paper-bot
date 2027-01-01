@@ -18573,24 +18573,6 @@
     "reason": "Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited"
   },
   {
-    "id": "0xde0d81be184b49bb66c1da543645d1d4188cc0e650c5d31ad67a07ed88417fca:642444766772106838207450338882128378839939441617103581085086801194490265601:BUY",
-    "time": 1798774636593,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
-    "traderName": "Multicoloured-Serf",
-    "title": "Ravens vs. Bengals",
-    "slug": "nfl-bal-cin-2027-01-01",
-    "outcome": "Bengals",
-    "asset": "642444766772106838207450338882128378839939441617103581085086801194490265601",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xde0d81be184b49bb66c1da543645d1d4188cc0e650c5d31ad67a07ed88417fca",
-    "reason": "we already hold the other side (Ravens)"
-  },
-  {
     "id": "redeem:679645004473997279714676885702706639286600969011606189828786469929501065216",
     "time": 1798774639098,
     "status": "REDEEMED",
@@ -18623,24 +18605,6 @@
     "usd": 26.51,
     "pnl": 2.3008,
     "reason": "market resolved: won (Polymarket US)"
-  },
-  {
-    "id": "0x8518b88d1c4b1046c0c4e857813a2b48ad14a2ae6a3713004e46d0efe8ef6d6b:1412767089078217595041059485790042192646007537149236032109450912176118169600:BUY",
-    "time": 1798774710754,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Lakers vs. Pelicans AND Spread: Heat (-15.5)",
-    "slug": "",
-    "outcome": "Yes",
-    "asset": "1412767089078217595041059485790042192646007537149236032109450912176118169600",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x8518b88d1c4b1046c0c4e857813a2b48ad14a2ae6a3713004e46d0efe8ef6d6b",
-    "reason": "no settle date"
   },
   {
     "id": "0x99c6a036361af3509c012f7988c2f524f7cf90a4eded91554e4cf109ff6cd74e:528825712288361958902488068873634211886594175795165297613476996447576522752:BUY",
@@ -24272,5 +24236,41 @@
     "pnl": null,
     "sourceTx": "0x632947a8d51414a87b9a2780538b39c585cdea8cf62be99f80abb02ac7a51c7a",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "0xdfb61aa1f7f3c95806c2b017d8c7264bdd54db8f0d3e70d31c9946f404eb19f9:660676835868595320158726224856943445812710277385157686425692097200422649857:BUY",
+    "time": 1798775821008,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Brisbane International, Qualification: Anastasiia Sobolieva vs Noma Noha Akugue",
+    "slug": "wta-sobolie-akugue-2026-12-31",
+    "outcome": "Noma Noha Akugue",
+    "asset": "660676835868595320158726224856943445812710277385157686425692097200422649857",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdfb61aa1f7f3c95806c2b017d8c7264bdd54db8f0d3e70d31c9946f404eb19f9",
+    "reason": "settles 2027-01-08, more than 2 days out"
+  },
+  {
+    "id": "0xf8a14279fde6b8a6e14fc6b6cd1dd7792bbc07c41885eb5ec02f3a0529aaf72d:708679117025964700613570266337059320074516053257510441917412411186473861121:BUY",
+    "time": 1798775821034,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Brisbane International, Qualification: Mia Wan vs Elizara Yaneva",
+    "slug": "wta-miawan-yaneva-2026-12-31",
+    "outcome": "Elizara Yaneva",
+    "asset": "708679117025964700613570266337059320074516053257510441917412411186473861121",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf8a14279fde6b8a6e14fc6b6cd1dd7792bbc07c41885eb5ec02f3a0529aaf72d",
+    "reason": "settles 2027-01-08, more than 2 days out"
   }
 ]
