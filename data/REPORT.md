@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:33:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:34:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $219.32 | **$54.32** | $25.85 | $56.28 | $23.82 | 55 | 147 / 117 / 83 |
+| $219.31 | **$54.31** | $11.65 | $56.28 | $23.83 | 57 | 147 / 117 / 83 |
 
 ## Open bets
 
@@ -14,6 +14,7 @@ _Updated Fri, 01 Jan 2027 00:33:15 GMT · paper money only · Polymarket US pric
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
+| Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Clippers vs. Cavaliers | Cavaliers | $10.08 | $10.03 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
@@ -57,6 +58,7 @@ _Updated Fri, 01 Jan 2027 00:33:15 GMT · paper money only · Polymarket US pric
 | USC vs. Ole Miss: O/U 69.5 | Under | $0.21 | $0.44 | BreakTheBank |
 | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 | $0.19 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
+| UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
@@ -70,6 +72,8 @@ _Updated Fri, 01 Jan 2027 00:33:15 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:33 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 |  | trader paid 0.97 · trader bet $112 vs usual $40 (2.8x) · Polymarket US tsc-cbb-ncol-mont-2026-12-31-135pt5 · 14.47 contracts avg 0.97 · fee $0.01 |
+| 01-01 00:33 | BUY | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 |  | trader paid 0.0391561181 · trader bet $1 vs usual $40 (0.0x) · Polymarket US tsc-cbb-ucirv-lbst-2026-12-31-128pt5 · 3.75 contracts avg 0.04 · fee $0.00 |
 | 01-01 00:33 | BUY | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 |  | trader paid 0.5899999889 · trader bet $21 vs usual $29 (0.7x) · Polymarket US aec-cbb-charlt-flatl-2026-12-31 · 6.05 contracts avg 0.59 · fee $0.03 |
 | 01-01 00:30 | SETTLED | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.00 | -$0.83 | market resolved: lost (Polymarket US) |
 | 01-01 00:26 | BUY | Charlotte 49ers vs. Florida Atlantic Owls: O/U 150.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-charlt-flatl-2026-12-31-150pt5/bbo -> rate limited |
@@ -108,5 +112,3 @@ _Updated Fri, 01 Jan 2027 00:33:15 GMT · paper money only · Polymarket US pric
 | 12-31 23:32 | SETTLED | Florida vs. Nebraska | Nebraska | $1.54 | $1.37 | market resolved: won (Polymarket US) |
 | 12-31 23:24 | SETTLED | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $0.00 | -$9.91 | market resolved: lost (Polymarket US) |
 | 12-31 23:24 | SETTLED | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.57 | $0.29 | market resolved: won (Polymarket US) |
-| 12-31 23:20 | BUY | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $3.73 |  | trader paid 0.85 · trader bet $14 vs usual $19 (0.7x) · Polymarket US aec-cbb-ucirv-lbst-2026-12-31 · 4.38 contracts avg 0.85 · fee $0.01 |
-| 12-31 23:19 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks | Middle Tennessee Blue Raiders | $0.00 |  | Polymarket US /markets/aec-cbb-mtnst-jaxst-2026-12-31/book -> rate limited |
