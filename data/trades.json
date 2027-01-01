@@ -24357,5 +24357,22 @@
     "usd": 0,
     "pnl": -1.7492,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:455372002807165550806557927919188410782657609324346142969469198086308888577",
+    "time": 1798778074029,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "North Florida Ospreys vs. Abilene Christian Wildcats",
+    "slug": "cbb-nfl-abchr-2026-12-31",
+    "outcome": "Abilene Christian Wildcats",
+    "asset": "455372002807165550806557927919188410782657609324346142969469198086308888577",
+    "price": 0,
+    "shares": 9.28,
+    "usd": 0,
+    "pnl": -1.3192,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

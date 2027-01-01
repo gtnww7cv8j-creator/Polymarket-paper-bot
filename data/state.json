@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.6223,
-  "realizedPnl": 41.5199,
+  "realizedPnl": 40.2007,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.6,
+      "lastPrice": 0.5953,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.6713,
+      "lastPrice": 0.68,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
@@ -5338,24 +5338,6 @@
       "usSlug": "asc-nba-ny-pho-2026-12-31-neg-2pt5",
       "usLong": true,
       "fees": 0
-    },
-    "455372002807165550806557927919188410782657609324346142969469198086308888577": {
-      "asset": "455372002807165550806557927919188410782657609324346142969469198086308888577",
-      "conditionId": "0x0101bb3e562d81cb0caab4e155a1f5f0e5000000000000000000000000000000",
-      "title": "North Florida Ospreys vs. Abilene Christian Wildcats",
-      "slug": "cbb-nfl-abchr-2026-12-31",
-      "outcome": "Abilene Christian Wildcats",
-      "shares": 9.28,
-      "cost": 1.3192,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798756929833,
-      "lastPrice": 0.14,
-      "game": "cbb-nfl-abchr-2026-12-31",
-      "crypto": false,
-      "question": "cbb-nfl-abchr-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-nfl-abchr-2026-12-31",
-      "usLong": false,
-      "fees": 0.02
     },
     "559081608935929827836121103719682171836145471635816818138667282594615263233": {
       "asset": "559081608935929827836121103719682171836145471635816818138667282594615263233",
@@ -6150,7 +6132,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798778011962,
+  "updatedAt": 1798778086300,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

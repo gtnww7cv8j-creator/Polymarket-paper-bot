@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:34:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $204.65 | **$39.65** | $3.62 | $41.52 | $24.40 | 52 | 159 / 130 / 88 |
+| $203.32 | **$38.32** | $3.62 | $40.20 | $24.40 | 51 | 159 / 131 / 88 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US pric
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
@@ -39,7 +39,6 @@ _Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US pric
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
-| North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
@@ -47,7 +46,7 @@ _Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
@@ -67,6 +66,7 @@ _Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:34 | SETTLED | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 | -$1.32 | market resolved: lost (Polymarket US) |
 | 01-01 04:26 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $0.00 | -$1.75 | market resolved: lost (Polymarket US) |
 | 01-01 04:22 | SETTLED | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $0.00 | -$21.59 | market resolved: lost (Polymarket US) |
 | 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
@@ -106,4 +106,3 @@ _Updated Fri, 01 Jan 2027 04:33:49 GMT · paper money only · Polymarket US pric
 | 01-01 03:02 | BUY | Ravens vs. Bengals | Ravens | $0.78 |  | trader paid 0.25 · trader bet $10 vs usual $64 (0.2x) · Polymarket US aec-nfl-bal-cin-2026-12-31-v2 · 3.33 contracts avg 0.231 · fee $0.01 |
 | 01-01 03:02 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
 | 01-01 03:02 | BUY | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 |  | trader paid 0.1700000003 · trader bet $81 vs usual $48 (1.7x) · Polymarket US tsc-nfl-bal-cin-2026-12-31-total-52pt5 · 52.18 contracts avg 0.16 · fee $0.15 |
-| 01-01 01:32 | BUY | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 |  | trader paid 0.09 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-cbb-ntx-wichst-2026-12-31 · 9.44 contracts avg 0.09 · fee $0.02 |
