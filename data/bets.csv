@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.02,-0.72,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.00,-0.74,"Lost"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -296,7 +296,7 @@
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,3.02,0.78,"Won"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,12.26,6.56,"Won"
 "2026-12-31 08:09","Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5","Over","Sports (other)","Flaznorp",24.21,28.73,0.00,-24.21,"Lost"
-"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,26.24,2.04,"Open"
+"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,26.51,2.30,"Won"
 "2026-12-31 08:21","Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.61,-0.13,"Open"
 "2026-12-31 11:23","Heat vs. Thunder: O/U 244.5","Under","NBA","Flaznorp",0.03,0.04,0.04,0.01,"Open"
@@ -423,8 +423,8 @@
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,2817.46,,2885.77,68.31,
+"TOTAL (all bets)",,,,,2817.46,,2886.02,68.56,
 "Fees paid (already in P&L)",,,,,,,24.32,,
-"Cash on hand",,,,,,,1.39,,
-"Account value",,,,,165.00,,233.31,68.31,"P&L vs $165 start"
-"Updated 2027-01-01 03:37 UTC · paper money only"
+"Cash on hand",,,,,,,27.90,,
+"Account value",,,,,165.00,,233.56,68.56,"P&L vs $165 start"
+"Updated 2027-01-01 03:38 UTC · paper money only"
