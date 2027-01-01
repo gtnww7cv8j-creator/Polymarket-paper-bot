@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.68,-0.06,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.70,-0.04,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -276,7 +276,7 @@
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.57,0.29,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.62,-0.05,"Open"
+"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.66,-0.01,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
 "2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,0.00,-9.91,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -296,7 +296,7 @@
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,2.96,0.71,"Open"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,12.26,6.56,"Won"
 "2026-12-31 08:09","Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5","Over","Sports (other)","Flaznorp",24.21,28.73,0.00,-24.21,"Lost"
-"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,23.06,-1.15,"Open"
+"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,23.00,-1.21,"Open"
 "2026-12-31 08:21","Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.63,-0.11,"Open"
 "2026-12-31 11:23","Heat vs. Thunder: O/U 244.5","Under","NBA","Flaznorp",0.03,0.04,0.03,0.00,"Open"
@@ -411,4 +411,4 @@
 "Fees paid (already in P&L)",,,,,,,23.91,,
 "Cash on hand",,,,,,,5.32,,
 "Account value",,,,,165.00,,219.37,54.37,"P&L vs $165 start"
-"Updated 2027-01-01 00:43 UTC · paper money only"
+"Updated 2027-01-01 00:44 UTC · paper money only"
