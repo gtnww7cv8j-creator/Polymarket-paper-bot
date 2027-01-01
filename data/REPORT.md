@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:48:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:49:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $171.97 | **$6.97** | $82.43 | $8.32 | $24.49 | 24 | 176 / 146 / 88 |
+| $171.89 | **$6.89** | $82.43 | $8.32 | $24.49 | 24 | 176 / 146 / 88 |
 
 ## Open bets
 
@@ -19,10 +19,10 @@ _Updated Fri, 01 Jan 2027 05:48:52 GMT · paper money only · Polymarket US pric
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.77 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 | $3.20 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
-| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.61 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.52 | Flaznorp |
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.25 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
@@ -31,7 +31,7 @@ _Updated Fri, 01 Jan 2027 05:48:52 GMT · paper money only · Polymarket US pric
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
-| Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
+| Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 
