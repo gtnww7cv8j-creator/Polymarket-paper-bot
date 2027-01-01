@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 13:12:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 13:14:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.96 | **-$0.04** | $0.19 | $6.40 | $26.49 | 32 | 179 / 151 / 90 |
+| $164.94 | **-$0.06** | $0.19 | $6.40 | $26.49 | 32 | 179 / 151 / 90 |
 
 ## Open bets
 
@@ -28,7 +28,7 @@ _Updated Fri, 01 Jan 2027 13:12:57 GMT · paper money only · Polymarket US pric
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.15 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.67 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.34 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.32 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.93 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.91 | Flaznorp |
