@@ -296,9 +296,9 @@
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,3.02,0.78,"Won"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,12.26,6.56,"Won"
 "2026-12-31 08:09","Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5","Over","Sports (other)","Flaznorp",24.21,28.73,0.00,-24.21,"Lost"
-"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,26.23,2.03,"Open"
+"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,26.24,2.04,"Open"
 "2026-12-31 08:21","Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.61,-0.13,"Open"
+"2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.58,-0.16,"Open"
 "2026-12-31 11:23","Heat vs. Thunder: O/U 244.5","Under","NBA","Flaznorp",0.03,0.04,0.04,0.00,"Open"
 "2026-12-31 12:50","Bucks vs. Hawks: O/U 228.5","Over","NBA","Multicoloured-Serf",0.11,0.21,0.21,0.10,"Won"
 "2026-12-31 13:00","Will Al Fayha Saudi Club win on 2026-12-31?","Yes","Other","Flaznorp",0.25,1.08,0.00,-0.25,"Lost"
@@ -420,9 +420,10 @@
 "2027-01-01 03:10","Tennessee State Tigers vs. Southern Indiana Screaming Eagles","Southern Indiana Screaming Eagles","Sports (other)","Flaznorp",0.11,2.20,0.11,0.00,"Open"
 "2027-01-01 03:11","Spread: Dallas Stars (-1.5)","New York Rangers","NHL","Flaznorp",1.74,1.86,1.74,-0.00,"Open"
 "2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,1.41,-0.02,"Open"
+"2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,2817.46,,2885.51,68.05,
+"TOTAL (all bets)",,,,,2817.46,,2885.49,68.03,
 "Fees paid (already in P&L)",,,,,,,24.32,,
 "Cash on hand",,,,,,,1.39,,
-"Account value",,,,,165.00,,233.05,68.05,"P&L vs $165 start"
-"Updated 2027-01-01 03:31 UTC · paper money only"
+"Account value",,,,,165.00,,233.03,68.03,"P&L vs $165 start"
+"Updated 2027-01-01 03:32 UTC · paper money only"
