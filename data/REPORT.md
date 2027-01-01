@@ -1,15 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:38:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $233.56 | **$68.56** | $27.90 | $69.94 | $24.32 | 60 | 155 / 122 / 86 |
+| $233.52 | **$68.52** | $4.55 | $69.94 | $24.36 | 61 | 155 / 122 / 86 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
@@ -75,6 +76,9 @@ _Updated Fri, 01 Jan 2027 03:38:18 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:38 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
+| 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $23.35 |  | trader paid 0.9 · trader bet $191 vs usual $22 (8.6x) · Polymarket US asc-nba-bos-uta-2027-01-01-neg-24pt5 · 25.34 contracts avg 0.92 · fee $0.04 |
+| 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $0.00 |  | Polymarket US /markets/asc-nba-bos-uta-2027-01-01-neg-24pt5/book -> rate limited |
 | 01-01 03:37 | SETTLED | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $26.51 | $2.30 | market resolved: won (Polymarket US) |
 | 01-01 03:37 | SETTLED | Spread: Lakers (-14.5) | Lakers | $0.00 | -$0.74 | market resolved: lost (Polymarket US) |
 | 01-01 03:37 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
@@ -112,6 +116,3 @@ _Updated Fri, 01 Jan 2027 03:38:18 GMT · paper money only · Polymarket US pric
 | 01-01 00:33 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 |  | trader paid 0.97 · trader bet $112 vs usual $40 (2.8x) · Polymarket US tsc-cbb-ncol-mont-2026-12-31-135pt5 · 14.47 contracts avg 0.97 · fee $0.01 |
 | 01-01 00:33 | BUY | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 |  | trader paid 0.0391561181 · trader bet $1 vs usual $40 (0.0x) · Polymarket US tsc-cbb-ucirv-lbst-2026-12-31-128pt5 · 3.75 contracts avg 0.04 · fee $0.00 |
 | 01-01 00:33 | BUY | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 |  | trader paid 0.5899999889 · trader bet $21 vs usual $29 (0.7x) · Polymarket US aec-cbb-charlt-flatl-2026-12-31 · 6.05 contracts avg 0.59 · fee $0.03 |
-| 01-01 00:30 | SETTLED | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.00 | -$0.83 | market resolved: lost (Polymarket US) |
-| 01-01 00:26 | BUY | Charlotte 49ers vs. Florida Atlantic Owls: O/U 150.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-charlt-flatl-2026-12-31-150pt5/bbo -> rate limited |
-| 01-01 00:26 | BUY | Spread: Cal Poly Mustangs (-10.5) | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-neg-10pt5/book -> rate limited |
