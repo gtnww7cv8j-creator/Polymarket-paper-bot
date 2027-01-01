@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:49:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:50:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.96 | **$67.96** | $2.38 | $69.44 | $24.40 | 60 | 158 / 123 / 88 |
+| $232.74 | **$67.74** | $3.62 | $69.78 | $24.40 | 57 | 159 / 125 / 88 |
 
 ## Open bets
 
@@ -54,7 +54,6 @@ _Updated Fri, 01 Jan 2027 03:49:36 GMT · paper money only · Polymarket US pric
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
-| Heat vs. Thunder | Thunder | $0.69 | $1.24 | 0xf5592765 |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
@@ -63,9 +62,7 @@ _Updated Fri, 01 Jan 2027 03:49:36 GMT · paper money only · Polymarket US pric
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
-| Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
-| Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
 | Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
 | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 | $0.04 | Flaznorp |
@@ -75,6 +72,9 @@ _Updated Fri, 01 Jan 2027 03:49:36 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:49 | SETTLED | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
+| 01-01 03:49 | SETTLED | Nets vs. Kings | Kings | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
+| 01-01 03:49 | SETTLED | Heat vs. Thunder | Thunder | $1.24 | $0.55 | market resolved: won (Polymarket US) |
 | 01-01 03:48 | SETTLED | Heat vs. Thunder: O/U 244.5 | Under | $0.04 | $0.01 | market resolved: won (Polymarket US) |
 | 01-01 03:46 | BUY | Spread: Rockets (-12.5) | Mavericks | $2.81 |  | trader paid 0.409999999 · trader bet $42 vs usual $75 (0.6x) · Polymarket US asc-nba-dal-hou-2027-01-01-pos-12pt5 · 6.61 contracts avg 0.42 · fee $0.03 |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
@@ -112,6 +112,3 @@ _Updated Fri, 01 Jan 2027 03:49:36 GMT · paper money only · Polymarket US pric
 | 01-01 01:29 | SETTLED | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $13.80 | $10.99 | market resolved: won (Polymarket US) |
 | 01-01 01:29 | SETTLED | Nuggets vs. Timberwolves | Timberwolves | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
 | 01-01 01:27 | BUY | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 |  | trader paid 0.42 · trader bet $7 vs usual $6 (1.1x) · Polymarket US tsc-nba-lal-no-2026-12-31-226pt5 · 13.65 contracts avg 0.4 · fee $0.07 |
-| 01-01 01:26 | BUY | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 |  | trader paid 0.4700001537 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cfb-iowa-nd-2027-01-01-pos-10pt5 · 0.29 contracts avg 0.48 · fee $0.00 |
-| 01-01 01:25 | BUY | Lakers vs. Pelicans | Pelicans | $5.00 |  | trader paid 0.07 · trader bet $9 vs usual $9 (1.0x) · Polymarket US aec-nba-lal-no-2026-12-31-v2 · 72.05 contracts avg 0.068 · fee $0.10 |
-| 01-01 00:53 | SETTLED | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
