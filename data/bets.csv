@@ -422,12 +422,12 @@
 "2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,0.00,-1.43,"Lost"
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,22.11,-1.24,"Open"
+"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,22.30,-1.05,"Open"
 "2027-01-01 03:40","Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5","Over","Sports (other)","Flaznorp",0.92,1.12,0.84,-0.08,"Open"
 "2027-01-01 03:41","UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5","Over","Sports (other)","Flaznorp",0.56,11.00,0.00,-0.56,"Lost"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,2.78,-0.03,"Open"
+"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,2.67,-0.14,"Open"
 "2027-01-01 04:53","Drake Bulldogs vs. Murray State Racers: O/U 135.5","Over","Sports (other)","Flaznorp",5.60,6.28,5.35,-0.25,"Open"
 "2027-01-01 04:53","Fairfield Stags vs. Rider Broncs: O/U 121.5","Over","Sports (other)","Flaznorp",0.79,0.89,0.76,-0.04,"Open"
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.87,-0.08,"Open"
@@ -440,8 +440,8 @@
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.67,-0.76,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,9.95,-1.03,"Open"
 
-"TOTAL (all bets)",,,,,2910.25,,2911.29,1.05,
+"TOTAL (all bets)",,,,,2910.25,,2911.37,1.13,
 "Fees paid (already in P&L)",,,,,,,25.35,,
 "Cash on hand",,,,,,,40.57,,
-"Account value",,,,,165.00,,166.05,1.05,"P&L vs $165 start"
-"Updated 2027-01-01 07:38 UTC · paper money only"
+"Account value",,,,,165.00,,166.13,1.13,"P&L vs $165 start"
+"Updated 2027-01-01 07:39 UTC · paper money only"
