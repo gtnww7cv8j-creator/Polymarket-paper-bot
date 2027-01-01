@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.6,
+      "lastPrice": 0.5953,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -6186,7 +6186,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798776342203,
+  "updatedAt": 1798776403529,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
