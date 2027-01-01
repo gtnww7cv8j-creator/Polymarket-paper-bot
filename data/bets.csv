@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.67,-0.07,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.68,-0.06,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -396,9 +396,10 @@
 "2027-01-01 00:13","Western Kentucky Hilltoppers vs. Kennesaw State Owls","Western Kentucky Hilltoppers","Sports (other)","Flaznorp",1.42,5.00,1.40,-0.02,"Open"
 "2027-01-01 00:15","Spread: Wichita State Shockers (-7.5)","North Texas Mean Green","Sports (other)","Flaznorp",0.92,2.11,0.91,-0.01,"Open"
 "2027-01-01 00:19","Spread: Montana Grizzlies (-5.5)","Northern Colorado Bears","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
+"2027-01-01 00:19","Spread: UC Riverside Highlanders (-1.5)","Cal Poly Mustangs","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,2754.68,,2809.79,55.11,
+"TOTAL (all bets)",,,,,2754.68,,2809.81,55.13,
 "Fees paid (already in P&L)",,,,,,,23.77,,
 "Cash on hand",,,,,,,31.37,,
-"Account value",,,,,165.00,,220.11,55.11,"P&L vs $165 start"
-"Updated 2027-01-01 00:19 UTC · paper money only"
+"Account value",,,,,165.00,,220.13,55.13,"P&L vs $165 start"
+"Updated 2027-01-01 00:20 UTC · paper money only"
