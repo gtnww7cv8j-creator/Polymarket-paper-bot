@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 20:00:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 20:01:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.21 | **$5.21** | $1.30 | $9.44 | $26.67 | 40 | 182 / 151 / 93 |
+| $170.37 | **$5.37** | $1.30 | $9.44 | $26.67 | 40 | 182 / 151 / 93 |
 
 ## Open bets
 
@@ -16,9 +16,9 @@ _Updated Fri, 01 Jan 2027 20:00:16 GMT · paper money only · Polymarket US pric
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.70 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $15.03 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.93 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.24 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.55 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.69 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.55 | Flaznorp |
@@ -46,7 +46,7 @@ _Updated Fri, 01 Jan 2027 20:00:16 GMT · paper money only · Polymarket US pric
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.10 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.12 | Multicoloured-Serf |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
