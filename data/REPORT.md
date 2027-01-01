@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 15:02:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 15:03:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $167.15 | **$2.15** | $1.13 | $6.74 | $26.50 | 33 | 180 / 151 / 90 |
+| $167.02 | **$2.02** | $1.13 | $6.74 | $26.50 | 33 | 180 / 151 / 90 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.90 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.46 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.79 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.58 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.63 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.39 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.85 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $6.07 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.46 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.41 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.62 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.62 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
@@ -32,7 +32,7 @@ _Updated Fri, 01 Jan 2027 15:02:12 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.93 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.85 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.91 | Flaznorp |
-| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.89 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.90 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.75 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
