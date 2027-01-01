@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:40:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:42:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.11 | **$9.11** | $10.85 | $13.58 | $27.67 | 38 | 188 / 153 / 94 |
+| $173.77 | **$8.77** | $10.85 | $13.58 | $27.67 | 38 | 188 / 153 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $21.85 | Flaznorp |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | skk1ch |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.70 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.82 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.93 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.24 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
