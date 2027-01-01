@@ -5385,7 +5385,7 @@
       "cost": 0.6883,
       "copiedFrom": "0xf5592765133941c40c77e52bc56bbe7ec167f462",
       "openedAt": 1798746364286,
-      "lastPrice": 0.985,
+      "lastPrice": 0.995,
       "game": "nba-mia-okc-2026-12-31",
       "crypto": false,
       "question": "nba-mia-okc-2026-12-31:moneyline",
@@ -5403,7 +5403,7 @@
       "cost": 0.0387,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798747284209,
-      "lastPrice": 0.09,
+      "lastPrice": 0.12,
       "game": "nba-nyk-phx-2026-12-31",
       "crypto": false,
       "question": "nba-nyk-phx-2026-12-31:spreads",
@@ -6330,7 +6330,7 @@
       "fees": 0.02
     }
   },
-  "updatedAt": 1798774443934,
+  "updatedAt": 1798774499971,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
