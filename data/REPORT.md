@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:26:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:27:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $168.86 | **$3.86** | $89.56 | $6.40 | $24.50 | 17 | 179 / 151 / 89 |
+| $168.74 | **$3.74** | $74.82 | $6.40 | $24.62 | 18 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -12,6 +12,7 @@ _Updated Fri, 01 Jan 2027 06:26:54 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.81 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.63 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.28 | Flaznorp |
@@ -32,6 +33,7 @@ _Updated Fri, 01 Jan 2027 06:26:54 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 06:27 | BUY | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 |  | trader paid 0.8699999992 · trader bet $75 vs usual $25 (3.0x) · Polymarket US aec-cbb-cans-marist-2027-01-01 · 16.62 contracts avg 0.88 · fee $0.12 |
 | 01-01 06:10 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.00 | -$0.56 | market resolved: lost (Polymarket US) |
 | 01-01 06:10 | SETTLED | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $0.00 | -$1.43 | market resolved: lost (Polymarket US) |
 | 01-01 06:07 | SETTLED | Spread: Dallas Stars (-1.5) | New York Rangers | $1.86 | $0.12 | market resolved: won (Polymarket US) |
@@ -71,4 +73,3 @@ _Updated Fri, 01 Jan 2027 06:26:54 GMT · paper money only · Polymarket US pric
 | 01-01 05:03 | SETTLED | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $0.00 | -$20.78 | market resolved: lost (Polymarket US) |
 | 01-01 05:02 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $0.00 | -$2.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:01 | SETTLED | Spread: Bengals (-10.5) | Ravens | $1.17 | $0.58 | market resolved: won (Polymarket US) |
-| 01-01 04:55 | SETTLED | Baylor vs. Missouri | Baylor | $0.00 | -$0.31 | market resolved: lost (Polymarket US) |
