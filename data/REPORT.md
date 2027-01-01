@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:13:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:14:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $220.14 | **$55.14** | $33.70 | $57.10 | $23.74 | 52 | 147 / 116 / 79 |
+| $220.12 | **$55.12** | $32.28 | $57.10 | $23.76 | 53 | 147 / 116 / 79 |
 
 ## Open bets
 
@@ -33,6 +33,7 @@ _Updated Fri, 01 Jan 2027 00:13:42 GMT · paper money only · Polymarket US pric
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
+| Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
@@ -67,6 +68,7 @@ _Updated Fri, 01 Jan 2027 00:13:42 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:13 | BUY | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 |  | trader paid 0.31 · trader bet $2 vs usual $8 (0.3x) · Polymarket US aec-cbb-wkent-kenest-2026-12-31 · 5 contracts avg 0.28 · fee $0.02 |
 | 01-01 00:13 | SETTLED | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $31.52 | $9.32 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $1.21 | $0.27 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.00 | -$0.06 | market resolved: lost (Polymarket US) |
@@ -106,4 +108,3 @@ _Updated Fri, 01 Jan 2027 00:13:42 GMT · paper money only · Polymarket US pric
 | 12-31 23:17 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks | Jacksonville State Gamecocks | $0.00 |  | Polymarket US /markets/aec-cbb-mtnst-jaxst-2026-12-31/book -> rate limited |
 | 12-31 23:16 | BUY | UC Irvine Anteaters vs. Long Beach State Beach | Long Beach State Beach | $0.00 |  | Polymarket US /markets/aec-cbb-ucirv-lbst-2026-12-31/book -> rate limited |
 | 12-31 23:15 | BUY | Spread: Bengals (-10.5) | Ravens | $0.59 |  | trader paid 0.4900000555 · trader bet $3 vs usual $29 (0.1x) · Polymarket US asc-nfl-bal-cin-2026-12-31-pos-10pt5 · 1.17 contracts avg 0.495 · fee $0.01 |
-| 12-31 23:15 | BUY | Cal Poly Mustangs vs. UC Riverside Highlanders | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/aec-cbb-calpol-ucrvs-2026-12-31/bbo -> rate limited |
