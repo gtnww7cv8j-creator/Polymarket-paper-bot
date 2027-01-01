@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:43:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:44:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.97 | **$67.97** | $5.15 | $69.43 | $24.37 | 60 | 157 / 123 / 86 |
+| $232.97 | **$67.97** | $5.15 | $69.43 | $24.37 | 60 | 157 / 123 / 88 |
 
 ## Open bets
 
@@ -75,6 +75,8 @@ _Updated Fri, 01 Jan 2027 03:43:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
+| 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-129pt5/book -> rate limited |
 | 01-01 03:42 | SETTLED | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.19 | $0.07 | market resolved: won (Polymarket US) |
 | 01-01 03:42 | SETTLED | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.89 | $0.08 | market resolved: won (Polymarket US) |
 | 01-01 03:41 | BUY | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 |  | trader paid 0.05 · trader bet $1 vs usual $12 (0.1x) · Polymarket US tsc-cbb-uscb-cabap-2026-12-31-141pt5 · 11 contracts avg 0.05 · fee $0.01 |
@@ -113,5 +115,3 @@ _Updated Fri, 01 Jan 2027 03:43:26 GMT · paper money only · Polymarket US pric
 | 01-01 00:53 | SETTLED | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 01-01 00:53 | SETTLED | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.58 | $0.14 | market resolved: won (Polymarket US) |
 | 01-01 00:48 | SETTLED | Clippers vs. Cavaliers | Cavaliers | $13.14 | $3.06 | market resolved: won (Polymarket US) |
-| 01-01 00:48 | SETTLED | USC vs. Ole Miss: O/U 69.5 | Under | $0.45 | $0.24 | market resolved: won (Polymarket US) |
-| 01-01 00:43 | BUY | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 |  | trader paid 0.16 · trader bet $2 vs usual $7 (0.2x) · Polymarket US aec-cbb-uconn-butl-2026-12-31 · 7.31 contracts avg 0.16 · fee $0.02 |
