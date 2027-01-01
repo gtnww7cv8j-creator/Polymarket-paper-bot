@@ -269,7 +269,7 @@
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
 "2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,1.19,0.75,"Won"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.91,0.50,"Won"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -394,9 +394,10 @@
 "2026-12-31 23:51","Knicks vs. Suns: O/U 208.5","Over","NBA","Flaznorp",1.31,2.06,1.30,-0.01,"Open"
 "2027-01-01 00:00","Knicks vs. Suns","Suns","NBA","Multicoloured-Serf",0.06,0.12,0.06,0.00,"Open"
 "2027-01-01 00:13","Western Kentucky Hilltoppers vs. Kennesaw State Owls","Western Kentucky Hilltoppers","Sports (other)","Flaznorp",1.42,5.00,1.40,-0.02,"Open"
+"2027-01-01 00:15","Spread: Wichita State Shockers (-7.5)","North Texas Mean Green","Sports (other)","Flaznorp",0.92,2.11,0.91,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2753.76,,2808.88,55.12,
-"Fees paid (already in P&L)",,,,,,,23.76,,
-"Cash on hand",,,,,,,32.28,,
-"Account value",,,,,165.00,,220.12,55.12,"P&L vs $165 start"
-"Updated 2027-01-01 00:14 UTC · paper money only"
+"TOTAL (all bets)",,,,,2754.68,,2809.76,55.09,
+"Fees paid (already in P&L)",,,,,,,23.77,,
+"Cash on hand",,,,,,,31.37,,
+"Account value",,,,,165.00,,220.09,55.09,"P&L vs $165 start"
+"Updated 2027-01-01 00:15 UTC · paper money only"

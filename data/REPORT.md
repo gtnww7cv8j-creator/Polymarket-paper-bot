@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:14:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:15:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $220.12 | **$55.12** | $32.28 | $57.10 | $23.76 | 53 | 147 / 116 / 79 |
+| $220.09 | **$55.09** | $31.37 | $57.10 | $23.77 | 54 | 147 / 116 / 79 |
 
 ## Open bets
 
@@ -32,13 +32,14 @@ _Updated Fri, 01 Jan 2027 00:14:44 GMT · paper money only · Polymarket US pric
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.84 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
-| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
+| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.62 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
 | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 | $1.11 | 0xa2cced8b |
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
+| Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5 | Over | $0.83 | $0.82 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
@@ -68,6 +69,7 @@ _Updated Fri, 01 Jan 2027 00:14:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:15 | BUY | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 |  | trader paid 0.4200000552 · trader bet $2 vs usual $8 (0.2x) · Polymarket US asc-cbb-ntx-wichst-2026-12-31-pos-7pt5 · 2.11 contracts avg 0.43 · fee $0.01 |
 | 01-01 00:13 | BUY | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 |  | trader paid 0.31 · trader bet $2 vs usual $8 (0.3x) · Polymarket US aec-cbb-wkent-kenest-2026-12-31 · 5 contracts avg 0.28 · fee $0.02 |
 | 01-01 00:13 | SETTLED | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $31.52 | $9.32 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $1.21 | $0.27 | market resolved: won (Polymarket US) |
@@ -107,4 +109,3 @@ _Updated Fri, 01 Jan 2027 00:14:44 GMT · paper money only · Polymarket US pric
 | 12-31 23:17 | BUY | Charlotte 49ers vs. Florida Atlantic Owls: O/U 149.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-charlt-flatl-2026-12-31-149pt5/book -> rate limited |
 | 12-31 23:17 | BUY | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks | Jacksonville State Gamecocks | $0.00 |  | Polymarket US /markets/aec-cbb-mtnst-jaxst-2026-12-31/book -> rate limited |
 | 12-31 23:16 | BUY | UC Irvine Anteaters vs. Long Beach State Beach | Long Beach State Beach | $0.00 |  | Polymarket US /markets/aec-cbb-ucirv-lbst-2026-12-31/book -> rate limited |
-| 12-31 23:15 | BUY | Spread: Bengals (-10.5) | Ravens | $0.59 |  | trader paid 0.4900000555 · trader bet $3 vs usual $29 (0.1x) · Polymarket US asc-nfl-bal-cin-2026-12-31-pos-10pt5 · 1.17 contracts avg 0.495 · fee $0.01 |
