@@ -26214,5 +26214,22 @@
     "pnl": null,
     "sourceTx": "0xca138aea6a8e4c30539ac003bf4307cc127350ebfddce62702e87d0ea57c84b1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:735561896659637698112981806601259209232678220229068555262727190343539752961",
+    "time": 1798846773273,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "Philadelphia Flyers vs. San Jose Sharks: O/U 6.5",
+    "slug": "nhl-phi-sj-2027-01-01-total-6pt5",
+    "outcome": "Under",
+    "asset": "735561896659637698112981806601259209232678220229068555262727190343539752961",
+    "price": 1,
+    "shares": 0.7,
+    "usd": 0.7,
+    "pnl": 0.305,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

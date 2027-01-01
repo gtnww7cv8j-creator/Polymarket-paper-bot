@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 20.7769,
-  "realizedPnl": 14.7472,
+  "cash": 21.4769,
+  "realizedPnl": 15.0522,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5298,7 +5298,7 @@
       "cost": 0.7921,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798779189967,
-      "lastPrice": 0.8188,
+      "lastPrice": 0.8289,
       "game": "cbb-fair-rider-2027-01-01",
       "crypto": false,
       "question": "cbb-fair-rider-2027-01-01:totals",
@@ -5406,7 +5406,7 @@
       "cost": 6.5266,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798793188192,
-      "lastPrice": 0.849,
+      "lastPrice": 0.853,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:moneyline",
@@ -5431,24 +5431,6 @@
       "usSlug": "atc-sea-fio-laz-2027-01-02-laz",
       "usLong": false,
       "fees": 0.56
-    },
-    "735561896659637698112981806601259209232678220229068555262727190343539752961": {
-      "asset": "735561896659637698112981806601259209232678220229068555262727190343539752961",
-      "conditionId": "0x01a050331cee605e842a492cf347b0f8ad000000000000000000000000000000",
-      "title": "Philadelphia Flyers vs. San Jose Sharks: O/U 6.5",
-      "slug": "nhl-phi-sj-2027-01-01-total-6pt5",
-      "outcome": "Under",
-      "shares": 0.7,
-      "cost": 0.395,
-      "copiedFrom": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
-      "openedAt": 1798795820136,
-      "lastPrice": 0.99,
-      "game": "nhl-phi-sj-2027-01-01",
-      "crypto": false,
-      "question": "nhl-phi-sj-2027-01-01:totals",
-      "usSlug": "tsc-nhl-phi-sj-2027-01-01-6pt5",
-      "usLong": false,
-      "fees": 0.01
     },
     "744545037387140008286840041417120844245191914076486675733966389961216229377": {
       "asset": "744545037387140008286840041417120844245191914076486675733966389961216229377",
@@ -5883,7 +5865,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798846717140,
+  "updatedAt": 1798846799449,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
