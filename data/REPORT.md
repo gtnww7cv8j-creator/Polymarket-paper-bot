@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:40:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:41:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.10 | **$16.10** | $82.43 | $17.69 | $24.49 | 26 | 176 / 144 / 88 |
+| $181.09 | **$16.09** | $82.43 | $17.69 | $24.49 | 26 | 176 / 144 / 88 |
 
 ## Open bets
 
@@ -34,7 +34,7 @@ _Updated Fri, 01 Jan 2027 05:40:38 GMT · paper money only · Polymarket US pric
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 
 ## Latest trades
