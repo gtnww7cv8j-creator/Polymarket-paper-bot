@@ -18908,24 +18908,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0x156ca55252ccb369a890a79f9d0e07a207583b3d3ec62f88d83e68558d6fa090:95044103696636271947028005411297386931981757709877993542417416516893936202537:BUY",
-    "time": 1798776223607,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the Fear & Greed Index be between 45 and 55 on December 31?",
-    "slug": "will-the-fear-greed-index-be-45-55-on-december-31-2026",
-    "outcome": "No",
-    "asset": "95044103696636271947028005411297386931981757709877993542417416516893936202537",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x156ca55252ccb369a890a79f9d0e07a207583b3d3ec62f88d83e68558d6fa090",
-    "reason": "not enough cash ($3.62) for $12.66"
-  },
-  {
     "id": "redeem:785075423416410029677510534729212987628908077322074086359636492566208184321",
     "time": 1798776253908,
     "status": "REDEEMED",
@@ -18941,24 +18923,6 @@
     "usd": 0,
     "pnl": -4.7995,
     "reason": "market resolved: lost (Polymarket US)"
-  },
-  {
-    "id": "0x4d9ece6b10a9e400f53cdc6bb4561105c750d145ae9db7cba49761ad861795b4:600676561021559193166345327911186840059726167309763507306841044771015753729:BUY",
-    "time": 1798776297163,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "Auckland FC vs. Adelaide United FC: O/U 0.5",
-    "slug": "aus-auc-ade-2026-12-31-total-0pt5",
-    "outcome": "Under",
-    "asset": "600676561021559193166345327911186840059726167309763507306841044771015753729",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x4d9ece6b10a9e400f53cdc6bb4561105c750d145ae9db7cba49761ad861795b4",
-    "reason": "not enough cash ($3.62) for $22.78"
   },
   {
     "id": "0x4b1a485c97f1810fe2079cc01d48ce49480106c820bfcd05ab520c5b1b9225e5:700761315546373668633240020688729163020568681911003265058149554325611872256:BUY",
@@ -24391,5 +24355,41 @@
     "usd": 9.47,
     "pnl": 1.3358,
     "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "0xdf01cc68660d830470337bc7150f690a6c0b1095d90df05ca10969d78b7ced51:589584736092761742904045839208393544793777736510191649158525360373837594624:BUY",
+    "time": 1798778596301,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "slug": "will-bitcoin-dip-to-48k-december-28-january-3-2027-from-december-30",
+    "outcome": "Yes",
+    "asset": "589584736092761742904045839208393544793777736510191649158525360373837594624",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdf01cc68660d830470337bc7150f690a6c0b1095d90df05ca10969d78b7ced51",
+    "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "0x3086b2fe788dd33887b4c275a6f6720745fa341eeb7b55502f4a7239c38aa905:598324320449762726327607318276823445106231516899905182818453590357892399104:SELL",
+    "time": 1798778597169,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - December 31, 11:40PM-11:45PM ET",
+    "slug": "btc-updown-5m-1798778400",
+    "outcome": "Up",
+    "asset": "598324320449762726327607318276823445106231516899905182818453590357892399104",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3086b2fe788dd33887b4c275a6f6720745fa341eeb7b55502f4a7239c38aa905",
+    "reason": "no matching position to sell"
   }
 ]
