@@ -5441,7 +5441,7 @@
       "cost": 16.62,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798794055219,
-      "lastPrice": 0.5026,
+      "lastPrice": 0.52,
       "game": "sea-fio-laz-2027-01-02",
       "crypto": false,
       "question": "sea-fio-laz-2027-01-02:moneyline",
@@ -5459,7 +5459,7 @@
       "cost": 0.395,
       "copiedFrom": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
       "openedAt": 1798795820136,
-      "lastPrice": 0.8917,
+      "lastPrice": 0.91,
       "game": "nhl-phi-sj-2027-01-01",
       "crypto": false,
       "question": "nhl-phi-sj-2027-01-01:totals",
@@ -5567,7 +5567,7 @@
       "cost": 0.578,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798806744854,
-      "lastPrice": 0.7759,
+      "lastPrice": 0.8461,
       "game": "nba-sas-was-2027-01-01",
       "crypto": false,
       "question": "nba-sas-was-2027-01-01:spreads",
@@ -5918,7 +5918,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798844170031,
+  "updatedAt": 1798844279711,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
