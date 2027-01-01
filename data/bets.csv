@@ -276,7 +276,7 @@
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.57,0.29,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.68,0.01,"Open"
+"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.67,0.00,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
 "2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,0.00,-9.91,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -296,9 +296,9 @@
 "2026-12-31 07:19","Spread: Kings (-4.5)","Nets","NBA","Flaznorp",2.24,3.02,2.84,0.59,"Open"
 "2026-12-31 07:19","Spread: Hawks (-11.5)","Hawks","NBA","Flaznorp",5.70,12.26,12.26,6.56,"Won"
 "2026-12-31 08:09","Monmouth Hawks vs. Stony Brook Seawolves: O/U 122.5","Over","Sports (other)","Flaznorp",24.21,28.73,0.00,-24.21,"Lost"
-"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,23.06,-1.15,"Open"
+"2026-12-31 08:09","North Texas Mean Green vs. Wichita State Shockers: O/U 127.5","Over","Sports (other)","Flaznorp",24.21,26.51,23.00,-1.21,"Open"
 "2026-12-31 08:21","Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 152.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.63,-0.11,"Open"
+"2026-12-31 08:56","Will Al Ahli Saudi Club win on 2027-01-01?","No","Other","Flaznorp",2.74,5.01,2.66,-0.08,"Open"
 "2026-12-31 11:23","Heat vs. Thunder: O/U 244.5","Under","NBA","Flaznorp",0.03,0.04,0.03,0.00,"Open"
 "2026-12-31 12:50","Bucks vs. Hawks: O/U 228.5","Over","NBA","Multicoloured-Serf",0.11,0.21,0.21,0.10,"Won"
 "2026-12-31 13:00","Will Al Fayha Saudi Club win on 2026-12-31?","Yes","Other","Flaznorp",0.25,1.08,0.00,-0.25,"Lost"
@@ -309,7 +309,7 @@
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5","Over","Politics","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5","Over","Politics","Flaznorp",2.03,3.01,0.00,-2.03,"Lost"
 "2026-12-31 16:58","Spread: Florida (-1.5)","Florida","College Football","Multicoloured-Serf",0.34,0.71,0.00,-0.34,"Lost"
-"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.34,-0.16,"Open"
+"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.29,-0.21,"Open"
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,0.77,-0.04,"Open"
 "2026-12-31 17:33","Spread: Elon Phoenix (-7.5)","Elon Phoenix","Sports (other)","Flaznorp",0.26,0.59,0.00,-0.26,"Lost"
 "2026-12-31 19:45","Troy Trojans vs. Appalachian State Mountaineers","Appalachian State Mountaineers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -394,8 +394,8 @@
 "2026-12-31 23:51","Knicks vs. Suns: O/U 208.5","Over","NBA","Flaznorp",1.31,2.06,1.30,-0.01,"Open"
 "2027-01-01 00:00","Knicks vs. Suns","Suns","NBA","Multicoloured-Serf",0.06,0.12,0.06,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2752.34,,2797.89,45.54,
+"TOTAL (all bets)",,,,,2752.34,,2797.80,45.45,
 "Fees paid (already in P&L)",,,,,,,23.74,,
 "Cash on hand",,,,,,,2.18,,
-"Account value",,,,,165.00,,210.54,45.54,"P&L vs $165 start"
-"Updated 2027-01-01 00:10 UTC · paper money only"
+"Account value",,,,,165.00,,210.45,45.45,"P&L vs $165 start"
+"Updated 2027-01-01 00:11 UTC · paper money only"
