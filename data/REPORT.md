@@ -1,26 +1,27 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:19:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:20:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.01 | **$9.01** | $28.24 | $13.58 | $27.06 | 37 | 188 / 153 / 93 |
+| $173.41 | **$8.41** | $10.85 | $13.58 | $27.67 | 38 | 188 / 153 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
+| Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | skk1ch |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.84 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.24 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.59 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $6.15 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $6.14 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.50 | Flaznorp |
@@ -31,7 +32,7 @@ _Updated Fri, 01 Jan 2027 22:19:21 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.85 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
-| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.75 | Flaznorp |
+| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.77 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.58 | Flaznorp |
@@ -52,6 +53,7 @@ _Updated Fri, 01 Jan 2027 22:19:21 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 22:20 | BUY | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 |  | trader paid 0.49 · trader bet $2492 vs usual $219 (11.4x) · Polymarket US tsc-nba-sa-was-2027-01-01-221pt5 · 34.97 contracts avg 0.48 · fee $0.61 |
 | 01-01 22:14 | BUY | Celtics vs. Jazz | Jazz | $5.00 |  | trader paid 0.26 · trader bet $688 vs usual $688 (1.0x) · Polymarket US aec-nba-bos-uta-2027-01-01-v2 · 18.23 contracts avg 0.261 · fee $0.24 |
 | 01-01 22:03 | SETTLED | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.86 | $0.18 | market resolved: won (Polymarket US) |
 | 01-01 22:02 | SETTLED | Spread: Siena Saints (-6.5) | Iona Gaels | $0.00 | -$0.96 | market resolved: lost (Polymarket US) |
@@ -91,4 +93,3 @@ _Updated Fri, 01 Jan 2027 22:19:21 GMT · paper money only · Polymarket US pric
 | 01-01 11:38 | BUY | Will Sunderland AFC win on 2027-01-02? | No | $0.94 |  | trader paid 0.5199999976 · trader bet $9 vs usual $47 (0.2x) · Polymarket US atc-epl-sun-hul-2027-01-02-sun · 1.71 contracts avg 0.53 · fee $0.03 |
 | 01-01 11:15 | BUY | Spread: Pistons (-7.5) | Pistons | $6.29 |  | trader paid 0.47 · trader bet $27 vs usual $21 (1.3x) · Polymarket US asc-nba-orl-det-2027-01-01-pos-7pt5 · 12.64 contracts avg 0.48 · fee $0.22 |
 | 01-01 11:04 | BUY | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 |  | trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03 |
-| 01-01 10:44 | BUY | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 |  | trader paid 0.84 · trader bet $5 vs usual $8 (0.6x) · Polymarket US asc-cbb-drake-murst-2027-01-01-pos-27pt5 · 3.66 contracts avg 0.86 · fee $0.03 |
