@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 68.0951,
-  "realizedPnl": 32.3794,
+  "cash": 74.4251,
+  "realizedPnl": 35.8731,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5321,42 +5321,6 @@
       "usLong": false,
       "fees": 0.01
     },
-    "820396438396903156138157362266282179599736277798454850469942911979902468097": {
-      "asset": "820396438396903156138157362266282179599736277798454850469942911979902468097",
-      "conditionId": "0x01d053f3272d87882ebfac30b6af7f2260000000000000000000000000000000",
-      "title": "Spread: Wichita State Shockers (-7.5)",
-      "slug": "cbb-ntx-wichst-2026-12-31-spread-home-7pt5",
-      "outcome": "North Texas Mean Green",
-      "shares": 2.11,
-      "cost": 0.9173,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798762527395,
-      "lastPrice": 0.43,
-      "game": "cbb-ntx-wichst-2026-12-31",
-      "crypto": false,
-      "question": "cbb-ntx-wichst-2026-12-31:spreads",
-      "usSlug": "asc-cbb-ntx-wichst-2026-12-31-pos-7pt5",
-      "usLong": true,
-      "fees": 0.01
-    },
-    "794687097928501443690019454041531643023092681808726967544271267116246630401": {
-      "asset": "794687097928501443690019454041531643023092681808726967544271267116246630401",
-      "conditionId": "0x01c1c6e6b70fb3c631ad3a2547817c20a5000000000000000000000000000000",
-      "title": "Winnipeg Jets vs. Calgary Flames",
-      "slug": "nhl-wpg-cal-2026-12-31",
-      "outcome": "Calgary Flames",
-      "shares": 4.22,
-      "cost": 1.919,
-      "copiedFrom": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
-      "openedAt": 1798763037327,
-      "lastPrice": 0.45,
-      "game": "nhl-wpg-cal-2026-12-31",
-      "crypto": false,
-      "question": "nhl-wpg-cal-2026-12-31:moneyline",
-      "usSlug": "aec-nhl-wpg-cgy-2026-12-31",
-      "usLong": false,
-      "fees": 0.02
-    },
     "860684658924854743782487740624155601427050407569168986064442494166656614400": {
       "asset": "860684658924854743782487740624155601427050407569168986064442494166656614400",
       "conditionId": "0x01e721584e8e9fb1346f9d6106655dc890000000000000000000000000000000",
@@ -5826,7 +5790,7 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798780672607,
+  "updatedAt": 1798780715339,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

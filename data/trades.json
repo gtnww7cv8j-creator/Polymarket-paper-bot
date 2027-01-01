@@ -24771,5 +24771,39 @@
     "pnl": null,
     "sourceTx": "0x022d5c9df4c37bf3bc3a4a393c12f93dccc91e324ecc38f9f6decc6833b196c0",
     "reason": "too small: would be $0.05, minimum is $1"
+  },
+  {
+    "id": "redeem:820396438396903156138157362266282179599736277798454850469942911979902468097",
+    "time": 1798780701980,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Wichita State Shockers (-7.5)",
+    "slug": "cbb-ntx-wichst-2026-12-31-spread-home-7pt5",
+    "outcome": "North Texas Mean Green",
+    "asset": "820396438396903156138157362266282179599736277798454850469942911979902468097",
+    "price": 1,
+    "shares": 2.11,
+    "usd": 2.11,
+    "pnl": 1.1927,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:794687097928501443690019454041531643023092681808726967544271267116246630401",
+    "time": 1798780702632,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "Winnipeg Jets vs. Calgary Flames",
+    "slug": "nhl-wpg-cal-2026-12-31",
+    "outcome": "Calgary Flames",
+    "asset": "794687097928501443690019454041531643023092681808726967544271267116246630401",
+    "price": 1,
+    "shares": 4.22,
+    "usd": 4.22,
+    "pnl": 2.301,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
