@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:57:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:58:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.69 | **$67.69** | $3.62 | $69.78 | $24.40 | 57 | 159 / 125 / 88 |
+| $232.62 | **$67.62** | $3.62 | $69.70 | $24.40 | 56 | 159 / 126 / 88 |
 
 ## Open bets
 
@@ -50,7 +50,7 @@ _Updated Fri, 01 Jan 2027 03:57:50 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
@@ -63,7 +63,6 @@ _Updated Fri, 01 Jan 2027 03:57:50 GMT · paper money only · Polymarket US pric
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
-| Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
 | Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
 | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 | $0.04 | Flaznorp |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.01 | Multicoloured-Serf |
@@ -72,6 +71,7 @@ _Updated Fri, 01 Jan 2027 03:57:50 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:58 | SETTLED | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.00 | -$0.08 | market resolved: lost (Polymarket US) |
 | 01-01 03:49 | SETTLED | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
 | 01-01 03:49 | SETTLED | Nets vs. Kings | Kings | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
 | 01-01 03:49 | SETTLED | Heat vs. Thunder | Thunder | $1.24 | $0.55 | market resolved: won (Polymarket US) |
@@ -111,4 +111,3 @@ _Updated Fri, 01 Jan 2027 03:57:50 GMT · paper money only · Polymarket US pric
 | 01-01 01:30 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
 | 01-01 01:29 | SETTLED | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $13.80 | $10.99 | market resolved: won (Polymarket US) |
 | 01-01 01:29 | SETTLED | Nuggets vs. Timberwolves | Timberwolves | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
-| 01-01 01:27 | BUY | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 |  | trader paid 0.42 · trader bet $7 vs usual $6 (1.1x) · Polymarket US tsc-nba-lal-no-2026-12-31-226pt5 · 13.65 contracts avg 0.4 · fee $0.07 |
