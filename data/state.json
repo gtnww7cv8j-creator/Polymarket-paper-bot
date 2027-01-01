@@ -5297,7 +5297,7 @@
       "cost": 5.5992,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798779185851,
-      "lastPrice": 0.9784,
+      "lastPrice": 0.98,
       "game": "cbb-drake-murst-2027-01-01",
       "crypto": false,
       "question": "cbb-drake-murst-2027-01-01:totals",
@@ -5315,7 +5315,7 @@
       "cost": 0.7921,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798779189967,
-      "lastPrice": 0.85,
+      "lastPrice": 0.8388,
       "game": "cbb-fair-rider-2027-01-01",
       "crypto": false,
       "question": "cbb-fair-rider-2027-01-01:totals",
@@ -5351,7 +5351,7 @@
       "cost": 16.8404,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785076950,
-      "lastPrice": 0.9571,
+      "lastPrice": 0.96,
       "game": "epl-bri-mun-2027-01-02-more-markets",
       "crypto": false,
       "question": "epl-bri-mun-2027-01-02-more-markets:spreads",
@@ -5900,7 +5900,7 @@
       "fees": 0.61
     }
   },
-  "updatedAt": 1798842191687,
+  "updatedAt": 1798842259730,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
