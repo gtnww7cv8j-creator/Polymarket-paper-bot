@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:09:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:10:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $172.01 | **$7.01** | $89.56 | $8.39 | $24.50 | 19 | 179 / 149 / 89 |
+| $172.01 | **$7.01** | $89.56 | $8.39 | $24.50 | 19 | 179 / 150 / 89 |
 
 ## Open bets
 
@@ -34,6 +34,7 @@ _Updated Fri, 01 Jan 2027 06:09:25 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 06:10 | SETTLED | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $0.00 | -$1.43 | market resolved: lost (Polymarket US) |
 | 01-01 06:07 | SETTLED | Spread: Dallas Stars (-1.5) | New York Rangers | $1.86 | $0.12 | market resolved: won (Polymarket US) |
 | 01-01 06:07 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.00 | -$0.11 | market resolved: lost (Polymarket US) |
 | 01-01 06:01 | BUY | Levante UD vs. Valencia CF: O/U 2.5 | Under | $0.00 |  | Polymarket US /markets/tsc-lal-lev-val-2027-01-02-2pt5/book -> rate limited |
@@ -73,4 +74,3 @@ _Updated Fri, 01 Jan 2027 06:09:25 GMT · paper money only · Polymarket US pric
 | 01-01 05:01 | SETTLED | Spread: Bengals (-10.5) | Ravens | $1.17 | $0.58 | market resolved: won (Polymarket US) |
 | 01-01 04:55 | SETTLED | Baylor vs. Missouri | Baylor | $0.00 | -$0.31 | market resolved: lost (Polymarket US) |
 | 01-01 04:53 | BUY | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 |  | trader paid 0.87 · trader bet $6 vs usual $38 (0.2x) · Polymarket US tsc-cbb-fair-rider-2027-01-01-121pt5 · 0.89 contracts avg 0.89 · fee $0.00 |
-| 01-01 04:53 | BUY | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 |  | trader paid 0.87 · trader bet $43 vs usual $38 (1.1x) · Polymarket US tsc-cbb-drake-murst-2027-01-01-135pt5 · 6.28 contracts avg 0.89 · fee $0.01 |

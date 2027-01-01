@@ -419,7 +419,7 @@
 "2027-01-01 03:08","Spread: Idaho Vandals (-6.5)","Idaho Vandals","Sports (other)","Flaznorp",0.81,0.84,0.84,0.03,"Won"
 "2027-01-01 03:10","Tennessee State Tigers vs. Southern Indiana Screaming Eagles","Southern Indiana Screaming Eagles","Sports (other)","Flaznorp",0.11,2.20,0.00,-0.11,"Lost"
 "2027-01-01 03:11","Spread: Dallas Stars (-1.5)","New York Rangers","NHL","Flaznorp",1.74,1.86,1.86,0.12,"Won"
-"2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,1.41,-0.02,"Open"
+"2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,1.41,-0.02,"Lost"
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,23.31,-0.04,"Open"
@@ -440,4 +440,4 @@
 "Fees paid (already in P&L)",,,,,,,24.50,,
 "Cash on hand",,,,,,,89.56,,
 "Account value",,,,,165.00,,172.01,7.01,"P&L vs $165 start"
-"Updated 2027-01-01 06:09 UTC · paper money only"
+"Updated 2027-01-01 06:10 UTC · paper money only"
