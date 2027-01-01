@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 23:13:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 23:14:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.59 | **$8.59** | $17.12 | $14.26 | $27.67 | 38 | 189 / 153 / 93 |
+| $173.89 | **$8.89** | $17.12 | $14.26 | $27.67 | 38 | 189 / 153 / 93 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Fri, 01 Jan 2027 23:13:54 GMT · paper money only · Polymarket US pric
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.31 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.59 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
@@ -37,9 +37,9 @@ _Updated Fri, 01 Jan 2027 23:13:54 GMT · paper money only · Polymarket US pric
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.60 | Flaznorp |
 | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 | $0.48 | taylorsversion |
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
-| Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.64 | taylorsversion |
+| Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.66 | taylorsversion |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.21 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
