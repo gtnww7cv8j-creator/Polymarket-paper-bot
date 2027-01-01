@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:19:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:20:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.38 | **$5.38** | $1.31 | $9.44 | $26.67 | 39 | 182 / 151 / 92 |
+| $170.36 | **$5.36** | $1.31 | $9.44 | $26.67 | 39 | 182 / 151 / 93 |
 
 ## Open bets
 
@@ -46,7 +46,7 @@ _Updated Fri, 01 Jan 2027 19:19:50 GMT · paper money only · Polymarket US pric
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.10 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.09 | Multicoloured-Serf |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
@@ -54,6 +54,7 @@ _Updated Fri, 01 Jan 2027 19:19:50 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 19:20 | BUY | Celtics vs. Jazz: O/U 224.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited |
 | 01-01 19:07 | BUY | Spread: Marist Red Foxes (-13.5) | Canisius Golden Griffins | $0.00 |  | Polymarket US /markets/asc-cbb-cans-marist-2027-01-01-pos-13pt5/book -> rate limited |
 | 01-01 19:07 | BUY | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 |  | trader paid 0.9 · trader bet $5 vs usual $49 (0.1x) · Polymarket US tsc-epl-lee-eve-2027-01-01-fh-2pt5 · 0.5 contracts avg 0.91 · fee $0.00 |
 | 01-01 19:06 | BUY | Merrimack College Warriors vs. Manhattan Jaspers | Merrimack College Warriors | $0.00 |  | Polymarket US /markets/aec-cbb-merri-manh-2027-01-01/book -> rate limited |
@@ -93,4 +94,3 @@ _Updated Fri, 01 Jan 2027 19:19:50 GMT · paper money only · Polymarket US pric
 | 01-01 06:01 | BUY | Levante UD vs. Valencia CF: O/U 2.5 | Under | $0.00 |  | Polymarket US /markets/tsc-lal-lev-val-2027-01-02-2pt5/book -> rate limited |
 | 01-01 06:00 | BUY | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 |  | trader paid 0.6 · trader bet $1 vs usual $17 (0.1x) · Polymarket US atc-lal-rso-osa-2027-01-02-rso · 0.54 contracts avg 0.61 · fee $0.01 |
 | 01-01 05:58 | SETTLED | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.84 | $0.03 | market resolved: won (Polymarket US) |
-| 01-01 05:58 | SETTLED | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |

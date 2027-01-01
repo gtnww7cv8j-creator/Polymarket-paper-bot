@@ -25784,5 +25784,23 @@
     "pnl": null,
     "sourceTx": "0x550ac5a768f05a83e0dbfe9f98f065c2d0bc64492cdf6cd507d73c1bc3b03b14",
     "reason": "not enough cash ($1.31) for $2.08"
+  },
+  {
+    "id": "0x2c2cfbba95a768d4f6db9442e5bb90746a46f02a0cb9a8daa3a3e770050114fb:889012114249442482533315196801527550036377033473156779697121043301491802112:BUY",
+    "time": 1798831202494,
+    "status": "FAILED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Celtics vs. Jazz: O/U 224.5",
+    "slug": "nba-bos-uta-2027-01-01-total-224pt5",
+    "outcome": "Over",
+    "asset": "889012114249442482533315196801527550036377033473156779697121043301491802112",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2c2cfbba95a768d4f6db9442e5bb90746a46f02a0cb9a8daa3a3e770050114fb",
+    "reason": "Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited"
   }
 ]
