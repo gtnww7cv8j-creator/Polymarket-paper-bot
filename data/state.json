@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 87.703,
-  "realizedPnl": 8.3816,
+  "cash": 89.563,
+  "realizedPnl": 8.3932,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5349,49 +5349,13 @@
       "cost": 7.8592,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798767087723,
-      "lastPrice": 0.9153,
+      "lastPrice": 0.92,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:totals",
       "usSlug": "tsc-nba-dal-hou-2027-01-01-246pt5",
       "usLong": false,
       "fees": 0.01
-    },
-    "817978870316702837643536313752147601762949494207929621589972133053156294657": {
-      "asset": "817978870316702837643536313752147601762949494207929621589972133053156294657",
-      "conditionId": "0x01cef5aa91b13bee470e51ec1ed8a35a86000000000000000000000000000000",
-      "title": "Tennessee State Tigers vs. Southern Indiana Screaming Eagles",
-      "slug": "cbb-tenst-usi-2026-12-31",
-      "outcome": "Southern Indiana Screaming Eagles",
-      "shares": 2.2,
-      "cost": 0.11,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798773012226,
-      "lastPrice": 0.05,
-      "game": "cbb-tenst-usi-2026-12-31",
-      "crypto": false,
-      "question": "cbb-tenst-usi-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-tenst-usi-2026-12-31",
-      "usLong": false,
-      "fees": 0
-    },
-    "893976482449057313312250600199281050492742666377398067283900450906885324801": {
-      "asset": "893976482449057313312250600199281050492742666377398067283900450906885324801",
-      "conditionId": "0x01f9f906ac3608a59cc4d7699c447fc98e000000000000000000000000000000",
-      "title": "Spread: Dallas Stars (-1.5)",
-      "slug": "nhl-nyr-dal-2026-12-31-spread-home-1pt5",
-      "outcome": "New York Rangers",
-      "shares": 1.86,
-      "cost": 1.7384,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798773108419,
-      "lastPrice": 0.9346,
-      "game": "nhl-nyr-dal-2026-12-31",
-      "crypto": false,
-      "question": "nhl-nyr-dal-2026-12-31:spreads",
-      "usSlug": "asc-nhl-nyr-dal-2026-12-31-pos-1pt5",
-      "usLong": true,
-      "fees": 0
     },
     "541498981914609666876931464848648622360613347422587881099456715508317945856": {
       "asset": "541498981914609666876931464848648622360613347422587881099456715508317945856",
@@ -5592,7 +5556,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798783625665,
+  "updatedAt": 1798783681308,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

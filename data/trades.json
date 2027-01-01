@@ -25118,5 +25118,39 @@
     "pnl": null,
     "sourceTx": "0xdf75fdfef3646e5f47b25a8a57d06a861f338982f3463ed810e7001eaeb27199",
     "reason": "settles 2027-01-03, more than 2 days out"
+  },
+  {
+    "id": "redeem:817978870316702837643536313752147601762949494207929621589972133053156294657",
+    "time": 1798783668034,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Tennessee State Tigers vs. Southern Indiana Screaming Eagles",
+    "slug": "cbb-tenst-usi-2026-12-31",
+    "outcome": "Southern Indiana Screaming Eagles",
+    "asset": "817978870316702837643536313752147601762949494207929621589972133053156294657",
+    "price": 0,
+    "shares": 2.2,
+    "usd": 0,
+    "pnl": -0.11,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:893976482449057313312250600199281050492742666377398067283900450906885324801",
+    "time": 1798783668689,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Dallas Stars (-1.5)",
+    "slug": "nhl-nyr-dal-2026-12-31-spread-home-1pt5",
+    "outcome": "New York Rangers",
+    "asset": "893976482449057313312250600199281050492742666377398067283900450906885324801",
+    "price": 1,
+    "shares": 1.86,
+    "usd": 1.86,
+    "pnl": 0.1216,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

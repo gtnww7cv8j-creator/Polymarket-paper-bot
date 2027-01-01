@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:07:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:08:24 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $171.98 | **$6.98** | $87.70 | $8.38 | $24.50 | 21 | 178 / 148 / 89 |
+| $172.03 | **$7.03** | $89.56 | $8.39 | $24.50 | 19 | 179 / 149 / 89 |
 
 ## Open bets
 
@@ -12,14 +12,13 @@ _Updated Fri, 01 Jan 2027 06:07:22 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.67 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.77 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.52 | Flaznorp |
-| Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
@@ -30,12 +29,13 @@ _Updated Fri, 01 Jan 2027 06:07:22 GMT · paper money only · Polymarket US pric
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.33 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
-| Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 06:07 | SETTLED | Spread: Dallas Stars (-1.5) | New York Rangers | $1.86 | $0.12 | market resolved: won (Polymarket US) |
+| 01-01 06:07 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.00 | -$0.11 | market resolved: lost (Polymarket US) |
 | 01-01 06:01 | BUY | Levante UD vs. Valencia CF: O/U 2.5 | Under | $0.00 |  | Polymarket US /markets/tsc-lal-lev-val-2027-01-02-2pt5/book -> rate limited |
 | 01-01 06:00 | BUY | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 |  | trader paid 0.6 · trader bet $1 vs usual $17 (0.1x) · Polymarket US atc-lal-rso-osa-2027-01-02-rso · 0.54 contracts avg 0.61 · fee $0.01 |
 | 01-01 05:58 | SETTLED | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.84 | $0.03 | market resolved: won (Polymarket US) |
@@ -74,5 +74,3 @@ _Updated Fri, 01 Jan 2027 06:07:22 GMT · paper money only · Polymarket US pric
 | 01-01 04:55 | SETTLED | Baylor vs. Missouri | Baylor | $0.00 | -$0.31 | market resolved: lost (Polymarket US) |
 | 01-01 04:53 | BUY | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 |  | trader paid 0.87 · trader bet $6 vs usual $38 (0.2x) · Polymarket US tsc-cbb-fair-rider-2027-01-01-121pt5 · 0.89 contracts avg 0.89 · fee $0.00 |
 | 01-01 04:53 | BUY | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 |  | trader paid 0.87 · trader bet $43 vs usual $38 (1.1x) · Polymarket US tsc-cbb-drake-murst-2027-01-01-135pt5 · 6.28 contracts avg 0.89 · fee $0.01 |
-| 01-01 04:51 | SETTLED | New York Rangers vs. Dallas Stars | Dallas Stars | $0.00 | -$1.12 | market resolved: lost (Polymarket US) |
-| 01-01 04:48 | SETTLED | Nets vs. Kings: O/U 222.5 | Over | $8.54 | $4.14 | market resolved: won (Polymarket US) |

@@ -410,15 +410,15 @@
 "2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.13,-0.01,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
-"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.73,-0.13,"Open"
+"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.76,-0.09,"Open"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.00,-0.87,"Lost"
 "2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,0.00,-8.50,"Lost"
 "2027-01-01 03:04","UC Santa Barbara Gauchos vs. California Baptist Lancers","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",3.22,4.77,4.77,1.55,"Won"
 "2027-01-01 03:05","Winnipeg Jets vs. Calgary Flames: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:05","Winnipeg Jets vs. Calgary Flames: O/U 8.5","Over","NHL","Flaznorp",0.75,24.66,0.00,-0.75,"Lost"
 "2027-01-01 03:08","Spread: Idaho Vandals (-6.5)","Idaho Vandals","Sports (other)","Flaznorp",0.81,0.84,0.84,0.03,"Won"
-"2027-01-01 03:10","Tennessee State Tigers vs. Southern Indiana Screaming Eagles","Southern Indiana Screaming Eagles","Sports (other)","Flaznorp",0.11,2.20,0.11,0.00,"Open"
-"2027-01-01 03:11","Spread: Dallas Stars (-1.5)","New York Rangers","NHL","Flaznorp",1.74,1.86,1.74,-0.00,"Open"
+"2027-01-01 03:10","Tennessee State Tigers vs. Southern Indiana Screaming Eagles","Southern Indiana Screaming Eagles","Sports (other)","Flaznorp",0.11,2.20,0.00,-0.11,"Lost"
+"2027-01-01 03:11","Spread: Dallas Stars (-1.5)","New York Rangers","NHL","Flaznorp",1.74,1.86,1.86,0.12,"Won"
 "2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,1.41,-0.02,"Open"
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -436,8 +436,8 @@
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.33,-0.01,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,2861.25,,2868.23,6.98,
+"TOTAL (all bets)",,,,,2861.25,,2868.28,7.03,
 "Fees paid (already in P&L)",,,,,,,24.50,,
-"Cash on hand",,,,,,,87.70,,
-"Account value",,,,,165.00,,171.98,6.98,"P&L vs $165 start"
-"Updated 2027-01-01 06:07 UTC · paper money only"
+"Cash on hand",,,,,,,89.56,,
+"Account value",,,,,165.00,,172.03,7.03,"P&L vs $165 start"
+"Updated 2027-01-01 06:08 UTC · paper money only"
