@@ -20109,24 +20109,6 @@
     "reason": "trader paid 0.4299999935 · trader bet $7 vs usual $35 (0.2x) · Polymarket US asc-nba-phi-mil-2027-01-01-neg-13pt5 · 2.11 contracts avg 0.44 · fee $0.04"
   },
   {
-    "id": "0xd759724ad7632f78aefe308a8d7db4b7de293fd5940277d554259981851d784c:627994245824309625743316275734334493980264864779553874215891101696720371713:BUY",
-    "time": 1798807542350,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "M25 Marrakech: Branko Djuric vs Kirill Kivattsev",
-    "slug": "itf-djuric1-kivatt1-2027-01-01",
-    "outcome": "Kirill Kivattsev",
-    "asset": "627994245824309625743316275734334493980264864779553874215891101696720371713",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xd759724ad7632f78aefe308a8d7db4b7de293fd5940277d554259981851d784c",
-    "reason": "settles 2027-01-08, more than 2 days out"
-  },
-  {
     "id": "0xe9a492559e75ec499580501bbed3bc91fec7504017766e1e497e4012d34b4765:823369831144133576261089865539454057498817698487659536811248190300000092160:BUY",
     "time": 1798807542356,
     "status": "SKIPPED",
@@ -25507,5 +25489,23 @@
     "pnl": null,
     "sourceTx": "0xf07c9d9fdec90a0672a13c66d9db0ca200fdbce8aa28c439e93ab2d42f849f98",
     "reason": "not enough cash ($0.19) for $3.3"
+  },
+  {
+    "id": "0xdc4b7d8a3184a788988a9e0f1cbbad4b15ca91227d485ea29f38b92ea4732fd7:503000682513648965562616026370149510041262881634258317334922575269706334208:SELL",
+    "time": 1798808057382,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0xcc39a528488e411b39dee53befcecc7a94768a77",
+    "traderName": "0x9E6963176a6C1f57e36492e0fC0359fe306411c6-1777991355606",
+    "title": "Bitcoin Up or Down - January 1, 7:50AM-7:55AM ET",
+    "slug": "btc-updown-5m-1798807800",
+    "outcome": "Up",
+    "asset": "503000682513648965562616026370149510041262881634258317334922575269706334208",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xdc4b7d8a3184a788988a9e0f1cbbad4b15ca91227d485ea29f38b92ea4732fd7",
+    "reason": "no matching position to sell"
   }
 ]
