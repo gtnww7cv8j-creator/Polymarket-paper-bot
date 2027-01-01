@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 11:38:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 11:39:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.82 | **-$0.18** | $3.45 | $6.40 | $26.38 | 28 | 179 / 151 / 89 |
+| $164.79 | **-$0.21** | $2.51 | $6.40 | $26.41 | 29 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -30,6 +30,7 @@ _Updated Fri, 01 Jan 2027 11:38:29 GMT · paper money only · Polymarket US pric
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.77 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.34 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
+| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.91 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.84 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.82 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
@@ -43,6 +44,7 @@ _Updated Fri, 01 Jan 2027 11:38:29 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 11:38 | BUY | Will Sunderland AFC win on 2027-01-02? | No | $0.94 |  | trader paid 0.5199999976 · trader bet $9 vs usual $47 (0.2x) · Polymarket US atc-epl-sun-hul-2027-01-02-sun · 1.71 contracts avg 0.53 · fee $0.03 |
 | 01-01 11:15 | BUY | Spread: Pistons (-7.5) | Pistons | $6.29 |  | trader paid 0.47 · trader bet $27 vs usual $21 (1.3x) · Polymarket US asc-nba-orl-det-2027-01-01-pos-7pt5 · 12.64 contracts avg 0.48 · fee $0.22 |
 | 01-01 11:04 | BUY | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 |  | trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03 |
 | 01-01 10:44 | BUY | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 |  | trader paid 0.84 · trader bet $5 vs usual $8 (0.6x) · Polymarket US asc-cbb-drake-murst-2027-01-01-pos-27pt5 · 3.66 contracts avg 0.86 · fee $0.03 |
@@ -82,4 +84,3 @@ _Updated Fri, 01 Jan 2027 11:38:29 GMT · paper money only · Polymarket US pric
 | 01-01 05:17 | SETTLED | Knicks vs. Suns | Suns | $0.12 | $0.06 | market resolved: won (Polymarket US) |
 | 01-01 05:14 | SETTLED | Knicks vs. Suns: O/U 208.5 | Over | $2.06 | $0.75 | market resolved: won (Polymarket US) |
 | 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
-| 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
