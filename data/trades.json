@@ -23316,5 +23316,22 @@
     "pnl": null,
     "sourceTx": "0x389b2f6a98ef883033cc677cc15695dcebbfe86b75e6ecf32f775d4623c88dbc",
     "reason": "settles 2027-01-04, more than 2 days out"
+  },
+  {
+    "id": "redeem:685933103848430152668240491468031637054947920714030971579403721690560069632",
+    "time": 1798763457507,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Carolina Hurricanes vs. Detroit Red Wings: O/U 8.5",
+    "slug": "nhl-car-det-2026-12-31-total-8pt5",
+    "outcome": "Over",
+    "asset": "685933103848430152668240491468031637054947920714030971579403721690560069632",
+    "price": 0,
+    "shares": 2.21,
+    "usd": 0,
+    "pnl": -0.8277,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
