@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Thu, 31 Dec 2026 23:59:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:00:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.24 | **$45.24** | $1.03 | $47.86 | $23.74 | 55 | 145 / 114 / 79 |
+| $210.24 | **$45.24** | $0.97 | $47.86 | $23.74 | 56 | 145 / 114 / 79 |
 
 ## Open bets
 
@@ -62,6 +62,7 @@ _Updated Thu, 31 Dec 2026 23:59:55 GMT · paper money only · Polymarket US pric
 | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
 | Nuggets vs. Timberwolves | Timberwolves | $0.07 | $0.07 | Multicoloured-Serf |
 | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.06 | $0.06 | Flaznorp |
+| Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
 | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.04 | $0.04 | Flaznorp |
 | Spread: Knicks (-2.5) | Knicks | $0.04 | $0.04 | Multicoloured-Serf |
 | Heat vs. Thunder: O/U 244.5 | Under | $0.03 | $0.03 | Flaznorp |
@@ -70,6 +71,7 @@ _Updated Thu, 31 Dec 2026 23:59:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:00 | BUY | Knicks vs. Suns | Suns | $0.06 |  | trader paid 0.48 · trader bet $2 vs usual $150 (0.0x) · Polymarket US aec-nba-ny-pho-2026-12-31-v2 · 0.12 contracts avg 0.491 · fee $0.00 |
 | 12-31 23:58 | SETTLED | Magic vs. Pacers | Pacers | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
 | 12-31 23:55 | SETTLED | Campbell Fighting Camels vs. UNCW Seahawks | Campbell Fighting Camels | $0.00 | -$1.43 | market resolved: lost (Polymarket US) |
 | 12-31 23:51 | BUY | Knicks vs. Suns: O/U 208.5 | Over | $1.31 |  | trader paid 0.6199999822 · trader bet $5 vs usual $19 (0.3x) · Polymarket US tsc-nba-ny-pho-2026-12-31-208pt5 · 2.06 contracts avg 0.63 · fee $0.01 |
@@ -109,4 +111,3 @@ _Updated Thu, 31 Dec 2026 23:59:55 GMT · paper money only · Polymarket US pric
 | 12-31 23:15 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-158pt5/book -> rate limited |
 | 12-31 23:15 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
 | 12-31 23:14 | BUY | Spread: UC Riverside Highlanders (-13.5) | UC Riverside Highlanders | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-13pt5/book -> rate limited |
-| 12-31 23:14 | BUY | Nets vs. Kings: O/U 222.5 | Over | $4.40 |  | trader paid 0.54 · trader bet $11 vs usual $13 (0.9x) · Polymarket US tsc-nba-bkn-sac-2026-12-31-222pt5 · 8.54 contracts avg 0.51 · fee $0.04 |
