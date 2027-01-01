@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 01:32:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $235.09 | **$70.09** | $22.62 | $70.46 | $24.08 | 57 | 151 / 119 / 84 |
+| $235.01 | **$70.01** | $14.76 | $70.46 | $24.09 | 58 | 151 / 119 / 84 |
 
 ## Open bets
 
@@ -18,6 +18,7 @@ _Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US pric
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
@@ -48,7 +49,7 @@ _Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US pric
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.84 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.77 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.81 | 0xf5592765 |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.84 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
@@ -72,6 +73,7 @@ _Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 01:31 | BUY | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 |  | trader paid 0.9099999977 · trader bet $16 vs usual $10 (1.6x) · Polymarket US tsc-nba-dal-hou-2027-01-01-246pt5 · 8.44 contracts avg 0.93 · fee $0.01 |
 | 01-01 01:30 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
 | 01-01 01:29 | SETTLED | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $13.80 | $10.99 | market resolved: won (Polymarket US) |
 | 01-01 01:29 | SETTLED | Nuggets vs. Timberwolves | Timberwolves | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
@@ -111,4 +113,3 @@ _Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US pric
 | 12-31 23:44 | SETTLED | Nuggets vs. Timberwolves: O/U 229.5 | Under | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
 | 12-31 23:43 | SETTLED | Spread: Nuggets (-1.5) | Timberwolves | $0.00 | -$7.71 | market resolved: lost (Polymarket US) |
 | 12-31 23:41 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 |  | trader paid 0.59 · trader bet $3 vs usual $40 (0.1x) · Polymarket US tsc-cbb-tenst-usi-2026-12-31-145pt5 · 0.61 contracts avg 0.6 · fee $0.00 |
-| 12-31 23:40 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 |  | trader paid 0.6100000027 · trader bet $73 vs usual $40 (1.8x) · Polymarket US tsc-cbb-sutah-ewash-2026-12-31-171pt5 · 14.58 contracts avg 0.62 · fee $0.07 |
