@@ -407,7 +407,7 @@
 "2027-01-01 00:41","Spread: Winnipeg Jets (-1.5)","Winnipeg Jets","NHL","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",3.61,10.47,0.00,-3.61,"Lost"
 "2027-01-01 00:43","Connecticut Huskies vs. Butler Bulldogs","Butler Bulldogs","Sports (other)","Flaznorp",1.19,7.31,0.00,-1.19,"Lost"
 "2027-01-01 01:25","Lakers vs. Pelicans","Pelicans","NBA","Flaznorp",5.00,72.05,0.00,-5.00,"Lost"
-"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.14,-0.00,"Open"
+"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.13,-0.00,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
 "2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.93,0.07,"Open"
@@ -462,4 +462,4 @@
 "Fees paid (already in P&L)",,,,,,,26.60,,
 "Cash on hand",,,,,,,3.42,,
 "Account value",,,,,165.00,,169.85,4.85,"P&L vs $165 start"
-"Updated 2027-01-01 16:29 UTC · paper money only"
+"Updated 2027-01-01 16:30 UTC · paper money only"
