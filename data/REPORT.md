@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:05:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:06:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.32 | **$5.32** | $1.77 | $9.44 | $26.67 | 38 | 182 / 151 / 90 |
+| $170.32 | **$5.32** | $1.77 | $9.44 | $26.67 | 38 | 182 / 151 / 91 |
 
 ## Open bets
 
@@ -53,6 +53,7 @@ _Updated Fri, 01 Jan 2027 19:05:23 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 19:06 | BUY | Merrimack College Warriors vs. Manhattan Jaspers | Merrimack College Warriors | $0.00 |  | Polymarket US /markets/aec-cbb-merri-manh-2027-01-01/book -> rate limited |
 | 01-01 19:04 | SETTLED | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.74 | $0.42 | market resolved: won (Polymarket US) |
 | 01-01 17:13 | BUY | Spread: Texas (-3.5) | Texas | $1.47 |  | trader paid 0.4800000208 · trader bet $5 vs usual $16 (0.3x) · Polymarket US asc-cfb-tx-wake-2027-01-01-neg-3pt5 · 2.92 contracts avg 0.485 · fee $0.05 |
 | 01-01 17:04 | BUY | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 |  | trader paid 0.81 · trader bet $7 vs usual $20 (0.4x) · Polymarket US tsc-epl-sun-hul-2027-01-02-3pt5 · 2.17 contracts avg 0.82 · fee $0.02 |
@@ -92,4 +93,3 @@ _Updated Fri, 01 Jan 2027 19:05:23 GMT · paper money only · Polymarket US pric
 | 01-01 05:58 | SETTLED | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
 | 01-01 05:52 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $4.77 | $1.55 | market resolved: won (Polymarket US) |
 | 01-01 05:52 | SETTLED | Ravens vs. Bengals | Ravens | $0.00 | -$0.78 | market resolved: lost (Polymarket US) |
-| 01-01 05:44 | SETTLED | Ravens vs. Bengals: O/U 52.5 | Under | $0.00 | -$8.50 | market resolved: lost (Polymarket US) |
