@@ -5404,7 +5404,7 @@
       "cost": 2.8062,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798775211363,
-      "lastPrice": 0.44,
+      "lastPrice": 0.4234,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:spreads",
@@ -5809,7 +5809,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798814043550,
+  "updatedAt": 1798814099641,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

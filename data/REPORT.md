@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 14:34:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 14:35:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.90 | **-$0.10** | $0.18 | $6.40 | $26.49 | 33 | 179 / 151 / 90 |
+| $164.79 | **-$0.21** | $0.18 | $6.40 | $26.49 | 33 | 179 / 151 / 90 |
 
 ## Open bets
 
@@ -26,7 +26,7 @@ _Updated Fri, 01 Jan 2027 14:34:25 GMT · paper money only · Polymarket US pric
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.74 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.15 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.91 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.80 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $1.28 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.30 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.93 | Flaznorp |
