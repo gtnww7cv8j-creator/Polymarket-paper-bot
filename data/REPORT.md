@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:41:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:42:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.84 | **$67.84** | $3.63 | $69.28 | $24.36 | 61 | 155 / 123 / 86 |
+| $232.83 | **$67.83** | $3.07 | $69.28 | $24.37 | 62 | 155 / 123 / 86 |
 
 ## Open bets
 
@@ -57,6 +57,7 @@ _Updated Fri, 01 Jan 2027 03:41:23 GMT · paper money only · Polymarket US pric
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $1.24 | 0xf5592765 |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
+| UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 | $0.37 | Flaznorp |
 | Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
@@ -76,6 +77,7 @@ _Updated Fri, 01 Jan 2027 03:41:23 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:41 | BUY | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 |  | trader paid 0.05 · trader bet $1 vs usual $12 (0.1x) · Polymarket US tsc-cbb-uscb-cabap-2026-12-31-141pt5 · 11 contracts avg 0.05 · fee $0.01 |
 | 01-01 03:40 | SETTLED | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.00 | -$0.66 | market resolved: lost (Polymarket US) |
 | 01-01 03:40 | BUY | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 |  | trader paid 0.8 · trader bet $4 vs usual $22 (0.2x) · Polymarket US tsc-cbb-cans-marist-2027-01-01-117pt5 · 1.12 contracts avg 0.8211 over 2 price levels · fee $0.00 |
 | 01-01 03:38 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
@@ -115,4 +117,3 @@ _Updated Fri, 01 Jan 2027 03:41:23 GMT · paper money only · Polymarket US pric
 | 01-01 00:43 | BUY | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 |  | trader paid 0.16 · trader bet $2 vs usual $7 (0.2x) · Polymarket US aec-cbb-uconn-butl-2026-12-31 · 7.31 contracts avg 0.16 · fee $0.02 |
 | 01-01 00:41 | BUY | Spread: Winnipeg Jets (-1.5) | Winnipeg Jets | $3.61 |  | trader paid 0.34 · trader bet $4286 vs usual $5939 (0.7x) · Polymarket US asc-nhl-wpg-cgy-2026-12-31-neg-1pt5 · 10.47 contracts avg 0.34 · fee $0.05 |
 | 01-01 00:37 | BUY | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 |  | trader paid 0.7899999868 · trader bet $9 vs usual $29 (0.3x) · Polymarket US asc-cbb-charlt-flatl-2026-12-31-neg-2pt5 · 2.01 contracts avg 0.76 · fee $0.01 |
-| 01-01 00:33 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 |  | trader paid 0.97 · trader bet $112 vs usual $40 (2.8x) · Polymarket US tsc-cbb-ncol-mont-2026-12-31-135pt5 · 14.47 contracts avg 0.97 · fee $0.01 |
