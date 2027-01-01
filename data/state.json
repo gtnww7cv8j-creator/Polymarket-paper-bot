@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 60.9151,
-  "realizedPnl": 35.2338,
+  "realizedPnl": 28.5355,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.6,
+      "lastPrice": 0.583,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5313,31 +5313,13 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.6626,
+      "lastPrice": 0.68,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
       "usSlug": "atc-spl-abh-fat-2027-01-01-fat",
       "usLong": false,
       "fees": 0.01
-    },
-    "712389216709105069819008863789834347618426575876060223189107771909823528960": {
-      "asset": "712389216709105069819008863789834347618426575876060223189107771909823528960",
-      "conditionId": "0x019332b0a49c2d4210f07b93fbd88e3e4e000000000000000000000000000000",
-      "title": "Spread: Thunder (-5.5)",
-      "slug": "nba-mia-okc-2026-12-31-spread-home-5pt5",
-      "outcome": "Thunder",
-      "shares": 16.97,
-      "cost": 6.6983,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798760808608,
-      "lastPrice": 0.39,
-      "game": "nba-mia-okc-2026-12-31",
-      "crypto": false,
-      "question": "nba-mia-okc-2026-12-31:spreads",
-      "usSlug": "asc-nba-mia-okc-2026-12-31-pos-5pt5",
-      "usLong": false,
-      "fees": 0.08
     },
     "534131412154208189417275232617072347766923098624927378042550153089006960641": {
       "asset": "534131412154208189417275232617072347766923098624927378042550153089006960641",
@@ -5916,7 +5898,7 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798780246465,
+  "updatedAt": 1798780287003,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

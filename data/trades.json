@@ -24686,5 +24686,22 @@
     "pnl": null,
     "sourceTx": "0xc27c650bcf2d72468507bce733ecd042a7d5c3ee3afc71d309a941d58365fd12",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:712389216709105069819008863789834347618426575876060223189107771909823528960",
+    "time": 1798780274702,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Thunder (-5.5)",
+    "slug": "nba-mia-okc-2026-12-31-spread-home-5pt5",
+    "outcome": "Thunder",
+    "asset": "712389216709105069819008863789834347618426575876060223189107771909823528960",
+    "price": 0,
+    "shares": 16.97,
+    "usd": 0,
+    "pnl": -6.6983,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
