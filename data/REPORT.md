@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:38:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:39:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $191.56 | **$26.56** | $82.43 | $28.22 | $24.49 | 28 | 176 / 142 / 88 |
+| $191.56 | **$26.56** | $82.43 | $28.22 | $24.49 | 28 | 176 / 143 / 88 |
 
 ## Open bets
 
@@ -43,6 +43,7 @@ _Updated Fri, 01 Jan 2027 05:38:35 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:39 | SETTLED | Lakers vs. Pelicans | Pelicans | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 01-01 05:35 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 |  | trader paid 0.85 · trader bet $4 vs usual $6 (0.8x) · Polymarket US tsc-cbb-stpete-quin-2027-01-01-149pt5 · 4.33 contracts avg 0.87 · fee $0.03 |
 | 01-01 05:34 | SETTLED | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $0.00 | -$1.19 | market resolved: lost (Polymarket US) |
 | 01-01 05:32 | SETTLED | Spread: Winnipeg Jets (-1.5) | Winnipeg Jets | $0.00 | -$3.61 | market resolved: lost (Polymarket US) |
@@ -82,4 +83,3 @@ _Updated Fri, 01 Jan 2027 05:38:35 GMT · paper money only · Polymarket US pric
 | 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
 | 01-01 04:02 | SETTLED | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
 | 01-01 03:58 | SETTLED | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.00 | -$0.08 | market resolved: lost (Polymarket US) |
-| 01-01 03:49 | SETTLED | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
