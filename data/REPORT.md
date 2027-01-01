@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:04:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:05:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.58 | **$67.58** | $3.62 | $69.66 | $24.40 | 55 | 159 / 127 / 88 |
+| $227.80 | **$62.80** | $3.62 | $64.86 | $24.40 | 54 | 159 / 128 / 88 |
 
 ## Open bets
 
@@ -24,7 +24,6 @@ _Updated Fri, 01 Jan 2027 04:04:00 GMT · paper money only · Polymarket US pric
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
-| South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $3.73 | $3.72 | Flaznorp |
@@ -70,6 +69,7 @@ _Updated Fri, 01 Jan 2027 04:04:00 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
 | 01-01 04:02 | SETTLED | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
 | 01-01 03:58 | SETTLED | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.00 | -$0.08 | market resolved: lost (Polymarket US) |
 | 01-01 03:49 | SETTLED | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.00 | -$0.10 | market resolved: lost (Polymarket US) |
@@ -109,4 +109,3 @@ _Updated Fri, 01 Jan 2027 04:04:00 GMT · paper money only · Polymarket US pric
 | 01-01 01:32 | BUY | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 |  | trader paid 0.09 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-cbb-ntx-wichst-2026-12-31 · 9.44 contracts avg 0.09 · fee $0.02 |
 | 01-01 01:31 | BUY | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 |  | trader paid 0.9099999977 · trader bet $16 vs usual $10 (1.6x) · Polymarket US tsc-nba-dal-hou-2027-01-01-246pt5 · 8.44 contracts avg 0.93 · fee $0.01 |
 | 01-01 01:30 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
-| 01-01 01:29 | SETTLED | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $13.80 | $10.99 | market resolved: won (Polymarket US) |
