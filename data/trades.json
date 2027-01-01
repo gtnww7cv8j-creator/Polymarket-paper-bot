@@ -20314,24 +20314,6 @@
     "reason": "trader paid 0.4800000208 · trader bet $5 vs usual $16 (0.3x) · Polymarket US asc-cfb-tx-wake-2027-01-01-neg-3pt5 · 2.92 contracts avg 0.485 · fee $0.05"
   },
   {
-    "id": "0xf39f05f39c55789fbea7c286c0467880b15adc0d34d97056ae4f540605eecc80:735561896659637698112981806601259209232678220229068555262727190343539752961:BUY",
-    "time": 1798826791066,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
-    "traderName": "taylorsversion",
-    "title": "Philadelphia Flyers vs. San Jose Sharks: O/U 6.5",
-    "slug": "nhl-phi-sj-2027-01-01-total-6pt5",
-    "outcome": "Under",
-    "asset": "735561896659637698112981806601259209232678220229068555262727190343539752961",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xf39f05f39c55789fbea7c286c0467880b15adc0d34d97056ae4f540605eecc80",
-    "reason": "already bought this bet; one buy per bet, no adds"
-  },
-  {
     "id": "0xdb2ee57cab116a777222cb1d4d0964310fa17177be03ae5c455448f6b4d45e12:648176629648641562004596215567615017730040509090254708257160971563344855040:SELL",
     "time": 1798826791630,
     "status": "SKIPPED",
@@ -25712,5 +25694,23 @@
     "pnl": null,
     "sourceTx": "0xffbab4c835e4cb0eb459f007eaa5f72c3b91ba1ad9cc2c43c9bce641d706e9bf",
     "reason": "price 0.9880000006 outside 0.02-0.98"
+  },
+  {
+    "id": "0x61e71749ac426cbdbbcb7cf068c542f16de3652e01dae97ce737872e2195fdea:29814637836918781170756723755427190086386943131201658438449291688914048866216:BUY",
+    "time": 1798827416560,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Iran leadership change by January 31, 2027?",
+    "slug": "iran-leadership-change-by-january-31-2027",
+    "outcome": "No",
+    "asset": "29814637836918781170756723755427190086386943131201658438449291688914048866216",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x61e71749ac426cbdbbcb7cf068c542f16de3652e01dae97ce737872e2195fdea",
+    "reason": "settles 2027-02-01, more than 2 days out"
   }
 ]
