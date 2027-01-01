@@ -5567,7 +5567,7 @@
       "cost": 0.578,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798806744854,
-      "lastPrice": 0.7659,
+      "lastPrice": 0.7759,
       "game": "nba-sas-was-2027-01-01",
       "crypto": false,
       "question": "nba-sas-was-2027-01-01:spreads",
@@ -5900,7 +5900,7 @@
       "fees": 0.61
     }
   },
-  "updatedAt": 1798843739785,
+  "updatedAt": 1798843849644,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
