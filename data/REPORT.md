@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:07:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:08:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ _Updated Fri, 01 Jan 2027 04:07:05 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
@@ -63,7 +63,7 @@ _Updated Fri, 01 Jan 2027 04:07:05 GMT · paper money only · Polymarket US pric
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 | Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
-| Spread: Knicks (-2.5) | Knicks | $0.04 | $0.01 | Multicoloured-Serf |
+| Spread: Knicks (-2.5) | Knicks | $0.04 | $0.00 | Multicoloured-Serf |
 
 ## Latest trades
 
