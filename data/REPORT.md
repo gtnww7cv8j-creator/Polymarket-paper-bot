@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:04:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:05:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.31 | **$5.31** | $0.03 | $9.01 | $26.67 | 39 | 181 / 151 / 90 |
+| $170.32 | **$5.32** | $1.77 | $9.44 | $26.67 | 38 | 182 / 151 / 90 |
 
 ## Open bets
 
@@ -30,7 +30,6 @@ _Updated Fri, 01 Jan 2027 19:04:22 GMT · paper money only · Polymarket US pric
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.42 | Multicoloured-Serf |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.72 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $1.03 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.88 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.89 | Flaznorp |
@@ -54,6 +53,7 @@ _Updated Fri, 01 Jan 2027 19:04:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 19:04 | SETTLED | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.74 | $0.42 | market resolved: won (Polymarket US) |
 | 01-01 17:13 | BUY | Spread: Texas (-3.5) | Texas | $1.47 |  | trader paid 0.4800000208 · trader bet $5 vs usual $16 (0.3x) · Polymarket US asc-cfb-tx-wake-2027-01-01-neg-3pt5 · 2.92 contracts avg 0.485 · fee $0.05 |
 | 01-01 17:04 | BUY | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 |  | trader paid 0.81 · trader bet $7 vs usual $20 (0.4x) · Polymarket US tsc-epl-sun-hul-2027-01-02-3pt5 · 2.17 contracts avg 0.82 · fee $0.02 |
 | 01-01 16:40 | BUY | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 |  | trader paid 0.6700001056 · trader bet $2 vs usual $79 (0.0x) · Polymarket US aec-nhl-min-pit-2027-01-01 · 0.19 contracts avg 0.68 · fee $0.00 |
@@ -93,4 +93,3 @@ _Updated Fri, 01 Jan 2027 19:04:22 GMT · paper money only · Polymarket US pric
 | 01-01 05:52 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $4.77 | $1.55 | market resolved: won (Polymarket US) |
 | 01-01 05:52 | SETTLED | Ravens vs. Bengals | Ravens | $0.00 | -$0.78 | market resolved: lost (Polymarket US) |
 | 01-01 05:44 | SETTLED | Ravens vs. Bengals: O/U 52.5 | Under | $0.00 | -$8.50 | market resolved: lost (Polymarket US) |
-| 01-01 05:44 | SETTLED | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.00 | -$0.87 | market resolved: lost (Polymarket US) |
