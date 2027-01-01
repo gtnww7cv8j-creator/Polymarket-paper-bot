@@ -282,9 +282,9 @@
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.70,0.64,"Won"
-"2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
+"2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,18.90,-0.19,"Open"
 "2026-12-31 05:34","North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5","Under","Sports (other)","Flaznorp",5.00,5.80,5.80,0.80,"Won"
-"2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.30,-0.01,"Open"
+"2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.32,0.01,"Open"
 "2026-12-31 06:14","Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 06:41","Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5","Under","Sports (other)","Flaznorp",0.80,1.68,0.00,-0.80,"Lost"
 "2026-12-31 06:43","Spread: Pacers (-26.5)","Magic","NBA","Flaznorp",24.55,25.55,25.55,1.00,"Won"
@@ -423,11 +423,11 @@
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,22.11,-1.24,"Open"
-"2027-01-01 03:40","Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5","Over","Sports (other)","Flaznorp",0.92,1.12,0.90,-0.02,"Open"
+"2027-01-01 03:40","Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5","Over","Sports (other)","Flaznorp",0.92,1.12,0.91,-0.01,"Open"
 "2027-01-01 03:41","UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5","Over","Sports (other)","Flaznorp",0.56,11.00,0.00,-0.56,"Lost"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,3.11,0.30,"Open"
+"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,3.00,0.19,"Open"
 "2027-01-01 04:53","Drake Bulldogs vs. Murray State Racers: O/U 135.5","Over","Sports (other)","Flaznorp",5.60,6.28,5.55,-0.05,"Open"
 "2027-01-01 04:53","Fairfield Stags vs. Rider Broncs: O/U 121.5","Over","Sports (other)","Flaznorp",0.79,0.89,0.76,-0.04,"Open"
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.85,-0.10,"Open"
@@ -458,8 +458,8 @@
 "2027-01-01 16:17","Mavericks vs. Rockets: 1H O/U 113.5","Over","NBA","Multicoloured-Serf",0.19,0.38,0.18,-0.01,"Open"
 "2027-01-01 16:26","Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5","Over","Sports (other)","Flaznorp",1.79,3.76,1.73,-0.06,"Open"
 
-"TOTAL (all bets)",,,,,2953.55,,2958.64,5.08,
+"TOTAL (all bets)",,,,,2953.55,,2958.41,4.85,
 "Fees paid (already in P&L)",,,,,,,26.60,,
 "Cash on hand",,,,,,,3.42,,
-"Account value",,,,,165.00,,170.08,5.08,"P&L vs $165 start"
-"Updated 2027-01-01 16:28 UTC · paper money only"
+"Account value",,,,,165.00,,169.85,4.85,"P&L vs $165 start"
+"Updated 2027-01-01 16:29 UTC · paper money only"
