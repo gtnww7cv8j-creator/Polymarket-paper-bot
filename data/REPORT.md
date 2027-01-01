@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:51:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:52:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@ _Updated Fri, 01 Jan 2027 22:51:15 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 22:51 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:29 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
@@ -92,4 +93,3 @@ _Updated Fri, 01 Jan 2027 22:51:15 GMT · paper money only · Polymarket US pric
 | 01-01 12:32 | BUY | Spread: Spurs (-24.5) | Wizards | $0.58 |  | trader paid 0.8 · trader bet $4 vs usual $35 (0.1x) · Polymarket US asc-nba-sa-was-2027-01-01-neg-24pt5 · 0.71 contracts avg 0.8 · fee $0.01 |
 | 01-01 12:11 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
 | 01-01 12:10 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
-| 01-01 11:42 | BUY | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 |  | trader paid 0.4199999634 · trader bet $4 vs usual $24 (0.2x) · Polymarket US atc-epl-bor-ast-2027-01-02-bor · 1.74 contracts avg 0.43 · fee $0.03 |
