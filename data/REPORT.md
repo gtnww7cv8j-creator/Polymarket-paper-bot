@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 11:59:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 12:00:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.67 | **-$0.33** | $1.73 | $6.40 | $26.44 | 30 | 179 / 151 / 89 |
+| $164.74 | **-$0.26** | $1.73 | $6.40 | $26.44 | 30 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Fri, 01 Jan 2027 11:59:08 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.18 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.33 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
@@ -26,7 +26,7 @@ _Updated Fri, 01 Jan 2027 11:59:08 GMT · paper money only · Polymarket US pric
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.75 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.15 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.67 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.72 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.34 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
@@ -37,7 +37,7 @@ _Updated Fri, 01 Jan 2027 11:59:08 GMT · paper money only · Polymarket US pric
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
 
