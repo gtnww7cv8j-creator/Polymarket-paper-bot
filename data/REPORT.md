@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:29:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:30:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $195.42 | **$30.42** | $74.43 | $32.12 | $24.45 | 30 | 174 / 140 / 88 |
+| $195.42 | **$30.42** | $74.43 | $32.12 | $24.45 | 30 | 175 / 140 / 88 |
 
 ## Open bets
 
@@ -45,6 +45,7 @@ _Updated Fri, 01 Jan 2027 05:29:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:30 | SETTLED | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.47 | $0.42 | market resolved: won (Polymarket US) |
 | 01-01 05:27 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.00 | -$0.15 | market resolved: lost (Polymarket US) |
 | 01-01 05:21 | SETTLED | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $0.00 | -$3.60 | market resolved: lost (Polymarket US) |
 | 01-01 05:18 | SETTLED | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $4.22 | $2.30 | market resolved: won (Polymarket US) |
@@ -84,4 +85,3 @@ _Updated Fri, 01 Jan 2027 05:29:19 GMT · paper money only · Polymarket US pric
 | 01-01 03:48 | SETTLED | Heat vs. Thunder: O/U 244.5 | Under | $0.04 | $0.01 | market resolved: won (Polymarket US) |
 | 01-01 03:46 | BUY | Spread: Rockets (-12.5) | Mavericks | $2.81 |  | trader paid 0.409999999 · trader bet $42 vs usual $75 (0.6x) · Polymarket US asc-nba-dal-hou-2027-01-01-pos-12pt5 · 6.61 contracts avg 0.42 · fee $0.03 |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
-| 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-129pt5/book -> rate limited |
