@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:36:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:37:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $233.31 | **$68.31** | $1.39 | $68.38 | $24.32 | 62 | 154 / 121 / 85 |
+| $233.31 | **$68.31** | $1.39 | $68.38 | $24.32 | 62 | 154 / 121 / 86 |
 
 ## Open bets
 
@@ -55,7 +55,7 @@ _Updated Fri, 01 Jan 2027 03:36:14 GMT · paper money only · Polymarket US pric
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.02 | Flaznorp |
-| Heat vs. Thunder | Thunder | $0.69 | $1.23 | 0xf5592765 |
+| Heat vs. Thunder | Thunder | $0.69 | $1.24 | 0xf5592765 |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
@@ -77,6 +77,7 @@ _Updated Fri, 01 Jan 2027 03:36:14 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:37 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
 | 01-01 03:31 | BUY | Spread: Tennessee State Tigers (-15.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-15pt5/book -> rate limited |
 | 01-01 03:31 | BUY | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 |  | trader paid 0.2899999878 · trader bet $6 vs usual $22 (0.3x) · Polymarket US asc-cbb-uscb-cabap-2026-12-31-neg-8pt5 · 5.03 contracts avg 0.28 · fee $0.02 |
 | 01-01 03:29 | SETTLED | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $0.00 | -$1.93 | market resolved: lost (Polymarket US) |
@@ -116,4 +117,3 @@ _Updated Fri, 01 Jan 2027 03:36:14 GMT · paper money only · Polymarket US pric
 | 01-01 00:26 | BUY | Spread: Cal Poly Mustangs (-10.5) | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-neg-10pt5/book -> rate limited |
 | 01-01 00:23 | BUY | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 |  | trader paid 0.4400000495 · trader bet $3 vs usual $8 (0.4x) · Polymarket US aec-nhl-wpg-cgy-2026-12-31 · 4.22 contracts avg 0.45 · fee $0.02 |
 | 01-01 00:19 | BUY | Spread: UC Riverside Highlanders (-1.5) | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-1pt5/book -> rate limited |
-| 01-01 00:19 | BUY | Spread: Montana Grizzlies (-5.5) | Northern Colorado Bears | $0.00 |  | Polymarket US /markets/asc-cbb-ncol-mont-2026-12-31-pos-5pt5/book -> rate limited |
