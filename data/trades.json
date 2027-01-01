@@ -24079,5 +24079,22 @@
     "pnl": null,
     "sourceTx": "0x27ddd0019fc13fb999d62aff0d6dfc59a47b7dc3deee2ea7bbfd58271acbf923",
     "reason": "overlaps a bet we hold: Knicks vs. Suns: O/U 208.5 (Over)"
+  },
+  {
+    "id": "redeem:817824036834893377141035303056184217723871758562802914293181642024075395073",
+    "time": 1798774847520,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Jacksonville Dolphins vs. UT Arlington Mavericks",
+    "slug": "cbb-jax-txa-2026-12-31",
+    "outcome": "UT Arlington Mavericks",
+    "asset": "817824036834893377141035303056184217723871758562802914293181642024075395073",
+    "price": 0,
+    "shares": 5,
+    "usd": 0,
+    "pnl": -0.66,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.6285,
-  "realizedPnl": 69.9425,
+  "realizedPnl": 69.2825,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5331,7 +5331,7 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.68,
+      "lastPrice": 0.6713,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
@@ -5367,31 +5367,13 @@
       "cost": 0.0387,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798747284209,
-      "lastPrice": 0.09,
+      "lastPrice": 0.16,
       "game": "nba-nyk-phx-2026-12-31",
       "crypto": false,
       "question": "nba-nyk-phx-2026-12-31:spreads",
       "usSlug": "asc-nba-ny-pho-2026-12-31-neg-2pt5",
       "usLong": true,
       "fees": 0
-    },
-    "817824036834893377141035303056184217723871758562802914293181642024075395073": {
-      "asset": "817824036834893377141035303056184217723871758562802914293181642024075395073",
-      "conditionId": "0x01cedf3b79e06175c17ff6bdf43781caf4000000000000000000000000000000",
-      "title": "Jacksonville Dolphins vs. UT Arlington Mavericks",
-      "slug": "cbb-jax-txa-2026-12-31",
-      "outcome": "UT Arlington Mavericks",
-      "shares": 5,
-      "cost": 0.66,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798752193985,
-      "lastPrice": 0.13,
-      "game": "cbb-jax-txa-2026-12-31",
-      "crypto": false,
-      "question": "cbb-jax-txa-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-jax-txa-2026-12-31",
-      "usLong": false,
-      "fees": 0.01
     },
     "472968381349180082364804364454381712670193669161498960193074586915774136321": {
       "asset": "472968381349180082364804364454381712670193669161498960193074586915774136321",
@@ -6330,7 +6312,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798774803179,
+  "updatedAt": 1798774859781,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
