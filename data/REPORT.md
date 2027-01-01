@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:40:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $233.52 | **$68.52** | $4.55 | $69.94 | $24.36 | 61 | 155 / 122 / 86 |
+| $233.49 | **$68.49** | $3.63 | $69.94 | $24.36 | 62 | 155 / 122 / 86 |
 
 ## Open bets
 
@@ -32,7 +32,7 @@ _Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US pric
 | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 | $3.57 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 | $3.27 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 | $3.20 | Flaznorp |
-| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.61 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.58 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 | $2.50 | Flaznorp |
 | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
@@ -47,6 +47,7 @@ _Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US pric
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 | $1.11 | 0xa2cced8b |
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
@@ -76,6 +77,7 @@ _Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:40 | BUY | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 |  | trader paid 0.8 · trader bet $4 vs usual $22 (0.2x) · Polymarket US tsc-cbb-cans-marist-2027-01-01-117pt5 · 1.12 contracts avg 0.8211 over 2 price levels · fee $0.00 |
 | 01-01 03:38 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
 | 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $23.35 |  | trader paid 0.9 · trader bet $191 vs usual $22 (8.6x) · Polymarket US asc-nba-bos-uta-2027-01-01-neg-24pt5 · 25.34 contracts avg 0.92 · fee $0.04 |
 | 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $0.00 |  | Polymarket US /markets/asc-nba-bos-uta-2027-01-01-neg-24pt5/book -> rate limited |
@@ -115,4 +117,3 @@ _Updated Fri, 01 Jan 2027 03:39:19 GMT · paper money only · Polymarket US pric
 | 01-01 00:37 | BUY | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 |  | trader paid 0.7899999868 · trader bet $9 vs usual $29 (0.3x) · Polymarket US asc-cbb-charlt-flatl-2026-12-31-neg-2pt5 · 2.01 contracts avg 0.76 · fee $0.01 |
 | 01-01 00:33 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 |  | trader paid 0.97 · trader bet $112 vs usual $40 (2.8x) · Polymarket US tsc-cbb-ncol-mont-2026-12-31-135pt5 · 14.47 contracts avg 0.97 · fee $0.01 |
 | 01-01 00:33 | BUY | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 |  | trader paid 0.0391561181 · trader bet $1 vs usual $40 (0.0x) · Polymarket US tsc-cbb-ucirv-lbst-2026-12-31-128pt5 · 3.75 contracts avg 0.04 · fee $0.00 |
-| 01-01 00:33 | BUY | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 |  | trader paid 0.5899999889 · trader bet $21 vs usual $29 (0.7x) · Polymarket US aec-cbb-charlt-flatl-2026-12-31 · 6.05 contracts avg 0.59 · fee $0.03 |
