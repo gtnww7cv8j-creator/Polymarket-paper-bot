@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:21:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:22:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.14 | **$34.14** | $74.43 | $35.87 | $24.45 | 32 | 174 / 138 / 88 |
+| $195.59 | **$30.59** | $74.43 | $32.27 | $24.45 | 31 | 174 / 139 / 88 |
 
 ## Open bets
 
@@ -20,14 +20,13 @@ _Updated Fri, 01 Jan 2027 05:21:06 GMT · paper money only · Polymarket US pric
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | Spread: Winnipeg Jets (-1.5) | Winnipeg Jets | $3.61 | $3.56 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 | $3.57 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 | $3.20 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.52 | Flaznorp |
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.25 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
@@ -47,6 +46,7 @@ _Updated Fri, 01 Jan 2027 05:21:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:21 | SETTLED | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $0.00 | -$3.60 | market resolved: lost (Polymarket US) |
 | 01-01 05:18 | SETTLED | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $4.22 | $2.30 | market resolved: won (Polymarket US) |
 | 01-01 05:18 | SETTLED | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $2.11 | $1.19 | market resolved: won (Polymarket US) |
 | 01-01 05:17 | SETTLED | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $5.00 | $3.58 | market resolved: won (Polymarket US) |
@@ -86,4 +86,3 @@ _Updated Fri, 01 Jan 2027 05:21:06 GMT · paper money only · Polymarket US pric
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-129pt5/book -> rate limited |
 | 01-01 03:42 | SETTLED | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.19 | $0.07 | market resolved: won (Polymarket US) |
-| 01-01 03:42 | SETTLED | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.89 | $0.08 | market resolved: won (Polymarket US) |
