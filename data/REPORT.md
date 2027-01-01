@@ -1,32 +1,32 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 20:47:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 20:48:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.06 | **-$0.94** | $0.82 | $9.59 | $26.69 | 41 | 183 / 151 / 93 |
+| $155.55 | **-$9.45** | $0.82 | $9.59 | $26.69 | 41 | 183 / 151 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $12.63 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $4.04 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $16.44 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.93 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.24 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.55 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.69 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.61 | Flaznorp |
-| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.19 | Flaznorp |
-| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $4.12 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.65 | Flaznorp |
+| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.08 | Flaznorp |
+| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $4.15 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.11 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.00 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.42 | Multicoloured-Serf |
@@ -46,7 +46,7 @@ _Updated Fri, 01 Jan 2027 20:47:39 GMT · paper money only · Polymarket US pric
 | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.21 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
-| Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.02 | Flaznorp |
+| Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.00 | Flaznorp |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Magic vs. Pistons: O/U 212.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
