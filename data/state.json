@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 28.301,
-  "realizedPnl": 26.9521,
+  "cash": 41.941,
+  "realizedPnl": 28.8658,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5321,42 +5321,6 @@
       "usLong": false,
       "fees": 0.01
     },
-    "631237728506731748502119500650013598162614625637410985874269255200118145024": {
-      "asset": "631237728506731748502119500650013598162614625637410985874269255200118145024",
-      "conditionId": "0x01654494a6b717853510bf07de8492e758000000000000000000000000000000",
-      "title": "Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5",
-      "slug": "cbb-marq-creigh-2026-12-31-total-169pt5",
-      "outcome": "Over",
-      "shares": 4.95,
-      "cost": 3.287,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798760351386,
-      "lastPrice": 0.66,
-      "game": "cbb-marq-creigh-2026-12-31",
-      "crypto": false,
-      "question": "cbb-marq-creigh-2026-12-31:totals",
-      "usSlug": "tsc-cbb-marq-creigh-2026-12-31-169pt5",
-      "usLong": true,
-      "fees": 0.02
-    },
-    "774792444627802572708455135109035778818908295218809802066134037564019965953": {
-      "asset": "774792444627802572708455135109035778818908295218809802066134037564019965953",
-      "conditionId": "0x01b6845902ddbbcec7bed2159d61595ea0000000000000000000000000000000",
-      "title": "Spread: Eastern Washington Eagles (-28.5)",
-      "slug": "cbb-sutah-ewash-2026-12-31-spread-home-28pt5",
-      "outcome": "Southern Utah Thunderbirds",
-      "shares": 8.69,
-      "cost": 8.4393,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798760352441,
-      "lastPrice": 0.97,
-      "game": "cbb-sutah-ewash-2026-12-31",
-      "crypto": false,
-      "question": "cbb-sutah-ewash-2026-12-31:spreads",
-      "usSlug": "asc-cbb-sutah-ewash-2026-12-31-pos-28pt5",
-      "usLong": true,
-      "fees": 0.01
-    },
     "751326440348504843389486475226398331813266930175187842113821299989490434048": {
       "asset": "751326440348504843389486475226398331813266930175187842113821299989490434048",
       "conditionId": "0x01a93c568982815679f727de687db4b4d4000000000000000000000000000000",
@@ -5988,7 +5952,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798779938532,
+  "updatedAt": 1798779979776,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
