@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 11:14:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 11:15:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.84 | **-$0.16** | $9.73 | $6.40 | $26.16 | 27 | 179 / 151 / 89 |
+| $164.62 | **-$0.38** | $3.45 | $6.40 | $26.38 | 28 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -20,6 +20,7 @@ _Updated Fri, 01 Jan 2027 11:14:44 GMT · paper money only · Polymarket US pric
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.38 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.85 | Flaznorp |
+| Spread: Pistons (-7.5) | Pistons | $6.29 | $6.07 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.28 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.81 | Flaznorp |
@@ -42,6 +43,7 @@ _Updated Fri, 01 Jan 2027 11:14:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 11:15 | BUY | Spread: Pistons (-7.5) | Pistons | $6.29 |  | trader paid 0.47 · trader bet $27 vs usual $21 (1.3x) · Polymarket US asc-nba-orl-det-2027-01-01-pos-7pt5 · 12.64 contracts avg 0.48 · fee $0.22 |
 | 01-01 11:04 | BUY | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 |  | trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03 |
 | 01-01 10:44 | BUY | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 |  | trader paid 0.84 · trader bet $5 vs usual $8 (0.6x) · Polymarket US asc-cbb-drake-murst-2027-01-01-pos-27pt5 · 3.66 contracts avg 0.86 · fee $0.03 |
 | 01-01 09:30 | BUY | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 |  | trader paid 0.5400002024 · trader bet $1 vs usual $15 (0.1x) · Polymarket US tsc-nhl-phi-sj-2027-01-01-6pt5 · 0.7 contracts avg 0.55 · fee $0.01 |
@@ -81,4 +83,3 @@ _Updated Fri, 01 Jan 2027 11:14:44 GMT · paper money only · Polymarket US pric
 | 01-01 05:14 | SETTLED | Knicks vs. Suns: O/U 208.5 | Over | $2.06 | $0.75 | market resolved: won (Polymarket US) |
 | 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
-| 01-01 05:09 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.61 | $0.24 | market resolved: won (Polymarket US) |
