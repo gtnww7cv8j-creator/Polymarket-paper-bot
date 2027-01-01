@@ -5296,7 +5296,7 @@
       "cost": 0.1392,
       "copiedFrom": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
       "openedAt": 1798766767607,
-      "lastPrice": 0.8548,
+      "lastPrice": 0.855,
       "game": "cfb-iowa-nd-2027-01-01",
       "crypto": false,
       "question": "cfb-iowa-nd-2027-01-01:spreads",
@@ -5440,7 +5440,7 @@
       "cost": 4.6756,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798781454925,
-      "lastPrice": 0.95,
+      "lastPrice": 0.9579,
       "game": "epl-lee-eve-2027-01-01-more-markets",
       "crypto": false,
       "question": "epl-lee-eve-2027-01-01-more-markets:totals",
@@ -5917,7 +5917,7 @@
       "fees": 0.05
     }
   },
-  "updatedAt": 1798825101331,
+  "updatedAt": 1798825169867,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
