@@ -23572,5 +23572,39 @@
     "pnl": null,
     "sourceTx": "0x1e365a04918d18a6c6d7e0c947a98053d3eb4afb336c5b8e921b4d5eb92aa23b",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:849866671152675660568528848129160937182356263452541169339864696981454585857",
+    "time": 1798766977442,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Nuggets vs. Timberwolves",
+    "slug": "nba-den-min-2026-12-31",
+    "outcome": "Timberwolves",
+    "asset": "849866671152675660568528848129160937182356263452541169339864696981454585857",
+    "price": 0,
+    "shares": 0.15,
+    "usd": 0,
+    "pnl": -0.0671,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:509523259997837762836566241913564266671246217423274039222033769274902839296",
+    "time": 1798766978133,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Carolina Hurricanes (-1.5)",
+    "slug": "nhl-car-det-2026-12-31-spread-away-1pt5",
+    "outcome": "Carolina Hurricanes",
+    "asset": "509523259997837762836566241913564266671246217423274039222033769274902839296",
+    "price": 1,
+    "shares": 13.8,
+    "usd": 13.8,
+    "pnl": 10.99,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
