@@ -407,7 +407,7 @@
 "2027-01-01 00:41","Spread: Winnipeg Jets (-1.5)","Winnipeg Jets","NHL","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",3.61,10.47,0.00,-3.61,"Lost"
 "2027-01-01 00:43","Connecticut Huskies vs. Butler Bulldogs","Butler Bulldogs","Sports (other)","Flaznorp",1.19,7.31,0.00,-1.19,"Lost"
 "2027-01-01 01:25","Lakers vs. Pelicans","Pelicans","NBA","Flaznorp",5.00,72.05,0.00,-5.00,"Lost"
-"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.22,0.08,"Open"
+"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.21,0.07,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
 "2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.81,-0.05,"Open"
@@ -430,8 +430,8 @@
 "2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,3.00,0.19,"Open"
 "2027-01-01 04:53","Drake Bulldogs vs. Murray State Racers: O/U 135.5","Over","Sports (other)","Flaznorp",5.60,6.28,5.55,-0.05,"Open"
 "2027-01-01 04:53","Fairfield Stags vs. Rider Broncs: O/U 121.5","Over","Sports (other)","Flaznorp",0.79,0.89,0.76,-0.04,"Open"
-"2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.90,-0.06,"Open"
-"2027-01-01 05:30","Leeds United FC vs. Everton FC: O/U 5.5","Under","Soccer","Flaznorp",4.68,4.86,4.67,-0.01,"Open"
+"2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.88,-0.08,"Open"
+"2027-01-01 05:30","Leeds United FC vs. Everton FC: O/U 5.5","Under","Soccer","Flaznorp",4.68,4.86,4.66,-0.02,"Open"
 "2027-01-01 05:35","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5","Under","Sports (other)","Flaznorp",3.80,4.33,3.74,-0.06,"Open"
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -461,8 +461,8 @@
 "2027-01-01 17:04","Sunderland AFC vs. Hull City AFC: O/U 3.5","Under","Soccer","Flaznorp",1.80,2.17,1.78,-0.02,"Open"
 "2027-01-01 17:13","Spread: Texas (-3.5)","Texas","College Football","Multicoloured-Serf",1.47,2.92,1.42,-0.05,"Open"
 
-"TOTAL (all bets)",,,,,2956.95,,2961.52,4.58,
+"TOTAL (all bets)",,,,,2956.95,,2961.49,4.54,
 "Fees paid (already in P&L)",,,,,,,26.67,,
 "Cash on hand",,,,,,,0.03,,
-"Account value",,,,,165.00,,169.58,4.58,"P&L vs $165 start"
-"Updated 2027-01-01 17:57 UTC · paper money only"
+"Account value",,,,,165.00,,169.54,4.54,"P&L vs $165 start"
+"Updated 2027-01-01 17:58 UTC · paper money only"
