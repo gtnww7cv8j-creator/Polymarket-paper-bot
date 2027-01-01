@@ -1,28 +1,28 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 11:03:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 11:04:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.70 | **-$0.30** | $10.54 | $6.40 | $26.13 | 26 | 179 / 151 / 89 |
+| $164.86 | **-$0.14** | $9.73 | $6.40 | $26.16 | 27 | 179 / 151 / 89 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.18 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.33 | Flaznorp |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $9.95 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.38 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.85 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.28 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
-| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.75 | Flaznorp |
+| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.81 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.15 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
@@ -31,9 +31,10 @@ _Updated Fri, 01 Jan 2027 11:03:23 GMT · paper money only · Polymarket US pric
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.84 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.82 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
 
@@ -41,6 +42,7 @@ _Updated Fri, 01 Jan 2027 11:03:23 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 11:04 | BUY | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 |  | trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03 |
 | 01-01 10:44 | BUY | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 |  | trader paid 0.84 · trader bet $5 vs usual $8 (0.6x) · Polymarket US asc-cbb-drake-murst-2027-01-01-pos-27pt5 · 3.66 contracts avg 0.86 · fee $0.03 |
 | 01-01 09:30 | BUY | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 |  | trader paid 0.5400002024 · trader bet $1 vs usual $15 (0.1x) · Polymarket US tsc-nhl-phi-sj-2027-01-01-6pt5 · 0.7 contracts avg 0.55 · fee $0.01 |
 | 01-01 09:00 | BUY | Will SS Lazio win on 2027-01-02? | No | $16.62 |  | trader paid 0.5 · trader bet $370 vs usual $33 (11.1x) · Polymarket US atc-sea-fio-laz-2027-01-02-laz · 32.12 contracts avg 0.5 · fee $0.56 |
@@ -80,4 +82,3 @@ _Updated Fri, 01 Jan 2027 11:03:23 GMT · paper money only · Polymarket US pric
 | 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
 | 01-01 05:09 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.61 | $0.24 | market resolved: won (Polymarket US) |
-| 01-01 05:08 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $14.58 | $5.47 | market resolved: won (Polymarket US) |
