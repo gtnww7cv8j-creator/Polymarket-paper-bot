@@ -5278,7 +5278,7 @@
       "cost": 2.7354,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798707403605,
-      "lastPrice": 0.266,
+      "lastPrice": 0.238,
       "game": "spl-neo-ahl-2027-01-01",
       "crypto": false,
       "question": "spl-neo-ahl-2027-01-01:moneyline",
@@ -5440,7 +5440,7 @@
       "cost": 0.7921,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798779189967,
-      "lastPrice": 0.84,
+      "lastPrice": 0.8288,
       "game": "cbb-fair-rider-2027-01-01",
       "crypto": false,
       "question": "cbb-fair-rider-2027-01-01:totals",
@@ -5809,7 +5809,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798813491247,
+  "updatedAt": 1798813559607,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
