@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 11:42:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 11:43:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.70 | **-$0.30** | $2.51 | $6.40 | $26.41 | 29 | 179 / 151 / 89 |
+| $164.67 | **-$0.33** | $1.73 | $6.40 | $26.44 | 30 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -35,6 +35,7 @@ _Updated Fri, 01 Jan 2027 11:42:37 GMT · paper money only · Polymarket US pric
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.83 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
+| Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
@@ -44,6 +45,7 @@ _Updated Fri, 01 Jan 2027 11:42:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 11:42 | BUY | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 |  | trader paid 0.4199999634 · trader bet $4 vs usual $24 (0.2x) · Polymarket US atc-epl-bor-ast-2027-01-02-bor · 1.74 contracts avg 0.43 · fee $0.03 |
 | 01-01 11:38 | BUY | Will Sunderland AFC win on 2027-01-02? | No | $0.94 |  | trader paid 0.5199999976 · trader bet $9 vs usual $47 (0.2x) · Polymarket US atc-epl-sun-hul-2027-01-02-sun · 1.71 contracts avg 0.53 · fee $0.03 |
 | 01-01 11:15 | BUY | Spread: Pistons (-7.5) | Pistons | $6.29 |  | trader paid 0.47 · trader bet $27 vs usual $21 (1.3x) · Polymarket US asc-nba-orl-det-2027-01-01-pos-7pt5 · 12.64 contracts avg 0.48 · fee $0.22 |
 | 01-01 11:04 | BUY | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 |  | trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03 |
@@ -83,4 +85,3 @@ _Updated Fri, 01 Jan 2027 11:42:37 GMT · paper money only · Polymarket US pric
 | 01-01 05:17 | SETTLED | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $5.00 | $3.58 | market resolved: won (Polymarket US) |
 | 01-01 05:17 | SETTLED | Knicks vs. Suns | Suns | $0.12 | $0.06 | market resolved: won (Polymarket US) |
 | 01-01 05:14 | SETTLED | Knicks vs. Suns: O/U 208.5 | Over | $2.06 | $0.75 | market resolved: won (Polymarket US) |
-| 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
