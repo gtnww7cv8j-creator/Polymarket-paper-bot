@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:43:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:44:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.09 | **$16.09** | $82.43 | $17.69 | $24.49 | 26 | 176 / 144 / 88 |
+| $181.09 | **$16.09** | $82.43 | $17.69 | $24.49 | 26 | 176 / 146 / 88 |
 
 ## Open bets
 
@@ -41,6 +41,8 @@ _Updated Fri, 01 Jan 2027 05:43:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:44 | SETTLED | Ravens vs. Bengals: O/U 52.5 | Under | $0.00 | -$8.50 | market resolved: lost (Polymarket US) |
+| 01-01 05:44 | SETTLED | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.00 | -$0.87 | market resolved: lost (Polymarket US) |
 | 01-01 05:39 | SETTLED | Lakers vs. Pelicans: O/U 226.5 | Under | $0.00 | -$5.53 | market resolved: lost (Polymarket US) |
 | 01-01 05:39 | SETTLED | Lakers vs. Pelicans | Pelicans | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 01-01 05:35 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 |  | trader paid 0.85 · trader bet $4 vs usual $6 (0.8x) · Polymarket US tsc-cbb-stpete-quin-2027-01-01-149pt5 · 4.33 contracts avg 0.87 · fee $0.03 |
@@ -79,5 +81,3 @@ _Updated Fri, 01 Jan 2027 05:43:44 GMT · paper money only · Polymarket US pric
 | 01-01 04:34 | SETTLED | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 | -$1.32 | market resolved: lost (Polymarket US) |
 | 01-01 04:26 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $0.00 | -$1.75 | market resolved: lost (Polymarket US) |
 | 01-01 04:22 | SETTLED | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $0.00 | -$21.59 | market resolved: lost (Polymarket US) |
-| 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
-| 01-01 04:02 | SETTLED | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
