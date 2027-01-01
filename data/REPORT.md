@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:01:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:02:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $171.98 | **$6.98** | $87.70 | $8.38 | $24.50 | 21 | 178 / 148 / 88 |
+| $172.12 | **$7.12** | $87.70 | $8.38 | $24.50 | 21 | 178 / 148 / 89 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
@@ -21,7 +21,7 @@ _Updated Fri, 01 Jan 2027 06:01:12 GMT · paper money only · Polymarket US pric
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.52 | Flaznorp |
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.25 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
@@ -36,6 +36,7 @@ _Updated Fri, 01 Jan 2027 06:01:12 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 06:01 | BUY | Levante UD vs. Valencia CF: O/U 2.5 | Under | $0.00 |  | Polymarket US /markets/tsc-lal-lev-val-2027-01-02-2pt5/book -> rate limited |
 | 01-01 06:00 | BUY | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 |  | trader paid 0.6 · trader bet $1 vs usual $17 (0.1x) · Polymarket US atc-lal-rso-osa-2027-01-02-rso · 0.54 contracts avg 0.61 · fee $0.01 |
 | 01-01 05:58 | SETTLED | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.84 | $0.03 | market resolved: won (Polymarket US) |
 | 01-01 05:58 | SETTLED | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
@@ -75,4 +76,3 @@ _Updated Fri, 01 Jan 2027 06:01:12 GMT · paper money only · Polymarket US pric
 | 01-01 04:53 | BUY | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 |  | trader paid 0.87 · trader bet $43 vs usual $38 (1.1x) · Polymarket US tsc-cbb-drake-murst-2027-01-01-135pt5 · 6.28 contracts avg 0.89 · fee $0.01 |
 | 01-01 04:51 | SETTLED | New York Rangers vs. Dallas Stars | Dallas Stars | $0.00 | -$1.12 | market resolved: lost (Polymarket US) |
 | 01-01 04:48 | SETTLED | Nets vs. Kings: O/U 222.5 | Over | $8.54 | $4.14 | market resolved: won (Polymarket US) |
-| 01-01 04:48 | SETTLED | Spread: Knicks (-2.5) | Knicks | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
