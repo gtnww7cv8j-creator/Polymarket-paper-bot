@@ -19978,24 +19978,6 @@
     "reason": "trader paid 0.4 · trader bet $2 vs usual $13 (0.2x) · Polymarket US tsc-lal-rso-osa-2027-01-02-2pt5 · 1.9 contracts avg 0.41 · fee $0.03"
   },
   {
-    "id": "0x480463f7e5594f2fab71eb174a6d919b413c464030520a932815e281fa650f1a:701271346397818053394905341480411758161564579406655219790446126664184233985:BUY",
-    "time": 1798802080755,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "M25 Marrakech: Sandro Kopp vs Ivan Gakhov",
-    "slug": "itf-kopp1-gakhov1-2027-01-01",
-    "outcome": "Ivan Gakhov",
-    "asset": "701271346397818053394905341480411758161564579406655219790446126664184233985",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x480463f7e5594f2fab71eb174a6d919b413c464030520a932815e281fa650f1a",
-    "reason": "settles 2027-01-08, more than 2 days out"
-  },
-  {
     "id": "0x633860e16a1ef263317f31cbadd69e0fa1f9e331b73598aab756fa807333d4c3:627748141372957094969409615889849223640693774769577563122342871557149294592:BUY",
     "time": 1798802080763,
     "status": "SKIPPED",
@@ -25395,5 +25377,23 @@
     "pnl": null,
     "sourceTx": "0x786b68c23fb6061df509699b23f2be4dc302d8a0a60c591431a2256173c3d9ae",
     "reason": "settles 2028-01-01, more than 2 days out"
+  },
+  {
+    "id": "0x8c663bf9cf07f05ded09405d666d528f8c2fbb47736f6f1c9e542aa3b4a1e605:589584736092761742904045839208393544793777736510191649158525360373837594625:BUY",
+    "time": 1798803137129,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xa1637e689a20a163ff07daab425c610c5ea44dd3",
+    "traderName": "cornboy",
+    "title": "Will Bitcoin dip to $48,000 December 28-January 3?",
+    "slug": "will-bitcoin-dip-to-48k-december-28-january-3-2027-from-december-30",
+    "outcome": "No",
+    "asset": "589584736092761742904045839208393544793777736510191649158525360373837594625",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x8c663bf9cf07f05ded09405d666d528f8c2fbb47736f6f1c9e542aa3b4a1e605",
+    "reason": "settles 2027-01-04, more than 2 days out"
   }
 ]
