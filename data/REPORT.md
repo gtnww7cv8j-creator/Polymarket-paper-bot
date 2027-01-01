@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:25:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:26:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.17 | **$71.17** | $1.89 | $71.45 | $24.30 | 64 | 153 / 119 / 84 |
+| $234.27 | **$69.27** | $1.89 | $69.79 | $24.30 | 63 | 153 / 120 / 84 |
 
 ## Open bets
 
@@ -39,7 +39,6 @@ _Updated Fri, 01 Jan 2027 03:25:56 GMT · paper money only · Polymarket US pric
 | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
-| Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.90 | Flaznorp |
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
@@ -79,6 +78,7 @@ _Updated Fri, 01 Jan 2027 03:25:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:26 | SETTLED | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $0.00 | -$1.66 | market resolved: lost (Polymarket US) |
 | 01-01 03:11 | BUY | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 |  | trader paid 0.92 · trader bet $28 vs usual $79 (0.3x) · Polymarket US asc-nhl-nyr-dal-2026-12-31-pos-1pt5 · 1.86 contracts avg 0.9346 over 2 price levels · fee $0.00 |
 | 01-01 03:10 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 |  | trader paid 0.049 · trader bet $2 vs usual $73 (0.0x) · Polymarket US aec-cbb-tenst-usi-2026-12-31 · 2.2 contracts avg 0.05 · fee $0.00 |
 | 01-01 03:08 | BUY | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 |  | trader paid 0.95 · trader bet $5 vs usual $29 (0.2x) · Polymarket US asc-cbb-dxst-idaho-2026-12-31-pos-6pt5 · 0.84 contracts avg 0.96 · fee $0.00 |
@@ -118,4 +118,3 @@ _Updated Fri, 01 Jan 2027 03:25:56 GMT · paper money only · Polymarket US pric
 | 01-01 00:13 | BUY | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 |  | trader paid 0.31 · trader bet $2 vs usual $8 (0.3x) · Polymarket US aec-cbb-wkent-kenest-2026-12-31 · 5 contracts avg 0.28 · fee $0.02 |
 | 01-01 00:13 | SETTLED | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $31.52 | $9.32 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $1.21 | $0.27 | market resolved: won (Polymarket US) |
-| 01-01 00:09 | SETTLED | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.00 | -$0.06 | market resolved: lost (Polymarket US) |
