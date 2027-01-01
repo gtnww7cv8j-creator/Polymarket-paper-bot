@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 17:00:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 17:01:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.23 | **$4.23** | $3.29 | $9.01 | $26.60 | 37 | 181 / 151 / 90 |
+| $169.45 | **$4.45** | $3.29 | $9.01 | $26.60 | 37 | 181 / 151 / 90 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.90 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.46 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.79 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.35 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
@@ -28,7 +28,7 @@ _Updated Fri, 01 Jan 2027 17:00:41 GMT · paper money only · Polymarket US pric
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.00 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.52 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $1.03 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.88 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.89 | Flaznorp |
