@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:37:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:38:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $219.31 | **$54.31** | $11.65 | $56.28 | $23.83 | 57 | 147 / 117 / 83 |
+| $219.30 | **$54.30** | $10.11 | $56.28 | $23.84 | 58 | 147 / 117 / 83 |
 
 ## Open bets
 
@@ -36,6 +36,7 @@ _Updated Fri, 01 Jan 2027 00:37:21 GMT · paper money only · Polymarket US pric
 | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
+| Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
@@ -72,6 +73,7 @@ _Updated Fri, 01 Jan 2027 00:37:21 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:37 | BUY | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 |  | trader paid 0.7899999868 · trader bet $9 vs usual $29 (0.3x) · Polymarket US asc-cbb-charlt-flatl-2026-12-31-neg-2pt5 · 2.01 contracts avg 0.76 · fee $0.01 |
 | 01-01 00:33 | BUY | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 |  | trader paid 0.97 · trader bet $112 vs usual $40 (2.8x) · Polymarket US tsc-cbb-ncol-mont-2026-12-31-135pt5 · 14.47 contracts avg 0.97 · fee $0.01 |
 | 01-01 00:33 | BUY | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 |  | trader paid 0.0391561181 · trader bet $1 vs usual $40 (0.0x) · Polymarket US tsc-cbb-ucirv-lbst-2026-12-31-128pt5 · 3.75 contracts avg 0.04 · fee $0.00 |
 | 01-01 00:33 | BUY | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 |  | trader paid 0.5899999889 · trader bet $21 vs usual $29 (0.7x) · Polymarket US aec-cbb-charlt-flatl-2026-12-31 · 6.05 contracts avg 0.59 · fee $0.03 |
@@ -111,4 +113,3 @@ _Updated Fri, 01 Jan 2027 00:37:21 GMT · paper money only · Polymarket US pric
 | 12-31 23:32 | SETTLED | Clippers vs. Cavaliers: O/U 230.5 | Under | $0.00 | -$0.03 | market resolved: lost (Polymarket US) |
 | 12-31 23:32 | SETTLED | Florida vs. Nebraska | Nebraska | $1.54 | $1.37 | market resolved: won (Polymarket US) |
 | 12-31 23:24 | SETTLED | Portland State Vikings vs. Montana State Bobcats: O/U 148.5 | Under | $0.00 | -$9.91 | market resolved: lost (Polymarket US) |
-| 12-31 23:24 | SETTLED | Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5 | Under | $0.57 | $0.29 | market resolved: won (Polymarket US) |
