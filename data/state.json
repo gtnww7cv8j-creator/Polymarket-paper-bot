@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 3.6223,
-  "realizedPnl": 43.2691,
+  "realizedPnl": 41.5199,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5259,7 +5259,7 @@
       "cost": 1.315,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798696001247,
-      "lastPrice": 0.73,
+      "lastPrice": 0.7243,
       "game": "spl-nsr-hil-2027-01-01",
       "crypto": false,
       "question": "spl-nsr-hil-2027-01-01:moneyline",
@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.6,
+      "lastPrice": 0.5953,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5313,7 +5313,7 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.6713,
+      "lastPrice": 0.68,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
@@ -5338,24 +5338,6 @@
       "usSlug": "asc-nba-ny-pho-2026-12-31-neg-2pt5",
       "usLong": true,
       "fees": 0
-    },
-    "521601305854387388879771386466356534565021253747485403015500435491070672897": {
-      "asset": "521601305854387388879771386466356534565021253747485403015500435491070672897",
-      "conditionId": "0x01273743b804617d5fe8943a05f5dbc5c3000000000000000000000000000000",
-      "title": "South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5",
-      "slug": "cbb-sala-marsh-2026-12-31-total-142pt5",
-      "outcome": "Under",
-      "shares": 3.93,
-      "cost": 1.7492,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798756902749,
-      "lastPrice": 0.44,
-      "game": "cbb-sala-marsh-2026-12-31",
-      "crypto": false,
-      "question": "cbb-sala-marsh-2026-12-31:totals",
-      "usSlug": "tsc-cbb-sala-marsh-2026-12-31-142pt5",
-      "usLong": false,
-      "fees": 0.02
     },
     "455372002807165550806557927919188410782657609324346142969469198086308888577": {
       "asset": "455372002807165550806557927919188410782657609324346142969469198086308888577",
@@ -6168,7 +6150,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798777531646,
+  "updatedAt": 1798777653743,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
