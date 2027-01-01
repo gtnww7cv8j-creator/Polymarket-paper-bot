@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:55:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 01:26:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $222.37 | **$57.37** | $19.49 | $59.54 | $23.91 | 56 | 150 / 118 / 83 |
+| $222.27 | **$57.27** | $14.35 | $59.54 | $24.01 | 58 | 150 / 118 / 83 |
 
 ## Open bets
 
@@ -20,6 +20,7 @@ _Updated Fri, 01 Jan 2027 00:55:55 GMT · paper money only · Polymarket US pric
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
@@ -58,6 +59,7 @@ _Updated Fri, 01 Jan 2027 00:55:55 GMT · paper money only · Polymarket US pric
 | Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
 | Spread: Southeast Missouri State Redhawks (-4.5) | Eastern Illinois Panthers | $0.10 | $0.10 | Flaznorp |
 | Portland State Vikings vs. Montana State Bobcats | Portland State Vikings | $0.08 | $0.08 | Flaznorp |
@@ -71,6 +73,8 @@ _Updated Fri, 01 Jan 2027 00:55:55 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 01:26 | BUY | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 |  | trader paid 0.4700001537 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cfb-iowa-nd-2027-01-01-pos-10pt5 · 0.29 contracts avg 0.48 · fee $0.00 |
+| 01-01 01:25 | BUY | Lakers vs. Pelicans | Pelicans | $5.00 |  | trader paid 0.07 · trader bet $9 vs usual $9 (1.0x) · Polymarket US aec-nba-lal-no-2026-12-31-v2 · 72.05 contracts avg 0.068 · fee $0.10 |
 | 01-01 00:53 | SETTLED | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 01-01 00:53 | SETTLED | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.58 | $0.14 | market resolved: won (Polymarket US) |
 | 01-01 00:48 | SETTLED | Clippers vs. Cavaliers | Cavaliers | $13.14 | $3.06 | market resolved: won (Polymarket US) |
@@ -109,5 +113,3 @@ _Updated Fri, 01 Jan 2027 00:55:55 GMT · paper money only · Polymarket US pric
 | 12-31 23:39 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 177.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-177pt5/book -> rate limited |
 | 12-31 23:39 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-171pt5/book -> rate limited |
 | 12-31 23:39 | BUY | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 |  | trader paid 0.9679553166 · trader bet $44 vs usual $26 (1.7x) · Polymarket US asc-cbb-sutah-ewash-2026-12-31-pos-28pt5 · 8.69 contracts avg 0.97 · fee $0.01 |
-| 12-31 23:39 | BUY | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 |  | trader paid 0.67 · trader bet $17 vs usual $26 (0.7x) · Polymarket US tsc-cbb-marq-creigh-2026-12-31-169pt5 · 4.95 contracts avg 0.66 · fee $0.02 |
-| 12-31 23:38 | SETTLED | Louisiana-Monroe Warhawks vs. Old Dominion Monarchs | Old Dominion Monarchs | $25.77 | $2.78 | market resolved: won (Polymarket US) |
