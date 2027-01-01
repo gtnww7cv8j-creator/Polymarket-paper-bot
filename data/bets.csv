@@ -410,7 +410,7 @@
 "2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.13,-0.01,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
-"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.76,-0.09,"Open"
+"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.73,-0.13,"Open"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.00,-0.87,"Lost"
 "2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,0.00,-8.50,"Lost"
 "2027-01-01 03:04","UC Santa Barbara Gauchos vs. California Baptist Lancers","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",3.22,4.77,4.77,1.55,"Won"
@@ -437,9 +437,10 @@
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,14.33,-0.42,"Open"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.63,-0.21,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,6.14,-0.29,"Open"
 
-"TOTAL (all bets)",,,,,2892.84,,2895.96,3.12,
-"Fees paid (already in P&L)",,,,,,,24.66,,
-"Cash on hand",,,,,,,57.98,,
-"Account value",,,,,165.00,,168.12,3.12,"P&L vs $165 start"
-"Updated 2027-01-01 06:38 UTC · paper money only"
+"TOTAL (all bets)",,,,,2899.27,,2902.06,2.79,
+"Fees paid (already in P&L)",,,,,,,24.95,,
+"Cash on hand",,,,,,,51.55,,
+"Account value",,,,,165.00,,167.79,2.79,"P&L vs $165 start"
+"Updated 2027-01-01 06:39 UTC · paper money only"

@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:38:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:39:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $168.12 | **$3.12** | $57.98 | $6.40 | $24.66 | 19 | 179 / 151 / 89 |
+| $167.79 | **$2.79** | $51.55 | $6.40 | $24.95 | 20 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -14,8 +14,9 @@ _Updated Fri, 01 Jan 2027 06:38:12 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.33 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $6.14 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.28 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.72 | Flaznorp |
@@ -34,6 +35,7 @@ _Updated Fri, 01 Jan 2027 06:38:12 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 06:39 | BUY | Will AS Roma win on 2027-01-02? | No | $6.43 |  | trader paid 0.3300000009 · trader bet $39 vs usual $30 (1.3x) · Polymarket US atc-sea-rom-fro-2027-01-02-rom · 18.6 contracts avg 0.33 · fee $0.29 |
 | 01-01 06:31 | BUY | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 |  | trader paid 0.965 · trader bet $360 vs usual $30 (12.2x) · Polymarket US asc-epl-bha-mnu-2027-01-02-pos-2pt5 · 17.32 contracts avg 0.97 · fee $0.04 |
 | 01-01 06:27 | BUY | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 |  | trader paid 0.8699999992 · trader bet $75 vs usual $25 (3.0x) · Polymarket US aec-cbb-cans-marist-2027-01-01 · 16.62 contracts avg 0.88 · fee $0.12 |
 | 01-01 06:10 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.00 | -$0.56 | market resolved: lost (Polymarket US) |
@@ -73,4 +75,3 @@ _Updated Fri, 01 Jan 2027 06:38:12 GMT · paper money only · Polymarket US pric
 | 01-01 05:06 | SETTLED | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $4.95 | $1.66 | market resolved: won (Polymarket US) |
 | 01-01 05:03 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $4.38 | $0.65 | market resolved: won (Polymarket US) |
 | 01-01 05:03 | SETTLED | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $0.00 | -$20.78 | market resolved: lost (Polymarket US) |
-| 01-01 05:02 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $0.00 | -$2.55 | market resolved: lost (Polymarket US) |
