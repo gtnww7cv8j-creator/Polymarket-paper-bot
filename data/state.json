@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 21.4769,
-  "realizedPnl": 15.0522,
+  "cash": 22.5869,
+  "realizedPnl": 15.6649,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5262,7 +5262,7 @@
       "cost": 23.3528,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798774726170,
-      "lastPrice": 0.8629,
+      "lastPrice": 0.88,
       "game": "nba-bos-uta-2027-01-01",
       "crypto": false,
       "question": "nba-bos-uta-2027-01-01:spreads",
@@ -5316,7 +5316,7 @@
       "cost": 0.3394,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798783259178,
-      "lastPrice": 0.5715,
+      "lastPrice": 0.59,
       "game": "lal-rso-osa-2027-01-02",
       "crypto": false,
       "question": "lal-rso-osa-2027-01-02:moneyline",
@@ -5352,7 +5352,7 @@
       "cost": 6.428,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785554187,
-      "lastPrice": 0.3049,
+      "lastPrice": 0.32,
       "game": "sea-rom-fro-2027-01-02",
       "crypto": false,
       "question": "sea-rom-fro-2027-01-02:moneyline",
@@ -5370,7 +5370,7 @@
       "cost": 10.98,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785685713,
-      "lastPrice": 0.46,
+      "lastPrice": 0.4426,
       "game": "sea-mon-mil-2027-01-02",
       "crypto": false,
       "question": "sea-mon-mil-2027-01-02:moneyline",
@@ -5496,7 +5496,7 @@
       "cost": 0.7782,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798803772581,
-      "lastPrice": 0.4228,
+      "lastPrice": 0.44,
       "game": "epl-bou-ast-2027-01-02",
       "crypto": false,
       "question": "epl-bou-ast-2027-01-02:moneyline",
@@ -5514,7 +5514,7 @@
       "cost": 0.578,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798806744854,
-      "lastPrice": 0.43,
+      "lastPrice": 0.2259,
       "game": "nba-sas-was-2027-01-01",
       "crypto": false,
       "question": "nba-sas-was-2027-01-01:spreads",
@@ -5575,24 +5575,6 @@
       "usSlug": "tsc-sea-rom-fro-2027-01-02-3pt5",
       "usLong": false,
       "fees": 0.01
-    },
-    "621286591664259207372427153071118729067703013032094765134978211042901884929": {
-      "asset": "621286591664259207372427153071118729067703013032094765134978211042901884929",
-      "conditionId": "0x015fa2c078ae202b7b89e5231eea5fb55a000000000000000000000000000000",
-      "title": "New Jersey Devils vs. Anaheim Ducks",
-      "slug": "nhl-nj-ana-2027-01-01",
-      "outcome": "Anaheim Ducks",
-      "shares": 1.11,
-      "cost": 0.4973,
-      "copiedFrom": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
-      "openedAt": 1798819136185,
-      "lastPrice": 0.99,
-      "game": "nhl-nj-ana-2027-01-01",
-      "crypto": false,
-      "question": "nhl-nj-ana-2027-01-01:moneyline",
-      "usSlug": "aec-nhl-nj-ana-2027-01-01",
-      "usLong": false,
-      "fees": 0.02
     },
     "884489509731254182235986313153459869199566639528582947479793507951037120512": {
       "asset": "884489509731254182235986313153459869199566639528582947479793507951037120512",
@@ -5865,7 +5847,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798847674410,
+  "updatedAt": 1798847785998,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

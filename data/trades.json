@@ -26231,5 +26231,22 @@
     "pnl": null,
     "sourceTx": "0x6321d7f4b99d47894cd422861305e0a5b610f6f83c27075b916534064efb1da3",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "redeem:621286591664259207372427153071118729067703013032094765134978211042901884929",
+    "time": 1798847773343,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "New Jersey Devils vs. Anaheim Ducks",
+    "slug": "nhl-nj-ana-2027-01-01",
+    "outcome": "Anaheim Ducks",
+    "asset": "621286591664259207372427153071118729067703013032094765134978211042901884929",
+    "price": 1,
+    "shares": 1.11,
+    "usd": 1.11,
+    "pnl": 0.6127,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
