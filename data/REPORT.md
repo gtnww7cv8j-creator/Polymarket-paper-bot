@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 17:03:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 17:04:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.72 | **$4.72** | $3.29 | $9.01 | $26.60 | 37 | 181 / 151 / 90 |
+| $169.63 | **$4.63** | $1.49 | $9.01 | $26.62 | 38 | 181 / 151 / 90 |
 
 ## Open bets
 
@@ -27,8 +27,9 @@ _Updated Fri, 01 Jan 2027 17:03:46 GMT · paper money only · Polymarket US pric
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.11 | Flaznorp |
+| Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.52 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.46 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $1.03 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.88 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.89 | Flaznorp |
@@ -52,6 +53,7 @@ _Updated Fri, 01 Jan 2027 17:03:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 17:04 | BUY | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 |  | trader paid 0.81 · trader bet $7 vs usual $20 (0.4x) · Polymarket US tsc-epl-sun-hul-2027-01-02-3pt5 · 2.17 contracts avg 0.82 · fee $0.02 |
 | 01-01 16:40 | BUY | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 |  | trader paid 0.6700001056 · trader bet $2 vs usual $79 (0.0x) · Polymarket US aec-nhl-min-pit-2027-01-01 · 0.19 contracts avg 0.68 · fee $0.00 |
 | 01-01 16:26 | BUY | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 |  | trader paid 0.45 · trader bet $2 vs usual $6 (0.4x) · Polymarket US tsc-cbb-gardwb-winth-2027-01-01-157pt5 · 3.76 contracts avg 0.46 · fee $0.06 |
 | 01-01 16:17 | BUY | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 |  | trader paid 0.4600000432 · trader bet $1 vs usual $22 (0.0x) · Polymarket US tsc-nba-dal-hou-2027-01-01-fh-113pt5 · 0.38 contracts avg 0.47 · fee $0.01 |
@@ -91,4 +93,3 @@ _Updated Fri, 01 Jan 2027 17:03:46 GMT · paper money only · Polymarket US pric
 | 01-01 05:44 | SETTLED | Ravens vs. Bengals: O/U 52.5 | Under | $0.00 | -$8.50 | market resolved: lost (Polymarket US) |
 | 01-01 05:44 | SETTLED | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.00 | -$0.87 | market resolved: lost (Polymarket US) |
 | 01-01 05:39 | SETTLED | Lakers vs. Pelicans: O/U 226.5 | Under | $0.00 | -$5.53 | market resolved: lost (Polymarket US) |
-| 01-01 05:39 | SETTLED | Lakers vs. Pelicans | Pelicans | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
