@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 23:25:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 23:26:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.47 | **$9.47** | $20.78 | $14.75 | $27.67 | 37 | 190 / 153 / 93 |
+| $174.46 | **$9.46** | $20.78 | $14.75 | $27.67 | 37 | 190 / 153 / 93 |
 
 ## Open bets
 
@@ -38,7 +38,7 @@ _Updated Fri, 01 Jan 2027 23:25:34 GMT · paper money only · Polymarket US pric
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.69 | taylorsversion |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.21 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
