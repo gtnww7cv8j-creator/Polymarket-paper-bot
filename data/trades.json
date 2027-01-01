@@ -23119,5 +23119,22 @@
     "pnl": null,
     "sourceTx": "0xebda768f4dc90686eb30bd08f7d3d27e7f0ec65c1bce387fb59b2c3e0bd54ccf",
     "reason": "settles 2027-01-07, more than 2 days out"
+  },
+  {
+    "id": "redeem:683471493968488707756312191608499269202206835666183678488354177919223857153",
+    "time": 1798761799589,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers",
+    "slug": "cbb-loutch-coast-2026-12-31",
+    "outcome": "Coastal Carolina Chanticleers",
+    "asset": "683471493968488707756312191608499269202206835666183678488354177919223857153",
+    "price": 0,
+    "shares": 0.75,
+    "usd": 0,
+    "pnl": -0.2775,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
