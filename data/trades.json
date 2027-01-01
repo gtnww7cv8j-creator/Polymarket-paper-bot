@@ -20816,24 +20816,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x242238481eee88e0796e017c131c850c7273e60119859f92d6378678a9e09352:486088268240335837937181768467521089390514657294032730688363923129560465408:BUY",
-    "time": 1798846277779,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "New Jersey Devils vs. Anaheim Ducks: O/U 4.5",
-    "slug": "nhl-nj-ana-2027-01-01-total-4pt5",
-    "outcome": "Over",
-    "asset": "486088268240335837937181768467521089390514657294032730688363923129560465408",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x242238481eee88e0796e017c131c850c7273e60119859f92d6378678a9e09352",
-    "reason": "not following this trader (your call); only their sells on bets we hold are copied"
-  },
-  {
     "id": "0x19d54dbe581e0d82c7f949b1d8acd2eec9720b42383909736f0b71ca4007fe8e:621286591664259207372427153071118729067703013032094765134978211042901884928:BUY",
     "time": 1798846277791,
     "status": "SKIPPED",
@@ -26231,5 +26213,23 @@
     "pnl": null,
     "sourceTx": "0xfb594b70df24d237e55d551ce3d6c93bba265b2b41a4b398b421ca38f8330a38",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "0xe979028dd1d821b98ca5d4bb1483c49375d9c1fe978d8f6b1821170a0f34e3a1:514785430518597218545005292840168786699296216841575739247300612797193256961:SELL",
+    "time": 1798847053898,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x217d1e586fc68b4543753caf4cb84008a47f1851",
+    "traderName": "0xa07576c5a1f8EDf693d883EE4c5265d4F403857E-1779887213581",
+    "title": "Bitcoin Up or Down - January 1, 6:40PM-6:45PM ET",
+    "slug": "btc-updown-5m-1798846800",
+    "outcome": "Down",
+    "asset": "514785430518597218545005292840168786699296216841575739247300612797193256961",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xe979028dd1d821b98ca5d4bb1483c49375d9c1fe978d8f6b1821170a0f34e3a1",
+    "reason": "no matching position to sell"
   }
 ]
