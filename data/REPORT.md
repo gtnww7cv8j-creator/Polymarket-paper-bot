@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:32:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:33:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -53,6 +53,8 @@ _Updated Fri, 01 Jan 2027 22:32:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
+| 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:29 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:20 | BUY | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 |  | trader paid 0.49 · trader bet $2492 vs usual $219 (11.4x) · Polymarket US tsc-nba-sa-was-2027-01-01-221pt5 · 34.97 contracts avg 0.48 · fee $0.61 |
 | 01-01 22:14 | BUY | Celtics vs. Jazz | Jazz | $5.00 |  | trader paid 0.26 · trader bet $688 vs usual $688 (1.0x) · Polymarket US aec-nba-bos-uta-2027-01-01-v2 · 18.23 contracts avg 0.261 · fee $0.24 |
@@ -91,5 +93,3 @@ _Updated Fri, 01 Jan 2027 22:32:44 GMT · paper money only · Polymarket US pric
 | 01-01 12:11 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
 | 01-01 12:10 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
 | 01-01 11:42 | BUY | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 |  | trader paid 0.4199999634 · trader bet $4 vs usual $24 (0.2x) · Polymarket US atc-epl-bor-ast-2027-01-02-bor · 1.74 contracts avg 0.43 · fee $0.03 |
-| 01-01 11:38 | BUY | Will Sunderland AFC win on 2027-01-02? | No | $0.94 |  | trader paid 0.5199999976 · trader bet $9 vs usual $47 (0.2x) · Polymarket US atc-epl-sun-hul-2027-01-02-sun · 1.71 contracts avg 0.53 · fee $0.03 |
-| 01-01 11:15 | BUY | Spread: Pistons (-7.5) | Pistons | $6.29 |  | trader paid 0.47 · trader bet $27 vs usual $21 (1.3x) · Polymarket US asc-nba-orl-det-2027-01-01-pos-7pt5 · 12.64 contracts avg 0.48 · fee $0.22 |
