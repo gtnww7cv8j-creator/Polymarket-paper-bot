@@ -269,14 +269,14 @@
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
 "2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,1.19,0.75,"Won"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.91,0.50,"Won"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.57,0.29,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.59,-0.08,"Open"
+"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.62,-0.05,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
 "2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,0.00,-9.91,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -405,9 +405,10 @@
 "2027-01-01 00:33","Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5","Over","Sports (other)","Flaznorp",14.05,14.47,14.04,-0.01,"Open"
 "2027-01-01 00:37","Spread: Charlotte 49ers (-2.5)","Florida Atlantic Owls","Sports (other)","Flaznorp",1.54,2.01,1.53,-0.01,"Open"
 "2027-01-01 00:41","Spread: Winnipeg Jets (-1.5)","Winnipeg Jets","NHL","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",3.61,10.47,3.56,-0.05,"Open"
+"2027-01-01 00:43","Connecticut Huskies vs. Butler Bulldogs","Butler Bulldogs","Sports (other)","Flaznorp",1.19,7.31,1.17,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,2779.54,,2833.92,54.38,
-"Fees paid (already in P&L)",,,,,,,23.89,,
-"Cash on hand",,,,,,,6.50,,
-"Account value",,,,,165.00,,219.38,54.38,"P&L vs $165 start"
-"Updated 2027-01-01 00:42 UTC · paper money only"
+"TOTAL (all bets)",,,,,2780.73,,2835.10,54.37,
+"Fees paid (already in P&L)",,,,,,,23.91,,
+"Cash on hand",,,,,,,5.32,,
+"Account value",,,,,165.00,,219.37,54.37,"P&L vs $165 start"
+"Updated 2027-01-01 00:43 UTC · paper money only"
