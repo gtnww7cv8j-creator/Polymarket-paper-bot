@@ -26034,5 +26034,22 @@
     "pnl": null,
     "sourceTx": "0xfb85ea50d2fdf4a298e2579fdc614b15ef4094dc41ec061e1bd16c7bf8e92212",
     "reason": "settles 2027-01-05, more than 2 days out"
+  },
+  {
+    "id": "redeem:616699579843345500118724900218984868817353269237995159848288673502764990465",
+    "time": 1798840996528,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Leeds United FC vs. Everton FC: O/U 5.5",
+    "slug": "epl-lee-eve-2027-01-01-total-5pt5",
+    "outcome": "Under",
+    "asset": "616699579843345500118724900218984868817353269237995159848288673502764990465",
+    "price": 1,
+    "shares": 4.86,
+    "usd": 4.86,
+    "pnl": 0.1844,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

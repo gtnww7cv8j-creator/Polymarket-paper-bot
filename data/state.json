@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 28.3799,
-  "realizedPnl": 13.3996,
+  "cash": 33.2399,
+  "realizedPnl": 13.584,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5242,7 +5242,7 @@
       "cost": 7.8592,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798767087723,
-      "lastPrice": 0.94,
+      "lastPrice": 0.9265,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:totals",
@@ -5260,7 +5260,7 @@
       "cost": 23.3528,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798774726170,
-      "lastPrice": 0.8725,
+      "lastPrice": 0.88,
       "game": "nba-bos-uta-2027-01-01",
       "crypto": false,
       "question": "nba-bos-uta-2027-01-01:spreads",
@@ -5314,31 +5314,13 @@
       "cost": 0.7921,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798779189967,
-      "lastPrice": 0.8288,
+      "lastPrice": 0.84,
       "game": "cbb-fair-rider-2027-01-01",
       "crypto": false,
       "question": "cbb-fair-rider-2027-01-01:totals",
       "usSlug": "tsc-cbb-fair-rider-2027-01-01-121pt5",
       "usLong": true,
       "fees": 0
-    },
-    "616699579843345500118724900218984868817353269237995159848288673502764990465": {
-      "asset": "616699579843345500118724900218984868817353269237995159848288673502764990465",
-      "conditionId": "0x015d0a22bf2f209ab377535228ad9dfba8000000000000000000000000000000",
-      "title": "Leeds United FC vs. Everton FC: O/U 5.5",
-      "slug": "epl-lee-eve-2027-01-01-total-5pt5",
-      "outcome": "Under",
-      "shares": 4.86,
-      "cost": 4.6756,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798781454925,
-      "lastPrice": 0.8738,
-      "game": "epl-lee-eve-2027-01-01-more-markets",
-      "crypto": false,
-      "question": "epl-lee-eve-2027-01-01-more-markets:totals",
-      "usSlug": "tsc-epl-lee-eve-2027-01-01-5pt5",
-      "usLong": false,
-      "fees": 0.01
     },
     "1322791042586806699154413806839159829712281028131183072829455407762724880384": {
       "asset": "1322791042586806699154413806839159829712281028131183072829455407762724880384",
@@ -5350,7 +5332,7 @@
       "cost": 0.3394,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798783259178,
-      "lastPrice": 0.59,
+      "lastPrice": 0.5715,
       "game": "lal-rso-osa-2027-01-02",
       "crypto": false,
       "question": "lal-rso-osa-2027-01-02:moneyline",
@@ -5881,7 +5863,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798840968222,
+  "updatedAt": 1798841009604,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
