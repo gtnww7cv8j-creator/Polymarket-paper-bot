@@ -1,22 +1,22 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 09:08:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 09:09:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $165.58 | **$0.58** | $14.12 | $6.40 | $26.09 | 24 | 179 / 151 / 89 |
+| $165.62 | **$0.62** | $14.12 | $6.40 | $26.09 | 24 | 179 / 151 / 89 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.06 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.34 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $9.95 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.47 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
@@ -24,7 +24,7 @@ _Updated Fri, 01 Jan 2027 09:08:50 GMT · paper money only · Polymarket US pric
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.70 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.67 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.77 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
