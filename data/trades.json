@@ -19940,24 +19940,6 @@
     "reason": "trader paid 0.5400002024 · trader bet $1 vs usual $15 (0.1x) · Polymarket US tsc-nhl-phi-sj-2027-01-01-6pt5 · 0.7 contracts avg 0.55 · fee $0.01"
   },
   {
-    "id": "0xc138285fae008a4060b55d8869204930add49ccf55cf89366d642e56590ab72c:692048950309131028893059976645365473873647722985162961478232189426827526145:BUY",
-    "time": 1798798021321,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "M15 Monastir: Gabriele Bosio vs Giovanni Ciocca",
-    "slug": "itf-bosio1-ciocca1-2027-01-01",
-    "outcome": "Giovanni Ciocca",
-    "asset": "692048950309131028893059976645365473873647722985162961478232189426827526145",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xc138285fae008a4060b55d8869204930add49ccf55cf89366d642e56590ab72c",
-    "reason": "settles 2027-01-08, more than 2 days out"
-  },
-  {
     "id": "0xc580a09c55971851992e67069a309f8bd9eca7e4af307d0b35dea19b32bfc0c1:732107343218513033680357996990997029174057133200351577774072703174364364800:BUY",
     "time": 1798798021327,
     "status": "SKIPPED",
@@ -25338,5 +25320,23 @@
     "pnl": null,
     "sourceTx": "0xdf148612deaaaf6f34f42cc28c43e5455d90d26bac9bd6cebdc6b9e4e0efb191",
     "reason": "settles 2027-02-01, more than 2 days out"
+  },
+  {
+    "id": "0x2fc20a2e22c4a6ef49fe56952802aa73ece6fedff01122c295a4bcfdf78f0ecf:521671350939133091368590409037633285050583022181312619472741830729893150721:BUY",
+    "time": 1798799360461,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
+    "traderName": "xtxpleasecallme",
+    "title": "Supreme Court justice confirmed by January 20, 2029?",
+    "slug": "supreme-court-justice-confirmed-by-january-20-2029-copy",
+    "outcome": "No",
+    "asset": "521671350939133091368590409037633285050583022181312619472741830729893150721",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x2fc20a2e22c4a6ef49fe56952802aa73ece6fedff01122c295a4bcfdf78f0ecf",
+    "reason": "settles 2029-01-21, more than 2 days out"
   }
 ]
