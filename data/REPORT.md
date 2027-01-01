@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:07:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:08:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.47 | **$5.47** | $1.31 | $9.44 | $26.67 | 39 | 182 / 151 / 91 |
+| $170.47 | **$5.47** | $1.31 | $9.44 | $26.67 | 39 | 182 / 151 / 92 |
 
 ## Open bets
 
@@ -54,6 +54,7 @@ _Updated Fri, 01 Jan 2027 19:07:28 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 19:07 | BUY | Spread: Marist Red Foxes (-13.5) | Canisius Golden Griffins | $0.00 |  | Polymarket US /markets/asc-cbb-cans-marist-2027-01-01-pos-13pt5/book -> rate limited |
 | 01-01 19:07 | BUY | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 |  | trader paid 0.9 · trader bet $5 vs usual $49 (0.1x) · Polymarket US tsc-epl-lee-eve-2027-01-01-fh-2pt5 · 0.5 contracts avg 0.91 · fee $0.00 |
 | 01-01 19:06 | BUY | Merrimack College Warriors vs. Manhattan Jaspers | Merrimack College Warriors | $0.00 |  | Polymarket US /markets/aec-cbb-merri-manh-2027-01-01/book -> rate limited |
 | 01-01 19:04 | SETTLED | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.74 | $0.42 | market resolved: won (Polymarket US) |
@@ -93,4 +94,3 @@ _Updated Fri, 01 Jan 2027 19:07:28 GMT · paper money only · Polymarket US pric
 | 01-01 06:00 | BUY | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 |  | trader paid 0.6 · trader bet $1 vs usual $17 (0.1x) · Polymarket US atc-lal-rso-osa-2027-01-02-rso · 0.54 contracts avg 0.61 · fee $0.01 |
 | 01-01 05:58 | SETTLED | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.84 | $0.03 | market resolved: won (Polymarket US) |
 | 01-01 05:58 | SETTLED | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
-| 01-01 05:52 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $4.77 | $1.55 | market resolved: won (Polymarket US) |
