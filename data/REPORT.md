@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:59:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:00:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.01 | **$9.01** | $7.36 | $12.20 | $26.81 | 39 | 186 / 152 / 93 |
+| $174.01 | **$9.01** | $7.36 | $12.04 | $26.81 | 38 | 187 / 152 / 93 |
 
 ## Open bets
 
@@ -44,7 +44,6 @@ _Updated Fri, 01 Jan 2027 21:59:47 GMT · paper money only · Polymarket US pric
 | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.21 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
-| Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.00 | Flaznorp |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Magic vs. Pistons: O/U 212.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
@@ -54,6 +53,7 @@ _Updated Fri, 01 Jan 2027 21:59:47 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 22:00 | SETTLED | Spread: Leeds United FC (-2.5) | Everton FC | $21.40 | $2.31 | market resolved: won (Polymarket US) |
 | 01-01 21:59 | SETTLED | Will Leeds United FC win on 2027-01-01? | No | $0.00 | -$0.16 | market resolved: lost (Polymarket US) |
 | 01-01 21:43 | SETTLED | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $4.33 | $0.53 | market resolved: won (Polymarket US) |
 | 01-01 21:14 | BUY | BYU vs. Georgia | Georgia | $15.53 |  | trader paid 0.88 · trader bet $7149 vs usual $371 (19.3x) · Polymarket US aec-cfb-byu-ga-2027-01-01 · 17.31 contracts avg 0.89 · fee $0.12 |
@@ -93,4 +93,3 @@ _Updated Fri, 01 Jan 2027 21:59:47 GMT · paper money only · Polymarket US pric
 | 01-01 09:00 | BUY | Will SS Lazio win on 2027-01-02? | No | $16.62 |  | trader paid 0.5 · trader bet $370 vs usual $33 (11.1x) · Polymarket US atc-sea-fio-laz-2027-01-02-laz · 32.12 contracts avg 0.5 · fee $0.56 |
 | 01-01 08:46 | BUY | Mavericks vs. Rockets | Rockets | $6.53 |  | trader paid 0.86 · trader bet $45 vs usual $34 (1.3x) · Polymarket US aec-nba-dal-hou-2027-01-01-v2 · 7.45 contracts avg 0.868 · fee $0.06 |
 | 01-01 07:46 | BUY | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 |  | trader paid 0.46 · trader bet $8 vs usual $13 (0.7x) · Polymarket US tsc-sea-mon-mil-2027-01-02-2pt5 · 6.78 contracts avg 0.47 · fee $0.12 |
-| 01-01 06:41 | BUY | Will AC Milan win on 2027-01-02? | No | $10.98 |  | trader paid 0.4600000024 · trader bet $85 vs usual $39 (2.2x) · Polymarket US atc-sea-mon-mil-2027-01-02-mil · 23 contracts avg 0.46 · fee $0.40 |
