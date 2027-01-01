@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:22:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:24:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $220.09 | **$55.09** | $31.37 | $57.10 | $23.77 | 54 | 147 / 116 / 81 |
+| $220.11 | **$55.11** | $29.45 | $57.10 | $23.79 | 55 | 147 / 116 / 81 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Fri, 01 Jan 2027 00:22:58 GMT · paper money only · Polymarket US pric
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 | $2.50 | Flaznorp |
 | Spread: Kings (-4.5) | Nets | $2.24 | $2.84 | Flaznorp |
 | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $1.93 | $1.91 | Flaznorp |
+| Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
 | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $1.75 | $1.73 | Flaznorp |
 | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $1.66 | $1.64 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
@@ -45,7 +46,7 @@ _Updated Fri, 01 Jan 2027 00:22:58 GMT · paper money only · Polymarket US pric
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.67 | 0xf5592765 |
-| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.64 | Flaznorp |
+| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.68 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
@@ -69,6 +70,7 @@ _Updated Fri, 01 Jan 2027 00:22:58 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:23 | BUY | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 |  | trader paid 0.4400000495 · trader bet $3 vs usual $8 (0.4x) · Polymarket US aec-nhl-wpg-cgy-2026-12-31 · 4.22 contracts avg 0.45 · fee $0.02 |
 | 01-01 00:19 | BUY | Spread: UC Riverside Highlanders (-1.5) | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/asc-cbb-calpol-ucrvs-2026-12-31-pos-1pt5/book -> rate limited |
 | 01-01 00:19 | BUY | Spread: Montana Grizzlies (-5.5) | Northern Colorado Bears | $0.00 |  | Polymarket US /markets/asc-cbb-ncol-mont-2026-12-31-pos-5pt5/book -> rate limited |
 | 01-01 00:15 | BUY | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 |  | trader paid 0.4200000552 · trader bet $2 vs usual $8 (0.2x) · Polymarket US asc-cbb-ntx-wichst-2026-12-31-pos-7pt5 · 2.11 contracts avg 0.43 · fee $0.01 |
@@ -108,4 +110,3 @@ _Updated Fri, 01 Jan 2027 00:22:58 GMT · paper money only · Polymarket US pric
 | 12-31 23:18 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 |  | trader paid 0.05 · trader bet $11 vs usual $22 (0.5x) · Polymarket US aec-cbb-sutah-ewash-2026-12-31 · 50 contracts avg 0.05 · fee $0.05 |
 | 12-31 23:18 | BUY | Baylor vs. Missouri | Baylor | $0.31 |  | trader paid 0.3900000244 · trader bet $3 vs usual $52 (0.1x) · Polymarket US aec-cfb-bayl-missr-2026-12-31 · 0.79 contracts avg 0.39 · fee $0.00 |
 | 12-31 23:17 | BUY | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 |  | trader paid 0.550000036 · trader bet $6 vs usual $27 (0.2x) · Polymarket US aec-nhl-nyr-dal-2026-12-31 · 1.98 contracts avg 0.56 · fee $0.01 |
-| 12-31 23:17 | BUY | Charlotte 49ers vs. Florida Atlantic Owls: O/U 149.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-charlt-flatl-2026-12-31-149pt5/book -> rate limited |

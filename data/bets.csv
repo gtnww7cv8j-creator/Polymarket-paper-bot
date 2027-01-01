@@ -276,7 +276,7 @@
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.57,0.29,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.64,-0.03,"Open"
+"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.68,0.01,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
 "2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,0.00,-9.91,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -397,9 +397,10 @@
 "2027-01-01 00:15","Spread: Wichita State Shockers (-7.5)","North Texas Mean Green","Sports (other)","Flaznorp",0.92,2.11,0.91,-0.01,"Open"
 "2027-01-01 00:19","Spread: Montana Grizzlies (-5.5)","Northern Colorado Bears","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 00:19","Spread: UC Riverside Highlanders (-1.5)","Cal Poly Mustangs","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
+"2027-01-01 00:23","Winnipeg Jets vs. Calgary Flames","Calgary Flames","NHL","taylorsversion",1.92,4.22,1.90,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,2754.68,,2809.77,55.09,
-"Fees paid (already in P&L)",,,,,,,23.77,,
-"Cash on hand",,,,,,,31.37,,
-"Account value",,,,,165.00,,220.09,55.09,"P&L vs $165 start"
-"Updated 2027-01-01 00:22 UTC · paper money only"
+"TOTAL (all bets)",,,,,2756.60,,2811.71,55.11,
+"Fees paid (already in P&L)",,,,,,,23.79,,
+"Cash on hand",,,,,,,29.45,,
+"Account value",,,,,165.00,,220.11,55.11,"P&L vs $165 start"
+"Updated 2027-01-01 00:24 UTC · paper money only"
