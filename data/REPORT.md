@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:11:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:12:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $191.75 | **$26.75** | $60.92 | $28.54 | $24.45 | 38 | 169 / 137 / 88 |
+| $191.37 | **$26.37** | $60.92 | $27.99 | $24.45 | 37 | 169 / 138 / 88 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Fri, 01 Jan 2027 05:11:51 GMT · paper money only · Polymarket US pric
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 | $8.35 | sinasinner |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
@@ -36,13 +36,12 @@ _Updated Fri, 01 Jan 2027 05:11:51 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.76 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.79 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
-| Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
@@ -53,6 +52,7 @@ _Updated Fri, 01 Jan 2027 05:11:51 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
 | 01-01 05:09 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.61 | $0.24 | market resolved: won (Polymarket US) |
 | 01-01 05:08 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $14.58 | $5.47 | market resolved: won (Polymarket US) |
@@ -92,4 +92,3 @@ _Updated Fri, 01 Jan 2027 05:11:51 GMT · paper money only · Polymarket US pric
 | 01-01 03:40 | BUY | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 |  | trader paid 0.8 · trader bet $4 vs usual $22 (0.2x) · Polymarket US tsc-cbb-cans-marist-2027-01-01-117pt5 · 1.12 contracts avg 0.8211 over 2 price levels · fee $0.00 |
 | 01-01 03:38 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
 | 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $23.35 |  | trader paid 0.9 · trader bet $191 vs usual $22 (8.6x) · Polymarket US asc-nba-bos-uta-2027-01-01-neg-24pt5 · 25.34 contracts avg 0.92 · fee $0.04 |
-| 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $0.00 |  | Polymarket US /markets/asc-nba-bos-uta-2027-01-01-neg-24pt5/book -> rate limited |
