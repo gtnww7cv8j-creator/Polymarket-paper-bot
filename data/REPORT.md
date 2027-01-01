@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:19:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:20:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $199.16 | **$34.16** | $74.43 | $35.87 | $24.45 | 32 | 174 / 138 / 88 |
+| $199.14 | **$34.14** | $74.43 | $35.87 | $24.45 | 32 | 174 / 138 / 88 |
 
 ## Open bets
 
@@ -27,7 +27,7 @@ _Updated Fri, 01 Jan 2027 05:19:03 GMT · paper money only · Polymarket US pric
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.25 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
