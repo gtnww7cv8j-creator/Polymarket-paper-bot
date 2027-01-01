@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:03:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:04:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.09 | **$45.09** | $23.92 | $47.09 | $24.41 | 45 | 163 / 135 / 88 |
+| $190.01 | **$25.01** | $28.30 | $26.95 | $24.41 | 43 | 164 / 136 / 88 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
-| Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
@@ -24,7 +23,6 @@ _Updated Fri, 01 Jan 2027 05:03:37 GMT · paper money only · Polymarket US pric
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
-| UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $3.73 | $3.72 | Flaznorp |
 | Spread: Winnipeg Jets (-1.5) | Winnipeg Jets | $3.61 | $3.56 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
 | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 | $3.57 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 | $3.27 | Flaznorp |
@@ -60,6 +58,8 @@ _Updated Fri, 01 Jan 2027 05:03:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:03 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach | UC Irvine Anteaters | $4.38 | $0.65 | market resolved: won (Polymarket US) |
+| 01-01 05:03 | SETTLED | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $0.00 | -$20.78 | market resolved: lost (Polymarket US) |
 | 01-01 05:02 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $0.00 | -$2.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:01 | SETTLED | Spread: Bengals (-10.5) | Ravens | $1.17 | $0.58 | market resolved: won (Polymarket US) |
 | 01-01 04:55 | SETTLED | Baylor vs. Missouri | Baylor | $0.00 | -$0.31 | market resolved: lost (Polymarket US) |
@@ -98,5 +98,3 @@ _Updated Fri, 01 Jan 2027 05:03:37 GMT · paper money only · Polymarket US pric
 | 01-01 03:31 | BUY | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 |  | trader paid 0.2899999878 · trader bet $6 vs usual $22 (0.3x) · Polymarket US asc-cbb-uscb-cabap-2026-12-31-neg-8pt5 · 5.03 contracts avg 0.28 · fee $0.02 |
 | 01-01 03:29 | SETTLED | Carolina Hurricanes vs. Detroit Red Wings | Detroit Red Wings | $0.00 | -$1.93 | market resolved: lost (Polymarket US) |
 | 01-01 03:29 | SETTLED | USC vs. Ole Miss | Ole Miss | $0.93 | $0.52 | market resolved: won (Polymarket US) |
-| 01-01 03:26 | SETTLED | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $0.00 | -$1.66 | market resolved: lost (Polymarket US) |
-| 01-01 03:11 | BUY | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 |  | trader paid 0.92 · trader bet $28 vs usual $79 (0.3x) · Polymarket US asc-nhl-nyr-dal-2026-12-31-pos-1pt5 · 1.86 contracts avg 0.9346 over 2 price levels · fee $0.00 |

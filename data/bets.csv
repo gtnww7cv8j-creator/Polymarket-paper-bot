@@ -378,9 +378,9 @@
 "2026-12-31 23:17","New York Rangers vs. Dallas Stars","Dallas Stars","NHL","justwins",1.12,1.98,0.00,-1.12,"Lost"
 "2026-12-31 23:18","Baylor vs. Missouri","Baylor","College Football","Multicoloured-Serf",0.31,0.79,0.00,-0.31,"Lost"
 "2026-12-31 23:18","Southern Utah Thunderbirds vs. Eastern Washington Eagles","Southern Utah Thunderbirds","Sports (other)","Flaznorp",2.55,50.00,0.00,-2.55,"Lost"
-"2026-12-31 23:19","Cal Poly Mustangs vs. UC Riverside Highlanders","UC Riverside Highlanders","Sports (other)","Flaznorp",20.78,23.56,20.73,-0.05,"Open"
+"2026-12-31 23:19","Cal Poly Mustangs vs. UC Riverside Highlanders","UC Riverside Highlanders","Sports (other)","Flaznorp",20.78,23.56,0.00,-20.78,"Lost"
 "2026-12-31 23:19","Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks","Middle Tennessee Blue Raiders","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 23:20","UC Irvine Anteaters vs. Long Beach State Beach","UC Irvine Anteaters","Sports (other)","Flaznorp",3.73,4.38,3.72,-0.01,"Open"
+"2026-12-31 23:20","UC Irvine Anteaters vs. Long Beach State Beach","UC Irvine Anteaters","Sports (other)","Flaznorp",3.73,4.38,4.38,0.65,"Won"
 "2026-12-31 23:33","Eastern Kentucky Colonels vs. West Florida Argonauts","Eastern Kentucky Colonels","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 23:34","Marquette Golden Eagles vs. Creighton Bluejays: O/U 178.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 23:39","Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5","Over","Sports (other)","Flaznorp",3.29,4.95,3.27,-0.02,"Open"
@@ -431,8 +431,8 @@
 "2027-01-01 04:53","Drake Bulldogs vs. Murray State Racers: O/U 135.5","Over","Sports (other)","Flaznorp",5.60,6.28,5.59,-0.01,"Open"
 "2027-01-01 04:53","Fairfield Stags vs. Rider Broncs: O/U 121.5","Over","Sports (other)","Flaznorp",0.79,0.89,0.79,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2851.49,,2896.58,45.09,
+"TOTAL (all bets)",,,,,2851.49,,2876.50,25.01,
 "Fees paid (already in P&L)",,,,,,,24.41,,
-"Cash on hand",,,,,,,23.92,,
-"Account value",,,,,165.00,,210.09,45.09,"P&L vs $165 start"
-"Updated 2027-01-01 05:03 UTC · paper money only"
+"Cash on hand",,,,,,,28.30,,
+"Account value",,,,,165.00,,190.01,25.01,"P&L vs $165 start"
+"Updated 2027-01-01 05:04 UTC · paper money only"
