@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:27:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:28:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $195.57 | **$30.57** | $74.43 | $32.27 | $24.45 | 31 | 174 / 139 / 88 |
+| $195.60 | **$30.60** | $74.43 | $32.12 | $24.45 | 30 | 174 / 140 / 88 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Fri, 01 Jan 2027 05:27:16 GMT · paper money only · Polymarket US pric
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 | $8.35 | sinasinner |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
@@ -38,7 +38,6 @@ _Updated Fri, 01 Jan 2027 05:27:16 GMT · paper money only · Polymarket US pric
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 | $0.55 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 
@@ -46,6 +45,7 @@ _Updated Fri, 01 Jan 2027 05:27:16 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:27 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.00 | -$0.15 | market resolved: lost (Polymarket US) |
 | 01-01 05:21 | SETTLED | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $0.00 | -$3.60 | market resolved: lost (Polymarket US) |
 | 01-01 05:18 | SETTLED | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $4.22 | $2.30 | market resolved: won (Polymarket US) |
 | 01-01 05:18 | SETTLED | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $2.11 | $1.19 | market resolved: won (Polymarket US) |
@@ -85,4 +85,3 @@ _Updated Fri, 01 Jan 2027 05:27:16 GMT · paper money only · Polymarket US pric
 | 01-01 03:46 | BUY | Spread: Rockets (-12.5) | Mavericks | $2.81 |  | trader paid 0.409999999 · trader bet $42 vs usual $75 (0.6x) · Polymarket US asc-nba-dal-hou-2027-01-01-pos-12pt5 · 6.61 contracts avg 0.42 · fee $0.03 |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-129pt5/book -> rate limited |
-| 01-01 03:42 | SETTLED | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.19 | $0.07 | market resolved: won (Polymarket US) |
