@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:46:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:47:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $204.67 | **$39.67** | $13.09 | $41.54 | $24.40 | 50 | 160 / 131 / 88 |
+| $204.67 | **$39.67** | $13.09 | $41.54 | $24.40 | 50 | 161 / 131 / 88 |
 
 ## Open bets
 
@@ -65,6 +65,7 @@ _Updated Fri, 01 Jan 2027 04:46:09 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:47 | SETTLED | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $7.51 | $4.84 | market resolved: won (Polymarket US) |
 | 01-01 04:40 | SETTLED | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $9.47 | $1.34 | market resolved: won (Polymarket US) |
 | 01-01 04:34 | SETTLED | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $0.00 | -$1.32 | market resolved: lost (Polymarket US) |
 | 01-01 04:26 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $0.00 | -$1.75 | market resolved: lost (Polymarket US) |
@@ -104,4 +105,3 @@ _Updated Fri, 01 Jan 2027 04:46:09 GMT · paper money only · Polymarket US pric
 | 01-01 03:03 | SETTLED | Spread: Kings (-4.5) | Nets | $3.02 | $0.78 | market resolved: won (Polymarket US) |
 | 01-01 03:03 | SETTLED | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.88 | $0.21 | market resolved: won (Polymarket US) |
 | 01-01 03:02 | BUY | Ravens vs. Bengals | Ravens | $0.78 |  | trader paid 0.25 · trader bet $10 vs usual $64 (0.2x) · Polymarket US aec-nfl-bal-cin-2026-12-31-v2 · 3.33 contracts avg 0.231 · fee $0.01 |
-| 01-01 03:02 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
