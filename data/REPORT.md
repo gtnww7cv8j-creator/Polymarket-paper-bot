@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 20:41:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 20:42:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $162.82 | **-$2.18** | $1.30 | $9.44 | $26.67 | 40 | 182 / 151 / 93 |
+| $163.01 | **-$1.99** | $0.55 | $9.44 | $26.69 | 41 | 182 / 151 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $11.40 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $11.61 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $16.44 | Flaznorp |
@@ -37,6 +37,7 @@ _Updated Fri, 01 Jan 2027 20:41:27 GMT · paper money only · Polymarket US pric
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
+| Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.57 | Flaznorp |
 | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 | $0.48 | taylorsversion |
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
@@ -55,6 +56,7 @@ _Updated Fri, 01 Jan 2027 20:41:27 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 20:42 | BUY | Spread: Georgia (-17.5) | Georgia | $0.75 |  | trader paid 0.53 · trader bet $4 vs usual $27 (0.2x) · Polymarket US asc-cfb-byu-ga-2027-01-01-pos-17pt5 · 1.37 contracts avg 0.53 · fee $0.02 |
 | 01-01 19:21 | BUY | Celtics vs. Jazz: O/U 224.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited |
 | 01-01 19:21 | BUY | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 |  | trader paid 0.54 · trader bet $4 vs usual $840 (0.0x) · Polymarket US aec-nhl-bos-chi-2027-01-01 · 0.03 contracts avg 0.54 · fee $0.00 |
 | 01-01 19:20 | BUY | Celtics vs. Jazz: O/U 224.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited |
@@ -94,4 +96,3 @@ _Updated Fri, 01 Jan 2027 20:41:27 GMT · paper money only · Polymarket US pric
 | 01-01 06:10 | SETTLED | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $0.00 | -$1.43 | market resolved: lost (Polymarket US) |
 | 01-01 06:07 | SETTLED | Spread: Dallas Stars (-1.5) | New York Rangers | $1.86 | $0.12 | market resolved: won (Polymarket US) |
 | 01-01 06:07 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.00 | -$0.11 | market resolved: lost (Polymarket US) |
-| 01-01 06:01 | BUY | Levante UD vs. Valencia CF: O/U 2.5 | Under | $0.00 |  | Polymarket US /markets/tsc-lal-lev-val-2027-01-02-2pt5/book -> rate limited |
