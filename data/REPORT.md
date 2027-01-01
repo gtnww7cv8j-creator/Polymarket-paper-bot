@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 19:51:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 19:52:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.47 | **$5.47** | $1.30 | $9.44 | $26.67 | 40 | 182 / 151 / 93 |
+| $170.50 | **$5.50** | $1.30 | $9.44 | $26.67 | 40 | 182 / 151 / 93 |
 
 ## Open bets
 
@@ -46,7 +46,7 @@ _Updated Fri, 01 Jan 2027 19:51:00 GMT · paper money only · Polymarket US pric
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.09 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.12 | Multicoloured-Serf |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
