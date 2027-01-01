@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:04:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 21:05:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $156.02 | **-$8.98** | $0.82 | $9.59 | $26.69 | 41 | 183 / 151 / 93 |
+| $156.02 | **-$8.98** | $0.82 | $9.59 | $26.69 | 41 | 184 / 151 / 93 |
 
 ## Open bets
 
@@ -56,6 +56,7 @@ _Updated Fri, 01 Jan 2027 21:04:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 21:04 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $16.62 | $1.87 | market resolved: won (Polymarket US) |
 | 01-01 20:45 | BUY | Magic vs. Pistons: O/U 212.5 | Under | $0.03 |  | trader paid 0.5 · trader bet $1 vs usual $150 (0.0x) · Polymarket US tsc-nba-orl-det-2027-01-01-212pt5 · 0.05 contracts avg 0.51 · fee $0.00 |
 | 01-01 20:43 | SETTLED | Spread: Notre Dame (-10.5) | Notre Dame | $0.29 | $0.15 | market resolved: won (Polymarket US) |
 | 01-01 20:42 | BUY | Spread: Georgia (-17.5) | Georgia | $0.75 |  | trader paid 0.53 · trader bet $4 vs usual $27 (0.2x) · Polymarket US asc-cfb-byu-ga-2027-01-01-pos-17pt5 · 1.37 contracts avg 0.53 · fee $0.02 |
@@ -95,4 +96,3 @@ _Updated Fri, 01 Jan 2027 21:04:07 GMT · paper money only · Polymarket US pric
 | 01-01 06:31 | BUY | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 |  | trader paid 0.965 · trader bet $360 vs usual $30 (12.2x) · Polymarket US asc-epl-bha-mnu-2027-01-02-pos-2pt5 · 17.32 contracts avg 0.97 · fee $0.04 |
 | 01-01 06:27 | BUY | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 |  | trader paid 0.8699999992 · trader bet $75 vs usual $25 (3.0x) · Polymarket US aec-cbb-cans-marist-2027-01-01 · 16.62 contracts avg 0.88 · fee $0.12 |
 | 01-01 06:10 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.00 | -$0.56 | market resolved: lost (Polymarket US) |
-| 01-01 06:10 | SETTLED | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $0.00 | -$1.43 | market resolved: lost (Polymarket US) |
