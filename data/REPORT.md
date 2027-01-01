@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 07:16:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 07:17:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $166.66 | **$1.66** | $40.57 | $6.40 | $25.35 | 21 | 179 / 151 / 89 |
+| $166.50 | **$1.50** | $40.57 | $6.40 | $25.35 | 21 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -16,14 +16,14 @@ _Updated Fri, 01 Jan 2027 07:16:16 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.46 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.35 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.28 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.67 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.74 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.60 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.57 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.25 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.85 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.84 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.76 | Flaznorp |
