@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:44:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:45:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.09 | **$16.09** | $82.43 | $17.69 | $24.49 | 26 | 176 / 146 / 88 |
+| $172.09 | **$7.09** | $82.43 | $8.32 | $24.49 | 24 | 176 / 146 / 88 |
 
 ## Open bets
 
@@ -12,9 +12,8 @@ _Updated Fri, 01 Jan 2027 05:44:45 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $23.31 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
-| Ravens vs. Bengals: O/U 52.5 | Under | $8.50 | $8.35 | sinasinner |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.67 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.77 | Flaznorp |
@@ -26,8 +25,7 @@ _Updated Fri, 01 Jan 2027 05:44:45 GMT · paper money only · Polymarket US pric
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
-| North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.76 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.79 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
