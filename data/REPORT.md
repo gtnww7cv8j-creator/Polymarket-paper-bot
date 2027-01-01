@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 10:44:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 10:45:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.63 | **-$0.37** | $13.72 | $6.40 | $26.10 | 25 | 179 / 151 / 89 |
+| $164.60 | **-$0.40** | $10.54 | $6.40 | $26.13 | 26 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -24,6 +24,7 @@ _Updated Fri, 01 Jan 2027 10:44:50 GMT · paper money only · Polymarket US pric
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.81 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
+| Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.15 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.78 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.72 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
@@ -40,6 +41,7 @@ _Updated Fri, 01 Jan 2027 10:44:50 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 10:44 | BUY | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 |  | trader paid 0.84 · trader bet $5 vs usual $8 (0.6x) · Polymarket US asc-cbb-drake-murst-2027-01-01-pos-27pt5 · 3.66 contracts avg 0.86 · fee $0.03 |
 | 01-01 09:30 | BUY | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 |  | trader paid 0.5400002024 · trader bet $1 vs usual $15 (0.1x) · Polymarket US tsc-nhl-phi-sj-2027-01-01-6pt5 · 0.7 contracts avg 0.55 · fee $0.01 |
 | 01-01 09:00 | BUY | Will SS Lazio win on 2027-01-02? | No | $16.62 |  | trader paid 0.5 · trader bet $370 vs usual $33 (11.1x) · Polymarket US atc-sea-fio-laz-2027-01-02-laz · 32.12 contracts avg 0.5 · fee $0.56 |
 | 01-01 08:46 | BUY | Mavericks vs. Rockets | Rockets | $6.53 |  | trader paid 0.86 · trader bet $45 vs usual $34 (1.3x) · Polymarket US aec-nba-dal-hou-2027-01-01-v2 · 7.45 contracts avg 0.868 · fee $0.06 |
@@ -79,4 +81,3 @@ _Updated Fri, 01 Jan 2027 10:44:50 GMT · paper money only · Polymarket US pric
 | 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
 | 01-01 05:09 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.61 | $0.24 | market resolved: won (Polymarket US) |
 | 01-01 05:08 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $14.58 | $5.47 | market resolved: won (Polymarket US) |
-| 01-01 05:08 | SETTLED | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.74 | $0.65 | market resolved: won (Polymarket US) |
