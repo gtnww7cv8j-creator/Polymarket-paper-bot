@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:52:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:53:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.15 | **$9.15** | $10.85 | $13.58 | $27.67 | 38 | 188 / 153 / 94 |
+| $174.15 | **$9.15** | $10.84 | $13.58 | $27.67 | 39 | 188 / 153 / 93 |
 
 ## Open bets
 
@@ -48,11 +48,13 @@ _Updated Fri, 01 Jan 2027 22:52:17 GMT · paper money only · Polymarket US pric
 | Magic vs. Pistons: O/U 212.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
+| Spurs vs. Wizards | Wizards | $0.01 | $0.01 | skk1ch |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 22:52 | BUY | Spurs vs. Wizards | Wizards | $0.01 |  | trader paid 0.09 · trader bet $0 vs usual $100 (0.0x) · Polymarket US aec-nba-sa-was-2027-01-01-v2 · 0.11 contracts avg 0.085 · fee $0.00 |
 | 01-01 22:51 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
@@ -92,4 +94,3 @@ _Updated Fri, 01 Jan 2027 22:52:17 GMT · paper money only · Polymarket US pric
 | 01-01 12:32 | BUY | Spread: 76ers (-13.5) | 76ers | $0.97 |  | trader paid 0.4299999935 · trader bet $7 vs usual $35 (0.2x) · Polymarket US asc-nba-phi-mil-2027-01-01-neg-13pt5 · 2.11 contracts avg 0.44 · fee $0.04 |
 | 01-01 12:32 | BUY | Spread: Spurs (-24.5) | Wizards | $0.58 |  | trader paid 0.8 · trader bet $4 vs usual $35 (0.1x) · Polymarket US asc-nba-sa-was-2027-01-01-neg-24pt5 · 0.71 contracts avg 0.8 · fee $0.01 |
 | 01-01 12:11 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
-| 01-01 12:10 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
