@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:10:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:11:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $227.84 | **$62.84** | $3.62 | $64.86 | $24.40 | 54 | 159 / 128 / 88 |
+| $227.83 | **$62.83** | $3.62 | $64.86 | $24.40 | 54 | 159 / 128 / 88 |
 
 ## Open bets
 
@@ -63,7 +63,7 @@ _Updated Fri, 01 Jan 2027 04:10:10 GMT · paper money only · Polymarket US pric
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
 | Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
-| Spread: Knicks (-2.5) | Knicks | $0.04 | $0.01 | Multicoloured-Serf |
+| Spread: Knicks (-2.5) | Knicks | $0.04 | $0.00 | Multicoloured-Serf |
 
 ## Latest trades
 
