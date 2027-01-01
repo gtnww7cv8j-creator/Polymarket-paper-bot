@@ -422,7 +422,7 @@
 "2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,0.00,-1.43,"Lost"
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,22.30,-1.05,"Open"
+"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,22.11,-1.24,"Open"
 "2027-01-01 03:40","Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5","Over","Sports (other)","Flaznorp",0.92,1.12,1.11,0.19,"Open"
 "2027-01-01 03:41","UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5","Over","Sports (other)","Flaznorp",0.56,11.00,0.00,-0.56,"Lost"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -466,9 +466,10 @@
 "2027-01-01 19:20","Celtics vs. Jazz: O/U 224.5","Over","NBA","Multicoloured-Serf",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 19:21","Boston Bruins vs. Chicago Blackhawks","Boston Bruins","NHL","bobobobooo",0.02,0.03,0.02,0.00,"Open"
 "2027-01-01 20:42","Spread: Georgia (-17.5)","Georgia","College Football","sinasinner",0.75,1.37,0.73,-0.02,"Open"
+"2027-01-01 20:45","Magic vs. Pistons: O/U 212.5","Under","NBA","Multicoloured-Serf",0.03,0.05,0.03,0.00,"Open"
 
-"TOTAL (all bets)",,,,,2958.16,,2956.78,-1.38,
+"TOTAL (all bets)",,,,,2958.19,,2956.62,-1.57,
 "Fees paid (already in P&L)",,,,,,,26.69,,
-"Cash on hand",,,,,,,0.84,,
-"Account value",,,,,165.00,,163.62,-1.38,"P&L vs $165 start"
-"Updated 2027-01-01 20:44 UTC · paper money only"
+"Cash on hand",,,,,,,0.82,,
+"Account value",,,,,165.00,,163.43,-1.57,"P&L vs $165 start"
+"Updated 2027-01-01 20:45 UTC · paper money only"
