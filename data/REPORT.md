@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:01:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:02:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $212.75 | **$47.75** | $23.92 | $49.64 | $24.41 | 46 | 163 / 134 / 88 |
+| $212.75 | **$47.75** | $23.92 | $49.64 | $24.41 | 46 | 163 / 135 / 88 |
 
 ## Open bets
 
@@ -61,6 +61,7 @@ _Updated Fri, 01 Jan 2027 05:01:34 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:02 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $0.00 | -$2.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:01 | SETTLED | Spread: Bengals (-10.5) | Ravens | $1.17 | $0.58 | market resolved: won (Polymarket US) |
 | 01-01 04:55 | SETTLED | Baylor vs. Missouri | Baylor | $0.00 | -$0.31 | market resolved: lost (Polymarket US) |
 | 01-01 04:53 | BUY | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 |  | trader paid 0.87 · trader bet $6 vs usual $38 (0.2x) · Polymarket US tsc-cbb-fair-rider-2027-01-01-121pt5 · 0.89 contracts avg 0.89 · fee $0.00 |
@@ -100,4 +101,3 @@ _Updated Fri, 01 Jan 2027 05:01:34 GMT · paper money only · Polymarket US pric
 | 01-01 03:29 | SETTLED | USC vs. Ole Miss | Ole Miss | $0.93 | $0.52 | market resolved: won (Polymarket US) |
 | 01-01 03:26 | SETTLED | Spread: Gonzaga Bulldogs (-32.5) | Cornell Big Red | $0.00 | -$1.66 | market resolved: lost (Polymarket US) |
 | 01-01 03:11 | BUY | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 |  | trader paid 0.92 · trader bet $28 vs usual $79 (0.3x) · Polymarket US asc-nhl-nyr-dal-2026-12-31-pos-1pt5 · 1.86 contracts avg 0.9346 over 2 price levels · fee $0.00 |
-| 01-01 03:10 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 |  | trader paid 0.049 · trader bet $2 vs usual $73 (0.0x) · Polymarket US aec-cbb-tenst-usi-2026-12-31 · 2.2 contracts avg 0.05 · fee $0.00 |
