@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 20:55:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 20:56:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.95 | **-$9.05** | $0.82 | $9.59 | $26.69 | 41 | 183 / 151 / 93 |
+| $155.89 | **-$9.11** | $0.82 | $9.59 | $26.69 | 41 | 183 / 151 / 93 |
 
 ## Open bets
 
@@ -23,7 +23,7 @@ _Updated Fri, 01 Jan 2027 20:55:53 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.69 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.08 | Flaznorp |
-| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $4.20 | Flaznorp |
+| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $4.15 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.00 | Flaznorp |
