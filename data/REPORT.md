@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:11:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 21:12:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.67 | **-$9.33** | $18.56 | $11.66 | $26.69 | 39 | 185 / 151 / 93 |
+| $154.40 | **-$10.60** | $18.56 | $11.66 | $26.69 | 39 | 185 / 151 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $4.24 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $2.98 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
