@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 09:17:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 09:18:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $165.44 | **$0.44** | $14.12 | $6.40 | $26.09 | 24 | 179 / 151 / 89 |
+| $165.26 | **$0.26** | $14.12 | $6.40 | $26.09 | 24 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Fri, 01 Jan 2027 09:17:06 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $9.95 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.68 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.47 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.35 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.66 | Flaznorp |
