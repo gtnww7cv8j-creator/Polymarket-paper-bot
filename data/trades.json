@@ -24340,5 +24340,22 @@
     "usd": 0,
     "pnl": -21.5872,
     "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:521601305854387388879771386466356534565021253747485403015500435491070672897",
+    "time": 1798777593640,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5",
+    "slug": "cbb-sala-marsh-2026-12-31-total-142pt5",
+    "outcome": "Under",
+    "asset": "521601305854387388879771386466356534565021253747485403015500435491070672897",
+    "price": 0,
+    "shares": 3.93,
+    "usd": 0,
+    "pnl": -1.7492,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

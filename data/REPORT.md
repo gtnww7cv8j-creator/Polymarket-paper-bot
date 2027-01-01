@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:25:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:26:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $206.38 | **$41.38** | $3.62 | $43.27 | $24.40 | 53 | 159 / 129 / 88 |
+| $206.38 | **$41.38** | $3.62 | $43.27 | $24.40 | 53 | 159 / 130 / 88 |
 
 ## Open bets
 
@@ -68,6 +68,7 @@ _Updated Fri, 01 Jan 2027 04:25:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:26 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd: O/U 142.5 | Under | $0.00 | -$1.75 | market resolved: lost (Polymarket US) |
 | 01-01 04:22 | SETTLED | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $0.00 | -$21.59 | market resolved: lost (Polymarket US) |
 | 01-01 04:04 | SETTLED | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $0.00 | -$4.80 | market resolved: lost (Polymarket US) |
 | 01-01 04:02 | SETTLED | Bakersfield Roadrunners vs. Utah Valley Wolverines | Bakersfield Roadrunners | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
@@ -107,4 +108,3 @@ _Updated Fri, 01 Jan 2027 04:25:37 GMT · paper money only · Polymarket US pric
 | 01-01 03:02 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
 | 01-01 03:02 | BUY | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 |  | trader paid 0.1700000003 · trader bet $81 vs usual $48 (1.7x) · Polymarket US tsc-nfl-bal-cin-2026-12-31-total-52pt5 · 52.18 contracts avg 0.16 · fee $0.15 |
 | 01-01 01:32 | BUY | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 |  | trader paid 0.09 · trader bet $2 vs usual $10 (0.2x) · Polymarket US aec-cbb-ntx-wichst-2026-12-31 · 9.44 contracts avg 0.09 · fee $0.02 |
-| 01-01 01:31 | BUY | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 |  | trader paid 0.9099999977 · trader bet $16 vs usual $10 (1.6x) · Polymarket US tsc-nba-dal-hou-2027-01-01-246pt5 · 8.44 contracts avg 0.93 · fee $0.01 |
