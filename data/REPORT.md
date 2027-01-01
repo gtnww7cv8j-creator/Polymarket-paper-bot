@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:17:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:18:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $191.97 | **$26.97** | $62.98 | $28.74 | $24.45 | 36 | 170 / 138 / 88 |
+| $195.63 | **$30.63** | $68.10 | $32.38 | $24.45 | 34 | 172 / 138 / 88 |
 
 ## Open bets
 
@@ -28,7 +28,6 @@ _Updated Fri, 01 Jan 2027 05:17:00 GMT · paper money only · Polymarket US pric
 | Spread: Dallas Stars (-1.5) | New York Rangers | $1.74 | $1.74 | Flaznorp |
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
-| Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.92 | Flaznorp |
@@ -45,12 +44,13 @@ _Updated Fri, 01 Jan 2027 05:17:00 GMT · paper money only · Polymarket US pric
 | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.15 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 | $0.11 | Flaznorp |
-| Knicks vs. Suns | Suns | $0.06 | $0.06 | Multicoloured-Serf |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:17 | SETTLED | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $5.00 | $3.58 | market resolved: won (Polymarket US) |
+| 01-01 05:17 | SETTLED | Knicks vs. Suns | Suns | $0.12 | $0.06 | market resolved: won (Polymarket US) |
 | 01-01 05:14 | SETTLED | Knicks vs. Suns: O/U 208.5 | Over | $2.06 | $0.75 | market resolved: won (Polymarket US) |
 | 01-01 05:12 | SETTLED | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.00 | -$0.55 | market resolved: lost (Polymarket US) |
 | 01-01 05:11 | SETTLED | Spread: Thunder (-5.5) | Thunder | $0.00 | -$6.70 | market resolved: lost (Polymarket US) |
@@ -89,5 +89,3 @@ _Updated Fri, 01 Jan 2027 05:17:00 GMT · paper money only · Polymarket US pric
 | 01-01 03:42 | SETTLED | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.89 | $0.08 | market resolved: won (Polymarket US) |
 | 01-01 03:41 | BUY | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.56 |  | trader paid 0.05 · trader bet $1 vs usual $12 (0.1x) · Polymarket US tsc-cbb-uscb-cabap-2026-12-31-141pt5 · 11 contracts avg 0.05 · fee $0.01 |
 | 01-01 03:40 | SETTLED | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.00 | -$0.66 | market resolved: lost (Polymarket US) |
-| 01-01 03:40 | BUY | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 |  | trader paid 0.8 · trader bet $4 vs usual $22 (0.2x) · Polymarket US tsc-cbb-cans-marist-2027-01-01-117pt5 · 1.12 contracts avg 0.8211 over 2 price levels · fee $0.00 |
-| 01-01 03:38 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
