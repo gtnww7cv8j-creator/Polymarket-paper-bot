@@ -46,6 +46,8 @@ import { isCrypto, coinOf, questionOf } from "./rules.ts";
 const median = (xs: number[]) => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : 0; };
 
 async function copyBuy(s: State, t: Trade, who: Leader | undefined, typicalUsd: number) {
+  if (config.blockedTraders.includes(t.wallet.toLowerCase()))
+    return appendTrade(entry(t, who, { reason: "not following this trader (your call); only their sells on bets we hold are copied" }));
   // One buy per bet (Michael, Dec 29): no adds from any trader, and no buying back a bet we already sold.
   const held = Object.values(s.positions).find((p) => p.conditionId === t.conditionId);
   if (held) return appendTrade(entry(t, who, { reason: held.asset === t.asset ? "already bought this bet; one buy per bet, no adds" : `we already hold the other side (${held.outcome})` }));

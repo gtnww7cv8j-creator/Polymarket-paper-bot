@@ -34,6 +34,9 @@ export const config = {
   usTakerTheta: num("US_TAKER_THETA", 0.0695),    // API taker fee coefficient (docs.polymarket.us/fees)
   usRebatePct: num("US_REBATE_PCT", 0.7),         // 70% API taker rebate...
   usRebateUntil: process.env.US_REBATE_UNTIL ?? "2027-01-01T04:59:00Z", // ...only through Dec 31 2026, 11:59 PM ET
+  // Traders Michael said not to follow (wallet addresses, lowercase). No new buys from them; their sells on bets
+  // we already hold are still copied. Flaznorp: Jan 1 2027.
+  blockedTraders: (process.env.BLOCKED_TRADERS ?? "0x821dab0565ebf5b327f51db06223fdcfe01acf16").toLowerCase().split(",").map((x) => x.trim()).filter(Boolean),
   minPrice: num("MIN_PRICE", 0.02),           // skip near-certain/near-dead outcomes
   maxPrice: num("MAX_PRICE", 0.98),
   dataApi: process.env.DATA_API ?? "https://data-api.polymarket.com",
