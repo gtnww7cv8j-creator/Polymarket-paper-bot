@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:14:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 21:15:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $155.31 | **-$9.69** | $18.56 | $11.66 | $26.69 | 39 | 185 / 151 / 93 |
+| $155.19 | **-$9.81** | $3.03 | $11.66 | $26.81 | 40 | 185 / 151 / 93 |
 
 ## Open bets
 
@@ -14,6 +14,7 @@ _Updated Fri, 01 Jan 2027 21:14:26 GMT · paper money only · Polymarket US pric
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $4.24 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
+| BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.31 | Flaznorp |
@@ -54,6 +55,7 @@ _Updated Fri, 01 Jan 2027 21:14:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 21:14 | BUY | BYU vs. Georgia | Georgia | $15.53 |  | trader paid 0.88 · trader bet $7149 vs usual $371 (19.3x) · Polymarket US aec-cfb-byu-ga-2027-01-01 · 17.31 contracts avg 0.89 · fee $0.12 |
 | 01-01 21:06 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $1.12 | $0.20 | market resolved: won (Polymarket US) |
 | 01-01 21:04 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $16.62 | $1.87 | market resolved: won (Polymarket US) |
 | 01-01 20:45 | BUY | Magic vs. Pistons: O/U 212.5 | Under | $0.03 |  | trader paid 0.5 · trader bet $1 vs usual $150 (0.0x) · Polymarket US tsc-nba-orl-det-2027-01-01-212pt5 · 0.05 contracts avg 0.51 · fee $0.00 |
@@ -93,4 +95,3 @@ _Updated Fri, 01 Jan 2027 21:14:26 GMT · paper money only · Polymarket US pric
 | 01-01 06:41 | BUY | Will AC Milan win on 2027-01-02? | No | $10.98 |  | trader paid 0.4600000024 · trader bet $85 vs usual $39 (2.2x) · Polymarket US atc-sea-mon-mil-2027-01-02-mil · 23 contracts avg 0.46 · fee $0.40 |
 | 01-01 06:39 | BUY | Will AS Roma win on 2027-01-02? | No | $6.43 |  | trader paid 0.3300000009 · trader bet $39 vs usual $30 (1.3x) · Polymarket US atc-sea-rom-fro-2027-01-02-rom · 18.6 contracts avg 0.33 · fee $0.29 |
 | 01-01 06:31 | BUY | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 |  | trader paid 0.965 · trader bet $360 vs usual $30 (12.2x) · Polymarket US asc-epl-bha-mnu-2027-01-02-pos-2pt5 · 17.32 contracts avg 0.97 · fee $0.04 |
-| 01-01 06:27 | BUY | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 |  | trader paid 0.8699999992 · trader bet $75 vs usual $25 (3.0x) · Polymarket US aec-cbb-cans-marist-2027-01-01 · 16.62 contracts avg 0.88 · fee $0.12 |
