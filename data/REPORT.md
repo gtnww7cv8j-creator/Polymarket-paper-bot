@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 16:40:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 16:41:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.97 | **$4.97** | $3.42 | $9.01 | $26.60 | 36 | 181 / 151 / 90 |
+| $169.43 | **$4.43** | $3.29 | $9.01 | $26.60 | 37 | 181 / 151 / 90 |
 
 ## Open bets
 
@@ -12,28 +12,28 @@ _Updated Fri, 01 Jan 2027 16:40:06 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.90 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $17.02 | Flaznorp |
-| Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.68 | Flaznorp |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.93 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $6.33 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.46 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.79 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $6.38 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
-| Spread: Pistons (-7.5) | Pistons | $6.29 | $6.07 | Flaznorp |
+| Spread: Pistons (-7.5) | Pistons | $6.29 | $5.72 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.55 | Flaznorp |
-| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.60 | Flaznorp |
-| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.77 | Flaznorp |
+| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.62 | Flaznorp |
+| Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.74 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
-| Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $2.96 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.11 | Flaznorp |
+| Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.00 | Flaznorp |
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.73 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.34 | Flaznorp |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.93 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.85 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.91 | Flaznorp |
-| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.90 | Flaznorp |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.91 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.73 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.57 | Flaznorp |
@@ -44,13 +44,15 @@ _Updated Fri, 01 Jan 2027 16:40:06 GMT · paper money only · Polymarket US pric
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.19 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.18 | Multicoloured-Serf |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
-| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
+| Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
+| Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 16:40 | BUY | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 |  | trader paid 0.6700001056 · trader bet $2 vs usual $79 (0.0x) · Polymarket US aec-nhl-min-pit-2027-01-01 · 0.19 contracts avg 0.68 · fee $0.00 |
 | 01-01 16:26 | BUY | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 |  | trader paid 0.45 · trader bet $2 vs usual $6 (0.4x) · Polymarket US tsc-cbb-gardwb-winth-2027-01-01-157pt5 · 3.76 contracts avg 0.46 · fee $0.06 |
 | 01-01 16:17 | BUY | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 |  | trader paid 0.4600000432 · trader bet $1 vs usual $22 (0.0x) · Polymarket US tsc-nba-dal-hou-2027-01-01-fh-113pt5 · 0.38 contracts avg 0.47 · fee $0.01 |
 | 01-01 16:03 | BUY | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 |  | trader paid 0.25 · trader bet $4 vs usual $79 (0.0x) · Polymarket US asc-nhl-bos-chi-2027-01-01-pos-1pt5 · 0.92 contracts avg 0.25 · fee $0.01 |
@@ -90,4 +92,3 @@ _Updated Fri, 01 Jan 2027 16:40:06 GMT · paper money only · Polymarket US pric
 | 01-01 05:44 | SETTLED | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.00 | -$0.87 | market resolved: lost (Polymarket US) |
 | 01-01 05:39 | SETTLED | Lakers vs. Pelicans: O/U 226.5 | Under | $0.00 | -$5.53 | market resolved: lost (Polymarket US) |
 | 01-01 05:39 | SETTLED | Lakers vs. Pelicans | Pelicans | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
-| 01-01 05:35 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 |  | trader paid 0.85 · trader bet $4 vs usual $6 (0.8x) · Polymarket US tsc-cbb-stpete-quin-2027-01-01-149pt5 · 4.33 contracts avg 0.87 · fee $0.03 |
