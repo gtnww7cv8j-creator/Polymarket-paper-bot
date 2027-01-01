@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:15:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:16:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $236.48 | **$71.48** | $1.89 | $71.45 | $24.30 | 64 | 153 / 119 / 84 |
+| $236.52 | **$71.52** | $1.89 | $71.45 | $24.30 | 64 | 153 / 119 / 84 |
 
 ## Open bets
 
@@ -55,7 +55,7 @@ _Updated Fri, 01 Jan 2027 03:15:39 GMT · paper money only · Polymarket US pric
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.33 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.36 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.81 | 0xf5592765 |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
