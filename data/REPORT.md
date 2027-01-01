@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:35:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:36:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $219.35 | **$54.35** | $11.65 | $56.28 | $23.83 | 57 | 147 / 117 / 83 |
+| $219.34 | **$54.34** | $11.65 | $56.28 | $23.83 | 57 | 147 / 117 / 83 |
 
 ## Open bets
 
@@ -45,7 +45,7 @@ _Updated Fri, 01 Jan 2027 00:35:18 GMT · paper money only · Polymarket US pric
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
-| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.69 | Flaznorp |
+| Spread: Lakers (-14.5) | Lakers | $0.74 | $0.68 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.68 | 0xf5592765 |
 | Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.62 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
