@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:49:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 21:50:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.52 | **$5.52** | $7.36 | $12.20 | $26.81 | 39 | 186 / 151 / 93 |
+| $170.74 | **$5.74** | $7.36 | $12.20 | $26.81 | 39 | 186 / 151 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.45 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
