@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:44:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:45:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $232.97 | **$67.97** | $5.15 | $69.43 | $24.37 | 60 | 157 / 123 / 88 |
+| $232.99 | **$67.99** | $5.15 | $69.43 | $24.37 | 60 | 157 / 123 / 88 |
 
 ## Open bets
 
@@ -21,7 +21,7 @@ _Updated Fri, 01 Jan 2027 03:44:28 GMT · paper money only · Polymarket US pric
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
@@ -32,7 +32,7 @@ _Updated Fri, 01 Jan 2027 03:44:28 GMT · paper money only · Polymarket US pric
 | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 | $3.57 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 | $3.27 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 | $3.20 | Flaznorp |
-| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.61 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.58 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 | $2.50 | Flaznorp |
 | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
@@ -42,14 +42,14 @@ _Updated Fri, 01 Jan 2027 03:44:28 GMT · paper money only · Polymarket US pric
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
 | North Florida Ospreys vs. Abilene Christian Wildcats | Abilene Christian Wildcats | $1.32 | $1.30 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | New York Rangers vs. Dallas Stars | Dallas Stars | $1.12 | $1.11 | 0xa2cced8b |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
