@@ -1,17 +1,17 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 16:03:00 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 16:04:02 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.50 | **$4.50** | $5.64 | $9.01 | $26.52 | 33 | 181 / 151 / 90 |
+| $169.64 | **$4.64** | $5.40 | $9.01 | $26.53 | 34 | 181 / 151 / 90 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.90 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $19.05 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.46 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.79 | Flaznorp |
@@ -39,6 +39,7 @@ _Updated Fri, 01 Jan 2027 16:03:00 GMT · paper money only · Polymarket US pric
 | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 | $0.48 | taylorsversion |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 | $0.23 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.19 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
@@ -48,6 +49,7 @@ _Updated Fri, 01 Jan 2027 16:03:00 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 16:03 | BUY | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 |  | trader paid 0.25 · trader bet $4 vs usual $79 (0.0x) · Polymarket US asc-nhl-bos-chi-2027-01-01-pos-1pt5 · 0.92 contracts avg 0.25 · fee $0.01 |
 | 01-01 15:59 | SETTLED | Will Al Ahli Saudi Club win on 2027-01-01? | No | $5.01 | $2.27 | market resolved: won (Polymarket US) |
 | 01-01 15:58 | BUY | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 |  | trader paid 0.4300000114 · trader bet $8 vs usual $76 (0.1x) · Polymarket US aec-nhl-nj-ana-2027-01-01 · 1.11 contracts avg 0.43 · fee $0.02 |
 | 01-01 14:57 | BUY | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 |  | trader paid 0.35 · trader bet $1 vs usual $29 (0.0x) · Polymarket US tsc-sea-rom-fro-2027-01-02-3pt5 · 0.52 contracts avg 0.36 · fee $0.01 |
@@ -87,4 +89,3 @@ _Updated Fri, 01 Jan 2027 16:03:00 GMT · paper money only · Polymarket US pric
 | 01-01 05:35 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 |  | trader paid 0.85 · trader bet $4 vs usual $6 (0.8x) · Polymarket US tsc-cbb-stpete-quin-2027-01-01-149pt5 · 4.33 contracts avg 0.87 · fee $0.03 |
 | 01-01 05:34 | SETTLED | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $0.00 | -$1.19 | market resolved: lost (Polymarket US) |
 | 01-01 05:32 | SETTLED | Spread: Winnipeg Jets (-1.5) | Winnipeg Jets | $0.00 | -$3.61 | market resolved: lost (Polymarket US) |
-| 01-01 05:32 | SETTLED | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $2.01 | $0.47 | market resolved: won (Polymarket US) |
