@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 29.1423,
-  "realizedPnl": 50.4839,
+  "realizedPnl": 49.3651,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5331,30 +5331,12 @@
       "cost": 0.5891,
       "copiedFrom": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
       "openedAt": 1798758950285,
-      "lastPrice": 0.495,
+      "lastPrice": 0.995,
       "game": "nfl-bal-cin-2027-01-01",
       "crypto": false,
       "question": "nfl-bal-cin-2027-01-01:spreads",
       "usSlug": "asc-nfl-bal-cin-2026-12-31-pos-10pt5",
       "usLong": true,
-      "fees": 0.01
-    },
-    "544874694353860889916395328700128753524977819220885914888045341337593053185": {
-      "asset": "544874694353860889916395328700128753524977819220885914888045341337593053185",
-      "conditionId": "0x0134635dad2fefa0ee46a5ce8fe6d8b263000000000000000000000000000000",
-      "title": "New York Rangers vs. Dallas Stars",
-      "slug": "nhl-nyr-dal-2026-12-31",
-      "outcome": "Dallas Stars",
-      "shares": 1.98,
-      "cost": 1.1188,
-      "copiedFrom": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-      "openedAt": 1798759040581,
-      "lastPrice": 0.56,
-      "game": "nhl-nyr-dal-2026-12-31",
-      "crypto": false,
-      "question": "nhl-nyr-dal-2026-12-31:moneyline",
-      "usSlug": "aec-nhl-nyr-dal-2026-12-31",
-      "usLong": false,
       "fees": 0.01
     },
     "801027123084452484930649654380800321930512092102048041535915060009096970240": {
@@ -6060,7 +6042,7 @@
       "fees": 0.03
     }
   },
-  "updatedAt": 1798779064008,
+  "updatedAt": 1798779105935,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

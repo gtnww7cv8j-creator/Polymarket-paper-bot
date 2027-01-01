@@ -24442,5 +24442,22 @@
     "pnl": null,
     "sourceTx": "0x304fe954d4d090457736d794d09ef87143263b28dfa0b50122b72655343c92ba",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:544874694353860889916395328700128753524977819220885914888045341337593053185",
+    "time": 1798779093223,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+    "traderName": "",
+    "title": "New York Rangers vs. Dallas Stars",
+    "slug": "nhl-nyr-dal-2026-12-31",
+    "outcome": "Dallas Stars",
+    "asset": "544874694353860889916395328700128753524977819220885914888045341337593053185",
+    "price": 0,
+    "shares": 1.98,
+    "usd": 0,
+    "pnl": -1.1188,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
