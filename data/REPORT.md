@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 17:30:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 17:31:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.44 | **$4.44** | $0.03 | $9.01 | $26.67 | 39 | 181 / 151 / 90 |
+| $169.43 | **$4.43** | $0.03 | $9.01 | $26.67 | 39 | 181 / 151 / 90 |
 
 ## Open bets
 
@@ -22,7 +22,7 @@ _Updated Fri, 01 Jan 2027 17:30:35 GMT · paper money only · Polymarket US pric
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.72 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.55 | Flaznorp |
-| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.62 | Flaznorp |
+| Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.60 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.74 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.00 | Flaznorp |
