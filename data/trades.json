@@ -23447,5 +23447,39 @@
     "pnl": null,
     "sourceTx": "0x2340d971cfcb31c3ead6bf6932913194c563e5d5116812b7611594e3801ee1f4",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:480834906966272946163638793008471003600106750828766621129005470113272430593",
+    "time": 1798764503152,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
+    "traderName": "BreakTheBank",
+    "title": "USC vs. Ole Miss: O/U 69.5",
+    "slug": "cfb-usc-miss-2026-12-31-total-69pt5",
+    "outcome": "Under",
+    "asset": "480834906966272946163638793008471003600106750828766621129005470113272430593",
+    "price": 1,
+    "shares": 0.45,
+    "usd": 0.45,
+    "pnl": 0.243,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:473759500473455369574090573557486328508256363988898293020138271250438946817",
+    "time": 1798764503878,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Clippers vs. Cavaliers",
+    "slug": "nba-lac-cle-2026-12-31",
+    "outcome": "Cavaliers",
+    "asset": "473759500473455369574090573557486328508256363988898293020138271250438946817",
+    "price": 1,
+    "shares": 13.14,
+    "usd": 13.14,
+    "pnl": 3.0642,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
