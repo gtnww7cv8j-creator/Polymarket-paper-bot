@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 12:32:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 12:33:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.84 | **-$0.16** | $1.73 | $6.40 | $26.44 | 30 | 179 / 151 / 90 |
+| $164.79 | **-$0.21** | $0.19 | $6.40 | $26.49 | 32 | 179 / 151 / 90 |
 
 ## Open bets
 
@@ -29,6 +29,7 @@ _Updated Fri, 01 Jan 2027 12:32:11 GMT · paper money only · Polymarket US pric
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.67 | Flaznorp |
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.72 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.34 | Flaznorp |
+| Spread: 76ers (-13.5) | 76ers | $0.97 | $0.93 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.91 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.85 | Flaznorp |
@@ -36,6 +37,7 @@ _Updated Fri, 01 Jan 2027 12:32:11 GMT · paper money only · Polymarket US pric
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.78 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
+| Spread: Spurs (-24.5) | Wizards | $0.58 | $0.57 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
@@ -45,6 +47,8 @@ _Updated Fri, 01 Jan 2027 12:32:11 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 12:32 | BUY | Spread: 76ers (-13.5) | 76ers | $0.97 |  | trader paid 0.4299999935 · trader bet $7 vs usual $35 (0.2x) · Polymarket US asc-nba-phi-mil-2027-01-01-neg-13pt5 · 2.11 contracts avg 0.44 · fee $0.04 |
+| 01-01 12:32 | BUY | Spread: Spurs (-24.5) | Wizards | $0.58 |  | trader paid 0.8 · trader bet $4 vs usual $35 (0.1x) · Polymarket US asc-nba-sa-was-2027-01-01-neg-24pt5 · 0.71 contracts avg 0.8 · fee $0.01 |
 | 01-01 12:11 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
 | 01-01 12:10 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
 | 01-01 11:42 | BUY | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 |  | trader paid 0.4199999634 · trader bet $4 vs usual $24 (0.2x) · Polymarket US atc-epl-bor-ast-2027-01-02-bor · 1.74 contracts avg 0.43 · fee $0.03 |
@@ -83,5 +87,3 @@ _Updated Fri, 01 Jan 2027 12:32:11 GMT · paper money only · Polymarket US pric
 | 01-01 05:27 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.00 | -$0.15 | market resolved: lost (Polymarket US) |
 | 01-01 05:21 | SETTLED | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $0.00 | -$3.60 | market resolved: lost (Polymarket US) |
 | 01-01 05:18 | SETTLED | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $4.22 | $2.30 | market resolved: won (Polymarket US) |
-| 01-01 05:18 | SETTLED | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $2.11 | $1.19 | market resolved: won (Polymarket US) |
-| 01-01 05:17 | SETTLED | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $5.00 | $3.58 | market resolved: won (Polymarket US) |
