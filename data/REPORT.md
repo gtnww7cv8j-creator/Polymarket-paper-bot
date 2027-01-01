@@ -1,17 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 00:13:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $210.45 | **$45.45** | $2.18 | $47.79 | $23.74 | 53 | 146 / 116 / 79 |
+| $220.14 | **$55.14** | $33.70 | $57.10 | $23.74 | 52 | 147 / 116 / 79 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $23.00 | Flaznorp |
-| Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $22.20 | $22.06 | Flaznorp |
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
@@ -20,7 +19,7 @@ _Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US pric
 | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.44 | $8.43 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
 | Nets vs. Kings: O/U 222.5 | Over | $4.40 | $4.36 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
@@ -44,7 +43,7 @@ _Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US pric
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.65 | Flaznorp |
 | Heat vs. Thunder | Thunder | $0.69 | $0.67 | 0xf5592765 |
-| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.67 | Flaznorp |
+| Connecticut Huskies vs. Butler Bulldogs: O/U 155.5 | Under | $0.67 | $0.64 | Flaznorp |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
@@ -52,7 +51,7 @@ _Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US pric
 | USC vs. Ole Miss | Ole Miss | $0.41 | $0.41 | Multicoloured-Serf |
 | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 | $0.37 | Flaznorp |
 | Baylor vs. Missouri | Baylor | $0.31 | $0.31 | Multicoloured-Serf |
-| USC vs. Ole Miss: O/U 69.5 | Under | $0.21 | $0.21 | BreakTheBank |
+| USC vs. Ole Miss: O/U 69.5 | Under | $0.21 | $0.41 | BreakTheBank |
 | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.19 | $0.19 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.16 | Flaznorp |
 | Nets vs. Kings | Kings | $0.12 | $0.12 | Multicoloured-Serf |
@@ -68,6 +67,7 @@ _Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 00:13 | SETTLED | Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles | Georgia Southern Eagles | $31.52 | $9.32 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Arkansas State Red Wolves vs. James Madison Dukes | James Madison Dukes | $1.21 | $0.27 | market resolved: won (Polymarket US) |
 | 01-01 00:09 | SETTLED | Drexel Dragons vs. William & Mary Tribe | Drexel Dragons | $0.00 | -$0.06 | market resolved: lost (Polymarket US) |
 | 01-01 00:03 | SETTLED | Louisiana Tech Bulldogs vs. Coastal Carolina Chanticleers | Coastal Carolina Chanticleers | $0.00 | -$0.28 | market resolved: lost (Polymarket US) |
@@ -107,4 +107,3 @@ _Updated Fri, 01 Jan 2027 00:12:41 GMT · paper money only · Polymarket US pric
 | 12-31 23:16 | BUY | UC Irvine Anteaters vs. Long Beach State Beach | Long Beach State Beach | $0.00 |  | Polymarket US /markets/aec-cbb-ucirv-lbst-2026-12-31/book -> rate limited |
 | 12-31 23:15 | BUY | Spread: Bengals (-10.5) | Ravens | $0.59 |  | trader paid 0.4900000555 · trader bet $3 vs usual $29 (0.1x) · Polymarket US asc-nfl-bal-cin-2026-12-31-pos-10pt5 · 1.17 contracts avg 0.495 · fee $0.01 |
 | 12-31 23:15 | BUY | Cal Poly Mustangs vs. UC Riverside Highlanders | Cal Poly Mustangs | $0.00 |  | Polymarket US /markets/aec-cbb-calpol-ucrvs-2026-12-31/bbo -> rate limited |
-| 12-31 23:15 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 158.5 | Under | $0.00 |  | Polymarket US /markets/tsc-cbb-sutah-ewash-2026-12-31-158pt5/book -> rate limited |

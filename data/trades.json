@@ -23170,5 +23170,22 @@
     "pnl": null,
     "sourceTx": "0x080a37b6888d8abae9aea08debc809b173c74099f37e5646bb9710c2f5078c40",
     "reason": "settles 2027-01-08, more than 2 days out"
+  },
+  {
+    "id": "redeem:582378021431448009238494494194060469383080301452832809463820686429435985921",
+    "time": 1798762382930,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles",
+    "slug": "cbb-loulaf-gas-2026-12-31",
+    "outcome": "Georgia Southern Eagles",
+    "asset": "582378021431448009238494494194060469383080301452832809463820686429435985921",
+    "price": 1,
+    "shares": 31.52,
+    "usd": 31.52,
+    "pnl": 9.316,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

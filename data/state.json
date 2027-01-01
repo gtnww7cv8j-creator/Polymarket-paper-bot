@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 2.1839,
-  "realizedPnl": 47.7877,
+  "cash": 33.7039,
+  "realizedPnl": 57.1037,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5277,7 +5277,7 @@
       "cost": 0.6688,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798691639137,
-      "lastPrice": 0.76,
+      "lastPrice": 0.73,
       "game": "cbb-uconn-butl-2026-12-31",
       "crypto": false,
       "question": "cbb-uconn-butl-2026-12-31:totals",
@@ -5403,7 +5403,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.5953,
+      "lastPrice": 0.6,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5465,24 +5465,6 @@
       "usLong": true,
       "fees": 0
     },
-    "582378021431448009238494494194060469383080301452832809463820686429435985921": {
-      "asset": "582378021431448009238494494194060469383080301452832809463820686429435985921",
-      "conditionId": "0x01499d416424d46ff4dda199e95b429e2b000000000000000000000000000000",
-      "title": "Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles",
-      "slug": "cbb-loulaf-gas-2026-12-31",
-      "outcome": "Georgia Southern Eagles",
-      "shares": 31.52,
-      "cost": 22.204,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798749549227,
-      "lastPrice": 0.7,
-      "game": "cbb-loulaf-gas-2026-12-31",
-      "crypto": false,
-      "question": "cbb-loulaf-gas-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-loulaf-gas-2026-12-31",
-      "usLong": false,
-      "fees": 0.14
-    },
     "480834906966272946163638793008471003600106750828766621129005470113272430593": {
       "asset": "480834906966272946163638793008471003600106750828766621129005470113272430593",
       "conditionId": "0x01102495f19fd5b9dd8b67ecbb3da303c2000000000000000000000000000000",
@@ -5493,7 +5475,7 @@
       "cost": 0.207,
       "copiedFrom": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
       "openedAt": 1798749640659,
-      "lastPrice": 0.46,
+      "lastPrice": 0.91,
       "game": "cfb-usc-miss-2026-12-31",
       "crypto": false,
       "question": "cfb-usc-miss-2026-12-31:totals",
@@ -6168,7 +6150,7 @@
       "fees": 0
     }
   },
-  "updatedAt": 1798762312160,
+  "updatedAt": 1798762396605,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
