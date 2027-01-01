@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 01:30:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 01:31:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $235.09 | **$70.09** | $22.62 | $70.46 | $24.08 | 57 | 151 / 119 / 83 |
+| $235.09 | **$70.09** | $22.62 | $70.46 | $24.08 | 57 | 151 / 119 / 84 |
 
 ## Open bets
 
@@ -72,6 +72,7 @@ _Updated Fri, 01 Jan 2027 01:30:12 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 01:30 | BUY | Ravens vs. Bengals | Ravens | $0.00 |  | Polymarket US /markets/aec-nfl-bal-cin-2026-12-31-v2/book -> rate limited |
 | 01-01 01:29 | SETTLED | Spread: Carolina Hurricanes (-1.5) | Carolina Hurricanes | $13.80 | $10.99 | market resolved: won (Polymarket US) |
 | 01-01 01:29 | SETTLED | Nuggets vs. Timberwolves | Timberwolves | $0.00 | -$0.07 | market resolved: lost (Polymarket US) |
 | 01-01 01:27 | BUY | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 |  | trader paid 0.42 · trader bet $7 vs usual $6 (1.1x) · Polymarket US tsc-nba-lal-no-2026-12-31-226pt5 · 13.65 contracts avg 0.4 · fee $0.07 |
@@ -111,4 +112,3 @@ _Updated Fri, 01 Jan 2027 01:30:12 GMT · paper money only · Polymarket US pric
 | 12-31 23:43 | SETTLED | Spread: Nuggets (-1.5) | Timberwolves | $0.00 | -$7.71 | market resolved: lost (Polymarket US) |
 | 12-31 23:41 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.37 |  | trader paid 0.59 · trader bet $3 vs usual $40 (0.1x) · Polymarket US tsc-cbb-tenst-usi-2026-12-31-145pt5 · 0.61 contracts avg 0.6 · fee $0.00 |
 | 12-31 23:40 | BUY | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 |  | trader paid 0.6100000027 · trader bet $73 vs usual $40 (1.8x) · Polymarket US tsc-cbb-sutah-ewash-2026-12-31-171pt5 · 14.58 contracts avg 0.62 · fee $0.07 |
-| 12-31 23:39 | BUY | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 |  | trader paid 0.84 · trader bet $21 vs usual $26 (0.8x) · Polymarket US asc-cbb-marq-creigh-2026-12-31-pos-7pt5 · 4.74 contracts avg 0.86 · fee $0.01 |
