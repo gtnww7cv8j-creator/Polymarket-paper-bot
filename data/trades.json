@@ -24875,5 +24875,39 @@
     "pnl": null,
     "sourceTx": "0x0daa4b9e29f205755e008f76fe4ccda9cfbe7b13c8b319169d4e0cdb5f731f51",
     "reason": "not offered on Polymarket US (no such game there)"
+  },
+  {
+    "id": "redeem:694674975464036084656333935732269598291851403795403230789398802889332228097",
+    "time": 1798781562599,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Charlotte 49ers (-2.5)",
+    "slug": "cbb-charlt-flatl-2026-12-31-spread-away-2pt5",
+    "outcome": "Florida Atlantic Owls",
+    "asset": "694674975464036084656333935732269598291851403795403230789398802889332228097",
+    "price": 1,
+    "shares": 2.01,
+    "usd": 2.01,
+    "pnl": 0.4724,
+    "reason": "market resolved: won (Polymarket US)"
+  },
+  {
+    "id": "redeem:868543381732142050183114768136098254507274339044564497904398098931109593088",
+    "time": 1798781563333,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x492442eab586f242b53bda933fd5de859c8a3782",
+    "traderName": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+    "title": "Spread: Winnipeg Jets (-1.5)",
+    "slug": "nhl-wpg-cal-2026-12-31-spread-away-1pt5",
+    "outcome": "Winnipeg Jets",
+    "asset": "868543381732142050183114768136098254507274339044564497904398098931109593088",
+    "price": 0,
+    "shares": 10.47,
+    "usd": 0,
+    "pnl": -3.6098,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
