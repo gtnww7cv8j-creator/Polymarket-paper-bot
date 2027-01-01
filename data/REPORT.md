@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:33:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:34:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $233.03 | **$68.03** | $1.39 | $68.38 | $24.32 | 62 | 154 / 121 / 85 |
+| $233.30 | **$68.30** | $1.39 | $68.38 | $24.32 | 62 | 154 / 121 / 85 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Fri, 01 Jan 2027 03:33:09 GMT · paper money only · Polymarket US pric
 | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $24.21 | $26.24 | Flaznorp |
 | California-San Diego Tritons vs. Cal State Fullerton Titans | Cal State Fullerton Titans | $21.59 | $21.45 | Flaznorp |
 | Cal Poly Mustangs vs. UC Riverside Highlanders | UC Riverside Highlanders | $20.78 | $20.73 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.78 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.83 | Flaznorp |
 | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.05 | $14.04 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $9.11 | $9.04 | Flaznorp |
 | Ravens vs. Bengals: O/U 52.5 | Under | $8.50 | $8.35 | sinasinner |
@@ -21,7 +21,7 @@ _Updated Fri, 01 Jan 2027 03:33:09 GMT · paper money only · Polymarket US pric
 | Marquette Golden Eagles vs. Creighton Bluejays | Creighton Bluejays | $8.13 | $8.11 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | South Alabama Jaguars vs. Marshall Thundering Herd | Marshall Thundering Herd | $4.80 | $4.78 | Flaznorp |
@@ -32,7 +32,7 @@ _Updated Fri, 01 Jan 2027 03:33:09 GMT · paper money only · Polymarket US pric
 | Charlotte 49ers vs. Florida Atlantic Owls | Charlotte 49ers | $3.60 | $3.57 | Flaznorp |
 | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $3.29 | $3.27 | Flaznorp |
 | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 | $3.20 | Flaznorp |
-| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.58 | Flaznorp |
+| Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.61 | Flaznorp |
 | Middle Tennessee Blue Raiders vs. Jacksonville State Gamecocks: O/U 131.5 | Under | $2.67 | $2.63 | Flaznorp |
 | Southern Utah Thunderbirds vs. Eastern Washington Eagles | Southern Utah Thunderbirds | $2.55 | $2.50 | Flaznorp |
 | Winnipeg Jets vs. Calgary Flames | Calgary Flames | $1.92 | $1.90 | taylorsversion |
@@ -49,13 +49,13 @@ _Updated Fri, 01 Jan 2027 03:33:09 GMT · paper money only · Polymarket US pric
 | St. Louis Blues vs. Vegas Golden Knights: O/U 5.5 | Over | $1.12 | $1.12 | Flaznorp |
 | Spread: Wichita State Shockers (-7.5) | North Texas Mean Green | $0.92 | $0.91 | Flaznorp |
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
-| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.77 | Flaznorp |
+| Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Cornell Big Red vs. Gonzaga Bulldogs: O/U 189.5 | Under | $0.81 | $0.81 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | Spread: Lakers (-14.5) | Lakers | $0.74 | $0.02 | Flaznorp |
-| Heat vs. Thunder | Thunder | $0.69 | $1.00 | 0xf5592765 |
+| Heat vs. Thunder | Thunder | $0.69 | $1.22 | 0xf5592765 |
 | Jacksonville Dolphins vs. UT Arlington Mavericks | UT Arlington Mavericks | $0.66 | $0.65 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $0.58 | 0xa2cced8b |
 | Eastern Kentucky Colonels vs. West Florida Argonauts | West Florida Argonauts | $0.55 | $0.54 | Flaznorp |
