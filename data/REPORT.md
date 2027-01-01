@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 23:07:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 23:08:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.10 | **$8.10** | $10.84 | $13.58 | $27.67 | 39 | 188 / 153 / 93 |
+| $173.60 | **$8.60** | $17.12 | $14.26 | $27.67 | 38 | 189 / 153 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $21.87 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | skk1ch |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
@@ -21,7 +21,6 @@ _Updated Fri, 01 Jan 2027 23:07:43 GMT · paper money only · Polymarket US pric
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.59 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $6.22 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.62 | Flaznorp |
@@ -54,6 +53,7 @@ _Updated Fri, 01 Jan 2027 23:07:43 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 23:08 | SETTLED | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $6.28 | $0.68 | market resolved: won (Polymarket US) |
 | 01-01 22:52 | BUY | Spurs vs. Wizards | Wizards | $0.01 |  | trader paid 0.09 · trader bet $0 vs usual $100 (0.0x) · Polymarket US aec-nba-sa-was-2027-01-01-v2 · 0.11 contracts avg 0.085 · fee $0.00 |
 | 01-01 22:51 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
@@ -93,4 +93,3 @@ _Updated Fri, 01 Jan 2027 23:07:43 GMT · paper money only · Polymarket US pric
 | 01-01 13:23 | BUY | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 |  | trader paid 0.2 · trader bet $0 vs usual $6 (0.0x) · Polymarket US atc-sea-int-sas-2027-01-03-int · 0.05 contracts avg 0.2 · fee $0.00 |
 | 01-01 12:32 | BUY | Spread: 76ers (-13.5) | 76ers | $0.97 |  | trader paid 0.4299999935 · trader bet $7 vs usual $35 (0.2x) · Polymarket US asc-nba-phi-mil-2027-01-01-neg-13pt5 · 2.11 contracts avg 0.44 · fee $0.04 |
 | 01-01 12:32 | BUY | Spread: Spurs (-24.5) | Wizards | $0.58 |  | trader paid 0.8 · trader bet $4 vs usual $35 (0.1x) · Polymarket US asc-nba-sa-was-2027-01-01-neg-24pt5 · 0.71 contracts avg 0.8 · fee $0.01 |
-| 01-01 12:11 | BUY | Spread: Sacred Heart Pioneers (-2.5) | Niagara Purple Eagles | $0.00 |  | Polymarket US /markets/asc-cbb-niagra-sacred-2027-01-01-pos-2pt5/book -> rate limited |
