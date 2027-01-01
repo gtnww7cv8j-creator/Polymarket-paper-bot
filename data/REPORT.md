@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 09:29:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 09:30:31 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.56 | **-$0.44** | $14.12 | $6.40 | $26.09 | 24 | 179 / 151 / 89 |
+| $164.55 | **-$0.45** | $13.72 | $6.40 | $26.10 | 25 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Fri, 01 Jan 2027 09:29:29 GMT · paper money only · Polymarket US pric
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.84 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.80 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
+| Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
@@ -39,6 +40,7 @@ _Updated Fri, 01 Jan 2027 09:29:29 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 09:30 | BUY | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 |  | trader paid 0.5400002024 · trader bet $1 vs usual $15 (0.1x) · Polymarket US tsc-nhl-phi-sj-2027-01-01-6pt5 · 0.7 contracts avg 0.55 · fee $0.01 |
 | 01-01 09:00 | BUY | Will SS Lazio win on 2027-01-02? | No | $16.62 |  | trader paid 0.5 · trader bet $370 vs usual $33 (11.1x) · Polymarket US atc-sea-fio-laz-2027-01-02-laz · 32.12 contracts avg 0.5 · fee $0.56 |
 | 01-01 08:46 | BUY | Mavericks vs. Rockets | Rockets | $6.53 |  | trader paid 0.86 · trader bet $45 vs usual $34 (1.3x) · Polymarket US aec-nba-dal-hou-2027-01-01-v2 · 7.45 contracts avg 0.868 · fee $0.06 |
 | 01-01 07:46 | BUY | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 |  | trader paid 0.46 · trader bet $8 vs usual $13 (0.7x) · Polymarket US tsc-sea-mon-mil-2027-01-02-2pt5 · 6.78 contracts avg 0.47 · fee $0.12 |
@@ -78,4 +80,3 @@ _Updated Fri, 01 Jan 2027 09:29:29 GMT · paper money only · Polymarket US pric
 | 01-01 05:09 | SETTLED | Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 145.5 | Over | $0.61 | $0.24 | market resolved: won (Polymarket US) |
 | 01-01 05:08 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $14.58 | $5.47 | market resolved: won (Polymarket US) |
 | 01-01 05:08 | SETTLED | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.74 | $0.65 | market resolved: won (Polymarket US) |
-| 01-01 05:06 | BUY | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 |  | trader paid 0.4199999558 · trader bet $2 vs usual $11 (0.2x) · Polymarket US asc-cbb-iona-siena-2027-01-01-pos-6pt5 · 2.13 contracts avg 0.43 · fee $0.04 |
