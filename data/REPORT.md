@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 14:57:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 14:58:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $167.07 | **$2.07** | $1.33 | $6.74 | $26.49 | 32 | 180 / 151 / 90 |
+| $167.06 | **$2.06** | $1.13 | $6.74 | $26.50 | 33 | 180 / 151 / 90 |
 
 ## Open bets
 
@@ -39,6 +39,7 @@ _Updated Fri, 01 Jan 2027 14:57:03 GMT · paper money only · Polymarket US pric
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.57 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.19 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.14 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -47,6 +48,7 @@ _Updated Fri, 01 Jan 2027 14:57:03 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 14:57 | BUY | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 |  | trader paid 0.35 · trader bet $1 vs usual $29 (0.0x) · Polymarket US tsc-sea-rom-fro-2027-01-02-3pt5 · 0.52 contracts avg 0.36 · fee $0.01 |
 | 01-01 14:47 | SETTLED | Will Al Fateh Saudi Club win on 2027-01-01? | No | $1.15 | $0.34 | market resolved: won (Polymarket US) |
 | 01-01 13:23 | BUY | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 |  | trader paid 0.2 · trader bet $0 vs usual $6 (0.0x) · Polymarket US atc-sea-int-sas-2027-01-03-int · 0.05 contracts avg 0.2 · fee $0.00 |
 | 01-01 12:32 | BUY | Spread: 76ers (-13.5) | 76ers | $0.97 |  | trader paid 0.4299999935 · trader bet $7 vs usual $35 (0.2x) · Polymarket US asc-nba-phi-mil-2027-01-01-neg-13pt5 · 2.11 contracts avg 0.44 · fee $0.04 |
@@ -86,4 +88,3 @@ _Updated Fri, 01 Jan 2027 14:57:03 GMT · paper money only · Polymarket US pric
 | 01-01 05:32 | SETTLED | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $2.01 | $0.47 | market resolved: won (Polymarket US) |
 | 01-01 05:30 | BUY | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 |  | trader paid 0.959 · trader bet $6 vs usual $6 (0.9x) · Polymarket US tsc-epl-lee-eve-2027-01-01-5pt5 · 4.86 contracts avg 0.96 · fee $0.01 |
 | 01-01 05:30 | SETTLED | Northern Colorado Bears vs. Montana Grizzlies: O/U 135.5 | Over | $14.47 | $0.42 | market resolved: won (Polymarket US) |
-| 01-01 05:27 | SETTLED | UC Irvine Anteaters vs. Long Beach State Beach: O/U 128.5 | Over | $0.00 | -$0.15 | market resolved: lost (Polymarket US) |
