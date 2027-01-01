@@ -1,18 +1,18 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 10:16:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 10:18:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $164.70 | **-$0.30** | $13.72 | $6.40 | $26.10 | 25 | 179 / 151 / 89 |
+| $164.85 | **-$0.15** | $13.72 | $6.40 | $26.10 | 25 | 179 / 151 / 89 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.11 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.18 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.33 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $9.95 | Flaznorp |
@@ -32,7 +32,7 @@ _Updated Fri, 01 Jan 2027 10:16:59 GMT · paper money only · Polymarket US pric
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.82 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.76 | Flaznorp |
 | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.40 | $0.39 | taylorsversion |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
 | Will Leeds United FC win on 2027-01-01? | No | $0.16 | $0.15 | Flaznorp |
 | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 | $0.13 | Multicoloured-Serf |
 
