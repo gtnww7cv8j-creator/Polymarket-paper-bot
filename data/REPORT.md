@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 03:47:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 03:48:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $233.00 | **$68.00** | $2.34 | $69.43 | $24.40 | 61 | 157 / 123 / 88 |
+| $233.00 | **$68.00** | $2.34 | $69.43 | $24.40 | 61 | 158 / 123 / 88 |
 
 ## Open bets
 
@@ -76,6 +76,7 @@ _Updated Fri, 01 Jan 2027 03:47:33 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 03:48 | SETTLED | Heat vs. Thunder: O/U 244.5 | Under | $0.04 | $0.01 | market resolved: won (Polymarket US) |
 | 01-01 03:46 | BUY | Spread: Rockets (-12.5) | Mavericks | $2.81 |  | trader paid 0.409999999 · trader bet $42 vs usual $75 (0.6x) · Polymarket US asc-nba-dal-hou-2027-01-01-pos-12pt5 · 6.61 contracts avg 0.42 · fee $0.03 |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-143pt5/bbo -> rate limited |
 | 01-01 03:43 | BUY | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5 | Over | $0.00 |  | Polymarket US /markets/tsc-cbb-stpete-quin-2027-01-01-129pt5/book -> rate limited |
@@ -115,4 +116,3 @@ _Updated Fri, 01 Jan 2027 03:47:33 GMT · paper money only · Polymarket US pric
 | 01-01 01:26 | BUY | Spread: Notre Dame (-10.5) | Notre Dame | $0.14 |  | trader paid 0.4700001537 · trader bet $1 vs usual $32 (0.0x) · Polymarket US asc-cfb-iowa-nd-2027-01-01-pos-10pt5 · 0.29 contracts avg 0.48 · fee $0.00 |
 | 01-01 01:25 | BUY | Lakers vs. Pelicans | Pelicans | $5.00 |  | trader paid 0.07 · trader bet $9 vs usual $9 (1.0x) · Polymarket US aec-nba-lal-no-2026-12-31-v2 · 72.05 contracts avg 0.068 · fee $0.10 |
 | 01-01 00:53 | SETTLED | Spread: Louisiana Tech Bulldogs (-3.5) | Coastal Carolina Chanticleers | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
-| 01-01 00:53 | SETTLED | Spread: Washington Capitals (-2.5) | Washington Capitals | $0.58 | $0.14 | market resolved: won (Polymarket US) |
