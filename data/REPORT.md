@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 06:13:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 06:14:33 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.31 | **$4.31** | $89.56 | $6.40 | $24.50 | 17 | 179 / 151 / 89 |
+| $169.13 | **$4.13** | $89.56 | $6.40 | $24.50 | 17 | 179 / 151 / 89 |
 
 ## Open bets
 
@@ -13,7 +13,7 @@ _Updated Fri, 01 Jan 2027 06:13:32 GMT · paper money only · Polymarket US pric
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.65 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.76 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.34 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.67 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $3.77 | Flaznorp |
