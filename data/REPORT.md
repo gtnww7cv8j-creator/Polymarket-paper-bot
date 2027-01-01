@@ -1,26 +1,26 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 21:06:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 21:07:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $156.09 | **-$8.91** | $17.44 | $11.46 | $26.69 | 40 | 184 / 151 / 93 |
+| $155.73 | **-$9.27** | $18.56 | $11.66 | $26.69 | 39 | 185 / 151 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
-| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $4.45 | Flaznorp |
+| Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $4.71 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.31 | Flaznorp |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.55 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.69 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.53 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.09 | Flaznorp |
 | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.68 | $4.08 | Flaznorp |
 | Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5 | Under | $3.80 | $4.29 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
@@ -30,9 +30,8 @@ _Updated Fri, 01 Jan 2027 21:06:10 GMT · paper money only · Polymarket US pric
 | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.42 | Multicoloured-Serf |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.99 | Flaznorp |
-| Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.24 | Flaznorp |
+| Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.22 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
-| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $1.11 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
@@ -55,6 +54,7 @@ _Updated Fri, 01 Jan 2027 21:06:10 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 21:06 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $1.12 | $0.20 | market resolved: won (Polymarket US) |
 | 01-01 21:04 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $16.62 | $1.87 | market resolved: won (Polymarket US) |
 | 01-01 20:45 | BUY | Magic vs. Pistons: O/U 212.5 | Under | $0.03 |  | trader paid 0.5 · trader bet $1 vs usual $150 (0.0x) · Polymarket US tsc-nba-orl-det-2027-01-01-212pt5 · 0.05 contracts avg 0.51 · fee $0.00 |
 | 01-01 20:43 | SETTLED | Spread: Notre Dame (-10.5) | Notre Dame | $0.29 | $0.15 | market resolved: won (Polymarket US) |
@@ -94,4 +94,3 @@ _Updated Fri, 01 Jan 2027 21:06:10 GMT · paper money only · Polymarket US pric
 | 01-01 06:39 | BUY | Will AS Roma win on 2027-01-02? | No | $6.43 |  | trader paid 0.3300000009 · trader bet $39 vs usual $30 (1.3x) · Polymarket US atc-sea-rom-fro-2027-01-02-rom · 18.6 contracts avg 0.33 · fee $0.29 |
 | 01-01 06:31 | BUY | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 |  | trader paid 0.965 · trader bet $360 vs usual $30 (12.2x) · Polymarket US asc-epl-bha-mnu-2027-01-02-pos-2pt5 · 17.32 contracts avg 0.97 · fee $0.04 |
 | 01-01 06:27 | BUY | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 |  | trader paid 0.8699999992 · trader bet $75 vs usual $25 (3.0x) · Polymarket US aec-cbb-cans-marist-2027-01-01 · 16.62 contracts avg 0.88 · fee $0.12 |
-| 01-01 06:10 | SETTLED | UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 | Over | $0.00 | -$0.56 | market resolved: lost (Polymarket US) |

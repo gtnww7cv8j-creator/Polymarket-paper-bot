@@ -25911,5 +25911,22 @@
     "pnl": null,
     "sourceTx": "0xd1e0e5eeb6f9c9afee608bdd691e98baf2529b984864780e65d9837964e857f1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:704196702760453658637765882663756357516462694185147991598407572543240142848",
+    "time": 1798837582836,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5",
+    "slug": "cbb-cans-marist-2027-01-01-total-117pt5",
+    "outcome": "Over",
+    "asset": "704196702760453658637765882663756357516462694185147991598407572543240142848",
+    "price": 1,
+    "shares": 1.12,
+    "usd": 1.12,
+    "pnl": 0.2004,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
