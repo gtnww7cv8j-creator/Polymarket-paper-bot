@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 07:03:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 07:04:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $166.22 | **$1.22** | $40.57 | $6.40 | $25.35 | 21 | 179 / 151 / 89 |
+| $165.97 | **$0.97** | $40.57 | $6.40 | $25.35 | 21 | 179 / 151 / 89 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.55 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
 | Spread: Leeds United FC (-2.5) | Everton FC | $19.09 | $18.67 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.33 | Flaznorp |
@@ -25,7 +25,7 @@ _Updated Fri, 01 Jan 2027 07:03:55 GMT · paper money only · Polymarket US pric
 | Will Al Ahli Saudi Club win on 2027-01-01? | No | $2.74 | $2.52 | Flaznorp |
 | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
 | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 | $0.89 | Flaznorp |
-| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.82 | Flaznorp |
+| Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.83 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.75 | Flaznorp |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
