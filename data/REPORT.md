@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 15:16:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 15:17:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $165.69 | **$0.69** | $1.13 | $6.74 | $26.50 | 33 | 180 / 151 / 90 |
+| $165.61 | **$0.61** | $1.13 | $6.74 | $26.50 | 33 | 180 / 151 / 90 |
 
 ## Open bets
 
@@ -16,7 +16,7 @@ _Updated Fri, 01 Jan 2027 15:16:55 GMT · paper money only · Polymarket US pric
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.46 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $14.75 | $14.79 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.58 | Flaznorp |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.73 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.39 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.16 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.85 | Flaznorp |
