@@ -257,7 +257,7 @@
 "2026-12-31 03:27","Lindenwood Lions vs. SIUE Cougars: O/U 147.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 03:28","Lindenwood Lions vs. SIUE Cougars: O/U 145.5","Over","Sports (other)","Flaznorp",2.04,3.67,0.00,-2.04,"Lost"
 "2026-12-31 03:31","East Carolina Pirates vs. Memphis Tigers: O/U 160.5","Under","Sports (other)","Flaznorp",0.26,0.74,0.00,-0.26,"Lost"
-"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.76,0.02,"Open"
+"2026-12-31 03:39","Spread: Lakers (-14.5)","Lakers","NBA","Flaznorp",0.74,1.78,0.83,0.09,"Open"
 "2026-12-31 03:39","Spread: UT Martin Skyhawks (-17.5)","Morehead State Eagles","Sports (other)","Flaznorp",1.37,1.92,1.92,0.55,"Won"
 "2026-12-31 03:46","Knicks vs. Jazz","Knicks","NBA","Multicoloured-Serf",5.00,7.70,7.70,2.70,"Won"
 "2026-12-31 03:46","Spread: Toronto Maple Leafs (-3.5)","Toronto Maple Leafs","NHL","Flaznorp",1.21,5.95,0.00,-1.21,"Lost"
@@ -409,12 +409,13 @@
 "2027-01-01 01:25","Lakers vs. Pelicans","Pelicans","NBA","Flaznorp",5.00,72.05,4.90,-0.10,"Open"
 "2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.14,0.00,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,5.46,-0.07,"Open"
-"2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.00,0.00,0.00,0.00,"Sold"
+"2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.77,-0.01,"Open"
 "2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.85,-0.01,"Open"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.85,-0.02,"Open"
+"2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,8.35,-0.15,"Open"
 
-"TOTAL (all bets)",,,,,2800.13,,2870.10,69.97,
-"Fees paid (already in P&L)",,,,,,,24.11,,
-"Cash on hand",,,,,,,13.89,,
-"Account value",,,,,165.00,,234.97,69.97,"P&L vs $165 start"
-"Updated 2027-01-01 01:33 UTC · paper money only"
+"TOTAL (all bets)",,,,,2809.41,,2879.29,69.89,
+"Fees paid (already in P&L)",,,,,,,24.27,,
+"Cash on hand",,,,,,,4.61,,
+"Account value",,,,,165.00,,234.89,69.89,"P&L vs $165 start"
+"Updated 2027-01-01 03:03 UTC · paper money only"
