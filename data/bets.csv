@@ -282,9 +282,9 @@
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 165.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 05:01","Arkansas State Red Wolves vs. James Madison Dukes: O/U 157.5","Over","Sports (other)","Flaznorp",1.06,1.70,1.70,0.64,"Won"
-"2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,19.05,-0.04,"Open"
+"2026-12-31 05:12","Spread: Leeds United FC (-2.5)","Everton FC","Soccer","Flaznorp",19.09,21.40,18.90,-0.19,"Open"
 "2026-12-31 05:34","North Carolina A&T Aggies vs. Elon Phoenix: O/U 163.5","Under","Sports (other)","Flaznorp",5.00,5.80,5.80,0.80,"Won"
-"2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.32,0.00,"Open"
+"2026-12-31 05:46","Will Al Nassr Saudi Club win on 2027-01-01?","No","Other","Flaznorp",1.31,1.74,1.34,0.02,"Open"
 "2026-12-31 06:14","Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 136.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 06:41","Troy Trojans vs. Appalachian State Mountaineers: O/U 134.5","Under","Sports (other)","Flaznorp",0.80,1.68,0.00,-0.80,"Lost"
 "2026-12-31 06:43","Spread: Pacers (-26.5)","Magic","NBA","Flaznorp",24.55,25.55,25.55,1.00,"Won"
@@ -407,10 +407,10 @@
 "2027-01-01 00:41","Spread: Winnipeg Jets (-1.5)","Winnipeg Jets","NHL","0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",3.61,10.47,0.00,-3.61,"Lost"
 "2027-01-01 00:43","Connecticut Huskies vs. Butler Bulldogs","Butler Bulldogs","Sports (other)","Flaznorp",1.19,7.31,0.00,-1.19,"Lost"
 "2027-01-01 01:25","Lakers vs. Pelicans","Pelicans","NBA","Flaznorp",5.00,72.05,0.00,-5.00,"Lost"
-"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.14,0.00,"Open"
+"2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.13,-0.00,"Open"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
-"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.73,-0.13,"Open"
+"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.76,-0.09,"Open"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.00,-0.87,"Lost"
 "2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,0.00,-8.50,"Lost"
 "2027-01-01 03:04","UC Santa Barbara Gauchos vs. California Baptist Lancers","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",3.22,4.77,4.77,1.55,"Won"
@@ -456,8 +456,8 @@
 "2027-01-01 15:58","New Jersey Devils vs. Anaheim Ducks","Anaheim Ducks","NHL","taylorsversion",0.50,1.11,0.48,-0.02,"Open"
 "2027-01-01 16:03","Spread: Chicago Blackhawks (-1.5)","Chicago Blackhawks","NHL","taylorsversion",0.24,0.92,0.23,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2951.57,,2956.21,4.64,
+"TOTAL (all bets)",,,,,2951.57,,2956.11,4.54,
 "Fees paid (already in P&L)",,,,,,,26.53,,
 "Cash on hand",,,,,,,5.40,,
-"Account value",,,,,165.00,,169.64,4.64,"P&L vs $165 start"
-"Updated 2027-01-01 16:05 UTC · paper money only"
+"Account value",,,,,165.00,,169.54,4.54,"P&L vs $165 start"
+"Updated 2027-01-01 16:06 UTC · paper money only"
