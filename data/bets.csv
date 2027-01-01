@@ -269,14 +269,14 @@
 "2026-12-31 03:51","Spread: Memphis Tigers (-31.5)","East Carolina Pirates","Sports (other)","Flaznorp",9.08,9.55,9.55,0.47,"Won"
 "2026-12-31 03:56","Will Leeds United FC win on 2027-01-01?","No","Soccer","Flaznorp",0.16,0.34,0.16,0.00,"Open"
 "2026-12-31 03:56","Will Al Ittihad Saudi Club win on 2026-12-31?","No","Other","Flaznorp",0.44,1.19,1.19,0.75,"Won"
-"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.62,-0.04,"Open"
+"2026-12-31 03:57","Spread: Gonzaga Bulldogs (-32.5)","Cornell Big Red","Sports (other)","Flaznorp",1.66,3.28,1.64,-0.02,"Open"
 "2026-12-31 04:00","Heat vs. Thunder: O/U 236.5","Over","NBA","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:00","Spread: Stony Brook Seawolves (-6.5)","Monmouth Hawks","Sports (other)","Flaznorp",0.41,0.91,0.91,0.50,"Won"
 "2026-12-31 04:02","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 176.5","Under","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 04:05","Toronto Maple Leafs vs. Los Angeles Kings","Los Angeles Kings","NHL","bobobobooo",1.31,4.96,4.96,3.65,"Won"
 "2026-12-31 04:08","Florida International Golden Panthers vs. New Mexico State Aggies: O/U 155.5","Under","Sports (other)","Flaznorp",0.28,0.57,0.57,0.29,"Won"
 "2026-12-31 04:19","St. Louis Blues vs. Vegas Golden Knights: O/U 3.5","Under","NHL","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.73,0.06,"Open"
+"2026-12-31 04:33","Connecticut Huskies vs. Butler Bulldogs: O/U 155.5","Under","Sports (other)","Flaznorp",0.67,0.88,0.70,0.03,"Open"
 "2026-12-31 04:48","Magic vs. Pacers: O/U 202.5","Over","NBA","Flaznorp",0.83,1.02,1.02,0.19,"Won"
 "2026-12-31 04:57","Portland State Vikings vs. Montana State Bobcats: O/U 148.5","Under","Sports (other)","Flaznorp",9.91,20.41,0.00,-9.91,"Lost"
 "2026-12-31 05:00","Tennessee State Tigers vs. Southern Indiana Screaming Eagles: O/U 137.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -309,7 +309,7 @@
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5","Over","Politics","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5","Over","Politics","Flaznorp",2.03,3.01,0.00,-2.03,"Lost"
 "2026-12-31 16:58","Spread: Florida (-1.5)","Florida","College Football","Multicoloured-Serf",0.34,0.71,0.00,-0.34,"Lost"
-"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.34,-0.16,"Open"
+"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,6.29,-0.21,"Open"
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,0.77,-0.04,"Open"
 "2026-12-31 17:33","Spread: Elon Phoenix (-7.5)","Elon Phoenix","Sports (other)","Flaznorp",0.26,0.59,0.00,-0.26,"Lost"
 "2026-12-31 19:45","Troy Trojans vs. Appalachian State Mountaineers","Appalachian State Mountaineers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -396,8 +396,8 @@
 "2027-01-01 00:13","Western Kentucky Hilltoppers vs. Kennesaw State Owls","Western Kentucky Hilltoppers","Sports (other)","Flaznorp",1.42,5.00,1.40,-0.02,"Open"
 "2027-01-01 00:15","Spread: Wichita State Shockers (-7.5)","North Texas Mean Green","Sports (other)","Flaznorp",0.92,2.11,0.91,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,2754.68,,2809.85,55.17,
+"TOTAL (all bets)",,,,,2754.68,,2809.79,55.11,
 "Fees paid (already in P&L)",,,,,,,23.77,,
 "Cash on hand",,,,,,,31.37,,
-"Account value",,,,,165.00,,220.17,55.17,"P&L vs $165 start"
-"Updated 2027-01-01 00:16 UTC · paper money only"
+"Account value",,,,,165.00,,220.11,55.11,"P&L vs $165 start"
+"Updated 2027-01-01 00:17 UTC · paper money only"
