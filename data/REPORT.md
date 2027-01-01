@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 04:53:21 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $213.21 | **$48.21** | $29.14 | $49.37 | $24.40 | 46 | 162 / 133 / 88 |
+| $213.19 | **$48.19** | $22.75 | $49.37 | $24.41 | 48 | 162 / 133 / 88 |
 
 ## Open bets
 
@@ -20,6 +20,7 @@ _Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US pric
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.85 | Flaznorp |
 | Spread: Thunder (-5.5) | Thunder | $6.70 | $6.62 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.29 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $5.59 | Flaznorp |
 | Lakers vs. Pelicans: O/U 226.5 | Under | $5.53 | $5.46 | Flaznorp |
 | Lakers vs. Pelicans | Pelicans | $5.00 | $4.90 | Flaznorp |
 | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.09 | $4.08 | Flaznorp |
@@ -36,7 +37,7 @@ _Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US pric
 | Spread: Charlotte 49ers (-2.5) | Florida Atlantic Owls | $1.54 | $1.53 | Flaznorp |
 | Spread: UC Santa Barbara Gauchos (-8.5) | UC Santa Barbara Gauchos | $1.43 | $1.41 | Flaznorp |
 | Western Kentucky Hilltoppers vs. Kennesaw State Owls | Western Kentucky Hilltoppers | $1.42 | $1.40 | Flaznorp |
-| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.27 | Flaznorp |
+| Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.31 | $1.26 | Flaznorp |
 | Knicks vs. Suns: O/U 208.5 | Over | $1.31 | $1.30 | Flaznorp |
 | Connecticut Huskies vs. Butler Bulldogs | Butler Bulldogs | $1.19 | $1.17 | Flaznorp |
 | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $0.92 | $0.92 | Flaznorp |
@@ -44,6 +45,7 @@ _Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US pric
 | North Texas Mean Green vs. Wichita State Shockers | North Texas Mean Green | $0.87 | $0.85 | Flaznorp |
 | Will Al Fateh Saudi Club win on 2027-01-01? | No | $0.81 | $0.78 | Flaznorp |
 | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 | $0.81 | Flaznorp |
+| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.79 | Flaznorp |
 | Ravens vs. Bengals | Ravens | $0.78 | $0.77 | Multicoloured-Serf |
 | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 | $0.74 | Flaznorp |
 | Spread: Bengals (-10.5) | Ravens | $0.59 | $1.16 | 0xa2cced8b |
@@ -61,6 +63,8 @@ _Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 04:53 | BUY | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 |  | trader paid 0.87 · trader bet $6 vs usual $38 (0.2x) · Polymarket US tsc-cbb-fair-rider-2027-01-01-121pt5 · 0.89 contracts avg 0.89 · fee $0.00 |
+| 01-01 04:53 | BUY | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 |  | trader paid 0.87 · trader bet $43 vs usual $38 (1.1x) · Polymarket US tsc-cbb-drake-murst-2027-01-01-135pt5 · 6.28 contracts avg 0.89 · fee $0.01 |
 | 01-01 04:51 | SETTLED | New York Rangers vs. Dallas Stars | Dallas Stars | $0.00 | -$1.12 | market resolved: lost (Polymarket US) |
 | 01-01 04:48 | SETTLED | Nets vs. Kings: O/U 222.5 | Over | $8.54 | $4.14 | market resolved: won (Polymarket US) |
 | 01-01 04:48 | SETTLED | Spread: Knicks (-2.5) | Knicks | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
@@ -99,5 +103,3 @@ _Updated Fri, 01 Jan 2027 04:52:19 GMT · paper money only · Polymarket US pric
 | 01-01 03:10 | BUY | Tennessee State Tigers vs. Southern Indiana Screaming Eagles | Southern Indiana Screaming Eagles | $0.11 |  | trader paid 0.049 · trader bet $2 vs usual $73 (0.0x) · Polymarket US aec-cbb-tenst-usi-2026-12-31 · 2.2 contracts avg 0.05 · fee $0.00 |
 | 01-01 03:08 | BUY | Spread: Idaho Vandals (-6.5) | Idaho Vandals | $0.81 |  | trader paid 0.95 · trader bet $5 vs usual $29 (0.2x) · Polymarket US asc-cbb-dxst-idaho-2026-12-31-pos-6pt5 · 0.84 contracts avg 0.96 · fee $0.00 |
 | 01-01 03:05 | BUY | Winnipeg Jets vs. Calgary Flames: O/U 8.5 | Over | $0.75 |  | trader paid 0.03 · trader bet $5 vs usual $36 (0.1x) · Polymarket US tsc-nhl-wpg-cgy-2026-12-31-8pt5 · 24.66 contracts avg 0.03 · fee $0.01 |
-| 01-01 03:05 | BUY | Winnipeg Jets vs. Calgary Flames: O/U 3.5 | Under | $0.00 |  | Polymarket US /markets/tsc-nhl-wpg-cgy-2026-12-31-3pt5/book -> rate limited |
-| 01-01 03:04 | BUY | UC Santa Barbara Gauchos vs. California Baptist Lancers | UC Santa Barbara Gauchos | $3.22 |  | trader paid 0.68 · trader bet $23 vs usual $36 (0.6x) · Polymarket US aec-cbb-uscb-cabap-2026-12-31 · 4.77 contracts avg 0.67 · fee $0.02 |
