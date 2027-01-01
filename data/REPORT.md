@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 05:07:43 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 05:08:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $192.22 | **$27.22** | $40.99 | $28.87 | $24.45 | 42 | 166 / 136 / 88 |
+| $192.22 | **$27.22** | $40.99 | $28.87 | $24.45 | 42 | 168 / 136 / 88 |
 
 ## Open bets
 
@@ -57,6 +57,8 @@ _Updated Fri, 01 Jan 2027 05:07:43 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-01 05:08 | SETTLED | Southern Utah Thunderbirds vs. Eastern Washington Eagles: O/U 171.5 | Over | $14.58 | $5.47 | market resolved: won (Polymarket US) |
+| 01-01 05:08 | SETTLED | Spread: Creighton Bluejays (-7.5) | Creighton Bluejays | $4.74 | $0.65 | market resolved: won (Polymarket US) |
 | 01-01 05:06 | BUY | Spread: Siena Saints (-6.5) | Iona Gaels | $0.96 |  | trader paid 0.4199999558 · trader bet $2 vs usual $11 (0.2x) · Polymarket US asc-cbb-iona-siena-2027-01-01-pos-6pt5 · 2.13 contracts avg 0.43 · fee $0.04 |
 | 01-01 05:06 | SETTLED | Spread: Eastern Washington Eagles (-28.5) | Southern Utah Thunderbirds | $8.69 | $0.25 | market resolved: won (Polymarket US) |
 | 01-01 05:06 | SETTLED | Marquette Golden Eagles vs. Creighton Bluejays: O/U 169.5 | Over | $4.95 | $1.66 | market resolved: won (Polymarket US) |
@@ -95,5 +97,3 @@ _Updated Fri, 01 Jan 2027 05:07:43 GMT · paper money only · Polymarket US pric
 | 01-01 03:38 | BUY | Spread: Celtics (-24.5) | Jazz | $0.00 |  | Polymarket US /markets/asc-nba-bos-uta-2027-01-01-neg-24pt5/book -> rate limited |
 | 01-01 03:37 | SETTLED | North Texas Mean Green vs. Wichita State Shockers: O/U 127.5 | Over | $26.51 | $2.30 | market resolved: won (Polymarket US) |
 | 01-01 03:37 | SETTLED | Spread: Lakers (-14.5) | Lakers | $0.00 | -$0.74 | market resolved: lost (Polymarket US) |
-| 01-01 03:37 | BUY | Spread: Tennessee State Tigers (-11.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-11pt5/book -> rate limited |
-| 01-01 03:31 | BUY | Spread: Tennessee State Tigers (-15.5) | Tennessee State Tigers | $0.00 |  | Polymarket US /markets/asc-cbb-tenst-usi-2026-12-31-neg-15pt5/book -> rate limited |
