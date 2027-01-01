@@ -24909,5 +24909,22 @@
     "pnl": null,
     "sourceTx": "0xfc6e37adf41f561d79e8c8f9b84513c62406f009a5e5ae952a6b3ce2423e1f63",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:705469185261774392410388569755873020043636427899187982368743059867941470209",
+    "time": 1798781689094,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Connecticut Huskies vs. Butler Bulldogs",
+    "slug": "cbb-uconn-butl-2026-12-31",
+    "outcome": "Butler Bulldogs",
+    "asset": "705469185261774392410388569755873020043636427899187982368743059867941470209",
+    "price": 0,
+    "shares": 7.31,
+    "usd": 0,
+    "pnl": -1.1896,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

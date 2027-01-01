@@ -2,7 +2,7 @@
   "mode": "paper",
   "startingCash": 165,
   "cash": 86.2295,
-  "realizedPnl": 29.4103,
+  "realizedPnl": 28.2207,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5295,7 +5295,7 @@
       "cost": 6.4977,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798737254477,
-      "lastPrice": 0.583,
+      "lastPrice": 0.6,
       "game": "epl-bre-cry-2027-01-02",
       "crypto": false,
       "question": "epl-bre-cry-2027-01-02:moneyline",
@@ -5313,31 +5313,13 @@
       "cost": 0.815,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798738061674,
-      "lastPrice": 0.68,
+      "lastPrice": 0.6626,
       "game": "spl-abh-fat-2027-01-01",
       "crypto": false,
       "question": "spl-abh-fat-2027-01-01:moneyline",
       "usSlug": "atc-spl-abh-fat-2027-01-01-fat",
       "usLong": false,
       "fees": 0.01
-    },
-    "705469185261774392410388569755873020043636427899187982368743059867941470209": {
-      "asset": "705469185261774392410388569755873020043636427899187982368743059867941470209",
-      "conditionId": "0x018f480a6932fb6c33a64985d7f23c665b000000000000000000000000000000",
-      "title": "Connecticut Huskies vs. Butler Bulldogs",
-      "slug": "cbb-uconn-butl-2026-12-31",
-      "outcome": "Butler Bulldogs",
-      "shares": 7.31,
-      "cost": 1.1896,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798764189477,
-      "lastPrice": 0.16,
-      "game": "cbb-uconn-butl-2026-12-31",
-      "crypto": false,
-      "question": "cbb-uconn-butl-2026-12-31:moneyline",
-      "usSlug": "aec-cbb-uconn-butl-2026-12-31",
-      "usLong": false,
-      "fees": 0.02
     },
     "597283127676102135822979652346144811255963968256781108550666726122643783681": {
       "asset": "597283127676102135822979652346144811255963968256781108550666726122643783681",
@@ -5718,7 +5700,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798781660205,
+  "updatedAt": 1798781701751,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
