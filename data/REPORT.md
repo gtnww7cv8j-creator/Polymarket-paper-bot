@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Fri, 01 Jan 2027 22:04:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Fri, 01 Jan 2027 22:05:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.52 | **$9.52** | $33.24 | $13.58 | $26.82 | 36 | 188 / 153 / 93 |
+| $174.28 | **$9.28** | $33.24 | $13.58 | $26.82 | 36 | 188 / 153 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.82 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $6.31 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $6.24 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.59 | Flaznorp |
-| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $6.22 | Flaznorp |
-| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
+| Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $5.60 | $6.15 | Flaznorp |
+| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
 | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.18 | $3.55 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.93 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
