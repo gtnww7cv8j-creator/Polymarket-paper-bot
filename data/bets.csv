@@ -410,7 +410,7 @@
 "2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.29,0.15,"Won"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
-"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.81,-0.05,"Open"
+"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,7.90,0.04,"Open"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.00,-0.87,"Lost"
 "2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,0.00,-8.50,"Lost"
 "2027-01-01 03:04","UC Santa Barbara Gauchos vs. California Baptist Lancers","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",3.22,4.77,4.77,1.55,"Won"
@@ -469,8 +469,8 @@
 "2027-01-01 20:45","Magic vs. Pistons: O/U 212.5","Under","NBA","Multicoloured-Serf",0.03,0.05,0.03,0.00,"Open"
 "2027-01-01 21:14","BYU vs. Georgia","Georgia","College Football","Multicoloured-Serf",15.53,17.31,15.41,-0.12,"Open"
 
-"TOTAL (all bets)",,,,,2973.72,,2981.96,8.25,
+"TOTAL (all bets)",,,,,2973.72,,2982.06,8.34,
 "Fees paid (already in P&L)",,,,,,,26.81,,
 "Cash on hand",,,,,,,7.36,,
-"Account value",,,,,165.00,,173.25,8.25,"P&L vs $165 start"
-"Updated 2027-01-01 21:55 UTC · paper money only"
+"Account value",,,,,165.00,,173.34,8.34,"P&L vs $165 start"
+"Updated 2027-01-01 21:56 UTC · paper money only"
