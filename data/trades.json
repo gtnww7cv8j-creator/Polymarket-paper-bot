@@ -21353,24 +21353,6 @@
     "reason": "trader paid 0.4900001785 · trader bet $1 vs usual $16 (0.1x) · Polymarket US asc-nfl-den-ne-2027-01-03-neg-2pt5 · 0.61 contracts avg 0.485 · fee $0.01"
   },
   {
-    "id": "0x77e03511fc89f6f854a2b236ffb6a4a40de619c4b29891624f627d894aa350a0:551620675633338227961555421841921939787955923196723018210141972673532526593:BUY",
-    "time": 1798874371730,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-    "traderName": "Flaznorp",
-    "title": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
-    "slug": "wta-mikulsk-arango-2027-01-01",
-    "outcome": "Emiliana Arango",
-    "asset": "551620675633338227961555421841921939787955923196723018210141972673532526593",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x77e03511fc89f6f854a2b236ffb6a4a40de619c4b29891624f627d894aa350a0",
-    "reason": "not following this trader (your call); only their sells on bets we hold are copied"
-  },
-  {
     "id": "0x4dff07c95b5e1281cadfad3e1ed7fa0993553800bcdd632fb8e1d4fe75a9d679:747742313387846772528340022390522882194191630338716315211989239802701545473:BUY",
     "time": 1798874371741,
     "status": "SKIPPED",
@@ -26751,5 +26733,41 @@
     "pnl": null,
     "sourceTx": "0xfa5da8a7e5c356627b1269b8fb0fde80e912b1172c5d4a8fb012e876c7ef5833",
     "reason": "price 0.997 outside 0.02-0.98"
+  },
+  {
+    "id": "0xf67ef300c0ea26717124697dd367b1b2f37e44ca6fe1f7ca6c7e6b1b02f7fe77:1347785691542589195568197889670553199714959596111783661080815642777334318593:BUY",
+    "time": 1798875616354,
+    "status": "FAILED",
+    "side": "BUY",
+    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
+    "traderName": "e46m3",
+    "title": "Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?",
+    "slug": "highest-temperature-in-san-francisco-on-january-3-2027-58f-59f",
+    "outcome": "No",
+    "asset": "1347785691542589195568197889670553199714959596111783661080815642777334318593",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0xf67ef300c0ea26717124697dd367b1b2f37e44ca6fe1f7ca6c7e6b1b02f7fe77",
+    "reason": "Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited"
+  },
+  {
+    "id": "0x0acba62984da409559732dc22ee12607ec775e7fd297632037f95ec9c5de1e41:577051435987479290362415416429833925034864780381555204222971683072133562369:SELL",
+    "time": 1798875618437,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x6ac3d218dc5fe6a943a2a560734f66b2006d9c6f",
+    "traderName": "0x3cdE8864B83064B6C3Fea5e28453026F96a46Fc0-1779887524769",
+    "title": "Bitcoin Up or Down - January 2, 2:35AM-2:40AM ET",
+    "slug": "btc-updown-5m-1798875300",
+    "outcome": "Down",
+    "asset": "577051435987479290362415416429833925034864780381555204222971683072133562369",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x0acba62984da409559732dc22ee12607ec775e7fd297632037f95ec9c5de1e41",
+    "reason": "no matching position to sell"
   }
 ]

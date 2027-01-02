@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 07:40:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 07:41:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.71 | **-$18.29** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 93 |
+| $146.68 | **-$18.32** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 94 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Sat, 02 Jan 2027 07:40:10 GMT · paper money only · Polymarket US pric
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.72 | Flaznorp |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
@@ -31,6 +31,7 @@ _Updated Sat, 02 Jan 2027 07:40:10 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 07:40 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on January 3? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited |
 | 01-02 05:07 | BUY | Spread: Broncos (-2.5) | Patriots | $0.31 |  | trader paid 0.4900001785 · trader bet $1 vs usual $16 (0.1x) · Polymarket US asc-nfl-den-ne-2027-01-03-neg-2pt5 · 0.61 contracts avg 0.485 · fee $0.01 |
 | 01-02 05:03 | SETTLED | Spread: Celtics (-24.5) | Jazz | $25.34 | $1.99 | market resolved: won (Polymarket US) |
 | 01-02 05:02 | SETTLED | Celtics vs. Jazz | Jazz | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
@@ -70,4 +71,3 @@ _Updated Sat, 02 Jan 2027 07:40:10 GMT · paper money only · Polymarket US pric
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:29 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:20 | BUY | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 |  | trader paid 0.49 · trader bet $2492 vs usual $219 (11.4x) · Polymarket US tsc-nba-sa-was-2027-01-01-221pt5 · 34.97 contracts avg 0.48 · fee $0.61 |
-| 01-01 22:14 | BUY | Celtics vs. Jazz | Jazz | $5.00 |  | trader paid 0.26 · trader bet $688 vs usual $688 (1.0x) · Polymarket US aec-nba-bos-uta-2027-01-01-v2 · 18.23 contracts avg 0.261 · fee $0.24 |
