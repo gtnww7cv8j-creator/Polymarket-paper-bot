@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 03:58:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 03:59:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $178.09 | **$13.09** | $4.68 | $21.83 | $29.09 | 28 | 197 / 159 / 93 |
+| $178.07 | **$13.07** | $4.68 | $15.30 | $29.09 | 27 | 197 / 160 / 93 |
 
 ## Open bets
 
@@ -20,7 +20,6 @@ _Updated Sat, 02 Jan 2027 03:58:54 GMT · paper money only · Polymarket US pric
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $9.08 | Multicoloured-Serf |
 | Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $8.35 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $0.02 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
@@ -43,6 +42,7 @@ _Updated Sat, 02 Jan 2027 03:58:54 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 03:59 | SETTLED | Mavericks vs. Rockets | Rockets | $0.00 | -$6.53 | market resolved: lost (Polymarket US) |
 | 01-02 03:50 | BUY | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 |  | trader paid 0.52 · trader bet $19 vs usual $10 (1.9x) · Polymarket US asc-sea-rom-fro-2027-01-02-neg-1pt5 · 17.13 contracts avg 0.53 · fee $0.30 |
 | 01-02 03:49 | SETTLED | Magic vs. Pistons: O/U 212.5 | Under | $0.00 | -$0.03 | market resolved: lost (Polymarket US) |
 | 01-02 03:49 | SETTLED | Spread: Georgia (-17.5) | Georgia | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
@@ -82,4 +82,3 @@ _Updated Sat, 02 Jan 2027 03:58:54 GMT · paper money only · Polymarket US pric
 | 01-01 20:43 | SETTLED | Spread: Notre Dame (-10.5) | Notre Dame | $0.29 | $0.15 | market resolved: won (Polymarket US) |
 | 01-01 20:42 | BUY | Spread: Georgia (-17.5) | Georgia | $0.75 |  | trader paid 0.53 · trader bet $4 vs usual $27 (0.2x) · Polymarket US asc-cfb-byu-ga-2027-01-01-pos-17pt5 · 1.37 contracts avg 0.53 · fee $0.02 |
 | 01-01 19:21 | BUY | Celtics vs. Jazz: O/U 224.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited |
-| 01-01 19:21 | BUY | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 |  | trader paid 0.54 · trader bet $4 vs usual $840 (0.0x) · Polymarket US aec-nhl-bos-chi-2027-01-01 · 0.03 contracts avg 0.54 · fee $0.00 |
