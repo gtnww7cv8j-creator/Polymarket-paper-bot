@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:04:55 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:05:57 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.00 | **$9.00** | $22.59 | $15.42 | $27.67 | 34 | 192 / 154 / 93 |
+| $174.15 | **$9.15** | $22.59 | $15.42 | $27.67 | 34 | 192 / 154 / 93 |
 
 ## Open bets
 
@@ -15,11 +15,11 @@ _Updated Sat, 02 Jan 2027 00:04:55 GMT · paper money only · Polymarket US pric
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.18 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.58 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.81 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $6.35 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $6.30 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.81 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
@@ -30,7 +30,7 @@ _Updated Sat, 02 Jan 2027 00:04:55 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.85 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
-| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.68 | Flaznorp |
+| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.77 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Spread: Spurs (-24.5) | Wizards | $0.58 | $0.12 | Flaznorp |
