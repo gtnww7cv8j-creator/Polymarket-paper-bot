@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:44:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:45:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $176.34 | **$11.34** | $9.32 | $17.53 | $28.63 | 34 | 194 / 154 / 93 |
+| $176.55 | **$11.55** | $9.32 | $17.53 | $28.63 | 34 | 194 / 154 / 93 |
 
 ## Open bets
 
@@ -18,10 +18,10 @@ _Updated Sat, 02 Jan 2027 00:44:15 GMT · paper money only · Polymarket US pric
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $6.32 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $6.38 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
-| Spread: Pistons (-7.5) | Pistons | $6.29 | $5.81 | Flaznorp |
+| Spread: Pistons (-7.5) | Pistons | $6.29 | $5.94 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.86 | Flaznorp |
@@ -30,7 +30,7 @@ _Updated Sat, 02 Jan 2027 00:44:15 GMT · paper money only · Polymarket US pric
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.91 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
-| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.85 | Flaznorp |
+| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.88 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
