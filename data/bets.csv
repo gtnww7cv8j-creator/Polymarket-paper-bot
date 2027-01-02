@@ -437,7 +437,7 @@
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.58,-0.26,"Open"
-"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.95,-0.48,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.67,-0.76,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.41,-0.57,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.00,-0.31,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
@@ -477,8 +477,8 @@
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,11.90,2.92,"Won"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,8.91,-0.47,"Open"
 
-"TOTAL (all bets)",,,,,3032.59,,3015.64,-16.96,
+"TOTAL (all bets)",,,,,3032.59,,3015.35,-17.24,
 "Fees paid (already in P&L)",,,,,,,29.09,,
 "Cash on hand",,,,,,,48.94,,
-"Account value",,,,,165.00,,148.04,-16.96,"P&L vs $165 start"
-"Updated 2027-01-02 04:27 UTC · paper money only"
+"Account value",,,,,165.00,,147.76,-17.24,"P&L vs $165 start"
+"Updated 2027-01-02 04:28 UTC · paper money only"
