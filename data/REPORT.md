@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:42:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:43:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $179.41 | **$14.41** | $1.60 | $14.31 | $34.77 | 32 | 209 / 170 / 96 |
+| $179.36 | **$14.36** | $0.51 | $14.31 | $34.82 | 33 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Sat, 02 Jan 2027 17:42:23 GMT · paper money only · Polymarket US pric
 | Will Liverpool FC win on 2027-01-02? | No | $1.61 | $1.56 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.37 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
+| Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.84 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.70 | Flaznorp |
@@ -47,6 +48,7 @@ _Updated Sat, 02 Jan 2027 17:42:23 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:42 | BUY | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 |  | trader paid 0.3500000049 · trader bet $11 vs usual $49 (0.2x) · Polymarket US asc-nhl-tor-sj-2027-01-02-neg-1pt5 · 2.91 contracts avg 0.36 · fee $0.05 |
 | 01-02 17:32 | BUY | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 |  | trader paid 0.49 · trader bet $49 vs usual $62 (0.8x) · Polymarket US aec-nhl-buf-tb-2027-01-02 · 7.62 contracts avg 0.5 · fee $0.13 |
 | 01-02 17:19 | BUY | Spread: Timberwolves (-2.5) | Pacers | $0.68 |  | trader paid 0.4800000208 · trader bet $9 vs usual $67 (0.1x) · Polymarket US asc-nba-min-ind-2027-01-02-neg-2pt5 · 1.34 contracts avg 0.49 · fee $0.02 |
 | 01-02 17:19 | BUY | Cavaliers vs. Hornets | Cavaliers | $1.00 |  | trader paid 0.5100000103 · trader bet $13 vs usual $67 (0.2x) · Polymarket US aec-nba-cle-cha-2027-01-02-v2 · 1.86 contracts avg 0.52 · fee $0.03 |
@@ -86,4 +88,3 @@ _Updated Sat, 02 Jan 2027 17:42:23 GMT · paper money only · Polymarket US pric
 | 01-02 11:38 | BUY | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 |  | trader paid 0.62 · trader bet $150 vs usual $2 (88.3x) · Polymarket US tsc-epl-bha-mnu-2027-01-02-2pt5 · 22.68 contracts avg 0.63 · fee $0.37 |
 | 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
 | 01-02 07:40 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on January 3? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited |
-| 01-02 05:07 | BUY | Spread: Broncos (-2.5) | Patriots | $0.31 |  | trader paid 0.4900001785 · trader bet $1 vs usual $16 (0.1x) · Polymarket US asc-nfl-den-ne-2027-01-03-neg-2pt5 · 0.61 contracts avg 0.485 · fee $0.01 |
