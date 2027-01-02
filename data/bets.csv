@@ -433,12 +433,12 @@
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.00,-0.96,"Lost"
 "2027-01-01 05:30","Leeds United FC vs. Everton FC: O/U 5.5","Under","Soccer","Flaznorp",4.68,4.86,4.86,0.18,"Won"
 "2027-01-01 05:35","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5","Under","Sports (other)","Flaznorp",3.80,4.33,4.33,0.53,"Won"
-"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
+"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.31,-0.03,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.14,0.30,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.04,0.06,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.64,-0.34,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
@@ -485,8 +485,8 @@
 "2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.65,-1.37,"Open"
 "2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.18,-0.07,"Open"
 
-"TOTAL (all bets)",,,,,3095.63,,3075.60,-20.03,
+"TOTAL (all bets)",,,,,3095.63,,3075.21,-20.42,
 "Fees paid (already in P&L)",,,,,,,31.22,,
 "Cash on hand",,,,,,,11.25,,
-"Account value",,,,,165.00,,144.97,-20.03,"P&L vs $165 start"
-"Updated 2027-01-02 13:33 UTC · paper money only"
+"Account value",,,,,165.00,,144.58,-20.42,"P&L vs $165 start"
+"Updated 2027-01-02 13:34 UTC · paper money only"
