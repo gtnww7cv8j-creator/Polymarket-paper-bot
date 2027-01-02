@@ -433,10 +433,10 @@
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.00,-0.96,"Lost"
 "2027-01-01 05:30","Leeds United FC vs. Everton FC: O/U 5.5","Under","Soccer","Flaznorp",4.68,4.86,4.86,0.18,"Won"
 "2027-01-01 05:35","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5","Under","Sports (other)","Flaznorp",3.80,4.33,4.33,0.53,"Won"
-"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
+"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.31,-0.03,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
-"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.80,-0.04,"Open"
+"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.76,-0.08,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.04,0.06,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
@@ -481,8 +481,8 @@
 "2027-01-02 10:24","Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5","Under","Soccer","Multicoloured-Serf",1.16,2.49,1.03,-0.13,"Open"
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,13.92,-0.74,"Open"
 
-"TOTAL (all bets)",,,,,3048.72,,3029.73,-18.99,
+"TOTAL (all bets)",,,,,3048.72,,3029.70,-19.02,
 "Fees paid (already in P&L)",,,,,,,29.51,,
 "Cash on hand",,,,,,,58.16,,
-"Account value",,,,,165.00,,146.01,-18.99,"P&L vs $165 start"
-"Updated 2027-01-02 12:04 UTC · paper money only"
+"Account value",,,,,165.00,,145.98,-19.02,"P&L vs $165 start"
+"Updated 2027-01-02 12:05 UTC · paper money only"
