@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 19:57:30 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 19:58:32 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.25 | **$9.25** | $2.14 | $15.93 | $35.74 | 31 | 212 / 173 / 96 |
+| $173.39 | **$8.39** | $2.14 | $14.32 | $35.74 | 30 | 212 / 174 / 96 |
 
 ## Open bets
 
@@ -12,31 +12,30 @@ _Updated Sat, 02 Jan 2027 19:57:30 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $18.11 | $17.63 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Oklahoma vs. Wisconsin | Oklahoma | $17.52 | $16.61 | Multicoloured-Serf |
-| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.93 | taylorsversion |
+| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.45 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $16.20 | taylorsversion |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
-| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.34 | taylorsversion |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.87 | Flaznorp |
-| Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
-| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
+| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.87 | taylorsversion |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.33 | Flaznorp |
+| Knicks vs. Nuggets | Nuggets | $9.33 | $8.99 | Multicoloured-Serf |
+| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.20 | taylorsversion |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.90 | BreakTheBank |
-| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.22 | Multicoloured-Serf |
+| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.11 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
-| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.54 | Flaznorp |
-| Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.10 | taylorsversion |
-| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
+| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.80 | Flaznorp |
+| Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.09 | taylorsversion |
+| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.15 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
-| Will Liverpool FC win on 2027-01-02? | No | $1.61 | $1.56 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
-| Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
+| Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.12 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
-| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
+| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.37 | Multicoloured-Serf |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
-| St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.27 | taylorsversion |
-| Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.25 | Multicoloured-Serf |
+| St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.26 | taylorsversion |
+| Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.21 | Multicoloured-Serf |
 | Commanders vs. Jaguars | Commanders | $0.21 | $0.20 | BreakTheBank |
 | Spread: FC Barcelona (-2.5) | RCD Espanyol de Barcelona | $0.12 | $0.12 | Multicoloured-Serf |
 | Timberwolves vs. Pacers | Pacers | $0.08 | $0.08 | Multicoloured-Serf |
@@ -46,6 +45,7 @@ _Updated Sat, 02 Jan 2027 19:57:30 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 19:57 | SETTLED | Will Liverpool FC win on 2027-01-02? | No | $0.00 | -$1.61 | market resolved: lost (Polymarket US) |
 | 01-02 19:55 | BUY | Oklahoma vs. Wisconsin | Oklahoma | $17.52 |  | trader paid 0.22 · trader bet $2307 vs usual $183 (12.6x) · Polymarket US aec-cfb-okl-wisc-2027-01-02 · 77.25 contracts avg 0.215 · fee $0.91 |
 | 01-02 19:54 | SETTLED | Spread: AS Roma (-1.5) | Frosinone Calcio | $17.13 | $7.75 | market resolved: won (Polymarket US) |
 | 01-02 19:52 | SETTLED | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.52 | $0.32 | market resolved: won (Polymarket US) |
@@ -85,4 +85,3 @@ _Updated Sat, 02 Jan 2027 19:57:30 GMT · paper money only · Polymarket US pric
 | 01-02 14:34 | BUY | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 |  | trader paid 0.81 · trader bet $442 vs usual $442 (1.0x) · Polymarket US tsc-epl-bre-cry-2027-01-02-1pt5 · 6.02 contracts avg 0.82 · fee $0.06 |
 | 01-02 14:18 | BUY | Knicks vs. Nuggets | Nuggets | $9.33 |  | trader paid 0.6 · trader bet $78 vs usual $42 (1.9x) · Polymarket US aec-nba-ny-den-2027-01-02-v2 · 14.98 contracts avg 0.606 · fee $0.25 |
 | 01-02 14:05 | BUY | Spread: Jaguars (-6.5) | Commanders | $6.40 |  | trader paid 0.49 · trader bet $784 vs usual $613 (1.3x) · Polymarket US asc-nfl-was-jax-2027-01-02-pos-6pt5 · 12.48 contracts avg 0.495 · fee $0.22 |
-| 01-02 14:05 | SETTLED | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $22.68 | $8.02 | market resolved: won (Polymarket US) |
