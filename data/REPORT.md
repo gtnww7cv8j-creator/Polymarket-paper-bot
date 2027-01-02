@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 03:52:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 03:53:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $178.01 | **$13.01** | $4.68 | $21.83 | $29.09 | 28 | 197 / 159 / 93 |
+| $178.37 | **$13.37** | $4.68 | $21.83 | $29.09 | 28 | 197 / 159 / 93 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Sat, 02 Jan 2027 03:52:40 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $9.08 | Multicoloured-Serf |
 | Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.99 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $8.35 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $0.02 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
