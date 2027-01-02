@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 15:20:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 15:21:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.65 | **$8.65** | $8.87 | $4.41 | $33.14 | 30 | 205 / 167 / 95 |
+| $173.28 | **$8.28** | $8.87 | $4.41 | $33.14 | 30 | 205 / 167 / 95 |
 
 ## Open bets
 
@@ -18,8 +18,8 @@ _Updated Sat, 02 Jan 2027 15:20:18 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.87 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $9.08 | Multicoloured-Serf |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $3.74 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.58 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $3.64 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.18 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.78 | Multicoloured-Serf |
 | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 | $4.94 | BreakTheBank |
@@ -35,7 +35,7 @@ _Updated Sat, 02 Jan 2027 15:20:18 GMT · paper money only · Polymarket US pric
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.73 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.77 | Flaznorp |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 | $0.12 | Multicoloured-Serf |
