@@ -26248,5 +26248,22 @@
     "pnl": null,
     "sourceTx": "0x9fd6ae1e56c622ce645126688a9814b80d6fbb5dfd8c8f47b5c79d93e7e20c28",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:884489509731254182235986313153459869199566639528582947479793507951037120512",
+    "time": 1798848097532,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "Spread: Chicago Blackhawks (-1.5)",
+    "slug": "nhl-bos-chi-2027-01-01-spread-home-1pt5",
+    "outcome": "Chicago Blackhawks",
+    "asset": "884489509731254182235986313153459869199566639528582947479793507951037120512",
+    "price": 0,
+    "shares": 0.92,
+    "usd": 0,
+    "pnl": -0.24,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

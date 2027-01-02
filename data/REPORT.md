@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:00:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:01:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $174.35 | **$9.35** | $22.59 | $15.66 | $27.67 | 35 | 192 / 153 / 93 |
+| $174.35 | **$9.35** | $22.59 | $15.66 | $27.67 | 35 | 192 / 154 / 93 |
 
 ## Open bets
 
@@ -50,6 +50,7 @@ _Updated Sat, 02 Jan 2027 00:00:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 00:01 | SETTLED | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.00 | -$0.24 | market resolved: lost (Polymarket US) |
 | 01-01 23:56 | SETTLED | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $1.11 | $0.61 | market resolved: won (Polymarket US) |
 | 01-01 23:39 | SETTLED | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.70 | $0.30 | market resolved: won (Polymarket US) |
 | 01-01 23:24 | SETTLED | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.66 | $0.48 | market resolved: won (Polymarket US) |
@@ -89,4 +90,3 @@ _Updated Sat, 02 Jan 2027 00:00:46 GMT · paper money only · Polymarket US pric
 | 01-01 15:59 | SETTLED | Will Al Ahli Saudi Club win on 2027-01-01? | No | $5.01 | $2.27 | market resolved: won (Polymarket US) |
 | 01-01 15:58 | BUY | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 |  | trader paid 0.4300000114 · trader bet $8 vs usual $76 (0.1x) · Polymarket US aec-nhl-nj-ana-2027-01-01 · 1.11 contracts avg 0.43 · fee $0.02 |
 | 01-01 14:57 | BUY | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 |  | trader paid 0.35 · trader bet $1 vs usual $29 (0.0x) · Polymarket US tsc-sea-rom-fro-2027-01-02-3pt5 · 0.52 contracts avg 0.36 · fee $0.01 |
-| 01-01 14:47 | SETTLED | Will Al Fateh Saudi Club win on 2027-01-01? | No | $1.15 | $0.34 | market resolved: won (Polymarket US) |
