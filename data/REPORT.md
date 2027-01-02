@@ -1,21 +1,21 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:07:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:08:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.11 | **-$18.89** | $17.21 | -$6.31 | $31.73 | 25 | 203 / 167 / 94 |
+| $145.71 | **-$19.29** | $17.21 | -$6.31 | $31.73 | 25 | 203 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.14 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.15 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $13.49 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
 | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $9.42 | Multicoloured-Serf |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.27 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.87 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
@@ -31,7 +31,7 @@ _Updated Sat, 02 Jan 2027 14:07:09 GMT · paper money only · Polymarket US pric
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.83 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.77 | Flaznorp |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.18 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
