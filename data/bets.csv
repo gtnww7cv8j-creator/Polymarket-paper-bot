@@ -437,14 +437,14 @@
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
-"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.27,0.29,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.58,-0.85,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.87,-0.11,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
-"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,23.01,6.39,"Open"
+"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,24.09,7.47,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
-"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.74,-0.07,"Open"
+"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.71,-0.10,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
 "2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.83,-0.11,"Open"
 "2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.77,-0.01,"Open"
@@ -492,8 +492,8 @@
 "2027-01-02 14:34","Brentford FC vs. Crystal Palace FC: O/U 1.5","Over","Soccer","BreakTheBank",5.00,6.02,4.94,-0.06,"Open"
 "2027-01-02 14:36","Spread: Arsenal FC (-1.5)","Ipswich Town FC","Soccer","Multicoloured-Serf",0.12,0.29,0.12,-0.00,"Open"
 
-"TOTAL (all bets)",,,,,3126.78,,3130.27,3.49,
+"TOTAL (all bets)",,,,,3126.78,,3131.20,4.41,
 "Fees paid (already in P&L)",,,,,,,32.04,,
 "Cash on hand",,,,,,,20.09,,
-"Account value",,,,,165.00,,168.49,3.49,"P&L vs $165 start"
-"Updated 2027-01-02 14:37 UTC · paper money only"
+"Account value",,,,,165.00,,169.41,4.41,"P&L vs $165 start"
+"Updated 2027-01-02 14:38 UTC · paper money only"
