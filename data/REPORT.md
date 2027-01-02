@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:05:14 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:06:16 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.71 | **$4.71** | $18.11 | $13.40 | $33.88 | 30 | 208 / 169 / 96 |
+| $169.82 | **$4.82** | $18.11 | $13.40 | $33.88 | 30 | 208 / 169 / 96 |
 
 ## Open bets
 
@@ -15,11 +15,11 @@ _Updated Sat, 02 Jan 2027 17:05:14 GMT · paper money only · Polymarket US pric
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $14.07 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.87 | taylorsversion |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.87 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.27 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.39 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.78 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.21 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $4.95 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.05 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.22 | Multicoloured-Serf |
 | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 | $5.96 | BreakTheBank |
@@ -30,7 +30,7 @@ _Updated Sat, 02 Jan 2027 17:05:14 GMT · paper money only · Polymarket US pric
 | Will Liverpool FC win on 2027-01-02? | No | $1.61 | $1.56 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.32 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.05 | taylorsversion |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.70 | Flaznorp |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
