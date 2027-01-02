@@ -1,37 +1,37 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:47:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:48:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.27 | **-$19.73** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
+| $148.28 | **-$16.72** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Oklahoma vs. Wisconsin | Oklahoma | $17.52 | $16.61 | Multicoloured-Serf |
-| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.45 | taylorsversion |
+| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.93 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $15.76 | taylorsversion |
-| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
-| Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
-| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $8.50 | taylorsversion |
+| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.72 | taylorsversion |
+| Mavericks vs. Hawks | Mavericks | $15.09 | $17.48 | Multicoloured-Serf |
+| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $10.00 | taylorsversion |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $6.79 | Flaznorp |
-| Knicks vs. Nuggets | Nuggets | $9.33 | $8.39 | Multicoloured-Serf |
-| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.20 | taylorsversion |
-| Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.15 | BreakTheBank |
-| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $4.87 | Multicoloured-Serf |
+| Knicks vs. Nuggets | Nuggets | $9.33 | $8.13 | Multicoloured-Serf |
+| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.02 | taylorsversion |
+| Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.21 | BreakTheBank |
+| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.07 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.66 | taylorsversion |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.61 | Flaznorp |
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.14 | taylorsversion |
-| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
+| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.15 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $0.70 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.00 | taylorsversion |
 | Colorado Avalanche vs. Vegas Golden Knights | Vegas Golden Knights | $0.70 | $0.67 | taylorsversion |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.58 | Multicoloured-Serf |
-| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.37 | Multicoloured-Serf |
+| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.35 | Multicoloured-Serf |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.26 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.57 | Multicoloured-Serf |
