@@ -433,13 +433,13 @@
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.00,-0.96,"Lost"
 "2027-01-01 05:30","Leeds United FC vs. Everton FC: O/U 5.5","Under","Soccer","Flaznorp",4.68,4.86,4.86,0.18,"Won"
 "2027-01-01 05:35","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 149.5","Under","Sports (other)","Flaznorp",3.80,4.33,4.33,0.53,"Won"
-"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.31,-0.03,"Open"
+"2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
-"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.58,-0.85,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.87,-0.11,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,25.34,8.72,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -494,8 +494,8 @@
 "2027-01-02 14:39","New Jersey Devils vs. Los Angeles Kings","Los Angeles Kings","NHL","taylorsversion",16.59,31.45,16.04,-0.55,"Open"
 "2027-01-02 14:52","Heat vs. Pelicans: O/U 231.5","Over","NBA","Multicoloured-Serf",1.66,3.26,1.60,-0.06,"Open"
 
-"TOTAL (all bets)",,,,,3145.03,,3150.19,5.16,
+"TOTAL (all bets)",,,,,3145.03,,3150.33,5.30,
 "Fees paid (already in P&L)",,,,,,,32.65,,
 "Cash on hand",,,,,,,26.65,,
-"Account value",,,,,165.00,,170.16,5.16,"P&L vs $165 start"
-"Updated 2027-01-02 14:54 UTC · paper money only"
+"Account value",,,,,165.00,,170.30,5.30,"P&L vs $165 start"
+"Updated 2027-01-02 14:55 UTC · paper money only"
