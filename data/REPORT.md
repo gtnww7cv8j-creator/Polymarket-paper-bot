@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 06:16:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 06:17:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.17 | **-$17.83** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 93 |
+| $146.77 | **-$18.23** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 93 |
 
 ## Open bets
 
@@ -12,7 +12,7 @@ _Updated Sat, 02 Jan 2027 06:16:37 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.80 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.04 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.64 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.49 | Flaznorp |
