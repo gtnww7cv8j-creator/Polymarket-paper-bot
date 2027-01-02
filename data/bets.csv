@@ -436,7 +436,7 @@
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
-"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.15,0.31,"Open"
+"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,34.47,17.63,"Won"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.87,-0.11,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
@@ -489,9 +489,10 @@
 "2027-01-02 14:03","Nashville Predators vs. Carolina Hurricanes","Carolina Hurricanes","NHL","taylorsversion",3.19,4.02,3.14,-0.05,"Open"
 "2027-01-02 14:05","Spread: Jaguars (-6.5)","Commanders","NFL","BreakTheBank",6.40,12.48,6.18,-0.22,"Open"
 "2027-01-02 14:18","Knicks vs. Nuggets","Nuggets","NBA","Multicoloured-Serf",9.33,14.98,9.08,-0.25,"Open"
+"2027-01-02 14:34","Brentford FC vs. Crystal Palace FC: O/U 1.5","Over","Soccer","BreakTheBank",5.00,6.02,4.94,-0.06,"Open"
 
-"TOTAL (all bets)",,,,,3121.67,,3128.39,6.72,
-"Fees paid (already in P&L)",,,,,,,31.98,,
-"Cash on hand",,,,,,,7.89,,
-"Account value",,,,,165.00,,171.72,6.72,"P&L vs $165 start"
-"Updated 2027-01-02 14:33 UTC · paper money only"
+"TOTAL (all bets)",,,,,3126.67,,3150.64,23.98,
+"Fees paid (already in P&L)",,,,,,,32.04,,
+"Cash on hand",,,,,,,2.89,,
+"Account value",,,,,165.00,,171.66,6.66,"P&L vs $165 start"
+"Updated 2027-01-02 14:34 UTC · paper money only"
