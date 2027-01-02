@@ -5247,7 +5247,7 @@
       "cost": 0.3394,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798783259178,
-      "lastPrice": 0.5615,
+      "lastPrice": 0.58,
       "game": "lal-rso-osa-2027-01-02",
       "crypto": false,
       "question": "lal-rso-osa-2027-01-02:moneyline",
@@ -5265,7 +5265,7 @@
       "cost": 6.428,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785554187,
-      "lastPrice": 0.3,
+      "lastPrice": 0.2855,
       "game": "sea-rom-fro-2027-01-02",
       "crypto": false,
       "question": "sea-rom-fro-2027-01-02:moneyline",
@@ -5724,7 +5724,7 @@
       "fees": 0.06
     }
   },
-  "updatedAt": 1798902062841,
+  "updatedAt": 1798902116714,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
