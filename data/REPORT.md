@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:56:40 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:57:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $176.54 | **$11.54** | $9.32 | $17.53 | $28.63 | 34 | 194 / 154 / 93 |
+| $176.48 | **$11.48** | $9.32 | $17.53 | $28.63 | 34 | 194 / 154 / 93 |
 
 ## Open bets
 
@@ -18,7 +18,7 @@ _Updated Sat, 02 Jan 2027 00:56:40 GMT · paper money only · Polymarket US pric
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $6.39 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $6.33 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.94 | Flaznorp |
