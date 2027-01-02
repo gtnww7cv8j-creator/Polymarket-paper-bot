@@ -438,8 +438,8 @@
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.80,-0.04,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.64,-0.34,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.04,0.06,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -482,8 +482,8 @@
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,14.29,-0.37,"Open"
 "2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,13.47,-1.09,"Open"
 
-"TOTAL (all bets)",,,,,3063.27,,3043.32,-19.95,
+"TOTAL (all bets)",,,,,3063.27,,3043.60,-19.67,
 "Fees paid (already in P&L)",,,,,,,29.93,,
 "Cash on hand",,,,,,,43.60,,
-"Account value",,,,,165.00,,145.05,-19.95,"P&L vs $165 start"
-"Updated 2027-01-02 12:34 UTC · paper money only"
+"Account value",,,,,165.00,,145.33,-19.67,"P&L vs $165 start"
+"Updated 2027-01-02 12:35 UTC · paper money only"
