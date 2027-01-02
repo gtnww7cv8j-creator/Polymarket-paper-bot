@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 15:35:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 15:47:17 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $175.02 | **$10.02** | $2.08 | $3.26 | $33.34 | 31 | 205 / 168 / 95 |
+| $172.31 | **$7.31** | $2.08 | $3.26 | $33.34 | 31 | 205 / 168 / 95 |
 
 ## Open bets
 
@@ -19,7 +19,7 @@ _Updated Sat, 02 Jan 2027 15:35:46 GMT · paper money only · Polymarket US pric
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.78 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
-| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $5.42 | Flaznorp |
+| Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $2.61 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.58 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.12 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.54 | Multicoloured-Serf |
@@ -31,7 +31,7 @@ _Updated Sat, 02 Jan 2027 15:35:46 GMT · paper money only · Polymarket US pric
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.05 | taylorsversion |
-| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
+| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.96 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.73 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
