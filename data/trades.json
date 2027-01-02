@@ -21130,24 +21130,6 @@
     "reason": "market resolved: lost (Polymarket US)"
   },
   {
-    "id": "0xe8ba68bc668c1814d2b5c764c7077ec0d6c398d284ce58a6c66eeae576057dd1:1322333744243010388761923057382649195671780866227866772254221793329699358209:BUY",
-    "time": 1798862421108,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0x4f1d5ae26fc31472966e951af3183308736d8de2",
-    "traderName": "e46m3",
-    "title": "Will the highest temperature in Hong Kong be 17°C on January 2?",
-    "slug": "highest-temperature-in-hong-kong-on-january-2-2027-17c",
-    "outcome": "No",
-    "asset": "1322333744243010388761923057382649195671780866227866772254221793329699358209",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0xe8ba68bc668c1814d2b5c764c7077ec0d6c398d284ce58a6c66eeae576057dd1",
-    "reason": "price 0.9979999368 outside 0.02-0.98"
-  },
-  {
     "id": "redeem:864512639844998281578255256700930507847259220306009257024226306426048348161",
     "time": 1798862437789,
     "status": "REDEEMED",
@@ -26647,5 +26629,23 @@
     "pnl": null,
     "sourceTx": "0x5656948b4688c408d220d8c32c3793b81d610b4bef8a443ce6fb7acdf4793e3f",
     "reason": "price 0.999 outside 0.02-0.98"
+  },
+  {
+    "id": "0x78cde6d7fb32dad9650c4a7952127abf5a95352391f563e97d4cce307302812f:649779252549762807250115329417147237041196423850910270130204288572515680256:SELL",
+    "time": 1798863204713,
+    "status": "SKIPPED",
+    "side": "SELL",
+    "trader": "0x217d1e586fc68b4543753caf4cb84008a47f1851",
+    "traderName": "0xa07576c5a1f8EDf693d883EE4c5265d4F403857E-1779887213581",
+    "title": "Bitcoin Up or Down - January 1, 11:10PM-11:15PM ET",
+    "slug": "btc-updown-5m-1798863000",
+    "outcome": "Up",
+    "asset": "649779252549762807250115329417147237041196423850910270130204288572515680256",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x78cde6d7fb32dad9650c4a7952127abf5a95352391f563e97d4cce307302812f",
+    "reason": "no matching position to sell"
   }
 ]
