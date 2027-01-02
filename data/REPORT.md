@@ -1,28 +1,29 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 10:24:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 10:25:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.34 | **-$18.66** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 94 |
+| $146.66 | **-$18.34** | $72.82 | -$14.33 | $29.14 | 17 | 202 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.64 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.04 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.13 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.76 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
+| Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $1.12 | Multicoloured-Serf |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -31,6 +32,7 @@ _Updated Sat, 02 Jan 2027 10:24:05 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
 | 01-02 07:40 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on January 3? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited |
 | 01-02 05:07 | BUY | Spread: Broncos (-2.5) | Patriots | $0.31 |  | trader paid 0.4900001785 · trader bet $1 vs usual $16 (0.1x) · Polymarket US asc-nfl-den-ne-2027-01-03-neg-2pt5 · 0.61 contracts avg 0.485 · fee $0.01 |
 | 01-02 05:03 | SETTLED | Spread: Celtics (-24.5) | Jazz | $25.34 | $1.99 | market resolved: won (Polymarket US) |
@@ -70,4 +72,3 @@ _Updated Sat, 02 Jan 2027 10:24:05 GMT · paper money only · Polymarket US pric
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
 | 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
 | 01-01 22:29 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
-| 01-01 22:20 | BUY | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 |  | trader paid 0.49 · trader bet $2492 vs usual $219 (11.4x) · Polymarket US tsc-nba-sa-was-2027-01-01-221pt5 · 34.97 contracts avg 0.48 · fee $0.61 |
