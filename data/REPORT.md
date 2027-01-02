@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 03:34:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 03:35:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.17 | **$16.17** | $14.06 | $23.57 | $28.79 | 30 | 197 / 156 / 93 |
+| $181.17 | **$16.17** | $14.06 | $23.57 | $28.79 | 30 | 197 / 157 / 93 |
 
 ## Open bets
 
@@ -45,6 +45,7 @@ _Updated Sat, 02 Jan 2027 03:34:01 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 03:34 | SETTLED | Spread: 76ers (-13.5) | 76ers | $0.00 | -$0.97 | market resolved: lost (Polymarket US) |
 | 01-02 03:27 | SETTLED | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.00 | -$0.02 | market resolved: lost (Polymarket US) |
 | 01-02 03:19 | SETTLED | Spread: Pistons (-7.5) | Pistons | $12.64 | $6.35 | market resolved: won (Polymarket US) |
 | 01-02 02:12 | SETTLED | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.89 | $0.10 | market resolved: won (Polymarket US) |
@@ -84,4 +85,3 @@ _Updated Sat, 02 Jan 2027 03:34:01 GMT · paper money only · Polymarket US pric
 | 01-01 19:20 | BUY | Celtics vs. Jazz: O/U 224.5 | Over | $0.00 |  | Polymarket US /markets/tsc-nba-bos-uta-2027-01-01-224pt5/book -> rate limited |
 | 01-01 19:07 | BUY | Spread: Marist Red Foxes (-13.5) | Canisius Golden Griffins | $0.00 |  | Polymarket US /markets/asc-cbb-cans-marist-2027-01-01-pos-13pt5/book -> rate limited |
 | 01-01 19:07 | BUY | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 |  | trader paid 0.9 · trader bet $5 vs usual $49 (0.1x) · Polymarket US tsc-epl-lee-eve-2027-01-01-fh-2pt5 · 0.5 contracts avg 0.91 · fee $0.00 |
-| 01-01 19:06 | BUY | Merrimack College Warriors vs. Manhattan Jaspers | Merrimack College Warriors | $0.00 |  | Polymarket US /markets/aec-cbb-merri-manh-2027-01-01/book -> rate limited |

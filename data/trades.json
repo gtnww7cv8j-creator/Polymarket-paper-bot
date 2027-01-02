@@ -26441,5 +26441,22 @@
     "pnl": null,
     "sourceTx": "0xa63689aad9d3d930fb2798555b40eac9018b9a789fb03bb25f77b1ca4a19fc83",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "redeem:508397533832397038415230403484585092489618183028046313687165537456488448000",
+    "time": 1798860896792,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: 76ers (-13.5)",
+    "slug": "nba-phi-mil-2027-01-01-spread-away-13pt5",
+    "outcome": "76ers",
+    "asset": "508397533832397038415230403484585092489618183028046313687165537456488448000",
+    "price": 0,
+    "shares": 2.11,
+    "usd": 0,
+    "pnl": -0.9684,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
