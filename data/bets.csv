@@ -439,7 +439,7 @@
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.97,0.13,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.64,-0.34,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -458,8 +458,8 @@
 "2027-01-01 16:17","Mavericks vs. Rockets: 1H O/U 113.5","Over","NBA","Multicoloured-Serf",0.19,0.38,0.00,-0.19,"Lost"
 "2027-01-01 16:26","Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5","Over","Sports (other)","Flaznorp",1.79,3.76,3.76,1.97,"Won"
 "2027-01-01 16:40","Minnesota Wild vs. Pittsburgh Penguins","Minnesota Wild","NHL","taylorsversion",0.13,0.19,0.19,0.06,"Won"
-"2027-01-01 17:04","Sunderland AFC vs. Hull City AFC: O/U 3.5","Under","Soccer","Flaznorp",1.80,2.17,1.78,-0.02,"Open"
-"2027-01-01 17:13","Spread: Texas (-3.5)","Texas","College Football","Multicoloured-Serf",1.47,2.92,1.34,-0.13,"Open"
+"2027-01-01 17:04","Sunderland AFC vs. Hull City AFC: O/U 3.5","Under","Soccer","Flaznorp",1.80,2.17,1.76,-0.04,"Open"
+"2027-01-01 17:13","Spread: Texas (-3.5)","Texas","College Football","Multicoloured-Serf",1.47,2.92,1.37,-0.09,"Open"
 "2027-01-01 19:06","Merrimack College Warriors vs. Manhattan Jaspers","Merrimack College Warriors","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 19:07","Leeds United FC vs. Everton FC: 1st Half O/U 2.5","Under","Soccer","Flaznorp",0.46,0.50,0.00,-0.46,"Lost"
 "2027-01-01 19:07","Spread: Marist Red Foxes (-13.5)","Canisius Golden Griffins","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -478,15 +478,15 @@
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,8.27,-1.11,"Open"
 "2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.30,-0.01,"Open"
 "2027-01-02 07:40","Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-02 10:24","Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5","Under","Soccer","Multicoloured-Serf",1.16,2.49,0.93,-0.23,"Open"
-"2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,12.31,-2.35,"Open"
-"2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,18.10,3.55,"Open"
-"2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,13.30,-1.78,"Open"
+"2027-01-02 10:24","Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5","Under","Soccer","Multicoloured-Serf",1.16,2.49,0.49,-0.67,"Open"
+"2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,22.43,7.77,"Open"
+"2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,10.17,-4.39,"Open"
+"2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,13.44,-1.65,"Open"
 "2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.65,-1.37,"Open"
-"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.18,-0.07,"Open"
+"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.14,-0.11,"Open"
 
-"TOTAL (all bets)",,,,,3095.63,,3075.03,-20.59,
+"TOTAL (all bets)",,,,,3095.63,,3077.01,-18.62,
 "Fees paid (already in P&L)",,,,,,,31.22,,
 "Cash on hand",,,,,,,11.25,,
-"Account value",,,,,165.00,,144.41,-20.59,"P&L vs $165 start"
-"Updated 2027-01-02 13:45 UTC · paper money only"
+"Account value",,,,,165.00,,146.38,-18.62,"P&L vs $165 start"
+"Updated 2027-01-02 13:46 UTC · paper money only"
