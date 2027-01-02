@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:17:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:18:39 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.37 | **$5.37** | $1.20 | $13.40 | $34.59 | 31 | 208 / 169 / 96 |
+| $170.37 | **$5.37** | $1.20 | $13.40 | $34.59 | 31 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -46,6 +46,8 @@ _Updated Sat, 02 Jan 2027 17:17:37 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:18 | SETTLED | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
+| 01-02 17:18 | SETTLED | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $6.02 | $1.02 | market resolved: won (Polymarket US) |
 | 01-02 17:08 | BUY | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 |  | trader paid 0.3599999999 · trader bet $1412 vs usual $44 (32.2x) · Polymarket US asc-nhl-stl-min-2027-01-02-pos-1pt5 · 43.78 contracts avg 0.37 · fee $0.71 |
 | 01-02 17:03 | SETTLED | Will Brentford FC win on 2027-01-02? | Yes | $0.00 | -$6.50 | market resolved: lost (Polymarket US) |
 | 01-02 17:01 | SETTLED | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $2.17 | $0.37 | market resolved: won (Polymarket US) |
@@ -84,5 +86,3 @@ _Updated Sat, 02 Jan 2027 17:17:37 GMT · paper money only · Polymarket US pric
 | 01-02 05:03 | SETTLED | Spread: Celtics (-24.5) | Jazz | $25.34 | $1.99 | market resolved: won (Polymarket US) |
 | 01-02 05:02 | SETTLED | Celtics vs. Jazz | Jazz | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 01-02 04:22 | SETTLED | Clippers vs. Raptors | Raptors | $11.90 | $2.92 | market resolved: won (Polymarket US) |
-| 01-02 04:20 | SETTLED | 76ers vs. Bucks | Bucks | $0.00 | -$17.70 | market resolved: lost (Polymarket US) |
-| 01-02 04:20 | SETTLED | Clippers vs. Raptors: O/U 218.5 | Under | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
