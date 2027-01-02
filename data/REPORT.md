@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:12:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:13:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@ _Updated Sat, 02 Jan 2027 14:12:18 GMT · paper money only · Polymarket US pric
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.15 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.14 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $20.30 | Flaznorp |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $13.49 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
@@ -31,7 +31,7 @@ _Updated Sat, 02 Jan 2027 14:12:18 GMT · paper money only · Polymarket US pric
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.83 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.18 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
