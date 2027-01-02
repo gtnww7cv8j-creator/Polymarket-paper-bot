@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:55:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:56:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.27 | **$16.27** | $0.43 | $14.31 | $34.82 | 34 | 209 / 170 / 96 |
+| $181.25 | **$16.25** | $0.22 | $14.31 | $34.83 | 35 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -37,10 +37,11 @@ _Updated Sat, 02 Jan 2027 17:55:46 GMT · paper money only · Polymarket US pric
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $1.18 | Flaznorp |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.18 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.17 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.27 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.25 | Multicoloured-Serf |
+| Commanders vs. Jaguars | Commanders | $0.21 | $0.20 | BreakTheBank |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.31 | Flaznorp |
 | Timberwolves vs. Pacers | Pacers | $0.08 | $0.08 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -49,6 +50,7 @@ _Updated Sat, 02 Jan 2027 17:55:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:56 | BUY | Commanders vs. Jaguars | Commanders | $0.21 |  | trader paid 0.270000042 · trader bet $1 vs usual $35 (0.0x) · Polymarket US aec-nfl-was-jax-2027-01-02 · 0.72 contracts avg 0.274 · fee $0.01 |
 | 01-02 17:50 | BUY | Timberwolves vs. Pacers | Pacers | $0.08 |  | trader paid 0.4200000232 · trader bet $1 vs usual $48 (0.0x) · Polymarket US aec-nba-min-ind-2027-01-02-v2 · 0.18 contracts avg 0.43 · fee $0.00 |
 | 01-02 17:42 | BUY | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 |  | trader paid 0.3500000049 · trader bet $11 vs usual $49 (0.2x) · Polymarket US asc-nhl-tor-sj-2027-01-02-neg-1pt5 · 2.91 contracts avg 0.36 · fee $0.05 |
 | 01-02 17:32 | BUY | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 |  | trader paid 0.49 · trader bet $49 vs usual $62 (0.8x) · Polymarket US aec-nhl-buf-tb-2027-01-02 · 7.62 contracts avg 0.5 · fee $0.13 |
@@ -88,4 +90,3 @@ _Updated Sat, 02 Jan 2027 17:55:46 GMT · paper money only · Polymarket US pric
 | 01-02 13:03 | BUY | Mavericks vs. Hawks | Mavericks | $15.09 |  | trader paid 0.31 · trader bet $151 vs usual $20 (7.7x) · Polymarket US aec-nba-dal-atl-2027-01-02-v2 · 46 contracts avg 0.313 · fee $0.69 |
 | 01-02 12:25 | BUY | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 |  | trader paid 0.56 · trader bet $9971 vs usual $25 (392.7x) · Polymarket US atc-epl-bha-mnu-2027-01-02-bha · 24.8 contracts avg 0.57 · fee $0.42 |
 | 01-02 11:38 | BUY | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 |  | trader paid 0.62 · trader bet $150 vs usual $2 (88.3x) · Polymarket US tsc-epl-bha-mnu-2027-01-02-2pt5 · 22.68 contracts avg 0.63 · fee $0.37 |
-| 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
