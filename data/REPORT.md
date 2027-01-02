@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 10:32:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 10:33:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.39 | **-$18.61** | $72.82 | -$14.33 | $29.14 | 17 | 202 / 167 / 94 |
+| $146.42 | **-$18.58** | $72.82 | -$14.33 | $29.14 | 17 | 202 / 167 / 94 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Sat, 02 Jan 2027 10:32:20 GMT · paper money only · Polymarket US pric
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.76 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
 | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $1.12 | Multicoloured-Serf |
-| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
+| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.89 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |

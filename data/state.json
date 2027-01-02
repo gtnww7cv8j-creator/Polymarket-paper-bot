@@ -5372,7 +5372,7 @@
       "cost": 0.9363,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798803528272,
-      "lastPrice": 0.5025,
+      "lastPrice": 0.52,
       "game": "epl-sun-hul-2027-01-02",
       "crypto": false,
       "question": "epl-sun-hul-2027-01-02:moneyline",
@@ -5525,7 +5525,7 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798885923077,
+  "updatedAt": 1798885979783,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
