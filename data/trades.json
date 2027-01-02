@@ -26373,5 +26373,22 @@
     "pnl": null,
     "sourceTx": "0x09989e118cde709fb8b5b99f5da094c05bbd9d36acb1c137c10da36fbfc6bc50",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:620548815559397369940158767919213450755069769858900084506777197362964070400",
+    "time": 1798854317509,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0xb9c7d35d1f04d08624fabcfd3b6cee2d3c9baade",
+    "traderName": "taylorsversion",
+    "title": "Minnesota Wild vs. Pittsburgh Penguins",
+    "slug": "nhl-min-pit-2027-01-01",
+    "outcome": "Minnesota Wild",
+    "asset": "620548815559397369940158767919213450755069769858900084506777197362964070400",
+    "price": 1,
+    "shares": 0.19,
+    "usd": 0.19,
+    "pnl": 0.0608,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

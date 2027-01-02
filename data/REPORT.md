@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 01:44:18 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 01:45:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $178.17 | **$13.17** | $0.34 | $17.07 | $28.79 | 34 | 194 / 155 / 93 |
+| $178.17 | **$13.17** | $0.34 | $17.07 | $28.79 | 34 | 195 / 155 / 93 |
 
 ## Open bets
 
@@ -49,6 +49,7 @@ _Updated Sat, 02 Jan 2027 01:44:18 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 01:45 | SETTLED | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.19 | $0.06 | market resolved: won (Polymarket US) |
 | 01-02 01:07 | SETTLED | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.00 | -$0.46 | market resolved: lost (Polymarket US) |
 | 01-02 00:58 | BUY | Clippers vs. Raptors | Raptors | $8.98 |  | trader paid 0.77 · trader bet $176 vs usual $98 (1.8x) · Polymarket US aec-nba-lac-tor-2027-01-01-v2 · 11.9 contracts avg 0.741 · fee $0.16 |
 | 01-02 00:36 | BUY | 76ers vs. Bucks | Bucks | $17.70 |  | trader paid 0.17 · trader bet $1943 vs usual $106 (18.4x) · Polymarket US aec-nba-phi-mil-2027-01-01-v2 · 97.89 contracts avg 0.171 · fee $0.96 |
@@ -88,4 +89,3 @@ _Updated Sat, 02 Jan 2027 01:44:18 GMT · paper money only · Polymarket US pric
 | 01-01 19:04 | SETTLED | Will Al Nassr Saudi Club win on 2027-01-01? | No | $1.74 | $0.42 | market resolved: won (Polymarket US) |
 | 01-01 17:13 | BUY | Spread: Texas (-3.5) | Texas | $1.47 |  | trader paid 0.4800000208 · trader bet $5 vs usual $16 (0.3x) · Polymarket US asc-cfb-tx-wake-2027-01-01-neg-3pt5 · 2.92 contracts avg 0.485 · fee $0.05 |
 | 01-01 17:04 | BUY | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 |  | trader paid 0.81 · trader bet $7 vs usual $20 (0.4x) · Polymarket US tsc-epl-sun-hul-2027-01-02-3pt5 · 2.17 contracts avg 0.82 · fee $0.02 |
-| 01-01 16:40 | BUY | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 |  | trader paid 0.6700001056 · trader bet $2 vs usual $79 (0.0x) · Polymarket US aec-nhl-min-pit-2027-01-01 · 0.19 contracts avg 0.68 · fee $0.00 |
