@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 03:16:25 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 03:17:27 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $180.76 | **$15.76** | $1.42 | $17.23 | $28.79 | 32 | 196 / 155 / 93 |
+| $181.95 | **$16.95** | $1.42 | $17.23 | $28.79 | 32 | 196 / 155 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.06 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | 0x349606c1 |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
@@ -18,7 +18,7 @@ _Updated Sat, 02 Jan 2027 03:16:25 GMT · paper money only · Polymarket US pric
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.82 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $8.26 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $1.85 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
@@ -34,7 +34,7 @@ _Updated Sat, 02 Jan 2027 03:16:25 GMT · paper money only · Polymarket US pric
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.72 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.07 | Multicoloured-Serf |
 | Clippers vs. Raptors: O/U 218.5 | Under | $0.04 | $0.04 | Multicoloured-Serf |
