@@ -436,7 +436,7 @@
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
-"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.15,0.31,"Open"
+"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.14,0.30,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.04,0.06,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
@@ -483,9 +483,10 @@
 "2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,18.10,3.55,"Open"
 "2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,13.30,-1.78,"Open"
 "2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.65,-1.37,"Open"
+"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.18,-0.07,"Open"
 
-"TOTAL (all bets)",,,,,3093.38,,3073.43,-19.95,
-"Fees paid (already in P&L)",,,,,,,31.15,,
-"Cash on hand",,,,,,,13.50,,
-"Account value",,,,,165.00,,145.05,-19.95,"P&L vs $165 start"
-"Updated 2027-01-02 13:32 UTC · paper money only"
+"TOTAL (all bets)",,,,,3095.63,,3075.60,-20.03,
+"Fees paid (already in P&L)",,,,,,,31.22,,
+"Cash on hand",,,,,,,11.25,,
+"Account value",,,,,165.00,,144.97,-20.03,"P&L vs $165 start"
+"Updated 2027-01-02 13:33 UTC · paper money only"
