@@ -1,19 +1,19 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 12:47:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 12:48:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $152.44 | **-$12.56** | $43.60 | -$14.33 | $29.93 | 19 | 202 / 167 / 94 |
+| $152.35 | **-$12.65** | $43.60 | -$14.33 | $29.93 | 19 | 202 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.15 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.14 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 | $16.95 | BreakTheBank |
-| Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $17.86 | Multicoloured-Serf |
+| Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $17.76 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.64 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
@@ -21,9 +21,9 @@ _Updated Sat, 02 Jan 2027 12:47:46 GMT · paper money only · Polymarket US pric
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.25 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.76 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
-| Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $1.06 | Multicoloured-Serf |
-| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
+| Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $1.07 | Multicoloured-Serf |
+| Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.89 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
