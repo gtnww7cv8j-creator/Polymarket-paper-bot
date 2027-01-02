@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 02:56:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 02:57:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $177.81 | **$12.81** | $1.42 | $17.23 | $28.79 | 32 | 196 / 155 / 93 |
+| $178.43 | **$13.43** | $1.42 | $17.23 | $28.79 | 32 | 196 / 155 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $21.03 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $21.79 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | 0x349606c1 |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
@@ -25,7 +25,7 @@ _Updated Sat, 02 Jan 2027 02:56:44 GMT · paper money only · Polymarket US pric
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $10.33 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.12 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $6.33 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $6.18 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.74 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.35 | Multicoloured-Serf |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.34 | Flaznorp |
