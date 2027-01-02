@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:42:59 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:44:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.18 | **-$19.82** | $1.30 | -$3.79 | $35.77 | 31 | 212 / 175 / 97 |
+| $145.18 | **-$19.82** | $1.30 | -$3.79 | $35.77 | 31 | 213 / 175 / 97 |
 
 ## Open bets
 
@@ -46,6 +46,7 @@ _Updated Sat, 02 Jan 2027 20:42:59 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 20:43 | SETTLED | Cavaliers vs. Hornets | Cavaliers | $1.86 | $0.86 | market resolved: won (Polymarket US) |
 | 01-02 20:23 | BUY | Colorado Avalanche vs. Vegas Golden Knights | Vegas Golden Knights | $0.70 |  | trader paid 0.450000055 · trader bet $2 vs usual $18 (0.1x) · Polymarket US aec-nhl-col-veg-2027-01-02 · 1.48 contracts avg 0.45 · fee $0.03 |
 | 01-02 20:11 | BUY | Spread: Rams (-3.5) | Buccaneers | $0.14 |  | trader paid 0.5 · trader bet $5 vs usual $183 (0.0x) · Polymarket US asc-nfl-lar-tb-2027-01-03-neg-3pt5 · 0.27 contracts avg 0.505 · fee $0.00 |
 | 01-02 20:10 | SETTLED | AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $0.00 | -$18.11 | market resolved: lost (Polymarket US) |
@@ -85,4 +86,3 @@ _Updated Sat, 02 Jan 2027 20:42:59 GMT · paper money only · Polymarket US pric
 | 01-02 15:00 | BUY | Spread: Brentford FC (-1.5) | Brentford FC | $0.00 |  | Polymarket US /markets/asc-epl-bre-cry-2027-01-02-neg-1pt5/book -> rate limited |
 | 01-02 14:52 | BUY | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 |  | trader paid 0.48 · trader bet $7 vs usual $22 (0.3x) · Polymarket US tsc-nba-mia-no-2027-01-02-231pt5 · 3.26 contracts avg 0.49 · fee $0.06 |
 | 01-02 14:45 | SETTLED | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $24.80 | $10.24 | market resolved: won (Polymarket US) |
-| 01-02 14:39 | BUY | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 |  | trader paid 0.5 · trader bet $6645 vs usual $15 (456.5x) · Polymarket US aec-nhl-nj-la-2027-01-02 · 31.45 contracts avg 0.51 · fee $0.55 |

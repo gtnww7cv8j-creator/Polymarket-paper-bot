@@ -27774,5 +27774,22 @@
     "pnl": null,
     "sourceTx": "0x86b50773e38ed71714c486b3b926de1c9298637ccf269ebda91b811b12e5efff",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:849604313198600350365246619517971604238167230741134398059690527863865344000",
+    "time": 1798922639373,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Cavaliers vs. Hornets",
+    "slug": "nba-cle-cha-2027-01-02",
+    "outcome": "Cavaliers",
+    "asset": "849604313198600350365246619517971604238167230741134398059690527863865344000",
+    "price": 1,
+    "shares": 1.86,
+    "usd": 1.86,
+    "pnl": 0.8628,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
