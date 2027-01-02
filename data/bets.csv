@@ -476,14 +476,14 @@
 "2027-01-02 00:36","76ers vs. Bucks","Bucks","NBA","Multicoloured-Serf",17.70,97.89,0.00,-17.70,"Lost"
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,11.90,2.92,"Won"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,17.13,7.75,"Won"
-"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.30,-0.01,"Open"
+"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.29,-0.02,"Open"
 "2027-01-02 07:40","Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-02 10:24","Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5","Under","Soccer","Multicoloured-Serf",1.16,2.49,0.00,-1.16,"Lost"
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,22.68,8.02,"Won"
 "2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,24.80,10.24,"Won"
-"2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,16.73,1.64,"Open"
-"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.03,-1.98,"Open"
-"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.22,-0.03,"Open"
+"2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,17.48,2.39,"Open"
+"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,8.21,-6.80,"Open"
+"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.15,-0.10,"Open"
 "2027-01-02 13:56","Spread: Nuggets (-4.5)","Nuggets","NBA","Multicoloured-Serf",5.98,11.79,4.87,-1.11,"Open"
 "2027-01-02 13:59","Edmonton Oilers vs. Detroit Red Wings","Detroit Red Wings","NHL","taylorsversion",1.16,2.48,0.78,-0.38,"Open"
 "2027-01-02 14:03","Nashville Predators vs. Carolina Hurricanes","Carolina Hurricanes","NHL","taylorsversion",3.19,4.02,3.14,-0.05,"Open"
@@ -515,8 +515,8 @@
 "2027-01-02 20:11","Spread: Rams (-3.5)","Buccaneers","NFL","Multicoloured-Serf",0.14,0.27,0.14,-0.00,"Open"
 "2027-01-02 20:23","Colorado Avalanche vs. Vegas Golden Knights","Vegas Golden Knights","NHL","taylorsversion",0.70,1.48,0.67,-0.03,"Open"
 
-"TOTAL (all bets)",,,,,3231.94,,3216.27,-15.67,
+"TOTAL (all bets)",,,,,3231.94,,3212.12,-19.82,
 "Fees paid (already in P&L)",,,,,,,35.77,,
 "Cash on hand",,,,,,,1.30,,
-"Account value",,,,,165.00,,149.33,-15.67,"P&L vs $165 start"
-"Updated 2027-01-02 20:40 UTC · paper money only"
+"Account value",,,,,165.00,,145.18,-19.82,"P&L vs $165 start"
+"Updated 2027-01-02 20:41 UTC · paper money only"
