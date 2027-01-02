@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 01:54:38 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 01:55:41 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $179.09 | **$14.09** | $0.53 | $17.13 | $28.79 | 33 | 195 / 155 / 93 |
+| $179.12 | **$14.12** | $0.53 | $17.13 | $28.79 | 33 | 195 / 155 / 93 |
 
 ## Open bets
 
@@ -16,16 +16,16 @@ _Updated Sat, 02 Jan 2027 01:54:38 GMT · paper money only · Polymarket US pric
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
 | Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $8.17 | Flaznorp |
-| Mavericks vs. Rockets | Rockets | $6.53 | $5.92 | Flaznorp |
+| Mavericks vs. Rockets | Rockets | $6.53 | $5.64 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $8.34 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
-| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.72 | Flaznorp |
+| Spread: Rockets (-12.5) | Mavericks | $2.81 | $3.92 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.74 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.35 | Multicoloured-Serf |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $1.18 | Flaznorp |
