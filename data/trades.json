@@ -27325,5 +27325,22 @@
     "pnl": null,
     "sourceTx": "0x6e594ab797d8bf2ea286fb36acacb4eb60ef2f6726002c426410ab4ba2ce901f",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:722829212728693035516734307713448600080344920901242743252077782310265552897",
+    "time": 1798909309683,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Sunderland AFC vs. Hull City AFC: O/U 3.5",
+    "slug": "epl-sun-hul-2027-01-02-total-3pt5",
+    "outcome": "Under",
+    "asset": "722829212728693035516734307713448600080344920901242743252077782310265552897",
+    "price": 1,
+    "shares": 2.17,
+    "usd": 2.17,
+    "pnl": 0.3706,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

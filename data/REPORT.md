@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:01:07 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:02:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.46 | **$5.46** | $15.94 | $19.53 | $33.88 | 32 | 207 / 168 / 96 |
+| $170.46 | **$5.46** | $15.94 | $19.53 | $33.88 | 32 | 208 / 168 / 96 |
 
 ## Open bets
 
@@ -47,6 +47,7 @@ _Updated Sat, 02 Jan 2027 17:01:07 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:01 | SETTLED | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $2.17 | $0.37 | market resolved: won (Polymarket US) |
 | 01-02 17:00 | SETTLED | Will Sunderland AFC win on 2027-01-02? | No | $1.71 | $0.77 | market resolved: won (Polymarket US) |
 | 01-02 16:55 | BUY | AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $18.11 |  | trader paid 0.61 · trader bet $803 vs usual $33 (24.1x) · Polymarket US tsc-epl-bor-ast-2027-01-02-2pt5 · 28.9 contracts avg 0.61 · fee $0.48 |
 | 01-02 16:53 | BUY | Will Nottingham Forest FC win on 2027-01-02? | Yes | $0.00 |  | Polymarket US /markets/atc-epl-not-ful-2027-01-02-not/book -> rate limited |
@@ -86,4 +87,3 @@ _Updated Sat, 02 Jan 2027 17:01:07 GMT · paper money only · Polymarket US pric
 | 01-02 04:20 | SETTLED | Clippers vs. Raptors: O/U 218.5 | Under | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
 | 01-02 04:12 | SETTLED | Spurs vs. Wizards | Wizards | $0.00 | -$0.01 | market resolved: lost (Polymarket US) |
 | 01-02 04:12 | SETTLED | Spurs vs. Wizards: O/U 221.5 | Over | $0.00 | -$17.40 | market resolved: lost (Polymarket US) |
-| 01-02 04:12 | SETTLED | Spread: Raptors (-9.5) | Clippers | $0.00 | -$0.38 | market resolved: lost (Polymarket US) |
