@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:29:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:30:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $175.12 | **$10.12** | $22.55 | $15.42 | $27.67 | 35 | 193 / 154 / 93 |
+| $176.96 | **$11.96** | $27.02 | $17.53 | $27.67 | 33 | 194 / 154 / 93 |
 
 ## Open bets
 
@@ -15,31 +15,29 @@ _Updated Sat, 02 Jan 2027 00:29:46 GMT · paper money only · Polymarket US pric
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.34 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
-| Spread: Pistons (-7.5) | Pistons | $6.29 | $5.81 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
+| Spread: Pistons (-7.5) | Pistons | $6.29 | $5.59 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
 | Spread: Rockets (-12.5) | Mavericks | $2.81 | $2.86 | Flaznorp |
-| Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
-| Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 | $1.58 | Flaznorp |
+| Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.74 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.42 | Multicoloured-Serf |
 | Spread: 76ers (-13.5) | 76ers | $0.97 | $0.85 | Flaznorp |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
-| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.86 | Flaznorp |
-| Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
+| Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.79 | $0.87 | Flaznorp |
+| Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.77 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
-| Spread: Spurs (-24.5) | Wizards | $0.58 | $0.70 | Flaznorp |
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
-| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.16 | Flaznorp |
-| Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
-| Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.13 | taylorsversion |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
+| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
+| Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.18 | Multicoloured-Serf |
+| Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.09 | taylorsversion |
 | Clippers vs. Raptors: O/U 218.5 | Under | $0.04 | $0.04 | Multicoloured-Serf |
 | Magic vs. Pistons: O/U 212.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
@@ -50,6 +48,7 @@ _Updated Sat, 02 Jan 2027 00:29:46 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 00:29 | SETTLED | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $3.76 | $1.97 | market resolved: won (Polymarket US) |
 | 01-02 00:29 | SETTLED | Spread: Spurs (-24.5) | Wizards | $0.71 | $0.13 | market resolved: won (Polymarket US) |
 | 01-02 00:22 | BUY | Clippers vs. Raptors: O/U 218.5 | Under | $0.04 |  | trader paid 0.4800000208 · trader bet $5 vs usual $528 (0.0x) · Polymarket US tsc-nba-lac-tor-2027-01-01-218pt5 · 0.08 contracts avg 0.49 · fee $0.00 |
 | 01-02 00:01 | SETTLED | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.00 | -$0.24 | market resolved: lost (Polymarket US) |
@@ -89,4 +88,3 @@ _Updated Sat, 02 Jan 2027 00:29:46 GMT · paper money only · Polymarket US pric
 | 01-01 16:26 | BUY | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 |  | trader paid 0.45 · trader bet $2 vs usual $6 (0.4x) · Polymarket US tsc-cbb-gardwb-winth-2027-01-01-157pt5 · 3.76 contracts avg 0.46 · fee $0.06 |
 | 01-01 16:17 | BUY | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 |  | trader paid 0.4600000432 · trader bet $1 vs usual $22 (0.0x) · Polymarket US tsc-nba-dal-hou-2027-01-01-fh-113pt5 · 0.38 contracts avg 0.47 · fee $0.01 |
 | 01-01 16:03 | BUY | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 |  | trader paid 0.25 · trader bet $4 vs usual $79 (0.0x) · Polymarket US asc-nhl-bos-chi-2027-01-01-pos-1pt5 · 0.92 contracts avg 0.25 · fee $0.01 |
-| 01-01 15:59 | SETTLED | Will Al Ahli Saudi Club win on 2027-01-01? | No | $5.01 | $2.27 | market resolved: won (Polymarket US) |
