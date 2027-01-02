@@ -1,8 +1,8 @@
 {
   "mode": "paper",
   "startingCash": 165,
-  "cash": 1.4206,
-  "realizedPnl": 17.231,
+  "cash": 14.0606,
+  "realizedPnl": 23.5838,
   "followed": [
     {
       "wallet": "0xf0318c32136c2db7fec88b84869aee6a1106c80c",
@@ -5264,7 +5264,7 @@
       "cost": 23.3528,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798774726170,
-      "lastPrice": 0.92,
+      "lastPrice": 0.94,
       "game": "nba-bos-uta-2027-01-01",
       "crypto": false,
       "question": "nba-bos-uta-2027-01-01:spreads",
@@ -5318,7 +5318,7 @@
       "cost": 16.8404,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785076950,
-      "lastPrice": 0.9571,
+      "lastPrice": 0.96,
       "game": "epl-bri-mun-2027-01-02-more-markets",
       "crypto": false,
       "question": "epl-bri-mun-2027-01-02-more-markets:spreads",
@@ -5354,7 +5354,7 @@
       "cost": 10.98,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785685713,
-      "lastPrice": 0.47,
+      "lastPrice": 0.4526,
       "game": "sea-mon-mil-2027-01-02",
       "crypto": false,
       "question": "sea-mon-mil-2027-01-02:moneyline",
@@ -5372,7 +5372,7 @@
       "cost": 3.3066,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798789589513,
-      "lastPrice": 0.4423,
+      "lastPrice": 0.46,
       "game": "sea-mon-mil-2027-01-02-more-markets",
       "crypto": false,
       "question": "sea-mon-mil-2027-01-02-more-markets:totals",
@@ -5390,7 +5390,7 @@
       "cost": 6.5266,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798793188192,
-      "lastPrice": 0.2486,
+      "lastPrice": 0.2818,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:moneyline",
@@ -5433,24 +5433,6 @@
       "usSlug": "tsc-lal-rso-osa-2027-01-02-2pt5",
       "usLong": false,
       "fees": 0.03
-    },
-    "507829677673544127352993505839706048635525981756598377354199206635738497024": {
-      "asset": "507829677673544127352993505839706048635525981756598377354199206635738497024",
-      "conditionId": "0x011f6be1a3a8106c838a6f85a2a97e474a000000000000000000000000000000",
-      "title": "Spread: Pistons (-7.5)",
-      "slug": "nba-orl-det-2027-01-01-spread-home-7pt5",
-      "outcome": "Pistons",
-      "shares": 12.64,
-      "cost": 6.2872,
-      "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
-      "openedAt": 1798802143697,
-      "lastPrice": 0.9892,
-      "game": "nba-orl-det-2027-01-01",
-      "crypto": false,
-      "question": "nba-orl-det-2027-01-01:spreads",
-      "usSlug": "asc-nba-orl-det-2027-01-01-pos-7pt5",
-      "usLong": false,
-      "fees": 0.22
     },
     "1214107699046606476596021853474596478736513808439921104820690679580640411649": {
       "asset": "1214107699046606476596021853474596478736513808439921104820690679580640411649",
@@ -5795,7 +5777,7 @@
       "fees": 0.16
     }
   },
-  "updatedAt": 1798859921833,
+  "updatedAt": 1798860019883,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",

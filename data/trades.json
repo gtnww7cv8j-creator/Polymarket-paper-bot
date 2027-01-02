@@ -26407,5 +26407,22 @@
     "pnl": null,
     "sourceTx": "0x37929809847b15cf20dcc3cec15f64187e689630527d88d5b4ad2c7ea4d79fea",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "redeem:507829677673544127352993505839706048635525981756598377354199206635738497024",
+    "time": 1798859979936,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Pistons (-7.5)",
+    "slug": "nba-orl-det-2027-01-01-spread-home-7pt5",
+    "outcome": "Pistons",
+    "asset": "507829677673544127352993505839706048635525981756598377354199206635738497024",
+    "price": 1,
+    "shares": 12.64,
+    "usd": 12.64,
+    "pnl": 6.3528,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
