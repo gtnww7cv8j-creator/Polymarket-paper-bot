@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 18:49:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 18:50:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $171.23 | **$6.23** | $0.22 | $14.31 | $34.83 | 35 | 209 / 170 / 96 |
+| $170.59 | **$5.59** | $0.22 | $14.31 | $34.83 | 35 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -33,7 +33,7 @@ _Updated Sat, 02 Jan 2027 18:49:44 GMT · paper money only · Polymarket US pric
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $1.14 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.50 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.51 | Flaznorp |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
