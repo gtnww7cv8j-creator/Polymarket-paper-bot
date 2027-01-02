@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:39:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:40:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $169.14 | **$4.14** | $20.09 | -$5.83 | $32.04 | 27 | 204 / 167 / 94 |
+| $165.32 | **$0.32** | $3.50 | -$5.83 | $32.59 | 28 | 204 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $24.09 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $20.55 | Flaznorp |
+| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $16.04 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $13.49 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
 | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $24.53 | Multicoloured-Serf |
@@ -18,7 +19,7 @@ _Updated Sat, 02 Jan 2027 14:39:06 GMT · paper money only · Polymarket US pric
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $9.08 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.58 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.18 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.78 | Multicoloured-Serf |
 | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 | $4.94 | BreakTheBank |
@@ -42,6 +43,7 @@ _Updated Sat, 02 Jan 2027 14:39:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 14:39 | BUY | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 |  | trader paid 0.5 · trader bet $6645 vs usual $15 (456.5x) · Polymarket US aec-nhl-nj-la-2027-01-02 · 31.45 contracts avg 0.51 · fee $0.55 |
 | 01-02 14:36 | BUY | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 |  | trader paid 0.3900000623 · trader bet $1 vs usual $48 (0.0x) · Polymarket US asc-epl-ars-ips-2027-01-02-neg-1pt5 · 0.29 contracts avg 0.4 · fee $0.00 |
 | 01-02 14:34 | SETTLED | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $17.32 | $0.48 | market resolved: won (Polymarket US) |
 | 01-02 14:34 | BUY | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 |  | trader paid 0.81 · trader bet $442 vs usual $442 (1.0x) · Polymarket US tsc-epl-bre-cry-2027-01-02-1pt5 · 6.02 contracts avg 0.82 · fee $0.06 |
@@ -81,4 +83,3 @@ _Updated Sat, 02 Jan 2027 14:39:06 GMT · paper money only · Polymarket US pric
 | 01-02 02:12 | SETTLED | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.89 | $0.10 | market resolved: won (Polymarket US) |
 | 01-02 01:45 | SETTLED | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.19 | $0.06 | market resolved: won (Polymarket US) |
 | 01-02 01:07 | SETTLED | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.00 | -$0.46 | market resolved: lost (Polymarket US) |
-| 01-02 00:58 | BUY | Clippers vs. Raptors | Raptors | $8.98 |  | trader paid 0.77 · trader bet $176 vs usual $98 (1.8x) · Polymarket US aec-nba-lac-tor-2027-01-01-v2 · 11.9 contracts avg 0.741 · fee $0.16 |
