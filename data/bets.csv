@@ -422,12 +422,12 @@
 "2027-01-01 03:31","Spread: UC Santa Barbara Gauchos (-8.5)","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",1.43,5.03,0.00,-1.43,"Lost"
 "2027-01-01 03:31","Spread: Tennessee State Tigers (-15.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:37","Spread: Tennessee State Tigers (-11.5)","Tennessee State Tigers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,20.27,-3.08,"Open"
+"2027-01-01 03:38","Spread: Celtics (-24.5)","Jazz","NBA","Flaznorp",23.35,25.34,21.03,-2.32,"Open"
 "2027-01-01 03:40","Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5","Over","Sports (other)","Flaznorp",0.92,1.12,1.12,0.20,"Won"
 "2027-01-01 03:41","UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5","Over","Sports (other)","Flaznorp",0.56,11.00,0.00,-0.56,"Lost"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 129.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 03:43","Saint Peter's Peacocks vs. Quinnipiac Bobcats: O/U 143.5","Over","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
-"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,6.18,3.38,"Open"
+"2027-01-01 03:46","Spread: Rockets (-12.5)","Mavericks","NBA","Flaznorp",2.81,6.61,6.33,3.52,"Open"
 "2027-01-01 04:53","Drake Bulldogs vs. Murray State Racers: O/U 135.5","Over","Sports (other)","Flaznorp",5.60,6.28,6.28,0.68,"Won"
 "2027-01-01 04:53","Fairfield Stags vs. Rider Broncs: O/U 121.5","Over","Sports (other)","Flaznorp",0.79,0.89,0.89,0.10,"Won"
 "2027-01-01 05:06","Spread: Siena Saints (-6.5)","Iona Gaels","Sports (other)","Flaznorp",0.96,2.13,0.00,-0.96,"Lost"
@@ -476,8 +476,8 @@
 "2027-01-02 00:36","76ers vs. Bucks","Bucks","NBA","Multicoloured-Serf",17.70,97.89,16.74,-0.96,"Open"
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,8.82,-0.16,"Open"
 
-"TOTAL (all bets)",,,,,3023.22,,3035.12,11.91,
+"TOTAL (all bets)",,,,,3023.22,,3036.02,12.81,
 "Fees paid (already in P&L)",,,,,,,28.79,,
 "Cash on hand",,,,,,,1.42,,
-"Account value",,,,,165.00,,176.91,11.91,"P&L vs $165 start"
-"Updated 2027-01-02 02:55 UTC · paper money only"
+"Account value",,,,,165.00,,177.81,12.81,"P&L vs $165 start"
+"Updated 2027-01-02 02:56 UTC · paper money only"
