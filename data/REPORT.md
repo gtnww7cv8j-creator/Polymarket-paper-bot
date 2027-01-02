@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:52:52 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:53:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.98 | **$5.98** | $28.30 | $4.41 | $32.59 | 27 | 205 / 167 / 94 |
+| $170.92 | **$5.92** | $26.65 | $4.41 | $32.65 | 28 | 205 / 167 / 94 |
 
 ## Open bets
 
@@ -26,6 +26,7 @@ _Updated Sat, 02 Jan 2027 14:52:52 GMT · paper money only · Polymarket US pric
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.14 | taylorsversion |
 | Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.07 | taylorsversion |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
+| Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.60 | Multicoloured-Serf |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
 | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $0.64 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.12 | taylorsversion |
@@ -42,6 +43,7 @@ _Updated Sat, 02 Jan 2027 14:52:52 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 14:52 | BUY | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 |  | trader paid 0.48 · trader bet $7 vs usual $22 (0.3x) · Polymarket US tsc-nba-mia-no-2027-01-02-231pt5 · 3.26 contracts avg 0.49 · fee $0.06 |
 | 01-02 14:45 | SETTLED | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $24.80 | $10.24 | market resolved: won (Polymarket US) |
 | 01-02 14:39 | BUY | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 |  | trader paid 0.5 · trader bet $6645 vs usual $15 (456.5x) · Polymarket US aec-nhl-nj-la-2027-01-02 · 31.45 contracts avg 0.51 · fee $0.55 |
 | 01-02 14:36 | BUY | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 |  | trader paid 0.3900000623 · trader bet $1 vs usual $48 (0.0x) · Polymarket US asc-epl-ars-ips-2027-01-02-neg-1pt5 · 0.29 contracts avg 0.4 · fee $0.00 |
@@ -81,4 +83,3 @@ _Updated Sat, 02 Jan 2027 14:52:52 GMT · paper money only · Polymarket US pric
 | 01-02 03:27 | SETTLED | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.00 | -$0.02 | market resolved: lost (Polymarket US) |
 | 01-02 03:19 | SETTLED | Spread: Pistons (-7.5) | Pistons | $12.64 | $6.35 | market resolved: won (Polymarket US) |
 | 01-02 02:12 | SETTLED | Fairfield Stags vs. Rider Broncs: O/U 121.5 | Over | $0.89 | $0.10 | market resolved: won (Polymarket US) |
-| 01-02 01:45 | SETTLED | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.19 | $0.06 | market resolved: won (Polymarket US) |

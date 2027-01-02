@@ -21688,24 +21688,6 @@
     "reason": "market resolved: won (Polymarket US)"
   },
   {
-    "id": "0x29c39cf6265a6dd178659514da2cf6bc8355428b6151336cf33e3613dda5b6fa:1153874170755254661362599575179642662065429022070328102329041263803618041088:BUY",
-    "time": 1798901161394,
-    "status": "SKIPPED",
-    "side": "BUY",
-    "trader": "0xad5353afe30c2da57709e2704ef3ccdcf67eef24",
-    "traderName": "xtxpleasecallme",
-    "title": "Will Elon Musk post 580+ tweets from January 5 to January 12, 2027?",
-    "slug": "elon-musk-of-tweets-january-5-january-12-2027-580plus",
-    "outcome": "Yes",
-    "asset": "1153874170755254661362599575179642662065429022070328102329041263803618041088",
-    "price": null,
-    "shares": 0,
-    "usd": 0,
-    "pnl": null,
-    "sourceTx": "0x29c39cf6265a6dd178659514da2cf6bc8355428b6151336cf33e3613dda5b6fa",
-    "reason": "settles 2027-01-12, more than 2 days out"
-  },
-  {
     "id": "0x3a9d340464570dbc8478b465db2126f80175eea52b7aa70130aa6b69d2560e55:1165253534368530671369048630022068413892553853280633763876052754493106814977:BUY",
     "time": 1798901161530,
     "status": "SKIPPED",
@@ -27086,5 +27068,42 @@
     "pnl": null,
     "sourceTx": "0x321d840f99e5c97f418bd2e9e227d52a720269e9d354a3c734fbcf5a99323b19",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "0x4d1c210d7647d36a02fa9a26229f233a7652390c3f09019be899867777a83262:744300114538729846746296226342275305173869667287908204432399260650464870400:BUY",
+    "time": 1798901574644,
+    "status": "FILLED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Heat vs. Pelicans: O/U 231.5",
+    "slug": "nba-mia-nop-2027-01-02-total-231pt5",
+    "outcome": "Over",
+    "asset": "744300114538729846746296226342275305173869667287908204432399260650464870400",
+    "price": 0.49,
+    "shares": 3.26,
+    "usd": 1.6574,
+    "pnl": null,
+    "sourceTx": "0x4d1c210d7647d36a02fa9a26229f233a7652390c3f09019be899867777a83262",
+    "fee": 0.06,
+    "reason": "trader paid 0.48 · trader bet $7 vs usual $22 (0.3x) · Polymarket US tsc-nba-mia-no-2027-01-02-231pt5 · 3.26 contracts avg 0.49 · fee $0.06"
+  },
+  {
+    "id": "0x3f636c9cc5626f98ddc41cb23208604511353827f3e6f482f44885e528fedbc7:744300114538729846746296226342275305173869667287908204432399260650464870400:BUY",
+    "time": 1798901574658,
+    "status": "SKIPPED",
+    "side": "BUY",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Heat vs. Pelicans: O/U 231.5",
+    "slug": "nba-mia-nop-2027-01-02-total-231pt5",
+    "outcome": "Over",
+    "asset": "744300114538729846746296226342275305173869667287908204432399260650464870400",
+    "price": null,
+    "shares": 0,
+    "usd": 0,
+    "pnl": null,
+    "sourceTx": "0x3f636c9cc5626f98ddc41cb23208604511353827f3e6f482f44885e528fedbc7",
+    "reason": "already bought this bet; one buy per bet, no adds"
   }
 ]
