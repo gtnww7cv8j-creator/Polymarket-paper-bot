@@ -1,6 +1,6 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 02:38:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 02:39:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
@@ -12,7 +12,7 @@ _Updated Sat, 02 Jan 2027 02:38:06 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $21.85 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
-| Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | skk1ch |
+| Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | 0x349606c1 |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.63 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
@@ -41,7 +41,7 @@ _Updated Sat, 02 Jan 2027 02:38:06 GMT · paper money only · Polymarket US pric
 | Magic vs. Pistons: O/U 212.5 | Under | $0.03 | $0.03 | Multicoloured-Serf |
 | Boston Bruins vs. Chicago Blackhawks | Boston Bruins | $0.02 | $0.02 | bobobobooo |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
-| Spurs vs. Wizards | Wizards | $0.01 | $0.01 | skk1ch |
+| Spurs vs. Wizards | Wizards | $0.01 | $0.01 | 0x349606c1 |
 
 ## Latest trades
 
