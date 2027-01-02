@@ -1,16 +1,17 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 19:55:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 19:56:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $175.16 | **$10.16** | $19.65 | $15.93 | $34.83 | 30 | 212 / 173 / 96 |
+| $174.25 | **$9.25** | $2.14 | $15.93 | $35.74 | 31 | 212 / 173 / 96 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $18.11 | $17.63 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
+| Oklahoma vs. Wisconsin | Oklahoma | $17.52 | $16.61 | Multicoloured-Serf |
 | Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.93 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $16.20 | taylorsversion |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
@@ -45,6 +46,7 @@ _Updated Sat, 02 Jan 2027 19:55:26 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 19:55 | BUY | Oklahoma vs. Wisconsin | Oklahoma | $17.52 |  | trader paid 0.22 · trader bet $2307 vs usual $183 (12.6x) · Polymarket US aec-cfb-okl-wisc-2027-01-02 · 77.25 contracts avg 0.215 · fee $0.91 |
 | 01-02 19:54 | SETTLED | Spread: AS Roma (-1.5) | Frosinone Calcio | $17.13 | $7.75 | market resolved: won (Polymarket US) |
 | 01-02 19:52 | SETTLED | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.52 | $0.32 | market resolved: won (Polymarket US) |
 | 01-02 19:51 | SETTLED | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.00 | -$0.78 | market resolved: lost (Polymarket US) |
@@ -84,4 +86,3 @@ _Updated Sat, 02 Jan 2027 19:55:26 GMT · paper money only · Polymarket US pric
 | 01-02 14:18 | BUY | Knicks vs. Nuggets | Nuggets | $9.33 |  | trader paid 0.6 · trader bet $78 vs usual $42 (1.9x) · Polymarket US aec-nba-ny-den-2027-01-02-v2 · 14.98 contracts avg 0.606 · fee $0.25 |
 | 01-02 14:05 | BUY | Spread: Jaguars (-6.5) | Commanders | $6.40 |  | trader paid 0.49 · trader bet $784 vs usual $613 (1.3x) · Polymarket US asc-nfl-was-jax-2027-01-02-pos-6pt5 · 12.48 contracts avg 0.495 · fee $0.22 |
 | 01-02 14:05 | SETTLED | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $22.68 | $8.02 | market resolved: won (Polymarket US) |
-| 01-02 14:03 | BUY | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 |  | trader paid 0.7700000139 · trader bet $11 vs usual $17 (0.6x) · Polymarket US aec-nhl-nas-car-2027-01-02 · 4.02 contracts avg 0.78 · fee $0.05 |
