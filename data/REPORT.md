@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 05:03:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 05:04:08 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.08 | **-$17.92** | $48.94 | -$16.32 | $29.09 | 16 | 201 / 167 / 93 |
+| $147.08 | **-$17.92** | $48.94 | -$16.32 | $29.09 | 16 | 202 / 167 / 93 |
 
 ## Open bets
 
@@ -31,6 +31,7 @@ _Updated Sat, 02 Jan 2027 05:03:06 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 05:03 | SETTLED | Spread: Celtics (-24.5) | Jazz | $25.34 | $1.99 | market resolved: won (Polymarket US) |
 | 01-02 05:02 | SETTLED | Celtics vs. Jazz | Jazz | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 01-02 04:22 | SETTLED | Clippers vs. Raptors | Raptors | $11.90 | $2.92 | market resolved: won (Polymarket US) |
 | 01-02 04:20 | SETTLED | 76ers vs. Bucks | Bucks | $0.00 | -$17.70 | market resolved: lost (Polymarket US) |
@@ -70,4 +71,3 @@ _Updated Sat, 02 Jan 2027 05:03:06 GMT · paper money only · Polymarket US pric
 | 01-01 22:20 | BUY | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 |  | trader paid 0.49 · trader bet $2492 vs usual $219 (11.4x) · Polymarket US tsc-nba-sa-was-2027-01-01-221pt5 · 34.97 contracts avg 0.48 · fee $0.61 |
 | 01-01 22:14 | BUY | Celtics vs. Jazz | Jazz | $5.00 |  | trader paid 0.26 · trader bet $688 vs usual $688 (1.0x) · Polymarket US aec-nba-bos-uta-2027-01-01-v2 · 18.23 contracts avg 0.261 · fee $0.24 |
 | 01-01 22:03 | SETTLED | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.86 | $0.18 | market resolved: won (Polymarket US) |
-| 01-01 22:02 | SETTLED | Spread: Siena Saints (-6.5) | Iona Gaels | $0.00 | -$0.96 | market resolved: lost (Polymarket US) |
