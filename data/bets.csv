@@ -410,7 +410,7 @@
 "2027-01-01 01:26","Spread: Notre Dame (-10.5)","Notre Dame","College Football","Multicoloured-Serf",0.14,0.29,0.29,0.15,"Won"
 "2027-01-01 01:27","Lakers vs. Pelicans: O/U 226.5","Under","NBA","Flaznorp",5.53,13.65,0.00,-5.53,"Lost"
 "2027-01-01 01:30","Ravens vs. Bengals","Ravens","NFL","Multicoloured-Serf",0.78,3.33,0.00,-0.78,"Lost"
-"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,16.79,8.93,"Won"
+"2027-01-01 01:31","Mavericks vs. Rockets: O/U 246.5","Under","NBA","Flaznorp",7.86,8.44,8.44,0.58,"Won"
 "2027-01-01 01:32","North Texas Mean Green vs. Wichita State Shockers","North Texas Mean Green","Sports (other)","Flaznorp",0.87,9.44,0.00,-0.87,"Lost"
 "2027-01-01 03:02","Ravens vs. Bengals: O/U 52.5","Under","NFL","sinasinner",8.50,52.18,0.00,-8.50,"Lost"
 "2027-01-01 03:04","UC Santa Barbara Gauchos vs. California Baptist Lancers","UC Santa Barbara Gauchos","Sports (other)","Flaznorp",3.22,4.77,4.77,1.55,"Won"
@@ -436,17 +436,17 @@
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.31,-0.03,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
-"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.63,-0.21,"Open"
-"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.67,-0.76,"Open"
+"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.58,-0.26,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.95,-0.48,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.41,-0.57,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.12,-0.19,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.00,-0.31,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
-"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
+"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,16.38,-0.24,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
 "2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.71,-0.10,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
-"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.89,-0.05,"Open"
+"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.86,-0.08,"Open"
 "2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.72,-0.06,"Open"
 "2027-01-01 12:10","Spread: Sacred Heart Pioneers (-2.5)","Niagara Purple Eagles","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 12:32","Spread: Spurs (-24.5)","Wizards","NBA","Flaznorp",0.58,0.71,0.71,0.13,"Won"
@@ -477,8 +477,8 @@
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,8.82,-0.16,"Open"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,9.08,-0.30,"Open"
 
-"TOTAL (all bets)",,,,,3032.59,,3054.93,22.33,
+"TOTAL (all bets)",,,,,3032.59,,3047.22,14.63,
 "Fees paid (already in P&L)",,,,,,,29.09,,
-"Cash on hand",,,,,,,11.29,,
-"Account value",,,,,165.00,,178.89,13.89,"P&L vs $165 start"
-"Updated 2027-01-02 04:02 UTC · paper money only"
+"Cash on hand",,,,,,,19.73,,
+"Account value",,,,,165.00,,179.63,14.63,"P&L vs $165 start"
+"Updated 2027-01-02 04:03 UTC · paper money only"
