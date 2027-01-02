@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:45:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:46:05 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.28 | **-$19.72** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
+| $145.27 | **-$19.73** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
 
 ## Open bets
 
@@ -32,7 +32,7 @@ _Updated Sat, 02 Jan 2027 20:45:03 GMT · paper money only · Polymarket US pric
 | Colorado Avalanche vs. Vegas Golden Knights | Vegas Golden Knights | $0.70 | $0.67 | taylorsversion |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.58 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.37 | Multicoloured-Serf |
-| Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
+| Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.26 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.57 | Multicoloured-Serf |
 | Commanders vs. Jaguars | Commanders | $0.21 | $0.20 | BreakTheBank |
