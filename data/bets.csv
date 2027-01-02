@@ -444,9 +444,9 @@
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
-"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.74,-0.07,"Open"
+"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.71,-0.10,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
-"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.86,-0.08,"Open"
+"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.89,-0.05,"Open"
 "2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.72,-0.06,"Open"
 "2027-01-01 12:10","Spread: Sacred Heart Pioneers (-2.5)","Niagara Purple Eagles","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 12:32","Spread: Spurs (-24.5)","Wizards","NBA","Flaznorp",0.58,0.71,0.71,0.13,"Won"
@@ -476,11 +476,11 @@
 "2027-01-02 00:36","76ers vs. Bucks","Bucks","NBA","Multicoloured-Serf",17.70,97.89,0.00,-17.70,"Lost"
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,11.90,2.92,"Won"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,8.27,-1.11,"Open"
-"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.29,-0.01,"Open"
+"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.28,-0.02,"Open"
 "2027-01-02 07:40","Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,3032.90,,3014.61,-18.29,
+"TOTAL (all bets)",,,,,3032.90,,3014.60,-18.30,
 "Fees paid (already in P&L)",,,,,,,29.10,,
 "Cash on hand",,,,,,,73.98,,
-"Account value",,,,,165.00,,146.71,-18.29,"P&L vs $165 start"
-"Updated 2027-01-02 08:00 UTC · paper money only"
+"Account value",,,,,165.00,,146.70,-18.30,"P&L vs $165 start"
+"Updated 2027-01-02 08:01 UTC · paper money only"
