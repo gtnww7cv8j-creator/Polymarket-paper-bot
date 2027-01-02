@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 13:58:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 13:59:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.77 | **-$19.23** | $5.27 | -$14.33 | $31.42 | 23 | 202 / 167 / 94 |
+| $145.73 | **-$19.27** | $4.12 | -$14.33 | $31.46 | 24 | 202 / 167 / 94 |
 
 ## Open bets
 
@@ -26,6 +26,7 @@ _Updated Sat, 02 Jan 2027 13:58:53 GMT · paper money only · Polymarket US pric
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.32 | Multicoloured-Serf |
 | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $0.47 | Multicoloured-Serf |
+| Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.12 | taylorsversion |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.83 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
@@ -38,6 +39,7 @@ _Updated Sat, 02 Jan 2027 13:58:53 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 13:59 | BUY | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 |  | trader paid 0.4400000092 · trader bet $4 vs usual $17 (0.2x) · Polymarket US aec-nhl-edm-det-2027-01-02 · 2.48 contracts avg 0.45 · fee $0.04 |
 | 01-02 13:56 | BUY | Spread: Nuggets (-4.5) | Nuggets | $5.98 |  | trader paid 0.4800000057 · trader bet $30 vs usual $25 (1.2x) · Polymarket US asc-nba-ny-den-2027-01-02-pos-4pt5 · 11.79 contracts avg 0.49 · fee $0.20 |
 | 01-02 13:32 | BUY | Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 |  | trader paid 0.51 · trader bet $8 vs usual $18 (0.4x) · Polymarket US asc-nhl-chi-dal-2027-01-02-pos-1pt5 · 4.19 contracts avg 0.52 · fee $0.07 |
 | 01-02 13:11 | BUY | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 |  | trader paid 0.46 · trader bet $241 vs usual $15 (16.5x) · Polymarket US tsc-nhl-edm-det-2027-01-02-5pt5 · 30.82 contracts avg 0.47 · fee $0.53 |
@@ -77,4 +79,3 @@ _Updated Sat, 02 Jan 2027 13:58:53 GMT · paper money only · Polymarket US pric
 | 01-02 00:01 | SETTLED | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.00 | -$0.24 | market resolved: lost (Polymarket US) |
 | 01-01 23:56 | SETTLED | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $1.11 | $0.61 | market resolved: won (Polymarket US) |
 | 01-01 23:39 | SETTLED | Philadelphia Flyers vs. San Jose Sharks: O/U 6.5 | Under | $0.70 | $0.30 | market resolved: won (Polymarket US) |
-| 01-01 23:24 | SETTLED | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.66 | $0.48 | market resolved: won (Polymarket US) |
