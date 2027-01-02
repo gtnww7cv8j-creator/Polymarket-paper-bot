@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 04:06:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 04:07:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $179.12 | **$14.12** | $19.73 | $19.69 | $29.09 | 25 | 199 / 160 / 93 |
+| $179.39 | **$14.39** | $19.73 | $19.69 | $29.09 | 25 | 199 / 160 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.19 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.46 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | 0x349606c1 |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
