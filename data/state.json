@@ -5460,7 +5460,7 @@
       "cost": 6.2872,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798802143697,
-      "lastPrice": 0.73,
+      "lastPrice": 0.66,
       "game": "nba-orl-det-2027-01-01",
       "crypto": false,
       "question": "nba-orl-det-2027-01-01:spreads",
@@ -5829,7 +5829,7 @@
       "fees": 0.16
     }
   },
-  "updatedAt": 1798853972048,
+  "updatedAt": 1798854069905,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
