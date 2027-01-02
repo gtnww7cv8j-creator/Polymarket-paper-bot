@@ -1,17 +1,18 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 13:03:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 13:04:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $150.89 | **-$14.11** | $43.60 | -$14.33 | $29.93 | 19 | 202 / 167 / 94 |
+| $149.85 | **-$15.15** | $28.52 | -$14.33 | $30.62 | 20 | 202 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.15 | Flaznorp |
+| Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.78 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
+| Mavericks vs. Hawks | Mavericks | $15.09 | $14.40 | Multicoloured-Serf |
 | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 | $14.85 | BreakTheBank |
 | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $18.10 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $11.04 | Flaznorp |
@@ -25,7 +26,7 @@ _Updated Sat, 02 Jan 2027 13:03:13 GMT · paper money only · Polymarket US pric
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.88 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.74 | Flaznorp |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.18 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -34,6 +35,7 @@ _Updated Sat, 02 Jan 2027 13:03:13 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 13:03 | BUY | Mavericks vs. Hawks | Mavericks | $15.09 |  | trader paid 0.31 · trader bet $151 vs usual $20 (7.7x) · Polymarket US aec-nba-dal-atl-2027-01-02-v2 · 46 contracts avg 0.313 · fee $0.69 |
 | 01-02 12:25 | BUY | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 |  | trader paid 0.56 · trader bet $9971 vs usual $25 (392.7x) · Polymarket US atc-epl-bha-mnu-2027-01-02-bha · 24.8 contracts avg 0.57 · fee $0.42 |
 | 01-02 11:38 | BUY | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 |  | trader paid 0.62 · trader bet $150 vs usual $2 (88.3x) · Polymarket US tsc-epl-bha-mnu-2027-01-02-2pt5 · 22.68 contracts avg 0.63 · fee $0.37 |
 | 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
@@ -73,4 +75,3 @@ _Updated Sat, 02 Jan 2027 13:03:13 GMT · paper money only · Polymarket US pric
 | 01-01 23:08 | SETTLED | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $6.28 | $0.68 | market resolved: won (Polymarket US) |
 | 01-01 22:52 | BUY | Spurs vs. Wizards | Wizards | $0.01 |  | trader paid 0.09 · trader bet $0 vs usual $100 (0.0x) · Polymarket US aec-nba-sa-was-2027-01-01-v2 · 0.11 contracts avg 0.085 · fee $0.00 |
 | 01-01 22:51 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
-| 01-01 22:33 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/bbo -> rate limited |
