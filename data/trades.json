@@ -26647,5 +26647,39 @@
     "pnl": null,
     "sourceTx": "0x05772d4a2f7609601f8038f770edacf4f3dde60ba06a5bcf7e9bae971360ebe9",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:519977549853137225268127781602486112007060504177996003949755112812097568769",
+    "time": 1798863602587,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Clippers vs. Raptors: O/U 218.5",
+    "slug": "nba-lac-tor-2027-01-01-total-218pt5",
+    "outcome": "Under",
+    "asset": "519977549853137225268127781602486112007060504177996003949755112812097568769",
+    "price": 0,
+    "shares": 0.08,
+    "usd": 0,
+    "pnl": -0.0392,
+    "reason": "market resolved: lost (Polymarket US)"
+  },
+  {
+    "id": "redeem:861656949520967906491850752497754856058625985926018005794536651347780960257",
+    "time": 1798863603326,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "76ers vs. Bucks",
+    "slug": "nba-phi-mil-2027-01-01",
+    "outcome": "Bucks",
+    "asset": "861656949520967906491850752497754856058625985926018005794536651347780960257",
+    "price": 0,
+    "shares": 97.89,
+    "usd": 0,
+    "pnl": -17.6992,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
