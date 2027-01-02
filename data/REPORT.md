@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 03:30:54 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 03:31:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $181.63 | **$16.63** | $14.06 | $23.57 | $28.79 | 30 | 197 / 156 / 93 |
+| $181.36 | **$16.36** | $14.06 | $23.57 | $28.79 | 30 | 197 / 156 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.82 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $23.57 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | 0x349606c1 |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
@@ -33,7 +33,7 @@ _Updated Sat, 02 Jan 2027 03:30:54 GMT · paper money only · Polymarket US pric
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.72 | Flaznorp |
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.07 | Multicoloured-Serf |
 | Clippers vs. Raptors: O/U 218.5 | Under | $0.04 | $0.04 | Multicoloured-Serf |
