@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:18:10 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:19:12 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.59 | **-$16.41** | $2.00 | -$3.79 | $35.74 | 30 | 212 / 175 / 97 |
+| $149.34 | **-$15.66** | $2.00 | -$3.79 | $35.74 | 30 | 212 / 175 / 97 |
 
 ## Open bets
 
@@ -13,16 +13,16 @@ _Updated Sat, 02 Jan 2027 20:18:10 GMT · paper money only · Polymarket US pric
 | Oklahoma vs. Wisconsin | Oklahoma | $17.52 | $16.61 | Multicoloured-Serf |
 | Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.45 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $15.06 | taylorsversion |
-| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
-| Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
+| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.72 | taylorsversion |
+| Mavericks vs. Hawks | Mavericks | $15.09 | $17.48 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.34 | taylorsversion |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $6.56 | Flaznorp |
-| Knicks vs. Nuggets | Nuggets | $9.33 | $8.99 | Multicoloured-Serf |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $6.79 | Flaznorp |
+| Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.20 | taylorsversion |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.08 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.11 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
-| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $2.67 | Flaznorp |
+| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $2.15 | Flaznorp |
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.14 | taylorsversion |
 | Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
@@ -32,7 +32,7 @@ _Updated Sat, 02 Jan 2027 20:18:10 GMT · paper money only · Polymarket US pric
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.37 | Multicoloured-Serf |
-| Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
+| Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.26 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.34 | Multicoloured-Serf |
 | Commanders vs. Jaguars | Commanders | $0.21 | $0.20 | BreakTheBank |
