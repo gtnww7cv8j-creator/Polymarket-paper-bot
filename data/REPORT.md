@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 15:22:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 15:23:23 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.26 | **$8.26** | $8.87 | $3.26 | $33.14 | 29 | 205 / 168 / 95 |
+| $173.06 | **$8.06** | $2.08 | $3.26 | $33.34 | 31 | 205 / 168 / 95 |
 
 ## Open bets
 
@@ -18,6 +18,7 @@ _Updated Sat, 02 Jan 2027 15:22:22 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.87 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.56 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $9.08 | Multicoloured-Serf |
+| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $3.64 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.58 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.18 | BreakTheBank |
@@ -36,6 +37,7 @@ _Updated Sat, 02 Jan 2027 15:22:22 GMT · paper money only · Polymarket US pric
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
+| St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.27 | taylorsversion |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.18 | Flaznorp |
 | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 | $0.12 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -44,6 +46,8 @@ _Updated Sat, 02 Jan 2027 15:22:22 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 15:22 | BUY | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 |  | trader paid 0.56 · trader bet $26 vs usual $20 (1.3x) · Polymarket US tsc-nhl-ott-was-2027-01-02-5pt5 · 11.08 contracts avg 0.57 · fee $0.19 |
+| 01-02 15:22 | BUY | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 |  | trader paid 0.530000094 · trader bet $1 vs usual $20 (0.1x) · Polymarket US tsc-nhl-stl-min-2027-01-02-6pt5 · 0.5 contracts avg 0.54 · fee $0.01 |
 | 01-02 15:22 | SETTLED | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $0.00 | -$1.16 | market resolved: lost (Polymarket US) |
 | 01-02 15:19 | BUY | Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 |  | trader paid 0.5799999991 · trader bet $256 vs usual $16 (15.9x) · Polymarket US aec-nhl-tor-sj-2027-01-02 · 28.69 contracts avg 0.59 · fee $0.48 |
 | 01-02 15:08 | BUY | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 |  | trader paid 0.4900000918 · trader bet $1 vs usual $19 (0.1x) · Polymarket US tsc-nba-lal-chi-2027-01-02-231pt5 · 0.72 contracts avg 0.5 · fee $0.01 |
@@ -82,5 +86,3 @@ _Updated Sat, 02 Jan 2027 15:22:22 GMT · paper money only · Polymarket US pric
 | 01-02 04:00 | SETTLED | Spread: Rockets (-12.5) | Mavericks | $6.61 | $3.80 | market resolved: won (Polymarket US) |
 | 01-02 03:59 | SETTLED | Mavericks vs. Rockets | Rockets | $0.00 | -$6.53 | market resolved: lost (Polymarket US) |
 | 01-02 03:50 | BUY | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 |  | trader paid 0.52 · trader bet $19 vs usual $10 (1.9x) · Polymarket US asc-sea-rom-fro-2027-01-02-neg-1pt5 · 17.13 contracts avg 0.53 · fee $0.30 |
-| 01-02 03:49 | SETTLED | Magic vs. Pistons: O/U 212.5 | Under | $0.00 | -$0.03 | market resolved: lost (Polymarket US) |
-| 01-02 03:49 | SETTLED | Spread: Georgia (-17.5) | Georgia | $0.00 | -$0.75 | market resolved: lost (Polymarket US) |
