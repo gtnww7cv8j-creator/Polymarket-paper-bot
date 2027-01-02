@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:32:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:33:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $178.78 | **$13.78** | $5.54 | $14.31 | $34.64 | 31 | 209 / 170 / 96 |
+| $178.83 | **$13.83** | $1.60 | $14.31 | $34.77 | 32 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -17,12 +17,13 @@ _Updated Sat, 02 Jan 2027 17:32:04 GMT · paper money only · Polymarket US pric
 | Mavericks vs. Hawks | Mavericks | $15.09 | $14.07 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.34 | taylorsversion |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $11.27 | Flaznorp |
-| Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $13.33 | Multicoloured-Serf |
+| Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $13.51 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $10.48 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.90 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.22 | Multicoloured-Serf |
+| Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.07 | Flaznorp |
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.10 | taylorsversion |
 | Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
@@ -39,13 +40,14 @@ _Updated Sat, 02 Jan 2027 17:32:04 GMT · paper money only · Polymarket US pric
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.27 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.25 | Multicoloured-Serf |
-| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.20 | Flaznorp |
+| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.21 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:32 | BUY | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 |  | trader paid 0.49 · trader bet $49 vs usual $62 (0.8x) · Polymarket US aec-nhl-buf-tb-2027-01-02 · 7.62 contracts avg 0.5 · fee $0.13 |
 | 01-02 17:19 | BUY | Spread: Timberwolves (-2.5) | Pacers | $0.68 |  | trader paid 0.4800000208 · trader bet $9 vs usual $67 (0.1x) · Polymarket US asc-nba-min-ind-2027-01-02-neg-2pt5 · 1.34 contracts avg 0.49 · fee $0.02 |
 | 01-02 17:19 | BUY | Cavaliers vs. Hornets | Cavaliers | $1.00 |  | trader paid 0.5100000103 · trader bet $13 vs usual $67 (0.2x) · Polymarket US aec-nba-cle-cha-2027-01-02-v2 · 1.86 contracts avg 0.52 · fee $0.03 |
 | 01-02 17:18 | SETTLED | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.00 | -$0.12 | market resolved: lost (Polymarket US) |
@@ -85,4 +87,3 @@ _Updated Sat, 02 Jan 2027 17:32:04 GMT · paper money only · Polymarket US pric
 | 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
 | 01-02 07:40 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on January 3? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited |
 | 01-02 05:07 | BUY | Spread: Broncos (-2.5) | Patriots | $0.31 |  | trader paid 0.4900001785 · trader bet $1 vs usual $16 (0.1x) · Polymarket US asc-nfl-den-ne-2027-01-03-neg-2pt5 · 0.61 contracts avg 0.485 · fee $0.01 |
-| 01-02 05:03 | SETTLED | Spread: Celtics (-24.5) | Jazz | $25.34 | $1.99 | market resolved: won (Polymarket US) |
