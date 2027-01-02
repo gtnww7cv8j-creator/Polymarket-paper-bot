@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 13:11:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 13:12:29 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $150.22 | **-$14.78** | $28.52 | -$14.33 | $30.62 | 20 | 202 / 167 / 94 |
+| $149.69 | **-$15.31** | $13.50 | -$14.33 | $31.15 | 21 | 202 / 167 / 94 |
 
 ## Open bets
 
@@ -13,6 +13,7 @@ _Updated Sat, 02 Jan 2027 13:11:28 GMT · paper money only · Polymarket US pric
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $17.15 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $14.40 | Multicoloured-Serf |
+| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $14.49 | taylorsversion |
 | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 | $14.85 | BreakTheBank |
 | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $18.10 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $11.04 | Flaznorp |
@@ -35,6 +36,7 @@ _Updated Sat, 02 Jan 2027 13:11:28 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 13:11 | BUY | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 |  | trader paid 0.46 · trader bet $241 vs usual $15 (16.5x) · Polymarket US tsc-nhl-edm-det-2027-01-02-5pt5 · 30.82 contracts avg 0.47 · fee $0.53 |
 | 01-02 13:03 | BUY | Mavericks vs. Hawks | Mavericks | $15.09 |  | trader paid 0.31 · trader bet $151 vs usual $20 (7.7x) · Polymarket US aec-nba-dal-atl-2027-01-02-v2 · 46 contracts avg 0.313 · fee $0.69 |
 | 01-02 12:25 | BUY | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 |  | trader paid 0.56 · trader bet $9971 vs usual $25 (392.7x) · Polymarket US atc-epl-bha-mnu-2027-01-02-bha · 24.8 contracts avg 0.57 · fee $0.42 |
 | 01-02 11:38 | BUY | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 |  | trader paid 0.62 · trader bet $150 vs usual $2 (88.3x) · Polymarket US tsc-epl-bha-mnu-2027-01-02-2pt5 · 22.68 contracts avg 0.63 · fee $0.37 |
@@ -74,4 +76,3 @@ _Updated Sat, 02 Jan 2027 13:11:28 GMT · paper money only · Polymarket US pric
 | 01-01 23:24 | SETTLED | Spread: Murray State Racers (-27.5) | Drake Bulldogs | $3.66 | $0.48 | market resolved: won (Polymarket US) |
 | 01-01 23:08 | SETTLED | Drake Bulldogs vs. Murray State Racers: O/U 135.5 | Over | $6.28 | $0.68 | market resolved: won (Polymarket US) |
 | 01-01 22:52 | BUY | Spurs vs. Wizards | Wizards | $0.01 |  | trader paid 0.09 · trader bet $0 vs usual $100 (0.0x) · Polymarket US aec-nba-sa-was-2027-01-01-v2 · 0.11 contracts avg 0.085 · fee $0.00 |
-| 01-01 22:51 | BUY | Spurs vs. Wizards | Wizards | $0.00 |  | Polymarket US /markets/aec-nba-sa-was-2027-01-01-v2/book -> rate limited |
