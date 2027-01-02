@@ -5354,7 +5354,7 @@
       "cost": 0.809,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798801462532,
-      "lastPrice": 0.39,
+      "lastPrice": 0.3742,
       "game": "lal-rso-osa-2027-01-02-more-markets",
       "crypto": false,
       "question": "lal-rso-osa-2027-01-02-more-markets:totals",
@@ -5372,7 +5372,7 @@
       "cost": 0.9363,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798803528272,
-      "lastPrice": 0.5025,
+      "lastPrice": 0.52,
       "game": "epl-sun-hul-2027-01-02",
       "crypto": false,
       "question": "epl-sun-hul-2027-01-02:moneyline",
@@ -5507,7 +5507,7 @@
       "fees": 0.01
     }
   },
-  "updatedAt": 1798868244406,
+  "updatedAt": 1798868299463,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
