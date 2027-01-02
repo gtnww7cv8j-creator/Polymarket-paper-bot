@@ -437,7 +437,7 @@
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
-"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,3.33,-3.09,"Open"
+"2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,3.51,-2.92,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.27,0.29,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.07,-0.24,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
@@ -510,8 +510,8 @@
 "2027-01-02 17:50","Timberwolves vs. Pacers","Pacers","NBA","Multicoloured-Serf",0.08,0.18,0.08,0.00,"Open"
 "2027-01-02 17:56","Commanders vs. Jaguars","Commanders","NFL","BreakTheBank",0.21,0.72,0.20,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,3213.47,,3217.41,3.93,
+"TOTAL (all bets)",,,,,3213.47,,3217.58,4.11,
 "Fees paid (already in P&L)",,,,,,,34.83,,
 "Cash on hand",,,,,,,0.22,,
-"Account value",,,,,165.00,,168.93,3.93,"P&L vs $165 start"
-"Updated 2027-01-02 18:18 UTC · paper money only"
+"Account value",,,,,165.00,,169.11,4.11,"P&L vs $165 start"
+"Updated 2027-01-02 18:19 UTC · paper money only"
