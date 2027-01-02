@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 19:59:34 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:00:36 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $173.88 | **$8.88** | $2.14 | $14.32 | $35.74 | 30 | 212 / 174 / 97 |
+| $174.11 | **$9.11** | $2.14 | $14.32 | $35.74 | 30 | 212 / 174 / 97 |
 
 ## Open bets
 
@@ -17,7 +17,7 @@ _Updated Sat, 02 Jan 2027 19:59:34 GMT · paper money only · Polymarket US pric
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.87 | taylorsversion |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $11.79 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $12.02 | Flaznorp |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.99 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.20 | taylorsversion |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.90 | BreakTheBank |
