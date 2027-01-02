@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 18:17:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 18:18:48 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $168.71 | **$3.71** | $0.22 | $14.31 | $34.83 | 35 | 209 / 170 / 96 |
+| $168.93 | **$3.93** | $0.22 | $14.31 | $34.83 | 35 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -20,7 +20,7 @@ _Updated Sat, 02 Jan 2027 18:17:47 GMT · paper money only · Polymarket US pric
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $3.16 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $3.33 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.90 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.22 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
@@ -33,7 +33,7 @@ _Updated Sat, 02 Jan 2027 18:17:47 GMT · paper money only · Polymarket US pric
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.79 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.84 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $1.10 | Flaznorp |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
