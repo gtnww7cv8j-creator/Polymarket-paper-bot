@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 17:49:35 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 17:50:37 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $179.99 | **$14.99** | $0.51 | $14.31 | $34.82 | 33 | 209 / 170 / 96 |
+| $181.25 | **$16.25** | $0.43 | $14.31 | $34.82 | 34 | 209 / 170 / 96 |
 
 ## Open bets
 
@@ -15,10 +15,10 @@ _Updated Sat, 02 Jan 2027 17:49:35 GMT · paper money only · Polymarket US pric
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $16.20 | taylorsversion |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $14.43 | Multicoloured-Serf |
-| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
+| Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $14.18 | taylorsversion |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $11.27 | Flaznorp |
-| Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $13.91 | Multicoloured-Serf |
-| Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
+| Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $14.06 | Multicoloured-Serf |
+| Knicks vs. Nuggets | Nuggets | $9.33 | $8.99 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.32 | taylorsversion |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $11.04 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.90 | BreakTheBank |
@@ -26,28 +26,30 @@ _Updated Sat, 02 Jan 2027 17:49:35 GMT · paper money only · Polymarket US pric
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.07 | Flaznorp |
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.05 | taylorsversion |
-| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
+| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.15 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
 | Will Liverpool FC win on 2027-01-02? | No | $1.61 | $1.56 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
-| Spread: Texas (-3.5) | Texas | $1.47 | $1.37 | Multicoloured-Serf |
-| Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
+| Spread: Texas (-3.5) | Texas | $1.47 | $1.32 | Multicoloured-Serf |
+| Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.12 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.40 | Flaznorp |
-| Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.64 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.42 | Flaznorp |
+| Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $1.00 | Flaznorp |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
 | Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.19 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.20 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.27 | taylorsversion |
 | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.25 | Multicoloured-Serf |
-| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.29 | Flaznorp |
+| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.31 | Flaznorp |
+| Timberwolves vs. Pacers | Pacers | $0.08 | $0.08 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 17:50 | BUY | Timberwolves vs. Pacers | Pacers | $0.08 |  | trader paid 0.4200000232 · trader bet $1 vs usual $48 (0.0x) · Polymarket US aec-nba-min-ind-2027-01-02-v2 · 0.18 contracts avg 0.43 · fee $0.00 |
 | 01-02 17:42 | BUY | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 |  | trader paid 0.3500000049 · trader bet $11 vs usual $49 (0.2x) · Polymarket US asc-nhl-tor-sj-2027-01-02-neg-1pt5 · 2.91 contracts avg 0.36 · fee $0.05 |
 | 01-02 17:32 | BUY | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 |  | trader paid 0.49 · trader bet $49 vs usual $62 (0.8x) · Polymarket US aec-nhl-buf-tb-2027-01-02 · 7.62 contracts avg 0.5 · fee $0.13 |
 | 01-02 17:19 | BUY | Spread: Timberwolves (-2.5) | Pacers | $0.68 |  | trader paid 0.4800000208 · trader bet $9 vs usual $67 (0.1x) · Polymarket US asc-nba-min-ind-2027-01-02-neg-2pt5 · 1.34 contracts avg 0.49 · fee $0.02 |
@@ -87,4 +89,3 @@ _Updated Sat, 02 Jan 2027 17:49:35 GMT · paper money only · Polymarket US pric
 | 01-02 12:25 | BUY | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 |  | trader paid 0.56 · trader bet $9971 vs usual $25 (392.7x) · Polymarket US atc-epl-bha-mnu-2027-01-02-bha · 24.8 contracts avg 0.57 · fee $0.42 |
 | 01-02 11:38 | BUY | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 |  | trader paid 0.62 · trader bet $150 vs usual $2 (88.3x) · Polymarket US tsc-epl-bha-mnu-2027-01-02-2pt5 · 22.68 contracts avg 0.63 · fee $0.37 |
 | 01-02 10:24 | BUY | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 |  | trader paid 0.44 · trader bet $4 vs usual $19 (0.2x) · Polymarket US tsc-lal-ray-atm-2027-01-02-2pt5 · 2.49 contracts avg 0.4491 over 2 price levels · fee $0.04 |
-| 01-02 07:40 | BUY | Will the highest temperature in San Francisco be between 58°F and 59°F on January 3? | No | $0.00 |  | Polymarket US /markets/tc-temp-sfohigh-2027-01-03-gte58lt59f/book -> rate limited |
