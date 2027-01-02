@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:57:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:58:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $176.48 | **$11.48** | $9.32 | $17.53 | $28.63 | 34 | 194 / 154 / 93 |
+| $176.32 | **$11.32** | $0.34 | $17.53 | $28.79 | 35 | 194 / 154 / 93 |
 
 ## Open bets
 
@@ -17,6 +17,7 @@ _Updated Sat, 02 Jan 2027 00:57:42 GMT · paper money only · Polymarket US pric
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
+| Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
 | Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.33 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
@@ -49,6 +50,7 @@ _Updated Sat, 02 Jan 2027 00:57:42 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 00:58 | BUY | Clippers vs. Raptors | Raptors | $8.98 |  | trader paid 0.77 · trader bet $176 vs usual $98 (1.8x) · Polymarket US aec-nba-lac-tor-2027-01-01-v2 · 11.9 contracts avg 0.741 · fee $0.16 |
 | 01-02 00:36 | BUY | 76ers vs. Bucks | Bucks | $17.70 |  | trader paid 0.17 · trader bet $1943 vs usual $106 (18.4x) · Polymarket US aec-nba-phi-mil-2027-01-01-v2 · 97.89 contracts avg 0.171 · fee $0.96 |
 | 01-02 00:29 | SETTLED | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $3.76 | $1.97 | market resolved: won (Polymarket US) |
 | 01-02 00:29 | SETTLED | Spread: Spurs (-24.5) | Wizards | $0.71 | $0.13 | market resolved: won (Polymarket US) |
@@ -88,4 +90,3 @@ _Updated Sat, 02 Jan 2027 00:57:42 GMT · paper money only · Polymarket US pric
 | 01-01 17:04 | BUY | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 |  | trader paid 0.81 · trader bet $7 vs usual $20 (0.4x) · Polymarket US tsc-epl-sun-hul-2027-01-02-3pt5 · 2.17 contracts avg 0.82 · fee $0.02 |
 | 01-01 16:40 | BUY | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 |  | trader paid 0.6700001056 · trader bet $2 vs usual $79 (0.0x) · Polymarket US aec-nhl-min-pit-2027-01-01 · 0.19 contracts avg 0.68 · fee $0.00 |
 | 01-01 16:26 | BUY | Gardner-Webb Runnin' Bulldogs vs. Winthrop Eagles: O/U 157.5 | Over | $1.79 |  | trader paid 0.45 · trader bet $2 vs usual $6 (0.4x) · Polymarket US tsc-cbb-gardwb-winth-2027-01-01-157pt5 · 3.76 contracts avg 0.46 · fee $0.06 |
-| 01-01 16:17 | BUY | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 |  | trader paid 0.4600000432 · trader bet $1 vs usual $22 (0.0x) · Polymarket US tsc-nba-dal-hou-2027-01-01-fh-113pt5 · 0.38 contracts avg 0.47 · fee $0.01 |
