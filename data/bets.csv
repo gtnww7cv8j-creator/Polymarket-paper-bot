@@ -439,14 +439,14 @@
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.80,-0.04,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.64,-0.34,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,15.82,-0.80,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
-"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.74,-0.07,"Open"
+"2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.71,-0.10,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
-"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.86,-0.08,"Open"
+"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.89,-0.05,"Open"
 "2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.72,-0.06,"Open"
 "2027-01-01 12:10","Spread: Sacred Heart Pioneers (-2.5)","Niagara Purple Eagles","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 12:32","Spread: Spurs (-24.5)","Wizards","NBA","Flaznorp",0.58,0.71,0.71,0.13,"Won"
@@ -476,10 +476,10 @@
 "2027-01-02 00:36","76ers vs. Bucks","Bucks","NBA","Multicoloured-Serf",17.70,97.89,0.00,-17.70,"Lost"
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,11.90,2.92,"Won"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,8.27,-1.11,"Open"
-"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.29,-0.01,"Open"
+"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.28,-0.02,"Open"
 
-"TOTAL (all bets)",,,,,3032.90,,3014.48,-18.43,
+"TOTAL (all bets)",,,,,3032.90,,3014.59,-18.32,
 "Fees paid (already in P&L)",,,,,,,29.10,,
 "Cash on hand",,,,,,,73.98,,
-"Account value",,,,,165.00,,146.57,-18.43,"P&L vs $165 start"
-"Updated 2027-01-02 07:26 UTC · paper money only"
+"Account value",,,,,165.00,,146.68,-18.32,"P&L vs $165 start"
+"Updated 2027-01-02 07:27 UTC · paper money only"
