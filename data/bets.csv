@@ -441,7 +441,7 @@
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.87,-0.11,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.13,-0.17,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
-"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,25.37,8.75,"Open"
+"2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,25.70,9.08,"Open"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
 "2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.73,-0.08,"Open"
@@ -493,8 +493,8 @@
 "2027-01-02 14:36","Spread: Arsenal FC (-1.5)","Ipswich Town FC","Soccer","Multicoloured-Serf",0.12,0.29,0.12,-0.00,"Open"
 "2027-01-02 14:39","New Jersey Devils vs. Los Angeles Kings","Los Angeles Kings","NHL","taylorsversion",16.59,31.45,16.04,-0.55,"Open"
 
-"TOTAL (all bets)",,,,,3143.37,,3149.03,5.65,
+"TOTAL (all bets)",,,,,3143.37,,3149.35,5.98,
 "Fees paid (already in P&L)",,,,,,,32.59,,
 "Cash on hand",,,,,,,28.30,,
-"Account value",,,,,165.00,,170.65,5.65,"P&L vs $165 start"
-"Updated 2027-01-02 14:50 UTC · paper money only"
+"Account value",,,,,165.00,,170.98,5.98,"P&L vs $165 start"
+"Updated 2027-01-02 14:51 UTC · paper money only"

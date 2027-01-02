@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:50:49 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:51:50 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.65 | **$5.65** | $28.30 | $4.41 | $32.59 | 27 | 205 / 167 / 94 |
+| $170.98 | **$5.98** | $28.30 | $4.41 | $32.59 | 27 | 205 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $25.37 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $25.70 | Flaznorp |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $16.04 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $13.49 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
