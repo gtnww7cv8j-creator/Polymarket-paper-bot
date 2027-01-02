@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 05:36:26 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 05:37:28 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $146.98 | **-$18.02** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 93 |
+| $146.80 | **-$18.20** | $73.98 | -$14.33 | $29.10 | 16 | 202 / 167 / 93 |
 
 ## Open bets
 
@@ -15,7 +15,7 @@ _Updated Sat, 02 Jan 2027 05:36:26 GMT · paper money only · Polymarket US pric
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.64 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.36 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.49 | Flaznorp |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.25 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.76 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.39 | Multicoloured-Serf |
