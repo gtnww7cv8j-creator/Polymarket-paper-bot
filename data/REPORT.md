@@ -1,42 +1,42 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:10:56 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:11:58 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $167.77 | **$2.77** | $2.14 | $14.32 | $35.74 | 30 | 212 / 174 / 97 |
+| $149.51 | **-$15.49** | $2.00 | -$3.79 | $35.74 | 30 | 212 / 175 / 97 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $18.11 | $17.63 | 0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465 |
 | Oklahoma vs. Wisconsin | Oklahoma | $17.52 | $16.61 | Multicoloured-Serf |
-| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.93 | taylorsversion |
+| Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.45 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $16.20 | taylorsversion |
-| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.72 | taylorsversion |
+| New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.17 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.34 | taylorsversion |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $6.56 | Flaznorp |
-| Knicks vs. Nuggets | Nuggets | $9.33 | $8.74 | Multicoloured-Serf |
-| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.02 | taylorsversion |
-| Spread: Jaguars (-6.5) | Commanders | $6.40 | $5.96 | BreakTheBank |
-| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.42 | Multicoloured-Serf |
+| Knicks vs. Nuggets | Nuggets | $9.33 | $8.99 | Multicoloured-Serf |
+| Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.20 | taylorsversion |
+| Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.02 | BreakTheBank |
+| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.11 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
-| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $2.51 | Flaznorp |
+| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $2.47 | Flaznorp |
 | Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.14 | taylorsversion |
-| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.15 | taylorsversion |
+| Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.22 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings | Detroit Red Wings | $1.16 | $1.08 | taylorsversion |
 | Spread: Toronto Maple Leafs (-1.5) | Toronto Maple Leafs | $1.10 | $1.05 | taylorsversion |
 | Cavaliers vs. Hornets | Cavaliers | $1.00 | $0.97 | Multicoloured-Serf |
 | Spread: Timberwolves (-2.5) | Pacers | $0.68 | $0.66 | Multicoloured-Serf |
-| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.36 | Multicoloured-Serf |
+| Lakers vs. Bulls: O/U 231.5 | Under | $0.37 | $0.37 | Multicoloured-Serf |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.30 | Multicoloured-Serf |
 | St. Louis Blues vs. Minnesota Wild: O/U 6.5 | Under | $0.28 | $0.26 | taylorsversion |
-| Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.21 | Multicoloured-Serf |
+| Spread: Wisconsin (-2.5) | Oklahoma | $0.26 | $0.39 | Multicoloured-Serf |
 | Commanders vs. Jaguars | Commanders | $0.21 | $0.20 | BreakTheBank |
+| Spread: Rams (-3.5) | Buccaneers | $0.14 | $0.14 | Multicoloured-Serf |
 | Spread: FC Barcelona (-2.5) | RCD Espanyol de Barcelona | $0.12 | $0.12 | Multicoloured-Serf |
 | Timberwolves vs. Pacers | Pacers | $0.08 | $0.08 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
@@ -45,6 +45,8 @@ _Updated Sat, 02 Jan 2027 20:10:56 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 20:11 | BUY | Spread: Rams (-3.5) | Buccaneers | $0.14 |  | trader paid 0.5 · trader bet $5 vs usual $183 (0.0x) · Polymarket US asc-nfl-lar-tb-2027-01-03-neg-3pt5 · 0.27 contracts avg 0.505 · fee $0.00 |
+| 01-02 20:10 | SETTLED | AFC Bournemouth vs. Aston Villa FC: O/U 2.5 | Over | $0.00 | -$18.11 | market resolved: lost (Polymarket US) |
 | 01-02 19:58 | BUY | Will FC Barcelona win on 2027-01-02? | No | $0.00 |  | Polymarket US /markets/atc-lal-esp-fcb-2027-01-02-esp/bbo -> rate limited |
 | 01-02 19:58 | BUY | Will FC Barcelona win on 2027-01-02? | No | $0.00 |  | Polymarket US /markets/atc-lal-esp-fcb-2027-01-02-esp/book -> rate limited |
 | 01-02 19:57 | SETTLED | Will Liverpool FC win on 2027-01-02? | No | $0.00 | -$1.61 | market resolved: lost (Polymarket US) |
@@ -83,5 +85,3 @@ _Updated Sat, 02 Jan 2027 20:10:56 GMT · paper money only · Polymarket US pric
 | 01-02 14:45 | SETTLED | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $24.80 | $10.24 | market resolved: won (Polymarket US) |
 | 01-02 14:39 | BUY | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 |  | trader paid 0.5 · trader bet $6645 vs usual $15 (456.5x) · Polymarket US aec-nhl-nj-la-2027-01-02 · 31.45 contracts avg 0.51 · fee $0.55 |
 | 01-02 14:36 | BUY | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 |  | trader paid 0.3900000623 · trader bet $1 vs usual $48 (0.0x) · Polymarket US asc-epl-ars-ips-2027-01-02-neg-1pt5 · 0.29 contracts avg 0.4 · fee $0.00 |
-| 01-02 14:34 | SETTLED | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $17.32 | $0.48 | market resolved: won (Polymarket US) |
-| 01-02 14:34 | BUY | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 |  | trader paid 0.81 · trader bet $442 vs usual $442 (1.0x) · Polymarket US tsc-epl-bre-cry-2027-01-02-1pt5 · 6.02 contracts avg 0.82 · fee $0.06 |
