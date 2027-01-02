@@ -309,7 +309,7 @@
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 175.5","Over","Politics","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2026-12-31 16:17","Austin Peay Governors vs. Queens (NC) Royals: O/U 157.5","Over","Politics","Flaznorp",2.03,3.01,0.00,-2.03,"Lost"
 "2026-12-31 16:58","Spread: Florida (-1.5)","Florida","College Football","Multicoloured-Serf",0.34,0.71,0.00,-0.34,"Lost"
-"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,2.50,-3.99,"Open"
+"2026-12-31 17:14","Will Brentford FC win on 2027-01-02?","Yes","Soccer","Flaznorp",6.50,10.57,9.44,2.95,"Open"
 "2026-12-31 17:27","Will Al Fateh Saudi Club win on 2027-01-01?","No","Other","Flaznorp",0.81,1.15,1.15,0.33,"Won"
 "2026-12-31 17:33","Spread: Elon Phoenix (-7.5)","Elon Phoenix","Sports (other)","Flaznorp",0.26,0.59,0.00,-0.26,"Lost"
 "2026-12-31 19:45","Troy Trojans vs. Appalachian State Mountaineers","Appalachian State Mountaineers","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
@@ -499,9 +499,10 @@
 "2027-01-02 15:22","St. Louis Blues vs. Minnesota Wild: O/U 6.5","Under","NHL","taylorsversion",0.28,0.50,0.27,-0.01,"Open"
 "2027-01-02 15:22","Ottawa Senators vs. Washington Capitals: O/U 5.5","Over","NHL","taylorsversion",6.51,11.08,6.32,-0.19,"Open"
 "2027-01-02 15:49","Will Liverpool FC win on 2027-01-02?","No","Soccer","0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",1.61,3.00,1.56,-0.05,"Open"
+"2027-01-02 16:50","Spread: Wisconsin (-2.5)","Oklahoma","College Football","Multicoloured-Serf",0.26,0.58,0.25,-0.01,"Open"
 
-"TOTAL (all bets)",,,,,3171.20,,3178.76,7.56,
-"Fees paid (already in P&L)",,,,,,,33.39,,
-"Cash on hand",,,,,,,0.47,,
-"Account value",,,,,165.00,,172.56,7.56,"P&L vs $165 start"
-"Updated 2027-01-02 15:57 UTC · paper money only"
+"TOTAL (all bets)",,,,,3171.46,,3185.95,14.49,
+"Fees paid (already in P&L)",,,,,,,33.40,,
+"Cash on hand",,,,,,,0.22,,
+"Account value",,,,,165.00,,179.49,14.49,"P&L vs $165 start"
+"Updated 2027-01-02 16:51 UTC · paper money only"
