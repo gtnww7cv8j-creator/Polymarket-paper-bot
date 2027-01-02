@@ -26562,5 +26562,22 @@
     "pnl": null,
     "sourceTx": "0x2f15d35820ae95af13547128ed02ec8ba92c6fe0aa7d4062b777bc0b0b324e98",
     "reason": "settles 2027-07-01, more than 2 days out"
+  },
+  {
+    "id": "redeem:606149693707905253659291644889359769161470558160477924570466699204897013760",
+    "time": 1798863129102,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Mavericks vs. Rockets: 1H O/U 113.5",
+    "slug": "nba-dal-hou-2027-01-01-1h-total-113pt5",
+    "outcome": "Over",
+    "asset": "606149693707905253659291644889359769161470558160477924570466699204897013760",
+    "price": 0,
+    "shares": 0.38,
+    "usd": 0,
+    "pnl": -0.1886,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]

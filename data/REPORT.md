@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 04:11:20 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 04:12:22 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $178.99 | **$13.99** | $19.73 | $19.69 | $29.09 | 25 | 199 / 160 / 93 |
+| $178.99 | **$13.99** | $19.73 | $19.69 | $29.09 | 25 | 199 / 161 / 93 |
 
 ## Open bets
 
@@ -40,6 +40,7 @@ _Updated Sat, 02 Jan 2027 04:11:20 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 04:12 | SETTLED | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
 | 01-02 04:01 | SETTLED | Mavericks vs. Rockets: O/U 246.5 | Under | $8.44 | $0.58 | market resolved: won (Polymarket US) |
 | 01-02 04:00 | SETTLED | Spread: Rockets (-12.5) | Mavericks | $6.61 | $3.80 | market resolved: won (Polymarket US) |
 | 01-02 03:59 | SETTLED | Mavericks vs. Rockets | Rockets | $0.00 | -$6.53 | market resolved: lost (Polymarket US) |
@@ -79,4 +80,3 @@ _Updated Sat, 02 Jan 2027 04:11:20 GMT · paper money only · Polymarket US pric
 | 01-01 21:06 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes: O/U 117.5 | Over | $1.12 | $0.20 | market resolved: won (Polymarket US) |
 | 01-01 21:04 | SETTLED | Canisius Golden Griffins vs. Marist Red Foxes | Marist Red Foxes | $16.62 | $1.87 | market resolved: won (Polymarket US) |
 | 01-01 20:45 | BUY | Magic vs. Pistons: O/U 212.5 | Under | $0.03 |  | trader paid 0.5 · trader bet $1 vs usual $150 (0.0x) · Polymarket US tsc-nba-orl-det-2027-01-01-212pt5 · 0.05 contracts avg 0.51 · fee $0.00 |
-| 01-01 20:43 | SETTLED | Spread: Notre Dame (-10.5) | Notre Dame | $0.29 | $0.15 | market resolved: won (Polymarket US) |
