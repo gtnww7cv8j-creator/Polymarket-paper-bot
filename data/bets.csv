@@ -438,8 +438,8 @@
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,0.00,-6.43,"Lost"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.33,0.35,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.80,0.49,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,11.79,0.81,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.82,0.52,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,32.12,15.50,"Won"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -511,9 +511,10 @@
 "2027-01-02 17:56","Commanders vs. Jaguars","Commanders","NFL","BreakTheBank",0.21,0.72,0.20,-0.01,"Open"
 "2027-01-02 19:49","Spread: FC Barcelona (-2.5)","RCD Espanyol de Barcelona","Soccer","Multicoloured-Serf",0.12,0.21,0.12,0.00,"Open"
 "2027-01-02 19:55","Oklahoma vs. Wisconsin","Oklahoma","College Football","Multicoloured-Serf",17.52,77.25,16.61,-0.91,"Open"
+"2027-01-02 19:58","Will FC Barcelona win on 2027-01-02?","No","Soccer","0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,3231.11,,3239.50,8.39,
+"TOTAL (all bets)",,,,,3231.11,,3239.99,8.88,
 "Fees paid (already in P&L)",,,,,,,35.74,,
 "Cash on hand",,,,,,,2.14,,
-"Account value",,,,,165.00,,173.39,8.39,"P&L vs $165 start"
-"Updated 2027-01-02 19:58 UTC · paper money only"
+"Account value",,,,,165.00,,173.88,8.88,"P&L vs $165 start"
+"Updated 2027-01-02 19:59 UTC · paper money only"
