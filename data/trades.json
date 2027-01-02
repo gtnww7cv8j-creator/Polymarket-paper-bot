@@ -26284,5 +26284,22 @@
     "pnl": null,
     "sourceTx": "0x172e8ed4bbe64c33c12dc30404981b39d9389857792079bf3968559735e348e1",
     "reason": "no matching position to sell"
+  },
+  {
+    "id": "redeem:560301237135865332487885055050384163511449228191359483195336508332253904897",
+    "time": 1798849762502,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Spread: Spurs (-24.5)",
+    "slug": "nba-sas-was-2027-01-01-spread-away-24pt5",
+    "outcome": "Wizards",
+    "asset": "560301237135865332487885055050384163511449228191359483195336508332253904897",
+    "price": 1,
+    "shares": 0.71,
+    "usd": 0.71,
+    "pnl": 0.132,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]

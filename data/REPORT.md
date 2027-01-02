@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:28:44 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:29:46 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $175.12 | **$10.12** | $22.55 | $15.42 | $27.67 | 35 | 192 / 154 / 93 |
+| $175.12 | **$10.12** | $22.55 | $15.42 | $27.67 | 35 | 193 / 154 / 93 |
 
 ## Open bets
 
@@ -50,6 +50,7 @@ _Updated Sat, 02 Jan 2027 00:28:44 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 00:29 | SETTLED | Spread: Spurs (-24.5) | Wizards | $0.71 | $0.13 | market resolved: won (Polymarket US) |
 | 01-02 00:22 | BUY | Clippers vs. Raptors: O/U 218.5 | Under | $0.04 |  | trader paid 0.4800000208 · trader bet $5 vs usual $528 (0.0x) · Polymarket US tsc-nba-lac-tor-2027-01-01-218pt5 · 0.08 contracts avg 0.49 · fee $0.00 |
 | 01-02 00:01 | SETTLED | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.00 | -$0.24 | market resolved: lost (Polymarket US) |
 | 01-01 23:56 | SETTLED | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $1.11 | $0.61 | market resolved: won (Polymarket US) |
@@ -89,4 +90,3 @@ _Updated Sat, 02 Jan 2027 00:28:44 GMT · paper money only · Polymarket US pric
 | 01-01 16:17 | BUY | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 |  | trader paid 0.4600000432 · trader bet $1 vs usual $22 (0.0x) · Polymarket US tsc-nba-dal-hou-2027-01-01-fh-113pt5 · 0.38 contracts avg 0.47 · fee $0.01 |
 | 01-01 16:03 | BUY | Spread: Chicago Blackhawks (-1.5) | Chicago Blackhawks | $0.24 |  | trader paid 0.25 · trader bet $4 vs usual $79 (0.0x) · Polymarket US asc-nhl-bos-chi-2027-01-01-pos-1pt5 · 0.92 contracts avg 0.25 · fee $0.01 |
 | 01-01 15:59 | SETTLED | Will Al Ahli Saudi Club win on 2027-01-01? | No | $5.01 | $2.27 | market resolved: won (Polymarket US) |
-| 01-01 15:58 | BUY | New Jersey Devils vs. Anaheim Ducks | Anaheim Ducks | $0.50 |  | trader paid 0.4300000114 · trader bet $8 vs usual $76 (0.1x) · Polymarket US aec-nhl-nj-ana-2027-01-01 · 1.11 contracts avg 0.43 · fee $0.02 |
