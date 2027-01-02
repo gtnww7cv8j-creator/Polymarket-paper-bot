@@ -438,8 +438,8 @@
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,0.00,-6.43,"Lost"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,12.25,1.27,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,2.33,-0.97,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,6.56,-4.42,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,2.27,-1.04,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,32.12,15.50,"Won"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -482,13 +482,13 @@
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,22.68,8.02,"Won"
 "2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,24.80,10.24,"Won"
 "2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,16.73,1.64,"Open"
-"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.87,-1.15,"Open"
-"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.15,-0.10,"Open"
+"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.34,-1.68,"Open"
+"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.22,-0.03,"Open"
 "2027-01-02 13:56","Spread: Nuggets (-4.5)","Nuggets","NBA","Multicoloured-Serf",5.98,11.79,5.11,-0.87,"Open"
-"2027-01-02 13:59","Edmonton Oilers vs. Detroit Red Wings","Detroit Red Wings","NHL","taylorsversion",1.16,2.48,1.12,-0.04,"Open"
-"2027-01-02 14:03","Nashville Predators vs. Carolina Hurricanes","Carolina Hurricanes","NHL","taylorsversion",3.19,4.02,3.09,-0.10,"Open"
-"2027-01-02 14:05","Spread: Jaguars (-6.5)","Commanders","NFL","BreakTheBank",6.40,12.48,5.90,-0.50,"Open"
-"2027-01-02 14:18","Knicks vs. Nuggets","Nuggets","NBA","Multicoloured-Serf",9.33,14.98,8.99,-0.34,"Open"
+"2027-01-02 13:59","Edmonton Oilers vs. Detroit Red Wings","Detroit Red Wings","NHL","taylorsversion",1.16,2.48,1.08,-0.08,"Open"
+"2027-01-02 14:03","Nashville Predators vs. Carolina Hurricanes","Carolina Hurricanes","NHL","taylorsversion",3.19,4.02,3.14,-0.05,"Open"
+"2027-01-02 14:05","Spread: Jaguars (-6.5)","Commanders","NFL","BreakTheBank",6.40,12.48,5.96,-0.44,"Open"
+"2027-01-02 14:18","Knicks vs. Nuggets","Nuggets","NBA","Multicoloured-Serf",9.33,14.98,8.74,-0.59,"Open"
 "2027-01-02 14:34","Brentford FC vs. Crystal Palace FC: O/U 1.5","Over","Soccer","BreakTheBank",5.00,6.02,6.02,1.02,"Won"
 "2027-01-02 14:36","Spread: Arsenal FC (-1.5)","Ipswich Town FC","Soccer","Multicoloured-Serf",0.12,0.29,0.00,-0.12,"Lost"
 "2027-01-02 14:39","New Jersey Devils vs. Los Angeles Kings","Los Angeles Kings","NHL","taylorsversion",16.59,31.45,15.17,-1.41,"Open"
@@ -513,8 +513,8 @@
 "2027-01-02 19:55","Oklahoma vs. Wisconsin","Oklahoma","College Football","Multicoloured-Serf",17.52,77.25,16.61,-0.91,"Open"
 "2027-01-02 19:58","Will FC Barcelona win on 2027-01-02?","No","Soccer","0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,3231.11,,3238.96,7.85,
+"TOTAL (all bets)",,,,,3231.11,,3232.56,1.45,
 "Fees paid (already in P&L)",,,,,,,35.74,,
 "Cash on hand",,,,,,,2.14,,
-"Account value",,,,,165.00,,172.85,7.85,"P&L vs $165 start"
-"Updated 2027-01-02 20:02 UTC · paper money only"
+"Account value",,,,,165.00,,166.45,1.45,"P&L vs $165 start"
+"Updated 2027-01-02 20:03 UTC · paper money only"
