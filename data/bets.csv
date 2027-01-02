@@ -438,8 +438,8 @@
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
 "2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,17.32,0.48,"Won"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,0.00,-6.43,"Lost"
-"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,6.79,-4.19,"Open"
-"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
+"2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,7.01,-3.97,"Open"
+"2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.32,0.02,"Open"
 "2027-01-01 08:46","Mavericks vs. Rockets","Rockets","NBA","Flaznorp",6.53,7.45,0.00,-6.53,"Lost"
 "2027-01-01 09:00","Will SS Lazio win on 2027-01-02?","No","Soccer","Flaznorp",16.62,32.12,32.12,15.50,"Won"
 "2027-01-01 09:30","Philadelphia Flyers vs. San Jose Sharks: O/U 6.5","Under","NHL","taylorsversion",0.40,0.70,0.70,0.30,"Won"
@@ -482,10 +482,10 @@
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,22.68,8.02,"Won"
 "2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,24.80,10.24,"Won"
 "2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,16.73,1.64,"Open"
-"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.87,-1.15,"Open"
-"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.15,-0.10,"Open"
+"2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.34,-1.68,"Open"
+"2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.22,-0.03,"Open"
 "2027-01-02 13:56","Spread: Nuggets (-4.5)","Nuggets","NBA","Multicoloured-Serf",5.98,11.79,4.87,-1.11,"Open"
-"2027-01-02 13:59","Edmonton Oilers vs. Detroit Red Wings","Detroit Red Wings","NHL","taylorsversion",1.16,2.48,1.09,-0.06,"Open"
+"2027-01-02 13:59","Edmonton Oilers vs. Detroit Red Wings","Detroit Red Wings","NHL","taylorsversion",1.16,2.48,1.05,-0.10,"Open"
 "2027-01-02 14:03","Nashville Predators vs. Carolina Hurricanes","Carolina Hurricanes","NHL","taylorsversion",3.19,4.02,3.09,-0.10,"Open"
 "2027-01-02 14:05","Spread: Jaguars (-6.5)","Commanders","NFL","BreakTheBank",6.40,12.48,6.08,-0.31,"Open"
 "2027-01-02 14:18","Knicks vs. Nuggets","Nuggets","NBA","Multicoloured-Serf",9.33,14.98,8.63,-0.70,"Open"
@@ -515,8 +515,8 @@
 "2027-01-02 20:11","Spread: Rams (-3.5)","Buccaneers","NFL","Multicoloured-Serf",0.14,0.27,0.14,-0.00,"Open"
 "2027-01-02 20:23","Colorado Avalanche vs. Vegas Golden Knights","Vegas Golden Knights","NHL","taylorsversion",0.70,1.48,0.67,-0.03,"Open"
 
-"TOTAL (all bets)",,,,,3231.94,,3217.71,-14.24,
+"TOTAL (all bets)",,,,,3231.94,,3217.50,-14.45,
 "Fees paid (already in P&L)",,,,,,,35.77,,
 "Cash on hand",,,,,,,1.30,,
-"Account value",,,,,165.00,,150.76,-14.24,"P&L vs $165 start"
-"Updated 2027-01-02 20:26 UTC · paper money only"
+"Account value",,,,,165.00,,150.55,-14.45,"P&L vs $165 start"
+"Updated 2027-01-02 20:27 UTC · paper money only"
