@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:48:09 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:49:11 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $148.28 | **-$16.72** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
+| $147.53 | **-$17.47** | $3.16 | -$2.93 | $35.77 | 30 | 213 / 175 / 97 |
 
 ## Open bets
 
@@ -14,7 +14,7 @@ _Updated Sat, 02 Jan 2027 20:48:09 GMT · paper money only · Polymarket US pric
 | Toronto Maple Leafs vs. San Jose Sharks | Toronto Maple Leafs | $17.41 | $16.93 | taylorsversion |
 | Spread: Minnesota Wild (-1.5) | Minnesota Wild | $16.91 | $15.76 | taylorsversion |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $15.72 | taylorsversion |
-| Mavericks vs. Hawks | Mavericks | $15.09 | $17.48 | Multicoloured-Serf |
+| Mavericks vs. Hawks | Mavericks | $15.09 | $16.73 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $10.00 | taylorsversion |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $6.79 | Flaznorp |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.13 | Multicoloured-Serf |
