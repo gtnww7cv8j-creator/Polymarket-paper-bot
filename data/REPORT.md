@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 20:34:42 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 20:35:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $151.40 | **-$13.60** | $1.30 | -$3.79 | $35.77 | 31 | 212 / 175 / 97 |
+| $151.55 | **-$13.45** | $1.30 | -$3.79 | $35.77 | 31 | 212 / 175 / 97 |
 
 ## Open bets
 
@@ -20,10 +20,10 @@ _Updated Sat, 02 Jan 2027 20:34:42 GMT · paper money only · Polymarket US pric
 | Knicks vs. Nuggets | Nuggets | $9.33 | $8.20 | Multicoloured-Serf |
 | Ottawa Senators vs. Washington Capitals: O/U 5.5 | Over | $6.51 | $6.02 | taylorsversion |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.08 | BreakTheBank |
-| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $4.87 | Multicoloured-Serf |
+| Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.07 | Multicoloured-Serf |
 | Buffalo Sabres vs. Tampa Bay Lightning | Buffalo Sabres | $3.94 | $3.81 | taylorsversion |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.61 | Flaznorp |
-| Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.14 | taylorsversion |
+| Nashville Predators vs. Carolina Hurricanes | Carolina Hurricanes | $3.19 | $3.09 | taylorsversion |
 | Spread: Dallas Stars (-1.5) | Chicago Blackhawks | $2.25 | $2.15 | taylorsversion |
 | Heat vs. Pelicans: O/U 231.5 | Over | $1.66 | $1.57 | Multicoloured-Serf |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
