@@ -447,7 +447,7 @@
 "2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.74,-0.07,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
 "2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.83,-0.11,"Open"
-"2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.74,-0.04,"Open"
+"2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.77,-0.01,"Open"
 "2027-01-01 12:10","Spread: Sacred Heart Pioneers (-2.5)","Niagara Purple Eagles","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 12:32","Spread: Spurs (-24.5)","Wizards","NBA","Flaznorp",0.58,0.71,0.71,0.13,"Won"
 "2027-01-01 12:32","Spread: 76ers (-13.5)","76ers","NBA","Flaznorp",0.97,2.11,0.00,-0.97,"Lost"
@@ -476,11 +476,11 @@
 "2027-01-02 00:36","76ers vs. Bucks","Bucks","NBA","Multicoloured-Serf",17.70,97.89,0.00,-17.70,"Lost"
 "2027-01-02 00:58","Clippers vs. Raptors","Raptors","NBA","Multicoloured-Serf",8.98,11.90,11.90,2.92,"Won"
 "2027-01-02 03:50","Spread: AS Roma (-1.5)","Frosinone Calcio","Soccer","Multicoloured-Serf",9.38,17.13,8.27,-1.11,"Open"
-"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.29,-0.02,"Open"
+"2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.30,-0.01,"Open"
 "2027-01-02 07:40","Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-02 10:24","Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5","Under","Soccer","Multicoloured-Serf",1.16,2.49,0.64,-0.52,"Open"
 "2027-01-02 11:38","Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5","Over","Soccer","BreakTheBank",14.66,22.68,22.68,8.02,"Won"
-"2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,24.53,9.98,"Open"
+"2027-01-02 12:25","Will Brighton & Hove Albion FC win on 2027-01-02?","Yes","Soccer","Multicoloured-Serf",14.56,24.80,24.80,10.24,"Won"
 "2027-01-02 13:03","Mavericks vs. Hawks","Mavericks","NBA","Multicoloured-Serf",15.09,46.00,13.49,-1.60,"Open"
 "2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.65,-1.37,"Open"
 "2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.14,-0.11,"Open"
@@ -493,8 +493,8 @@
 "2027-01-02 14:36","Spread: Arsenal FC (-1.5)","Ipswich Town FC","Soccer","Multicoloured-Serf",0.12,0.29,0.12,-0.00,"Open"
 "2027-01-02 14:39","New Jersey Devils vs. Los Angeles Kings","Los Angeles Kings","NHL","taylorsversion",16.59,31.45,16.04,-0.55,"Open"
 
-"TOTAL (all bets)",,,,,3143.37,,3147.45,4.07,
+"TOTAL (all bets)",,,,,3143.37,,3147.75,4.38,
 "Fees paid (already in P&L)",,,,,,,32.59,,
-"Cash on hand",,,,,,,3.50,,
-"Account value",,,,,165.00,,169.07,4.07,"P&L vs $165 start"
-"Updated 2027-01-02 14:44 UTC · paper money only"
+"Cash on hand",,,,,,,28.30,,
+"Account value",,,,,165.00,,169.38,4.38,"P&L vs $165 start"
+"Updated 2027-01-02 14:45 UTC · paper money only"

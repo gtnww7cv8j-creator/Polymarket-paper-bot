@@ -27069,5 +27069,22 @@
     "pnl": null,
     "sourceTx": "0xdd20d4a34613d7cc6c10e00e01ca2ec665317f2ddc950af260275f7fea13a19c",
     "reason": "trade too old to copy"
+  },
+  {
+    "id": "redeem:1076525586951806715637262224181201142332841790184432314538007103382919053312",
+    "time": 1798901118377,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Will Brighton & Hove Albion FC win on 2027-01-02?",
+    "slug": "epl-bri-mun-2027-01-02-bri",
+    "outcome": "Yes",
+    "asset": "1076525586951806715637262224181201142332841790184432314538007103382919053312",
+    "price": 1,
+    "shares": 24.8,
+    "usd": 24.8,
+    "pnl": 10.244,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
