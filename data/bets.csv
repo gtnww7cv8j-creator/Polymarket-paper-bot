@@ -446,7 +446,7 @@
 "2027-01-01 10:44","Spread: Murray State Racers (-27.5)","Drake Bulldogs","Sports (other)","Flaznorp",3.18,3.66,3.66,0.48,"Won"
 "2027-01-01 11:04","Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5","Under","Soccer","Flaznorp",0.81,1.90,0.74,-0.07,"Open"
 "2027-01-01 11:15","Spread: Pistons (-7.5)","Pistons","NBA","Flaznorp",6.29,12.64,12.64,6.35,"Won"
-"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.88,-0.06,"Open"
+"2027-01-01 11:38","Will Sunderland AFC win on 2027-01-02?","No","Soccer","Flaznorp",0.94,1.71,0.86,-0.08,"Open"
 "2027-01-01 11:42","Will AFC Bournemouth win on 2027-01-02?","Yes","Soccer","Flaznorp",0.78,1.74,0.74,-0.04,"Open"
 "2027-01-01 12:10","Spread: Sacred Heart Pioneers (-2.5)","Niagara Purple Eagles","Sports (other)","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 12:32","Spread: Spurs (-24.5)","Wizards","NBA","Flaznorp",0.58,0.71,0.71,0.13,"Won"
@@ -485,8 +485,8 @@
 "2027-01-02 13:11","Edmonton Oilers vs. Detroit Red Wings: O/U 5.5","Under","NHL","taylorsversion",15.02,30.82,13.65,-1.37,"Open"
 "2027-01-02 13:32","Spread: Dallas Stars (-1.5)","Chicago Blackhawks","NHL","taylorsversion",2.25,4.19,2.14,-0.11,"Open"
 
-"TOTAL (all bets)",,,,,3095.63,,3077.46,-18.16,
+"TOTAL (all bets)",,,,,3095.63,,3077.44,-18.18,
 "Fees paid (already in P&L)",,,,,,,31.22,,
 "Cash on hand",,,,,,,11.25,,
-"Account value",,,,,165.00,,146.84,-18.16,"P&L vs $165 start"
-"Updated 2027-01-02 13:49 UTC · paper money only"
+"Account value",,,,,165.00,,146.82,-18.18,"P&L vs $165 start"
+"Updated 2027-01-02 13:50 UTC · paper money only"
