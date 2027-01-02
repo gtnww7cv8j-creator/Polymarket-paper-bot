@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 16:52:51 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 16:53:53 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $180.56 | **$15.56** | $32.34 | $18.76 | $33.40 | 32 | 206 / 168 / 95 |
+| $180.56 | **$15.56** | $32.34 | $18.76 | $33.40 | 32 | 206 / 168 / 96 |
 
 ## Open bets
 
@@ -47,6 +47,7 @@ _Updated Sat, 02 Jan 2027 16:52:51 GMT · paper money only · Polymarket US pric
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 16:53 | BUY | Will Nottingham Forest FC win on 2027-01-02? | Yes | $0.00 |  | Polymarket US /markets/atc-epl-not-ful-2027-01-02-not/book -> rate limited |
 | 01-02 16:52 | SETTLED | Will SS Lazio win on 2027-01-02? | No | $32.12 | $15.50 | market resolved: won (Polymarket US) |
 | 01-02 16:50 | BUY | Spread: Wisconsin (-2.5) | Oklahoma | $0.26 |  | trader paid 0.43 · trader bet $3 vs usual $67 (0.1x) · Polymarket US asc-cfb-okl-wisc-2027-01-02-pos-2pt5 · 0.58 contracts avg 0.43 · fee $0.01 |
 | 01-02 15:49 | BUY | Will Liverpool FC win on 2027-01-02? | No | $1.61 |  | trader paid 0.5200000079 · trader bet $10 vs usual $33 (0.3x) · Polymarket US atc-epl-liv-cov-2027-01-02-liv · 3 contracts avg 0.52 · fee $0.05 |
@@ -86,4 +87,3 @@ _Updated Sat, 02 Jan 2027 16:52:51 GMT · paper money only · Polymarket US pric
 | 01-02 04:12 | SETTLED | Spread: Raptors (-9.5) | Clippers | $0.00 | -$0.38 | market resolved: lost (Polymarket US) |
 | 01-02 04:12 | SETTLED | BYU vs. Georgia | Georgia | $17.31 | $1.78 | market resolved: won (Polymarket US) |
 | 01-02 04:12 | SETTLED | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.00 | -$0.19 | market resolved: lost (Polymarket US) |
-| 01-02 04:01 | SETTLED | Mavericks vs. Rockets: O/U 246.5 | Under | $8.44 | $0.58 | market resolved: won (Polymarket US) |
