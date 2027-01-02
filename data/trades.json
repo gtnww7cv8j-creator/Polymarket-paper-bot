@@ -26356,5 +26356,22 @@
     "pnl": null,
     "sourceTx": "0x1de902340994053676c3be704f43344ca72398e264b785a46bb6d88a0972660c",
     "reason": "already bought this bet; one buy per bet, no adds"
+  },
+  {
+    "id": "redeem:859535106545783013232038280652506044830381843865892629504950348817234919425",
+    "time": 1798852071263,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Leeds United FC vs. Everton FC: 1st Half O/U 2.5",
+    "slug": "epl-lee-eve-2027-01-01-first-half-total-2pt5",
+    "outcome": "Under",
+    "asset": "859535106545783013232038280652506044830381843865892629504950348817234919425",
+    "price": 0,
+    "shares": 0.5,
+    "usd": 0,
+    "pnl": -0.455,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
