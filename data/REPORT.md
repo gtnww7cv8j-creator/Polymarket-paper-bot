@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:36:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:37:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $168.50 | **$3.50** | $20.21 | -$5.83 | $32.04 | 26 | 204 / 167 / 94 |
+| $168.49 | **$3.49** | $20.09 | -$5.83 | $32.04 | 27 | 204 / 167 / 94 |
 
 ## Open bets
 
@@ -32,15 +32,17 @@ _Updated Sat, 02 Jan 2027 14:36:01 GMT · paper money only · Polymarket US pric
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.83 | Flaznorp |
 | Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.77 | Flaznorp |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.30 | Flaznorp |
 | Spread: Broncos (-2.5) | Patriots | $0.31 | $0.29 | Multicoloured-Serf |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
+| Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 | $0.12 | Multicoloured-Serf |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 14:36 | BUY | Spread: Arsenal FC (-1.5) | Ipswich Town FC | $0.12 |  | trader paid 0.3900000623 · trader bet $1 vs usual $48 (0.0x) · Polymarket US asc-epl-ars-ips-2027-01-02-neg-1pt5 · 0.29 contracts avg 0.4 · fee $0.00 |
 | 01-02 14:34 | SETTLED | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $17.32 | $0.48 | market resolved: won (Polymarket US) |
 | 01-02 14:34 | BUY | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 |  | trader paid 0.81 · trader bet $442 vs usual $442 (1.0x) · Polymarket US tsc-epl-bre-cry-2027-01-02-1pt5 · 6.02 contracts avg 0.82 · fee $0.06 |
 | 01-02 14:18 | BUY | Knicks vs. Nuggets | Nuggets | $9.33 |  | trader paid 0.6 · trader bet $78 vs usual $42 (1.9x) · Polymarket US aec-nba-ny-den-2027-01-02-v2 · 14.98 contracts avg 0.606 · fee $0.25 |
@@ -80,4 +82,3 @@ _Updated Sat, 02 Jan 2027 14:36:01 GMT · paper money only · Polymarket US pric
 | 01-02 01:45 | SETTLED | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.19 | $0.06 | market resolved: won (Polymarket US) |
 | 01-02 01:07 | SETTLED | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.00 | -$0.46 | market resolved: lost (Polymarket US) |
 | 01-02 00:58 | BUY | Clippers vs. Raptors | Raptors | $8.98 |  | trader paid 0.77 · trader bet $176 vs usual $98 (1.8x) · Polymarket US aec-nba-lac-tor-2027-01-01-v2 · 11.9 contracts avg 0.741 · fee $0.16 |
-| 01-02 00:36 | BUY | 76ers vs. Bucks | Bucks | $17.70 |  | trader paid 0.17 · trader bet $1943 vs usual $106 (18.4x) · Polymarket US aec-nba-phi-mil-2027-01-01-v2 · 97.89 contracts avg 0.171 · fee $0.96 |
