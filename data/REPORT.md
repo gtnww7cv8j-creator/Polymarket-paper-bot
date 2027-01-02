@@ -1,27 +1,27 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 00:58:45 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 00:59:47 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $176.32 | **$11.32** | $0.34 | $17.53 | $28.79 | 35 | 194 / 154 / 93 |
+| $175.79 | **$10.79** | $0.34 | $17.53 | $28.79 | 35 | 194 / 154 / 93 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Spread: Celtics (-24.5) | Jazz | $23.35 | $22.30 | Flaznorp |
+| Spread: Celtics (-24.5) | Jazz | $23.35 | $21.87 | Flaznorp |
 | 76ers vs. Bucks | Bucks | $17.70 | $16.74 | Multicoloured-Serf |
 | Spurs vs. Wizards: O/U 221.5 | Over | $17.40 | $16.79 | skk1ch |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
 | Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.14 | Flaznorp |
 | BYU vs. Georgia | Georgia | $15.53 | $15.41 | Multicoloured-Serf |
-| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.81 | Flaznorp |
+| Will AC Milan win on 2027-01-02? | No | $10.98 | $10.41 | Flaznorp |
 | Clippers vs. Raptors | Raptors | $8.98 | $8.82 | Multicoloured-Serf |
-| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.90 | Flaznorp |
+| Mavericks vs. Rockets: O/U 246.5 | Under | $7.86 | $7.93 | Flaznorp |
 | Mavericks vs. Rockets | Rockets | $6.53 | $6.33 | Flaznorp |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.95 | Flaznorp |
 | Spread: Pistons (-7.5) | Pistons | $6.29 | $5.94 | Flaznorp |
 | Celtics vs. Jazz | Jazz | $5.00 | $4.76 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
@@ -36,7 +36,7 @@ _Updated Sat, 02 Jan 2027 00:58:45 GMT · paper money only · Polymarket US pric
 | Spread: Georgia (-17.5) | Georgia | $0.75 | $0.73 | sinasinner |
 | Leeds United FC vs. Everton FC: 1st Half O/U 2.5 | Under | $0.46 | $0.46 | Flaznorp |
 | Spread: Raptors (-9.5) | Clippers | $0.38 | $0.37 | 0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188 |
-| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
+| Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.31 | Flaznorp |
 | AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Mavericks vs. Rockets: 1H O/U 113.5 | Over | $0.19 | $0.17 | Multicoloured-Serf |
 | Minnesota Wild vs. Pittsburgh Penguins | Minnesota Wild | $0.13 | $0.12 | taylorsversion |
