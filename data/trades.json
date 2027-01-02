@@ -27161,5 +27161,22 @@
     "pnl": null,
     "sourceTx": "0x5c6729267e5c021d5cb014a87d49cb5550d2c8811337a5c9f571fa78baf03f80",
     "reason": "settles 2027-01-05, more than 2 days out"
+  },
+  {
+    "id": "redeem:476097305601787879145196284659483969082466375777324846435204930555703459841",
+    "time": 1798903327417,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826",
+    "traderName": "Multicoloured-Serf",
+    "title": "Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5",
+    "slug": "lal-ray-mad-2027-01-02-total-2pt5",
+    "outcome": "Under",
+    "asset": "476097305601787879145196284659483969082466375777324846435204930555703459841",
+    "price": 0,
+    "shares": 2.49,
+    "usd": 0,
+    "pnl": -1.1583,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
