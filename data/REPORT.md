@@ -1,16 +1,16 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 14:58:01 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 14:59:03 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $170.03 | **$5.03** | $26.65 | $4.41 | $32.65 | 28 | 205 / 167 / 94 |
+| $170.66 | **$5.66** | $26.65 | $4.41 | $32.65 | 28 | 205 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $25.34 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $25.70 | Flaznorp |
 | New Jersey Devils vs. Los Angeles Kings | Los Angeles Kings | $16.59 | $16.04 | taylorsversion |
 | Mavericks vs. Hawks | Mavericks | $15.09 | $13.49 | Multicoloured-Serf |
 | Edmonton Oilers vs. Detroit Red Wings: O/U 5.5 | Under | $15.02 | $13.65 | taylorsversion |
@@ -18,7 +18,7 @@ _Updated Sat, 02 Jan 2027 14:58:01 GMT · paper money only · Polymarket US pric
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.27 | Multicoloured-Serf |
 | Knicks vs. Nuggets | Nuggets | $9.33 | $9.08 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.38 | Flaznorp |
-| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
+| Will AS Roma win on 2027-01-02? | No | $6.43 | $5.58 | Flaznorp |
 | Spread: Jaguars (-6.5) | Commanders | $6.40 | $6.18 | BreakTheBank |
 | Spread: Nuggets (-4.5) | Nuggets | $5.98 | $5.78 | Multicoloured-Serf |
 | Brentford FC vs. Crystal Palace FC: O/U 1.5 | Over | $5.00 | $4.94 | BreakTheBank |
