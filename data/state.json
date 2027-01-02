@@ -5300,7 +5300,7 @@
       "cost": 10.98,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798785685713,
-      "lastPrice": 0.4626,
+      "lastPrice": 0.48,
       "game": "sea-mon-mil-2027-01-02",
       "crypto": false,
       "question": "sea-mon-mil-2027-01-02:moneyline",
@@ -5525,7 +5525,7 @@
       "fees": 0.04
     }
   },
-  "updatedAt": 1798888780816,
+  "updatedAt": 1798888849645,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
