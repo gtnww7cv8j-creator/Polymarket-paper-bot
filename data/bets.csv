@@ -436,7 +436,7 @@
 "2027-01-01 06:00","Will Real Sociedad de Fútbol win on 2027-01-02?","Yes","Soccer","Flaznorp",0.34,0.54,0.30,-0.04,"Open"
 "2027-01-01 06:01","Levante UD vs. Valencia CF: O/U 2.5","Under","Soccer","Flaznorp",0.00,0.00,0.00,0.00,"Sold"
 "2027-01-01 06:27","Canisius Golden Griffins vs. Marist Red Foxes","Marist Red Foxes","Sports (other)","Flaznorp",14.75,16.62,16.62,1.87,"Won"
-"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.80,-0.04,"Open"
+"2027-01-01 06:31","Spread: Manchester United FC (-2.5)","Brighton & Hove Albion FC","Soccer","Flaznorp",16.84,17.32,16.58,-0.26,"Open"
 "2027-01-01 06:39","Will AS Roma win on 2027-01-02?","No","Soccer","Flaznorp",6.43,18.60,5.31,-1.12,"Open"
 "2027-01-01 06:41","Will AC Milan win on 2027-01-02?","No","Soccer","Flaznorp",10.98,23.00,10.64,-0.34,"Open"
 "2027-01-01 07:46","AC Monza vs. AC Milan: O/U 2.5","Under","Soccer","Flaznorp",3.31,6.78,3.25,-0.05,"Open"
@@ -479,8 +479,8 @@
 "2027-01-02 05:07","Spread: Broncos (-2.5)","Patriots","NFL","Multicoloured-Serf",0.31,0.61,0.28,-0.02,"Open"
 "2027-01-02 07:40","Will the highest temperature in San Francisco be between 58°F and 59°F on January 3?","No","Weather","e46m3",0.00,0.00,0.00,0.00,"Sold"
 
-"TOTAL (all bets)",,,,,3032.90,,3014.61,-18.29,
+"TOTAL (all bets)",,,,,3032.90,,3014.38,-18.52,
 "Fees paid (already in P&L)",,,,,,,29.10,,
 "Cash on hand",,,,,,,73.98,,
-"Account value",,,,,165.00,,146.71,-18.29,"P&L vs $165 start"
-"Updated 2027-01-02 08:20 UTC · paper money only"
+"Account value",,,,,165.00,,146.48,-18.52,"P&L vs $165 start"
+"Updated 2027-01-02 08:21 UTC · paper money only"
