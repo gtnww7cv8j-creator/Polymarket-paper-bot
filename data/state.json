@@ -5246,7 +5246,7 @@
       "cost": 7.8592,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798767087723,
-      "lastPrice": 0.9679,
+      "lastPrice": 0.9376,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:totals",
@@ -5282,7 +5282,7 @@
       "cost": 2.8062,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798775211363,
-      "lastPrice": 0.957,
+      "lastPrice": 0.9685,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:spreads",
@@ -5390,7 +5390,7 @@
       "cost": 6.5266,
       "copiedFrom": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
       "openedAt": 1798793188192,
-      "lastPrice": 0.3539,
+      "lastPrice": 0.2822,
       "game": "nba-dal-hou-2027-01-01",
       "crypto": false,
       "question": "nba-dal-hou-2027-01-01:moneyline",
@@ -5795,7 +5795,7 @@
       "fees": 0.16
     }
   },
-  "updatedAt": 1798859431701,
+  "updatedAt": 1798859529831,
   "startedAt": 1798025360029,
   "bought": [
     "888535129083360915554384913151266807852576649536886615842459240393493970945",
