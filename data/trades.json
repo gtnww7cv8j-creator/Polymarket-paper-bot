@@ -27254,5 +27254,22 @@
     "pnl": null,
     "sourceTx": "0x2eec7f08cf5163342fe36aa43ae9b71f014553c944862202524973d8842a32be",
     "reason": "not following this trader (your call); only their sells on bets we hold are copied"
+  },
+  {
+    "id": "redeem:1353151613625078690402276431129272991191720679197699956896833981450352067073",
+    "time": 1798908727868,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x821dab0565ebf5b327f51db06223fdcfe01acf16",
+    "traderName": "Flaznorp",
+    "title": "Will SS Lazio win on 2027-01-02?",
+    "slug": "sea-fio-laz-2027-01-02-laz",
+    "outcome": "No",
+    "asset": "1353151613625078690402276431129272991191720679197699956896833981450352067073",
+    "price": 1,
+    "shares": 32.12,
+    "usd": 32.12,
+    "pnl": 15.5,
+    "reason": "market resolved: won (Polymarket US)"
   }
 ]
