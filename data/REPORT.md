@@ -1,10 +1,10 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 05:02:04 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 05:03:06 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $147.64 | **-$17.36** | $48.94 | -$11.32 | $29.09 | 17 | 201 / 166 / 93 |
+| $147.08 | **-$17.92** | $48.94 | -$16.32 | $29.09 | 16 | 201 / 167 / 93 |
 
 ## Open bets
 
@@ -12,26 +12,26 @@ _Updated Sat, 02 Jan 2027 05:02:04 GMT · paper money only · Polymarket US pric
 |---|---|---|---|---|
 | Spread: Celtics (-24.5) | Jazz | $23.35 | $25.07 | Flaznorp |
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.58 | Flaznorp |
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.38 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $11.04 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.74 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.67 | Flaznorp |
-| Celtics vs. Jazz | Jazz | $5.00 | $0.05 | Multicoloured-Serf |
 | AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.00 | Flaznorp |
-| Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.74 | Flaznorp |
-| Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
+| Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
+| Spread: Texas (-3.5) | Texas | $1.47 | $1.32 | Multicoloured-Serf |
 | Will Sunderland AFC win on 2027-01-02? | No | $0.94 | $0.86 | Flaznorp |
-| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.71 | Flaznorp |
+| Real Sociedad de Fútbol vs. CA Osasuna: O/U 2.5 | Under | $0.81 | $0.74 | Flaznorp |
 | Will AFC Bournemouth win on 2027-01-02? | Yes | $0.78 | $0.75 | Flaznorp |
 | Will Real Sociedad de Fútbol win on 2027-01-02? | Yes | $0.34 | $0.32 | Flaznorp |
-| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.18 | Flaznorp |
+| AS Roma vs. Frosinone Calcio: O/U 3.5 | Under | $0.20 | $0.17 | Flaznorp |
 | Will FC Internazionale Milano win on 2027-01-03? | No | $0.01 | $0.01 | Flaznorp |
 
 ## Latest trades
 
 | Time (UTC) | What | Bet | Pick | $ | P&L | Note |
 |---|---|---|---|---|---|---|
+| 01-02 05:02 | SETTLED | Celtics vs. Jazz | Jazz | $0.00 | -$5.00 | market resolved: lost (Polymarket US) |
 | 01-02 04:22 | SETTLED | Clippers vs. Raptors | Raptors | $11.90 | $2.92 | market resolved: won (Polymarket US) |
 | 01-02 04:20 | SETTLED | 76ers vs. Bucks | Bucks | $0.00 | -$17.70 | market resolved: lost (Polymarket US) |
 | 01-02 04:20 | SETTLED | Clippers vs. Raptors: O/U 218.5 | Under | $0.00 | -$0.04 | market resolved: lost (Polymarket US) |
@@ -71,4 +71,3 @@ _Updated Sat, 02 Jan 2027 05:02:04 GMT · paper money only · Polymarket US pric
 | 01-01 22:14 | BUY | Celtics vs. Jazz | Jazz | $5.00 |  | trader paid 0.26 · trader bet $688 vs usual $688 (1.0x) · Polymarket US aec-nba-bos-uta-2027-01-01-v2 · 18.23 contracts avg 0.261 · fee $0.24 |
 | 01-01 22:03 | SETTLED | Leeds United FC vs. Everton FC: O/U 5.5 | Under | $4.86 | $0.18 | market resolved: won (Polymarket US) |
 | 01-01 22:02 | SETTLED | Spread: Siena Saints (-6.5) | Iona Gaels | $0.00 | -$0.96 | market resolved: lost (Polymarket US) |
-| 01-01 22:01 | BUY | Spread: Raptors (-9.5) | Clippers | $0.38 |  | trader paid 0.5 · trader bet $616 vs usual $8080 (0.1x) · Polymarket US asc-nba-lac-tor-2027-01-01-pos-9pt5 · 0.74 contracts avg 0.5 · fee $0.01 |
