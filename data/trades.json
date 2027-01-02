@@ -26424,5 +26424,22 @@
     "pnl": null,
     "sourceTx": "0xb35fc05482040545c42e0147fb7561d18188ef82849228994f38738848644b99",
     "reason": "price 0.992 outside 0.02-0.98"
+  },
+  {
+    "id": "redeem:882710676967781263213639206656001418587707179399342290547310041936827514880",
+    "time": 1798860463334,
+    "status": "REDEEMED",
+    "side": "REDEEM",
+    "trader": "0x291de54f32a3ee495ff0c624fa9bfeca23451f97",
+    "traderName": "bobobobooo",
+    "title": "Boston Bruins vs. Chicago Blackhawks",
+    "slug": "nhl-bos-chi-2027-01-01",
+    "outcome": "Boston Bruins",
+    "asset": "882710676967781263213639206656001418587707179399342290547310041936827514880",
+    "price": 0,
+    "shares": 0.03,
+    "usd": 0,
+    "pnl": -0.0162,
+    "reason": "market resolved: lost (Polymarket US)"
   }
 ]
