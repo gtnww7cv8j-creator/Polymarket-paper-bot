@@ -1,24 +1,24 @@
 # Paper bot report
 
-_Updated Sat, 02 Jan 2027 12:29:13 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
+_Updated Sat, 02 Jan 2027 12:30:15 GMT · paper money only · Polymarket US prices (order book walked for full size), P&L after fees_
 
 | Account value | Total P&L | Cash | Realized | Fees paid | Open bets | Won / lost / sold early |
 |---|---|---|---|---|---|---|
-| $145.76 | **-$19.24** | $43.60 | -$14.33 | $29.93 | 19 | 202 / 167 / 94 |
+| $145.32 | **-$19.68** | $43.60 | -$14.33 | $29.93 | 19 | 202 / 167 / 94 |
 
 ## Open bets
 
 | Bet | Pick | Paid | Worth now | Copied from |
 |---|---|---|---|---|
 | Spread: Manchester United FC (-2.5) | Brighton & Hove Albion FC | $16.84 | $16.80 | Flaznorp |
-| Will SS Lazio win on 2027-01-02? | No | $16.62 | $16.38 | Flaznorp |
+| Will SS Lazio win on 2027-01-02? | No | $16.62 | $15.82 | Flaznorp |
 | Brighton & Hove Albion FC vs. Manchester United FC: O/U 2.5 | Over | $14.66 | $14.29 | BreakTheBank |
 | Will Brighton & Hove Albion FC win on 2027-01-02? | Yes | $14.56 | $13.47 | Multicoloured-Serf |
 | Will AC Milan win on 2027-01-02? | No | $10.98 | $10.64 | Flaznorp |
 | Spread: AS Roma (-1.5) | Frosinone Calcio | $9.38 | $8.56 | Multicoloured-Serf |
 | Will Brentford FC win on 2027-01-02? | Yes | $6.50 | $6.28 | Flaznorp |
 | Will AS Roma win on 2027-01-02? | No | $6.43 | $5.31 | Flaznorp |
-| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.13 | Flaznorp |
+| AC Monza vs. AC Milan: O/U 2.5 | Under | $3.31 | $3.25 | Flaznorp |
 | Sunderland AFC vs. Hull City AFC: O/U 3.5 | Under | $1.80 | $1.78 | Flaznorp |
 | Spread: Texas (-3.5) | Texas | $1.47 | $1.34 | Multicoloured-Serf |
 | Rayo Vallecano de Madrid vs. Club Atlético de Madrid: O/U 2.5 | Under | $1.16 | $1.06 | Multicoloured-Serf |
